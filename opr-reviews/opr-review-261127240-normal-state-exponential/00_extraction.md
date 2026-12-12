@@ -70,6 +70,8 @@ The PDF contains no supplementary material and the arXiv page lists no ancillary
 
 ## 8. Headline claims
 
+H1-H7 carry the title and abstract and are the headline claims. H8-H11 are the main supporting claims of the body and conclusions; they are listed because later phases rely on them, and are not marked headline in the registry.
+
 | # | Claim (location) | Tier |
 |---|---|---|
 | H1 | For all four samples TΛ lies below the bulk Tc, without applied strain (Abstract; III.B; Table I; Fig. 3) | 2: a new observation within established µSR practice, against earlier reports of TΛ = Tc |
