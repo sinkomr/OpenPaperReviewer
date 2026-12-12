@@ -110,9 +110,9 @@ No finding is Critical, so no minimal set for Critical findings is marked; items
 | D-01: PHE-dominated CGeSn vs AMR-dominated C0 | established |
 | G-01: carbon alloying drives GeSn into a distinct magnetotransport regime | established |
 | G-02: field, angle, temperature, composition dependences follow chiral-anomaly phenomenology | established in part |
-| G-03: an unexpected regime beyond current theory of GeSn alloys | not established |
+| G-03: an unexpected regime beyond current theory of GeSn alloys | established in part |
 | G-04: dilute alloy engineering is a powerful route to chiral-anomaly signatures | established in part |
-| G-05: CGeSn established as a CMOS-compatible chiral-transport platform | not established |
+| G-05: CGeSn established as a CMOS-compatible chiral-transport platform | established in part |
 
 ## Appendix A: Verdict for every claim
 
@@ -150,7 +150,7 @@ No finding is Critical, so no minimal set for Critical findings is marked; items
 | E-01 | NLMR disappears at 25–40 K | 1 | Partially Supported | Minor | Medium |
 | E-02 | PHE/AMR ratio falls toward unity; C0 below unity | 1 | Supported | none | High |
 | E-03 | Coincident suppression indicates one mechanism | 2 | Unsupported | Major | Medium |
-| E-04 | Vertical ellipses expected from anomaly | 2 | Contradicted | Major | High |
+| E-04 | Vertical ellipses expected from anomaly | 2 | Contradicted | Major | Medium |
 | E-05 | High-T scattering isotropic alloy disorder | 1 | Unsupported | Minor | Medium |
 | E-06 | NLMR and PHE share one channel | 2 | Unsupported | Major | Medium |
 | F-01 | Quantum limit excluded, B0 ≈ 96 T | 1 | Partially Supported | Cosmetic | High |
@@ -162,13 +162,13 @@ No finding is Critical, so no minimal set for Critical findings is marked; items
 | F-07 | PHE/AMR dependence excludes conventional origins | 2 | Contradicted | Major | High |
 | G-01 | Carbon drives a distinct magnetotransport regime | 2 | Supported | none | High |
 | G-02 | Dependences follow chiral-anomaly phenomenology | 3 | Partially Supported | Major | Medium |
-| G-03 | Unexpected regime beyond current theory | 3 | Unsupported | Major | Medium |
+| G-03 | Unexpected regime beyond current theory | 3 | Partially Supported | Major | Medium |
 | G-04 | Dilute alloying a powerful route to anomaly signatures | 3 | Partially Supported | Major | Medium |
-| G-05 | CGeSn established as chiral-transport platform | 3 | Unsupported | Major | Medium |
+| G-05 | CGeSn established as chiral-transport platform | 3 | Partially Supported | Major | Medium |
 | G-06 | Decomposition reveals prominent parallel enhancement | 2 | Partially Supported | Major | High |
 | G-07 | Anomaly phenomenology almost exclusively in semimetals | 1 | Partially Supported | Minor | Medium |
 
-Counts: 14 Supported, 19 Partially Supported, 11 Unsupported, 5 Contradicted, 0 Cannot Evaluate (49 claims).
+Counts: 14 Supported, 21 Partially Supported, 9 Unsupported, 5 Contradicted, 0 Cannot Evaluate (49 claims).
 
 ## Appendix B: Sources
 

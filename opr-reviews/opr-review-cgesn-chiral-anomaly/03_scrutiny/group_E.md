@@ -54,13 +54,13 @@ Re-read before writing: pp. 11–13, Fig. 4 (all panels), Fig. 3a,b.
 
 **Literature.** The procedure is adapted from Liang et al. [48], who report that in the chiral-anomaly regime "the balanced changes lead to closed contours that expand roughly isotropically from the zero-B point", with ρ∥ falling and ρ⊥ rising by roughly the same fraction [C-003]. The theory cited by the paper gives equal AMR and PHE amplitudes, i.e. circular contours [C-001, C-002]. Neither source expects PHE dominance (vertical ellipses) from the anomaly.
 
-**Alternatives.** See D-02 for what could make the PHE exceed the AMR.
+**Alternatives.** See D-02 for what could make the PHE exceed the AMR. The paper also cites [8] (planar Hall effect in tilted Weyl semimetals), which was not read; if it predicted unequal amplitudes, the expectation would need that source and its conditions to be stated, which the paper does not do. Confidence is Medium for that reason.
 
 **Strongest reading.** C12 at 5 K gives vertical ellipses and C0 horizontal ones; the cited sources associate the anomaly with roughly circular contours, so vertical ellipses are not the expected anomaly signature.
 
 - **Verdict:** Contradicted
 - **Severity:** Major
-- **Confidence:** High
+- **Confidence:** Medium
 - **Basis:** paper: Fig. 4d; C-003; C-001
 - **Would settle it:** a model, with its source, in which the chiral anomaly gives Δρxy > Δρxx.
 

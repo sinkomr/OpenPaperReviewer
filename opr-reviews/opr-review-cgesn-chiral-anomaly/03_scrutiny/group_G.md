@@ -47,12 +47,11 @@ Re-read before writing: Abstract, Introduction pp. 1–3, Conclusion pp. 13–14
 
 **Literature.** NLMR attributed to the chiral anomaly has already been reported in GeSn without carbon [C-004]; the paper does not discuss it.
 
-**Strongest reading.** The films show magnetotransport features not previously analysed in CGeSn; whether they lie beyond existing theory is not shown.
+**Strongest reading.** The first half stands: NLMR and a planar Hall response appear in a material whose global topological electronic structure is unexplored. The second half — an unexpected regime beyond current theory of GeSn alloys — is not shown, because no comparison with conventional theory is made and anomaly-like NLMR was already reported in GeSn.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
-- **Blocked by:** G-02
 - **Basis:** paper: SI-4; C-004
 - **Would settle it:** a quantitative comparison of the data with conventional magnetotransport theory for degenerate strained p-GeSn.
 
@@ -78,12 +77,11 @@ Re-read before writing: Abstract, Introduction pp. 1–3, Conclusion pp. 13–14
 
 **Internal evidence.** CMOS compatibility of the growth (200 mm RPCVD on Si) is plausible from the Methods; "chiral transport phenomena" depends on G-02. The effect is ≈ 1.5 % at 9 T and vanishes below ≈ 40 K (E-01), which limits its use as a platform. "Motivate the development of a microscopic theory" is fair whatever the origin.
 
-**Strongest reading.** CGeSn grown on Si shows unusual low-temperature magnetotransport that merits theory and spectroscopy; it is not established as a chiral-transport platform.
+**Strongest reading.** CGeSn, grown by a CMOS-compatible process on Si, shows unusual low-temperature magnetotransport that does motivate a microscopic theory and spectroscopy; it is not established as a platform for chiral transport, which depends on G-02.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
-- **Blocked by:** G-02
 - **Basis:** paper: Fig. 2a; Fig. 4a; Methods p. 14
 - **Would settle it:** the evidence asked for in G-02.
 
@@ -119,6 +117,6 @@ Re-read before writing: Abstract, Introduction pp. 1–3, Conclusion pp. 13–14
 
 ## Group G summary
 
-- Verdicts: 1 Supported, 4 Partially Supported, 2 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 1 Supported, 6 Partially Supported, 0 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: G-02
 - Registry changes made in this phase: none
