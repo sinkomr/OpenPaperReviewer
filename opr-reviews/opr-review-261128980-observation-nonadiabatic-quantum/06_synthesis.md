@@ -162,11 +162,76 @@ No Critical findings; items 1 and 2 are the smallest set that would resolve the 
 
 ## Appendix A: Verdict for every claim
 
-APPENDIX_A
+| Id | Claim (short) | Tier | Verdict | Severity | Confidence |
+|---|---|---|---|---|---|
+| A-01 | Crystal growth and characterization | 1 | Supported | – | Medium |
+| A-02 | Gap of 1.8 eV | 1 | Supported | – | High |
+| A-03 | ΔR/R ∝ n and E² scaling at 2 eV | 1 | Supported | – | High |
+| A-04 | 27 GHz longitudinal acoustic phonon | 1 | Supported | – | High |
+| A-05 | ΔR/R and Aphonon used interchangeably as relative probes of n | 2 | Partially Supported | Major | Medium |
+| A-06 | Pump pulse duration "∼100 fs" | 1 | Partially Supported | Minor | High |
+| A-07 | Internal field Eint = Ea/2 | 1 | Supported | – | Medium |
+| B-01 | Two-photon scaling at 0.97 eV | 1 | Supported | – | High |
+| B-02 | Three-photon scaling at 0.71 eV | 1 | Supported | – | High |
+| B-03 | Step across Δ/2 and α from 3 to 2 | 1 | Supported | – | High |
+| B-04 | Polarization anisotropy at 0.97 and 0.71 eV consistent with 2/m | 1 | Supported | – | High |
+| C-01 | Step near Δ/3 | 2 | Supported | – | Medium |
+| C-02 | Steps near Δ/5 and Δ/6 | 2 | Supported | – | Medium |
+| C-03 | γK < 1 throughout the Fig. 3 range | 2 | Partially Supported | Major | High |
+| C-04 | Field dependence at 0.56 eV departs from E⁸ and is captured by the tunneling form | 2 | Partially Supported | Major | Medium |
+| C-05 | Field dependence at 0.42 and 0.38 eV follows the tunneling form, confirming non-perturbative origin | 2 | Partially Supported | Major | Medium |
+| C-06 | Eth,eff = 6.57, 7.53, 9.02 MV/cm | 1 | Contradicted | Minor | Medium |
+| C-07 | Frequency-dependent effective threshold "aligns well" with theory and literature | 2 | Unsupported | Minor | Medium |
+| C-08 | Anisotropy suppressed at 0.56 eV | 1 | Supported | – | Medium |
+| C-09 | Polarization insensitivity as evidence for tunneling | 2 | Partially Supported | Minor | Medium |
+| C-10 | Avalanche contributes at most a minor part | 2 | Supported | – | Medium |
+| C-11 | Signal persists above TN | 1 | Supported | – | Medium |
+| D-01 | Resonances blue-shifted from Δ/N | 2 | Supported | – | Medium |
+| D-02 | Δ̃ = Δ + Ep [7] | 1 | Supported | – | High |
+| D-03 | m* ≈ 0.45 me from DFT [35] | 1 | Partially Supported | Minor | Medium |
+| D-04 | Ep ≈ 54, 210, 312 meV | 1 | Supported | – | High |
+| D-05 | Predicted resonances "in quantitative agreement" with observed thresholds | 2 | Partially Supported | Minor | Medium |
+| D-06 | The shift arises from the ponderomotive energy | 2 | Partially Supported | Major | Medium |
+| D-07 | Step energies scale with the dressed 1.8 eV onset, not the 2.22 eV peak | 1 | Supported | – | Medium |
+| E-01 | Keldysh theory predicts photon-energy-dependent, multiphoton-like resonances near γK ∼ 1 [5] | 1 | Supported | – | Medium |
+| E-02 | Single-band square-lattice Hubbard model captures the essential local interactions of NiPS3 | 2 | Partially Supported | Minor | Medium |
+| E-03 | Simulated multiphoton peaks and power laws at γK > 1 | 1 | Supported | – | Medium |
+| E-04 | Simulated resonances persist into γK < 1 and approach a near-plateau | 2 | Supported | – | Medium |
+| E-05 | Simulated field dependences follow the tunneling law | 2 | Supported | – | Medium |
+| E-06 | Simulated redshift from photocarrier-induced gap suppression | 1 | Supported | – | High |
+| E-07 | Gap suppression is minor in NiPS3 because of weak dielectric screening | 2 | Unsupported | Minor | Medium |
+| E-08 | Hubbard simulations "qualitatively reproduce these features" | 2 | Partially Supported | Major | High |
+| E-09 | Keldysh toy calculation reproduces resonances, tunneling field dependence and blueshift | 1 | Supported | – | Medium |
+| E-10 | Gaussian beam and pulse averaging negligible for γK,peak, ħω/Δ ≪ 1 | 1 | Partially Supported | Minor | High |
+| F-01 | Observation of nonadiabatic quantum tunneling (title) | 3 | Partially Supported | Major | Medium |
+| F-02 | Abstract: "a clear spectroscopic signature of adiabaticity breakdown" | 3 | Partially Supported | Major | Medium |
+| F-03 | "direct experimental evidence of nonadiabatic quantum tunneling" | 3 | Partially Supported | Major | Medium |
+| F-04 | "excellent agreement with Keldysh theory" | 2 | Partially Supported | Minor | High |
+| F-05 | Robust down to at least γK ∼ 0.3 | 2 | Partially Supported | Major | High |
+| F-06 | "completes the picture" | 2 | Unsupported | Minor | High |
+| F-07 | Keldysh time as a physically relevant tunneling time | 2 | Unsupported | Minor | Medium |
+| F-08 | Prior work identified tunneling-like or multiphoton-like scaling in separate regions | 1 | Partially Supported | Minor | High |
+| F-09 | Crossover dynamics "remain almost uncharted" | 2 | Partially Supported | Minor | Medium |
+| F-10 | Results elucidate mechanisms and identify a key ingredient | 2 | Partially Supported | Major | Medium |
 
 ## Appendix B: Sources
 
-APPENDIX_B
+| Citation id | Source | Access | Status |
+|---|---|---|---|
+| C-001 | X. Li, H. Ning, O. Mehio et al., Keldysh space control of charge dynamics in a strongly driven Mott insulator, Phys. Rev. Lett. 128, 187402 (2022) | full text | confirmed |
+| C-002 | S. Y. Kim, T. Y. Kim, L. J. Sandilands et al., Charge-spin correlation in van der Waals antiferromagnet NiPS3, Phys. Rev. Lett. 120, 136402 (2018) | full text | confirmed |
+| C-003 | S. Y. Kruchinin, F. Krausz, V. S. Yakovlev, Colloquium: Strong-field phenomena in periodic systems, Rev. Mod. Phys. 90, 021002 (2018) | full text | confirmed |
+| C-004 | C. Lane, J.-X. Zhu, Thickness dependence of electronic structure and optical properties of a correlated van der Waals antiferromagnetic NiPS3 thin film, Phys. Rev. B 102, 075124 (2020) | full text | confirmed |
+| C-005 | R. Andrei, M. Guo, M. G. Ali et al., Subgap pumping of antiferromagnetic Mott insulators: photoexcitation mechanisms and applications, Rep. Prog. Phys. 89, 068004 (2026) | full text | confirmed |
+| C-006 | Z. Zhang, H. Ning, Z.-J. Liu et al., Keldysh tuning of photoluminescence in a lead halide perovskite crystal, Proc. Natl. Acad. Sci. USA 122, e2426253122 (2025) | full text | confirmed |
+| C-007 | P. P. Rajeev, M. Gertsvolf, P. B. Corkum, D. M. Rayner, Field dependent avalanche ionization rates in dielectrics, Phys. Rev. Lett. 102, 083001 (2009) | abstract | unverified |
+| C-008 | T. Oka, Nonlinear doublon production in a Mott insulator: Landau-Dykhne method applied to an integrable model, Phys. Rev. B 86, 075148 (2012) | full text | confirmed |
+| C-009 | D. Wright, Z. Ebrahim Nataj, E. Guzman et al., Acoustic and optical phonons in quasi-two-dimensional MPS3 antiferromagnetic semiconductors, Appl. Phys. Lett. 124, 161903 (2024) | full text | confirmed |
+| C-010 | S. Sahu, A. Chauhan, P. Ghosh et al., Ultrafast dynamics of spin-orbit entangled excitons and magnetic correlations in the van der Waals antiferromagnet NiPS3, Phys. Rev. B 114, 014413 (2026) | full text | confirmed |
+| C-011 | L. V. Keldysh, Ionization in the field of a strong electromagnetic wave, Zh. Eksp. Teor. Fiz. 47, 1945 (1964) | metadata | unverified |
+| C-012 | Y. Murakami, D. Golež, M. Eckstein, P. Werner, Photo-induced nonequilibrium states in Mott insulators, Rev. Mod. Phys. 97, 035001 (2025) | full text | confirmed |
+| C-013 | C. Thomsen, H. T. Grahn, H. J. Maris, J. Tauc, Surface generation and detection of phonons by picosecond light pulses, Phys. Rev. B 34, 4129 (1986) | metadata | unverified |
+| C-014 | Y. Cao et al., Spectral evidence for NiPS3 as a Mott-Hubbard insulator, arXiv:2407.01881 (2024) | abstract | confirmed |
 
 ## Appendix C: Limits of this review
 
