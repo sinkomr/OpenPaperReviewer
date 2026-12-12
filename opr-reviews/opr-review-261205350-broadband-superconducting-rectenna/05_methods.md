@@ -28,9 +28,9 @@
 
 **What the paper does.** No measurement addresses heating, except the remark that the fall of VDC at high power "might correspond to the heating effect induced by the RF input" (p. 7).
 
-**What standard practice requires.** For second-harmonic signals, separating thermoelectric voltages from current-induced ones [C-011]; for a superconducting film, recognizing that the Nernst signal is large in the vortex and fluctuation regimes [C-012]; for a detector, showing whether the response is rectifying or thermal (T-PHOTODETECTORS item 3, by analogy; T-CRYOGENICS items 2 and 5).
+**What standard practice requires.** For second-harmonic signals, separating thermoelectric voltages from current-induced ones [C-011]; for a superconducting film, recognizing that superconducting fluctuations generate a Nernst signal near and above Tc [C-012]; for a detector, showing whether the response is rectifying or thermal (T-PHOTODETECTORS item 3, by analogy; T-CRYOGENICS items 2 and 5).
 
-**Assessment.** Gap, and the most important one in the paper. A Nernst voltage from a vertical temperature gradient with in-plane B ⊥ I is longitudinal, odd in B, peaks where the superconducting Nernst signal peaks, and has the in-plane angular dependence of I·(P×B). Joule heating in the film gives such a signal at 2ω; heat from the emitter (1–100 mW nearby) gives it at DC. Both the transport and the rectenna claims are therefore open to the same ordinary explanation, and their mutual agreement (D-03) does not discriminate.
+**Assessment.** Gap, and the most important one in the paper. A Nernst voltage from a vertical temperature gradient with in-plane B ⊥ I is longitudinal, odd in B, can be sizeable near the superconducting transition, and has the in-plane angular dependence of I·(P×B). Joule heating in the film gives such a signal at 2ω; heat from the emitter (1–100 mW nearby) gives it at DC. Both the transport and the rectenna claims are therefore open to the same ordinary explanation, and their mutual agreement (D-03) does not discriminate.
 
 **Claims affected.** B-04, B-10, D-06, F-02, F-03.
 

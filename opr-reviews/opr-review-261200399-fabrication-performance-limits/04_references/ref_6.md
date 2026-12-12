@@ -19,7 +19,7 @@ Level reached: full text (arXiv preprint 2001.03342v1). Read at: https://arxiv.o
 - Main results: a 39 nm In SOT with flux noise 42 nΦ0 Hz−1/2 at 0.74 T in the white region above 3 kHz; spin noise 0.29 µB Hz−1/2; cryogenic cooling used to overcome the room-temperature surface mobility of In and Sn that causes island growth; Au shunt-on-tip used with In and Sn SOTs.
 - Limitations its authors state: Pb hysteresis at low temperature; Sn shows no advantage over In in sensitivity.
 
-Supporting quotation (within the rubric's limit): "Above 3 kHz, the noise becomes essentially frequency-independent and we attain flux noise as low as 42 nΦ0 Hz–1/2 at 0.74 T" (p. 8)
+Supporting quotation (within the rubric's limit): "Above 3 kHz, the noise becomes essentially frequency-independent and we attain flux noise as low as SΦ^1/2 = 42 nΦ0 Hz–1/2 at 0.74 T" (p. 8)
 
 ## 4. How the paper uses it
 

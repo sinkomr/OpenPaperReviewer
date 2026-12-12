@@ -75,7 +75,7 @@ Passages re-read: p. 2 col. 2 – p. 3 col. 2; Fig. 2 viewed at 110 dpi and Fig.
 
 ### B-06: Only a marginal improvement over the prior 42 nΦ0 Hz−1/2
 
-**Check.** Ref 6 [C-002] reports "flux noise as low as 42 nΦ0 Hz–1/2 at 0.74 T" for a 39 nm In SOT at 300 mK in the white region above 3 kHz; the paper quotes it correctly and draws a modest conclusion. The prior sensor was much smaller (39 nm gives ~73 nT Hz−1/2), which Fig. 2(f) plots as the nSOT literature point near 40 nm.
+**Check.** Ref 6 [C-002] reports flux noise "as low as" 42 nΦ0 Hz−1/2 at 0.74 T for a 39 nm In SOT at 300 mK in the white region above 3 kHz; the paper quotes it correctly and draws a modest conclusion. The prior sensor was much smaller (39 nm gives ~73 nT Hz−1/2), which Fig. 2(f) plots as the nSOT literature point near 40 nm.
 
 - **Verdict:** Supported
 - **Severity:** none
