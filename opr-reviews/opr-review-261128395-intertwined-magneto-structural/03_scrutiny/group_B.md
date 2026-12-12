@@ -73,7 +73,7 @@ Re-read: Sec. IV.A, Figs. 1(g), 2(a,b) (rendered at 300 dpi), Table I, SM Figs. 
 **Strongest reading.** The (1 2 0) intensity has a main onset near 225–227 K and a weaker tail extending to ~240–244 K.
 
 - **Verdict:** Partially Supported
-- **Severity:** Minor
+- **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 2(a), Table I, Sec. IV.A.1; C-002; C-008
 - **Would settle it:** the fit residuals and the change of TN, T3D, β1, β2 with fit range and with β fixed, reported with realistic uncertainties.
@@ -153,7 +153,7 @@ Re-read: Sec. IV.A, Figs. 1(g), 2(a,b) (rendered at 300 dpi), Table I, SM Figs. 
 **Strongest reading.** A minority component orders ~15–20 K above the main 3D order and keeps a resolution-limited width; its dimensionality and anisotropy are not determined here.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 2(a,b), Sec. IV.A.1; C-001; C-002
 - **Would settle it:** L-scans through the Pk1 component between 225 and 244 K, plus a charge-Bragg rocking curve to test for a second crystallite.

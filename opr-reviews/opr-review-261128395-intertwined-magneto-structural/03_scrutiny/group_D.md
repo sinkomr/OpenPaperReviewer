@@ -163,7 +163,7 @@ Common to this group (from the paper and SM): each temperature is one 30 min (18
 **Strongest reading.** Fitted relaxation times increase between 200 and 220 K, below T3D.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 4(i); SM Fig. 9; Sec. IV.C.2; C-003
 - **Would settle it:** τF measured at finer steps through T3D and above, fitted to a dynamic-scaling form.

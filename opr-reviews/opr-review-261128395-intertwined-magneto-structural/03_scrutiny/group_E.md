@@ -93,7 +93,7 @@ Re-read: Secs. III, V, VI; SM Secs. II–III; title and abstract.
 **Strongest reading.** In this batch of Sr2IrO4, a magneto-structural anomaly near 240–245 K coexists with slow, compressed, multi-timescale magnetic speckle dynamics at lower temperatures.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Sec. II (separate specimens); paper: Figs. 3–4; paper: Sec. V, Eq. 4
 - **Would settle it:** XPCS of a lattice (charge) Bragg reflection measured simultaneously with the magnetic one, or magnetic XPCS under controlled uniaxial strain.
@@ -113,7 +113,7 @@ Re-read: Secs. III, V, VI; SM Secs. II–III; title and abstract.
 **Strongest reading.** The authors propose spin–lattice coupling as a hypothesis for the dynamics.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Abstract; Sec. II; Sec. IV.A.1 ("We speculate"); Sec. IV.B
 - **Would settle it:** local-structure (PDF) refinements across 150–300 K compared with the temperature dependence of the XPCS times on the same batch.
@@ -153,7 +153,7 @@ Re-read: Secs. III, V, VI; SM Secs. II–III; title and abstract.
 **Strongest reading.** Static magneto-structural coupling is seen (E-08); dynamic imprinting is not measured.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** High
 - **Basis:** paper: Sec. II; Fig. 4; Sec. VI
 - **Would settle it:** XPCS or inelastic X-ray measurements of a structural (charge) reflection across 150–250 K.

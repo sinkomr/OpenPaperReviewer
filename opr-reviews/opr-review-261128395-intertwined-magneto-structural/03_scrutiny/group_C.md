@@ -227,7 +227,7 @@ Common to this group: SM Table I gives Rietveld GOF 61.8–66.4 and Rwp 14.2–1
 **Strongest reading.** Something derived from c(T) changes below ~240 K; its functional form and exponent are not established.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 3(c) legend and data; Table II
 - **Would settle it:** the fit of Δcmag (not its derivative) with stated range and uncertainties, compared with the measured magnetic intensity.
