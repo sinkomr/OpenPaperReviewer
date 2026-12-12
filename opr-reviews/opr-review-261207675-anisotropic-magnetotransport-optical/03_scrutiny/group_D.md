@@ -122,7 +122,7 @@ Passages re-read: II.A (optics paragraph, p. 2), III.D (pp. 5-8), IV (p. 9), V (
 
 ### D-10: Evidence argues against a dominant massless-Dirac contribution
 
-**Claim (verbatim).** "the absence of a Dirac-like optical power law, the opposite trend of ωp , and the multi-band Hall response argue against a dominant massless-Dirac contribution." (III.D, p. 8)
+**Claim (verbatim).** "the absence of a Dirac-like optical power law, the opposite trend of ωp , and the multiband Hall response argue against a dominant massless-Dirac contribution." (III.D, p. 8)
 
 **Internal evidence.** Three lines are offered. (1) No linear σ1 (D-07, supported), whose inference is weakened by Pauli blocking (D-08). (2) The ω_p trend: the T² law (D-09) holds only for E_F at the node. With n ~ 10¹⁸ cm⁻³ (B-09), a doped Dirac system would have a nearly temperature-independent ω_p at low T, so the observed rise on cooling neither fits nor clearly excludes it. (3) Multiband Hall response: Dirac and Weyl materials are often multiband, so this line does not discriminate, and B-09 is itself unsupported. The paper concedes that "Dirac-like contributions cannot be excluded".
 

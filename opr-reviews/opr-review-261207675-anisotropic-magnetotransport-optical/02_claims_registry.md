@@ -409,7 +409,7 @@ Six groups, 52 claims (D-10 was split into D-10 and D-12 during Phase 3). Locati
 - **Checklist items:** P-34
 
 ### D-10
-- **Text (verbatim):** "the absence of a Dirac-like optical power law, the opposite trend of ωp , and the multi-band Hall response argue against a dominant massless-Dirac contribution."
+- **Text (verbatim):** "the absence of a Dirac-like optical power law, the opposite trend of ωp , and the multiband Hall response argue against a dominant massless-Dirac contribution."
 - **Location:** III.D, p. 8; V
 - **Type:** interpretation
 - **Tier:** 2
