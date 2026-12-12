@@ -34,7 +34,7 @@ Second quotation: "At high temperatures (T > 4 K), the magnetoresistivity obeys 
 - Same system? No; comparison compound.
 - Same regime? High-temperature scaling (T > 4 K) in UBe13 matches the paper's use for its 4 K isotherm.
 - Same quantity? Yes for the scaling. The abstract does not itself say that the scaling is Kondo-type; the paper's reference [20] (Andraka & Stewart, abstract read, C-006) reports that the UBe13 scaling is "inconsistent with both a Kondo model and a quadrupolar Kondo model".
-- Opposite or null result? On the comparison G-01: the source reports that in UBe13 the normal-state specific heat is field independent while A(H) changes strongly. In Ce2Rh3Ga5 γ falls by a factor of about 7 between 1 and 8 T and A ∝ γ² (Fig. 2c). The low-temperature thermodynamics of the two compounds therefore differ in the very respect the paper uses to diagnose a field-induced Fermi liquid.
+- Opposite or null result? On the comparison G-01: the source reports that in UBe13 the normal-state specific heat is field independent while A(H) changes strongly. In Ce2Rh3Ga5 γ falls by a factor of about 6 between 1 and 8 T and A ∝ γ² (Fig. 2c). The low-temperature thermodynamics of the two compounds therefore differ in the very respect the paper uses to diagnose a field-induced Fermi liquid.
 
 ## 6. Citation verdict
 

@@ -94,7 +94,7 @@ Techniques with no card: low-temperature AC susceptibility in a home-made suscep
 | P-65 | Do replicates come from independent preparations? | T-REPRODUCIBILITY 2 | all |
 | P-66 | Were characterization data taken on the samples showing the effect? | T-REPRODUCIBILITY 3 | Supp. a, b |
 | P-67 | When comparing with UBe13, are measurement conditions and the spread between studies considered? | T-REPRODUCIBILITY 6 | I, II.c, III |
-| P-68 | Is the AC-susceptibility cusp tested for frequency dependence to distinguish long-range AFM from spin freezing? Benchmark: Mydosh 2015 [C-009]. | ad hoc | II.b, Fig. 2a |
+| P-68 | Is the AC-susceptibility cusp tested for frequency dependence to distinguish long-range AFM from spin freezing? Benchmark: Mydosh 2015 [C-009] (abstract only; unverified judgement). | ad hoc | II.b, Fig. 2a |
 | P-69 | Is A ∝ γ² tested as a Kadowaki-Woods ratio in absolute units (µΩ cm mol² K² J⁻²)? Benchmark: Jacko, Fjærestad, Powell 2009 [C-008]. | ad hoc | Fig. 2c |
 | P-70 | Is a distribution of Kondo temperatures (Kondo disorder), which makes Kondo-lattice transport incoherent and single-impurity-like, considered as the origin of the large, field-dependent residual resistivity? Benchmark: Miranda, Dobrosavljević, Kotliar 1997 [C-007]. | ad hoc | II.e, III |
 

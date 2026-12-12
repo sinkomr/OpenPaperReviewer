@@ -26,7 +26,7 @@ Re-read before writing: Sec. II.b (pp. 3-4), Fig. 1(b) inset, Fig. 1(c), Fig. 2(
 
 **Internal evidence.** χ′(T) (arbitrary units) rises on cooling to a cusp at T0 and falls below it (Fig. 2a), and the cusp moves down in field (0.33 K at 0.15 T, inset). Both are typical of antiferromagnetic order. No absolute susceptibility, no dc M(T) below 1.8 K, no frequency dependence and no microscopic probe (neutron, µSR, NMR) are reported.
 
-**Literature.** A cusp in ac susceptibility is also the textbook signature of spin freezing, distinguished by its frequency dependence [C-009, abstract: the review covers the "four basic experimental properties to solidly characterize canonical spin glass behavior"].
+**Literature.** A cusp in ac susceptibility is also a common signature of spin freezing, usually distinguished by its frequency dependence. The benchmark review [C-009] was reached only as an abstract, which refers to "the four basic experimental properties to solidly characterize canonical spin glass behavior" without listing them; this point therefore rests on an unverified source and is recorded as unverified judgement.
 
 **Alternatives.** Spin-glass or cluster freezing in a disordered Kondo system: not tested (single frequency, 5 Hz). Short-range order: not tested. A ferromagnetic component: the Supp. d intercept of Tmax(H) is read by the authors as net ferromagnetic exchange, which they reconcile with AFM by a layered model; this is a proposal, not a measurement.
 
@@ -37,7 +37,6 @@ Re-read before writing: Sec. II.b (pp. 3-4), Fig. 1(b) inset, Fig. 1(c), Fig. 2(
 - **Verdict:** Partially Supported
 - **Severity:** Minor
 - **Confidence:** Medium
-- **Blocked by:** none
 - **Basis:** paper: Fig. 2(a), II.b; C-009
 - **Would settle it:** neutron diffraction or zero-field µSR below 0.45 K, or at least χ′ at several frequencies.
 
