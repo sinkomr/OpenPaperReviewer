@@ -65,7 +65,7 @@ The applied-field ratio is 7.401/3.515 = 2.11. The shift grows at least in propo
 **Strongest reading.** Below ~20 K the H∥a* proton spectrum develops a site-dependent shift that grows on cooling and scales at least linearly with field, signalling a growing anisotropic local susceptibility; it is absent for H∥b at 3.5 T. Quasi-static AFM short-range order is not shown.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Figs. 9a, 9b (line positions at 15, 10, 8 K); C-005; C-001; C-003
 - **Would settle it:** plot the line shifts at both frequencies against T and against bulk χa(T); add T1 and T2 to test for quasi-static fields.

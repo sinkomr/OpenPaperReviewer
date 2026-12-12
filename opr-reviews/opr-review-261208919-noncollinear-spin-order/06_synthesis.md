@@ -34,13 +34,13 @@ The paper maps the field–temperature phase diagram of the natural spin-1/2 min
 
 ### 3.1 Critical
 
-None. No headline claim fails outright; the headline claims that fall short survive in narrower forms.
+**The short-range-correlation headline (C-05, D-06).** The title's third element, "short-range correlations", rests on two headline claims that are not established: that the NMR spectral change below ~20 K comes from quasi-static AFM short-range order (C-05), and that these are quasi-2D correlations in the bc-planes (D-06, which depends on C-05 and has no dimensionality measurement). The paper's own two-frequency spectra (Figs. 9a, 9b) show shifts that scale with the applied field, as a field-induced shift does; the evidence is set out under 3.2(b). The observation itself (a separated line below ~20 K for H∥a*, C-03) stands; its attribution does not. The paper's other headlines (phase diagram, noncollinear order in part) do not depend on these claims.
 
 ### 3.2 Major
 
 **(a) Noncollinear ground state not established (B-10, B-11, B-12, B-03, E-05).** The refinement fixes all four moments equal, confines them to the ab-plane, and refines four angles at fixed moments (SM S3). Collinear alternatives are not quantitatively excluded: the only one tried (a P-1 collinear-chain model) is "significantly worse" with no R-factor (B-12), and no collinear Γ4 model with its common direction free in the ab-plane (the "rotated" model the Introduction mentions) is reported. The (2 0 0) signal said to "directly" show a b-component also receives a contribution from the a-component's 0.23 projection perpendicular to a* in this monoclinic cell, which the SM acknowledges in another context (B-03). The paper itself states the structures are not unique (Sec. III.C, IV), which conflicts with "unambiguously demonstrates" (Sec. I). DFT exchange in the cited [C-004] favours collinear order, which is not discussed. Independent support for an in-plane b-component exists in [C-003]. Resolve by refining a collinear ab-tilted Γ4 model and a b = 0 model against the same reflections, with a significance test.
 
-**(b) "Quasi-static AFM short-range correlations" from NMR not shown (C-05, C-09, D-05, D-06, D-07).** The spectral change below ~20 K is real, but its interpretation as spontaneous quasi-static SRO is not tested. Reading the line positions in Figs. 9a and 9b, the most-shifted line moves by −0.016/−0.021/−0.026 T at 3.5 T and by −0.044/−0.053/−0.058 T at 7.4 T (15/10/8 K): ratios 2.3–2.8 for a field ratio of 2.1. A spontaneous internal field would give a ratio near 1; a field-induced (Knight-type) shift, which is fractional [C-005], scales with field. The line is also one-sided, unlike the ± pairs of static antiferromagnetic fields. No T1/T2 or shift-versus-susceptibility analysis is shown. Consequently the claims that the correlations persist above Ha "where long-range order is suppressed" (C-09; also resting on SH data not shown, A-06), that the H∥a high-field state "resembles" the SRO regime (D-05), and that they are quasi-2D in the bc-planes (D-06; no dimensionality measurement) are not established. Resolve with shift-vs-χ and shift-vs-field analysis at both frequencies and T1/T2 between 6 and 40 K; diffuse neutron scattering above TN for dimensionality.
+**(b) Evidence behind the Critical finding: "quasi-static AFM short-range correlations" from NMR not shown (C-05 and D-06 Critical; C-09, D-05, D-07).** The spectral change below ~20 K is real, but its interpretation as spontaneous quasi-static SRO is not tested. Reading the line positions in Figs. 9a and 9b, the most-shifted line moves by −0.016/−0.021/−0.026 T at 3.5 T and by −0.044/−0.053/−0.058 T at 7.4 T (15/10/8 K): ratios 2.3–2.8 for a field ratio of 2.1. A spontaneous internal field would give a ratio near 1; a field-induced (Knight-type) shift, which is fractional [C-005], scales with field. The line is also one-sided, unlike the ± pairs of static antiferromagnetic fields. No T1/T2 or shift-versus-susceptibility analysis is shown. Consequently the claims that the correlations persist above Ha "where long-range order is suppressed" (C-09; also resting on SH data not shown, A-06), that the H∥a high-field state "resembles" the SRO regime (D-05), and that they are quasi-2D in the bc-planes (D-06; no dimensionality measurement) are not established. Resolve with shift-vs-χ and shift-vs-field analysis at both frequencies and T1/T2 between 6 and 40 K; diffuse neutron scattering above TN for dimensionality.
 
 **(c) NMR arguments against collinear order and against a spin flop are not derived (C-07, D-03).** The "six lines for collinear order" count assumes three site classes; there are six H sites, and the operations of P2′1/a give one ± pair per site for any Γ4 structure, collinear or not, so the count cannot discriminate. Likewise, a flopped state is asserted to give a "much simpler" spectrum without simulation, while any polarized state has site-dependent shifts. Resolve with dipolar-field simulations for the candidate structures.
 
@@ -100,7 +100,7 @@ Not applicable (standard review).
 7. A calculation of the XXZ + DM chain with interchain couplings for the ground state and M(H) (E-03, E-04, D-08, A-09).
 8. Reconcile the gap value with [25]; list the source of Jb and Ja (B-15, B-14).
 
-No Critical finding requires resolution; items 1 and 2 would settle the two main Major findings.
+Item 2 (with item 6 for D-06) would resolve the Critical finding; item 1 would settle the main Major finding.
 
 ## 9. Assessment of the headline claims
 
@@ -156,7 +156,7 @@ No Critical finding requires resolution; items 1 and 2 would settle the two main
 | C-02 | Two classes of proton sites | 1 | Partially Supported | Minor | Medium |
 | C-03 | Splitting below ~20 K for H∥a* | 1 | Supported | none | High |
 | C-04 | No comparable evolution for H∥b | 1 | Supported | none | High |
-| C-05 | Spectral change due to SRO | 2 | Unsupported | Major | Medium |
+| C-05 | Spectral change due to SRO | 2 | Unsupported | Critical | Medium |
 | C-06 | Evolution also above Ha | 1 | Supported | none | High |
 | C-07 | Collinear AFM inconsistent with NMR | 2 | Unsupported | Major | Medium |
 | C-08 | Multi-component spectra at 1.7 K both sides of Ha | 1 | Supported | none | High |
@@ -167,7 +167,7 @@ No Critical finding requires resolution; items 1 and 2 would settle the two main
 | D-03 | Multi-component NMR disfavors spin flop for H∥a | 2 | Unsupported | Major | Medium |
 | D-04 | H∥a transition from a different mechanism | 2 | Partially Supported | Major | Medium |
 | D-05 | H∥a high-field state resembles SRO regime | 2 | Partially Supported | Major | Medium |
-| D-06 | Quasi-2D bc-plane correlations | 2 | Unsupported | Major | Medium |
+| D-06 | Quasi-2D bc-plane correlations | 2 | Unsupported | Critical | Medium |
 | D-07 | SRO regime is a crossover | 1 | Partially Supported | Minor | Medium |
 | D-08 | Structure and M(H) mutually consistent | 2 | Unsupported | Major | High |
 | E-01 | DFT: J1 larger by factor 3–100 | 1 | Supported | none | High |

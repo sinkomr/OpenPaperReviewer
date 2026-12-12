@@ -106,7 +106,7 @@ Re-read before this group: Sec. IV (pp. 9–11), Sec. V; Figs. 1d, 4, 5, 9, 10.
 **Strongest reading.** If short-range correlations exist above TN, the exchange hierarchy makes in-plane (bc) correlations plausible; nothing in the paper measures their dimensionality or links them to the high-field state.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Blocked by:** C-05
 - **Basis:** paper: Sec. IV; Figs. 9, 10; C-001; C-004

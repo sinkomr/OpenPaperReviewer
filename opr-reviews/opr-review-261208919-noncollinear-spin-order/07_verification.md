@@ -25,7 +25,7 @@ Reference list of the paper: `verify_citations.py` resolved 43 of 48 DOIs as mat
 | B-07 | R-factor ratio 0.47 µB vs best | 1.35 | 19.0 / 14.1 | yes |
 | B-07 | other ratios | 1.15; 1.064 | 16.2/14.1; 15.0/14.1 | yes |
 | B-10 | angle between the two moment directions of the 0.47 µB model | 137° | dot product of the Table S3 unit vectors | yes |
-| C-00 Larmor grid | dashed lines at 3.5147 T and 7.4008 T | 3.5148 T; 7.4007 T | 149.65 MHz / 42.577 MHz/T; 315.1 / 42.577 | yes |
+| C-05, C-08 (Larmor reference fields) | dashed lines at 3.5147 T and 7.4008 T | 3.5148 T; 7.4007 T | 149.65 MHz / 42.577 MHz/T; 315.1 / 42.577 | yes |
 | C-05 | shift ratios 2.83/2.49/2.27 vs field ratio 2.11 | 2.83; 2.49; 2.27; 2.106 | 0.0441/0.0156; 0.0525/0.0211; 0.0581/0.0256; 7.4008/3.5147 | yes |
 | D-04 | two-subsystem field predictions | 5.32, 6.53, 40.6, 21.6 T | from Hc(θ) formula in group D with the stated Ha, Hc | yes |
 | A-12 | magnetization doubling at Ha | 2.15 | 0.043 / 0.020 | yes |
@@ -49,8 +49,8 @@ None found. A script compared verdict and confidence for all 54 claims across th
 | B-03 | The (200) SF signal requires a moment component perpendicular to a* | yes, in group B: agreed, but the a-moment contributes 0.23 m_a there, so b is not isolated | none |
 | B-10 | Refinements over four angles converge to noncollinear solutions | yes; added to group B in this phase: the angle space includes collinear arrangements, so convergence is evidence, but without an R-factor for the best collinear point its weight is unknown | answered with evidence; no verdict change |
 | B-11, B-12 | The collinear P-1 model was tried and rejected | yes, in group B: no R-factor or criterion is reported | none |
-| C-05 | The extra line is a spontaneous internal field from short-range order | yes, in group C and Topic 4: shifts scale at least as fast as the applied field between 3.5 and 7.4 T, as a field-induced (Knight-type) shift does; spin-lattice relaxation would settle it | none |
-| C-07, C-09, D-06 | Spectra below TN are complex, as expected for noncollinear order | yes: any Γ4 structure gives one ± pair per H site, so line counting does not separate collinear from noncollinear | none |
+| C-05 (Critical) | The extra line is a spontaneous internal field from short-range order; the ratio could be affected by reading error in the figure | yes, in group C and Topic 4: shifts scale at least as fast as the applied field between 3.5 and 7.4 T at three temperatures (ratios 2.3 to 2.8, read on a 0.01 T grid whose Larmor lines check to 0.0001 T), as a field-induced (Knight-type) shift does; a reading error of 0.003 T would not bring the ratio near 1; spin-lattice relaxation would settle it | none |
+| C-07, C-09, D-06 (D-06 Critical) | Spectra below TN are complex, as expected for noncollinear order | yes: any Γ4 structure gives one ± pair per H site, so line counting does not separate collinear from noncollinear | none |
 | D-02, D-03, D-08 | ESR and NMR are qualitative support only | yes: claims are judged as stated; authors' own "beyond the scope" acknowledged in D-08 | none |
 | D-04, D-05 | Different critical fields and jump sizes show two transitions | yes: the difference is accepted (Partially Supported); only the mechanism is not established | none |
 | E-03, E-04 | A DM vector along the easy axis rotates spins out of the ab-plane, so the XXZ chain cannot give the observed order | added to group E in this phase: the authors' point is noted; the exclusion is still not calculated | answered; no verdict change |
@@ -64,6 +64,7 @@ None found. A script compared verdict and confidence for all 54 claims across th
 | 2 | "Blocked by: B-12" on B-10 and "Blocked by: none" on B-15 were wrong or redundant | removed | 03_scrutiny/group_B.md | B-10, B-15 | no |
 | 3 | 1.7 K NMR line positions misread | corrected to ≈3.453 T and ≈7.318 T (shift −0.083 T) from the 0.01 T grid overlay | 03_scrutiny/group_C.md | C-08 | no |
 | 4 | Defence-pass points not addressed | added for B-10, E-03, E-04 (see section 5) | 03_scrutiny/group_B.md, 03_scrutiny/group_E.md | B-10, E-03, E-04 | no |
+| 5 | C-05 and D-06 are headline claims judged Unsupported but had been given severity Major, on the reasoning that the paper's main headline (noncollinear order) survives. The rubric defines severity for a headline claim by whether that headline claim stands: "A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major." No narrower form of either claim is established (the observation C-03 stands, but it is a different claim, not a narrower form of the SRO attribution or of the dimensionality claim). The validator flagged both; the change was made because the rubric's definition, applied to the merits recorded in the blocks, requires it, not to clear the validator. Both rest on checkable bases (paper Figs. 9a, 9b; C-001, C-004, C-005, all opened). | severity Major → Critical; synthesis section 3.1 rewritten, 3.2(b) heading and section 8 closing line updated | 03_scrutiny/group_C.md, 03_scrutiny/group_D.md, 06_synthesis.md, claims.json | C-05, D-06 | severity only; verdicts and confidence unchanged |
 
 Final sweep: after corrections, a search of every phase file found no remaining use of a source marked as an error (no source was marked as an error), and no remaining attribution of the 25 K figure to [C-003].
 
