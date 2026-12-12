@@ -75,7 +75,7 @@ No data or code availability statement.
 5. "SNVM further resolves spatially inhomogeneous magnetization reversal at the nanoscale" (Abstract; Fig. 4d). Tier 2.
 6. "suggesting enhanced coercivity near the flake edges" (Abstract; p. 6). Tier 2.
 7. "These findings connect ensemble magnetic properties with local magnetization reversal in a 2D ferrimagnetic MOF" (Abstract). Tier 2.
-8. "this work provides the first microscopic imaging of ferrimagnetic order in a single-crystalline 2D MOF flake" (Introduction, p. 2). Tier 2.
+Also noted, though not stated in the title or abstract (so not headline): "this work provides the first microscopic imaging of ferrimagnetic order in a single-crystalline 2D MOF flake" (Introduction, p. 2). Tier 2.
 
 ## 9. Open questions
 

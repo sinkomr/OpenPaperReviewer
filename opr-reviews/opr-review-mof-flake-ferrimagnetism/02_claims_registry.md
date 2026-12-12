@@ -418,7 +418,7 @@
 - **Location:** Introduction, p. 2
 - **Type:** significance
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** asserted
 - **Depends on:** C-04, D-05
 - **Supplementary material:** not needed
@@ -470,4 +470,4 @@
 
 ## Note to the user after Phase 2 (automated run, no reply awaited)
 
-41 claims in five groups (A 11, B 10, C 10, D 6, E 4), 8 headline. Cards: the seven core cards plus magnetometry, magnetic-imaging, exotic-ground-states, phase-transitions, van-der-waals-materials, model-fitting, reproducibility-across-samples, sample-environment. Reading list: [36], [37], [38], [39], [19], [32], [52]. Supplementary material (Figs. S1–S8, Table S1) is missing and not on arXiv.
+41 claims in five groups (A 11, B 10, C 10, D 6, E 4), 7 headline. Cards: the seven core cards plus magnetometry, magnetic-imaging, exotic-ground-states, phase-transitions, van-der-waals-materials, model-fitting, reproducibility-across-samples, sample-environment. Reading list: [36], [37], [38], [39], [19], [32], [52]. Supplementary material (Figs. S1–S8, Table S1) is missing and not on arXiv.

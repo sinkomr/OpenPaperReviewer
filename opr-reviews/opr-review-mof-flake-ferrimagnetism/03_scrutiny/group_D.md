@@ -117,7 +117,7 @@ Re-read: p. 6; Fig. 4 rendered at 100 dpi and panel (d) at 220 dpi. Ref. [52] re
 **Strongest reading.** Edge contrast persists at fields where interior contrast has changed; higher edge coercivity is one possible reading among several, and the abstract's hedged "suggesting" is closer to the evidence than the conclusion's "displaying higher coercive fields".
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 4d, p. 6, Fig. 3b; C-007
 - **Would settle it:** Local contrast-versus-field loops at edge and interior pixels over a full ± sweep, in quantitative ODMR mode.
