@@ -77,6 +77,8 @@ None supplied and none referred to. The arXiv page lists no ancillary files. The
 | H7 | "providing strong support for the assignment of the complex cubic cI58 structure to the FeMn films" | p. 7 | 2 |
 | H8 | "pronounced anomalous Hall effect" in preliminary transport | p. 7 | 2 |
 
+This was the provisional list. The registry (Phase 2) settles the headline flags: H1 = F-01, H2 = F-02, H3 = D-01, H4 = D-04, H5 = F-03 are headline; H6 (F-04), H7 (C-07) and H8 (F-07) were judged supporting or outlook statements rather than claims the title and abstract depend on.
+
 ## 9. Open questions
 
 - Q-1. Fig. 2a caption says the AFM image is of "the 5-nm-thick FeMn film", while the text gives ≈ 20 nm for all films (p. 4) and Fig. 2b shows ≈ 20 nm. Which film was imaged by AFM?
