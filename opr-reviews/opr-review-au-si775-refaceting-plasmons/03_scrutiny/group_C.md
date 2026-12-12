@@ -147,7 +147,7 @@ Geometry used throughout (recomputed): angle of (hhk) to (111) from cos θ = (2h
 
 ### C-10: Au budget for (332) double chains
 
-**Check.** Scaling the double-chain coverage with inverse terrace width from (775): 0.32 × 21.3/17.9 = 0.38 ML (paper 0.37); 0.37 × 0.85 + 1 × 0.15 = 0.46–0.47 ML vs nominal 0.48 ML. Triple chain: 0.55 × 0.85 = 0.47 ML, leaving 0.01 ML average, i.e. ~0.08 ML locally on 15 % (111) area ("about 0.1 ML"), as stated. Arithmetic correct; the paper itself says LEED cannot distinguish the cases.
+**Check.** Scaling the double-chain coverage with inverse terrace width from (775): 0.32 × 21.3/17.9 = 0.38 ML (paper 0.37); 0.37 × 0.85 + 1 × 0.15 = 0.46–0.47 ML vs nominal 0.48 ML. Triple chain: 0.55 × 0.85 = 0.47 ML, leaving (0.48 − 0.465) = 0.015 ML average, i.e. ~0.10 ML locally on the 15.5 % (111) area ("about 0.1 ML"), as stated. Arithmetic correct; the paper itself says LEED cannot distinguish the cases.
 
 - **Verdict:** Supported
 - **Severity:** none
@@ -298,7 +298,7 @@ Geometry used throughout (recomputed): angle of (hhk) to (111) from cos θ = (2h
 **Strongest reading.** The surface becomes a structural mixture of wire-covered facets and 2D √3×√3-Au (111) areas; the electronic response remains quasi-1D.
 
 - **Verdict:** Partially Supported
-- **Severity:** Minor
+- **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: Abstract; Sec. IV p. 8; Fig. 3(f)
 - **Would settle it:** An electronic signature of the 2D component (e.g. a k⊥-dispersing loss or ARPES from the (111) areas).
