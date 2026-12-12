@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-41 claims in 7 groups. Page numbers are those printed on the arXiv v1 PDF.
+47 claims in 7 groups. Page numbers are those printed on the arXiv v1 PDF.
 
 ## Group A: Samples and characterization
 
