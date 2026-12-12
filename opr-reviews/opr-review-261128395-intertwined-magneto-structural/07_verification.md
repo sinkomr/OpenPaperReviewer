@@ -40,7 +40,7 @@ All 49 claim texts in `claims.json` were compared by script with the paper and S
 
 ## 4. Consistency
 
-Verdict, severity and confidence of every claim were compared between the scrutiny blocks, `claims.json` (built by script from those blocks) and Appendix A of the synthesis. No differences. Counts: 12 Supported, 22 Partially Supported, 13 Unsupported, 2 Contradicted, 0 Cannot Evaluate; 15 headline claims. Neither Contradicted verdict (B-04, C-11) rests on an unverified source; both rest on locations in the paper.
+Verdict, severity and confidence of every claim were compared between the scrutiny blocks, `claims.json` (built by script from those blocks) and Appendix A of the synthesis. No differences. Counts: 12 Supported, 22 Partially Supported, 13 Unsupported, 2 Contradicted, 0 Cannot Evaluate; 15 headline claims; severities after correction 6: 6 Critical, 13 Major, 18 Minor, 0 Cosmetic. This check was repeated after correction 6. Neither Contradicted verdict (B-04, C-11) nor any Critical severity rests on an unverified source; all rest on locations in the paper, and B-09 and D-10 additionally on confirmed sources (C-001, C-002, C-003).
 
 ## 5. Defence pass
 
@@ -48,12 +48,12 @@ Verdict, severity and confidence of every claim were compared between the scruti
 |---|---|---|---|
 | A-03, D-08 (normalization, stationarity) | The sample was equilibrated 1 h per temperature and the fitted plateaus absorb slow background changes. | yes: a fitted g∞ of 1.085 cannot be told apart from a non-decaying component or drift without two-time maps (Methods Topic 5) | none |
 | D-02, D-06, D-12 (two timescales, γ > 1) | The two-step decay appears in all three ROIs and the compressed form fits better in every series. | yes: accepted in the narrower form; drift and beam effects give the same shape and are not excluded (D-06) | none |
-| D-10 (critical slowing down) | τF rises monotonically toward T3D in Fig. 4(i). | yes: four points, all below T3D, one series each, and τF at 170–190 K is longer still (D-10) | none |
+| D-10 (critical slowing down; Critical) | τF rises monotonically toward T3D in Fig. 4(i). | yes: four points, all below T3D, one series each, and τF at 170–190 K is longer still (D-10) | none |
 | D-04 (2D/3D channels) | The fast channel is strongest where Pk1 contributes most, and the paper calls the assignment "highly suggestive". | yes: Partially Supported rather than Unsupported for this reason | none |
-| B-08, B-09, C-08 (2D XY) | β1 = 0.25 and the structural 0.186 both lie in the 2D XY h4 window of [25]/Taroni. | yes: accepted in the narrower form; the window is not exclusive and ref 24 reports Heisenberg behaviour (C-001); the two-crystallite alternative is untested | none |
+| B-08, B-09, C-08 (2D XY; B-09 Critical) | β1 = 0.25 and the structural 0.186 both lie in the 2D XY h4 window of [25]/Taroni. | yes: accepted in the narrower form; the window is not exclusive and ref 24 reports Heisenberg behaviour (C-001); the two-crystallite alternative is untested | none |
 | C-09 (quadratic coupling) | Fitting θoct with 2β is exactly how a quadratic coupling is tested. | yes: it tests consistency of one exponent, not the relation to the measured intensity, and matches only the minority component (C-09) | none |
-| C-11 (Contradicted), C-12 | Δcmag is defined relative to the paramagnetic baseline, which is standard [37]. | yes: the baseline choice, not magnetism, produces Δc above TN in the paper's own inset; [37] not read, but the check uses only the paper's numbers | none |
-| E-03, E-06, E-07, E-09 (causal claims) | Eq. 4 provides the mechanism and both effects occur in the same material. | yes: Eq. 4 is not connected to any measured quantity; structure and dynamics come from different specimens; lattice dynamics were not measured | none |
+| C-11 (Contradicted), C-12 (Critical) | Δcmag is defined relative to the paramagnetic baseline, which is standard [37]. | yes: the baseline choice, not magnetism, produces Δc above TN in the paper's own inset; [37] not read, but the check uses only the paper's numbers | none |
+| E-03, E-06, E-07, E-09 (causal claims; E-06, E-07, E-09 Critical) | Eq. 4 provides the mechanism and both effects occur in the same material. | yes: Eq. 4 is not connected to any measured quantity; structure and dynamics come from different specimens; lattice dynamics were not measured | none |
 | E-08 | Octahedral rotation locking to canting is established in Sr2IrO4. | yes: Partially Supported for that reason; "time-resolved" evidence for the locking is absent | none |
 
 ## 6. Corrections made
@@ -65,6 +65,7 @@ Verdict, severity and confidence of every claim were compared between the scruti
 | 3 | E-06 basis was not in the `paper: <location>` form | Rewritten as three paper locations | 03_scrutiny/group_E.md | E-06 | no |
 | 4 | A stray "[FAIR principles, card benchmark]" citation in the methods file had no source entry | Removed | 05_methods.md | none | no |
 | 5 | Auto-generated summaries for eight claims were cut at abbreviations | Rewritten by hand within 40 words | claims.json | A-01, A-02, B-01, C-08, C-09, D-01, E-01, E-02 | no |
+| 6 | Severity of seven headline claims misapplied the rubric rule that a headline claim that does not stand is Critical and one whose narrower form stands is Major. B-05 (headline, Partially Supported) was Minor; B-09, C-12, D-10, E-06, E-07, E-09 (headline, Unsupported) were Major on the reasoning that a weaker, different statement survives. On re-reading, each Unsupported claim's own content (2D XY state, M² c-axis scaling, critical slowing down, causal driving, SOC/local-distortion mechanism, dynamic imprinting) is not established in any narrower form, so Critical is the correct severity on the merits; B-05's narrower form stands, so Major. Found when the validator flagged the rule; the change follows the rubric's definition, not the validator. Verdicts, tiers and confidences unchanged; each Critical rests on paper locations and confirmed sources only. | B-05 Minor→Major; the other six Major→Critical; synthesis Sec. 3.1 rewritten to list them, Sec. 3.2 relettered, Sec. 8 smallest set re-marked | 03_scrutiny/group_B.md, group_C.md, group_D.md, group_E.md; 06_synthesis.md; claims.json | B-05, B-09, C-12, D-10, E-06, E-07, E-09 | no (severity only) |
 
 Final sweep: no source was marked as an error, so none needed removing. A search of every phase file found no citation id outside C-001 to C-015.
 

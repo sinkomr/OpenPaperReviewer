@@ -41,7 +41,7 @@ None. No headline claim fails outright: each has a narrower form that the data s
 
 **3.2.2 The vortex-to-paraconductivity crossover is proposed, not shown (C-06, C-07).** The two segments of |γ|(T) at 1–2 T are real. Their assignment rests on fits at one field of γ ∝ (T−TBKT)^−3/2 and γ ∝ (1−R/RN)^2, with no TBKT, RN, ranges, parameters or residuals given. The first form has theoretical support [C-007]; the second has no source. The low-temperature divergence is a ratio of two quantities going to zero, and the same theory expects two features in γ(T) from vortex physics alone [C-007]. No BKT transition is measured (C-01). What would resolve it: an independent location of the mean-field T0 (for example from fluctuation conductivity) set against the change in γ(T) at each field, and fits with sourced forms and stated parameters.
 
-**3.2.3 Sensitivity not established (E-06, E-07, F-03, F-04).** The "lowest detection power" of 0.3 mW is the point where VDC leaves a linear fit (Fig. 5d), and the deviation is upward, as a 1–2 μV offset makes it (the RF-off baseline in Fig. 5b is about 1.2 μV). No voltage noise or noise-equivalent power is given. The text also gives a different threshold, −20 dBm (10 μW), for the same data (E-05). The conversion to "a few μW" uses a 15–20 dB attenuation from Fig. S8 (not supplied) measured between two emitters, not at the film. The arithmetic is right (0.3 mW less 15–20 dB is 3.0–9.5 μW), but the starting value is not a detection limit. What would resolve it: a measured noise spectral density and NEP at 3.6 GHz, referred to a calibrated power at the film.
+**3.2.3 Sensitivity not established (E-06, E-07, F-03, F-04).** The "lowest detection power" of 0.3 mW is the point where VDC leaves a linear fit (Fig. 5d), and the deviation is upward, as a 1–2 μV offset makes it (the RF-off baseline in Fig. 5b is about 1.2 μV). No voltage noise or noise-equivalent power is given. The text also gives a different threshold, −20 dBm (10 μW), for the same data (E-05). The conversion to "a few μW" uses a 15–20 dB attenuation from Fig. S8 (not supplied) measured between two emitters, not at the film. The arithmetic is right (0.3 mW less 15–20 dB is 3.0–9.5 μW), and a response is visible at source powers down to about 0.1 mW, but the starting value is not a detection limit and the attenuation cannot be checked. What would resolve it: a measured noise spectral density and NEP at 3.6 GHz, referred to a calibrated power at the film.
 
 **3.2.4 "Up to 34.6 GHz" is at selected frequencies (E-01, E-03).** Below about 13 GHz the response is continuous but strongly structured; from 14 to 40 GHz, at 100 mW source power, it is resolved only at narrow peaks near 14.8, 21.6, 33 and 34.6 GHz, and per unit source power it is two to three orders of magnitude weaker than near 2–5 GHz. The claim that the emitter, not the film, sets this limit and that the intrinsic cutoff lies well beyond 34.6 GHz rests on Supplementary Note 5, which was not available. Whether the high-frequency response is odd in field is not shown. What would resolve it: a response normalized by delivered power, and VDC(±B) at the high frequencies.
 
@@ -103,7 +103,7 @@ Most decisive first. The first three settle the Major findings on mechanism; the
 | D-06: the rectenna builds on the nonreciprocal superconducting response | established in part |
 | D-07: microwave excitation is converted into a measurable DC voltage | established |
 | E-01: DC response up to 34.6 GHz | established in part |
-| E-07: detection down to a few μW incident power | not established |
+| E-07: detection down to a few μW incident power | established in part |
 | F-01: operating frequency exceeds earlier superconducting rectifiers | established |
 | F-03: nickelates established as a versatile system for broadband, ultralow-power sensing and harvesting | established in part |
 
@@ -152,7 +152,7 @@ Most decisive first. The first three settle the Major findings on mechanism; the
 | E-04 | The switchable, stable DC response at selected frequencies (Fig. 5b) confirms that… | 1 | Supported | none | High |
 | E-05 | In Figure 5c, we resolve a non-zero DC response down to −20… | 1 | Unsupported | Minor | Medium |
 | E-06 | The lowest detection power is 0.3 mW for the 3.6 GHz RF… | 2 | Unsupported | Major | Medium |
-| E-07 | we estimate that the attenuation of the RF signal in the wiring… | 2 | Unsupported | Major | Medium |
+| E-07 | we estimate that the attenuation of the RF signal in the wiring… | 2 | Partially Supported | Major | Medium |
 | E-08 | We further estimate the responsivity in Supplementary Note 7; the device achieves… | 1 | Cannot Evaluate | Minor | Medium |
 | F-01 | This demonstrated operating frequency exceeds those reported for representative earlier superconducting rectifiers,… | 2 | Supported | none | Medium |
 | F-02 | the present demonstration of rectification at frequencies up to 34.6 GHz extends… | 2 | Partially Supported | Major | Medium |

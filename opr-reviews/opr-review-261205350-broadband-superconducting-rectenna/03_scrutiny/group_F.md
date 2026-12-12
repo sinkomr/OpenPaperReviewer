@@ -45,7 +45,7 @@ Re-read before this group: Abstract, Sec. 1 (p. 2), Sec. 2.4 (p. 7), Sec. 3 (pp.
 
 **Claim (verbatim).** "These results establish infinite-layer nickelates as a versatile materials system for nonlinear superconducting transport and for broadband, ultralow-power cryogenic electromagnetic sensing, with promising applications in ambient-RF energy harvesting." (Abstract)
 
-**Internal evidence.** All results come from one film of one composition (P-17, P-55, P-56); no second device is reported. "Broadband" holds continuously to about 13 GHz and at discrete frequencies to 34.6 GHz (E-01). "Ultralow-power" rests on E-06 and E-07, which are not established; the responsivity is 0.02–0.03 V/W at best on a source-power basis (E-08). The output is picowatts with no efficiency given, at 4 K and 9 T (D-10), and the nonreciprocal origin of the rectified signal is not separated from heating (D-06).
+**Internal evidence.** All results come from one film of one composition (P-17, P-55, P-56); no second device is reported. "Broadband" holds continuously to about 13 GHz and at discrete frequencies to 34.6 GHz (E-01). "Ultralow-power" rests on E-06 and E-07: no noise-based detection limit is established, and the microwatt figure depends on an attenuation in a missing figure; the responsivity is 0.02–0.03 V/W at best on a source-power basis (E-08). The output is picowatts with no efficiency given, at 4 K and 9 T (D-10), and the nonreciprocal origin of the rectified signal is not separated from heating (D-06).
 
 **Literature.** Earlier superconducting rectifiers report tens-of-percent conversion efficiency at up to 120 MHz [C-009, C-010].
 
@@ -65,7 +65,7 @@ Re-read before this group: Abstract, Sec. 1 (p. 2), Sec. 2.4 (p. 7), Sec. 3 (pp.
 
 **Claim (verbatim).** "The combination of μW-level sensitivity, magnetic-field-tunable nonreciprocity, and a bandwidth advantage over prior superconducting rectifiers defines a distinct performance regime for cryogenic microwave sensing and ambient-RF energy harvesting." (Sec. 2.4, p. 7)
 
-**Internal evidence.** The bandwidth advantage holds in the sense of F-01; field-tunable odd response is shown (B-02, Fig. 4b); "μW-level sensitivity" rests on E-07, which is not established. Table S1 (comparison) is not available.
+**Internal evidence.** The bandwidth advantage holds in the sense of F-01; field-tunable odd response is shown (B-02, Fig. 4b); "μW-level sensitivity" rests on E-07, which holds only in a narrower form, with no noise-based detection limit (E-06). Table S1 (comparison) is not available.
 
 **Literature.** As F-01.
 
@@ -78,7 +78,6 @@ Re-read before this group: Abstract, Sec. 1 (p. 2), Sec. 2.4 (p. 7), Sec. 3 (pp.
 - **Verdict:** Partially Supported
 - **Severity:** Minor
 - **Confidence:** Medium
-- **Blocked by:** E-07
 - **Basis:** paper: Sec. 2.4, p. 7; Fig. 5; C-001; C-002
 - **Would settle it:** Table S1 with NEP, responsivity, bandwidth and efficiency for each listed device, including this one.
 

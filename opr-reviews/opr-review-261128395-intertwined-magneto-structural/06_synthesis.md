@@ -34,21 +34,25 @@ The paper combines resonant X-ray diffraction, high-energy powder diffraction an
 
 ### 3.1 Critical
 
-None. No headline claim fails outright with nothing narrower standing; the headline problems below are all Major.
+Six headline claims are not established and no narrower form of the claim itself stands; by the rubric each is Critical. The paper's narrower results (Section 2) survive them.
+
+**(i) "Critical slowing down" (D-10).** Four τF values between 200 and 220 K, all below T3D ≈ 225–227 K, without a scaling fit or data through the transition; τF is longer at 170–190 K than at 200 K. Resolution: τF at fine steps through and above T3D with a dynamic-scaling fit.
+
+**(ii) Causal and mechanistic conclusions (E-06, E-07, E-09; with E-03 and E-08, Major).** The title's "driving", the conclusion that time-resolved measurements show fluctuations "dynamically imprinting" onto the lattice, and the proposed SOC/local-distortion mechanism have no measurement behind them: lattice dynamics were not measured, "local" structure was not analysed (no PDF results), structure and dynamics come from different specimens, and Eq. 4 is not connected to any measured decay (E-03). What stands is coexistence of a static magneto-structural anomaly and slow compressed magnetic dynamics. Resolution: XPCS of a charge reflection alongside the magnetic one, or magnetic XPCS under controlled strain.
+
+**(iii) A 2D XY-like magnetic state near TN (B-09).** The only evidence is the effective exponent β1 of a minority component; no measurement of dimensionality (L-dependence, c-axis correlation length, polarization) is shown, the cited source for XY behaviour reports Heisenberg correlations [C-001], and a minority crystallite or defect region, as [25] proposed for a similar component [C-002], is not excluded. Details in 3.2(c). Resolution: L-scans through the Pk1 component between 225 and 244 K and a charge-Bragg rocking curve.
+
+**(iv) The c-axis strain as quadratic in M (C-12).** The fitted panel of Fig. 3(c) plots a derivative-like quantity, not Δcmag, and Δcmag itself accumulates from ~330 K (C-11). Details in 3.2(c). Resolution: a fit of Δcmag with stated range and uncertainties, for several background models.
 
 ### 3.2 Major
 
-**(a) XPCS controls and normalization (A-03, D-02, D-06, D-08, D-09, D-10, D-12).** Stationarity is asserted (SM Sec. I) but not shown: no two-time maps, intensity traces, repeat series, dose test or reference (lattice) speckle, although the cited method paper used a lattice-speckle control against drift [C-003] and beam-induced dynamics are documented [C-010]. The geometry (50 µm beam, 75 µm pixels at 1.5 m) gives speckles ~3 µm across, and the measured decay amplitudes are only 0.003–0.012. SM Fig. 9 shows g2(∞) = 1.085 and 1.073 at 200 and 210 K (but ~1.002–1.004 at 215–220 K), and a 14-fold change in g2(1) − 1 between 200 and 215 K; the main text states g∞ = 1, the SM uses fitted plateaus. The "complete decorrelation" at 190–200 K (D-08) therefore follows from the normalization, and the τF increase from 200 to 220 K (D-09) and the critical-slowing-down reading (D-10) depend on it. γ ≈ 2 is also what uniform drift produces, and the slow times (1000–3000 s) are comparable to the 1800 s series. Resolution: two-time maps, per-pixel symmetric normalization, attenuated-beam repeats and a charge-peak reference series.
+**(a) XPCS controls and normalization (A-03, D-02, D-06, D-08, D-09, D-12; also bearing on D-10).** Stationarity is asserted (SM Sec. I) but not shown: no two-time maps, intensity traces, repeat series, dose test or reference (lattice) speckle, although the cited method paper used a lattice-speckle control against drift [C-003] and beam-induced dynamics are documented [C-010]. The geometry (50 µm beam, 75 µm pixels at 1.5 m) gives speckles ~3 µm across, and the measured decay amplitudes are only 0.003–0.012. SM Fig. 9 shows g2(∞) = 1.085 and 1.073 at 200 and 210 K (but ~1.002–1.004 at 215–220 K), and a 14-fold change in g2(1) − 1 between 200 and 215 K; the main text states g∞ = 1, the SM uses fitted plateaus. The "complete decorrelation" at 190–200 K (D-08) therefore follows from the normalization, and the τF increase from 200 to 220 K (D-09) and the critical-slowing-down reading (D-10) depend on it. γ ≈ 2 is also what uniform drift produces, and the slow times (1000–3000 s) are comparable to the 1800 s series. Resolution: two-time maps, per-pixel symmetric normalization, attenuated-beam repeats and a charge-peak reference series.
 
-**(b) "Critical slowing down" (D-10).** Four τF values between 200 and 220 K, all below T3D ≈ 225–227 K, without a scaling fit or data through the transition; τF is longer at 170–190 K than at 200 K. Resolution: τF at fine steps through and above T3D with a dynamic-scaling fit.
+**(b) Quadratic coupling and "inheriting" 2D XY behaviour (B-05, B-08, C-08, C-09, C-11; details for Critical B-09 and C-12).** The fit form (TN − T)^{2β} builds the quadratic relation in. The structural exponent 0.186 ± 0.022 agrees within 1σ with the minority "2D" magnetic component (β1 = 0.25 ± 0.06, 29 % of the intensity, TN ≈ 244 K) but not with the majority 3D order (0.334 ± 0.007), and the structural onset (243 K) matches the minority component's TN rather than T3D. The c-axis strain, offered as "further evidence", is defined against a linear baseline fitted above 340 K; the paper's own Fig. 3(c) inset and Fig. 2(d) show c falling below that line from ~330 K, so more than half of Δc at 200 K accumulates above TN (C-11, Contradicted), and the fitted panel plots a derivative-like quantity ("dc(T)/dT − High-T slope", values ~1 Å/K), not Δcmag (C-12). The 2D XY identification rests on β1, whose uncertainty does not exclude 3D values; the quoted 2D XY value (0.26) differs from the accepted 0.23 [C-009]; and of the references cited for XY behaviour, [24] reports isotropic 2D Heisenberg correlations and rejects the XY form [C-001]. The minority component itself could be a second crystallite or a defect-stabilised region, as [25] proposed for a similar sharp component [C-002]; nothing tests this (B-09). Resolution: plot Δθoct against the measured magnetic intensities; L-scans and a charge-peak rocking curve on the two components; Δcmag with physical background models.
 
-**(c) Quadratic coupling and "inheriting" 2D XY behaviour (C-08, C-09, C-11, C-12, B-08, B-09).** The fit form (TN − T)^{2β} builds the quadratic relation in. The structural exponent 0.186 ± 0.022 agrees within 1σ with the minority "2D" magnetic component (β1 = 0.25 ± 0.06, 29 % of the intensity, TN ≈ 244 K) but not with the majority 3D order (0.334 ± 0.007), and the structural onset (243 K) matches the minority component's TN rather than T3D. The c-axis strain, offered as "further evidence", is defined against a linear baseline fitted above 340 K; the paper's own Fig. 3(c) inset and Fig. 2(d) show c falling below that line from ~330 K, so more than half of Δc at 200 K accumulates above TN (C-11, Contradicted), and the fitted panel plots a derivative-like quantity ("dc(T)/dT − High-T slope", values ~1 Å/K), not Δcmag (C-12). The 2D XY identification rests on β1, whose uncertainty does not exclude 3D values; the quoted 2D XY value (0.26) differs from the accepted 0.23 [C-009]; and of the references cited for XY behaviour, [24] reports isotropic 2D Heisenberg correlations and rejects the XY form [C-001]. The minority component itself could be a second crystallite or a defect-stabilised region, as [25] proposed for a similar sharp component [C-002]; nothing tests this (B-09). Resolution: plot Δθoct against the measured magnetic intensities; L-scans and a charge-peak rocking curve on the two components; Δcmag with physical background models.
+**(c) Structural refinement quality (C-04, C-05, C-10; Methods Topic 3).** SM Table I gives GOF ≈ 62–66, a negative Sr Uiso at 15 K and an O1 Uiso that decreases on warming; Fig. 3(a,b) have no error bars. The refined rotation (8.3–9.2°), basal bond (1.963–1.965 Å) and apical/basal ratio (1.06–1.08) differ from single-crystal neutron values (11.8°, 1.981 Å, 1.037) [C-008], which undermines placing the sample near the ab-canted / c-collinear boundary (C-10) and leaves the size of the 0.002 Å anomaly relative to its uncertainty unknown. The 210 K α minimum is a single derivative point within scatter (C-05). Resolution: refinement esd's, PDF analysis of the total-scattering data already collected, or a neutron cross-check.
 
-**(d) Structural refinement quality (C-04, C-05, C-10; Methods Topic 3).** SM Table I gives GOF ≈ 62–66, a negative Sr Uiso at 15 K and an O1 Uiso that decreases on warming; Fig. 3(a,b) have no error bars. The refined rotation (8.3–9.2°), basal bond (1.963–1.965 Å) and apical/basal ratio (1.06–1.08) differ from single-crystal neutron values (11.8°, 1.981 Å, 1.037) [C-008], which undermines placing the sample near the ab-canted / c-collinear boundary (C-10) and leaves the size of the 0.002 Å anomaly relative to its uncertainty unknown. The 210 K α minimum is a single derivative point within scatter (C-05). Resolution: refinement esd's, PDF analysis of the total-scattering data already collected, or a neutron cross-check.
-
-**(e) Assignment of XPCS channels to 2D and 3D correlations (D-04).** Based on ROI position within one Bragg peak and on [50], which concerns picosecond recovery after photo-excitation [C-004]. The paper itself calls it "highly suggestive rather than definitive", while the abstract and introduction state it as likely. Resolution: channel weights and times versus temperature through T3D and TN.
-
-**(f) Causal and mechanistic conclusions (E-03, E-06, E-07, E-08, E-09).** The title's "driving", the conclusion that time-resolved measurements show fluctuations "dynamically imprinting" onto the lattice, and the proposed SOC/local-distortion mechanism have no measurement behind them: lattice dynamics were not measured, "local" structure was not analysed (no PDF results), structure and dynamics come from different specimens, and Eq. 4 is not connected to any measured decay (E-03). What stands is coexistence of a static magneto-structural anomaly and slow compressed magnetic dynamics. Resolution: XPCS of a charge reflection alongside the magnetic one, or magnetic XPCS under controlled strain.
+**(d) Assignment of XPCS channels to 2D and 3D correlations (D-04).** Based on ROI position within one Bragg peak and on [50], which concerns picosecond recovery after photo-excitation [C-004]. The paper itself calls it "highly suggestive rather than definitive", while the abstract and introduction state it as likely. Resolution: channel weights and times versus temperature through T3D and TN.
 
 ## 4. Minor and cosmetic points
 
@@ -95,15 +99,15 @@ Not applicable (standard review).
 
 ## 8. What would settle the open questions
 
-Smallest set for the Major headline findings (there are no Critical findings) is marked *.
+Smallest set for the Critical findings (B-09, C-12, D-10, E-06, E-07, E-09) is marked *.
 
 1. * Two-time correlation maps, per-pixel symmetric normalization of g2, attenuated-beam repeats and a lattice (charge) Bragg reference series for the XPCS data at 100 K and 170–220 K (A-03, D-02, D-06, D-08, D-12).
 2. * τF at fine temperature steps through and above T3D, fitted to a dynamic-scaling form (D-10).
 3. * Δθoct and Δcmag plotted against the measured (1 2 0) and (3 2 4̄) intensities on a common temperature grid, with Δcmag computed for several physical background models (C-09, C-11, C-12).
 4. * L-scans through the two (1 2 0) components between 225 and 245 K and a charge-Bragg rocking curve on the same crystal (B-09, D-04).
 5. Near-TN critical fits with range dependence, residuals and a χ² profile in TN (B-05 to B-08, C-07, C-08).
-6. Rietveld esd's for oxygen coordinates and a PDF analysis of the total-scattering data (C-04, C-05, C-10, E-07).
-7. XPCS of a structural reflection alongside the magnetic one, or under controlled strain, to test any causal link (E-06, E-09).
+6. * Rietveld esd's for oxygen coordinates and a PDF analysis of the total-scattering data (C-04, C-05, C-10, E-07).
+7. * XPCS of a structural reflection alongside the magnetic one, or under controlled strain, to test any causal link (E-06, E-09).
 8. Deposit of reduced data and analysis code.
 
 ## 9. Assessment of the headline claims
@@ -137,11 +141,11 @@ Smallest set for the Major headline findings (there are no Critical findings) is
 | B-02 | (1 2 0) in-plane, (3 2 4̄) 3D | 2 | Partially Supported | Minor | Low |
 | B-03 | Two components in (1 2 0) | 1 | Supported | none | High |
 | B-04 | Pk2 disappears above 225 K | 1 | Contradicted | Minor | High |
-| B-05 | TN ≈ 240 K, T3D ≈ 225 K from Eq. 3 | 2 | Partially Supported | Minor | Medium |
+| B-05 | TN ≈ 240 K, T3D ≈ 225 K from Eq. 3 | 2 | Partially Supported | Major | Medium |
 | B-06 | β2 confirms 3D criticality | 2 | Partially Supported | Minor | Medium |
 | B-07 | (3 2 4̄) exponent 3D XY | 2 | Partially Supported | Minor | Medium |
 | B-08 | β1 ≈ 0.25 close to 2D XY | 2 | Partially Supported | Major | Medium |
-| B-09 | d = 2 with XY anisotropy | 2 | Unsupported | Major | Medium |
+| B-09 | d = 2 with XY anisotropy | 2 | Unsupported | Critical | Medium |
 | B-10 | Crossover at 210 K | 2 | Partially Supported | Minor | Medium |
 | B-11 | ν ≈ 0.69 between 3D XY and Heisenberg | 2 | Unsupported | Minor | Medium |
 | C-01 | a, c evolve continuously | 1 | Supported | none | High |
@@ -155,7 +159,7 @@ Smallest set for the Major headline findings (there are no Critical findings) is
 | C-09 | Quadratic coupling Δθoct ∝ M² | 2 | Partially Supported | Major | Medium |
 | C-10 | Near ab-canted / c-collinear boundary | 2 | Unsupported | Minor | Medium |
 | C-11 | Δcmag develops near TN | 2 | Contradicted | Major | Medium |
-| C-12 | Δcmag scaling, quadratic in M | 2 | Unsupported | Major | Medium |
+| C-12 | Δcmag scaling, quadratic in M | 2 | Unsupported | Critical | Medium |
 | D-01 | (3 2 4̄) static at 170–190 K | 1 | Supported | none | High |
 | D-02 | Two timescales at 100 K | 2 | Partially Supported | Major | Medium |
 | D-03 | Fast component grows Q1→Q3 | 2 | Supported | none | Medium |
@@ -165,7 +169,7 @@ Smallest set for the Major headline findings (there are no Critical findings) is
 | D-07 | ⟨γ⟩ ≈ 1.8 | 1 | Supported | none | High |
 | D-08 | Complete decorrelation at 190–200 K | 2 | Unsupported | Major | Medium |
 | D-09 | τF increases 200→220 K | 2 | Partially Supported | Minor | Medium |
-| D-10 | Critical slowing down | 2 | Unsupported | Major | Medium |
+| D-10 | Critical slowing down | 2 | Unsupported | Critical | Medium |
 | D-11 | (3 2 4̄) and (1 2 0) τ, γ comparable | 2 | Partially Supported | Minor | Medium |
 | D-12 | γ signals jammed, non-diffusive dynamics | 2 | Partially Supported | Major | Medium |
 | E-01 | ε = N M² | 1 | Supported | none | High |
@@ -173,10 +177,10 @@ Smallest set for the Major headline findings (there are no Critical findings) is
 | E-03 | Eq. 4 as mechanism for γ > 1 | 2 | Unsupported | Major | High |
 | E-04 | g = 0 forces γ = 1 | 2 | Unsupported | Minor | Medium |
 | E-05 | Cipelletti–Bouchaud γ ≈ 1.5 | 1 | Partially Supported | Minor | Medium |
-| E-06 | Title: criticality driving dynamics | 3 | Unsupported | Major | Medium |
-| E-07 | SOC and local distortions as mechanism | 3 | Unsupported | Major | Medium |
+| E-06 | Title: criticality driving dynamics | 3 | Unsupported | Critical | Medium |
+| E-07 | SOC and local distortions as mechanism | 3 | Unsupported | Critical | Medium |
 | E-08 | Distortions locked to canting | 2 | Partially Supported | Major | Medium |
-| E-09 | Fluctuations dynamically imprinted on lattice | 3 | Unsupported | Major | High |
+| E-09 | Fluctuations dynamically imprinted on lattice | 3 | Unsupported | Critical | High |
 | F-01 | Equilibrium dynamics unexplored | 1 | Supported | none | Low |
 | F-02 | Approach spans scales | 1 | Supported | none | Medium |
 

@@ -122,12 +122,11 @@ Re-read before this group: Sec. 2.4 (p. 7), Sec. 4.3, Fig. 5 and caption (300 dp
 
 **Standard practice.** Incident or absorbed power from a calibrated transfer measurement, with uncertainty, combined with a noise-based NEP (P-23, P-65, P-69).
 
-**Strongest reading.** If the source power is reduced by 15–20 dB on the way to the film, the smallest source power in the linear range (about 0.1–0.3 mW) corresponds to roughly 1–10 μW reaching the emitter's surroundings; a detection limit is not established.
+**Strongest reading.** A clear response is shown at source powers down to about 0.1 mW at 2.05 and 3.6 GHz (Fig. 5d, about 3–4.5 μV against a 1–2 μV offset). If the source power is reduced by 15–20 dB on the way to the film, that corresponds to roughly 1–10 μW (0.1 mW less 20 dB to 0.3 mW less 15 dB); the attenuation itself cannot be checked (Fig. S8 missing) and is an emitter-to-emitter transmission, and no noise-based detection limit is established (E-06).
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
-- **Blocked by:** E-06
 - **Basis:** paper: Sec. 2.4, p. 7; Fig. 5d; Fig. S8 not supplied
 - **Would settle it:** a noise-based NEP at 3.6 GHz referred to a calibrated power at the film.
 
@@ -153,6 +152,6 @@ Re-read before this group: Sec. 2.4 (p. 7), Sec. 4.3, Fig. 5 and caption (300 dp
 
 ## Group E summary
 
-- Verdicts: 1 Supported, 1 Partially Supported, 3 Unsupported, 0 Contradicted, 3 Cannot Evaluate
+- Verdicts: 1 Supported, 2 Partially Supported, 2 Unsupported, 0 Contradicted, 3 Cannot Evaluate
 - Claims that other groups depend on: E-01, E-07 (F-01, F-02, F-03, F-04)
 - Registry changes made in this phase: none
