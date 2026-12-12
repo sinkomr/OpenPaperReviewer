@@ -116,7 +116,7 @@ Re-read: Sec. III pp. 5–7, Fig. 3 (rendered at 100, 250 and 500 dpi; vertical-
 
 ### D-10: B1g response substantially stronger
 
-**Check.** B1g maxima are about 0.19–0.27 eV^-1 against about 0.08–0.10 eV^-1 for B2g (Fig. 3), and the excess sits in the higher-energy B1g peak, as stated. Experimentally B2g is about 37% of B1g [C-002]; the model's ratio (about 40–45%) is similar.
+**Check.** B1g maxima are about 0.19–0.27 eV^-1 against about 0.08–0.10 eV^-1 for B2g (Fig. 3), and the excess sits in the higher-energy B1g peak, as stated. Experimentally B2g is about 37% of B1g [C-002]; the model's ratio (about 38–45%) is similar.
 
 - **Verdict:** Supported
 - **Severity:** none

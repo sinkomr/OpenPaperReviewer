@@ -30,7 +30,7 @@ Experimental benchmarks used below: He et al. [26] [C-001] peaks at about 370 cm
 
 **Claim (verbatim).** "These distinct energy scales provide a unified interpretation of several Raman signatures observed in La3Ni2O7" (Abstract)
 
-**Internal evidence.** Sec. III lists four signatures. (1) Larger B1g intensity: reproduced (D-10; model B2g about 40–45% of B1g vs about 37% [C-002]). (2) Peak hierarchy ωB1g > ωB2g: reproduced, with a ratio of about 0.62 vs 0.57–0.58 in experiment. (3) Line shapes: sharp B2g with tail reproduced; the computed main B1g peak is fairly sharp, while experiment reports a broad, nearly symmetric B1g peak [C-001]. (4) Pressure evolution: not reproduced as plotted (D-03, D-04, D-08, F-05). Absolute scales: model ω/TSDW ≈ 2.4 and 3.9 vs about 3.5 and 6.2 [C-001] (calculation at T/TSDW = 0.76, experiment at T/TSDW ≈ 0.33).
+**Internal evidence.** Sec. III lists four signatures. (1) Larger B1g intensity: reproduced (D-10; model B2g about 38–45% of B1g vs about 37% [C-002]). (2) Peak hierarchy ωB1g > ωB2g: reproduced, with a ratio of about 0.62 vs 0.57–0.58 in experiment. (3) Line shapes: sharp B2g with tail reproduced; the computed main B1g peak is fairly sharp, while experiment reports a broad, nearly symmetric B1g peak [C-001]. (4) Pressure evolution: not reproduced as plotted (D-03, D-04, D-08, F-05). Absolute scales: model ω/TSDW ≈ 2.4 and 3.9 vs about 3.5 and 6.2 [C-001] (calculation at T/TSDW = 0.76, experiment at T/TSDW ≈ 0.33).
 
 **Literature.** [27] [C-002] reproduces peak energies, line shapes and relative intensities of the same features with a two-magnon spin-wave calculation. The paper does not compute the two-magnon response, so the two interpretations are not compared on the same footing (P-4).
 
@@ -124,9 +124,9 @@ Experimental benchmarks used below: He et al. [26] [C-001] peaks at about 370 cm
 
 **Standard practice.** An uncertainty from the experimental peak positions and from the model's own peak-to-scale offset (P-2, P-10).
 
-**Strongest reading.** Under the paper's formulas the data of [26] give x ≈ 0.15, with a plausible range of roughly 0.1–0.3 from the experimental numbers alone; the paper's own spectra show the inversion underestimates x by about a factor 2, so the number does not establish the size of Mx2/Mz2.
+**Strongest reading.** The claim is stated conditionally ("Assuming that the experimentally observed peak energies can be identified with the corresponding characteristic scales"), and under that assumption the data of [26] give x ≈ 0.15, with a range of roughly 0.1–0.3 from the experimental numbers alone. That conditional, narrower statement stands. The assumption itself fails on the paper's own spectra (the inversion gives about 0.3 where the model's scales imply about 0.6), so the number does not establish the actual size of Mx2/Mz2.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Blocked by:** E-01, E-02
@@ -199,6 +199,6 @@ Experimental benchmarks used below: He et al. [26] [C-001] peaks at about 370 cm
 
 ## Group F summary
 
-- Verdicts: 3 Supported, 3 Partially Supported, 3 Unsupported, 3 Contradicted, 0 Cannot Evaluate
+- Verdicts: 3 Supported, 4 Partially Supported, 2 Unsupported, 3 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: F-08 (G-02, F-09); F-05 (F-03, F-10, F-12)
 - Registry changes made in this phase: F-11 split into F-11 (separation of scales) and F-12 (contrasting pressure dependence); applied to 02_claims_registry.md

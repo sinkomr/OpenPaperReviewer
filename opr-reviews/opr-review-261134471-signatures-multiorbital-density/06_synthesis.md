@@ -9,7 +9,7 @@
 | Method | OpenPaperReviewer 0.1.0 |
 | Model | Claude Opus 5.5 (claude-opus-5-5); effort: medium |
 | Tool | Claude Code 2.1.346 |
-| Citation verification | partial |
+| Citation verification | all |
 | Human check | none |
 
 This is an AI-assisted review. It assesses the paper's claims and evidence, not its authors.
@@ -111,7 +111,7 @@ Not applicable: standard review, no concerns given.
 | F-04: stronger, higher-energy B1g response reproduced | established |
 | F-05: contrasting pressure dependence of the two channels reproduced | contradicted |
 | F-06: B2g softens relative to TSDW under pressure, B1g robust | contradicted |
-| F-08: Mx2/Mz2 ∼ 0.15 from the data of Ref. [26] | not established |
+| F-08: Mx2/Mz2 ∼ 0.15 from the data of Ref. [26] | established in part (only as a conditional estimate; the condition fails on the model's own spectra) |
 | F-10: features can arise from particle–hole excitations | established in part |
 | G-01: multiorbital structure generates distinct orbital-selective signatures | established |
 | G-02: a means of disentangling orbital contributions | established in part |
@@ -165,7 +165,7 @@ Not applicable: standard review, no concerns given.
 | F-05 | Contrasting pressure dependence reproduced | 2 | Contradicted | Critical | High |
 | F-06 | B2g softens relative to TSDW, B1g robust | 2 | Contradicted | Critical | High |
 | F-07 | Magnitude of the B1g ratio consistent with experiment | 2 | Unsupported | Minor | Medium |
-| F-08 | Mx2/Mz2 ∼ 0.15 from the data of Ref. [26] | 2 | Unsupported | Major | Medium |
+| F-08 | Mx2/Mz2 ∼ 0.15 from the data of Ref. [26] | 2 | Partially Supported | Major | Medium |
 | F-09 | Predominance of d3z2−r2 compatible with local-moment probes | 2 | Unsupported | Minor | Low |
 | F-10 | Principal features can arise from particle–hole excitations | 2 | Partially Supported | Major | Medium |
 | F-11 | Separation of scales does not require collective modes | 2 | Supported | none | Medium |
@@ -185,10 +185,10 @@ Not applicable: standard review, no concerns given.
 | C-004 | H. Zhang et al., Identifying the structure of La3Ni2O7 in the pressurized superconducting state, arXiv:2511.15265 (2025) | full_text | confirmed |
 | C-005 | L. B. Braz et al., Density waves in low-pressure bilayer nickelates, Phys. Rev. B 114, 225124 (2026), doi:10.1103/2rms-xtlm (read as arXiv:2606.29527v2) | full_text | confirmed |
 | C-006 | T. P. Devereaux and R. Hackl, Inelastic light scattering from correlated electrons, Rev. Mod. Phys. 79, 175 (2007), doi:10.1103/RevModPhys.79.175 (read as arXiv:cond-mat/0607554) | full_text | confirmed |
-| C-007 | M. Yashima et al., Large-tiny spin-stripe SDW order in La3Ni2O7 via 139La-NQR spectroscopy, arXiv:2610.20446 (2026) | abstract | unverified |
-| C-008 | R. Khasanov et al., Pressure-enhanced splitting of density wave transitions in La3Ni2O7−δ, Nat. Phys. 21, 430 (2025), doi:10.1038/s41567-024-02754-z | abstract | unverified |
+| C-007 | M. Yashima et al., Large-tiny spin-stripe SDW order in La3Ni2O7 via 139La-NQR spectroscopy, arXiv:2610.20446 (2026) | abstract | confirmed |
+| C-008 | R. Khasanov et al., Pressure-enhanced splitting of density wave transitions in La3Ni2O7−δ, Nat. Phys. 21, 430 (2025), doi:10.1038/s41567-024-02754-z | abstract | confirmed |
 | C-009 | I. Plokhikh et al., Unraveling spin density wave order in layered nickelates La3Ni2O7 and La2PrNi2O7 via neutron diffraction, arXiv:2503.05287 (2025) | full_text | confirmed |
-| C-010 | C. C. Au-Yeung et al., Oxygen-centred planar orbitals in the electronic structure and spin-density-wave reconstruction of multilayer nickelates, Nat. Phys. (2026), doi:10.1038/s41567-026-03286-4 | abstract | unverified |
+| C-010 | C. C. Au-Yeung et al., Oxygen-centred planar orbitals in the electronic structure and spin-density-wave reconstruction of multilayer nickelates, Nat. Phys. (2026), doi:10.1038/s41567-026-03286-4 | abstract | confirmed |
 
 ## Appendix C: Limits of this review
 
