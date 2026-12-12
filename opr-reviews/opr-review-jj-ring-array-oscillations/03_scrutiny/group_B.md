@@ -22,21 +22,21 @@ Re-read before judging: Sec. II, Sec. IV, App. C (Fig. S2), App. E.1 (Fig. S4), 
 
 **Claim (verbatim).** "A value of βL > 1 is also consistent with what we discussed in the main text and Sec. I of the appendix." (App. K, S p. 22; Sec. VI calls βL of the Au devices "significant")
 
-**Internal evidence.** The paper never states a βL value or a junction critical current. Sec. I (App. I) gives only L ≈ 1.9 pH. With βL ≡ 2πLIc/Φ0 (Sec. III), βL = 1 needs Ic = Φ0/(2πL) = 2.068×10⁻¹⁵ / (2π × 1.9×10⁻¹²) ≈ 173 µA per junction. The Au N = 40, M = 20 array has a total Ic ≈ 580 µA (Fig. 3b, Fig. S7h); across the hole the current is carried by at least 2R = 20 parallel rows (more in the full-width columns), so the per-junction Ic is at most ≈29 µA, giving βL ≲ 0.17. The Au N = 54, M = 34 array (Ic ≈ 420 µA) gives a smaller value, and the N = 66, M = 46 array (Ic ≈ 65 µA, Fig. S11a) gives βL ≈ 0.02. On the paper's own numbers βL is of order 0.1 or less, not above 1.
+**Internal evidence.** No βL value or junction critical current is given; App. I gives only L ≈ 1.9 pH. With βL ≡ 2πLIc/Φ0 (Sec. III), βL = 1 needs Ic = Φ0/(2πL) ≈ 173 µA per junction. The Au N = 40, M = 20 array carries ≈580 µA in total (Fig. 3b, Fig. S7h) through at least 2R = 20 parallel rows beside the hole, so the per-junction Ic is at most ≈29 µA and βL ≲ 0.17. The N = 54, M = 34 array (≈420 µA) gives less, and N = 66, M = 46 (≈65 µA, Fig. S11a) gives βL ≈ 0.02.
 
-**Literature.** [S6] relates the 2D/1D crossover to the ratio of plaquette geometric to Josephson inductance (abstract read [C-004]); it gives no value for these devices.
+**Literature.** [S6] links 1D/2D behaviour to the ratio of plaquette geometric to Josephson inductance (abstract [C-004]); no value for these devices.
 
-**Alternatives.** A larger relevant inductance could apply: the inductance of the loop around the hole, or kinetic inductance of the thin Nb islands, is not the plaquette geometric inductance. The paper does not estimate either. If the relevant inductance were the hole loop, βL could be larger, but the paper's argument (Sec. VI, App. K) cites the plaquette estimate.
+**Alternatives.** The inductance of the loop around the hole, or kinetic inductance of the thin islands, could be larger than the plaquette value; the paper estimates neither and argues from the plaquette value.
 
-**Standard practice.** A screening parameter used to explain data should be computed from a stated inductance and junction Ic (P-3, P-17). Neither the junction Ic nor a βL value is given.
+**Standard practice.** A screening parameter used to explain data should be computed from stated L and junction Ic (P-3, P-17).
 
-**Strongest reading.** The paper establishes a plaquette geometric inductance of about 2 pH; it does not establish βL > 1, and its own numbers suggest βL ≈ 0.1 or less for the Au devices if the plaquette inductance is the relevant one.
+**Strongest reading.** A plaquette inductance of about 2 pH is established; βL > 1 is not, and on the paper's own numbers βL ≈ 0.2 or less for the Au devices if the plaquette inductance is the relevant one.
 
 - **Verdict:** Unsupported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: App. I (L = 1.9 pH); Fig. 3(b), Fig. S7(h), Fig. S11(a) (array Ic); Sec. III (βL definition)
-- **Would settle it:** the junction critical current (from an array of known width or a single test junction) and the inductance relevant to screening (plaquette, hole loop or kinetic), giving a numerical βL per device.
+- **Would settle it:** the junction critical current and the inductance relevant to screening (plaquette, hole loop or kinetic), giving a numerical βL per device.
 
 ### B-04: COMSOL excess field under 1% in the middle of the array
 

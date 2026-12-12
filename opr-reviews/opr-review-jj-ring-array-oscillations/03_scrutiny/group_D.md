@@ -47,7 +47,7 @@ Numbers recomputed for this group (Φ0 = 2.0678×10⁻¹⁵ Wb, a = 200 nm, B0 =
 - **Severity:** none
 - **Confidence:** High
 
-### D-03: Atot = Aff + Aeff
+### D-03: Atot = Aff + Aeff (non-headline component of D-12)
 
 **Claim (verbatim).** "Instead, we find that the area follows a scaling where Atot = Aff + Aeff ." (Sec. V, p. 5)
 
@@ -72,21 +72,18 @@ Numbers recomputed for this group (Φ0 = 2.0678×10⁻¹⁵ Wb, a = 200 nm, B0 =
 
 **Claim (verbatim).** "This effective area can be described by treating the array as a set of concentric rings, where each of these rings contributes to the oscillations." (Sec. V, p. 5; Eq. 1; App. D)
 
-**Internal evidence.** App. D derives Eq. 1 by treating each ring as an independent loop whose maximum current near f = 0 is ≈ Ic[1 − π²(n − Nk²f)²/Nk²], summing the rings, and minimising over n treated as continuous (Eqs. S27–S30). The algebra is consistent apart from typographical slips (S29 writes N1 in the second denominator). The physical step of adding independent rings sharing one n is an assumption, not derived from the array equations.
+**Internal evidence.** App. D obtains Eq. 1 by summing the maximum currents of independent rings sharing one winding number n (Eqs. S27–S30); the independent-ring step is assumed, not derived. The paper's RCSJ simulations solve the full array under the same conditions (hole-only vortices, βL = 0) and give smaller areas:
+- Fig. S10 (N = 40, M = 20): panel labels f = 0.0098 at nhole = 5 and f = 0.0144 at nhole = 8, so Δf ≈ 0.0019, area ≈ 1.3 M², against 2.16 M² from Eq. 1;
+- Fig. S11(b) (N = 66, M = 46): Δf ≈ 0.00046 ≈ 1/M², against 0.00032 (1.49 M²) from Eq. 1, independent of βL up to 1;
+- Fig. S1 (N = M + 10): at M = 10 the simulated area is 1.14 M², against 2.32 M² from Eq. 1; App. B says the period "scales with the inverse of the area" of the hole.
 
-The paper's own numerical model tests it. The RCSJ simulations solve the full array with hole-only vortices and βL = 0, the same conditions as the derivation, and give:
-- Fig. S10 (N = 40, M = 20): Δf ≈ 0.0019, effective area ≈ 1.3 M², against 2.16 M² from Eq. 1 (Neff = 29.4);
-- Fig. S11(b) (N = 66, M = 46): Δf ≈ 0.00046 ≈ 1/M², against Eq. 1's 0.00032 (1.49 M²), with the period independent of βL up to 1 (A-08);
-- Fig. S1 (N = M + 10): Δf approaches 1/M² for M ⪆ 10; at M = 10 the simulated area is 1.14 M², against 2.32 M² from Eq. 1 with five rings.
-In each case the simulated period is 1.5–2× longer than Eq. 1 predicts. App. B itself states that the simulated period "scales with the inverse of the area" of the hole.
+**Literature.** None cited or opened for Eq. 1.
 
-**Literature.** No outside source was cited or opened for Eq. 1.
+**Alternatives.** That the simulations miss something real would apply equally to Eq. 1, which uses the same junction model. Misreading is unlikely: Fig. S10 values are printed labels, and Fig. S11(b) gives the same direction independently.
 
-**Alternatives.** The authors could argue that the simulations omit something the real array has; but Eq. 1 is derived from the same junction model with no extra ingredient (App. D), so that argument would apply to both. Reading errors: the Fig. S10 values come from the labels printed on the panels (f = 0.0098 at nhole = 5, f = 0.0144 at nhole = 8), not from peak counting, and Fig. S11(b) gives the same direction independently.
+**Standard practice.** An analytic approximation should match the numerical solution of the same model (P-13, P-27); here it does not.
 
-**Standard practice.** An analytic approximation should be checked against the numerical solution of the same model (P-13, P-27). The paper has that check in its supplement and it disagrees.
-
-**Strongest reading.** The paper shows analytically that, under the independent-ring assumption, outer rings would enlarge the effective area. Its own full simulations of the same model show a much smaller enlargement (≈1.0–1.3× the hole area for the measured geometries), so Eq. 1 does not describe the effective area of these arrays.
+**Strongest reading.** Under the independent-ring assumption outer rings enlarge the effective area, but the paper's full simulations show a much smaller enlargement (≈1.0–1.3× the hole area for the measured geometries); Eq. 1 does not describe these arrays.
 
 - **Verdict:** Contradicted
 - **Severity:** Major
@@ -129,15 +126,15 @@ In each case the simulated period is 1.5–2× longer than Eq. 1 predicts. App. 
 
 **Claim (verbatim).** "The extracted experimental oscillation period matches well with the theoretically predicted period for all devices except for the outlier at {M = 18, ∆B = 0.3 Gauss}" (Sec. V, p. 6)
 
-**Internal evidence.** Fig. 3(c) plots measured points at M ≈ 18 (two: ≈0.60 and ≈0.30 G), 20 (≈0.44), 24 (≈0.30), 30 (≈0.22), 34 (≈0.19), 46 (≈0.12) and 50 (≈0.12), with predictions close to all but the M = 18 point at 0.30 G. App. G says Fig. S7 supplies these points, but Fig. S7 gives: M = 16, 0.36 G (a); M = 18, 0.46 G (b); M = 20, 0.44 G (c, h); M = 24, 0.42 G (d); M = 30, 0.22 G (e); M = 34, 0.19 G (f, i); M = 50, "no oscillations" (g). So: no M = 16 point appears in Fig. 3(c); the M = 18 device has 0.46 G in Fig. S7 but appears at 0.60 and 0.30 G in Fig. 3(c); the M = 24 device has 0.42 G in Fig. S7 but ≈0.30 G in Fig. 3(c); and Fig. 3(c) has a measured point at M = 50 where Fig. S7(g) reports none. Taking Fig. S7 at face value, M = 24 (0.42 vs predicted ≈0.33 G) and M = 16 (0.36 G, against ≈0.66 G from the a/M² guide) do not match, while the M = 18 device does (0.46 vs 0.48 G). The devices that agree in both figures are M = 20, 30, 34 and 46. No uncertainties are given (P-3, P-23), and the extraction method is not stated (P-9).
+**Internal evidence.** Fig. 3(c) plots measured points at M ≈ 18 (≈0.60 and ≈0.30 G), 20 (≈0.44), 24 (≈0.30), 30 (≈0.22), 34 (≈0.19), 46 (≈0.12) and 50 (≈0.12). App. G says Fig. S7 supplies them, but Fig. S7 gives M = 16: 0.36 G; M = 18: 0.46 G; M = 20: 0.44 G; M = 24: 0.42 G; M = 30: 0.22 G; M = 34: 0.19 G; M = 50: "no oscillations". So the M = 16 device is missing from Fig. 3(c), the M = 18 and M = 24 values differ, and an M = 50 point appears where Fig. S7(g) has none. On the Fig. S7 values, M = 24 (0.42 vs predicted ≈0.33 G) and M = 16 (0.36 vs ≈0.66 G on the a/M² guide) do not match, while M = 18 does (0.46 vs 0.48 G). Values agree between the figures only for M = 20, 30, 34 and 46 (Fig. S11a). No uncertainties or extraction method are given (P-3, P-9, P-23).
 
 **Literature.** None.
 
-**Alternatives.** The discrepancy could be a labelling or plotting error in Fig. 3(c) or Fig. S7. Whichever figure is wrong, the claim as written cannot be checked against the data the paper supplies for it.
+**Alternatives.** A labelling or plotting error in either figure; whichever is wrong, the claim cannot be checked against the data supplied for it.
 
-**Standard practice.** P-16, P-22, P-30: each plotted value should be traceable to its device; excluded or missing devices (M = 16, M = 50) should be stated.
+**Standard practice.** P-16, P-22, P-30: each plotted value traceable to a device, and omitted devices stated.
 
-**Strongest reading.** For the structurally intact devices at M = 20, 30, 34 and 46, the measured periods agree with the predicted ones within ≈10%; agreement across the full series is not established because the supplied per-device values disagree with the plotted ones.
+**Strongest reading.** For the intact devices at M = 20, 30, 34 and 46 the measured periods agree with the predictions within ≈10%; agreement across the series is not established.
 
 - **Verdict:** Contradicted
 - **Severity:** Major
@@ -181,8 +178,29 @@ In each case the simulated period is 1.5–2× longer than Eq. 1 predicts. App. 
 - **Basis:** paper: Figs. S7–S8, Fig. S7(g)
 - **Would settle it:** the number of devices fabricated and measured, and which showed low-field oscillations.
 
+### D-12: oscillations attributed to the device's geometric areas (headline, added in Phase 7)
+
+**Claim (verbatim).** "We carefully investigate oscillations in different magnetic field regimes and attribute them to the different geometric areas of our samples." (Abstract)
+
+**Internal evidence.** Three attributions make up the claim. (i) High-field peaks to the plaquette area a²: the f = 1 and 2 features sit at Φ0/a² multiples (C-03). (ii) Low-field oscillations to the hole: the period shrinks with M and is far from the plaquette scale (D-01, D-02). (iii) The low-field period to a specific area, Atot = Aeff (Eq. 1) + Aff: not established, because the paper's own RCSJ simulations contradict Eq. 1 (D-04), the Aff inputs are not given (D-06), and the device series in Fig. 3(c) disagrees with Fig. S7 (D-07). The intermediate-field period is not quantified (E-07).
+
+**Literature.** Plaquette frustration effects are established [C-006], [C-007]; hole-related oscillations were reported in the earlier work [C-001].
+
+**Alternatives.** For (iii): an effective area near the RCSJ value plus a larger flux-focusing term, or screening of the hole loop; not excluded (D-03).
+
+**Standard practice.** P-13, P-14, P-26: the quantitative attribution needs the numerical, analytic and measured periods to agree for each device.
+
+**Strongest reading.** The high-field features belong to the plaquette area and the low-field oscillations to flux in the central hole, with an effective area ≈2.9× the hole for M = 20; which geometric terms make up that area is not established.
+
+- **Verdict:** Partially Supported
+- **Severity:** Major
+- **Confidence:** Medium
+- **Blocked by:** D-03
+- **Basis:** paper: Fig. 3(a–c); App. D; Fig. S10; Fig. S7
+- **Would settle it:** a per-device table of simulated, Eq. 1 and measured periods with stated flux-focusing areas.
+
 ## Group D summary
 
-- Verdicts: 4 Supported, 2 Partially Supported, 3 Unsupported, 2 Contradicted, 0 Cannot Evaluate
-- Claims that other groups depend on: D-01 (F-02), D-03 (F-02), D-04 (D-03, D-05, D-06, E-08)
-- Registry changes made in this phase: none
+- Verdicts: 4 Supported, 3 Partially Supported, 3 Unsupported, 2 Contradicted, 0 Cannot Evaluate
+- Claims that other groups depend on: D-01 (F-02), D-03 (D-12, F-02), D-04 (D-03, D-05, D-06, E-08)
+- Registry changes made in this phase: none in Phase 3; in Phase 7, D-12 was added and D-03, D-04, D-06, D-07 were reclassified as non-headline (see 07_verification.md)

@@ -92,6 +92,8 @@ No data availability statement. Code: pyJJAsim at https://github.com/martijnLank
 7. The devices show no signs of topological signals (Abstract). Tier 2.
 8. The results provide a framework for analysing complex-shaped JJA devices / are crucial for interferometric detection of fractional charges (Abstract, Conclusions). Tier 2.
 
+Note added in Phase 7: in the registry, items 3–5 (the specific effective-area model and its comparisons) are recorded as components of a single headline claim, the abstract's "attribute them to the different geometric areas of our samples" (D-12), because the abstract's attribution can stand in a narrower form if they fail. See 07_verification.md.
+
 ## 9. Open questions
 
 - Q-1. Fig. 3c plots measured ΔB at M = 18 (two points, ≈0.60 and ≈0.30 G), 20, 24 (≈0.30 G), 30, 34, 46 and 50 (≈0.12 G), but Fig. S7, said to supply these points, gives M=16: 0.36 G; M=18: 0.46 G; M=24: 0.42 G; M=50: no oscillations. Which values are correct?

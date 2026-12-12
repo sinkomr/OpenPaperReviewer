@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-40 claims in six groups. Page numbers: main text pp. 1–8; "S p." is the page number printed in the supplementary material.
+41 claims in six groups (40 in Phase 2; D-12 added in Phase 7). Page numbers: main text pp. 1–8; "S p." is the page number printed in the supplementary material.
 
 ## Group A: Simulations of ring-shaped arrays
 
@@ -193,7 +193,7 @@
 - **Location:** Sec. V, p. 5
 - **Type:** interpretation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (component of headline claim D-12; reclassified in Phase 7)
 - **Evidence offered in the paper:** Eq. 1, App. D, App. E, Fig. 3(c)
 - **Depends on:** D-04, D-06, D-07, D-09
 - **Supplementary material:** fully needed, available
@@ -204,7 +204,7 @@
 - **Location:** Sec. V, p. 5; Eq. 1; App. D (Eqs. S10–S31)
 - **Type:** model
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (component of headline claim D-12; reclassified in Phase 7)
 - **Evidence offered in the paper:** analytic derivation in App. D
 - **Supplementary material:** fully needed, available
 - **Checklist items:** P-13, P-26, P-27
@@ -225,7 +225,7 @@
 - **Location:** Sec. V, p. 5
 - **Type:** comparison
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (component of headline claim D-12; reclassified in Phase 7)
 - **Evidence offered in the paper:** Eq. 1, App. E (Eq. S3); inputs L, W, α not given
 - **Depends on:** D-04, D-05, D-09
 - **Supplementary material:** fully needed, partly available (lead dimensions not stated)
@@ -236,7 +236,7 @@
 - **Location:** Sec. V, p. 6; Fig. 3(c), Fig. S7
 - **Type:** comparison
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (component of headline claim D-12; reclassified in Phase 7)
 - **Evidence offered in the paper:** Fig. 3(c); Fig. S7 said to supply the data points
 - **Depends on:** D-04, D-09
 - **Supplementary material:** fully needed, available
@@ -281,6 +281,17 @@
 - **Evidence offered in the paper:** Figs. S6–S8
 - **Supplementary material:** fully needed, available
 - **Checklist items:** P-20, P-22, P-30
+
+### D-12
+- **Text (verbatim):** "We carefully investigate oscillations in different magnetic field regimes and attribute them to the different geometric areas of our samples."
+- **Location:** Abstract; Sec. VII (Conclusions 2–3)
+- **Type:** interpretation
+- **Tier:** 2, a new quantitative attribution within an established framework
+- **Headline:** yes (added in Phase 7, see 07_verification.md)
+- **Evidence offered in the paper:** Fig. 3(a–c), Eq. 1, App. D–E, Figs. S7, S10, S11
+- **Depends on:** C-03, D-01, D-02, D-03
+- **Supplementary material:** partly needed, available
+- **Checklist items:** P-13, P-14, P-26
 
 ## Group E: Intermediate-field regime
 
@@ -443,7 +454,7 @@
 | Abstract 2: "In our previous work [Nanotechnology…] we demonstrated how vortices occupying the central hole…" | A-01, D-01 |
 | Abstract 3: "The device fabrication with topological flakes hampered the detection of many oscillation periods…" | F-05 (motivation; statement about previous work, not tested here) |
 | Abstract 4: "In this work, we fabricate Josephson junction arrays of different sizes…" | B-01, D-07, D-11 |
-| Abstract 5: "We carefully investigate oscillations in different magnetic field regimes and attribute them to the different geometric areas…" | C-01, C-03, D-01, D-02, D-03, D-04, D-06, D-07, E-02, E-07, E-08 |
+| Abstract 5: "We carefully investigate oscillations in different magnetic field regimes and attribute them to the different geometric areas…" | D-12, C-01, C-03, D-01, D-02, D-03, D-04, D-06, D-07, E-02, E-07, E-08 |
 | Abstract 6: "While the devices do not show signs of any topological signals, the results provide a framework…" | F-01, F-02 |
 | Conclusions 1: "First, we have shown through simulations … We observe a crossover…" | A-04, A-05 |
 | Conclusions 2: "Firstly, for the high magnetic field range we observe modulations … This physics remains unchanged…" | C-01, C-03 |
@@ -462,4 +473,4 @@
 
 ## Status after Phase 2 (reported in the final report, not waited on)
 
-40 claims in six groups (A 8, B 4, C 3, D 11, E 9, F 5); 11 headline. Cards: seven core plus T-TRANSPORT, T-QUANTUM-TRANSPORT, CL-PERSISTENT-CURRENTS, T-MODEL-FITTING, T-MONTE-CARLO-INFERENCE, T-REPRODUCIBILITY-ACROSS-SAMPLES, T-SAMPLE-ENVIRONMENT, T-CRYOGENICS-THERMOMETRY. Supplementary material is bound into the PDF; nothing referred to is missing except raw data and the lead dimensions used for Aff.
+40 claims in six groups (A 8, B 4, C 3, D 11, E 9, F 5); 11 headline. (Phase 7 added D-12 as a headline claim and reclassified D-03, D-04, D-06 and D-07 as non-headline components, giving 41 claims and 8 headline.) Cards: seven core plus T-TRANSPORT, T-QUANTUM-TRANSPORT, CL-PERSISTENT-CURRENTS, T-MODEL-FITTING, T-MONTE-CARLO-INFERENCE, T-REPRODUCIBILITY-ACROSS-SAMPLES, T-SAMPLE-ENVIRONMENT, T-CRYOGENICS-THERMOMETRY. Supplementary material is bound into the PDF; nothing referred to is missing except raw data and the lead dimensions used for Aff.
