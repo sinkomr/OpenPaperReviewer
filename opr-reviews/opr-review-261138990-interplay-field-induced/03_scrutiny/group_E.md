@@ -101,7 +101,7 @@ Quantities recomputed for this group. Molar mass of TbTi3Bi4 = 158.93 + 3 × 47.
 **Strongest reading.** A domain-wall or texture origin is a hypothesis consistent with the coincidence of the Hall spike, the first-order hysteresis and the slow ac dynamics at the second MMT; it is not tested.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Sec. 3.5, Fig. 6(b)(ii), Fig. S6; C-004; C-003
 - **Would settle it:** MFM or Kerr imaging of domains across the second MMT, together with the Hall spike measured on samples of different size (as in [58]).
@@ -114,9 +114,9 @@ Quantities recomputed for this group. Molar mass of TbTi3Bi4 = 158.93 + 3 × 47.
 
 **Alternatives.** The spike follows from the size and sign of the M and ρ steps at the second MMT (E-06), independent of its dynamics.
 
-**Strongest reading.** Both the slow ac dynamics and a Hall spike occur at the second MMT and not at the first; their common origin is not shown, so the Hall data are not an independent confirmation.
+**Strongest reading.** Both the slow ac dynamics and a Hall spike occur at the second MMT and not at the first; their common origin is not shown, so the Hall data are not an independent confirmation. The narrower statement that is established: a peak-like Hall feature appears at the second MMT (E-04), coinciding in field with the boundary where the ac dynamics differ; "further confirmed" is not.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 6(a), (b), Fig. 4(c), Sec. 3.5; C-003; C-004
@@ -132,6 +132,6 @@ Quantities recomputed for this group. Molar mass of TbTi3Bi4 = 158.93 + 3 × 47.
 
 ## Group E summary
 
-- Verdicts: 4 Supported, 3 Partially Supported, 2 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 4 Supported, 4 Partially Supported, 1 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: E-01 (G-02), E-08 (G-03)
 - Registry changes made in this phase: none

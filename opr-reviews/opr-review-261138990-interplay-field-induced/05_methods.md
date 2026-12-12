@@ -54,7 +54,7 @@
 
 **What standard practice requires.** Contact geometry and (anti)symmetrization (T-TRANSPORT 1, 3); fitted coefficients with uncertainties and residuals; M and ρ from the same crystal or with aligned field scales (T-MODEL-FITTING 1, 6, 7). [57] (C-006) fits its coefficient from high-field data; [56] (C-007) shows that conclusions depend on the representation.
 
-**Assessment.** Gap. The spike is odd in field, which argues against longitudinal pickup, so the observation stands (E-04). The decomposition does not establish the AHE origin of the spike: the two hand-set terms nearly cancel in the polarized state and the modelled spike arises in the narrow window where M has saturated and ρ has not yet dropped, which is set by the relative field scales of two instruments (E-06). The SM's σA ≈ 2300 Ω⁻¹ cm⁻¹ does not match the model's near-zero anomalous term at high field, and is about 60 times smaller than the AHC reported in [13] (C-003) for the same compound; neither point is discussed.
+**Assessment.** Gap. The spike is odd in field, which argues against longitudinal pickup, so the observation stands (E-04). The decomposition does not establish the AHE origin of the spike: the two hand-set terms nearly cancel in the polarized state and the modelled spike arises in the narrow window where M has saturated and ρ has not yet dropped, which is set by the relative field scales of two instruments (E-06). The SM's σA ≈ 2300 Ω⁻¹ cm⁻¹ does not match the model's near-zero anomalous term at high field, and is about 30–65 times smaller than the AHCs (6.7×10⁴–1.5×10⁵ Ω⁻¹ cm⁻¹) reported in [13] (C-003) for the same compound; neither point is discussed.
 
 **Claims affected.** E-04, E-05, E-06, E-07, E-08.
 

@@ -121,7 +121,7 @@ Background, low priority, records checked: [2]–[10], [28]–[31]: all match (w
 ### Relevant work not cited
 
 - Cheng et al. [13] (cited, but not for this point) already reported Hall spikes at the MMTs of TbTi3Bi4 and attributed them "likely ... to domain wall effects". The paper cites [58] (GdTi3Bi4) for the domain-wall attribution and does not mention that [13] made it for the same compound. To be confirmed in Phase 4 (C-003).
-- [13] also reports an anomalous Hall conductivity of order 10⁵ Ω⁻¹ cm⁻¹ in TbTi3Bi4, roughly 60 times the SM's σA ≈ 2300 Ω⁻¹ cm⁻¹; the discrepancy is not discussed.
+- [13] also reports an anomalous Hall conductivity of order 10⁵ Ω⁻¹ cm⁻¹ in TbTi3Bi4 (6.7×10⁴–1.5×10⁵), roughly 30–65 times the SM's σA ≈ 2300 Ω⁻¹ cm⁻¹; the discrepancy is not discussed.
 
 ### Reading list for Phase 4 (provisional; fixed in Phase 2)
 

@@ -25,7 +25,7 @@
 
 **Claim (verbatim).** "Our results establish TbTi3Bi4 as an anisotropic magnetic system in which nominally similar metamagnetic steps can have distinct character, detectable through the coupling between magnetic and transport properties." (Abstract)
 
-**Internal evidence.** Two parts. (i) "Nominally similar steps can have distinct character": supported in the narrower form of D-07: different low-frequency ac dynamics at the two boundaries, in two crystals. (ii) "Detectable through the coupling between magnetic and transport properties": rests on E-08, which is Unsupported: the Hall spike's link to the dynamics is not shown, and the spike is generated in the paper's own model by the size and sign of the M and ρ steps.
+**Internal evidence.** Two parts. (i) "Nominally similar steps can have distinct character": supported in the narrower form of D-07: different low-frequency ac dynamics at the two boundaries, in two crystals. (ii) "Detectable through the coupling between magnetic and transport properties": rests on E-08, which holds only as a coincidence in field (Partially Supported): the Hall spike's link to the dynamics is not shown, and the spike is generated in the paper's own model by the size and sign of the M and ρ steps.
 
 **Literature.** C-003, C-004 (Hall spikes at MMTs reported before, in TbTi3Bi4 and GdTi3Bi4).
 
