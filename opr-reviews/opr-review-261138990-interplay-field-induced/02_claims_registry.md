@@ -229,6 +229,7 @@ Quotations are verbatim from arXiv:2611.38990v1; subscripts are written inline (
 ### D-03
 - **Text (verbatim):** "However, the lower temperature peak in the second MMT region demonstrates a clear frequency-dependent peak shift, as shown for an applied dc field of 2.8 T and 2.7 T in Fig. 4 (b) and 4 (c) respectively."
 - **Location:** Sec. 3.3, p. 6; Fig. 4(b), (c); Fig. S4(b); Abstract (Abs-5)
+- **Note:** split in Phase 3; this entry covers 2.7 T (Fig. 4(c), S4(b)); the 2.8 T part is D-11
 - **Type:** observation
 - **Tier:** 2, the positive half of the new result
 - **Headline:** yes
@@ -241,7 +242,7 @@ Quotations are verbatim from arXiv:2611.38990v1; subscripts are written inline (
 - **Location:** Sec. 3.3, p. 6; Fig. 4(e) (also zν = 11.57(5), Tg = 3.2 K)
 - **Type:** quantity
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (changed in Phase 3)
 - **Evidence offered in the paper:** Fig. 4(e)
 - **References cited for it:** [45–48]
 - **Depends on:** D-03
@@ -253,7 +254,7 @@ Quotations are verbatim from arXiv:2611.38990v1; subscripts are written inline (
 - **Location:** Sec. 3.3, p. 6
 - **Type:** interpretation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (changed in Phase 3)
 - **Evidence offered in the paper:** Fig. 4(e)
 - **Depends on:** D-04
 - **Supplementary material:** not needed
@@ -312,6 +313,17 @@ Quotations are verbatim from arXiv:2611.38990v1; subscripts are written inline (
 - **Evidence offered in the paper:** Fig. S4
 - **Supplementary material:** fully needed, available
 - **Checklist items:** P-47
+
+### D-11
+- **Text (verbatim):** "...the lower temperature peak in the second MMT region demonstrates a clear frequency-dependent peak shift, as shown for an applied dc field of 2.8 T ... in Fig. 4 (b)..."
+- **Location:** Sec. 3.3, p. 6; Fig. 4(b)
+- **Type:** observation
+- **Tier:** 2
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 4(b)
+- **Supplementary material:** not needed
+- **Checklist items:** P-15
+- **Note:** split from D-03 in Phase 3
 
 ## Group E: Transport for H ∥ [100]
 
@@ -524,7 +536,7 @@ Quotations are verbatim from arXiv:2611.38990v1; subscripts are written inline (
 | Abs-2: "This study investigates the anisotropic magnetic…" | A-01 (scope statement) |
 | Abs-3: "For a magnetic field applied along the [100] direction…" | C-01, C-07 |
 | Abs-4: "Here, we show that the two metamagnetic transitions…" | D-07 |
-| Abs-5: "While both transitions appear as sharp steps…" | D-02, D-03, D-08 |
+| Abs-5: "While both transitions appear as sharp steps…" | D-02, D-03, D-08, D-11 |
 | Abs-6: "This is corroborated by the Hall resistivity…" | E-04, E-08 |
 | Abs-7: "Analysis of the Hall response suggests…" | E-06, E-07 |
 | Abs-8: "These results demonstrate a strong coupling…" | E-01, G-02 |
@@ -549,4 +561,4 @@ Quotations are verbatim from arXiv:2611.38990v1; subscripts are written inline (
 - [48] Roy-Chowdhury et al., AIP Adv. 2023: method and benchmark ranges for D-04, D-05.
 - [56], [57]: basis of the AHE model in E-06.
 
-Summary of what was found so far (the method's progress note, given here because the run is unattended): 48 claims in 7 groups (A 2, B 5, C 12, D 10, E 9, F 5, G 5); 17 marked headline. Cards selected: all core cards, plus crystal growth, phase transitions, exotic ground states, transport, specific heat, magnetometry, XRD, model fitting, sample environment, reproducibility across samples and one item of low-noise electronics; ad hoc items for ac-susceptibility dynamics. Supplementary material: supplied as an arXiv ancillary file and read; nothing referenced is missing.
+Summary of what was found so far (the method's progress note, given here because the run is unattended): 49 claims in 7 groups (A 2, B 5, C 12, D 11, E 9, F 5, G 5) after the Phase 3 split of D-03; 15 marked headline. Cards selected: all core cards, plus crystal growth, phase transitions, exotic ground states, transport, specific heat, magnetometry, XRD, model fitting, sample environment, reproducibility across samples and one item of low-noise electronics; ad hoc items for ac-susceptibility dynamics. Supplementary material: supplied as an arXiv ancillary file and read; nothing referenced is missing.
