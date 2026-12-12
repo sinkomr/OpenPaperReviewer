@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-47 claims in six groups. Quotations are from the arXiv v2 PDF; line-break hyphenation is removed and "untill"/"receptively" etc. are kept as printed. SM = arXiv ancillary file Supplemental_Sr2IrO4.pdf.
+49 claims in six groups. Quotations are from the arXiv v2 PDF; line-break hyphenation is removed and "untill"/"receptively" etc. are kept as printed. SM = arXiv ancillary file Supplemental_Sr2IrO4.pdf.
 
 ## Group A: Samples and measurement basis
 
@@ -566,4 +566,4 @@ High priority from Phase 1: [24] Fujiyama 2012; [25] Vale 2015; [48] Shpyrko 200
 
 ## Note to the user after Phase 2 (recorded here because the run is automated)
 
-47 claims in six groups (A 3, B 11, C 12, D 12, E 9, F 2); 16 headline claims. Cards selected: all 7 core cards plus CL-PHASE-TRANSITIONS, CL-EXOTIC-GROUND-STATES, T-CRYSTAL-GROWTH, T-INELASTIC-X-RAY, T-XRD, T-MODEL-FITTING, T-LARGE-FACILITIES, T-REPRODUCIBILITY-ACROSS-SAMPLES, T-GLASS-TRANSITION, with ad hoc XPCS items. Reading list: refs [18], [24], [25], [39], [48], [50], [59], [61]. Supplementary material was supplied as an arXiv ancillary file and nothing referenced is missing.
+49 claims in six groups (A 3, B 11, C 12, D 12, E 9, F 2); 15 headline claims. Cards selected: all 7 core cards plus CL-PHASE-TRANSITIONS, CL-EXOTIC-GROUND-STATES, T-CRYSTAL-GROWTH, T-INELASTIC-X-RAY, T-XRD, T-MODEL-FITTING, T-LARGE-FACILITIES, T-REPRODUCIBILITY-ACROSS-SAMPLES, T-GLASS-TRANSITION, with ad hoc XPCS items. Reading list: refs [18], [24], [25], [39], [48], [50], [59], [61]. Supplementary material was supplied as an arXiv ancillary file and nothing referenced is missing.
