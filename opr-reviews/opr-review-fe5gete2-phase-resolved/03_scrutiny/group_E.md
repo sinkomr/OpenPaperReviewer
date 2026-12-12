@@ -12,9 +12,9 @@
 
 **Standard practice.** Priority claims should be checked against the paper's own reference list.
 
-**Strongest reading.** First spatially resolved photoemission study that identifies Fe4GeTe2-like domains in an Fe5−xGeTe2 crystal by comparison with a bulk Fe4GeTe2 reference.
+**Strongest reading.** First spatially resolved photoemission study that identifies Fe4GeTe2-like domains in an Fe5−xGeTe2 crystal by comparison with a bulk Fe4GeTe2 reference. Read in its general sense (any phase-resolved electronic structure of Fe5−xGeTe2), the claim is contradicted by [C-001]; read in the paper's own sense of "phase" (Fe5GeTe2 vs Fe4GeTe2, as in the title and Fig. 2), this narrower statement stands as far as this review could check. The verdict records the narrower statement.
 
-- **Verdict:** Contradicted
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** C-001; paper: reference [23]
@@ -74,7 +74,7 @@
 
 **Strongest reading.** Local stoichiometry changes the electronic structure of the surface (Fe5GeTe2-like vs Fe4GeTe2-like), and the Fe(1)-containing phase shows a temperature-dependent change. The connection to SOT and chiral interactions is a motivation, not a finding.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** High
 - **Basis:** paper: abstract, p.2, Figs. 2–3 (no symmetry or magnetic measurement)
@@ -118,6 +118,6 @@
 
 ## Group E summary
 
-- Verdicts: 2 Supported, 2 Partially Supported, 2 Unsupported, 1 Contradicted, 1 Cannot Evaluate
+- Verdicts: 2 Supported, 4 Partially Supported, 1 Unsupported, 0 Contradicted, 1 Cannot Evaluate
 - Claims that other groups depend on: none
 - Registry changes made in this phase: none

@@ -54,7 +54,7 @@
 
 **What standard practice requires.** Temperature steps fine enough for the claimed sharpness; quantitative intensity/width versus T; the control measured in the same geometry; a check that the beam stays on the same domain on warming; stated thermometry (CL-PHASE 2, 7; T-ARPES 4; T-LARGE-FACILITIES 2).
 
-**Assessment.** Gap. The loss of a band is visible in two ramps, but steps of 33–42 K do not resolve abruptness; no quantification; the Fe4GeTe2 control is in a different direction, photon energy and polarization; no position check on warming; thermometry not described; Fig. 3d lacks temperature labels.
+**Assessment.** Gap. The loss of a band is visible in two ramps, but steps of 28–44 K do not resolve abruptness; no quantification; the Fe4GeTe2 control is in a different direction, photon energy and polarization; no position check on warming; thermometry not described; Fig. 3d lacks temperature labels.
 
 **Claims affected.** D-01, D-02, D-03, D-04, D-06.
 

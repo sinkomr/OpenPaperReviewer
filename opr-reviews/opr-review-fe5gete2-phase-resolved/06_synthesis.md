@@ -16,7 +16,7 @@ This is an AI-assisted review. It assesses the paper's claims and evidence, not 
 
 ## 1. Summary
 
-The paper reports that a cleaved crystal of nominal Fe5GeTe2 contains regions whose Ge 3d core level, Fermi surface and band dispersions are nearly identical to those of a separate bulk Fe4GeTe2 crystal, coexisting with Fe5GeTe2 regions, and that a sharp band of the Fe5GeTe2 regions disappears on warming between about 100 K and 125 K while the Fe4GeTe2-like regions change only by broadening up to 200 K. The spectroscopic identification of Fe4GeTe2-like regions by comparison with a reference crystal is well supported (C-01–C-04), and the loss of the Fe5GeTe2 band is visible in two ramps (D-01). What does not hold as written is the paper's framing: the "first time" claim is contradicted by micro-ARPES of distinct Fe5GeTe2 phases in the paper's own reference [23] (E-01); that Fe deficiency is accommodated by bulk segregation rather than point disorder is not established, because the crystal's composition was never measured and all three probes are surface-sensitive (E-03); the link of the band change to Fe(1) magnetic ordering rests on temperature coincidence alone (D-06); and the relevance to spin–orbit torques and chiral interactions is not measured (E-04). The single most important reason is that no measurement ties the observed regions to bulk composition or the band change to a magnetic order parameter.
+The paper reports that a cleaved crystal of nominal Fe5GeTe2 contains regions whose Ge 3d core level, Fermi surface and band dispersions are nearly identical to those of a separate bulk Fe4GeTe2 crystal, coexisting with Fe5GeTe2 regions, and that a sharp band of the Fe5GeTe2 regions disappears on warming between about 100 K and 125 K while the Fe4GeTe2-like regions change only by broadening up to 200 K. The spectroscopic identification of Fe4GeTe2-like regions by comparison with a reference crystal is well supported (C-01–C-04), and the loss of the Fe5GeTe2 band is visible in two ramps (D-01). What does not hold as written is the paper's framing: the "first time" claim holds only for the Fe5GeTe2/Fe4GeTe2 distinction, because micro-ARPES of distinct Fe5GeTe2 phases was already reported in the paper's own reference [23] (E-01); that Fe deficiency is accommodated by bulk segregation rather than point disorder is not established, because the crystal's composition was never measured and all three probes are surface-sensitive (E-03); the link of the band change to Fe(1) magnetic ordering rests on temperature coincidence alone (D-06); and the relevance to spin–orbit torques and chiral interactions is not measured (E-04). The single most important reason is that no measurement ties the observed regions to bulk composition or the band change to a magnetic order parameter.
 
 **In plain language.** The authors looked at the surface of one crystal of an iron-based layered magnet with three microscopes and spectroscopes. They found patches that look, electronically, exactly like a related compound with less iron, next to patches of the intended compound. One band in the intended compound disappears when the sample is warmed past about 100–125 K, near a known magnetic change. The patch identification is convincing; the claims that this is how the missing iron is accommodated in the whole crystal, that the band change is caused by magnetic ordering, and that this matters for spintronic devices go beyond what was measured.
 
@@ -36,15 +36,15 @@ None.
 
 ### 3.2 Major
 
-**The "first time" claim (E-01).** Gao et al. ([23], read in full as arXiv:2508.03116v2) report the electronic structures of "two distinct phases of Fe5GeTe2" with 6 eV micro-ARPES of the same 10 × 15 µm² spot size, including domain maps and temperature-dependent spectra. The present paper cites [23] only as background. The new element here is the identification of Fe4GeTe2-like regions by a reference crystal; the claim should be restricted to that. Related: Ni et al. [29] (abstract) already report phase separation into an Fe-deficient secondary phase in Fe5GeTe2 (E-02, Minor).
+**The "first time" claim (E-01).** Gao et al. ([23], read in full as arXiv:2508.03116v2) report the electronic structures of "two distinct phases of Fe5GeTe2" with 6 eV micro-ARPES of the same 10 × 15 µm² spot size, including domain maps and temperature-dependent spectra. The present paper cites [23] only as background. The new element here is the identification of Fe4GeTe2-like regions by a reference crystal; read in that sense the claim stands; read generally it is contradicted by [23]. Related: Ni et al. [29] (abstract) already report phase separation into an Fe-deficient secondary phase in Fe5GeTe2 (E-02, Minor).
 
 **Segregation as the way Fe deficiency is accommodated (E-03, B-05).** The crystal's Fe content was not measured (Topic 1), so the deficiency to be accommodated is unknown. STM, XPS at hν = 160 eV and ARPES all probe the top slab; the data do not separate bulk Fe4GeTe2 domains from Fe(1) depletion of the cleaved surface (C-04, Topic 3). The nm-scale 1 × 1 patches in STM and the µm-scale photoemission domains are not shown to be the same objects (Topic 6), and a 1 × 1 STM pattern has been assigned elsewhere to all-up (UUU) Fe5GeTe2 with Fe(1) vacancies (Luo et al. [37], full text). Point vacancies are visible in the smooth region (Fig. 1d) and are not excluded. All data come from one crystal of unknown thermal history, which [36] and [29] show governs this behaviour. What would resolve it: composition and XRD of the crystal, cross-sectional STEM-EDS, and STS of the dark patches against an Fe4GeTe2 surface.
 
-**Association with Fe(1)-sublattice ordering (D-06).** The only link is that the band disappears at 100–125 K, where Fe(1) moments order [36]. Kondo-like coherence changes [23], charge-order competition and exchange-splitting-driven Lifshitz transitions [41], a first-order transition near 100 K in quenched crystals [36], and thermal broadening all fall in the same range. No magnetic measurement of this crystal is shown, and the abstract's "Fe(1)-sublattice ordering" is ambiguous because the structural Fe(1) site order is already present at room temperature (Fig. 1e). The abruptness of the change is not resolved with 33–42 K steps (D-02, Minor).
+**Association with Fe(1)-sublattice ordering (D-06).** The only link is that the band disappears at 100–125 K, where Fe(1) moments order [36]. Kondo-like coherence changes [23], charge-order competition and exchange-splitting-driven Lifshitz transitions [41], a first-order transition near 100 K in quenched crystals [36], and thermal broadening all fall in the same range. No magnetic measurement of this crystal is shown, and the abstract's "Fe(1)-sublattice ordering" is ambiguous because the structural Fe(1) site order is already present at room temperature (Fig. 1e). The abruptness of the change is not resolved with 28–44 K steps (D-02, Minor).
 
 **Fe4GeTe2 "unchanged over the same temperature range" (D-04).** The control was measured along Γ̄–K̄ at 93 eV s-polarized, whereas the Fe5GeTe2 effect was along Γ̄–M̄ at 58 eV p-polarized. Only the narrower statement, that the Γ̄–K̄ spectra change only by broadening, is shown.
 
-**Relevance to spin–orbit torques and chiral interactions (E-04).** No symmetry, spin-texture, SOT, DMI or magnetic measurement is presented; the abstract's conclusion that local stoichiometry and Fe-sublattice organization govern the states from which SOT and chiral interactions emerge is not tested. The design-pathway sentence depends on it (E-05, Minor).
+**Relevance to spin–orbit torques and chiral interactions (E-04).** No symmetry, spin-texture, SOT, DMI or magnetic measurement is presented; the abstract's conclusion that local stoichiometry and Fe-sublattice organization govern the states from which SOT and chiral interactions emerge is not tested. What is shown is the narrower statement that local Fe stoichiometry changes the surface electronic structure. The design-pathway sentence depends on it (E-05, Minor).
 
 ## 4. Minor and cosmetic points
 
@@ -103,9 +103,9 @@ No Critical findings. Most decisive first:
 | D-01: Fe5GeTe2 band vanishes between ~100 and ~125 K | established |
 | D-04: Fe4GeTe2 domain unchanged to 200 K | established in part |
 | D-06: Reconstruction associated with Fe(1)-sublattice ordering | established in part |
-| E-01: Phase-resolved electronic structure for the first time | contradicted |
+| E-01: Phase-resolved electronic structure for the first time | established in part |
 | E-03: Fe deficiency accommodated through segregated domains | established in part |
-| E-04: Stoichiometry/Fe-sublattice organization govern states behind SOT and chiral interactions | not established |
+| E-04: Stoichiometry/Fe-sublattice organization govern states behind SOT and chiral interactions | established in part |
 
 ## Appendix A: Verdict for every claim
 
@@ -136,10 +136,10 @@ No Critical findings. Most decisive first:
 | D-08 | Resistivity quadratic to linear [36] | 1 | Contradicted | Minor | Medium |
 | D-09 | Fe4GeTe2 transition is spin reorientation [35] | 1 | Cannot Evaluate | Minor | Low |
 | D-10 | Similar to Fe3GeTe2 ARPES [44] | 1 | Supported | none | High |
-| E-01 | First phase-resolved electronic structure | 2 | Contradicted | Major | Medium |
+| E-01 | First phase-resolved electronic structure | 2 | Partially Supported | Major | Medium |
 | E-02 | First to show how Fe deficiency is accommodated | 2 | Partially Supported | Minor | Medium |
 | E-03 | Fe deficiency accommodated by segregated domains | 2 | Partially Supported | Major | Medium |
-| E-04 | Stoichiometry governs states behind SOT/DMI | 2 | Unsupported | Major | High |
+| E-04 | Stoichiometry governs states behind SOT/DMI | 2 | Partially Supported | Major | High |
 | E-05 | Design pathway for devices | 2 | Unsupported | Minor | High |
 | E-06 | Phase segregation not always considered | 1 | Supported | none | Medium |
 | E-07 | Alloys prone to separation; disorder aids SOT | 2 | Cannot Evaluate | Minor | Low |
@@ -147,7 +147,7 @@ No Critical findings. Most decisive first:
 | F-01 | "x>5" not synthesized | 1 | Partially Supported | Cosmetic | Medium |
 | F-02 | Fig. 2 caption panel letters | 1 | Contradicted | Cosmetic | High |
 
-Counts: 15 Supported, 10 Partially Supported, 4 Unsupported, 3 Contradicted, 3 Cannot Evaluate (35 claims).
+Counts: 15 Supported, 12 Partially Supported, 3 Unsupported, 2 Contradicted, 3 Cannot Evaluate (35 claims).
 
 ## Appendix B: Sources
 

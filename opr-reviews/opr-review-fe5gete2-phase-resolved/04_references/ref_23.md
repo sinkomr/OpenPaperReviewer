@@ -41,6 +41,6 @@ Supports in part: the paper cites it only as background, and the source contains
 
 ## 7. Consequence
 
-E-01 judged Contradicted (Major) on this basis; D-02 and D-06 use it as context for gradual, Kondo-like changes near 100 K.
+E-01 judged Partially Supported (Major): contradicted in its general reading, standing only for the Fe5GeTe2/Fe4GeTe2 distinction; D-02 and D-06 use it as context for gradual, Kondo-like changes near 100 K.
 
 Citation id in the citations table: C-001

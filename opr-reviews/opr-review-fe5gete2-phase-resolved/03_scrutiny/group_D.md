@@ -22,7 +22,7 @@
 
 **Claim (verbatim).** "some of these features abruptly vanish between 100 K and 125 K" (p.4); caption: "abruptly vanishes when heating through a magnetic transition at T≈100 K".
 
-**Internal evidence.** Temperature steps are 33–42 K (24, 68, 101, 143 K; 24, 57, 85, 125 K). At 101 K the MDC peak is already reduced, and at 85 K the ring in Fig. 3c is already faint, so the data are equally compatible with a gradual loss over 60–140 K. The paper itself says that determining the mechanism needs "much finer temperature steps near the transition" (p.5). The caption's T≈100 K differs from the text's 100–125 K (P-3).
+**Internal evidence.** Temperature steps are 28–44 K (24, 68, 101, 143 K; 24, 57, 85, 125 K). At 101 K the MDC peak is already reduced, and at 85 K the ring in Fig. 3c is already faint, so the data are equally compatible with a gradual loss over 60–140 K. The paper itself says that determining the mechanism needs "much finer temperature steps near the transition" (p.5). The caption's T≈100 K differs from the text's 100–125 K (P-3).
 
 **Literature.** Gao et al. [C-001] report a gradual, −log T scaling of near-E_F spectral weight in Fe5GeTe2, i.e. a smooth evolution.
 
