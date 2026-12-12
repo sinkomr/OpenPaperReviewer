@@ -486,7 +486,7 @@
 - **Location:** Conclusion, p. 7
 - **Type:** citation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (changed from yes in Phase 7: the title and abstract do not depend on the comparison with K2Ni(SeO3)2)
 - **Evidence offered in the paper:** no citation at this point; [33, 34] earlier in the text
 - **References cited for it:** [33], [34] (cited elsewhere for K2Ni(SeO3)2)
 - **Supplementary material:** not needed
@@ -497,7 +497,7 @@
 - **Location:** Conclusion, p. 7
 - **Type:** comparison
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (changed from yes in Phase 7: the title and abstract do not depend on the comparison with K2Ni(SeO3)2)
 - **Evidence offered in the paper:** A-02 with E-01 and E-04
 - **Depends on:** A-02, E-01, E-04
 - **Supplementary material:** not needed
@@ -554,4 +554,4 @@
 
 ## Note to the user after Phase 2
 
-48 claims in groups A (5), B (16), C (8), D (12), E (7); 11 marked headline. Cards: the seven core cards plus crystal-growth, XRD, specific heat, magnetometry, NMR/µSR, neutron scattering, phase transitions, exotic ground states, model fitting, large facilities, reproducibility across samples and cryogenic thermometry. Reading list: [33], [34], [46], [28]. No supplementary material is missing: the Supplementary Materials are appended to the arXiv PDF. (Automated run: recorded here and in the final report, not sent mid-run.)
+48 claims in groups A (5), B (16), C (8), D (12), E (7); 9 marked headline (11 before the Phase 7 correction of E-04 and E-05). Cards: the seven core cards plus crystal-growth, XRD, specific heat, magnetometry, NMR/µSR, neutron scattering, phase transitions, exotic ground states, model fitting, large facilities, reproducibility across samples and cryogenic thermometry. Reading list: [33], [34], [46], [28]. No supplementary material is missing: the Supplementary Materials are appended to the arXiv PDF. (Automated run: recorded here and in the final report, not sent mid-run.)

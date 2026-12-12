@@ -78,7 +78,7 @@ Supplied: the Supplementary Materials are appended to the PDF (pp. 11–15: Note
 5. "Conventional three-dimensional (3D) magnetic structure models fail to reproduce the neutron powder diffraction data" (abstract; Fig. S2). Tier 2.
 6. NPD data "are instead well described by a layer-disordered 120° magnetic structure with uncorrelated interlayer stacking" (abstract; Fig. 5c). Tier 2–3.
 7. The 2D magnetism is "realized in a 3D crystal structure, without requiring crystallographic site mixing ... or stacking faults" (p. 7). Tier 2.
-8. Enlarged interlayer spacing relative to K2Ni(SeO3)2 "is associated with a further suppression of interlayer correlations", in contrast to K2Ni(SeO3)2 where "weak interlayer coupling is sufficient to stabilize coherent magnetic order" (Conclusion). Tier 2.
+8. (Listed here at Phase 0; in Phase 7 judged not a headline claim, because the title and abstract do not depend on it.) Enlarged interlayer spacing relative to K2Ni(SeO3)2 "is associated with a further suppression of interlayer correlations", in contrast to K2Ni(SeO3)2 where "weak interlayer coupling is sufficient to stabilize coherent magnetic order" (Conclusion). Tier 2.
 9. "These results establish Rb2Ni(SeO3)2 as a model platform ..." (abstract). Tier 2.
 
 ## 9. Open questions

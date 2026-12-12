@@ -71,7 +71,7 @@ Reciprocal-space conversions used below (single-crystal cell a = 5.5147 Å, c = 
 
 **Internal evidence.** Table S3 lists Γ1 and Γ2 for k = (1/3,1/3,0); Γ1 gives no intensity at (1/3,1/3,0); Γ2 (collinear) and iΓ1 + Γ2 (120°) were refined (Fig. S2b,d). The insets show calculated peaks that are narrow and, for iΓ1 + Γ2, include a second peak near 0.83 Å⁻¹ absent from the data; neither reproduces the broad asymmetric profile. The visual failure is clear. No agreement factors for the magnetic region are given (P-44), and it is not said whether peak widths were fixed at resolution for these refinements.
 
-**Literature.** Symmetry analysis follows the standard FullProf/BasIreps route [47] (record checked; not opened).
+**Literature.** Symmetry analysis uses BasIreps in FullProf, the paper's ref. [47]; no outside source is needed for the observation.
 
 **Alternatives.** None needed for the observation.
 
@@ -88,7 +88,7 @@ Reciprocal-space conversions used below (single-crystal cell a = 5.5147 Å, c = 
 
 **Claim (verbatim).** "This indicates that conventional 3D long-range magnetic order cannot adequately describe the experimental results." (p. 6)
 
-**Internal evidence.** Only 3D models with k = (1/3,1/3,0) were refined. A 3D order with a non-zero out-of-plane component (e.g. k = (1/3,1/3,1/2) or (1/3,1/3,3/2) in hexagonal L units) would place single-crystal peaks outside the scanned L = ±0.3 window. Such models would, however, give discrete resolution-limited powder peaks (for example near 0.776 and 0.903 Å⁻¹ from √(0.760² + (L·0.327)²)), not the continuous tail from 0.76 to about 0.9 Å⁻¹ seen in Fig. 5(c); the data show no peak at 0.90 Å⁻¹. Together with the flat L scan (D-03), the evidence against any coherent 3D order is strong, even though the paper does not argue it beyond k = (1/3,1/3,0).
+**Internal evidence.** Only 3D models with k = (1/3,1/3,0) were refined. A 3D order with a non-zero out-of-plane component (e.g. k = (1/3,1/3,1/2) or (1/3,1/3,3/2) in hexagonal L units) would place single-crystal peaks outside the scanned L = ±0.3 window. Such models would, however, give discrete resolution-limited powder peaks (for example near 0.777 and 0.904 Å⁻¹ from √(0.760² + (L·0.327)²)), not the continuous tail from 0.76 to about 0.9 Å⁻¹ seen in Fig. 5(c); the data show no peak near 0.90 Å⁻¹. Together with the flat L scan (D-03), the evidence against any coherent 3D order is strong, even though the paper does not argue it beyond k = (1/3,1/3,0).
 
 **Alternatives.** 3D order with a finite but short interlayer correlation length is not "long-range" and is outside this claim (see E-01).
 

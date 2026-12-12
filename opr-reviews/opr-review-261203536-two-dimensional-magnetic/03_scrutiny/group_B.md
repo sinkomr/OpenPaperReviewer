@@ -133,7 +133,7 @@ Re-read before writing: pp. 3–4, Fig. 2 (rendered at 220 dpi), Fig. 3 (rendere
 
 **Claim (verbatim).** "a spin-1 TLAF with weak easy-plane anisotropy, placing it close to the Heisenberg limit." (p. 2)
 
-**Internal evidence.** χab exceeds χc below about 20 K (Fig. 3a,b,e,f) and M(7 T) is slightly larger for H ∥ ab (Fig. 3c,d); µeff is nearly equal along the two directions. The difference is small. The absolute susceptibility of Sample A and Sample B differs by more than the anisotropy: at 10 K and 0.1 T, χab ≈ 1.49 × 10⁻² (Sample A, Fig. 3a) against 1.66 × 10⁻² emu Oe⁻¹ mol⁻¹ (Sample B, Fig. 3e), and χc ≈ 1.25 × 10⁻² against 1.53 × 10⁻² at the maximum (Fig. 3b vs 3f), i.e. 11–20% between samples (P-33).
+**Internal evidence.** χab exceeds χc below about 20 K (Fig. 3a,b,e,f) and M(7 T) is slightly larger for H ∥ ab (Fig. 3c,d); µeff is nearly equal along the two directions. The difference is small. The absolute susceptibility of Sample A and Sample B differs by more than the anisotropy: at 10 K and 0.1 T, χab ≈ 1.49 × 10⁻² (Sample A, Fig. 3a) against 1.66 × 10⁻² emu Oe⁻¹ mol⁻¹ (Sample B, Fig. 3e), and χc ≈ 1.27 × 10⁻² against 1.53 × 10⁻² at the maximum (Fig. 3b vs 3f), i.e. 11–22% between samples (P-33).
 
 **Literature.** The concurrent study of the same compound reports the opposite sign: "The magnetic susceptibility of Rb2Ni(SeO3)2 exhibits an easy-axis anisotropy with gc > gab" [C-003], with M also larger for H ∥ c. The paper cites that study in its Note added but does not comment on the disagreement.
 
