@@ -1,6 +1,6 @@
 # Reference [43]: Roychowdhury et al., PNAS 121, e2401970121 (2024)
 
-**Why it is on the reading list.** High priority in Phase 1; sole source for the AHC and topological-Hall claims (F-03 to F-08, F-11); the Major verdict on F-08 rests on it.
+**Why it is on the reading list.** High priority in Phase 1; sole source for the AHC and topological-Hall claims (F-03 to F-08, F-11); the Critical finding on F-08 was checked against it.
 
 ## 1. Record
 

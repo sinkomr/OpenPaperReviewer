@@ -20,7 +20,7 @@ This paper is a review of earlier work by the authors and others: every figure i
 
 **What standard practice requires.** Fit window, how Tc was fixed, background, and the sensitivity of β to these choices (T-MODEL-FITTING 1, 6, 7; CL-PHASE-TRANSITIONS 5). Collapse with free or independently fixed exponents, and the quality of collapse shown. [C-003] reports β = 0.321(3) for 9-11.6 K and only "reasonable data collapse close to T2"; [C-012] shows that 3D XY in a related pyrochlore was argued with β = 0.33(2) plus symmetry arguments, not β alone.
 
-**Assessment.** Gap. β moves by about 9 of its own standard errors between windows (0.321 versus 0.342), more than the 1.3σ separating 0.342 from 3D XY, and 3D Ising (0.326) lies within the window spread. The review drops this. The collapse is described, not shown, with exponents imposed.
+**Assessment.** Gap. β moves by 0.021 between windows (0.321(3) versus 0.342(5)), seven times the smaller uncertainty, while 0.342 is only 1.3 of its standard errors from 3D XY (0.3485); 3D Ising (about 0.326) lies inside the window spread. The review drops this. The collapse is described, not shown, with exponents imposed.
 
 **Claims affected.** D-05, D-06, D-07, D-09, D-10.
 
