@@ -107,7 +107,7 @@ Passages re-read: Secs. 3.1-3.2, pp. 12-14; Sec. 4, p. 16; Figs. 7 and 8 (viewed
 **Strongest reading.** Below about 3.4 T the Hall signal contains a component not captured by an ordinary term plus an anomalous term proportional to M (F-07). Its topological origin is not established.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 8(c); Sec. 3.3 and Fig. 9(b); Fig. 7(a); C-001
 - **Would settle it:** Refit the Hall data with plateau-dependent anomalous coefficients and show whether a residual remains; identify a non-coplanar component or a momentum-space mechanism for it.

@@ -78,9 +78,9 @@
 
 **What standard practice requires.** Quantities obtained in different ways agree in scale (C-CONSISTENCY 1, 2).
 
-**Assessment.** Mixed. Sound: optical and dc σ agree within about 35 % with the same trend; the high-field Hall slope (n ≈ 1.4×10¹⁸ cm⁻³) and ρ (4-8 mΩ cm) are consistent with μ ~ 10³ cm² V⁻¹ s⁻¹. Gaps: the 2 K three-band Hall parameters overstate σ_xx about 6-7 times (B-11); the optical n/m* rises on cooling while the two-band Hall n_h rises on warming between 4 and 30-50 K, a disagreement not discussed (B-02); the abstract says both AMR components change sign, the figure shows only C4 doing so (C-04); the measured optical range ends at 2.23 eV but a 2.4 eV "gap" is quoted (D-11); the free-ion moment is mis-stated (A-04).
+**Assessment.** Mixed. Sound: optical and dc σ agree within about 35 % with the same trend; the high-field Hall slope (n ≈ 1.4×10¹⁸ cm⁻³) and ρ (4-8 mΩ cm) are consistent with μ ~ 10³ cm² V⁻¹ s⁻¹. Gaps: the 2 K three-band Hall parameters overstate σ_xx about 6-7 times (B-11); the optical n/m* rises on cooling while the two-band Hall n_h rises on warming between 4 and 30-50 K, a disagreement not discussed (B-02); the abstract says both AMR components change sign, the figure shows only C4 doing so (C-09); the measured optical range ends at 2.23 eV but a 2.4 eV "gap" is quoted (D-11); the free-ion moment is mis-stated (A-04).
 
-**Claims affected.** A-04, B-02, B-11, C-04, D-11.
+**Claims affected.** A-04, B-02, B-11, C-09, D-11.
 
 **What would close it.** Reconciling Hall, optical and dc carrier estimates on the same crystal; correcting the abstract.
 
@@ -102,13 +102,13 @@
 |---|---|---|---|
 | P-1 | Data availability | departs | Topic 8 |
 | P-2 | Analysis repeatable | not enough detail to tell | Topics 3, 5; C-03 |
-| P-3 | Same value everywhere | departs | C-01, C-04, D-11; Topic 7 |
+| P-3 | Same value everywhere | departs | C-01, C-09, D-11; Topic 7 |
 | P-4 | Derived numbers recompute | departs | A-04, B-11, D-04; Topic 7 |
 | P-5 | Figures match text | departs | C-01; Fig. 2 caption (no panel d), Fig. 4 legend, Fig. S5 panel letters |
 | P-6 | Control for AMR and 4 T feature | departs | C-06; Topic 2 |
 | P-7 | Alternatives tested by measurement | departs | B-07, B-09, C-06, C-07; Topics 3, 4 |
 | P-8 | Independent lines of evidence | departs | C-08, D-10, F-02 |
-| P-9 | Conclusions match body | departs | C-04 (abstract), F-02, F-04 |
+| P-9 | Conclusions match body | departs | C-09 (abstract), F-02, F-04 |
 | P-10 | Values beyond established limits | departs | B-05 (α ~ 10⁶) |
 | P-11 | Processing described, robust | not enough detail to tell | Topic 5 |
 | P-12 | Number of crystals, which crystal | departs | Topic 1 |
@@ -130,7 +130,7 @@
 | P-28 | WAL regime | departs | B-05; Topic 4 |
 | P-29 | Two-fold AMR allowed by symmetry | departs | C-06, E-06; Topic 2 |
 | P-30 | Internal field, demagnetization | not enough detail to tell | C-06; Topic 2 |
-| P-31 | AMR fit phases, residuals | departs | C-03, C-04 |
+| P-31 | AMR fit phases, residuals | departs | C-03, C-04, C-09 |
 | P-32 | AFM transition sharp, bulk, field scale | complies | A-03, A-07, A-09 |
 | P-33 | Sample temperature at 2 K | not enough detail to tell | B-04 (2 K vs 2.5 K LMR) |
 | P-34 | Other origins of negative MR; Dirac/Weyl at E_F | complies | B-06 (negative MR); D-08, D-10 (Dirac at E_F: the paper hedges appropriately) |

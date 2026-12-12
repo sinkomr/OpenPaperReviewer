@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-Six groups, 52 claims (D-10 was split into D-10 and D-12 during Phase 3). Locations give the section and the printed page of the main text (pp. 1-10) or of the Supplementary Information (SI pp. 1-8).
+Six groups, 53 claims (D-10 was split into D-10 and D-12 during Phase 3, and C-04 into C-04 and C-09 during Phase 7). Locations give the section and the printed page of the main text (pp. 1-10) or of the Supplementary Information (SI pp. 1-8).
 
 ## Group A: Samples and thermodynamic properties
 
@@ -266,6 +266,19 @@ Six groups, 52 claims (D-10 was split into D-10 and D-12 during Phase 3). Locati
 - **Depends on:** C-03
 - **Supplementary material:** fully needed, available
 - **Checklist items:** P-3, P-13, P-31
+- **Scope:** the four-fold (C4) part of the sentence only. Split in Phase 7: the two-fold (C2) part is C-09, because the two parts receive different verdicts.
+
+### C-09
+- **Text (verbatim):** "At 2 K, the two-fold component and four-fold component exhibits a pronounced evolution with magnetic field. In particular, both component changes sign around 4 T"
+- **Location:** III.C, p. 5; abstract ("both of which change sign near magnetic field of 4 T at 2 K"); Fig. S4(c)
+- **Type:** observation
+- **Tier:** 2
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. S4(c), Fig. 3(b)-(g)
+- **Depends on:** C-03
+- **Supplementary material:** fully needed, available
+- **Checklist items:** P-3, P-13, P-31
+- **Scope:** the two-fold (C2) part of the sentence only (split from C-04 in Phase 7).
 
 ### C-05
 - **Text (verbatim):** "at T = 4 K, the four-fold symmetry evolves gradually with increasing magnetic field without undergoing a sign change, remaining positive for all magnetic fields"
@@ -294,8 +307,8 @@ Six groups, 52 claims (D-10 was split into D-10 and D-12 during Phase 3). Locati
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** yes
-- **Evidence offered in the paper:** C-04, C-06, A-09
-- **Depends on:** C-04, C-06
+- **Evidence offered in the paper:** C-04, C-09, C-06, A-09
+- **Depends on:** C-04, C-09, C-06
 - **Supplementary material:** partly needed, available
 - **Checklist items:** P-7, P-29, P-30, P-32
 
@@ -571,14 +584,14 @@ Six groups, 52 claims (D-10 was split into D-10 and D-12 during Phase 3). Locati
 |---|---|
 | Abstract 1: "We report a combined study of the magnetic…" (orders at 2.2 K) | A-03 |
 | Abstract 2: "The electrical resistivity exhibits semiconductor-like behavior and the Hall response…" | B-01, B-08, B-09, B-10 |
-| Abstract 3: "Angular magnetoresistance measurements revealed occurrence of two-fold and four-fold…" | C-02, C-04, C-07 |
+| Abstract 3: "Angular magnetoresistance measurements revealed occurrence of two-fold and four-fold…" | C-02, C-04, C-09, C-07 |
 | Abstract 4: "The optical spectroscopy revealed a temperature-dependent plasma edge…" | D-01, D-04, D-05 |
 | Abstract 5: "In contrast to the characteristic feature of three-dimensional Dirac…" | D-07 |
 | Abstract 6: "The results of ab-initio electronic band structure calculations revealed…" | E-01, E-04, E-05 |
 | Abstract 7: "DyPtSb was characterized as a multi-band low-carrier antiferromagnet…" | F-01, F-02 |
 | Sec. V: "The nonlinear Hall response below about 100 K clearly shows…" | B-08, B-09 |
 | Sec. V: "Our analysis further indicates that multiple carrier pockets…" | B-10, F-01 |
-| Sec. V: "An additional feature appears near 4 T in the AFM state…" | B-03, C-04, C-07 |
+| Sec. V: "An additional feature appears near 4 T in the AFM state…" | B-03, C-04, C-09, C-07 |
 | Sec. V: "The fact that the same characteristic field appears in two independent…" | C-06, C-08 |
 | Sec. V: "Although the present calculations do not explicitly follow… they show that the bands near the Fermi level are highly sensitive…" | E-05, E-06 |
 | Sec. V: "The optical conductivity does not show the nearly linear frequency dependence…" | D-07, D-10, D-12 |
@@ -599,4 +612,4 @@ Six groups, 52 claims (D-10 was split into D-10 and D-12 during Phase 3). Locati
 
 ## Note to the user (written into the report, as the run is automated)
 
-52 claims in six groups after the Phase 3 split (A thermodynamics 9, B transport and Hall 12, C angular MR 8, D optics 12, E calculations 7, F synthesis 4); 20 are marked headline. Cards selected as listed in Phase 1. Reading list: [46], [52], [51], [53], [16]. The Supplementary Information is appended to the PDF; nothing the main text cites from it is missing.
+53 claims in six groups after the Phase 3 and Phase 7 splits (A thermodynamics 9, B transport and Hall 12, C angular MR 9, D optics 12, E calculations 7, F synthesis 4); 21 are marked headline. Cards selected as listed in Phase 1. Reading list: [46], [52], [51], [53], [16]. The Supplementary Information is appended to the PDF; nothing the main text cites from it is missing.

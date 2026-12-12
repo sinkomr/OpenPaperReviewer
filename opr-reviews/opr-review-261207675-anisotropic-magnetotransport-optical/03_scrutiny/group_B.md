@@ -117,7 +117,7 @@ Passages re-read: II.A (p. 2), III.B (pp. 3-5), III.D (pp. 7-8), V (p. 10), Fig.
 **Strongest reading.** The low-temperature Hall response is strongly nonlinear, and the high-field slope gives an apparent hole-like carrier density of order 10¹⁸ cm⁻³ (recomputed: ρ_xy ≈ 4 mΩ cm at 9 T gives R_H ≈ 4.4×10⁻⁶ m³ C⁻¹, n ≈ 1.4×10¹⁸ cm⁻³). Whether the nonlinearity comes from several carrier types or from an anomalous Hall term is not established.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 2(d); Fig. 1(c); S3, Eq. S2 (no anomalous term)
 - **Would settle it:** A fit of ρ_xy(B) at 2-30 K to R_0B + R_sM(B) with the measured M(B), compared with a simultaneous two-band fit of σ_xx and σ_xy.
@@ -188,4 +188,4 @@ Passages re-read: II.A (p. 2), III.B (pp. 3-5), III.D (pp. 7-8), V (p. 10), Fig.
 
 - Verdicts: 5 Supported, 1 Partially Supported, 5 Unsupported, 1 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: B-03 (C-06), B-07 (C-06, C-08), B-09 (D-10, F-01, F-02), B-11 (D-12), B-12 (C-08)
-- Registry changes made in this phase: none
+- Registry changes made in this phase: none. In Phase 7 the severity of the headline claim judged Unsupported here was set to Critical (see 07_verification.md).

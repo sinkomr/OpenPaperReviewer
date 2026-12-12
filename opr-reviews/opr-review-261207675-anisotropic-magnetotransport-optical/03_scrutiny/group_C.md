@@ -52,22 +52,38 @@ A symmetry point used in several blocks below: with the current along [010] and 
 - **Basis:** paper: Fig. S4(a)
 - **Would settle it:** Showing residuals and adding higher harmonics, with the phases' treatment stated.
 
-### C-04: Both C2 and C4 change sign near 4 T at 2 K
+### C-04: C4 changes sign near 4 T at 2 K (four-fold part of the sentence)
 
-**Claim (verbatim).** "At 2 K, the two-fold component and four-fold component exhibits a pronounced evolution with magnetic field. In particular, both component changes sign around 4 T" (III.C, p. 5; abstract: "both of which change sign near magnetic field of 4 T at 2 K")
+**Claim (verbatim).** "At 2 K, the two-fold component and four-fold component exhibits a pronounced evolution with magnetic field. In particular, both component changes sign around 4 T" (III.C, p. 5; abstract: "both of which change sign near magnetic field of 4 T at 2 K"). This block judges the four-fold part; the two-fold part is C-09 (split in Phase 7, because the two parts take different verdicts).
 
-**Internal evidence.** Fig. S4(c), the figure the text cites for this statement, plots C4 (left axis) and C2 (right axis) at 2 K. C4 goes from about −0.07 mΩ cm (2-3 T) through about 0 (4 T) to +0.24 mΩ cm (9 T): a sign change near 4 T, consistent with the four-fold maxima moving from about 45° to 0°/90° in Fig. 3(b)-(g). C2 takes the values about −0.085, −0.125, −0.12, −0.14, −0.145, −0.143 mΩ cm: negative at every field, with its right-hand axis running from −0.08 to −0.15 and no zero. The polar plots agree: at every field from 2 to 9 T the 2 K pattern has its larger lobe along θ = 90° rather than 0°. So the two-fold component does not change sign. Sec. IV states only "the sign reversal of the four-fold contribution around 4 T", so the paper is internally inconsistent. Whether a sign change of C4 is defined at all depends on the phase ϕ4 being fixed, which is not stated; the shift of the four-fold maxima by 45° supports a genuine sign change if ϕ4 = 0.
+**Internal evidence.** Fig. S4(c), the figure the text cites, plots C4 (left axis) and C2 (right axis) at 2 K. C4 goes from about −0.07 mΩ cm (2-3 T) through about 0 (4 T) to +0.24 mΩ cm (9 T): a sign change near 4 T, consistent with the four-fold maxima moving from about 45° to 0°/90° in Fig. 3(b)-(g). Sec. IV states "the sign reversal of the four-fold contribution around 4 T". Whether a sign change of C4 is defined at all depends on the phase ϕ4 being fixed, which is not stated; the 45° shift of the four-fold maxima supports a genuine sign change if ϕ4 = 0.
 
 **Literature.** Not applicable.
 
-**Alternatives.** None for C2: the paper's own figure shows no sign change.
+**Alternatives.** None for the observation itself; its interpretation is C-06 to C-08.
 
-**Standard practice.** Consistent statements across abstract, text and figure; uncertainties on C2 and C4 (P-3, P-13, P-31).
+**Standard practice.** Uncertainties on C4 and the treatment of ϕ4 should be given (P-3, P-13, P-31); they are not, but the change from about −0.07 to +0.24 mΩ cm is large compared with the scatter of the points.
 
-**Strongest reading.** At 2 K the four-fold component changes sign near 4 T; the two-fold component stays negative at all fields.
+- **Verdict:** Supported
+- **Severity:** none
+- **Confidence:** High
+
+### C-09: C2 changes sign near 4 T at 2 K (two-fold part of the sentence)
+
+**Claim (verbatim).** "At 2 K, the two-fold component and four-fold component exhibits a pronounced evolution with magnetic field. In particular, both component changes sign around 4 T" (III.C, p. 5; abstract: "both of which change sign near magnetic field of 4 T at 2 K"). This block judges the two-fold part (split from C-04 in Phase 7).
+
+**Internal evidence.** In Fig. S4(c), C2 takes the values about −0.085, −0.125, −0.12, −0.14, −0.145, −0.143 mΩ cm at 2, 3, 4, 5, 7, 9 T: negative at every field, with its right-hand axis running from −0.08 to −0.15 and no zero. The polar plots agree: at every field from 2 to 9 T the 2 K pattern has its larger lobe along θ = 90° rather than 0° (Fig. 3(b)-(g)). Sec. IV mentions only "the sign reversal of the four-fold contribution", so the paper is internally inconsistent.
+
+**Literature.** Not applicable.
+
+**Alternatives.** None: the paper's own figure shows no sign change of C2.
+
+**Standard practice.** Consistent statements across abstract, text and figure; uncertainties on C2 (P-3, P-13, P-31).
+
+**Strongest reading.** The two-fold component stays negative at all fields at 2 K; only its magnitude grows, from about 0.085 to 0.145 mΩ cm, mostly between 2 and 3 T.
 
 - **Verdict:** Contradicted
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** High
 - **Basis:** paper: Fig. S4(c); Fig. 3(b)-(g); Sec. IV p. 9 ("sign reversal of the four-fold contribution")
 - **Would settle it:** A table of C2 and C4 with uncertainties at 2 K, and correction of the abstract and Sec. III.C.
@@ -95,9 +111,9 @@ A symmetry point used in several blocks below: with the current along [010] and 
 **Strongest reading.** At 2 K the four-fold AMR changes sign near the field of the TMR minimum; at 4 K the TMR minimum persists without the AMR sign change, so the two are not shown to be linked.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
-- **Blocked by:** C-04
+- **Blocked by:** C-09
 - **Basis:** paper: Fig. 2(b) (2 K and 4 K); Fig. S4(c),(d); Fig. 1(d) inset; C-007
 - **Would settle it:** AMR and MR at several temperatures between 2 and 10 K on the same crystal, showing whether the C4 sign change tracks the MR minimum, plus AMR on a second crystal of different shape.
 
@@ -105,7 +121,7 @@ A symmetry point used in several blocks below: with the current along [010] and 
 
 **Claim (verbatim).** "suggesting a field-induced modification of the electronic structure near the crossover from the antiferromagnetic to the spin-polarized regime." (Abstract; IV p. 9; V p. 10: "An additional feature appears near 4 T in the AFM state")
 
-**Internal evidence.** The evidence offered is C-04 and C-06. C-04 is half contradicted (C2 has no sign change). The AFM state at 2 K is suppressed above about 3 T (Fig. 1(d) inset), so "near 4 T in the AFM state" (Sec. V) conflicts with the paper's own heat capacity; the abstract's "near the crossover" is closer to the data. The MR feature near 4 T is also present at 4 K, above T_N (Fig. 2(b)), so it is not tied to the AFM crossover. No band-structure quantity is measured as a function of field (no quantum oscillations, no field-dependent Hall density shown).
+**Internal evidence.** The evidence offered is C-04, C-09 and C-06. C-04 (the C4 sign change) stands; C-09 (the C2 sign change) is contradicted. The AFM state at 2 K is suppressed above about 3 T (Fig. 1(d) inset), so "near 4 T in the AFM state" (Sec. V) conflicts with the paper's own heat capacity; the abstract's "near the crossover" is closer to the data. The MR feature near 4 T is also present at 4 K, above T_N (Fig. 2(b)), so it is not tied to the AFM crossover. No band-structure quantity is measured as a function of field (no quantum oscillations, no field-dependent Hall density shown).
 
 **Literature.** None cited for this inference.
 
@@ -116,9 +132,9 @@ A symmetry point used in several blocks below: with the current along [010] and 
 **Strongest reading.** At 2 K the four-fold AMR changes sign near 4 T, close to the field where the AFM order is suppressed; this is consistent with a field-driven change in the magnetic state, and a change of the electronic structure is one possible but untested reading.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
-- **Blocked by:** C-04, C-06
+- **Blocked by:** C-09, C-06
 - **Basis:** paper: Fig. 1(d) inset; Fig. 2(b); Fig. S4(c),(d)
 - **Would settle it:** Shubnikov-de Haas or Hall-density measurements across 3-5 T at 2 K compared with 4-10 K.
 
@@ -137,7 +153,7 @@ A symmetry point used in several blocks below: with the current along [010] and 
 **Strongest reading.** A field scale near 4 T appears in ρ_xx at 2 K; its origin is not identified.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Blocked by:** C-06, B-12
 - **Basis:** paper: Fig. 2(b); Fig. S4(c),(d); S3
@@ -145,6 +161,6 @@ A symmetry point used in several blocks below: with the current along [010] and 
 
 ## Group C summary
 
-- Verdicts: 2 Supported, 2 Partially Supported, 3 Unsupported, 1 Contradicted, 0 Cannot Evaluate
+- Verdicts: 3 Supported, 2 Partially Supported, 3 Unsupported, 1 Contradicted, 0 Cannot Evaluate (9 claims after the Phase 7 split of C-04)
 - Claims that other groups depend on: C-02 (E-06), C-06 and C-08 (F-02)
-- Registry changes made in this phase: none
+- Registry changes made in this phase: none. In Phase 7, C-04 was split into C-04 (C4, Supported) and C-09 (C2, Contradicted), and the severities of C-06, C-07, C-08 and C-09 were set to Critical (see 07_verification.md).

@@ -38,7 +38,7 @@ Passages re-read: abstract; V (p. 10).
 **Strongest reading.** DyPtSb is a low-carrier conductor whose MR and AMR change character near 3-4 T at 2-4 K; whether this reflects multiband conduction and a field-induced electronic change, or magnetic scattering and an anomalous Hall term, is not determined.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Blocked by:** B-09, C-06, C-08, E-06
 - **Basis:** paper: Figs. 2(b),(d), S3, S4; Sec. V
@@ -89,4 +89,4 @@ Passages re-read: abstract; V (p. 10).
 
 - Verdicts: 0 Supported, 2 Partially Supported, 2 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: none
-- Registry changes made in this phase: none
+- Registry changes made in this phase: none. In Phase 7 the severity of the headline claim judged Unsupported here was set to Critical (see 07_verification.md).

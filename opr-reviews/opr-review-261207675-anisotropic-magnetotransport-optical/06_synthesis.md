@@ -24,7 +24,7 @@ The paper reports magnetization, heat capacity, resistivity, magnetoresistance (
 
 - **Magnetic order and thermodynamics.** Antiferromagnetic order at T_N ≈ 2.2 K from a χ cusp and a bulk λ anomaly in C(T), suppressed by about 3 T (A-03, A-07, A-09); a field-induced transition near 0.8 T at 2 K (A-05); composition close to 1:1:1 and oriented single crystals (A-01, A-02). The effective moment (10.41 μB) is consistent with Dy³⁺ (A-04, with a corrected reference value).
 - **Transport phenomenology.** ρ(T) rises on cooling to a maximum near 30-40 K and then falls (B-01); MR at 2-4 K has a positive low-field peak, a negative region and an upturn above about 4 T (B-03, B-04); negative MR appears in both transverse and longitudinal geometries, which makes a chiral-anomaly origin unlikely (B-06); the Hall resistivity is strongly nonlinear at low temperature and its high-field slope gives an apparent carrier density of order 10¹⁸ cm⁻³ (B-08; recomputed in B-09). MR and Hall data were properly symmetrized and antisymmetrized.
-- **AMR phenomenology.** Two-fold and four-fold components are present (C-02); at 2 K the four-fold component changes sign near 4 T, and at 4 K it does not (C-04 in its narrower form, C-05).
+- **AMR phenomenology.** Two-fold and four-fold components are present (C-02); at 2 K the four-fold component changes sign near 4 T, and at 4 K it does not (C-04, C-05).
 - **Optics.** A far-infrared plasma edge (D-01) whose screened plasma frequency rises from about 230 to 278 cm⁻¹ on cooling, opposite to GdPtBi (D-02, D-05; confirmed against [46]); a Drude-derived σ_dc that follows the transport trend (D-04); no linear-in-frequency σ1 at low energy, in contrast with GdPtBi and TaAs (D-07). The use of a gold coating on the sample as reference and of Tanner's x-ray-function extrapolation is good practice (Topic 5).
 - **Calculations.** As computed: MBJGGA gives a 27 meV trivial gap, GGA an inverted zero-gap state, 1 % compression a 0.25 eV gap, the FM phase partial inversion, and the bands depend on magnetization direction (E-02 to E-05). Reporting two functionals and a lattice-parameter variation makes the sensitivity of the band order transparent.
 
@@ -32,23 +32,23 @@ The paper reports magnetization, heat capacity, resistivity, magnetoresistance (
 
 ### 3.1 Critical
 
-None. No headline claim fails outright; each has a narrower form that stands.
+Four headline conclusions do not stand as written. For each, what remains is a description of the data with the interpretation removed, not a narrower form of the same claim.
+
+**K1. The abstract misstates the AMR result (C-09, Contradicted).** The abstract and Sec. III.C say both the two-fold (C2) and four-fold (C4) components change sign near 4 T at 2 K. Fig. S4(c), cited for this, shows C2 negative at every field (about −0.085 to −0.145 mΩ cm on an axis with no zero), and the polar plots in Fig. 3(b)-(g) keep their larger lobe at θ = 90° throughout. Sec. IV mentions only the four-fold sign reversal. Only C4 changes sign (C-04, Supported). Resolve: correct the abstract and text, and tabulate C2, C4 with uncertainties and the treatment of the phases ϕ2, ϕ4.
+
+**K2. The "characteristic field near 4 T" is not shown to be an electronic-structure scale, nor an AFM-state feature (C-06, C-07, C-08; with B-07, Major).** The MR minimum and upturn near 4 T occur at 4 K as well as 2 K (Fig. 2(b)), and the AFM state at 2 K is already suppressed above about 3 T (Fig. 1(d) inset), contrary to Sec. V's "near 4 T in the AFM state". At 4 K the MR minimum is present but C4 does not change sign, so the coincidence between MR and AMR holds at one temperature only. The upturn has an ordinary explanation (negative spin-disorder MR saturating as the Dy moments polarize, leaving positive orbital MR), which the paper calls "unexpected" but does not test; the minimum moves to higher field with temperature, as paramagnetic polarization would. No band-structure quantity is measured as a function of field. Resolve: fit MR(B,T) with a magnetization-driven term plus an orbital term fixed by the Hall mobilities; quantum oscillations or constrained Hall densities across 3-5 T.
+
+**K3. Multiband carriers with electron and hole pockets are not established from the Hall data (B-09; with B-12, Major, and B-10, B-11).** The Hall analysis fits σ_xy alone with an ordinary multiband form and no anomalous term, in a compound whose magnetization is large and nonlinear in the same field range and whose relatives (DyPtBi, DyPdBi, cited by the paper) show large anomalous Hall effects. An anomalous term of opposite sign to the ordinary one reproduces the observed negative-then-positive ρ_xy. The 2 K three-band parameters imply ρ ≈ 0.65 mΩ cm, against the measured ≈ 4.3 mΩ cm (B-11, Contradicted). The switch from three to two bands between 2 and 4 K, for σ_xy curves of nearly the same shape, is offered as evidence of reconstruction without residuals, uncertainties or a model-comparison test (B-12). Resolve: fit ρ_xy = R_0B + R_sM(B) with the measured M(B), then fit σ_xx and σ_xy together.
+
+**K4. The overall conclusion does not follow from its inputs (F-02; with F-01, Major, and F-04, Minor).** "These observations show that the transport properties ... are governed by the combined influence of multiband conduction and magnetic-field-induced evolution of the electronic states" rests on K2, K3 and E-06 (M1 below). The descriptive statement (a low-carrier antiferromagnet whose MR and AMR change character near 3-4 T) stands, and F-01 stands in that narrower form; the generalization to Sb-based half-Heuslers as a class (F-04) rests on one compound and calculations. Resolve: as for K2 and K3.
 
 ### 3.2 Major
 
-**M1. The abstract misstates the AMR result (C-04, Contradicted).** The abstract and Sec. III.C say both the two-fold (C2) and four-fold (C4) components change sign near 4 T at 2 K. Fig. S4(c), cited for this, shows C2 negative at every field (about −0.085 to −0.145 mΩ cm on an axis with no zero), and the polar plots in Fig. 3(b)-(g) keep their larger lobe at θ = 90° throughout. Sec. IV mentions only the four-fold sign reversal. Only C4 changes sign. Resolve: correct the abstract and text, and tabulate C2, C4 with uncertainties and the treatment of the phases ϕ2, ϕ4.
+**M1. The two-fold AMR component cannot be intrinsic in the stated geometry, and the calculations cannot explain it (E-06; bears on C-06).** With I ∥ [010] and B in the (010) plane, B ∥ [001] and B ∥ [100] are equivalent under the cubic point group (with Onsager's relation), so an ideal crystal gives a 90°-periodic ρ(θ). The two-fold component nevertheless dominates at 4 K, above T_N (Fig. S4(b),(d)). It must come from sample shape and demagnetizing field (μ0M ≈ 1 T here), current distribution, misorientation or strain, none of which is discussed, and sample dimensions are not given. The magnetization-direction dependence of the bands (Fig. 7) can at most contribute to the four-fold part, and no transport quantity was computed. Resolve: AMR on a second crystal of different shape, a control well above T_N, and a calculated AMR.
 
-**M2. The two-fold AMR component cannot be intrinsic in the stated geometry, and the calculations cannot explain it (C-06, E-06).** With I ∥ [010] and B in the (010) plane, B ∥ [001] and B ∥ [100] are equivalent under the cubic point group (with Onsager's relation), so an ideal crystal gives a 90°-periodic ρ(θ). The two-fold component nevertheless dominates at 4 K, above T_N (Fig. S4(b),(d)). It must come from sample shape and demagnetizing field (μ0M ≈ 1 T here), current distribution, misorientation or strain, none of which is discussed, and sample dimensions are not given. The magnetization-direction dependence of the bands (Fig. 7) can at most contribute to the four-fold part, and no transport quantity was computed. Resolve: AMR on a second crystal of different shape, a control well above T_N, and a calculated AMR.
+**M2. The calculated band order is not anchored to the real compound (E-01, F-03).** The abstract states that calculations "revealed that the compound is a narrow-gap semiconductor", but the result flips with the functional (GGA: inverted, zero gap) and changes tenfold with a 1 % lattice change, and the lattice parameter used (GGA-optimized) is neither given nor compared with experiment; no experimental lattice parameter is reported. "Close to the boundary between trivial and inverted" is a fair summary of the calculations, but no measurement tests it.
 
-**M3. The "characteristic field near 4 T" is not shown to be an electronic-structure scale, nor an AFM-state feature (B-07, C-06, C-07, C-08).** The MR minimum and upturn near 4 T occur at 4 K as well as 2 K (Fig. 2(b)), and the AFM state at 2 K is already suppressed above about 3 T (Fig. 1(d) inset), contrary to Sec. V's "near 4 T in the AFM state". At 4 K the MR minimum is present but C4 does not change sign, so the coincidence between MR and AMR holds at one temperature only. The upturn has an ordinary explanation (negative spin-disorder MR saturating as the Dy moments polarize, leaving positive orbital MR), which the paper calls "unexpected" but does not test; the minimum moves to higher field with temperature, as paramagnetic polarization would. Resolve: fit MR(B,T) with a magnetization-driven term plus an orbital term fixed by the Hall mobilities; quantum oscillations or constrained Hall densities across 3-5 T.
-
-**M4. Multiband carriers and "Fermi-surface reconstruction" from Hall fits are not established (B-09, B-12; with B-10, B-11).** The Hall analysis fits σ_xy alone with an ordinary multiband form and no anomalous term, in a compound whose magnetization is large and nonlinear in the same field range and whose relatives (DyPtBi, DyPdBi, cited by the paper) show large anomalous Hall effects. An anomalous term of opposite sign to the ordinary one reproduces the observed negative-then-positive ρ_xy. The 2 K three-band parameters imply ρ ≈ 0.65 mΩ cm, against the measured ≈ 4.3 mΩ cm (B-11, Contradicted). The switch from three to two bands between 2 and 4 K, for σ_xy curves of nearly the same shape, is offered as evidence of reconstruction without residuals, uncertainties or a model-comparison test. Resolve: fit ρ_xy = R_0B + R_sM(B) with the measured M(B), then fit σ_xx and σ_xy together.
-
-**M5. The overall conclusion is stronger than its inputs (F-02, F-01, F-04).** "These observations show that the transport properties ... are governed by ... magnetic-field-induced evolution of the electronic states" rests on M2-M4. The generalization to Sb-based half-Heuslers as a class (F-04) rests on one compound and calculations. The descriptive version (low-carrier antiferromagnet with field-dependent MR and AMR near 3-4 T) stands.
-
-**M6. The calculated band order is not anchored to the real compound (E-01, F-03).** The abstract states that calculations "revealed that the compound is a narrow-gap semiconductor", but the result flips with the functional (GGA: inverted, zero gap) and changes tenfold with a 1 % lattice change, and the lattice parameter used (GGA-optimized) is neither given nor compared with experiment; no experimental lattice parameter is reported. "Close to the boundary between trivial and inverted" is a fair summary of the calculations, but no measurement tests it.
-
-**M7. The anti-Dirac argument is weaker than presented (D-10).** The absence of linear σ1 does not exclude crossings away from E_F (Pauli blocking at n ~ 10¹⁸ cm⁻³; D-08). The T² Drude-weight law holds only for E_F at the node, and one of its two cited experimental sources ([52], TaAs) reports T² for the scattering rate, not the Drude weight (D-09). Multiband Hall response does not discriminate. The paper's own hedge ("Dirac-like contributions cannot be excluded") is appropriate; "argue against" should be read as "no evidence for".
+**M3. The anti-Dirac argument is weaker than presented (D-10).** The absence of linear σ1 does not exclude crossings away from E_F (Pauli blocking at n ~ 10¹⁸ cm⁻³; D-08). The T² Drude-weight law holds only for E_F at the node, and one of its two cited experimental sources ([52], TaAs) reports T² for the scattering rate, not the Drude weight (D-09). Multiband Hall response does not discriminate. The paper's own hedge ("Dirac-like contributions cannot be excluded") is appropriate; "argue against" should be read as "no evidence for".
 
 ## 4. Minor and cosmetic points
 
@@ -90,14 +90,14 @@ Six references were read in depth (Phase 4). [46] Hütt et al., GdPtBi (full tex
 
 ## 8. What would settle the open questions
 
-No Critical findings; the following resolve the Major ones, most decisive first.
+The following resolve the Critical findings (K1-K4) and then the Major ones (M1-M3), most decisive first.
 
-1. AMR on a second DyPtSb crystal of different aspect ratio, and at a temperature well above T_N (e.g. 20 K), with sample dimensions stated (settles whether C2 is extrinsic: M2; bears on M3).
-2. Anomalous-Hall separation, ρ_xy = R_0B + R_sM(B) using the measured M(B) at 2-30 K, followed by a simultaneous σ_xx/σ_xy two-carrier fit with uncertainties (M4, F-01).
-3. A decomposition of MR(B,T) into a magnetization-driven negative term and an orbital term constrained by the Hall mobilities, across 2-10 K (M3).
-4. Shubnikov-de Haas or de Haas-van Alphen measurements below and above 4 T at 2 K (direct test of Fermi-surface reconstruction: M3, M4, M5).
-5. Powder XRD lattice parameter, and band structures at that value; a calculated σ1(ω) and AMR (M6, M7, M2).
-6. Correction of the abstract's C2 statement and a table of C2, C4 with uncertainties (M1).
+1. Anomalous-Hall separation, ρ_xy = R_0B + R_sM(B) using the measured M(B) at 2-30 K, followed by a simultaneous σ_xx/σ_xy two-carrier fit with uncertainties (K3, F-01).
+2. A decomposition of MR(B,T) into a magnetization-driven negative term and an orbital term constrained by the Hall mobilities, across 2-10 K (K2).
+3. Shubnikov-de Haas or de Haas-van Alphen measurements below and above 4 T at 2 K (direct test of Fermi-surface reconstruction: K2, K3, K4).
+4. Correction of the abstract's C2 statement and a table of C2, C4 with uncertainties (K1).
+5. AMR on a second DyPtSb crystal of different aspect ratio, and at a temperature well above T_N (e.g. 20 K), with sample dimensions stated (settles whether C2 is extrinsic: M1; bears on K2).
+6. Powder XRD lattice parameter, and band structures at that value; a calculated σ1(ω) and AMR (M2, M3, M1).
 
 ## 9. Assessment of the headline claims
 
@@ -108,7 +108,8 @@ No Critical findings; the following resolve the Major ones, most decisive first.
 | B-08: strongly nonlinear Hall response at low T | established |
 | B-09: nonlinearity indicates multiple carrier types (electron and hole pockets) | not established |
 | C-02: two-fold and four-fold AMR components | established |
-| C-04: both components change sign near 4 T at 2 K | contradicted |
+| C-04: the four-fold component changes sign near 4 T at 2 K | established |
+| C-09: the two-fold component changes sign near 4 T at 2 K | contradicted |
 | C-06: the common field scale links AMR and the electronic state | not established |
 | C-07: field-induced electronic-structure change near the AFM to spin-polarized crossover | not established |
 | C-08: common field indicates Fermi-surface reconstruction | not established |
@@ -145,18 +146,19 @@ No Critical findings; the following resolve the Major ones, most decisive first.
 | B-06 | Chiral anomaly unlikely | 1 | Supported | none | Medium |
 | B-07 | Upturn implies Fermi-surface change in AFM state | 2 | Unsupported | Major | Medium |
 | B-08 | Nonlinear Hall, linear above 120 K | 1 | Supported | none | High |
-| B-09 | Nonlinearity indicates multiple carriers | 2 | Unsupported | Major | Medium |
+| B-09 | Nonlinearity indicates multiple carriers | 2 | Unsupported | Critical | Medium |
 | B-10 | Three bands at 2 K, two at 4-50 K | 2 | Partially Supported | Minor | Medium |
 | B-11 | 2 K carrier densities and mobilities | 1 | Contradicted | Minor | High |
 | B-12 | Hall evolution corroborates reconstruction | 2 | Unsupported | Major | Medium |
 | C-01 | AMR geometry | 1 | Partially Supported | Cosmetic | High |
 | C-02 | Two-fold then higher-order components | 1 | Supported | none | High |
 | C-03 | Eq. (2) fits all fields well | 1 | Partially Supported | Minor | High |
-| C-04 | Both C2 and C4 change sign near 4 T (2 K) | 2 | Contradicted | Major | High |
+| C-04 | C4 changes sign near 4 T (2 K) | 2 | Supported | none | High |
+| C-09 | C2 changes sign near 4 T (2 K) | 2 | Contradicted | Critical | High |
 | C-05 | C4 positive at all fields at 4 K | 1 | Supported | none | High |
-| C-06 | Same field scale links AMR and electronic state | 2 | Unsupported | Major | Medium |
-| C-07 | Field-induced electronic change near AFM/polarized crossover | 2 | Unsupported | Major | Medium |
-| C-08 | Common field indicates Fermi-surface reconstruction | 2 | Unsupported | Major | Medium |
+| C-06 | Same field scale links AMR and electronic state | 2 | Unsupported | Critical | Medium |
+| C-07 | Field-induced electronic change near AFM/polarized crossover | 2 | Unsupported | Critical | Medium |
+| C-08 | Common field indicates Fermi-surface reconstruction | 2 | Unsupported | Critical | Medium |
 | D-01 | Far-infrared plasma edge | 1 | Supported | none | High |
 | D-02 | ω_p^scr 230 → 278 cm⁻¹ on cooling, unlike GdPtBi | 1 | Supported | none | High |
 | D-03 | Single Drude term | 1 | Supported | none | Medium |
@@ -177,11 +179,11 @@ No Critical findings; the following resolve the Major ones, most decisive first.
 | E-06 | Band anisotropy accounts for transport anisotropy | 2 | Partially Supported | Major | Medium |
 | E-07 | DOS consistent with optics | 1 | Partially Supported | Minor | Medium |
 | F-01 | AFM with low-carrier multiband transport | 2 | Partially Supported | Major | Medium |
-| F-02 | Transport governed by multiband and field-induced electronic evolution | 2 | Unsupported | Major | Medium |
+| F-02 | Transport governed by multiband and field-induced electronic evolution | 2 | Unsupported | Critical | Medium |
 | F-03 | Close to trivial/inverted boundary | 2 | Partially Supported | Major | Medium |
 | F-04 | Sb-based half-Heuslers as a sensitive regime | 2 | Unsupported | Minor | Medium |
 
-Counts: 23 Supported, 16 Partially Supported, 10 Unsupported, 3 Contradicted, 0 Cannot Evaluate (52 claims).
+Counts: 24 Supported, 16 Partially Supported, 10 Unsupported, 3 Contradicted, 0 Cannot Evaluate (53 claims).
 
 ## Appendix B: Sources
 
