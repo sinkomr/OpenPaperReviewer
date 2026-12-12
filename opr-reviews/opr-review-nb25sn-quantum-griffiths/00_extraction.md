@@ -91,9 +91,8 @@ Referred to and not available:
 | H4 | This "directly contrasts with the conventional boundary seen in other QGS-exhibiting superconductors" | Abstract | 2 |
 | H5 | The anomaly is due to enhanced superconducting fluctuations, "manifested by a large decrease in the superfluid stiffness which is driven by intrinsic disorder" | Abstract; Discussion pp. 11–12 | 2 |
 | H6 | Anomalous QGS "is driven by enhanced superconducting fluctuations rather than spin-orbit coupling" | Summary p. 13 | 2 |
-| H7 | Re-entrant superconductivity in films < 14 nm, explained by granular EJ/EC competition | Results pp. 4–6; Summary | 2 |
-| H8 | The anomalous QGS "can be tuned through disorder and film thickness"; critical field down to 1.8 mT in the 11 nm film | Results p. 10–11; Discussion p. 12; Summary | 2 |
-| H9 | "These findings establish nanocrystalline Nb2.5Sn as a new platform for exploring QGS" | Abstract | 2 |
+| H7 | The anomalous QGS "can be tuned through disorder and film thickness"; critical field down to 1.8 mT in the 11 nm film | Results p. 10–11; Discussion p. 12; Summary | 2 |
+| H8 | "These findings establish nanocrystalline Nb2.5Sn as a new platform for exploring QGS" | Abstract | 2 |
 
 ## 9. Open questions
 
