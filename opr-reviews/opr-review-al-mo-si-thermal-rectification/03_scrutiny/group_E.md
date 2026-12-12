@@ -55,9 +55,9 @@ Re-read before judging: p. 10 (method), pp. 22-24 (Fig. 7 and text). Data points
 
 **Alternatives.** Offsets (E-02); contacts and leads.
 
-**Strongest reading.** A negative slope is consistent with electron-dominated thermopower if the sign convention is as assumed; the magnitude cannot be compared with n-Si.
+**Strongest reading.** A negative slope is consistent with electron-dominated thermopower if the sign convention is as assumed; the magnitude cannot be compared with n-Si, and "heavily doped" is not shown. The claim holds only in this narrower form (sign only).
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Blocked by:** E-03
@@ -78,6 +78,7 @@ Re-read before judging: p. 10 (method), pp. 22-24 (Fig. 7 and text). Data points
 
 ## Group E summary
 
-- Verdicts: 1 Supported, 1 Partially Supported, 3 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 1 Supported, 2 Partially Supported, 2 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Phase 7 change: E-04 moved from Unsupported to Partially Supported (see 07_verification.md, correction 6)
 - Claims that other groups depend on: E-03 (F-04)
 - Registry changes made in this phase: none
