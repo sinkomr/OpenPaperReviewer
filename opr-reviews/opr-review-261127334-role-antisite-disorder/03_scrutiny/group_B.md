@@ -42,7 +42,7 @@ Passages re-read: Sec. III.A (p. 2–3), Sec. IV.A.2 (p. 8–9), Fig. 1a, Fig. 4
 
 **Claim (verbatim).** "The critical field Bc = 7.9 T directly measures the large anisotropy barrier that must be overcome to rotate the moments away from c [59]." (Sec. III.A, p. 3)
 
-**Internal evidence.** No analysis relates Bc to anisotropy constants; the CEF model (Sec. IV) is not used to reproduce the step. With the paper's own Table IV parameters a single-ion mean-field calculation (this review, Phase 5) gives a smooth M(B ∥ a) reaching ≈ 1.6 µB at 9 T and 2 K, with no step, so the step is not a single-ion CEF feature of that scheme.
+**Internal evidence.** No analysis relates Bc to anisotropy constants; the CEF + mean-field model of Sec. IV is not used to reproduce the step or its field.
 
 **Literature.** In FOMP analysis [59] the critical field depends on several anisotropy constants and on exchange; it is not a direct measure of a single barrier. Not opened in this run.
 
