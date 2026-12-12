@@ -61,8 +61,8 @@ Techniques without a card: NV T1 noise relaxometry as a spectroscopy of a magnet
 | P-32 | Is T1_f much longer than the shortest sampled τ (instrument resolution)? | T-MODEL-FITTING 8 | Figs. S7, S9, S11 |
 | P-33 | Is the sample at the thermometer temperature under laser illumination (38 mW)? | T-CRYOGENICS-THERMOMETRY 2 | Methods |
 | P-34 | Is the time to reach equilibrium at each temperature stated? | T-CRYOGENICS-THERMOMETRY 7 | Methods |
-| P-35 | Is the sample-induced relaxation rate isolated by subtracting the intrinsic rate (Γ_sample = 1/T1 − 1/T1,0) before interpreting its temperature dependence? | ad hoc; benchmark: Casola, van der Sar & Yacoby, Nat. Rev. Mater. 3, 17088 (2018), doi:10.1038/natrevmats.2017.88 | Fig. 2a |
-| P-36 | Is the measured relaxation rate compared quantitatively with the rate expected from the claimed spin-noise source (spectral density at the NV frequency, standoff, flake thickness)? | ad hoc; benchmark: Chatterjee, Rodriguez-Nieva & Demler, Phys. Rev. B 99, 104425 (2019), doi:10.1103/PhysRevB.99.104425 | pp.4, 9 |
+| P-35 | Is the sample-induced relaxation rate isolated by subtracting the intrinsic rate (Γ_sample = 1/T1 − 1/T1,0) before interpreting its temperature dependence? | ad hoc; benchmark: none needed beyond the paper's own Eq. 3, in which the intrinsic rate (1/T1)_i and the sample term add; this is a matter of logic | Fig. 2a |
+| P-36 | Is the measured relaxation rate compared quantitatively with the rate expected from the claimed spin-noise source (spectral density at the NV frequency, standoff, flake thickness)? | ad hoc; benchmark: Chatterjee, Rodriguez-Nieva & Demler, Phys. Rev. B 99, 104425 (2019), doi:10.1103/PhysRevB.99.104425 [C-009] | pp.4, 9 |
 
 Dropped card items (plainly not applicable): CL-EXOTIC-GROUND-STATES 1, 2, 5–8 (no static order, ferroelectric, density wave or nematic claim; 2 partly folded into P-23); CL-PHASE-TRANSITIONS 1, 3, 5, 6; T-DEFECT-QUBITS 1, 3, 5–7; T-MAGNETOMETRY 1–6 (bulk χ only used for a temperature scale; 2–6 do not affect that use); T-VAN-DER-WAALS 2, 3, 5, 6, 8; T-MODEL-FITTING 3, 6, 7 (folded into P-30); T-REPRODUCIBILITY 3–7; T-CRYOGENICS 3–6.
 
