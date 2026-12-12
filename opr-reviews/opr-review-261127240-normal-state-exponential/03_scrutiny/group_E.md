@@ -47,7 +47,7 @@ Re-read before this group: Sec. III.D, Fig. 6 (re-rendered at 200 dpi), Sec. IV.
 - **Severity:** Minor
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 6(a), Fig. 6(b), Fig. 3(b), Sec. III.D
-- **Would settle it:** an LF scan below TΛ with superconductivity suppressed, e.g. at 0.1-1 K in a c-axis field above Hc2∥c with LF geometry (field parallel to the muon spin), or a ZF/LF scan on a non-superconducting reference with the same defect content.
+- **Would settle it:** a ZF and low-LF scan below TΛ in a crystal whose superconductivity is suppressed without a field (for example a La-substituted or disordered crystal with Tc below TΛ), so that decoupling of the developed low-temperature component can be measured without vortices.
 
 ## Group E summary
 
