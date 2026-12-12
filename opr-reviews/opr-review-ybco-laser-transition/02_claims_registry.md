@@ -167,7 +167,7 @@ Groups follow the paper's order: samples (A), dark transport (B), wavelength dep
 - **Checklist items:** P-3, P-6
 
 ### D-02
-- **Text (verbatim):** "Tconset first undergoes a slight enhancement from 86.1 K to 87.1 K at low power densities (up to 27.7 mWcm-2)."
+- **Text (verbatim):** "Tconset first undergoes a slight enhancement from 86.1 K to 87.1 K at low power densities (up to 27.7 mW·cm-2)."
 - **Location:** p. 6, Fig. 2(g)
 - **Type:** observation
 - **Tier:** 2, the enhancement that defines Dome I
@@ -177,7 +177,7 @@ Groups follow the paper's order: samples (A), dark transport (B), wavelength dep
 - **Checklist items:** P-3, P-9, P-16, P-17
 
 ### D-03
-- **Text (verbatim):** "Further increasing the laser intensity suppresses Tconset to a minimum of 71.2 K at 155.9 mWcm-2."
+- **Text (verbatim):** "Further increasing the laser intensity suppresses Tconset to a minimum of 71.2 K at 155.9 mW·cm-2."
 - **Location:** p. 6, Fig. 2(g)
 - **Type:** quantity
 - **Tier:** 1, a value read from the paper's own plot
@@ -187,7 +187,7 @@ Groups follow the paper's order: samples (A), dark transport (B), wavelength dep
 - **Checklist items:** P-9
 
 ### D-04
-- **Text (verbatim):** "Subsequently, upon increasing the intensity to 181.4 mWcm-2, Tconset rapidly recovers to 81.6 K. A second suppression of Tc is observed at higher intensities. Tczero and Tc0.5Rn exhibit a similar trend (Fig. 2(g))."
+- **Text (verbatim):** "Subsequently, upon increasing the intensity to 181.4 mW·cm-2, Tconset rapidly recovers to 81.6 K. A second suppression of Tc is observed at higher intensities. Tczero and Tc0.5Rn exhibit a similar trend (Fig. 2(g))."
 - **Location:** p. 6, Fig. 2(g)
 - **Type:** observation
 - **Tier:** 2, the recovery that defines Dome II
@@ -232,7 +232,7 @@ Groups follow the paper's order: samples (A), dark transport (B), wavelength dep
 ## Group E: Thickness and magnetic field
 
 ### E-01
-- **Text (verbatim):** "Tconset first increases slightly from 81.7 K to 82.1 K, then decreases rapidly to 75.9 K at a power intensity of 155.9 mWcm-2. Further increasing the laser intensity to 241.8 mWcm-2 leads to a recovery of Tconset, which reaches a second peak of 79.1 K."
+- **Text (verbatim):** "Tconset first increases slightly from 81.7 K to 82.1 K, then decreases rapidly to 75.9 K at a power intensity of 155.9 mW·cm-2. Further increasing the laser intensity to 241.8 mW·cm-2 leads to a recovery of Tconset, which reaches a second peak of 79.1 K."
 - **Location:** p. 7, Fig. 3(c)
 - **Type:** observation
 - **Tier:** 2

@@ -12,7 +12,7 @@ Re-read: p. 5–7, Fig. 2(e–h) (Fig. 2(g) zoomed at 400 dpi).
 
 ### D-02: Tc onset 86.1 → 87.1 K at low power (Dome I)
 
-**Claim (verbatim).** "Tconset first undergoes a slight enhancement from 86.1 K to 87.1 K at low power densities (up to 27.7 mWcm-2)." (p. 6)
+**Claim (verbatim).** "Tconset first undergoes a slight enhancement from 86.1 K to 87.1 K at low power densities (up to 27.7 mW·cm-2)." (p. 6)
 
 **Internal evidence.** Fig. 2(g) shows onset ≈86.1 K at 0, ≈86.8 at 13.8 and ≈87.0 at 27.7 mW cm-2 (zero-resistance ≈84.2 → 84.5 K). The values match the text. But the dark onset of "the 300 nm film" is 86.57 K in Fig. 1(g), ≈87.05 K in Fig. 2(d) and 86.1 K in Fig. 2(g): a spread of about 1 K, as large as the claimed enhancement. Whether these are one film measured several times or different films is not stated (Q-3). No uncertainty; one sweep; order of the powers not given (P-6).
 
@@ -32,7 +32,7 @@ Re-read: p. 5–7, Fig. 2(e–h) (Fig. 2(g) zoomed at 400 dpi).
 
 ### D-03: Onset minimum 71.2 K at 155.9 mW cm-2
 
-**Claim (verbatim).** "Further increasing the laser intensity suppresses Tconset to a minimum of 71.2 K at 155.9 mWcm-2." (p. 6)
+**Claim (verbatim).** "Further increasing the laser intensity suppresses Tconset to a minimum of 71.2 K at 155.9 mW·cm-2." (p. 6)
 
 **Internal evidence.** In Fig. 2(g) (zoomed), the onset (black squares) at the minimum is ≈74 K; the value ≈71.3 K belongs to Tc zero (blue triangles). Fig. 5, which the caption says is derived from Tc onset, has its minimum near 74.7 K, consistent with the plot, not the text. Fig. 2(g)'s last onset point (~417 mW cm-2) is ≈71.4 K, the only onset value near 71.2 K.
 
@@ -52,13 +52,13 @@ Re-read: p. 5–7, Fig. 2(e–h) (Fig. 2(g) zoomed at 400 dpi).
 
 ### D-04: Recovery at 181.4 mW cm-2 and second suppression
 
-**Claim (verbatim).** "Subsequently, upon increasing the intensity to 181.4 mWcm-2, Tconset rapidly recovers to 81.6 K. A second suppression of Tc is observed at higher intensities. Tczero and Tc0.5Rn exhibit a similar trend (Fig. 2(g))." (p. 6)
+**Claim (verbatim).** "Subsequently, upon increasing the intensity to 181.4 mW·cm-2, Tconset rapidly recovers to 81.6 K. A second suppression of Tc is observed at higher intensities. Tczero and Tc0.5Rn exhibit a similar trend (Fig. 2(g))." (p. 6)
 
 **Internal evidence.** Fig. 2(g) shows the recovery to ≈81.6 K at ~181 and a decline to ≈80.1 (≈242), ≈76 (≈330), ≈71.4 K (≈417). The dip spans ~120–175 mW cm-2 and is defined by about six points, each a single measurement. Two inconsistencies affect which data the plot contains: (1) Fig. 2(e) shows an R–T curve with its transition near 48–50 K and R(90 K) ≈ 1.9 Ω, but no Tc in Fig. 2(g) is below ≈68 K; (2) the 833 mW cm-2 point appears in Fig. 2(f) but not in Fig. 2(g) or Fig. 5 (Q-6). The order of the steps and whether the dark state was restored are not stated.
 
 **Literature.** Not applicable.
 
-**Alternatives.** A non-monotonic sample-temperature offset (from drift in mounting, alignment or illumination history) would move Tc and Rn together; for the 300 nm film, the ratio ΔRn/ΔTc is ≈0.02 Ω/K up to the dip, close to the normal-state slope (≈0.02–0.03 Ω/K from Figs. 1f and 2e), but not above it (≈0.05–0.08 Ω/K at 181–242, ≈0.007 Ω/K at 417), so a single offset does not describe this film above the dip. History-dependent oxygen changes are also not excluded.
+**Alternatives.** A non-monotonic sample-temperature offset (from drift in mounting, alignment or illumination history) would move Tc and Rn together; for the 300 nm film, the ratio ΔRn/ΔTc is ≈0.02 Ω/K up to the dip, close to the normal-state slope (≈0.015–0.025 Ω/K from Figs. 1f and 2e), but not above it (≈0.05–0.08 Ω/K at 181–242, ≈0.007 Ω/K at 417), so a single offset does not describe this film above the dip. History-dependent oxygen changes are also not excluded.
 
 **Standard practice.** Up and down power sweeps, repeats, dark re-checks (P-6, P-16, P-31).
 

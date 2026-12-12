@@ -6,7 +6,7 @@
 
 **What standard practice requires.** The thermal path from sample to thermometer described and the temperature difference bounded from dissipated power and thermal resistance, or a thermometer on the sample (T-CRYOGENICS-THERMOMETRY 2); for illuminated transport, the absorbed power and a heater-equivalent or sample-thermometer control (P-28 to P-30, ad hoc; bolometer practice, Richards 1994 [C-008], record only).
 
-**Assessment.** Gap. Incident power at the dip is ≈171 mW on ≈1.09 cm²; the film's thermal anchoring, the absorbed fraction and the thermometer position are not given. A ramp-rate test cannot detect a steady offset. In the 15 nm film, the Rn and Tc changes at every power are related by the film's normal-state slope, which is what a temperature offset produces (E-03). Because every headline claim rests on illuminated Tc values read against the system thermometer, this gap affects all of them at once.
+**Assessment.** Gap. Incident power at the dip is ≈171 mW on ≈1.09 cm²; the film's thermal anchoring, the absorbed fraction and the thermometer position are not given. A ramp-rate test cannot detect a steady offset. In the 15 nm film, the Rn and Tc changes at every power from 138.9 mW cm-2 up are related by the film's normal-state slope, which is what a temperature offset produces (E-03). Because every headline claim rests on illuminated Tc values read against the system thermometer, this gap affects all of them at once.
 
 **Claims affected.** C-01, C-02, C-04, D-02, D-04, E-03, F-01, F-06, F-07, G-01.
 

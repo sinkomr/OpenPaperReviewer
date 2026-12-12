@@ -10,7 +10,7 @@ Re-read: p. 9–11, Fig. 5, Figs. 2(e–g), 3(b–d), 4.
 
 **Literature.** Ref. [9], cited for the low-power rise, could not be read [C-002].
 
-**Alternatives.** (1) A sample-temperature offset that varies non-monotonically with power: in the 15 nm film the Rn and Tc changes are related by the normal-state slope at every power, i.e. the whole Tc(P) curve of that film, dip and recovery included, is what a power-dependent heating offset produces (E-03). Why such an offset would be non-monotonic is not explained by heating alone, so this does not show that heating is the cause; it shows that the paper's data do not distinguish a superconducting effect from a temperature offset. (2) History dependence and drift. (3) Sampling: the dip is resolved by few points.
+**Alternatives.** (1) A sample-temperature offset that varies non-monotonically with power: in the 15 nm film the Rn and Tc changes are related by the normal-state slope at every power from 138.9 mW cm-2 up (E-03), i.e. the whole Tc(P) curve of that film, dip and recovery included, is what a power-dependent heating offset produces (E-03). Why such an offset would be non-monotonic is not explained by heating alone, so this does not show that heating is the cause; it shows that the paper's data do not distinguish a superconducting effect from a temperature offset. (2) History dependence and drift. (3) Sampling: the dip is resolved by few points.
 
 **Standard practice.** Repeated and reversed sweeps, uncertainties, a sample thermometer or heater-equivalent control, dark re-checks (P-3, P-4, P-6, P-13, P-16, P-31). These are needed, not optional, because the effect is a ~10 K excursion in an apparent temperature under ~170 mW of incident light.
 
@@ -69,7 +69,7 @@ Re-read: p. 9–11, Fig. 5, Figs. 2(e–g), 3(b–d), 4.
 
 **Internal evidence.** No measurement of oxygen content, ordering or persistence before and after illumination. The films are described as optimally doped (B-01), where further "optimization" of δ would not be expected to raise Tc; if they are underdoped instead, the effect would be the known one for underdoped YBCO (p. 2). The paper elsewhere infers few oxygen defects (D-07). The enhancement itself is not shown to exceed run-to-run variation (D-02).
 
-**Literature.** Refs. [3–5] establish that Tc depends on δ, not that 30 mW cm-2 of 532 nm light changes δ. In ref. [21], laser changes of oxygen content were produced at about 2 mW/μm² (≈2 × 10^5 W cm-2) [C-003], about six orders of magnitude above the intensities here. Ref. [14] concerns electron irradiation [C-006].
+**Literature.** Refs. [3–5] establish that Tc depends on δ, not that 30 mW cm-2 of 532 nm light changes δ. In ref. [21], laser changes of oxygen content were produced at about 2 mW/μm² (≈2 × 10^5 W cm-2) [C-003], more than five orders of magnitude above the highest intensity here (0.83 W cm-2) and about seven above the Dome I range. Ref. [14] concerns electron irradiation [C-006].
 
 **Alternatives.** Run-to-run variation; heating; persistent photo-doping of the kind refs. [9–11] report. None is distinguished by a measurement.
 
@@ -109,7 +109,7 @@ Re-read: p. 9–11, Fig. 5, Figs. 2(e–g), 3(b–d), 4.
 
 **Claim (verbatim).** "The fast energy relaxation within the YBCO electronic system further mitigates thermal perturbations, ensuring the observed double-dome structure reflects genuine nonequilibrium dynamics rather than thermal artifacts." (p. 10)
 
-**Internal evidence.** The argument is verbal: heat dissipation and fast electronic relaxation are said to prevent heating. Fast electronic relaxation converts absorbed energy into lattice heat; it does not remove it from the sample. Steady-state heating is set by absorbed power and the thermal conductance from film to thermometer, neither of which is given. The only thermal control cited (Fig. S5) tests sweep rate, which cannot reveal a steady offset (C-01). The incident power at the dip is ≈171 mW over ≈1.09 cm². In the 15 nm film, Rn and Tc shift together as a temperature offset would make them at every power, dip and recovery included (E-03). One page later the paper states: "the possibility of localized laser-induced heating or hotspot effects cannot be quantitatively excluded" (p. 11), which contradicts "ensuring".
+**Internal evidence.** The argument is verbal: heat dissipation and fast electronic relaxation are said to prevent heating. Fast electronic relaxation converts absorbed energy into lattice heat; it does not remove it from the sample. Steady-state heating is set by absorbed power and the thermal conductance from film to thermometer, neither of which is given. The only thermal control cited (Fig. S5) tests sweep rate, which cannot reveal a steady offset (C-01). The incident power at the dip is ≈171 mW over ≈1.09 cm². In the 15 nm film, Rn and Tc shift together as a temperature offset would make them at every power from 138.9 mW cm-2 up, dip and recovery included (E-03). One page later the paper states: "the possibility of localized laser-induced heating or hotspot effects cannot be quantitatively excluded" (p. 11), which contradicts "ensuring".
 
 **Literature.** The bolometric response of films in their transition is textbook material (Richards 1994 [C-008], record only, unverified); no source is cited by the paper for its exclusion of heating.
 

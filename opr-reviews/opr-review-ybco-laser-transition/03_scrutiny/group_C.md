@@ -6,7 +6,7 @@ Re-read: p. 5–6, Fig. 2(b–d) (zoomed at 300 dpi); p. 10.
 
 **Claim (verbatim).** "Control experiments with different ramping rates can eliminate the issue of inaccurate thermocouple temperature measurements (Fig. S5)." (p. 6)
 
-**Internal evidence.** Fig. S5 is not available. Its title (p. 11) says it is a control "under 532 nm laser illumination at a power density of 172.9 mWcm-2", i.e. one power only. Neither the thermometer's position relative to the film nor how the film is mounted is described (Fig. S1 not available).
+**Internal evidence.** Fig. S5 is not available. Its title (p. 11) says it is a control "under 532 nm laser illumination at a power density of 172.9 mW·cm-2", i.e. one power only. Neither the thermometer's position relative to the film nor how the film is mounted is described (Fig. S1 not available).
 
 **Literature.** Not needed for the logic.
 

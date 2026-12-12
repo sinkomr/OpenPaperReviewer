@@ -30,7 +30,7 @@ Supporting quotation: "Only when the writing power density is high and the scann
 ## 5. Alignment
 
 - Same system: YBCO films, yes.
-- Same regime: the source's intensities are about six orders of magnitude above the paper's (≤0.83 W cm-2), which bears on the paper's use of light-induced oxygen changes (F-04), though not on the penetration depth.
+- Same regime: the source's intensities are more than five orders of magnitude above the paper's (≤0.83 W cm-2), which bears on the paper's use of light-induced oxygen changes (F-04), though not on the penetration depth.
 - Same quantity: the abstract does not mention a penetration depth; it may be in the full text.
 - Opposite or null result: no.
 
