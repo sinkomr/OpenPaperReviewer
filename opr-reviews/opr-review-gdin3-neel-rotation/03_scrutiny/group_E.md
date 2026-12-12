@@ -10,7 +10,7 @@
 
 ### E-02: J3 = −0.00842 meV and J1 + 2J2 = 0.15507 meV
 
-**Check.** Recomputed: TN/10.5 = 4.380952, |θCW|/10.5 = 10.015238; 3 × (A15) − (A16) gives −32 j3 = 3.127619, so j3 = −0.097738 K = −0.008422 meV; then j1 + 2j2 = (4.380952 + 8j3)/2 = 1.799524 K = 0.15507 meV. Correct. No uncertainty is given (P-3, P-4): j3 = −(3TN − |θCW|)/336, so ±1 K in TN and ±5 K in θCW move j3 by about ±0.016 K, ±16%. Values hold within the molecular-field model.
+**Check.** Recomputed: TN/10.5 = 4.380952, |θCW|/10.5 = 10.015238; 3 × (A15) − (A16) gives −32 j3 = 3.127619, so j3 = −0.097738 K = −0.008422 meV; then j1 + 2j2 = (4.380952 + 8j3)/2 = 1.799524 K = 0.15507 meV. Correct. No uncertainty is given (P-3, P-4): j3 = −(3TN − |θCW|)/336, so ±1 K in TN and ±5 K in θCW move j3 by about ±0.017 K, ±18% (in quadrature). Values hold within the molecular-field model.
 
 - **Verdict:** Supported
 - **Severity:** none

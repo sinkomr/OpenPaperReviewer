@@ -12,13 +12,12 @@
 
 **Standard practice.** Growth parameters (P-20), measured composition (P-21) and flux-inclusion check (P-22) are missing; single-grain shown (P-23 complies). Number of crystals measured is not stated (P-53).
 
-**Strongest reading.** Single crystals of cubic GdIn3 were grown by In flux and oriented; "high-quality" is asserted, not quantified.
+**Strongest reading.** Single crystals of cubic GdIn3 were grown by In flux and oriented. "High-quality" is not quantified, but the indicators usually offered in this field are present: a sharp single-grain Laue pattern, a clean Rietveld fit, a free-ion µeff and a sharp λ anomaly at TN. The claim as conventionally meant stands; the missing composition and growth details are reporting gaps.
 
-- **Verdict:** Partially Supported
-- **Severity:** Minor
-- **Confidence:** High
-- **Basis:** paper: Fig. 1(a), 1(c); Sec. II A
-- **Would settle it:** EDX/WDX composition and a residual-resistivity ratio or rocking-curve width on the measured crystal, with the growth profile.
+- **Verdict:** Supported
+- **Severity:** none
+- **Confidence:** Medium
+- **Basis:** paper: Fig. 1(a), 1(c); Fig. 3(b); Fig. 6(a); Sec. II A
 
 ### A-02: Cubic AuCu3-type structure
 
@@ -50,6 +49,6 @@
 
 ## Group A summary
 
-- Verdicts: 1 Supported, 2 Partially Supported, 0 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 2 Supported, 1 Partially Supported, 0 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: A-02
 - Registry changes made in this phase: none

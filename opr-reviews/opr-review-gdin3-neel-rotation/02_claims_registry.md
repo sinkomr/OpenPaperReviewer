@@ -59,7 +59,7 @@
 - **Checklist items:** P-41, P-46
 
 ### B-03
-- **Text (verbatim):** "Notably, the Dirac crossing persists even in the AFM phase, indicating the robustness of the symmetry protected topology against magnetic ordering."
+- **Text (verbatim):** "Notably, the Dirac crossing persists even in the AFM phase, indicating the robustness of the symmetry protected band topology against magnetic ordering."
 - **Location:** Sec. III B, p. 3; Fig. 2(b)
 - **Type:** interpretation
 - **Tier:** 2

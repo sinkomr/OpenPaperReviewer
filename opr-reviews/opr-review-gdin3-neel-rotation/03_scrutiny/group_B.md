@@ -30,7 +30,7 @@
 
 ### B-03: Dirac crossing persists in the AFM phase
 
-**Claim (verbatim).** "Notably, the Dirac crossing persists even in the AFM phase, indicating the robustness of the symmetry protected topology against magnetic ordering." (Sec. III B, p. 3)
+**Claim (verbatim).** "Notably, the Dirac crossing persists even in the AFM phase, indicating the robustness of the symmetry protected band topology against magnetic ordering." (Sec. III B, p. 3)
 
 **Internal evidence.** Fig. 2(b) shows unfolded spectral weight; a small gap at a crossing cannot be read from unfolded weight at this scale, and the C-type order lowers the symmetry (magnetic supercell, moment direction not stated). No magnetic-space-group analysis is given.
 
