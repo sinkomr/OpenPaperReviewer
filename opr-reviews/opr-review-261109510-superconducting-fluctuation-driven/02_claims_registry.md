@@ -399,7 +399,7 @@ Six groups: A samples and structure; B R(T), I–V and BKT; C magnetoconductance
 - **Location:** Introduction, p. 2
 - **Type:** significance
 - **Tier:** 2, a novelty claim about the literature
-- **Headline:** yes
+- **Headline:** no (re-judged in Phase 7; the title, abstract and conclusions do not rely on it)
 - **Evidence offered in the paper:** citation only
 - **References cited for it:** [25], [26]
 - **Checklist items:** P-13

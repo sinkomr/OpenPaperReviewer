@@ -36,10 +36,10 @@ Re-read: p. 5, SI §5, Fig. S5, Tables S2–S3.
 
 **Standard practice.** A control that differs only in the property tested: for example the same superconducting film measured at 80–90 K with superconductivity suppressed by field, a non-superconducting but metallic film (different oxygenation) at 80–90 K, or several controls (P-6, P-8, P-19).
 
-**Strongest reading.** One strongly disordered non-superconducting film shows WL, not WAL, at 2 K.
+**Strongest reading.** One strongly disordered non-superconducting film shows WL, not WAL, at 2 K. That observation is claim D-02. No narrower form of the inference (that WAL emerges only together with SF) is established.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. S5; SI §5; Table S3; p. 6
 - **Would settle it:** MC at 80–110 K on a metallic, non-superconducting BSCCO film of the same thickness.

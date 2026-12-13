@@ -40,7 +40,7 @@ What does not hold is the quantitative and mechanistic layer built on these fits
 
 ### 3.1 Critical
 
-None. Every headline claim survives in a narrower form, so no finding is Critical under the rubric.
+**K1. The control does not test whether WAL needs superconductivity (D-03, with D-02).** The abstract's inference that the WAL-like MC "emerges only in conjunction with superconducting fluctuations" rests on one non-superconducting film (B59g; Fig. S5, Table S3). That film was measured only at 2 K, not in the 80–90 K window, and it differs from the superconducting films in resistance (≈13 kΩ vs ≈0.2 kΩ), sign of dR/dT and thickness (120 nm vs 35–40 nm). It shows WL, which is expected for a strongly disordered film at 2 K whatever the role of superconductivity. The main text says controls "show no such cusp", while SI §5 describes "a pronounced low-field cusp". The paper also places the WAL-like window where "SF does not exist" (C-12), which sits uneasily with WAL arising "only in conjunction with" SF. No narrower form of the inference is established. Resolution: MC at 80–110 K on a metallic, non-superconducting BSCCO film of similar thickness, or on the same film with superconductivity suppressed.
 
 ### 3.2 Major
 
@@ -54,7 +54,7 @@ None. Every headline claim survives in a narrower form, so no finding is Critica
 
 Resolution: fits with D shared across temperatures and bounded by Eq. 13; AL at its theoretical per-layer amplitude; a parameter table with uncertainties.
 
-**M2. The "WAL-like window where SF does not exist" is not established (C-12, C-05, C-03, C-11, C-14).**
+**M2. The "WAL-like window where SF does not exist" is established only as a functional description (C-12, C-05, C-03, C-11, C-14).**
 - Absence of SF at 82–90 K is asserted; no physically bounded SF fit is shown there.
 - The second film (B18) is said to be SF-dominated up to T/Tc ≈ 1.31 (Fig. S2b), overlapping B08D's WAL window (T/Tc ≈ 1.20–1.35).
 - Within the window, α′ falls from 3.76 to 0.15 and ℓφ rises with temperature (21.9 → 34.8 nm), both against WAL expectations. ℓφ is about the film thickness, so the 2D form is marginal.
@@ -62,8 +62,6 @@ Resolution: fits with D shared across temperatures and bounded by Eq. 13; AL at 
 - In the SI, a B18 panel labelled 105 K (Fig. S2f) shows ≈ −48 mS, inconsistent with the claim that SF is absent above 100 K.
 
 Resolution: a joint SF + HLN fit with physically fixed parameters across 72–110 K in both films, in reduced temperature; angle-dependent MC.
-
-**M3. The control does not test whether WAL needs superconductivity (D-03, D-02).** The single control (B59g) was measured only at 2 K and differs from the superconducting films in resistance (≈13 kΩ vs ≈0.2 kΩ), sign of dR/dT and thickness (120 nm). It shows WL, which is expected for a strongly disordered film at 2 K. The main text says controls "show no such cusp", while SI §5 describes "a pronounced low-field cusp". Resolution: MC at 80–110 K on a metallic non-superconducting film of similar thickness.
 
 **M4. BKT is "consistent with", not "confirmed" (B-05, B-09, F-04, B-08).**
 - α(T) falls smoothly over ≈15 K, with no jump. The exponents come from the high-current ends of curved traces at mA currents.
@@ -74,7 +72,7 @@ Resolution: a joint SF + HLN fit with physically fixed parameters across 72–11
 
 Resolution: low-current I–V with a heating check, and an independent superfluid-stiffness measurement.
 
-**M5. Novelty claim contradicted (F-02).** The paper says SF in BSCCO has been measured "spectroscopic rather than via electronic transport". Its own reference [34] is a transport fluctuation-conductivity study of Bi-2212, and it states that earlier whisker, single-crystal and thin-film transport data exist [C-004]. Reference [25] reports spectroscopic, thermodynamic and magnetic evidence but does not show that transport studies are lacking [C-003].
+**M5. Novelty claim contradicted (F-02; not a headline claim, since the abstract and conclusions do not rely on it).** The paper says SF in BSCCO has been measured "spectroscopic rather than via electronic transport". Its own reference [34] is a transport fluctuation-conductivity study of Bi-2212, and it states that earlier whisker, single-crystal and thin-film transport data exist [C-004]. Reference [25] reports spectroscopic, thermodynamic and magnetic evidence but does not show that transport studies are lacking [C-003].
 
 **M6. Reproducibility and the Hall interpretation overstated (F-03, E-02, F-01).** The qualitative sequence repeats in two films, but the temperature boundaries do not. The third film (B06C) has no MC analysis. The Hall reversal occurs at ≈1.17 Tc, at a field-independent temperature, in one film. "Coincident with the onset of superconductivity" and "concomitant" with the WAL window are not tested, and the "correlation" with the WAL-like MC (E-04) is not shown.
 
@@ -125,10 +123,10 @@ Not applicable: standard review, no concerns given.
 
 ## 8. What would settle the open questions
 
-There are no Critical findings, so no smallest set for Critical findings is marked. In order of how much each would decide:
+In order of how much each would decide. The smallest set that would resolve the Critical finding (K1) is item 2.
 
 1. A joint SF + HLN fit of the MC across 68–110 K for every film, with D shared across temperatures and bounded by Eq. 13, AL at its theoretical per-layer amplitude, MC in sheet conductance, and all parameters tabulated with uncertainties (M1, M2).
-2. MC at 80–110 K on a metallic, non-superconducting BSCCO film of similar thickness (M3).
+2. **[Resolves K1]** MC at 80–110 K on a metallic, non-superconducting BSCCO film of similar thickness (K1).
 3. Low-current I–V with a heating test, plus kinetic-inductance or two-coil superfluid stiffness on the same film (M4).
 4. Rxy(T) at several fields in more than one film, with the sign-change temperature against field and against Tc criteria (M6).
 5. Corrections: the Fig. S2(f) temperature label, a single per-sample parameter table, and a restated novelty claim against the Bi-2212 fluctuation-conductivity literature (M2, M5, Topic 8).
@@ -139,14 +137,13 @@ There are no Critical findings, so no smallest set for Critical findings is mark
 |---|---|
 | C-13: SF the dominant mechanism of MC across the transition | established in part |
 | C-04: MC at 82–90 K well described by HLN | established |
-| C-12: WAL-like cusp in a window where SF does not exist | not established |
+| C-12: WAL-like cusp in a window where SF does not exist | established in part |
 | B-05: BKT transition confirmed by I–V and R(T) | established in part |
 | B-09: quasi-2D transport demonstrated via BKT | established in part |
 | D-03: WAL emerges only in conjunction with SF (control) | not established |
 | E-01: Hall sign change hole- to electron-like near Tc | established |
 | E-02: sign reversal coincident with onset of superconductivity | established in part |
 | F-01: magnetotransport governed by SF and vortex physics, QI subordinate | established in part |
-| F-02: SF in BSCCO previously only spectroscopic | contradicted |
 | F-03: reproducible across multiple samples | established in part |
 | F-04: BKT signatures underscore pairing-driven physics | established in part |
 
@@ -178,14 +175,14 @@ There are no Critical findings, so no smallest set for Critical findings is mark
 | C-09 | τφ, ℓφ values; long-range coherence | 2 | Unsupported | Minor | Medium |
 | C-10 | D bound from Hc2 | 1 | Contradicted | Minor | High |
 | C-11 | SF + WAL coexist at 80 K | 2 | Unsupported | Minor | Medium |
-| C-12 | WAL-like where SF absent | 2 | Unsupported | Major | Medium |
+| C-12 | WAL-like where SF absent | 2 | Partially Supported | Major | Medium |
 | C-13 | SF dominant across transition | 2 | Partially Supported | Major | Medium |
 | C-14 | B18 SF 80–100 K, WAL 100–110 K | 2 | Contradicted | Major | Medium |
 | C-15 | HLN residual random | 1 | Partially Supported | Minor | Medium |
 | C-16 | Zero R up to Hc1 | 1 | Unsupported | Minor | Medium |
 | D-01 | B59g semiconducting, WL at 2 K | 1 | Supported | none | High |
 | D-02 | Controls show no such cusp | 1 | Partially Supported | Minor | High |
-| D-03 | WAL only with SF | 2 | Unsupported | Major | Medium |
+| D-03 | WAL only with SF | 2 | Unsupported | Critical | Medium |
 | E-01 | Hall sign change near Tc | 1 | Supported | none | Medium |
 | E-02 | Reversal coincident with onset | 2 | Partially Supported | Major | Medium |
 | E-03 | Breakdown of single-band transport | 1 | Supported | none | Medium |
@@ -202,7 +199,7 @@ There are no Critical findings, so no smallest set for Critical findings is mark
 | F-09 | τ, τφ constraint ranges | 1 | Unsupported | Minor | Medium |
 | F-10 | BKT describes such systems | 1 | Partially Supported | Minor | Low |
 
-Verdict counts: 10 Supported, 20 Partially Supported, 13 Unsupported, 4 Contradicted, 0 Cannot Evaluate (47 claims).
+Verdict counts: 10 Supported, 21 Partially Supported, 12 Unsupported, 4 Contradicted, 0 Cannot Evaluate (47 claims).
 
 ## Appendix B: Sources
 

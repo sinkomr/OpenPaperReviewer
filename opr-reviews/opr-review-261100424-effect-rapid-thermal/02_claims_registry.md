@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-42 claims in six groups. Quotes are verbatim from arXiv:2611.00424v1; line breaks and hyphenation at line ends are restored.
+47 claims in six groups. Quotes are verbatim from arXiv:2611.00424v1; line breaks and hyphenation at line ends are restored.
 
 ## Group A: Samples, growth and measurement methods
 

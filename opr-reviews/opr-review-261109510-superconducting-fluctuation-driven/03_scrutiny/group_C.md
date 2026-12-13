@@ -178,9 +178,9 @@ Recomputed quantities used below:
 
 **Standard practice.** Fit SF and WAL together across the whole window (as [C-001] does for TiN) and show where the SF weight goes to zero (P-8, P-48).
 
-**Strongest reading.** At 82–90 K (B08D), a weak negative MC (≈1–3 μS at 0.8 T) has the HLN functional form (C-04). Whether SF is absent there, and whether the signal is quantum interference, is not established.
+**Strongest reading.** At 82–90 K (B08D), a weak negative MC (≈1–3 μS at 0.8 T) has the HLN functional form (C-04). That is "WAL-like" in the sense the paper itself defines on p. 5 ("we refer to this feature as WAL-like and to HLN as the functional form that describes it"). What is not established is that SF is absent in this window, and that the signal is quantum interference.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 2(e–g), Fig. S2(b–d), p. 6, SI §2; C-004
@@ -244,6 +244,6 @@ Recomputed quantities used below:
 
 ## Group C summary
 
-- Verdicts: 4 Supported, 5 Partially Supported, 5 Unsupported, 2 Contradicted, 0 Cannot Evaluate
+- Verdicts: 4 Supported, 6 Partially Supported, 4 Unsupported, 2 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: C-12 (E-04, F-01), C-13 (F-01, F-04)
 - Registry changes made in this phase: none

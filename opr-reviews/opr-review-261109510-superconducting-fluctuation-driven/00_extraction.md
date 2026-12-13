@@ -72,7 +72,7 @@ No data or code availability statement.
 | H4 | "Measurements on non-superconducting control samples show no WAL-like features, indicating that the WAL over narrow temperature window, emerges only in conjunction with superconducting fluctuations." | Abstract | 2 |
 | H5 | "Hall measurements further reveal a concomitant sign reversal of the dominant carrier response, pointing to a substantial reorganization of transverse transport coincident with the onset of superconductivity." | Abstract | 2 |
 | H6 | "magnetotransport in BSCCO thin films near the superconducting transition is primarily governed by superconducting-fluctuation and vortex-dynamics physics, with quantum interference playing at most a subordinate, non-universal role confined to a narrow precursor regime" | Abstract | 2 |
-| H7 | "SFs are indeed reported in BSCCO, however, the measurement methods are spectroscopic rather than via electronic transport [25, 26], our work aims to address this lacunae." | p. 2 | 2 |
+| H7 (re-judged in Phase 7 as not a headline claim: the abstract and conclusions do not rely on it) | "SFs are indeed reported in BSCCO, however, the measurement methods are spectroscopic rather than via electronic transport [25, 26], our work aims to address this lacunae." | p. 2 | 2 |
 | H8 | "the results demonstrate a quasi two-dimensional transport as observed via the BKT transition in our thin films" | Conclusion p. 7 | 2 |
 | H9 | "the observed transport behavior and the evolution of the MC across different temperature regimes are reproducible across multiple samples." | SI §2 p. 12 | 2 |
 

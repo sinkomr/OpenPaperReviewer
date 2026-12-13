@@ -20,7 +20,7 @@ Re-read: Abstract, pp. 1–2, Conclusion p. 7, SI §2–4, Table S1. References 
 - **Basis:** paper: Fig. 2, Fig. 1(d–f), Fig. S2; C-004; C-007
 - **Would settle it:** a single model, SF plus HLN with physically fixed parameters, fitted continuously across 68–110 K in several films.
 
-### F-02: SF in BSCCO only reported spectroscopically (headline, novelty)
+### F-02: SF in BSCCO only reported spectroscopically (novelty)
 
 **Claim (verbatim).** "SFs are indeed reported in BSCCO, however, the measurement methods are spectroscopic rather than via electronic transport [25, 26], our work aims to address this lacunae." (p. 2)
 
@@ -31,6 +31,8 @@ Re-read: Abstract, pp. 1–2, Conclusion p. 7, SI §2–4, Table S1. References 
 **Alternatives.** If the claim means magnetoconductance analysis of SF in sputtered BSCCO films specifically, that narrower novelty may hold. That is not what is written.
 
 **Strongest reading.** This work adds an MC-based analysis of SF in sputtered Bi-2212 films to an existing transport literature on SF in Bi-2212.
+
+**Headline status.** Re-judged in Phase 7: the title, abstract and conclusions do not state or rely on this novelty claim, which appears only in the Introduction. It is therefore not a headline claim. If it fails, the paper's stated novelty changes but none of its results does, which is Major.
 
 - **Verdict:** Contradicted
 - **Severity:** Major
