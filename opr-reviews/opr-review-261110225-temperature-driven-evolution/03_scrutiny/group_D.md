@@ -108,7 +108,7 @@ Values read from Fig. 5 for the recomputations below (T: g_eff, 4πMeff in kOe, 
 
 **Claim (verbatim).** "The effective magnetic anisotropy evolves strongly with temperature, with an increasingly pronounced easy-plane contribution upon cooling toward 200 K." (abstract)
 
-**Internal evidence.** The qualitative trend survives the g–Meff degeneracy: whatever g is assumed between 2.0 and 2.45, the fitted effective field term at 200 K exceeds 4πMs by a factor of about two or more, while near 300 K it matches 4πMs (D-05, D-06). The resonance-field shift itself (D-01) is larger than the growth of M alone would produce: from 300 to 200 K, M at 200 Oe grows by about 25% (Fig. 4(b) overlay) while g²·Meff grows by about 170%.
+**Internal evidence.** The qualitative trend survives the g–Meff degeneracy: whatever g is assumed between 2.0 and 2.45, the fitted effective field term at 200 K exceeds 4πMs by a factor of about two or more, while near 300 K it matches 4πMs (D-05, D-06). The resonance-field shift itself (D-01) is larger than the growth of M alone would produce: from 300 to 200 K, 4πMs grows by about 50% (3.3 → 4.9 kOe, Fig. S2(a)) while g²·Meff grows by about 170%.
 
 **Literature.** Independent magnetometry reports a large easy-plane anisotropy field of order 2 T at 2 K for 28% Co [C-001] and for x = 0.20, which "still keeps a large anisotropy field" at 250 K [C-006].
 

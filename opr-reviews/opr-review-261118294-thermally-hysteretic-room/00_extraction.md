@@ -79,16 +79,18 @@ No data or code availability statement.
 
 | # | Claim (location) | Tier |
 |---|---|---|
-| H1 | "we report a NLHE in bulk EuTe4 single crystals, which persists up to 400 K" (abstract; p. 1) | 2 |
-| H2 | "exhibits pronounced thermal hysteresis behaviors" (abstract; Fig. 3) | 2 |
-| H3 | "The ratio of nonlinear Hall voltages during warming and cooling processes is about 4.7 at 340 K." (abstract; p. 3) | 2 |
-| H4 | "Such phenomena could be related to the inversion-symmetry-broken charge density wave state in EuTe4." (abstract; p. 3) | 2 |
-| H5 | "the nonlinear Hall signal closely tracks the thermal hysteresis of the CDW state" (p. 1) | 2 |
-| H6 | "This rules out artifacts such as thermal effects and parasitic capacitive coupling." (p. 3) | 2 |
-| H7 | "the extrinsic mechanism (skew scattering) should dominate the nonlinear transport behaviors at high-temperature region. Such a negligibly small intrinsic contribution is physically reasonable." (p. 4) | 2 |
-| H8 | "Scaling analysis reveals two distinct regimes" (p. 1; p. 4) | 2 |
-| H9 | "several orders of magnitude higher than most materials at room temperature" / "room-temperature responsivities exceeding representative reported values for classic TaIrTe4 and few-layer WTe2 systems" (pp. 4-5) | 2 |
-| H10 | "These findings demonstrate bulk EuTe4 as a promising platform for tunable nonlinear electronic devices at room temperature." (abstract; p. 5) | 2 |
+| H1 | "the realization of a giant and tunable NLHE in bulk materials at room temperature remains elusive" (abstract; p. 1) | 2 |
+| H2 | "we report a NLHE in bulk EuTe4 single crystals, which persists up to 400 K" (abstract; p. 1; p. 3) | 2 |
+| H3 | "exhibits pronounced thermal hysteresis behaviors" / "a clear thermal hysteresis loop in all measured nonlinear voltage components" (abstract; p. 3, Fig. 3) | 2 |
+| H4 | "The ratio of nonlinear Hall voltages during warming and cooling processes is about 4.7 at 340 K." (abstract; p. 3; summary p. 5) | 2 |
+| H5 | "Such phenomena could be related to the inversion-symmetry-broken charge density wave state in EuTe4." (abstract) | 2 |
+| H6 | "the nonlinear Hall signal closely tracks the thermal hysteresis of the CDW state" / "the nonlinear Hall voltage is strongly coupled to the hysteretic CDW state" (p. 1; summary p. 5; argued on p. 3) | 2 |
+| H7 | "While the high-temperature transport conforms to standard scaling law" (summary p. 5; p. 4, Fig. 4(b)) | 2 |
+| H8 | "the low-temperature data deviate from the scaling law" (p. 4; summary p. 5) | 2 |
+| H9 | "room-temperature responsivities exceeding representative reported values for classic TaIrTe4 and few-layer WTe2 systems" (summary p. 5; p. 4, Fig. 4(c)) | 2 |
+| H10 | "These findings demonstrate bulk EuTe4 as a promising platform for tunable nonlinear electronic devices at room temperature." (abstract; summary p. 5) | 2 |
+
+Claims the headline leans on but which are not themselves headline: the exclusion of thermal and capacitive artifacts (p. 3, SI Note 4), the symmetry selection of components (pp. 2-3), and the skew-scattering interpretation of the scaling fit (p. 4).
 
 ## 9. Open questions
 
