@@ -90,7 +90,7 @@ Re-read: Sec. II "Magnetic measurements", Sec. III.B, Fig. 3 (rendered at 100 an
 - **Verdict:** Unsupported
 - **Severity:** Minor
 - **Confidence:** Medium
-- **Basis:** paper: Sec. III.B; Fig. 3(b, h)
+- **Basis:** paper: Sec. III.B; paper: Fig. 3(b, h)
 - **Would settle it:** A Brillouin fit of the 1.8 K excess moment and its temperature dependence, combined with composition and inclusion checks on the same crystal and a second Bi-flux crystal.
 
 ### C-08: Magnetic response largely consistent across methods

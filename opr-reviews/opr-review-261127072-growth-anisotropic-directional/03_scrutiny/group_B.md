@@ -68,7 +68,7 @@ Re-read: Sec. II "Single crystal X-ray diffraction", Table I, Tables II, IV–XI
 - **Severity:** Minor
 - **Confidence:** Medium
 - **Blocked by:** B-03
-- **Basis:** paper: Table I; Sec. III.A
+- **Basis:** paper: Table I; paper: Sec. III.A
 - **Would settle it:** Refined c (with refined occupancies) for several crystals from each route at 120 K, together with measured Cr:Sb ratios.
 
 ### B-05: SAED lattice parameters agree with SC-XRD

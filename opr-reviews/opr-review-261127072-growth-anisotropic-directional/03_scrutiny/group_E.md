@@ -21,7 +21,7 @@ Reading of Fig. 6(a–c), ρyx (I ∥ a, B ∥ c): at 100, 200 and 300 K the slo
 - **Verdict:** Partially Supported
 - **Severity:** Minor
 - **Confidence:** High
-- **Basis:** paper: Fig. 6(a–c); Sec. III.C p. 8 ("Bi-flux-grown samples showing the weakest")
+- **Basis:** paper: Fig. 6(a–c); paper: Sec. III.C p. 8 ("Bi-flux-grown samples showing the weakest")
 - **Would settle it:** Low- and high-field Hall slopes, or multicarrier fits, for each crystal and temperature.
 
 ### E-02: ρxz predominantly linear and positive

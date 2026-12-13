@@ -45,7 +45,6 @@ Values read from Fig. 4 (µΩ cm, ±2): Sb flux ρxx 70.5/11.0, ρzz 58.5/8.7; B
 - **Verdict:** Contradicted
 - **Severity:** Cosmetic
 - **Confidence:** High
-- **Blocked by:** D-03
 - **Basis:** paper: Sec. I p. 2 vs Sec. III.C p. 7 and Fig. 4(b)
 - **Would settle it:** Rewording the Introduction to match Fig. 4.
 

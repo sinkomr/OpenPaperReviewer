@@ -65,7 +65,7 @@ Re-read: Sec. II growth recipes, Fig. 1(c–e), Fig. 8, Sec. I p. 2.
 - **Verdict:** Unsupported
 - **Severity:** Minor
 - **Confidence:** High
-- **Basis:** paper: Sec. II "Electron Microscopy"; absence of EDX results throughout
+- **Basis:** paper: Sec. II "Electron Microscopy"; paper: Secs. III–IV and Appendix (no EDX results)
 - **Would settle it:** EDX (or better, WDS/ICP) Cr:Sb ratios with uncertainties and Bi/I detection limits for each crystal measured.
 
 ## Group A summary
