@@ -86,7 +86,7 @@ None is referred to; the appendices are in the PDF. The arXiv page lists no anci
 | H7 | "the high RRR values of the crystals and consistent appearance of the Xs(T) peaks below Tc argue against this interpretation." (unitary scattering) | Sec. III p. 6 | 2 |
 | H8 | "This collection of modes densely samples most of the space of induced-current weights, where only a small region was previously sampled." | Sec. I p. 2 | 2 |
 | H9 | "the modes demonstrating large loss or low-temperature enhancement of sigma1 are contained in, what is apparently, the same distinct region of the induced current weight phase space" | Sec. II.B p. 6 | 2 |
-| H10 | "It is unlikely that two-level system (TLS) loss plays a role in the residual loss described here." | Sec. II.B p. 6; App. B.2 | 1 |
+| (H10, withdrawn as headline in Phase 3) | "It is unlikely that two-level system (TLS) loss plays a role in the residual loss described here." | Sec. II.B p. 6; App. B.2 | 1 |
 
 ## 9. Open questions
 
