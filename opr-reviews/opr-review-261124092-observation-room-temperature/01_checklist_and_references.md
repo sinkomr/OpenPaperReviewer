@@ -102,4 +102,4 @@ Background, low priority (records checked, all match unless noted): refs 1–16,
 ### Relevant work not cited
 
 - R. W. Terhune, P. D. Maker, C. M. Savage, "Optical harmonic generation in calcite", Phys. Rev. Lett. 8, 404 (1962), doi:10.1103/PhysRevLett.8.404 — the first observation of electric-field-induced SHG in a centrosymmetric crystal; a reader would expect EFISH to be discussed as an alternative for Fig. 5.
-- R. K. Vasudevan et al., "Ferroelectric or non-ferroelectric: why so many materials exhibit 'ferroelectricity' on the nanoscale", Appl. Phys. Rev. 4, 021302 (2017), doi:10.1063/1.4979015 — on separating ferroic switching from electrochemical and charge-injection effects (card CL-EXOTIC-GROUND-STATES 5 benchmark).
+- (Dropped in Phase 7: R. K. Vasudevan et al., Appl. Phys. Rev. 4, 021302 (2017), listed here at first, concerns piezoresponse force microscopy, which the paper does not use; recorded as C-010, removed.)
