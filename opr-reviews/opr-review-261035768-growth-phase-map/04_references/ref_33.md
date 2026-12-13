@@ -33,7 +33,7 @@ Supporting quotation (within the rubric's limit): "Increasing oxygen content inh
 - Same system, material or population? β-Ta films, but deposited as β and annealed, not phase selection during growth on sapphire.
 - Same regime? Post-deposition annealing, not growth.
 - Same quantity? Transformation temperature, not the growth-phase fraction.
-- Experiment or theory, and does the paper treat it as the right one? Experiment. The paper uses it for consistency only, and itself notes (I, p. 4) that this "does not directly establish" phase selection during deposition.
+- Experiment or theory, and does the paper treat it as the right one? Experiment. The paper uses it for consistency only, and itself notes (I, p. 3) that such observations do not directly establish phase selection during deposition ("Neither observation directly establishes how oxygen affects phase selection").
 - Does the source report the opposite, or a null result? No.
 
 ## 6. Citation verdict

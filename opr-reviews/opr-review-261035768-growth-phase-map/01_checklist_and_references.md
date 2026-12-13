@@ -101,7 +101,7 @@ Background, low priority (record checked where an identifier was found): [1], [3
 
 ### Incomplete or placeholder citations
 
-- Every figure reference in Sec. III is "Error! Reference source not found." (broken cross-references; 12 instances).
+- Every figure reference in Sec. III is "Error! Reference source not found." (broken cross-references; 16 instances).
 - Eq. (2) is cited to "[8,14,17–19]" (qubit, oxide and Ta-film papers, none about Scherrer/strain relations); microstrain units to "[9,18,19]"; single-line size uncertainty to "[20]" (a 1972 paper on RF-sputtered Ta films). These appear to be stale numbers from another reference list.
 - Intro p. 3 cites "[1]" (Abadias et al., elastic properties) for α-Ta(110) films grown at 1150 °C; Sec. IV.A cites [12] for the same films. [12] is the correct source (opened in this run).
 - Sec. IV.A cites "[36]" (ion-energy effects in sputtered Ta, 1997) for "(110)-oriented films grown at 500 °C"; the intro cites [5] for this.
