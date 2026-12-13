@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-43 claims in 7 groups. Page numbers refer to the arXiv v1 PDF. Greek letters dropped by text extraction (ρ, ξ) are restored from the PDF.
+46 claims in 7 groups. Page numbers refer to the arXiv v1 PDF. Greek letters dropped by text extraction (ρ, ξ) are restored from the PDF.
 
 ## Group A: Background and the phenomenon across samples
 
@@ -482,7 +482,7 @@
 - **Location:** Abstract, sentence 6
 - **Type:** significance
 - **Tier:** 1
-- **Headline:** yes
+- **Headline:** no (a significance remark that the title and the abstract's results do not depend on)
 - **Evidence offered in the paper:** asserted; no device demonstrated
 - **Depends on:** G-01
 - **Supplementary material:** not needed
