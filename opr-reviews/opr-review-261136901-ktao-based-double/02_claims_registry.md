@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-32 claims in six groups. Headline claims: A-04, B-01, B-05, C-02, D-04, E-03, E-04, F-01, F-02, F-06.
+33 claims in six groups (32 at the end of Phase 2; C-03 was split in Phase 3). Headline claims: A-04, B-01, B-05, C-02, D-04, E-03, E-04, F-01, F-02, F-06.
 
 ## Group A: Platform, fabrication and material background
 
@@ -189,14 +189,26 @@
 - **Checklist items:** P-6, P-7
 
 ### C-03
-- **Text (verbatim):** "Their coupling strength decreases as the gates are placed farther from the quantum dot (Fig. 2), and this trend holds across different cooldowns."
+- **Text (verbatim):** "Their coupling strength decreases as the gates are placed farther from the quantum dot (Fig. 2)"
+- **Location:** Results p. 5
+- **Type:** observation
+- **Tier:** 1, a comparison of two measured lever-arm ratios
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 2b (SG5 at ~1.2 µm vs SG1 at ~1.6 µm)
+- **Supplementary material:** not needed
+- **Checklist items:** P-6
+
+### C-04
+- **Text (verbatim):** "and this trend holds across different cooldowns."
 - **Location:** Results p. 5
 - **Type:** observation
 - **Tier:** 2, a reproducibility statement that supports locality
 - **Headline:** no
-- **Evidence offered in the paper:** Fig. 2 for one cooldown; cooldowns asserted without evidence
-- **Supplementary material:** partly needed; no figure is referenced; possibly the missing Fig. S3
+- **Evidence offered in the paper:** asserted without evidence
+- **Supplementary material:** not referenced; the missing Fig. S3 might hold it, but the paper does not say so
 - **Checklist items:** P-12
+
+(C-03 was split into C-03 and C-04 in Phase 3: the two halves of the sentence have different evidence.)
 
 ## Group D: Single-dot to double-dot crossover, Device D1
 
