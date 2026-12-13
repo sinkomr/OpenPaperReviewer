@@ -137,7 +137,6 @@ There are no Critical findings, so no minimal set is marked.
 | C-01: Sample B IcRN 1.1 mV, ~30 % below 1.6 mV | established |
 | C-02: Py causes the Sample B reduction | established in part |
 | C-04: SR correlations sustain the tail above T* | established in part |
-| D-01: Sample C suppressed by factors 20–50 | established in part |
 | E-01: unified Usadel description connects the regimes | established in part |
 | E-02: self-consistent calculation accounts for both Nb devices | established in part |
 | E-05: calculation places Sample C in a strongly suppressed-s state | established |
@@ -168,7 +167,7 @@ There are no Critical findings, so no minimal set is marked.
 | C-04 | SR correlations sustain the tail above T* | 2 | Partially Supported | Major | Medium |
 | C-05 | Vswitch deviation as independent signature | 2 | Partially Supported | Minor | Medium |
 | C-06 | Exponential decay of IcRN | 2 | Unsupported | Minor | High |
-| D-01 | Suppression by factors 20–50 | 1 | Partially Supported | Major | High |
+| D-01 | Suppression by factors 20–50 | 1 | Partially Supported | Minor | High |
 | D-02 | No Ic above 4.5 K | 1 | Supported | none | High |
 | D-03 | Gap voltage BCS fit 1.94 mV, 7.70 K | 1 | Supported | none | High |
 | D-04 | Vswitch below 2Δ/e | 1 | Supported | none | High |

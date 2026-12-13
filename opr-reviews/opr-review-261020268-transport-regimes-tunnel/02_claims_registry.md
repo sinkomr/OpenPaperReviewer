@@ -200,7 +200,7 @@ Review date: 2026-12-13. 42 claims in six groups.
 - **Location:** Sec. III, p.4; Table I
 - **Type:** quantity
 - **Tier:** 1
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Table I; Figs. 2(b), 3(b)
 - **Supplementary material:** not needed
 - **Checklist items:** P-3, P-4, P-16
@@ -500,4 +500,4 @@ Review date: 2026-12-13. 42 claims in six groups.
 
 ## Note to the user (after Phase 2)
 
-42 claims in six groups (A methods 5, B Sample A 6, C Sample B 6, D Sample C 7, E model 8, F synthesis 10; 15 headline). Cards: seven core plus transport, thin-film growth, model fitting, cryogenics and thermometry, reproducibility across samples; ad hoc items for Josephson-junction characterization. Reading list: [46], [45], [62], [59]. The Supplemental Material is included in the PDF; nothing is missing.
+42 claims in six groups (A methods 5, B Sample A 6, C Sample B 6, D Sample C 7, E model 8, F synthesis 10; 14 headline). Cards: seven core plus transport, thin-film growth, model fitting, cryogenics and thermometry, reproducibility across samples; ad hoc items for Josephson-junction characterization. Reading list: [46], [45], [62], [59]. The Supplemental Material is included in the PDF; nothing is missing.

@@ -16,10 +16,12 @@ So three of the four ratios fall in 20–50, and the jc ratio to Sample B, about
 
 **Standard practice.** Reporting the ratios separately, with device spread, would avoid the range covering unlike quantities (P-4, P-16).
 
+**Severity note (Phase 7).** First judged Major as a headline claim. The headline statement in the conclusions ("characteristic voltage reduced by more than an order of magnitude") is established, and only the specific 20–50 range for the jc ratio to Sample B fails, so the claim was re-marked as not headline and Minor.
+
 **Strongest reading.** IcRN of Sample C is about 20–30 times lower than in Sample B and the Nb reference. jc is 46 times lower than in the reference and about 9 times lower than in Sample B.
 
 - **Verdict:** Partially Supported
-- **Severity:** Major
+- **Severity:** Minor
 - **Confidence:** High
 - **Basis:** paper: Table I; Figs. 2(b), 3(b)
 - **Would settle it:** a corrected statement of the ratios, with Ic(H) to confirm that Ic is the Fraunhofer maximum
@@ -65,7 +67,7 @@ So three of the four ratios fall in 20–50, and the jc ratio to Sample B, about
 - Converting with EJ/kB = (Φ0/2π)Ic/kB: about 2.7 K at 10 mK, 0.50 K at 3 K and 0.17 K at 4 K. So EJ/kBT ≈ 0.17 at 3 K and 0.04 at 4 K.
 - Sample B: RN ≈ 36 Ω, Ic ≈ 31 µA at base temperature, EJ/kB ≈ 730 K. Even at 6 K (IcRN ≈ 0.2 mV) EJ/kB ≈ 130 K.
 
-Any tunnel junction with EJ ≲ kBT is in the thermal phase-diffusion regime. Such a junction loses resolvable hysteresis and switches to a reduced voltage, whatever the state of its interlayer. Sample C's area (3 µm², against 100 µm² for B) also gives it a smaller capacitance and so a different damping. The early rise of Ir/Ic and the low Vswitch therefore follow from the small Ic, and they are not independent of it. At base temperature Sample C is strongly hysteretic (Ir/Ic ≈ 0), as an underdamped tunnel junction is. The paper's own model treats Sample C with "perturbative tunnel coupling", the current evaluated at the tunnel boundary (Eq. (8)). In that model the phase drop stays at the barrier, which sits uneasily with "departure from the tunnel-dominated regime".
+Any tunnel junction with EJ ≲ kBT is in the thermal phase-diffusion regime. Such a junction loses resolvable hysteresis and switches to a reduced voltage, whatever the state of its interlayer. Sample C's area (3 µm², against 100 µm² for B) also gives it a smaller capacitance and so a different damping. The early rise of Ir/Ic therefore follows from the small Ic. The low Vswitch at base temperature, where EJ ≫ kBT, follows from the small IcRN/Vgap ≈ 0.05/1.94 ≈ 3 % (against about 0.6 for the reference): a switching current far below the quasiparticle current at the gap lands on the subgap branch. Neither is independent of the small Ic. At base temperature Sample C is strongly hysteretic (Ir/Ic ≈ 0), as an underdamped tunnel junction is. The paper's own model treats Sample C with "perturbative tunnel coupling", the current evaluated at the tunnel boundary (Eq. (8)). In that model the phase drop stays at the barrier, which sits uneasily with "departure from the tunnel-dominated regime".
 
 **Literature.** C-001 notes that in mode (2) (SInFS) "the weak is always located in the tunnel barrier and the CPR has sinusoidal shape". That fits a tunnel junction with a weak proximity electrode better than a change in junction dynamics.
 
@@ -101,4 +103,4 @@ Any tunnel junction with EJ ≲ kBT is in the thermal phase-diffusion regime. Su
 
 - Verdicts: 5 Supported, 1 Partially Supported, 1 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: D-01 (F-01, F-07), D-06 (F-01), D-07 (E-05)
-- Registry changes made in this phase: D-06 changed from headline to not headline. It appears in neither the abstract nor the conclusions, and the coverage row for Conclusions 6 was updated to D-01, D-02, E-05. In `00_extraction.md` it is listed as H11.
+- Registry changes made in this phase: D-06 changed from headline to not headline (and D-01 likewise in Phase 7). It appears in neither the abstract nor the conclusions, and the coverage row for Conclusions 6 was updated to D-01, D-02, E-05. In `00_extraction.md` it is listed as H11.
