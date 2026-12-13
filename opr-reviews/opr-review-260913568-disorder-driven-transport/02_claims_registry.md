@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-41 claims in six groups. Quotes are from the PDF text layer of v1; line-break hyphens are restored.
+46 claims in six groups. Quotes are from the PDF text layer of v1; line-break hyphens are restored, superscript reference numbers are omitted, and text interrupted by a figure caption or page break is joined. In D-08 the printed "l1 ocalization" is quoted as "localization".
 
 ## Group A: Growth method and samples
 

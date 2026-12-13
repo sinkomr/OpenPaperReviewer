@@ -106,6 +106,6 @@ Background, low priority, all records match, no notices: refs. 2, 3, 5, 6, 7, 9,
 
 ### Relevant work not cited
 
-- The Pauli (Clogston–Chandrasekhar) paramagnetic limit: a reader would expect a comparison of Hc2(0) ≈ 6.4–13 T with Hp ≈ 1.84 T/K × 3.1 K ≈ 5.7 T. Source opened for the formula: Chow et al., arXiv:2204.12606. (Original: Clogston, Phys. Rev. Lett. 9, 266 (1962), not opened.)
+- The Pauli (Clogston–Chandrasekhar) paramagnetic limit: a reader would expect a comparison of Hc2(0) ≈ 6.4–13 T with Hp ≈ 1.84 T/K × 3.1 K ≈ 5.7 T. Source opened for the formula: Chow et al., arXiv:2204.12606.
 - The validity condition of Mott VRH (hopping length > localization length, T below the Mott temperature): source opened: Bosisio et al., arXiv:1403.7475 (treats 1D, with Mott's argument stated generally).
 - Haberkorn et al. (ref. 33, listed but not cited) and Guo et al. (ref. 34, hopping in Zr oxynitrides, listed but not cited) are directly relevant to the electronic-inhomogeneity and hopping interpretation; they are in the list but play no role in the text.
