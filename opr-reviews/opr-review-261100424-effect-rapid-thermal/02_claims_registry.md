@@ -121,7 +121,7 @@
 - **Location:** Abstract
 - **Type:** quantity
 - **Tier:** 1, a standard derived quantity
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** asserted without evidence (no estimate in the main text)
 - **Supplementary material:** partly needed, not available (if the estimate is in the SI)
 - **Checklist items:** P-14, P-39
@@ -373,7 +373,7 @@
 - **Location:** §3.3, p. 8
 - **Type:** interpretation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Fig. 1(b)
 - **Supplementary material:** not needed
 - **Checklist items:** P-3, P-20, P-21, P-23
@@ -383,7 +383,7 @@
 - **Location:** §3.3, p. 8
 - **Type:** interpretation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Fig. 1(b), Fig. 2(c), Fig. S5
 - **Depends on:** E-02, C-07
 - **Supplementary material:** partly needed, not available
@@ -427,7 +427,7 @@
 - **Location:** §3.3, p. 9
 - **Type:** interpretation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Figs. 1–3
 - **Depends on:** E-02, E-03, E-05
 - **Supplementary material:** partly needed, not available

@@ -109,18 +109,16 @@ No Critical finding was made, so no minimal set is needed for one.
 | B-04: significant narrowing of the transition width | established |
 | B-06: lower sheet resistance, higher RRR | established |
 | B-08: improved magnetic-field tolerance | established in part |
-| B-09: reduced estimated sheet kinetic inductance | not established |
 | C-02: reduced peak broadening, smaller lattice parameter | established |
 | D-02: measured O/Ti down ≈50% | established |
 | D-04: shift toward Ti–N-dominated environment | established in part |
 | E-01: the changes "result in" the Tc increase and narrowing | established in part |
-| E-02: two Tc steps imply different mechanisms | not established |
-| E-03: first step primarily from reduced crystallographic disorder | not established |
-| E-07: two-stage response | established in part |
 | E-08: consistent with reduced disorder and improved uniformity | established |
 | E-09: correlation established | established |
 | F-01: RTA is an effective post-deposition treatment | established |
 | F-02: low thermal budget, fabrication-compatible, practical route | established in part |
+
+The kinetic-inductance statement (B-09, not established) and the two-stage mechanism (E-02 and E-03 not established, E-07 established in part) are discussed above but are not headline claims: no conclusion in the title, abstract or Conclusion depends on them (see `07_verification.md`, correction 2).
 
 ## Appendix A: Verdict for every claim
 
