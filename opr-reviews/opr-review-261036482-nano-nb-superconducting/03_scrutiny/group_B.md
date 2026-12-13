@@ -111,7 +111,7 @@ Re-read: Sec. II.II (pp. 7–19); Figs. 1–13 viewed as rendered page images (p
 
 ### B-07: H–T diagram with nested Hc and HcJ lines (Cu10wt%Nb)
 
-**Claim (verbatim).** "the system “inserted within the other”, which are represented by their curves-diagrams H × T and H CJ × T" (p. 13)
+**Claim (verbatim).** "there is clearly a system “inserted within the other”, which are represented by their curves-diagrams H × T and H CJ × T" (p. 13)
 
 **Internal evidence.** Figs. 7–8 (Cu10wt%Nb, "from the M × T measurements") show the Hc line falling from about 15 kOe at about 2.45 K to zero near 5.9 K, and HcJ points below 20 Oe between 4.5 and 5.9 K. Figs. 1–2, also M(T) of Cu10wt%Nb, show Tc(H) near 8 K and TcJ ≈ 7.01, 6.8, 6.6, 6.5 K at 15, 35, 65 and 150 Oe. At about 10–15 Oe Fig. 8's HcJ line lies near 5 K, while Fig. 1 gives TcJ = 7.01 K at 15 Oe; at 150 Oe Fig. 7's Hc line is at about 5.9 K, while Fig. 2 shows Tc(H) ≈ 8 K. The two sets from the same sample and technique disagree by 1.5–2 K.
 

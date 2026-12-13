@@ -19,7 +19,7 @@ Level reached: full text. Read at: https://arxiv.org/pdf/2607.17414
 - Main results: the PSF is broadened and distorted by flux focusing in the patterned superconducting film; good agreement with measurement.
 - Limitations stated: uncertain SQUID geometry, film thickness, scan height (±10 nm).
 
-Supporting quotation: "The ability of the SOL to resolve small magnetic features is therefore determined by a combination of the exact geometry of the SOL device and the properties of the superconducting film." (Sec. III)
+Supporting quotation: "The ability of the SOL to resolve small magnetic features is therefore determined by a combination of the exact geometry of the SOL device and the properties of the superconducting film." (Sec. II)
 
 ## 4. How the paper uses it
 

@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-Paper: arXiv:2610.35768v1. 56 claims in 8 groups. Locations use the paper's section numbers and the PDF page numbers.
+Paper: arXiv:2610.35768v1. 57 claims in 8 groups. Locations use the paper's section numbers and the PDF page numbers.
 
 ## Group A: Growth and oxygen dosing
 
@@ -427,7 +427,7 @@ Paper: arXiv:2610.35768v1. 56 claims in 8 groups. Locations use the paper's sect
 - **Checklist items:** P-24
 
 ### F-08
-- **Text (verbatim):** "The fitted mean major and minor axes are 30 ± 8 and 22 ± 6 nm for α-Ta (110), compared with 23 ± 14 and 14 ± 9 nm for β-Ta (002). Thus, α-Ta (110) exhibits larger, more uniform, and more elongated surface grains than β-Ta."
+- **Text (verbatim):** "The fitted mean major and minor axes are 30 ± 8 and 22 ± 6 nm for α-Ta (110), compared with 23 ± 14 and 14 ± 9 nm for β-Ta (002). Thus, α-Ta (110) exhibits larger, more uniform … surface grains than β-Ta." (the "more elongated" part is F-12)
 - **Location:** III.F, p. 12; Fig. 9
 - **Type:** observation
 - **Tier:** 1
@@ -435,6 +435,17 @@ Paper: arXiv:2610.35768v1. 56 claims in 8 groups. Locations use the paper's sect
 - **Evidence offered in the paper:** Fig. 9 histograms
 - **Supplementary material:** not needed
 - **Checklist items:** P-31, P-36, P-37
+
+### F-12
+- **Text (verbatim):** "Thus, α-Ta (110) exhibits larger, more uniform, and more elongated surface grains than β-Ta."
+- **Location:** III.F, p. 12
+- **Type:** observation
+- **Tier:** 1
+- **Headline:** no
+- **Evidence offered in the paper:** axis means 30/22 and 23/14 nm
+- **Supplementary material:** not needed
+- **Checklist items:** P-36
+- **Note:** split from F-08 in Phase 3 (one verdict per assertion)
 
 ### F-09
 - **Text (verbatim):** "For α-Ta (110), the fitted major-axis angles span approximately −85° to +85° and exhibit three preferred directions separated by about 60°. … This pattern is consistent with the symmetry of c-plane sapphire and with previously reported in-plane variants of α-Ta (110) on this substrate [12]."
@@ -630,7 +641,7 @@ Paper: arXiv:2610.35768v1. 56 claims in 8 groups. Locations use the paper's sect
 | Abstract 5: "At an O₂ pressure of only 2.5 × 10⁻⁹ Torr…" | D-02, D-03, E-03 |
 | Abstract 6: "Substantial β-Ta formed only at the highest…" | D-04, D-05, B-03, B-04 |
 | Abstract 7: "The apparent β(001)/α(110) selection energy…" | E-01, G-05 |
-| Abstract 8: "Oxygen also produced orientation-dependent changes…" | F-05, F-02, F-03 |
+| Abstract 8: "Oxygen also produced orientation-dependent changes…" | F-05, F-02, F-03, F-06 |
 | Abstract 9: "These findings establish oxygen-controlled processing windows…" | H-03 |
 | Conclusion 1: "we mapped oxygen-dependent phase and orientation selection…" | A-01, A-04 |
 | Conclusion 2: "Absorption-corrected texture coefficients … enabled comparison" | C-01 |
@@ -652,4 +663,4 @@ Paper: arXiv:2610.35768v1. 56 claims in 8 groups. Locations use the paper's sect
 
 ## Summary for the user (after Phase 2)
 
-56 claims in 8 groups (A growth/dosing 8, B XRD identification 7, C texture method 4, D growth map 9, E selection energy 4, F microstructure/AFM 11, G mechanism 9, H significance 4); 10 headline claims. Cards: the 7 core cards plus T-XRD, T-THIN-FILM-GROWTH, T-SCANNING-PROBE, T-MODEL-FITTING, T-IMAGE-ANALYSIS, T-VACUUM-SURFACES, T-REPRODUCIBILITY-ACROSS-SAMPLES. Reading list: [47], [12], [6], [33], [68]. No supplementary material is referred to or supplied; the coefficient values behind Figs. 4–8 are not tabulated (data on request).
+57 claims in 8 groups (A growth/dosing 8, B XRD identification 7, C texture method 4, D growth map 9, E selection energy 4, F microstructure/AFM 12, G mechanism 9, H significance 4); 10 headline claims. Cards: the 7 core cards plus T-XRD, T-THIN-FILM-GROWTH, T-SCANNING-PROBE, T-MODEL-FITTING, T-IMAGE-ANALYSIS, T-VACUUM-SURFACES, T-REPRODUCIBILITY-ACROSS-SAMPLES. Reading list: [47], [12], [6], [33], [68]. No supplementary material is referred to or supplied; the coefficient values behind Figs. 4–8 are not tabulated (data on request).

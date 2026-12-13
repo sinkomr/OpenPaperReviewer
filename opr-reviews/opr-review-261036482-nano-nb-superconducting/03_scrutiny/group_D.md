@@ -42,7 +42,7 @@ Re-read: Eqs. 4–18 (pp. 7–19), Table 2, Eqs. 31–37 (pp. 28–29). All numb
 
 ### D-03: ξ(TcJ) ≈ 1430 Å, 21 Å above the bulk value
 
-**Claim (verbatim).** "thus, we found the value ξ Cuxwt %Nb ( T CJ ) ≈ 1430 Å , for the granular coupling temperature, which It is 21 Å greater than the coherence length from bulk pure Nb" (p. 17)
+**Claim (verbatim).** "thus, we found the value ξ Cuxwt %Nb ( T CJ ) ≈ 1430 Å , for the granular coupling temperature, which It is 21 Ågreater than the coherence length from bulk pure Nb" (p. 17)
 
 **Internal evidence.** 1 µm K / 7.01 K = 0.143 µm is arithmetically right, but 1430 Å − 1220 Å = 210 Å, not 21 Å; and 1220 Å is the value for this sample's Tc = 8.2 K, not for "bulk pure Nb". More fundamentally, ξ0 ∝ 1/Tc relates the pairing gap of a superconductor to its coherence length; TcJ is the temperature at which grains phase-lock, not a pairing temperature, so inserting it in Eq. 7 has no physical meaning. TcJ = 7.01 K is from Cu10wt%Nb (Fig. 1) and the result is attributed to both samples.
 

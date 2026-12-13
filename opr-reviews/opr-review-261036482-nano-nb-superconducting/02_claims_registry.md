@@ -135,7 +135,7 @@ Quotes are taken from the PDF as rendered (v2). Where the extracted text breaks 
 - **Checklist items:** P-7, P-21
 
 ### B-07
-- **Text (verbatim):** "the system “inserted within the other”, which are represented by their curves-diagrams H × T and H CJ × T" (rendered: "there is clearly a system “inserted within the other”")
+- **Text (verbatim):** "there is clearly a system “inserted within the other”, which are represented by their curves-diagrams H × T and H CJ × T"
 - **Location:** Sec. II.II, p. 13; Figs. 7–8 (Cu10wt%Nb H–T diagram)
 - **Type:** observation
 - **Tier:** 2
@@ -258,7 +258,7 @@ Quotes are taken from the PDF as rendered (v2). Where the extracted text breaks 
 - **Checklist items:** P-4, P-16
 
 ### D-03
-- **Text (verbatim):** "thus, we found the value ξ Cuxwt %Nb ( T CJ ) ≈ 1430 Å , for the granular coupling temperature, which It is 21 Å greater than the coherence length from bulk pure Nb"
+- **Text (verbatim):** "thus, we found the value ξ Cuxwt %Nb ( T CJ ) ≈ 1430 Å , for the granular coupling temperature, which It is 21 Ågreater than the coherence length from bulk pure Nb"
 - **Location:** Eqs. 9–10, p. 17
 - **Type:** quantity
 - **Tier:** 1

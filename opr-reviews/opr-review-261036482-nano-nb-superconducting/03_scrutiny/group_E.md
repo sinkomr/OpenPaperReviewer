@@ -14,6 +14,8 @@ Re-read: Sec. III (pp. 26–34), Eqs. 38–62; Figs. 16–18; the captions "Show
 
 **Standard practice.** P-9, P-10, P-28, P-33: raw Ic(H) with field step, repeat sweeps in both directions, and a Fourier transform showing a peak at 1/(24 Oe).
 
+**Note on v1 (not the version reviewed).** In Phase 7 the superseded v1 (arXiv:2610.36482v1, 42 pages) was opened. It contains the diagram as Fig. 26 (p. 37): Ic/Ic0 at 4 K in steps of about 5 Oe, falling from 1 to about 0.3 at 50 Oe, dropping abruptly to about 0.03 at 55 Oe, then scattering between about 0.02 and 0.1 up to 200 Oe, with vertical dotted lines about 24 Oe apart drawn on the model curve. No error bars or repeat sweeps are shown, and the excursions in the tail are of the same size as the point-to-point scatter. This is recorded for whoever revises the paper; the verdict is on v2, where the figure is absent.
+
 **Strongest reading.** Ic at 2–4 K decreases from about 0.17 A at zero field as the field rises to tens of Oe; whether there is a long tail with oscillations cannot be judged from the material supplied.
 
 - **Verdict:** Cannot Evaluate
