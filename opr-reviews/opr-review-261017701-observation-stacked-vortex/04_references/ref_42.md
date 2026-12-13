@@ -25,7 +25,7 @@ Supporting quotation: "the star-shaped core can also be explained by the in-plan
 
 | Passage in the paper (location) | What the paper says the source shows | Claim ids |
 |---|---|---|
-| "Similar star-shaped vortices have previously been reported in 1QL-Bi2Te3/Fe (Te, Se), where they were attributed to the anisotropic Fermi surface of Bi2Te3 together with vortex-vortex interactions(42)" (p. 5) | Star shape attributed to Fermi surface and vortex-vortex interaction | C-02 |
+| "Similar star-shaped vortices have previously been reported in 1QL-Bi2Te3/Fe (Te, Se), where they were attributed to the anisotropic Fermi surface of Bi2Te3 together with vortex-vortex interactions(42)" (p. 4) | Star shape attributed to Fermi surface and vortex-vortex interaction | C-02 |
 
 ## 5. Alignment
 

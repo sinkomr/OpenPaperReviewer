@@ -25,7 +25,7 @@ Supporting quotation: "the removal of these interstitial Fe atoms through Te ann
 
 | Passage in the paper (location) | What the paper says the source shows | Claim ids |
 |---|---|---|
-| "may produce an effect analogous to Te annealing ... and also induces the superconductivity in FeTe reported by recent works(55, 56)" (p. 9) | Te-rich conditions make FeTe superconducting | E-01, E-06 |
+| "may produce an effect analogous to Te annealing ... and also induces the superconductivity in FeTe reported by recent works(55, 56)" (p. 7) | Te-rich conditions make FeTe superconducting | E-01, E-06 |
 
 ## 5. Alignment
 

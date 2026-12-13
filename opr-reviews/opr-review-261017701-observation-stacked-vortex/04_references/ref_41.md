@@ -25,7 +25,7 @@ Supporting quotation: "The moiré superlattice in the 1QL Bi2Te3/6UC FeTe bilaye
 
 | Passage in the paper (location) | What the paper says the source shows | Claim ids |
 |---|---|---|
-| "exhibit clear modulations with same period of moiré pattern (Fig. 1I), consistent with previous work(41)" (p. 5) | Moiré modulates the gaps | B-03 |
+| "exhibit clear modulations with same period of moiré pattern (Fig. 1I), consistent with previous work(41)" (p. 4) | Moiré modulates the gaps | B-03 |
 
 ## 5. Alignment
 

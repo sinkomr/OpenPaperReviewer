@@ -6,7 +6,7 @@
 
 ### A-01
 - **Text (verbatim):** "The heterostructure comprises a 20 unit cell FeTe layer grown first on the bottom, followed by a 1QL-Bi2Te3 layer on top."
-- **Location:** p. 4, "Interfacial superconductivity" para. 1
+- **Location:** p. 3, "Interfacial superconductivity" para. 1
 - **Type:** method
 - **Tier:** 1, standard MBE structure
 - **Headline:** no
@@ -27,7 +27,7 @@
 
 ### A-03
 - **Text (verbatim):** "their long-period lattice matching enables hybrid van der Waals epitaxy and gives rise to a 7 ×√3 moiré pattern (Fig. S2)."
-- **Location:** p. 4
+- **Location:** p. 3
 - **Type:** observation
 - **Tier:** 1
 - **Headline:** no
@@ -60,7 +60,7 @@
 
 ### B-01
 - **Text (verbatim):** "Superconductivity is confined to the Bi2Te3 covered heterostructure regions and is absent in the uncovered areas."
-- **Location:** p. 5; restated p. 9 and Abs-6
+- **Location:** p. 4; restated p. 7 and Abs-6
 - **Type:** observation
 - **Tier:** 2
 - **Headline:** yes
@@ -71,7 +71,7 @@
 
 ### B-02
 - **Text (verbatim):** "By multigap Dynes function fitting shown in Fig. S3B, we found that the multi- superconducting coherent peak is located at ±1.85 meV and ±2.92 meV, and the symmetric dip feature is located at about ± 4.4 meV."
-- **Location:** p. 5
+- **Location:** p. 4
 - **Type:** quantity
 - **Tier:** 1
 - **Headline:** no
@@ -81,7 +81,7 @@
 
 ### B-03
 - **Text (verbatim):** "This moiré potential imprints a periodic modulation on two distinct superconducting gaps."
-- **Location:** p. 3; Abs-3; evidence p. 5, Fig. 1H–I
+- **Location:** p. 3; Abs-3; evidence p. 4, Fig. 1H–I
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** yes
@@ -95,7 +95,7 @@
 
 ### C-01
 - **Text (verbatim):** "A well-defined vortex is observed 1QL-Bi2Te3/FeTe and exhibits a pronounced anisotropic star-shaped profile (Fig. 2A), with the spatial local density of states modulations extending over more than ~40 nm along six directions."
-- **Location:** p. 5; Figs. 2A, 3A
+- **Location:** p. 4; Figs. 2A, 3A
 - **Type:** observation
 - **Tier:** 1
 - **Headline:** no
@@ -105,7 +105,7 @@
 
 ### C-02
 - **Text (verbatim):** "In our case, vortex-vortex interactions should be negligible because no second vortex appears within the superconducting Bi2Te3 island at 1.0 T. We therefore associate the star-shaped vortex primarily with the anisotropic Fermi surface of Bi2Te3(43)"
-- **Location:** p. 5
+- **Location:** p. 4
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** no
@@ -117,7 +117,7 @@
 
 ### C-03
 - **Text (verbatim):** "revealing a common QPI pattern both in the superconducting and normal state energy windows under the out of plane magnetic field and showing a clear sixfold symmetry pattern, which is consistent with the QPI pattern of Bi2Te3 surface in previous work(43, 47)."
-- **Location:** p. 6; Figs. 2D–G
+- **Location:** p. 5; Figs. 2D–G
 - **Type:** observation
 - **Tier:** 1
 - **Headline:** no
@@ -128,7 +128,7 @@
 
 ### C-04
 - **Text (verbatim):** "These results suggest a common origin for the normal-state QPI and the vortex core LDOS modulation, consistent with the picture of magnetic field pair-breaking induced quasiparticle interference."
-- **Location:** p. 6
+- **Location:** p. 5
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** no
@@ -142,7 +142,7 @@
 
 ### D-01
 - **Text (verbatim):** "The first set, which resides outside the quantum limit, exhibits a continuous spatial dispersion as a function of distance from the vortex center. A higher energy feature evolves into an X-shaped dispersion away from the vortex center"
-- **Location:** p. 6; Figs. 3B, 3F
+- **Location:** p. 5; Figs. 3B, 3F
 - **Type:** observation
 - **Tier:** 1
 - **Headline:** yes (Abs-4)
@@ -152,7 +152,7 @@
 
 ### D-02
 - **Text (verbatim):** "The extracted parameters ( 𝑘𝐹 ~0.3 nm-1, 𝐸𝐹 ~300 meV) are consistent with previous Angle-resolved photoemission spectroscopy (ARPES) results and our QPI pattern on 1QL-Bi2Te3(48) (Fig. S10), suggesting that the dispersing high energy states originate from the vortex in the superconducting Bi2Te3 layer."
-- **Location:** p. 6
+- **Location:** p. 5
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** yes (Abs-4, layer-derived branch)
@@ -164,7 +164,7 @@
 
 ### D-03
 - **Text (verbatim):** "The corresponding level spacing (~0.03 meV) is far below the instrumental energy resolution (~0.37 meV at 0.4 K), consistent with the observed quasi-continuous X-shaped dispersion."
-- **Location:** p. 6
+- **Location:** p. 5
 - **Type:** quantity
 - **Tier:** 1
 - **Headline:** no
@@ -175,7 +175,7 @@
 
 ### D-04
 - **Text (verbatim):** "the second set manifests as a pronounced zero bias conductance peak (ZBCP) with a full width at half maximum of about 0.5 meV and an amplitude approximately twice that of the conductance outside the gap region (Fig. 2I)."
-- **Location:** p. 7; Fig. 2I
+- **Location:** p. 5; Fig. 2I
 - **Type:** observation
 - **Tier:** 1
 - **Headline:** no
@@ -185,7 +185,7 @@
 
 ### D-05
 - **Text (verbatim):** "Besides the ZBCP, two pairs of low-energy symmetric peaks appear near the zero energy, with an energy spacing of about 0.7 meV, suggestive of integer quantized CdGM states(50, 51)."
-- **Location:** p. 7
+- **Location:** p. 5
 - **Type:** quantity
 - **Tier:** 1
 - **Headline:** no
@@ -196,7 +196,7 @@
 
 ### D-06
 - **Text (verbatim):** "Away from the vortex center, the intensity of the finite-energy peaks decreases and disappears at about 10 nm, whereas the ZBCP remains unsplit along different directions from the core center."
-- **Location:** p. 7; Figs. 3B–E
+- **Location:** p. 5; Figs. 3B–E
 - **Type:** observation
 - **Tier:** 1
 - **Headline:** yes (Abs-4, "spatially unsplit")
@@ -206,7 +206,7 @@
 
 ### D-07
 - **Text (verbatim):** "we extract five discrete states at −2.1 ± 0.13 meV (L-2), −0.93 ± 0.14 meV (L-1), 0.003 ± 0.11 meV (L0), 0.79 ± 0.17 meV (L1), and 1.96 ± 0.22 meV (L2) from the spectra by multi-peak fitting, which approximately follow an integer quantized sequence (Fig. 3G)."
-- **Location:** p. 7; Fig. 3G
+- **Location:** p. 5; Fig. 3G
 - **Type:** quantity
 - **Tier:** 2
 - **Headline:** yes (Abs-4, integer-quantized CdGM)
@@ -217,7 +217,7 @@
 
 ### D-08
 - **Text (verbatim):** "These observations provide compelling spectroscopic evidence for the presence of Majorana zero modes."
-- **Location:** p. 7; Abs-2, Abs-4
+- **Location:** p. 6; Abs-2, Abs-4
 - **Type:** interpretation
 - **Tier:** 3
 - **Headline:** yes
@@ -229,7 +229,7 @@
 
 ### D-09
 - **Text (verbatim):** "The decay length of the ZBCP is nearly identical along different high symmetry directions (Fig. 3H-I)"
-- **Location:** p. 7; Figs. 3H–I
+- **Location:** p. 6; Figs. 3H–I
 - **Type:** observation
 - **Tier:** 1
 - **Headline:** no
@@ -239,7 +239,7 @@
 
 ### D-10
 - **Text (verbatim):** "This distinct spatial symmetry, together with the shorter characteristic decay length, indicates that the second set of vortex bound states has a different microscopic origin."
-- **Location:** p. 7
+- **Location:** p. 6
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** yes (Abs-4, two branches)
@@ -262,11 +262,11 @@
 
 ### E-01
 - **Text (verbatim):** "As the usual observation of MZM signatures in iron-based superconductors, a natural assignment is that this branch originates from the first FeTe layer which is also superconducting."
-- **Location:** p. 7
+- **Location:** p. 6
 - **Type:** interpretation
 - **Tier:** 3, buried FeTe superconductivity is not established in these samples
 - **Headline:** yes (Abs-4, layer-derived branches)
-- **Evidence offered in the paper:** asserted; refs. 55–56 on p. 9
+- **Evidence offered in the paper:** asserted; refs. 55–56 on p. 7
 - **References cited for it:** [55], [56]
 - **Depends on:** D-10
 - **Supplementary material:** partly needed, not available
@@ -274,7 +274,7 @@
 
 ### E-02
 - **Text (verbatim):** "Despite these differences, their vortex centers are aligned in the in plane direction, giving rise to a vertically stacked-core vortex structure across the heterostructure."
-- **Location:** p. 7; title; Abs-2, Abs-4; Fig. 4A
+- **Location:** p. 6; title; Abs-2, Abs-4; Fig. 4A
 - **Type:** interpretation
 - **Tier:** 3
 - **Headline:** yes
@@ -286,18 +286,18 @@
 
 ### E-03
 - **Text (verbatim):** "In the single quintuple limit, strong inter-surface quantum tunneling induces a hybridization gap, fundamentally annihilating the gapless Dirac surface states inherent to bulk Bi2Te3. Consequently, the non trivial topology requisite for the observed MZMs cannot originate from Bi2Te3."
-- **Location:** p. 8
+- **Location:** p. 6
 - **Type:** interpretation
 - **Tier:** 1, established thickness limit
 - **Headline:** no
 - **Evidence offered in the paper:** asserted (literature)
-- **References cited for it:** none in the sentence; [48] cited on p. 6
+- **References cited for it:** none in the sentence; [48] cited on p. 5
 - **Depends on:** A-01
 - **Supplementary material:** not needed
 
 ### E-04
 - **Text (verbatim):** "In samples with reduced interstitial Fe (Te annealed), a Dirac cone like dispersion emerges near the Fermi level (Figure S7), indicative of a non-trivial electronic structure. In contrast, this feature is absent in as-grown Fe1+yTe (Figure S6)."
-- **Location:** p. 8
+- **Location:** p. 6
 - **Type:** observation
 - **Tier:** 2
 - **Headline:** no
@@ -307,7 +307,7 @@
 
 ### E-05
 - **Text (verbatim):** "This observation of Dirac like surface states upon reducing the interstitial Fe content provides further evidence for the topologically non- trivial nature of FeTe."
-- **Location:** p. 8
+- **Location:** p. 6
 - **Type:** interpretation
 - **Tier:** 3
 - **Headline:** no
@@ -319,7 +319,7 @@
 
 ### E-06
 - **Text (verbatim):** "During the growth of top layer Bi2Te3 on FeTe, the additional Te atoms will establish a Te-rich atmosphere, may produce an effect analogous to Te annealing, reducing the influence of excess Fe and restoring the non-trivial FeTe-derived band structure beneath the heterostructure"
-- **Location:** p. 9
+- **Location:** p. 7
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** no
@@ -330,7 +330,7 @@
 
 ### E-07
 - **Text (verbatim):** "These observations support a scenario in which the FeTe layer underneath Bi2Te3 enter a topological superconducting phase, provides the microscopic origin of the observed Majorana zero modes."
-- **Location:** p. 9
+- **Location:** p. 7
 - **Type:** interpretation
 - **Tier:** 3
 - **Headline:** no
@@ -341,7 +341,7 @@
 
 ### E-08
 - **Text (verbatim):** "Therefore, beyond the topological superconductivity generate from iron-based superconductor family, the interface regulation also offers the possibility to realize topological superconductivity in this heterojunction."
-- **Location:** p. 9
+- **Location:** p. 7
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** no
@@ -364,7 +364,7 @@
 
 ### F-02
 - **Text (verbatim):** "and their number can be tuned by magnetic field and the size of Bi2Te3 islands."
-- **Location:** Abs-5; p. 9 ("enabling the vortex number to be tuned by the island size and magnetic field")
+- **Location:** Abs-5; p. 7 ("enabling the vortex number to be tuned by the island size and magnetic field")
 - **Type:** observation
 - **Tier:** 2
 - **Headline:** yes
@@ -386,7 +386,7 @@
 
 ### F-04
 - **Text (verbatim):** "These results establish stoichiometric 1QL-Bi2Te3/FeTe as a patterned superconducting interface that enables isolated and few-vortex Majorana configurations, providing a controlled platform for fuse MZMs."
-- **Location:** Abs-6; restated p. 4 and p. 10
+- **Location:** Abs-6; restated p. 3 and p. 8
 - **Type:** significance
 - **Tier:** 3
 - **Headline:** yes
@@ -397,7 +397,7 @@
 
 ### F-05
 - **Text (verbatim):** "This tunable MEMs satisfy the basic requirements for braiding MEM by four terminal devices (Figure S11), offer a new route to achieve topological quantum qubit(60, 61)."
-- **Location:** p. 10
+- **Location:** p. 8
 - **Type:** significance
 - **Tier:** 3
 - **Headline:** no
@@ -416,12 +416,12 @@
 | Abs-4: "Magnetic vortices exhibit a stacked-core structure..." | E-02, E-01, D-01, D-02, D-06, D-07, D-08, D-10 |
 | Abs-5: "Notably, MZMs are observed in all measured vortices..." | F-01, F-02 |
 | Abs-6: "These results establish stoichiometric 1QL-Bi2Te3/FeTe..." | F-04, A-02, B-01 |
-| Conclusion p. 9: "our high-resolution STM spectroscopic measurements uncover a stacked-core vortex structure..." | E-02, D-02, E-01 |
-| Conclusion p. 9: "Our results further establish a stoichiometric heterostructure route to Majorana physics..." | A-02, F-04 |
-| Conclusion p. 9: "In 1QL-Bi2Te3/FeTe, superconductivity and vortices with Majorana signatures are confined..." | B-01, F-02 |
-| Conclusion p. 10: "this natural two-dimensional Majorana platform provides the possibility to generate Majorana edge modes..." | F-05 |
-| Conclusion p. 10: "the controlled realization of isolated, paired and few-vortex configurations..." | F-03, F-04 |
-| Origin section conclusion p. 9: "These observations support a scenario..." | E-07, E-08 |
+| Conclusion p. 7: "our high-resolution STM spectroscopic measurements uncover a stacked-core vortex structure..." | E-02, D-02, E-01 |
+| Conclusion p. 7: "Our results further establish a stoichiometric heterostructure route to Majorana physics..." | A-02, F-04 |
+| Conclusion p. 7: "In 1QL-Bi2Te3/FeTe, superconductivity and vortices with Majorana signatures are confined..." | B-01, F-02 |
+| Conclusion p. 8: "this natural two-dimensional Majorana platform provides the possibility to generate Majorana edge modes..." | F-05 |
+| Conclusion p. 8: "the controlled realization of isolated, paired and few-vortex configurations..." | F-03, F-04 |
+| Origin section conclusion p. 7: "These observations support a scenario..." | E-07, E-08 |
 
 ## Reading list for Phase 4
 

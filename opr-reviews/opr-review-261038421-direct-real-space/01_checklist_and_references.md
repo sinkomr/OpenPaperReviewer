@@ -76,7 +76,7 @@ Dropped card items that do not apply: T-STM-STS 6 (tip-induced band bending; sam
 
 ## Part B: Reference triage
 
-`scripts/verify_citations.py` was run on 59 references with a DOI (DOIs found through Crossref by bibliographic query or from the APS identifier pattern; all printed records then compared). Result: 59 matches, no mismatches. One notice: ref. 48 carries a Crossref "correction" update record (dated 2019-01-07) that points to its own DOI, which suggests an in-place correction; its content was not determined. Ref. 30 (Ivanchenko and Zil'berman, Sov. Phys. JETP 1969) has no DOI and was not checked. Ref. 33 is "See Supplementary Materials", a pointer, not a source.
+`scripts/verify_citations.py` was run on 59 references with a DOI (DOIs found through Crossref by bibliographic query or from the APS identifier pattern; all printed records then compared). Result: 59 matches, no mismatches. Two notices. Ref. 32 has a Publisher Correction (https://www.nature.com/articles/s41567-022-01708-7) that fixes a typographical error in the x-axis label of its Fig. 1b; it does not touch anything the paper uses. Ref. 48 carries a Crossref "correction" update record (dated 2019-01-07) that points to its own DOI, which suggests an in-place correction; its content was not determined. Ref. 30 (Ivanchenko and Zil'berman, Sov. Phys. JETP 1969) has no DOI and was not checked. Ref. 33 is "See Supplementary Materials", a pointer, not a source.
 
 | Ref | Short citation | Role | Where cited | Record check | Notices | Priority |
 |---|---|---|---|---|---|---|
@@ -86,7 +86,7 @@ Dropped card items that do not apply: T-STM-STS 6 (tip-induced band bending; sam
 | 18 | Agterberg et al., PRL 119, 267001 (2017) | Theoretical basis (nodeless d-wave; SOC < gap) | pp. 8 | matches | none found | high |
 | 51 | Zhang et al., PRL 117, 117001 (2016) | Sole support for SOC smaller than gap | p. 8; SM p. 19 | matches | none found | high |
 | 37 | Cho et al., Nature 571, 541 (2019) | Comparison (bulk Fe(Te,Se) SJTM) | pp. 4, 10; SM p. 23 | matches | none found | high |
-| 32 | Karan et al., Nat. Phys. 18, 893 (2022) | Basis of method (phase sensitivity via channel interference) | p. 2 | matches | none found | high |
+| 32 | Karan et al., Nat. Phys. 18, 893 (2022) | Basis of method (phase sensitivity via channel interference) | p. 2 | matches | Publisher Correction (doi:10.1038/s41567-022-01708-7): a typo in a Fig. 1b axis label | high |
 | 26 | Naaman et al., PRL 87, 097004 (2001) | Basis of method (fluctuation-dominated pair tunneling) | pp. 2–3 | matches | none found | medium |
 | 14 | Fan et al., Nat. Phys. 11, 946 (2015) | Background (but reports the opposite conclusion for FeSe/STO) | p. 2 | matches | none found | medium |
 | 55 | Huang et al., PRB 93, 125129 (2016) | Source of the tight-binding model | SM p. 20 | matches | none found | medium |
@@ -97,7 +97,7 @@ Dropped card items that do not apply: T-STM-STS 6 (tip-induced band bending; sam
 | 29, 31 | Ingold et al. 1994; Jäck et al. 2016 | gJ, Im ∝ Ic² in the DCB regime | p. 3 | matches | none found | medium |
 | 3 | Wollman et al., PRL 71, 2134 (1993) | Comparison (SQUID phase test) | SM p. 21 | matches | none found | medium |
 
-Background, low priority (record checked, matches, no notice unless named): refs. 1, 2, 4–13, 15, 16, 19–25, 35, 36, 41–43, 45, 46, 49, 50, 52, 53, 56–61. Not checked: ref. 30 (no identifier).
+Background, low priority (record checked, matches, no notice): refs. 1, 2, 4–13, 15, 16, 19–25, 35, 36, 41–43, 45, 46, 49, 50, 52, 53, 56–61. Not checked: ref. 30 (no identifier).
 
 ### Incomplete or placeholder citations
 

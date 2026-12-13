@@ -10,7 +10,7 @@
 
 ### C-02: Star shape from the anisotropic Fermi surface of Bi2Te3
 
-**Claim (verbatim).** "In our case, vortex-vortex interactions should be negligible because no second vortex appears within the superconducting Bi2Te3 island at 1.0 T. We therefore associate the star-shaped vortex primarily with the anisotropic Fermi surface of Bi2Te3(43)" (p. 5)
+**Claim (verbatim).** "In our case, vortex-vortex interactions should be negligible because no second vortex appears within the superconducting Bi2Te3 island at 1.0 T. We therefore associate the star-shaped vortex primarily with the anisotropic Fermi surface of Bi2Te3(43)" (p. 4)
 
 **Internal evidence.** Fig. 2A is a 50 nm window with no island boundary drawn, so it cannot show that no second vortex is in the island. Fig. 3A shows one vortex in an island of roughly 70×60 nm, but its field is not stated. The rays follow the sixfold lattice (Fig. 3A). Nothing in the paper separates Fermi-surface anisotropy from gap anisotropy.
 
@@ -30,7 +30,7 @@
 
 ### C-03: Common, sixfold, non-dispersing QPI in and around the vortex
 
-**Claim (verbatim).** "revealing a common QPI pattern both in the superconducting and normal state energy windows under the out of plane magnetic field and showing a clear sixfold symmetry pattern, which is consistent with the QPI pattern of Bi2Te3 surface in previous work(43, 47)." (p. 6)
+**Claim (verbatim).** "revealing a common QPI pattern both in the superconducting and normal state energy windows under the out of plane magnetic field and showing a clear sixfold symmetry pattern, which is consistent with the QPI pattern of Bi2Te3 surface in previous work(43, 47)." (p. 5)
 
 **Internal evidence.** Figs. 2B–C show stripe-like modulations around the vortex. The FFTs (Figs. 2D–F) show a ring of intensity with some sixfold-like spots. Fig. 2G is the energy-versus-q linecut. It is dominated by the q ≈ 0 line, and only faint features appear at finite q. The text says the scattering vector is the same "inside and outside the superconducting gap", but no q value or uncertainty is given, so the reader cannot check this from Fig. 2G. The comparison with normal QPI (Fig. S8) was not supplied. The FFTs come from 50 nm maps centred on a vortex, so the vortex envelope adds low-q weight.
 
@@ -50,7 +50,7 @@
 
 ### C-04: Pair-breaking-induced QPI as the origin of the modulation
 
-**Claim (verbatim).** "These results suggest a common origin for the normal-state QPI and the vortex core LDOS modulation, consistent with the picture of magnetic field pair-breaking induced quasiparticle interference." (p. 6)
+**Claim (verbatim).** "These results suggest a common origin for the normal-state QPI and the vortex core LDOS modulation, consistent with the picture of magnetic field pair-breaking induced quasiparticle interference." (p. 5)
 
 **Internal evidence.** The claim depends on C-03 and on the comparison with normal-state QPI in Fig. S8. Fig. S8 was not supplied. The paper says alternative scenarios are discussed in the Supplementary Materials, which were also not supplied.
 

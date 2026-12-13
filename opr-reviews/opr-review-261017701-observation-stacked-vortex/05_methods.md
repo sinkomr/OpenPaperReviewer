@@ -2,7 +2,7 @@
 
 ## Topic 1: STM/STS acquisition and energy resolution
 
-**What the paper does.** Every figure caption gives the setpoints (10 mV; 200 pA, 500 pA or 1 nA) and Vmod = 0.1 mV. The temperature is 0.4 K for the vortex data and 1.6 K for Fig. 1D. The paper states an energy resolution of "~0.37 meV at 0.4 K" (p. 6). Fig. 2 maps used 500 pA; Fig. 3 linecuts used 1 nA.
+**What the paper does.** Every figure caption gives the setpoints (10 mV; 200 pA, 500 pA or 1 nA) and Vmod = 0.1 mV. The temperature is 0.4 K for the vortex data and 1.6 K for Fig. 1D. The paper states an energy resolution of "~0.37 meV at 0.4 K" (p. 5). Fig. 2 maps used 500 pA; Fig. 3 linecuts used 1 nA.
 
 **What standard practice requires.** The resolution should be determined, for example by fitting a known gap, and the features interpreted should be resolved at that resolution (T-STM-STS 5). Setpoint independence should be shown (T-STM-STS 4). For vortex zero modes, the ZBCP should be followed against tunnel coupling [C-008].
 
@@ -69,7 +69,7 @@
 ## Topic 5: Controls and alternatives
 
 **What the paper does.**
-- It compares spectra on bare FeTe and on the islands (Fig. S3D, text p. 5) and shows a zero-field spectrum (Fig. 2I, red).
+- It compares spectra on bare FeTe and on the islands (Fig. S3D, text p. 4) and shows a zero-field spectrum (Fig. 2I, red).
 - It argues against vortex-vortex interaction for the star shape.
 - It argues against a Bi2Te3 origin of the topology on thickness grounds.
 - It does not compare with vortices lacking a ZBCP.
@@ -85,7 +85,7 @@
 
 ## Topic 6: Consistency of quantities across the paper
 
-**What the paper does.** It quotes Δ in three ways: coherence peaks 1.85 and 2.92 meV, a dip at 4.4 meV, and Δ = 4.4 meV in the model. It quotes EF as ~300 meV (p. 6) and 20 meV (Fig. 3H–I), and kF as ~0.3 nm⁻¹. The level spacing is "about 0.7 meV" against 0.79–1.17 meV from the fits. The ZBCP amplitude is "approximately twice" against about 1.4–1.7 read from Fig. 2I. The Dirac surface state of 1QL Bi2Te3 is invoked on p. 6 but denied on p. 8.
+**What the paper does.** It quotes Δ in three ways: coherence peaks 1.85 and 2.92 meV, a dip at 4.4 meV, and Δ = 4.4 meV in the model. It quotes EF as ~300 meV (p. 5) and 20 meV (Fig. 3H–I), and kF as ~0.3 nm⁻¹. The level spacing is "about 0.7 meV" against 0.79–1.17 meV from the fits. The ZBCP amplitude is "approximately twice" against about 1.4–1.7 read from Fig. 2I. The Dirac surface state of 1QL Bi2Te3 is invoked on p. 5 but denied on p. 6.
 
 **What standard practice requires.** One value per quantity, or an explanation of why two differ (C-CONSISTENCY 1).
 

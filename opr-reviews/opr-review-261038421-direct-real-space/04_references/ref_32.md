@@ -5,7 +5,7 @@
 ## 1. Record
 
 Record check: matches (doi:10.1038/s41567-022-01644-6).
-Notices on the source: none found.
+Notices on the source: correction. A Publisher Correction (https://www.nature.com/articles/s41567-022-01708-7) states that a typographical error in the x-axis label of Fig. 1b ("Impurity–semiconductor coupling") was fixed; it does not affect the results used here.
 
 ## 2. Access
 

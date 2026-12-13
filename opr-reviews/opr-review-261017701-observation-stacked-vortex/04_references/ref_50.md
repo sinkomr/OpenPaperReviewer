@@ -25,7 +25,7 @@ Supporting quotation: "due to the small ratio of Δ / E F in most type-II superc
 
 | Passage in the paper (location) | What the paper says the source shows | Claim ids |
 |---|---|---|
-| "suggestive of integer quantized CdGM states(50, 51)" (p. 7) | Integer-quantized CdGM states | D-05 |
+| "suggestive of integer quantized CdGM states(50, 51)" (p. 5) | Integer-quantized CdGM states | D-05 |
 
 ## 5. Alignment
 

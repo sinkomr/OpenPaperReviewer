@@ -25,8 +25,8 @@ Supporting quotation: "the ratio of energy levels (EL / ΔE) closely follows the
 
 | Passage in the paper (location) | What the paper says the source shows | Claim ids |
 |---|---|---|
-| "suggestive of integer quantized CdGM states(50, 51)" (p. 7) | Integer levels accompany an MZM | D-05, D-07 |
-| "consistent with a topologically non trivial zero mode(51)" (p. 8) | ZBCP with integer levels indicates a topological zero mode | D-08 |
+| "suggestive of integer quantized CdGM states(50, 51)" (p. 5) | Integer levels accompany an MZM | D-05, D-07 |
+| "consistent with a topologically non trivial zero mode(51)" (p. 6) | ZBCP with integer levels indicates a topological zero mode | D-08 |
 
 ## 5. Alignment
 

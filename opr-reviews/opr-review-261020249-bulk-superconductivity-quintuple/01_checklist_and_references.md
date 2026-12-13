@@ -108,7 +108,7 @@ Record checks were made with `scripts/verify_citations.py` on 39 references with
 | Ref | Short citation | Role | Where cited | Record check | Notices | Priority |
 |---|---|---|---|---|---|---|
 | [9] | Pan et al., Nat. Mater. 21, 160 (2022), Nd6Ni5O12 films | comparison/benchmark (n = 5 SC in films, d8.8) | p. 3, 7 | matches | none found | high |
-| [24] | Zhang et al., Nat. Phys. 13, 864 | theoretical basis for "n = 5 ... doping regime favorable" | p. 3, 8 | mismatch: year cited 2016, record 2017 | none found | high |
+| [24] | Zhang et al., Nat. Phys. 13, 864 | theoretical basis for "n = 5 ... doping regime favorable" | p. 3, 8 | mismatch: year cited 2016, record 2017; first-author initial cited Y., record J. (Junjie) | none found | high |
 | [26] | LaBollita & Botana, PRB 105, 085118 (2022) | theoretical basis (n = 5 vs infinite layer) | p. 3, 7 | matches | none found | medium |
 | [27], [28], [29], [30] | Jung 2022; LaBollita 2021; Carrasco-Alvarez 2024; Pan Science 2026 | theory/films, one of several supports | p. 3, 7 | match | none found | low/medium |
 | [8] | Chow et al., Nature 642, 58 (2025), "Bulk superconductivity ... SmNiO2" | one of several supports for prior nickelate SC; bears on "restricted to thin films" | p. 2 | matches | none found | high (bears on the novelty headline) |

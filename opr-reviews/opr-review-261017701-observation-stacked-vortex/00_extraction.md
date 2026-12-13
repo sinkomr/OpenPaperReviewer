@@ -24,17 +24,17 @@ Abstract sentences are numbered Abs-1 to Abs-7 in the order above.
 
 | Section | Location | Content |
 |---|---|---|
-| Introduction | pp. 2–4 | MZM platforms; limits of nanowires, Fe(Te,Se), CaKFe4As4; motivation for interfacial superconductivity in islands; summary of results |
-| Interfacial superconductivity emerged in 1QL-Bi2Te3/FeTe | pp. 4–5 | Growth (20 UC FeTe + 1QL Bi2Te3), 7×√3 moiré, superconducting gaps (±1.85, ±2.92 meV, dip ±4.4 meV), moiré modulation of gap |
-| Anisotropic Abrikosov vortex with LDOS modulations | pp. 5–6 | Star-shaped vortex at 1.0 T, 0.4 K; QPI in and around the vortex |
-| Double sets of vortex bound states and robust zero bias peak | pp. 6–8 | X-shaped dispersive branch (BdG fit kF ~0.3 nm⁻¹, EF ~300 meV), ZBCP with discrete levels L-2…L2, ZBCP decay length; assignment of branches to Bi2Te3 and FeTe; stacked-core vortex |
-| Origin of Majorana zero modes | pp. 8–9 | 1QL Bi2Te3 gapped; FeTe topological via Te annealing (ARPES Figs. S6, S7); interface and moiré effects |
-| Summary and outlook | pp. 9–10 | Stacked vortex; stoichiometric route; vortex number tuned by island size and field; Majorana edge modes, braiding, fusion |
-| References 1–61 | pp. 10–14 | |
+| Introduction | pp. 2–3 | MZM platforms; limits of nanowires, Fe(Te,Se), CaKFe4As4; motivation for interfacial superconductivity in islands; summary of results |
+| Interfacial superconductivity emerged in 1QL-Bi2Te3/FeTe | pp. 3–4 | Growth (20 UC FeTe + 1QL Bi2Te3), 7×√3 moiré, superconducting gaps (±1.85, ±2.92 meV, dip ±4.4 meV), moiré modulation of gap |
+| Anisotropic Abrikosov vortex with LDOS modulations | pp. 4–5 | Star-shaped vortex at 1.0 T, 0.4 K; QPI in and around the vortex |
+| Double sets of vortex bound states and robust zero bias peak | pp. 5–6 | X-shaped dispersive branch (BdG fit kF ~0.3 nm⁻¹, EF ~300 meV), ZBCP with discrete levels L-2…L2, ZBCP decay length; assignment of branches to Bi2Te3 and FeTe; stacked-core vortex |
+| Origin of Majorana zero modes | pp. 6–7 | 1QL Bi2Te3 gapped; FeTe topological via Te annealing (ARPES Figs. S6, S7); interface and moiré effects |
+| Summary and outlook | pp. 7–8 | Stacked vortex; stoichiometric route; vortex number tuned by island size and field; Majorana edge modes, braiding, fusion |
+| References 1–61 | pp. 8–13 | |
 | Figures 1–4 with captions | pp. 14–17 | |
 | Acknowledgements, funding, author contributions, data and code availability | pp. 18–19 | |
 
-The text refers to a "Methods" section ("see details in Methods", p. 4) that is not present in the PDF.
+The text refers to a "Methods" section ("see details in Methods", p. 3) that is not present in the PDF.
 
 ## 4. Figures, tables and equations
 
@@ -79,16 +79,16 @@ Not supplied. The arXiv page lists no ancillary files. Missing items referred to
 
 | # | Claim (short) | Location | Tier |
 |---|---|---|---|
-| H-1 | Spectroscopic evidence for MZMs (ZBCP plus integer CdGM levels) | Abs-2, Abs-4; p. 7 | 3 |
-| H-2 | MZM number controllable by field and island size; configurations of one, two, three Majorana vortices | Abs-2, Abs-5; p. 4; Fig. 4 | 3 |
+| H-1 | Spectroscopic evidence for MZMs (ZBCP plus integer CdGM levels) | Abs-2, Abs-4; p. 6 | 3 |
+| H-2 | MZM number controllable by field and island size; configurations of one, two, three Majorana vortices | Abs-2, Abs-5; p. 3; Fig. 4 | 3 |
 | H-3 | MZMs observed in all measured vortices | Abs-5 | 3 |
-| H-4 | Stacked-core vortex with two layer-derived branches (Bi2Te3 and FeTe) | Abs-2, Abs-4; pp. 7–8 | 3 |
-| H-5 | FeTe beneath Bi2Te3 is superconducting and hosts the quantum-limit branch | p. 7 | 3 |
-| H-6 | Moiré superlattice modulates (two) superconducting gaps | Abs-3; p. 4; Fig. 1 | 2 |
-| H-7 | Dispersive X-shaped branch from Bi2Te3 | Abs-4; p. 6; Fig. 3F | 2 |
-| H-8 | Integer-quantized discrete CdGM levels with the ZBCP | Abs-4; p. 7; Fig. 3G | 2 |
-| H-9 | Stoichiometric platform enabling isolated and few-vortex Majorana configurations for fusion | Abs-6; p. 10 | 3 |
-| H-10 | Superconductivity confined to Bi2Te3-covered islands | p. 5; p. 9 | 2 |
+| H-4 | Stacked-core vortex with two layer-derived branches (Bi2Te3 and FeTe) | Abs-2, Abs-4; pp. 5–6 | 3 |
+| H-5 | FeTe beneath Bi2Te3 is superconducting and hosts the quantum-limit branch | p. 6 | 3 |
+| H-6 | Moiré superlattice modulates (two) superconducting gaps | Abs-3; p. 3; Fig. 1 | 2 |
+| H-7 | Dispersive X-shaped branch from Bi2Te3 | Abs-4; p. 5; Fig. 3F | 2 |
+| H-8 | Integer-quantized discrete CdGM levels with the ZBCP | Abs-4; p. 5; Fig. 3G | 2 |
+| H-9 | Stoichiometric platform enabling isolated and few-vortex Majorana configurations for fusion | Abs-6; p. 8 | 3 |
+| H-10 | Superconductivity confined to Bi2Te3-covered islands | p. 4; p. 7 | 2 |
 
 ## 9. Open questions
 
@@ -98,15 +98,15 @@ Not supplied. The arXiv page lists no ancillary files. Missing items referred to
 - Q-4: Fig. 4B–D show zero-bias maps only. Do the vortices in them show a ZBCP, and where are the island boundaries? Where is the island-size dependence?
 - Q-5: Fig. 2I: the ZBCP peak reaches about 1.1 (arb. units) while the conductance at ±10 mV is about 0.67–0.8; is "approximately twice" correct?
 - Q-6: Text gives L-2 = −2.1 ± 0.13 meV; the L-2 markers in Fig. 3G appear near −2.3 to −2.5 meV, at the edge of the axis. Which is right, and are points cut off by the axis limit?
-- Q-7: "two pairs of low-energy symmetric peaks ... energy spacing of about 0.7 meV" (p. 7) versus extracted L±1 = 0.79/−0.93 meV and L±2 = 1.96/−2.1 meV.
+- Q-7: "two pairs of low-energy symmetric peaks ... energy spacing of about 0.7 meV" (p. 5) versus extracted L±1 = 0.79/−0.93 meV and L±2 = 1.96/−2.1 meV.
 - Q-8: Fig. 3H–I use Δ = 4.4 meV and EF = 20 meV "given by experimental results"; the text gives coherence peaks at ±1.85 and ±2.92 meV (4.4 meV is the dip) and EF ~300 meV for the Bi2Te3 branch. Where does EF = 20 meV come from, and what is the MZM profile model?
 - Q-9: kF ~0.3 nm⁻¹ with EF ~300 meV implies vF = EF/(ħkF) ≈ 10 eV·Å, several times typical Bi2Te3 surface-state values; are the units correct?
-- Q-10: The paper argues the X-branch arises from "the large EF of the Dirac surface states" (p. 6) but also that 1QL Bi2Te3 has no gapless Dirac surface states (p. 8). How are these reconciled?
-- Q-11: "a Dirac-like surface states has been detected by our ARPES measurements and another group" (p. 8) carries no citation; ref. 54 is in the list but not cited in the text, and is a first-principles study.
+- Q-10: The paper argues the X-branch arises from "the large EF of the Dirac surface states" (p. 5) but also that 1QL Bi2Te3 has no gapless Dirac surface states (p. 6). How are these reconciled?
+- Q-11: "a Dirac-like surface states has been detected by our ARPES measurements and another group" (p. 6) carries no citation; ref. 54 is in the list but not cited in the text, and is a first-principles study.
 - Q-12: Ref. 49 duplicates ref. 14.
 - Q-13: Refs. 34 and 35 (CdGM theory) are cited for "These spectroscopic signatures are consistent with Majorana zero modes".
 - Q-14: How was "~0.37 meV at 0.4 K" energy resolution determined?
-- Q-15: Is the bottom FeTe superconducting in these samples, given that bare FeTe shows no coherence peaks (p. 5)? Is there any measurement on the buried FeTe?
+- Q-15: Is the bottom FeTe superconducting in these samples, given that bare FeTe shows no coherence peaks (p. 4)? Is there any measurement on the buried FeTe?
 - Q-16: The heterostructure is called "stoichiometric", yet the origin section discusses Fe1+yTe with excess interstitial Fe; was composition or interstitial Fe density measured?
 - Q-17: Has a trivial origin of the ZBCP been excluded, for instance the merged low-energy CdGM states of the X-branch (spacing ~0.03 meV) that give a zero-bias peak at a vortex centre in small-Δ/EF superconductors?
 - Q-18: No dependence of the ZBCP on tunnel barrier (setpoint), temperature or field is shown.

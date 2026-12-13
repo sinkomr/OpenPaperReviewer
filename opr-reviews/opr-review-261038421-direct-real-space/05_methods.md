@@ -16,7 +16,7 @@
 
 **What the paper does.** Most maps stabilize at Vs = 5 mV (Fig. 3, Fig. 2, S7, S16) where, with a >10 meV sample gap plus a 0.92 meV tip gap, the single-particle conductance is small (fig. S4A); one repeat at 14 mV/80 nA (fig. S6, S17); site spectra at 14 mV (fig. S4); bias-dependent maps in the same field (fig. S17). No normalization of gJ by a normal-state conductance.
 
-**What standard practice requires.** Setpoints for every map and a demonstration that interpreted features do not change with them (T-STM-STS item 4; Macdonald et al. on setpoint effects, card source); in Josephson STM, normalization by RN so that tip-height variation does not enter the map [C-005].
+**What standard practice requires.** Setpoints for every map and a demonstration that interpreted features do not change with them (T-STM-STS item 4); in Josephson STM, normalization by RN so that tip-height variation does not enter the map [C-005].
 
 **Assessment.** Sound in substance. Stabilizing at 5 mV inside the gap makes the tip height depend on sub-gap current, whose spatial form is not shown, and the 2Q-vs-Q argument (C-04) does not by itself exclude a setpoint effect. The out-of-gap repeat (S6), the site spectra (S4A) and the bias maps (S17) do exclude it. One alternative setpoint is a minimum; normalization was not used.
 

@@ -4,7 +4,7 @@
 
 ## 1. Record
 
-Record check: mismatch. Year as cited: 2016; as found: 2017 (Crossref, doi:10.1038/nphys4149). Other fields match. The arXiv version is titled "Mimicking cuprates: large orbital polarization in a metallic square-planar nickelate" (arXiv:1705.00563).
+Record check: mismatch. Year as cited: 2016; as found: 2017. First author initial as cited: "Zhang, Y."; as found: Junjie Zhang (Crossref, doi:10.1038/nphys4149). Title, venue, volume and pages match. The arXiv version is titled "Mimicking cuprates: large orbital polarization in a metallic square-planar nickelate" (arXiv:1705.00563).
 Notices on the source: none found.
 
 ## 2. Access

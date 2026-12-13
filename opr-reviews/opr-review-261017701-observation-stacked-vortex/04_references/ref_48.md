@@ -25,7 +25,7 @@ Supporting quotation: "the single-Dirac-cone surface state develops at a thickne
 
 | Passage in the paper (location) | What the paper says the source shows | Claim ids |
 |---|---|---|
-| "consistent with previous ARPES results and our QPI pattern on 1QL-Bi2Te3(48)" (p. 6) | kF ~0.3 nm⁻¹, EF ~300 meV consistent with ARPES | D-02 |
+| "consistent with previous ARPES results and our QPI pattern on 1QL-Bi2Te3(48)" (p. 5) | kF ~0.3 nm⁻¹, EF ~300 meV consistent with ARPES | D-02 |
 
 ## 5. Alignment
 
@@ -33,7 +33,7 @@ Supporting quotation: "the single-Dirac-cone surface state develops at a thickne
 - Same regime? The abstract does not give 1QL kF or EF values.
 - Same quantity? Cannot be told from the abstract.
 - Experiment or theory? Experiment.
-- Opposite or null result? The abstract implies 1QL has no Dirac surface state. That supports E-03, and it is in tension with the paper's appeal to "the large EF of the Dirac surface states" (p. 6).
+- Opposite or null result? The abstract implies 1QL has no Dirac surface state. That supports E-03, and it is in tension with the paper's appeal to "the large EF of the Dirac surface states" (p. 5).
 
 ## 6. Citation verdict
 

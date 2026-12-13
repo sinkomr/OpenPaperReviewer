@@ -84,27 +84,27 @@ Dropped as not applicable: T-STM-STS 6 (tip-induced band bending: metallic, supe
 
 | Ref | Role | Where cited | Record check | Notices | Priority |
 |---|---|---|---|---|---|
-| 51 Kong et al., Nat. Phys. 15, 1181 (2019) | Basis of method (integer CdGM criterion for MZM) | pp. 7, 8 | matches | author correction (acknowledgements only) | high |
-| 50 Chen et al., Nat. Commun. 9, 970 (2018) | Basis of CdGM quantum-limit interpretation | p. 7 | matches | none | high |
-| 42 Chen et al., PRB 108, 184512 (2023) | Comparison: star-shaped vortex in 1QL Bi2Te3/Fe(Te,Se) | p. 5 | matches | none | high |
-| 56 Yan et al., Nature 652, 342 (2026) | Sole support for FeTe superconductivity after Te annealing | p. 9 | matches | none | high |
-| 55 Xu et al., ACS Nano 20, 16426 (2026) | Co-support for FeTe superconductivity | p. 9 | matches | none | medium |
-| 41 Wang et al., Nature 652, 335 (2026) | Comparison: moiré modulation of gaps | p. 5 | matches | none | high |
-| 48 Li et al., Adv. Mater. 22, 4002 (2010) | Source of ARPES kF/EF; 1QL gapped | p. 6 | matches | none | high |
+| 51 Kong et al., Nat. Phys. 15, 1181 (2019) | Basis of method (integer CdGM criterion for MZM) | pp. 5, 6 | matches | author correction (acknowledgements only) | high |
+| 50 Chen et al., Nat. Commun. 9, 970 (2018) | Basis of CdGM quantum-limit interpretation | p. 5 | matches | none | high |
+| 42 Chen et al., PRB 108, 184512 (2023) | Comparison: star-shaped vortex in 1QL Bi2Te3/Fe(Te,Se) | p. 4 | matches | none | high |
+| 56 Yan et al., Nature 652, 342 (2026) | Sole support for FeTe superconductivity after Te annealing | p. 7 | matches | none | high |
+| 55 Xu et al., ACS Nano 20, 16426 (2026) | Co-support for FeTe superconductivity | p. 7 | matches | none | medium |
+| 41 Wang et al., Nature 652, 335 (2026) | Comparison: moiré modulation of gaps | p. 4 | matches | none | high |
+| 48 Li et al., Adv. Mater. 22, 4002 (2010) | Source of ARPES kF/EF; 1QL gapped | p. 5 | matches | none | high |
 | 34 Caroli et al., Phys. Lett. 9, 307 (1964) | Cited for "consistent with MZMs" | p. 3 | matches | none | medium |
 | 35 Hayashi et al., PRL 80, 2921 (1998) | Cited for "consistent with MZMs" | p. 3 | matches | none | medium |
 | 32 Qin et al., Nano Lett. 20, 3160 (2020) | Background: SC in 1QL Bi2Te3/FeTe | p. 3 | matches | none | medium |
 | 31, 33 | Background: interfacial SC | p. 3 | matches | none | low |
-| 14 / 49 Xu et al., PRL 114, 017001 (2015) | Comparison: CdGM in Bi2Te3/NbSe2 | pp. 2, 6 | matches (49 duplicates 14) | none | medium |
-| 52, 53 | Theory/experiment of multiple vortex cores | p. 7 | matches | none | medium |
-| 54 Zhao et al., JPCM 34, 325801 (2022) | Listed, not cited in text; probably "another group" on Dirac-like states | p. 8 (uncited) | matches | none | medium |
-| 57, 58 | Charge transfer and SOC from Bi2Te3 | p. 9 | matches | none | low |
+| 14 / 49 Xu et al., PRL 114, 017001 (2015) | Comparison: CdGM in Bi2Te3/NbSe2 | pp. 2, 5 | matches (49 duplicates 14) | none | medium |
+| 52, 53 | Theory/experiment of multiple vortex cores | p. 6 | matches | none | medium |
+| 54 Zhao et al., JPCM 34, 325801 (2022) | Listed, not cited in text; probably "another group" on Dirac-like states | p. 6 (uncited) | matches | none | medium |
+| 57, 58 | Charge transfer and SOC from Bi2Te3 | p. 7 | matches | none | low |
 
 Background, low priority, all matching their records with no notices: 1–13, 15–30, 36–40, 43–47, 59–61.
 
 ### Incomplete or placeholder citations
 
-- "a Dirac-like surface states has been detected by our ARPES measurements and another group" (p. 8): no citation; ref. 54 appears in the list without an in-text call.
+- "a Dirac-like surface states has been detected by our ARPES measurements and another group" (p. 6): no citation; ref. 54 appears in the list without an in-text call.
 - Ref. 49 duplicates ref. 14.
 - The "Methods" section and the Supplementary Materials are cited but not included.
 

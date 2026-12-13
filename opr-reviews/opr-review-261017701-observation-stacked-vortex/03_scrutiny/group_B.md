@@ -2,7 +2,7 @@
 
 ### B-01: Superconductivity confined to Bi2Te3-covered regions
 
-**Claim (verbatim).** "Superconductivity is confined to the Bi2Te3 covered heterostructure regions and is absent in the uncovered areas." (p. 5)
+**Claim (verbatim).** "Superconductivity is confined to the Bi2Te3 covered heterostructure regions and is absent in the uncovered areas." (p. 4)
 
 **Internal evidence.** The comparison spectra (Fig. S3D) and the linecut across the island edge (Figs. S3E–F) were not supplied. The main text describes bare FeTe as showing "absence of superconducting coherence peaks with a broad depression with a relatively flat bottom". No main-text figure shows a spectrum on bare FeTe or crosses an island edge. Fig. 3A outlines an island, but its zero-bias map shows vortex-related contrast, not a gap map across the edge.
 
@@ -17,12 +17,12 @@
 - **Verdict:** Cannot Evaluate
 - **Severity:** Major
 - **Confidence:** Medium
-- **Basis:** paper: p. 5, Figs. S3D–F not supplied; C-010
+- **Basis:** paper: p. 4, Figs. S3D–F not supplied; C-010
 - **Would settle it:** A gap map or linecut crossing an island edge at 0.4 K, plus spectra on bare FeTe between islands of the same sample.
 
 ### B-02: Gap values ±1.85, ±2.92 meV, dip ±4.4 meV
 
-**Claim (verbatim).** "By multigap Dynes function fitting shown in Fig. S3B, we found that the multi- superconducting coherent peak is located at ±1.85 meV and ±2.92 meV, and the symmetric dip feature is located at about ± 4.4 meV." (p. 5)
+**Claim (verbatim).** "By multigap Dynes function fitting shown in Fig. S3B, we found that the multi- superconducting coherent peak is located at ±1.85 meV and ±2.92 meV, and the symmetric dip feature is located at about ± 4.4 meV." (p. 4)
 
 **Internal evidence.** The fit itself (Fig. S3B) was not supplied, and no uncertainties are given. The 0 T spectrum in Fig. 2I (red) does show two peaks on each side, at roughly −3.0/−2.0 meV and +2.4/+3.0 meV as read from the plot, with dips near ±4.5 meV. That agrees approximately with the quoted values. Fig. 1I gives an inner gap between about 1.55 and 1.9 meV, which matches 1.85 meV at its maximum.
 

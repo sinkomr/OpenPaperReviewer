@@ -10,9 +10,9 @@
 
 ### D-02: BdG parameters place the X branch in Bi2Te3
 
-**Claim (verbatim).** "The extracted parameters ( 𝑘𝐹 ~0.3 nm-1, 𝐸𝐹 ~300 meV) are consistent with previous Angle-resolved photoemission spectroscopy (ARPES) results and our QPI pattern on 1QL-Bi2Te3(48) (Fig. S10), suggesting that the dispersing high energy states originate from the vortex in the superconducting Bi2Te3 layer." (p. 6)
+**Claim (verbatim).** "The extracted parameters ( 𝑘𝐹 ~0.3 nm-1, 𝐸𝐹 ~300 meV) are consistent with previous Angle-resolved photoemission spectroscopy (ARPES) results and our QPI pattern on 1QL-Bi2Te3(48) (Fig. S10), suggesting that the dispersing high energy states originate from the vortex in the superconducting Bi2Te3 layer." (p. 5)
 
-**Internal evidence.** The BdG fit (Fig. S8A) and the QPI comparison (Fig. S10) were not supplied. One internal check is possible. kF = 0.3 nm⁻¹ = 0.03 Å⁻¹ and EF = 300 meV imply ħvF = EF/kF = 10 eV·Å (vF ≈ 1.5×10⁶ m/s). For a parabolic band they imply m* ≈ 0.011 me. Both are unusual for Bi2Te3: from recall, not verified in this run, the surface Dirac velocity is a few eV·Å. The numbers may contain a unit slip (0.3 Å⁻¹ would give ħvF ≈ 1 eV·Å). Fig. 3H–I use EF = 20 meV, which is not reconciled with 300 meV. The text also explains the dispersion by "the large EF of the Dirac surface states" (p. 6), while p. 8 states that 1QL Bi2Te3 has no gapless Dirac surface states (E-03).
+**Internal evidence.** The BdG fit (Fig. S8A) and the QPI comparison (Fig. S10) were not supplied. One internal check is possible. kF = 0.3 nm⁻¹ = 0.03 Å⁻¹ and EF = 300 meV imply ħvF = EF/kF = 10 eV·Å (vF ≈ 1.5×10⁶ m/s). For a parabolic band they imply m* ≈ 0.011 me. Both are unusual for Bi2Te3: from recall, not verified in this run, the surface Dirac velocity is a few eV·Å. The numbers may contain a unit slip (0.3 Å⁻¹ would give ħvF ≈ 1 eV·Å). Fig. 3H–I use EF = 20 meV, which is not reconciled with 300 meV. The text also explains the dispersion by "the large EF of the Dirac surface states" (p. 5), while p. 6 states that 1QL Bi2Te3 has no gapless Dirac surface states (E-03).
 
 **Literature.** Ref. 48 is the ARPES comparison. Its abstract says the Dirac surface state "develops at a thickness of two quintuple layers" [C-006], so 1QL should not have one.
 
@@ -25,12 +25,12 @@
 - **Verdict:** Cannot Evaluate
 - **Severity:** Major
 - **Confidence:** Medium
-- **Basis:** paper: p. 6, Figs. S8A and S10 not supplied; p. 8; C-006
+- **Basis:** paper: p. 5, Figs. S8A and S10 not supplied; p. 6; C-006
 - **Would settle it:** The BdG fit with its parameters, units and uncertainties, compared with a measured band of 1QL Bi2Te3 on FeTe.
 
 ### D-03: Level spacing ~0.03 meV versus resolution ~0.37 meV
 
-**Claim (verbatim).** "The corresponding level spacing (~0.03 meV) is far below the instrumental energy resolution (~0.37 meV at 0.4 K), consistent with the observed quasi-continuous X-shaped dispersion." (p. 6)
+**Claim (verbatim).** "The corresponding level spacing (~0.03 meV) is far below the instrumental energy resolution (~0.37 meV at 0.4 K), consistent with the observed quasi-continuous X-shaped dispersion." (p. 5)
 
 **Internal evidence.** Δ²/EF = (2.92 meV)²/300 meV = 0.028 meV. With the inner gap, (1.85)²/300 = 0.011 meV. Either value is far below 0.37 meV. The paper does not say how the 0.37 meV resolution was determined. 3.5 kBT at 0.4 K is 0.12 meV, so 0.37 meV implies a higher effective temperature or a larger modulation broadening, which is plausible.
 
@@ -45,11 +45,11 @@
 - **Verdict:** Supported
 - **Severity:** none
 - **Confidence:** Medium
-- **Basis:** paper: p. 6
+- **Basis:** paper: p. 5
 
 ### D-04: ZBCP width ~0.5 meV, amplitude about twice the outside-gap conductance
 
-**Claim (verbatim).** "the second set manifests as a pronounced zero bias conductance peak (ZBCP) with a full width at half maximum of about 0.5 meV and an amplitude approximately twice that of the conductance outside the gap region (Fig. 2I)." (p. 7)
+**Claim (verbatim).** "the second set manifests as a pronounced zero bias conductance peak (ZBCP) with a full width at half maximum of about 0.5 meV and an amplitude approximately twice that of the conductance outside the gap region (Fig. 2I)." (p. 5)
 
 **Internal evidence.** Reading Fig. 2I (black curve): the ZBCP peaks at about 1.1–1.15 arb. units. The conductance at −10 mV is about 0.67 and at +10 mV about 0.80, giving ratios of about 1.4–1.7, not about 2. The width at half height above the in-gap background is roughly 0.5–0.6 meV, consistent with the text. That width is close to the stated 0.37 meV resolution, so the peak is near resolution-limited.
 
@@ -67,7 +67,7 @@
 
 ### D-05: Two pairs of side peaks with spacing about 0.7 meV
 
-**Claim (verbatim).** "Besides the ZBCP, two pairs of low-energy symmetric peaks appear near the zero energy, with an energy spacing of about 0.7 meV, suggestive of integer quantized CdGM states(50, 51)." (p. 7)
+**Claim (verbatim).** "Besides the ZBCP, two pairs of low-energy symmetric peaks appear near the zero energy, with an energy spacing of about 0.7 meV, suggestive of integer quantized CdGM states(50, 51)." (p. 5)
 
 **Internal evidence.** Two pairs of side peaks are visible in Figs. 3C and 3E and are plotted in Fig. 3G. The spacing quoted, about 0.7 meV, does not match the values extracted a few lines later: L1 = 0.79 meV, L-1 = −0.93 meV, L2 − L1 = 1.17 meV and L-1 − L-2 = 1.17 meV. The smallest of these spacings is 0.79 meV; the larger ones are about 1.2 meV.
 
@@ -82,7 +82,7 @@
 - **Verdict:** Partially Supported
 - **Severity:** Minor
 - **Confidence:** High
-- **Basis:** paper: p. 7, the two passages
+- **Basis:** paper: p. 5, the two passages
 - **Would settle it:** One consistent statement of the spacing, with the fit values.
 
 ### D-06: Side peaks fade by ~10 nm; ZBCP unsplit
@@ -95,7 +95,7 @@
 
 ### D-07: Five levels following an integer sequence
 
-**Claim (verbatim).** "we extract five discrete states at −2.1 ± 0.13 meV (L-2), −0.93 ± 0.14 meV (L-1), 0.003 ± 0.11 meV (L0), 0.79 ± 0.17 meV (L1), and 1.96 ± 0.22 meV (L2) from the spectra by multi-peak fitting, which approximately follow an integer quantized sequence (Fig. 3G)." (p. 7)
+**Claim (verbatim).** "we extract five discrete states at −2.1 ± 0.13 meV (L-2), −0.93 ± 0.14 meV (L-1), 0.003 ± 0.11 meV (L0), 0.79 ± 0.17 meV (L1), and 1.96 ± 0.22 meV (L2) from the spectra by multi-peak fitting, which approximately follow an integer quantized sequence (Fig. 3G)." (p. 5)
 
 **Internal evidence.** Ratios computed from the quoted values: L2/L1 = 1.96/0.79 = 2.48 ± 0.60, and |L-2/L-1| = 2.1/0.93 = 2.26 ± 0.37. The inverse-variance mean is 2.32 ± 0.32. An integer sequence (0:1:2) predicts 2, which is 1.0σ away. The half-odd alternative, in which the "L0" peak is an unresolved ±½δ pair and L±1, L±2 are ±3/2δ and ±5/2δ, predicts 5/3 = 1.67, 2.0σ away. The data favour the integer sequence, but only mildly. The particle-hole asymmetry (0.79 against 0.93 meV) is within the errors. Reading Fig. 3G: the L-2 markers lie at roughly −2.3 to −2.5 meV, on the left edge of the axis (−2.5 meV), and the dashed L-2 guide sits near −2.4 meV. That does not match −2.1 meV. Points may also be cut off by the axis limit. With L-2 ≈ −2.4 meV the negative-side ratio becomes about 2.6. The paper does not say how the ± values were obtained (P-45). It does not say whether the fit was convolved with the resolution, although ±0.3–0.5 meV features are close to the 0.37 meV resolution (P-46). Only one vortex is analysed.
 
@@ -110,12 +110,12 @@
 - **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
-- **Basis:** paper: p. 7 values; Fig. 3G; C-001
+- **Basis:** paper: p. 5 values; Fig. 3G; C-001
 - **Would settle it:** Level ratios with fitted uncertainties from several vortices, compared with vortices without a ZBCP, as in Kong et al.
 
 ### D-08: "Compelling spectroscopic evidence" for MZMs
 
-**Claim (verbatim).** "These observations provide compelling spectroscopic evidence for the presence of Majorana zero modes." (p. 7; Abs-2, Abs-4)
+**Claim (verbatim).** "These observations provide compelling spectroscopic evidence for the presence of Majorana zero modes." (p. 6; Abs-2, Abs-4)
 
 **Internal evidence.** The evidence is one vortex with:
 
@@ -160,7 +160,7 @@ None of these tests is reported here. In the closely related 1QL Bi2Te3/FeTe0.55
 
 ### D-10: Second set has a different microscopic origin
 
-**Claim (verbatim).** "This distinct spatial symmetry, together with the shorter characteristic decay length, indicates that the second set of vortex bound states has a different microscopic origin." (p. 7)
+**Claim (verbatim).** "This distinct spatial symmetry, together with the shorter characteristic decay length, indicates that the second set of vortex bound states has a different microscopic origin." (p. 6)
 
 **Internal evidence.** The two sets differ in energy (quasi-continuous versus discrete) and in spatial extent (rays to ~40 nm versus an ~11 nm decay). They are compared along only two directions. In a single vortex, energy-dependent spatial structure is normal. In ref. 42's 1QL vortices, rays split and change with energy [C-002]. So the near-isotropy of the zero-energy state is not by itself evidence of a separate origin.
 

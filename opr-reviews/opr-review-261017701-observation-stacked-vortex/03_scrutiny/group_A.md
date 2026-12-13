@@ -2,7 +2,7 @@
 
 ### A-01: 20 UC FeTe plus 1QL Bi2Te3
 
-**Claim (verbatim).** "The heterostructure comprises a 20 unit cell FeTe layer grown first on the bottom, followed by a 1QL-Bi2Te3 layer on top." (p. 4)
+**Claim (verbatim).** "The heterostructure comprises a 20 unit cell FeTe layer grown first on the bottom, followed by a 1QL-Bi2Te3 layer on top." (p. 3)
 
 **Internal evidence.** The text refers to "details in Methods", but the PDF has no Methods section. No growth parameters, thickness calibration, step-height profile or cross-sectional image is shown in the main text. The acknowledgements mention HR-STEM, but no STEM data appear. Fig. 3A shows an island outline but no height profile.
 
@@ -17,14 +17,14 @@
 - **Verdict:** Cannot Evaluate
 - **Severity:** Major
 - **Confidence:** Medium
-- **Basis:** paper: p. 4 "see details in Methods" (absent); Fig. S3A not supplied
+- **Basis:** paper: p. 3 "see details in Methods" (absent); Fig. S3A not supplied
 - **Would settle it:** A step-height profile across the measured islands, or a cross-sectional STEM image, together with the growth parameters.
 
 ### A-02: "stoichiometric" heterostructure
 
 **Claim (verbatim).** "Here we realize a stoichiometric moiré superconducting interface by growing high-quality one quintuple layer (1QL) Bi2Te3/FeTe heterostructure using molecular beam epitaxy" (p. 3; Abs-2, Abs-6)
 
-**Internal evidence.** No composition measurement is reported: no XPS, EDS or count of interstitial Fe by STM. The paper's own origin argument (p. 8) depends on how much excess interstitial Fe is in Fe1+yTe. It writes "as-grown Fe1+yTe" and proposes that Bi2Te3 growth "may" reduce the excess Fe (E-06). So by the paper's own account the FeTe composition is uncertain, and it is not measured. "Stoichiometric" seems to mean "not a substitutional alloy like Fe(Te,Se)". The paper never says this, and it does not cover interstitial Fe.
+**Internal evidence.** No composition measurement is reported: no XPS, EDS or count of interstitial Fe by STM. The paper's own origin argument (p. 6) depends on how much excess interstitial Fe is in Fe1+yTe. It writes "as-grown Fe1+yTe" and proposes that Bi2Te3 growth "may" reduce the excess Fe (E-06). So by the paper's own account the FeTe composition is uncertain, and it is not measured. "Stoichiometric" seems to mean "not a substitutional alloy like Fe(Te,Se)". The paper never says this, and it does not cover interstitial Fe.
 
 **Literature.** Ref. 56 shows that MBE FeTe films hold large densities of interstitial Fe (~320 in 20×20 nm²) unless they are Te-annealed [C-004]. For FeTe, stoichiometry therefore has to be measured; it cannot be assumed.
 
@@ -32,17 +32,17 @@
 
 **Standard practice.** P-38: composition should be measured on the film.
 
-**Strongest reading.** The constituents are nominally stoichiometric compounds rather than Te/Se alloys. Whether the FeTe is stoichiometric (Fe1.00Te) is not shown, and the paper itself treats it as Fe1+yTe.
+**Strongest reading.** The constituents are nominally stoichiometric compounds rather than Te/Se alloys. Whether the FeTe is stoichiometric (Fe1.00Te) is not shown, and the paper itself treats it as Fe1+yTe. (Verdict lowered from Unsupported in Phase 7, defence pass: the non-alloy reading is the sense in which the paper contrasts itself with Fe(Te,Se), and that narrower reading stands.)
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** High
-- **Basis:** paper: p. 8 (Fe1+yTe, excess interstitial Fe); p. 9 (E-06, "may"); C-004
+- **Basis:** paper: p. 6 (Fe1+yTe, excess interstitial Fe); p. 7 (E-06, "may"); C-004
 - **Would settle it:** An STM count of interstitial Fe on the FeTe surface next to the islands, or a composition measurement of the grown film.
 
 ### A-03: 7×√3 moiré indexation
 
-**Claim (verbatim).** "their long-period lattice matching enables hybrid van der Waals epitaxy and gives rise to a 7 ×√3 moiré pattern (Fig. S2)." (p. 4)
+**Claim (verbatim).** "their long-period lattice matching enables hybrid van der Waals epitaxy and gives rise to a 7 ×√3 moiré pattern (Fig. S2)." (p. 3)
 
 **Internal evidence.** Figs. 1D–G show a moiré (rhombus unit cell, extra FFT peaks, a moiré IFFT). Fig. 1I gives a period of 2.9 nm, "about 7a0". With a0 = 0.438 nm for Bi2Te3, 7a0 = 3.07 nm; with 2.9 nm the implied a0 is 0.414 nm. The match is approximate. The indexation itself is in Fig. S2, which was not supplied.
 
@@ -90,6 +90,6 @@
 
 ## Group A summary
 
-- Verdicts: 1 Supported, 1 Partially Supported, 1 Unsupported, 0 Contradicted, 2 Cannot Evaluate
+- Verdicts: 1 Supported, 2 Partially Supported, 0 Unsupported, 0 Contradicted, 2 Cannot Evaluate
 - Claims that other groups depend on: A-01 (E-03), A-02 (F-04), A-05 (B-03)
 - Registry changes made in this phase: none

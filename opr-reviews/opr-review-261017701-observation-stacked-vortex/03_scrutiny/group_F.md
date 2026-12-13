@@ -69,7 +69,7 @@
 
 **Internal evidence.** The claim depends on:
 
-- stoichiometry (A-02, Unsupported);
+- stoichiometry (A-02, only partially supported: composition not measured);
 - confinement of superconductivity (B-01, Cannot Evaluate);
 - MZMs in every vortex (F-01, Unsupported);
 - controlled configurations (F-03, Unsupported).
@@ -91,7 +91,7 @@ No fusion is performed.
 
 ### F-05: Tunable Majorana edge modes satisfy requirements for braiding
 
-**Claim (verbatim).** "This tunable MEMs satisfy the basic requirements for braiding MEM by four terminal devices (Figure S11), offer a new route to achieve topological quantum qubit(60, 61)." (p. 10)
+**Claim (verbatim).** "This tunable MEMs satisfy the basic requirements for braiding MEM by four terminal devices (Figure S11), offer a new route to achieve topological quantum qubit(60, 61)." (p. 8)
 
 **Internal evidence.** No Majorana edge modes are measured. The island edges are not studied spectroscopically in the main text. Fig. S11, a device scheme, was not supplied.
 
@@ -102,7 +102,7 @@ No fusion is performed.
 - **Verdict:** Unsupported
 - **Severity:** Minor
 - **Confidence:** High
-- **Basis:** paper: p. 10; no edge spectra
+- **Basis:** paper: p. 8; no edge spectra
 - **Would settle it:** Spectra at island edges showing edge states, and their dependence on the number of vortices.
 
 ## Group F summary
