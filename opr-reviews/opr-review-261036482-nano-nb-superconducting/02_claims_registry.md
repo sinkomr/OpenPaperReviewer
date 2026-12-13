@@ -1,5 +1,7 @@
 # 02 Claims registry
 
+Headline flags: claims the title and abstract depend on. Of the Phase 0 headline list, H-8 (junction size vs SEM), H-9 (unprecedented) and H-10 (reproducible route) appear only in the body or conclusion and are registered as not headline (E-08, F-05, A-01). The grain-size descriptor "nano"/"nanometric" in the title and abstract (F-03) is registered as not headline because no conclusion of the paper depends on the grains being nanometric rather than micrometric; the 3D-array claim itself is F-01.
+
 Quotes are taken from the PDF as rendered (v2). Where the extracted text breaks a symbol, the quote follows the rendered page. Page numbers are PDF pages.
 
 ## Group A: Samples, preparation and field calibration
@@ -9,7 +11,7 @@ Quotes are taken from the PDF as rendered (v2). Where the extracted text breaks 
 - **Location:** Sec. IV Conclusion, p. 34
 - **Type:** method
 - **Tier:** 2, reproducibility of a preparation route needs evidence across samples
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** statement that >50 samples were made (p. 5, Table 1 caption); data for two samples
 - **Depends on:** A-03
 - **Supplementary material:** partly needed (EDS/EDX, SEM of other samples), not available
@@ -388,7 +390,7 @@ Quotes are taken from the PDF as rendered (v2). Where the extracted text breaks 
 - **Location:** Eqs. 57–62, p. 34
 - **Type:** comparison
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Eqs. 57–62; A-03
 - **Depends on:** E-02, A-03
 - **Supplementary material:** partly needed (SEM statistics), not available
@@ -435,7 +437,7 @@ Quotes are taken from the PDF as rendered (v2). Where the extracted text breaks 
 - **Location:** Abstract; title ("Nano-Nb"); Sec. IV ("nano-Nb superconducting tridimensional array")
 - **Type:** observation
 - **Tier:** 1, a statement of grain size
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** SEM in Ref. [16]; A-03
 - **References cited for it:** [16]
 - **Depends on:** A-03
@@ -458,7 +460,7 @@ Quotes are taken from the PDF as rendered (v2). Where the extracted text breaks 
 - **Location:** End of Sec. II.III, pp. 25–26
 - **Type:** significance
 - **Tier:** 3, a priority claim
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** asserted; the paper's own model source [23] concerns 3D point-contact assemblies
 - **References cited for it:** [23]
 - **Depends on:** E-01

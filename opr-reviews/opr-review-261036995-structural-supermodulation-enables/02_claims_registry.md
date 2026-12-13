@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-Seven groups, 41 claims. Supplementary items S1–S4 were not available for any claim (see `00_extraction.md`, section 6).
+Seven groups, 48 claims. Supplementary items S1–S4 were not available for any claim (see `00_extraction.md`, section 6).
 
 ## Group A: Sample, reference frame and structural parameters
 
