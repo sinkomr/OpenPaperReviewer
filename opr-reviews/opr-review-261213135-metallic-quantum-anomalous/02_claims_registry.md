@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-Five groups, 43 claims (A 10, B 6, C 9, D 11, E 7). Foundations first: A (model and platform), B (surface Chern response), C (hinge channel and boundary currents), D (multiterminal transport), E (synthesis, significance and material proposals).
+Five groups, 45 claims (A 10, B 6, C 9, D 13, E 7). D-12 and D-13 were added in Phase 3 when the σxx statements of D-09 and D-11 were split off. Foundations first: A (model and platform), B (surface Chern response), C (hinge channel and boundary currents), D (multiterminal transport), E (synthesis, significance and material proposals).
 
 ## Group A: Model and platform
 
@@ -361,7 +361,7 @@ Five groups, 43 claims (A 10, B 6, C 9, D 11, E 7). Foundations first: A (model 
 - **Checklist items:** P-10, P-27
 
 ### D-09
-- **Text (verbatim):** "Figure 5(d) shows that all three configurations yield a nearly quantized Hall plateau, while σxx remains finite. The coupling needed to reach this regime depends on the bottom-probe density."
+- **Text (verbatim):** "Figure 5(d) shows that all three configurations yield a nearly quantized Hall plateau ... The coupling needed to reach this regime depends on the bottom-probe density."
 - **Location:** App. B, p. 8, Fig. 5(d)
 - **Type:** observation
 - **Tier:** 1, robustness check
@@ -381,7 +381,7 @@ Five groups, 43 claims (A 10, B 6, C 9, D 11, E 7). Foundations first: A (model 
 - **Checklist items:** P-10
 
 ### D-11
-- **Text (verbatim):** "For both energies, at the strongest dephasing studied, the mean Hall conductivity is nearly unchanged across the tested disorder strengths. It remains close to e2 /h, while σxx remains finite."
+- **Text (verbatim):** "For both energies, at the strongest dephasing studied, the mean Hall conductivity is nearly unchanged across the tested disorder strengths. It remains close to e2 /h"
 - **Location:** App. D, p. 10, Fig. 7(c,d)
 - **Type:** observation
 - **Tier:** 1, robustness check
@@ -389,6 +389,27 @@ Five groups, 43 claims (A 10, B 6, C 9, D 11, E 7). Foundations first: A (model 
 - **Evidence offered in the paper:** Fig. 7(c), (d), 10 realizations (σxx not shown)
 - **Supplementary material:** not needed
 - **Checklist items:** P-15
+
+### D-12
+- **Text (verbatim):** "At the strongest dephasing studied, σxy is nearly unchanged from the corresponding zero-detuning value and remains close to e2 /h, while σxx remains finite."
+- **Location:** App. D, p. 10 (detuning); the same "σxx remains finite" statement is made for Fig. 5(d) (App. B, p. 8) and for disorder (App. D, p. 10)
+- **Type:** observation
+- **Tier:** 1, robustness check
+- **Headline:** no
+- **Evidence offered in the paper:** asserted; Figs. 5(d) and 7 show σxy only
+- **Supplementary material:** not needed
+- **Checklist items:** P-13
+
+### D-13
+- **Text (verbatim):** "with an energy-dependent finite σxx set by the metallic carrier density."
+- **Location:** Sec. IV, p. 6, after Eq. (14)
+- **Type:** interpretation
+- **Tier:** 2, attributes the finite σxx to the intrinsic metallic sector
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 4(c)
+- **Depends on:** D-05
+- **Supplementary material:** not needed
+- **Checklist items:** P-6, P-25
 
 ## Group E: Synthesis, significance and material proposals
 
@@ -478,7 +499,7 @@ Five groups, 43 claims (A 10, B 6, C 9, D 11, E 7). Foundations first: A (model 
 | Abs-5: "Breaking time-reversal symmetry only on the top facet…" | B-01, B-02, B-03 |
 | Abs-6: "The resulting Chern mismatch…" | B-05, C-07, C-08, B-04 |
 | Abs-7: "Layer-resolved Chern markers, local current distributions…" | E-01 (with B-01, C-02, C-04, D-02) |
-| Abs-8: "In the presence of dephasing, the Hall conductivity approaches…" | D-04, D-05, D-07 |
+| Abs-8: "In the presence of dephasing, the Hall conductivity approaches…" | D-04, D-05, D-07, D-13 |
 | Abs-9: "Our results show that an integer QAH response…" | E-02, B-04 |
 | Sec. V conclusion 1: "We establish a metallic quantum anomalous Hall response…" | E-02, C-08 |
 | Sec. V conclusion 2: "Layer-resolved Chern markers, local currents, and multiterminal transport show…" | E-01, C-07 |

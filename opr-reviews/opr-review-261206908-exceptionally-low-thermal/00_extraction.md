@@ -70,11 +70,11 @@ No data or code availability statement. Supporting Information "available upon r
 | H2 | a-SrTiO3 value lies below κmin = 0.94 and κdiff = 0.59 W m−1 K−1 ("much smaller than κmin"; "still lies below κdiff") | p. 8, §2.4; Introduction p. 4; Conclusions p. 11 | 3 |
 | H3 | "For c-SrTiO3, the thermal conductivity is estimated to be ~2 W m−1 K−1, which is lower than the bulk value due to boundary scattering." | Abstract; p. 6 §2.4 | 2 |
 | H4 | Gd=0 of a-SrTiO3 (~150) about twice that of c-SrTiO3 (~70 MW m−2 K−1); "higher interfacial thermal conductance than c-SrTiO3" | p. 6 §2.3; Conclusions p. 11 | 2 |
-| H5 | Structural changes and reduced packing density "may contribute to the exceptionally low thermal conductivity through enhanced anharmonic vibrations and vibrational scattering" | Abstract; p. 8–9 §2.4 | 2 |
 | H6 | κapp of Si "varies with the crystallinity and thickness of the overlying SrTiO3 layer" | Abstract; p. 9 §2.5; Conclusions | 2 |
 | H7 | κapp variation "does not correlate directly with the effective thermal boundary conductance" | Abstract; p. 9–10 §2.5 | 2 |
-| H8 | κapp variation "may instead be related to the spectral phonon transmission from Pt into Si" | Abstract; p. 10 §2.5; Conclusions | 2 |
 | H9 | Quasi-ballistic transport in a-SrTiO3 negligible, "supported by the nearly linear thickness dependence of the thermal resistance of a-SrTiO3" | p. 7 §2.4 | 2 |
+
+Two mechanism statements in the abstract are worded as possibilities and are recorded as supporting interpretations, not headline claims: that structural changes and reduced packing density "may contribute to the exceptionally low thermal conductivity through enhanced anharmonic vibrations and vibrational scattering" (Abstract; p. 8–9, where the paper adds that "the anharmonicity of a-SrTiO3 was not examined directly in this work"), and that the κapp variation "may instead be related to the spectral phonon transmission from Pt into Si" (Abstract; p. 10). Both are registered and judged in Phase 2–3.
 
 ## 9. Open questions
 
