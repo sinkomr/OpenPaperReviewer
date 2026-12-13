@@ -4,7 +4,7 @@ Passages re-read: Sec. 3.1 (p. 3), Fig. 2.
 
 ### B-01: M(H) loop, Ms and Hc
 
-**Check.** Fig. 2 shows an in-plane loop at 10 K with saturation near 1100–1150 emu cm⁻³ and a switching field near ±15 mT, with a gradual approach to saturation between ≈0.02 and 0.1 T that is the usual signature of stripe domains in FePt [18]. The values read from the figure agree with the text. The volume used for normalisation and any substrate/diamagnetic background subtraction are not stated (P-24); this affects Ms by an unknown amount but not the qualitative stripe-domain reading. The value is close to that reported for FePt in the same group's Mo2N/FePt work ("1100 emu/cm3", C-003).
+**Check.** Fig. 2 shows an in-plane loop at 10 K with saturation near 1100–1150 emu cm⁻³ and a switching field near ±15 mT, with a gradual approach to saturation between ≈0.02 and 0.1 T that is the usual signature of stripe domains in FePt; [18] (C-009, abstract) attributes stripe domains in sputtered FePt to compressive stress favouring an out-of-plane magnetization component, in 100-nm films. The values read from the figure agree with the text. The volume used for normalisation and any substrate/diamagnetic background subtraction are not stated (P-24); this affects Ms by an unknown amount but not the qualitative stripe-domain reading. The value is close to that reported for FePt in the same group's Mo2N/FePt work ("1100 emu/cm3", C-003).
 
 - **Verdict:** Supported
 - **Severity:** none

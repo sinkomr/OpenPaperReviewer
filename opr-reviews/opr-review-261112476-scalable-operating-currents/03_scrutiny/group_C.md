@@ -44,7 +44,7 @@ Passages re-read: Sec. 3.1 (p. 4), Fig. 3, Table 1; Ref. [26] (C-005).
 
 ### C-06: Tc suppression consistent with proximity effect
 
-**Check.** A larger suppression (0.5–0.7 K) for thinner W–N in direct contact with a ferromagnet is the textbook expectation [25]. Other contributors (interdiffusion at the interface, damage from FePt deposition, stray-field broadening) are not separated (P-21), but the claim is stated as "consistent with", which the data meet. The FePt layer also shunts the normal state, which changes RN but not the temperature at which W–N becomes superconducting.
+**Check.** A larger suppression (0.5–0.7 K) for thinner W–N in direct contact with a ferromagnet is the expected behaviour: [25] (C-010, full text) states that a thin superconducting layer in contact with a metal has a reduced Tc and that below a critical thickness the transition is suppressed entirely. Other contributors (interdiffusion at the interface, damage from FePt deposition, stray-field broadening) are not separated (P-21), but the claim is stated as "consistent with", which the data meet. The FePt layer also shunts the normal state, which changes RN but not the temperature at which W–N becomes superconducting.
 
 - **Verdict:** Supported
 - **Severity:** none
