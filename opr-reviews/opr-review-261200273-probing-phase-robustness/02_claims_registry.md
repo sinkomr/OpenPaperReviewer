@@ -310,7 +310,7 @@
 - **Checklist items:** P-8, P-44
 
 ### E-03
-- **Text (verbatim):** "The larger NSs retain 70% of their initial NIR absorbance at 200 °C, whereas the smaller crystals have already lost most of their response. Their resonance persists until about 250 °C and disappears by 310 °C."
+- **Text (verbatim):** "Their resonance persists until about 250 °C and disappears by 310 °C."
 - **Location:** p. 9; Fig. 5b
 - **Type:** observation
 - **Tier:** 1, reading of spectra
