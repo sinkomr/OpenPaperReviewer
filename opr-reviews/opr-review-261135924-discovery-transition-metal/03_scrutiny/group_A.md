@@ -117,7 +117,7 @@ Re-read for this group: p. 2-4 (methods, structure paragraphs), Fig. 1 (rendered
 - **Verdict:** Contradicted
 - **Severity:** Minor
 - **Confidence:** Medium
-- **Basis:** paper: Fig. 1(d) (film and substrate at the same Qx; substrate at Qx ≈ 2.49 nm⁻¹), Fig. 1(c) (45.14°), p. 4
+- **Basis:** paper: Fig. 1(d) (film and substrate peaks at the same Qx, substrate at Qx ≈ 2.49 nm⁻¹), Fig. 1(c) (45.14°), p. 4
 - **Would settle it:** the RSM re-plotted with the substrate peak placed at its known position, and the corrected film constants.
 
 ### A-10: Mismatch explains crystallinity

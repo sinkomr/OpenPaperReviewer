@@ -1,6 +1,6 @@
 # 02 Claims registry
 
-47 claims in six groups. Quotations are verbatim from the PDF, with line-break hyphens removed.
+48 claims in six groups (E-10 added in Phase 3). Quotations are verbatim from the PDF, with line-break hyphens removed.
 
 ## Group A: Crystal growth and morphology
 
@@ -463,6 +463,17 @@
 - **Evidence offered in the paper:** Fig. 6
 - **Supplementary material:** not needed
 
+### E-10
+- **Text (verbatim):** "This behavior has been associated with the goniopolar topology of its Fermi surface, which gives rise to anisotropic, mobility-weighted contributions from electron- and hole-like carriers."
+- **Location:** Sec. III.C, p. 9
+- **Type:** citation
+- **Tier:** 1
+- **Headline:** no
+- **Evidence offered in the paper:** none of its own; cites [31]
+- **References cited for it:** [31]
+- **Supplementary material:** not needed
+- **Checklist items:** P-39
+
 ## Group F: Synthesis and significance
 
 ### F-01
@@ -537,4 +548,4 @@
 
 ## Note to the user after Phase 2 (automated run, recorded here)
 
-47 claims in six groups (A growth 4, B structure 6, C magnetization 9, D resistivity and MR 15, E Hall 9, F synthesis 4). Cards: the seven core cards plus T-CRYSTAL-GROWTH, T-XRD, T-ELECTRON-MICROSCOPY, T-ANALYTICAL-EM, T-TRANSPORT, T-MAGNETOMETRY and T-REPRODUCIBILITY-ACROSS-SAMPLES. Reading list: [31], [28], [29], and if reachable [30], [37]. No supplementary material is referred to; EDX data, Laue images and CIF files are not provided.
+47 claims in six groups (A growth 4, B structure 6, C magnetization 9, D resistivity and MR 15, E Hall 9, F synthesis 4; E-10 was added in Phase 3, giving 48). Cards: the seven core cards plus T-CRYSTAL-GROWTH, T-XRD, T-ELECTRON-MICROSCOPY, T-ANALYTICAL-EM, T-TRANSPORT, T-MAGNETOMETRY and T-REPRODUCIBILITY-ACROSS-SAMPLES. Reading list: [31], [28], [29], and if reachable [30], [37]. No supplementary material is referred to; EDX data, Laue images and CIF files are not provided.

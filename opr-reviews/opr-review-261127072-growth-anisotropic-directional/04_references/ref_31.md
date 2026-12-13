@@ -1,6 +1,6 @@
 # Reference [31]: Rai et al., Direction-dependent conduction polarity in altermagnetic CrSb, Adv. Sci. 12, 2502226 (2025)
 
-**Why it is on the reading list.** High priority in Phase 1; main outside support for E-05, E-07 and E-08.
+**Why it is on the reading list.** High priority in Phase 1; main outside support for E-05, E-07, E-08 and E-10.
 
 ## 1. Record
 
@@ -28,7 +28,7 @@ Second quotation: "DFT calculations indicate that DDCP in CrSb arises from a mul
 | Passage in the paper (location) | What the paper says the source shows | Claim ids |
 |---|---|---|
 | "consistent with the direction-dependent conduction polarity previously reported in CrSb [31]" (p. 9) | DDCP in CrSb | E-05, E-06 |
-| "associated with the goniopolar topology of its Fermi surface, which gives rise to anisotropic, mobility-weighted contributions from electron- and hole-like carriers" (p. 9) | The mechanism is goniopolar Fermi-surface topology | E-07, E-08 |
+| "associated with the goniopolar topology of its Fermi surface, which gives rise to anisotropic, mobility-weighted contributions from electron- and hole-like carriers" (p. 9) | The mechanism is goniopolar Fermi-surface topology | E-10, E-08 |
 | "the in-plane Hall response is predominantly electron-like, whereas the out-of-plane response is predominantly hole-like [31]" (p. 9) | Sign assignment | E-07 |
 
 ## 5. Alignment
@@ -45,6 +45,6 @@ Supports in part: the source supports the sign assignment and the existence of D
 
 ## 7. Consequence
 
-E-07 judged Partially Supported (Cosmetic/Minor wording of mechanism; see group E). Used in D-07 (CVT crystals elsewhere show nearly isotropic ρ) and E-06/E-08 (low-field polarity is preserved at all temperatures in the source, but lost under small doping).
+The mechanism sentence was registered separately as E-10 and judged Partially Supported (Cosmetic); E-07 (sign assignment) is Supported. Used in D-07 (CVT crystals elsewhere show nearly isotropic ρ) and E-06/E-08 (low-field polarity is preserved at all temperatures in the source, but lost under small doping).
 
 Citation id in the citations table: C-001
