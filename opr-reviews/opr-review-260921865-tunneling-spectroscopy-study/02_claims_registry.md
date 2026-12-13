@@ -144,7 +144,7 @@ Page numbers are those printed on the PDF (arXiv:2609.21865v2).
 - **Checklist items:** P-35
 
 ### B-09
-- **Text (verbatim):** "Nonetheless, it is clear that the twostep baked sample is very homogeneous, and that the minigap values have disappeared."
+- **Text (verbatim):** "Nonetheless, it is clear that the two-step baked sample is very homogeneous, and that the minigap values have disappeared."
 - **Location:** p. 9; Fig. 8c, g
 - **Type:** observation
 - **Tier:** 1, direct reading of a map
@@ -196,7 +196,7 @@ Page numbers are those printed on the PDF (arXiv:2609.21865v2).
 - **Checklist items:** P-9, P-11
 
 ### C-04
-- **Text (verbatim):** "Usadel fits to the reduced-gap spectra measured on the EP 100 μm sample yield an average proximity parameter α ≈ 0.15. Using the assumptions introduced in Eq. (3), together with λ ≈ 40 nm, we obtain a characteristic normalregion thickness of 𝑑 ≈ 6 nm, with fitted values spanning approximately between 1–10 nm."
+- **Text (verbatim):** "Usadel fits to the reduced-gap spectra measured on the EP 100 μm sample yield an average proximity parameter α ≈ 0.15. Using the assumptions introduced in Eq. (3), together with λ ≈ 40 nm, we obtain a characteristic normal-region thickness of 𝑑 ≈ 6 nm, with fitted values spanning approximately between 1–10 nm."
 - **Location:** pp. 12–13; Eq. (3)
 - **Type:** quantity
 - **Tier:** 2, derived length scale
@@ -335,7 +335,7 @@ Page numbers are those printed on the PDF (arXiv:2609.21865v2).
 - **Supplementary material:** not needed
 
 ### E-05
-- **Text (verbatim):** "Comparison with RF cavity data further reveals a linear relationship between the fraction of minigap regions and the onset field, Eonset, of the highfield Q-slope (HFQS): treatments producing fewer minigap regions systematically yield higher E onset."
+- **Text (verbatim):** "Comparison with RF cavity data further reveals a linear relationship between the fraction of minigap regions and the onset field, Eonset, of the high-field Q-slope (HFQS): treatments producing fewer minigap regions systematically yield higher E onset."
 - **Location:** Conclusion p. 15; p. 13; Fig. 13
 - **Type:** comparison
 - **Tier:** 3, a new quantitative law linking a local microscopic fraction to a macroscopic field limit

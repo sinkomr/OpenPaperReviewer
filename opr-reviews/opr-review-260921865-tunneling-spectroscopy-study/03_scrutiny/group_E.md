@@ -84,7 +84,7 @@ Re-read for this group: Discussion pp. 12–14, Tables I–II, Figs. 1, 13 and 1
 
 ### E-05: Linear relation between minigap fraction and HFQS onset field
 
-**Claim (verbatim).** "Comparison with RF cavity data further reveals a linear relationship between the fraction of minigap regions and the onset field, Eonset, of the highfield Q-slope (HFQS): treatments producing fewer minigap regions systematically yield higher E onset." (Conclusion, p. 15; Fig. 13)
+**Claim (verbatim).** "Comparison with RF cavity data further reveals a linear relationship between the fraction of minigap regions and the onset field, Eonset, of the high-field Q-slope (HFQS): treatments producing fewer minigap regions systematically yield higher E onset." (Conclusion, p. 15; Fig. 13)
 
 **Internal evidence.** Fig. 13 has four points: two-step (1%, ~50 MV/m), mild bake (~6%, ~39.5), EP (14%, 25) and "Q-disease" (29%, ~2), with a straight-line fit; a fit to the read-off points gives r ≈ −0.998. Three problems:
 - The "Q-disease" point takes its x value, 29%, from the EP 200 µm coupon, which is not a Q-disease sample, and its y value from literature Q-disease cavities (p. 13); the pairing is a choice, not a measurement. Without it, three points remain.

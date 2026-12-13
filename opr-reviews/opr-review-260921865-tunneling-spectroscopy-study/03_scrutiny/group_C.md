@@ -64,7 +64,7 @@ Re-read for this group: Eqs. (2)–(4) (pp. 2–3), p. 7 and Fig. 6 (rendered pa
 
 ### C-04: Normal-layer thickness about 6 nm from α
 
-**Claim (verbatim).** "Usadel fits to the reduced-gap spectra measured on the EP 100 μm sample yield an average proximity parameter α ≈ 0.15. Using the assumptions introduced in Eq. (3), together with λ ≈ 40 nm, we obtain a characteristic normalregion thickness of 𝑑 ≈ 6 nm, with fitted values spanning approximately between 1–10 nm." (pp. 12–13)
+**Claim (verbatim).** "Usadel fits to the reduced-gap spectra measured on the EP 100 μm sample yield an average proximity parameter α ≈ 0.15. Using the assumptions introduced in Eq. (3), together with λ ≈ 40 nm, we obtain a characteristic normal-region thickness of 𝑑 ≈ 6 nm, with fitted values spanning approximately between 1–10 nm." (pp. 12–13)
 
 **Internal evidence.** With α = d NN/(ξS NS), d = α ξS (NS/NN). The stated result, 0.15 × 40 nm = 6 nm, uses the penetration depth λ ≈ 40 nm in place of the coherence length ξS and takes NN = NS. Neither substitution is justified. In [C-001], ξS = (ħDs/2Δ)^1/2 is the dirty-limit coherence length, quoted there as 20 nm for moderately dirty Nb, which would give d ≈ 3 nm; and NN for a hydride is not known. The distribution of fitted α, its correlation with β, and the number of spectra averaged are not shown (P-30). In the model, the minigap is set mainly by β [C-001, Eq. (57)], so α may be weakly constrained by a spectrum.
 
