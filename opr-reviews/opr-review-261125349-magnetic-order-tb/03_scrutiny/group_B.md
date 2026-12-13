@@ -180,6 +180,6 @@ Re-read before this group: Sec. 3.2–3.3 (pp. 7–9), Fig. 3, Fig. 4, Table S1,
 
 ## Group B summary
 
-- Verdicts: 8 Supported, 2 Partially Supported, 1 Unsupported, 0 Contradicted, 0 Cannot Evaluate (11 Supported or other verdicts on 12 claims: B-01, B-02, B-03, B-04, B-05, B-06, B-08, B-09, B-11 Supported; B-07, B-10 Partially Supported; B-12 Unsupported)
+- Verdicts: 9 Supported, 2 Partially Supported, 1 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: B-02, B-05, B-06, B-07, B-08
 - Registry changes made in this phase: none

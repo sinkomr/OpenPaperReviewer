@@ -102,7 +102,6 @@ Re-read before this group: Sec. 2.1–2.2, Sec. 3.1 (pp. 4–7), Fig. 1 and Fig.
 - **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
-- **Blocked by:**
 - **Basis:** paper: Sec. 3.1, p. 6; paper: Fig. 2(c); C-008
 - **Would settle it:** STEM or electron diffraction on an annealed Ln sample, with refinements of each candidate model against the PXRD data.
 
