@@ -46,7 +46,7 @@ All 42 claim texts in `claims.json` were compared programmatically with the pdft
 
 ## 4. Consistency
 
-`claims.json` and the synthesis Appendix A were generated from one table, and each verdict, severity, confidence and blocked-by list was compared with the Phase 3 blocks. No differences. Group summaries add up to 16 Supported, 17 Partially Supported, 7 Unsupported, 1 Contradicted, 1 Cannot Evaluate (42).
+`claims.json` and the synthesis Appendix A were generated from one table, and each verdict, severity, confidence and blocked-by list was compared with the Phase 3 blocks. No differences. After the corrections in section 6, the group summaries add up to 16 Supported, 18 Partially Supported, 6 Unsupported, 1 Contradicted, 1 Cannot Evaluate (42). These match claims.json and synthesis Appendix A.
 
 ## 5. Defence pass
 
@@ -60,6 +60,7 @@ All 42 claim texts in `claims.json` were compared programmatically with the pdft
 | D-06 | ± 1 reflects the range over which the late-time spectra fit; the SM window was chosen to match. | yes: not documented as an uncertainty evaluation; degeneracy with ΔTp remains | none |
 | D-09 | Misfits are modest and all qualitative features are captured. | yes: stated in the strongest reading | none |
 | C-05 | Te is by design an effective energy variable defined through Ce. | yes: that is the narrower form accepted | none |
+| E-08 | "Addresses" does not mean "resolves"; the paper contributes a new estimate in a model that includes both orders. | yes, after re-examination: the weak reading holds | verdict changed from Unsupported to Partially Supported (correction 4) |
 | C-06 | "Observe" refers to the model. | yes: the narrower statement is then true by construction and is not what the sentence asserts; Unsupported kept | none |
 | F-01 / F-02 / F-03 / F-06 | The model reproduces depth-integrated data for two thicknesses with one parameter set, which constrains the depth physics. | yes: credited in each strongest reading | none |
 
@@ -70,6 +71,8 @@ All 42 claim texts in `claims.json` were compared programmatically with the pdft
 | 1 | Synthesis Appendix B first listed C-002 and C-003 as unverified, although their abstracts confirm the statements the review attaches to them | set to confirmed, with a note on the limited use | 06_synthesis.md, citations.json | E-05 | no |
 | 2 | Two paper references ([63], [47]) were described from their titles without a citation id | added C-008 and C-009 as unverified (metadata) and referenced them in group C | 03_scrutiny/group_C.md, 06_synthesis.md, citations.json | C-01, C-05 | no |
 | 3 | The headline flag on F-07 (introduction sentence) duplicated F-01's "transferable" | F-07 set to non-headline; severity Minor kept on its merits (a narrower form holds and no headline depends on it) | 02_claims_registry.md, claims.json | F-07 | no |
+| 4 | E-08 had been judged against the stronger reading "resolves". The paper's verb is "addresses", and its weak reading (contributing a new model-based estimate of order and rate near 1e18 cm-3) is established in part. This was found while re-examining the claim after validate_review.py flagged that an Unsupported headline must be Critical. The verdict was changed because, on the merits, a narrower form stands; it was not changed to satisfy the script. | verdict Unsupported → Partially Supported; severity Major kept (a narrower form of a headline claim stands) | 03_scrutiny/group_E.md, 06_synthesis.md, claims.json | E-08 | yes |
+| 5 | D-03 (CS ≈ −0.4 after ~5 ps) was flagged as headline because it appears in the Conclusions. Phase 2 defines headline claims as those the title and abstract depend on. The abstract mentions only "progressive carrier localization in time", which is F-02, and never the CS value or its timing. Re-examined when validate_review.py flagged that a Contradicted headline must be Critical. | headline flag cleared; verdict Contradicted and severity Major kept. If D-03 fails, the conclusion about the localization parameter changes, but the title and abstract survive. | 02_claims_registry.md, 03_scrutiny/group_D.md (note), 00_extraction.md (note), 06_synthesis.md, claims.json | D-03 | no |
 
 Final sweep: after corrections, a search of every phase file found no remaining use of a source marked as an error. No source was marked as an error.
 

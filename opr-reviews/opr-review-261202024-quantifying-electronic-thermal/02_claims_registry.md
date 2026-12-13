@@ -226,7 +226,7 @@
 - **Location:** Sec. III D, p. 7; Conclusions, p. 9
 - **Type:** quantity
 - **Tier:** 2, new parameter value within an established model
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Asserted; SM III A gives the CS functional form
 - **References cited for it:** [60]
 - **Supplementary material:** fully needed; available
@@ -515,4 +515,4 @@ High priority from Phase 1, plus the main outside support for headline claims:
 
 ## Note to the user (after Phase 2)
 
-42 claims in six groups (A 5, B 4, C 8, D 9, E 8, F 8); 11 marked headline. Cards: the seven core cards plus optical spectroscopy, ultrafast spectroscopy, model fitting, reproducibility across samples and thin-film growth. Reading list: refs. [21], [32], [24], [36], [41], [60]. The Supplemental Material is available as an arXiv ancillary file and was read; the fluence series (12.5-50 uJ/cm2) that the text says constrains B and C is not shown in the paper or the SM.
+42 claims in six groups (A 5, B 4, C 8, D 9, E 8, F 8); 10 marked headline. Cards: the seven core cards plus optical spectroscopy, ultrafast spectroscopy, model fitting, reproducibility across samples and thin-film growth. Reading list: refs. [21], [32], [24], [36], [41], [60]. The Supplemental Material is available as an arXiv ancillary file and was read; the fluence series (12.5-50 uJ/cm2) that the text says constrains B and C is not shown in the paper or the SM.

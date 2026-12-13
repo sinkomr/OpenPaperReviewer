@@ -168,4 +168,4 @@ Re-read: Sec. III D-E; Eqs. (5)-(8); Figs. 5, 6(a) (250 dpi); SM Sec. III A-B, I
 
 - Verdicts: 2 Supported, 5 Partially Supported, 1 Unsupported, 1 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: D-03 (E-07, F-06), D-06, D-08, D-09 (F-01)
-- Registry changes made in this phase: none
+- Registry changes made in this phase: none (D-03 headline flag cleared in Phase 7, see 07_verification.md)

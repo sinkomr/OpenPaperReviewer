@@ -129,9 +129,9 @@ Re-read: Sec. II D, III C (p. 6), III E (pp. 8-9); Table II; SM Sec. III B; SM F
 
 **Standard practice.** Evidence in proportion to a claim of resolving a literature disagreement (P-11, P-42).
 
-**Strongest reading.** The paper offers a model-dependent estimate of B and C near 10¹⁸ cm⁻³ in which both orders contribute.
+**Strongest reading.** In the weak sense of "addresses", the claim holds. The paper contributes a model-dependent estimate of B and C near 10¹⁸ cm⁻³, in which both orders contribute, and so engages the question of order and rate. In the strong sense of resolving the earlier disagreement, it does not.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Blocked by:** E-02, E-04
@@ -140,6 +140,6 @@ Re-read: Sec. II D, III C (p. 6), III E (pp. 8-9); Table II; SM Sec. III B; SM F
 
 ## Group E summary
 
-- Verdicts: 1 Supported, 3 Partially Supported, 3 Unsupported, 0 Contradicted, 1 Cannot Evaluate
+- Verdicts: 1 Supported, 4 Partially Supported, 2 Unsupported, 0 Contradicted, 1 Cannot Evaluate
 - Claims that other groups depend on: E-02 (C-03, C-07, F-03, F-04)
-- Registry changes made in this phase: none
+- Registry changes made in this phase: none (E-08 verdict revised in Phase 7, see 07_verification.md)

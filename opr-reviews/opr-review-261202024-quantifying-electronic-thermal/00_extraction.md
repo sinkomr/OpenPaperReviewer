@@ -73,7 +73,7 @@ Supplied: Supplemental_Material.pdf (arXiv ancillary file), read in full. All it
 3. Higher-order recombination and diffusion homogenize the carrier density within ~100 ps in the 233 nm film (abstract; p. 9; conclusions). Tier 2.
 4. B = (1.3 +/- 0.5)e-9 cm3 s-1 and C = (1.5 +/- 0.5)e-27 cm6 s-1 at ~1e18 cm-3 (Table II; conclusions). Tier 2.
 5. dEg/dT = -(8 +/- 1)e-4 eV/K (p. 8; conclusions). Tier 2.
-6. CS ~ -0.4 after ~5 ps, consistent with localization in tail states (p. 7; conclusions). Tier 2.
+6. CS ~ -0.4 after ~5 ps, consistent with localization in tail states (p. 7; conclusions). Tier 2. (Not carried as a headline claim in the registry: the title and abstract do not depend on it; see 07_verification.md.)
 7. The dominant recombination order depends on the injected density; this addresses long-standing uncertainties on the order and rate of recombination (abstract; p. 9). Tier 2.
 8. The functional form for Delta-eps reproduces Delta-R/R, Delta-T/T and Delta-Abs for all wavelengths and times without additional adjustment (p. 8). Tier 2.
 9. Interpreting single-wavelength kinetics without evolving mobility and temperature effects can lead to erroneous conclusions (p. 8). Tier 2.
