@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-33 claims in six groups (32 at the end of Phase 2; C-03 was split in Phase 3). Headline claims: A-04, B-01, B-05, C-02, D-04, E-03, E-04, F-01, F-02, F-06.
+36 claims in six groups (35 at the end of Phase 2; C-03 was split in Phase 3). Headline claims: A-04, B-01, B-05, C-02, D-04, E-03, E-04, F-01, F-02, F-06.
 
 ## Group A: Platform, fabrication and material background
 
