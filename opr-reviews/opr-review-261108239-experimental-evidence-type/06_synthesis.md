@@ -18,7 +18,7 @@ Citation verification: partial. Ten of the fifteen sources the review cites were
 
 ## 1. Summary
 
-The paper argues that OsB2, earlier classified as a low-κ Type-II superconductor, is a Type-I superconductor, on three observations: a positive differential-paramagnetic peak in ac susceptibility in small dc fields, a field-induced heat-capacity peak larger than the zero-field jump, and a shift between up- and down-sweeps of the field in heat capacity. All three observations are real in the data (C-02, D-03, E-01). The heat-capacity peak, seen in two crystals and reproducing an earlier report [4], is the strongest of them and is consistent in sign and rough size with latent heat at a first-order transition (D-04). But none of the three, as presented, distinguishes the Type-I intermediate state from the mixed state of a weakly pinned superconductor with κ just above 1/√2: the susceptibility peak is about a fifth of the shielding signal, below the bound a Type-II superconductor can reach (C-04), the latent heat is inferred rather than measured (D-04), and the field-sweep "hysteresis" sits on an uncorrected field offset of the magnet (E-02). The paper therefore gives evidence consistent with Type-I superconductivity, in line with earlier theory [10], rather than establishing it (F-01). The single most important reason is that no measurement probes the intermediate state directly.
+The paper argues that OsB2, earlier classified as a low-κ Type-II superconductor, is a Type-I superconductor, on three observations: a positive differential-paramagnetic peak in ac susceptibility in small dc fields, a field-induced heat-capacity peak larger than the zero-field jump, and a shift between up- and down-sweeps of the field in heat capacity. All three observations are real in the data (C-02, D-03, E-01). The heat-capacity peak, seen in two crystals and reproducing an earlier report [4], is the strongest of them and is consistent in sign and rough size with latent heat at a first-order transition (D-04). But none of the three, as presented, distinguishes the Type-I intermediate state from the mixed state of a weakly pinned superconductor with κ just above 1/√2: the susceptibility peak is about a fifth of the shielding signal, below the bound a Type-II superconductor can reach (C-04), the latent heat is inferred rather than measured (D-04), and the field-sweep "hysteresis" sits on an uncorrected field offset of the magnet, so the third hallmark, supercooling, does not stand as stated (E-02, E-03; Critical). The paper therefore gives evidence consistent with Type-I superconductivity, in line with earlier theory [10], rather than establishing it (F-01). The single most important reason is that no measurement probes the intermediate state directly.
 
 **In plain language.** Superconductors come in two types that respond differently to a magnetic field. The paper says osmium diboride belongs to the rarer Type I and shows three measurements that fit that picture. The measurements are sound as far as they go, and one of them (a heat-capacity spike in a small field) is a good sign; but each could also come from a borderline Type-II material, or in one case from the magnet itself, so the classification is likely but not yet proven.
 
@@ -34,15 +34,15 @@ The paper argues that OsB2, earlier classified as a low-κ Type-II superconducto
 
 ### 3.1 Critical
 
-None. The headline holds in a narrower form (evidence consistent with Type-I), so its failure as written is Major.
+**The field-sweep hysteresis is not shown to belong to the sample (E-02, E-03, headline hallmark (iii); affects F-01, F-02).** In Fig. 3 both branches are centred at negative nominal field (≈ −2 and ≈ −10 Oe at 2.00 K; ≈ −2.5 and ≈ −11 Oe at 1.90 K), so the field at the sample differs from the nominal one by several oersted and is not corrected. A sweep-direction-dependent magnet error produces the same rigid shift of each branch as supercooling, and [4] reported a remanent field of about 25 Oe in heat-capacity measurements on OsB2 [C-004]; the hysteresis claimed is ≈8 Oe. Read in nominal field, the up-sweep branch even has the asymmetry opposite to supercooling; only after an assumed offset do both branches fit it. The text also attributes supercooling to the superconducting-to-normal traversal, where it would be superheating. Resolution: field measured at the sample (Hall sensor or reference superconductor) or a magnet reset with offset subtracted; or hysteresis in temperature sweeps at fixed field.
 
 ### 3.2 Major
 
-**The DPE peak does not discriminate Type-I from Type-II (C-04; affects F-01, F-02).** The positive χ′ peak (≈0.7–1.3 × 10⁻³ cm³/g) is 11–21 % of the full diamagnetic magnitude (≈6.2 × 10⁻³ cm³/g) in Fig. 1. The primary YbSb2 report notes that the DPE occurs in both types and that a Type-II peak cannot exceed the absolute diamagnetic susceptibility, and used a larger peak to argue for Type-I [C-014]. The OsB2 peak does not pass that test. Reversible mixed-state magnetization with very weak pinning, which [4] reports for OsB2 crystals [C-004], gives a positive dM/dH just below the transition and is not excluded. Resolution: peak height and field width against the demagnetization factor, in two orientations, or M(H) isotherms.
+The overall classification (F-01) holds in a narrower form, evidence consistent with Type-I, so its failure as written is Major.
+
+**The DPE peak is consistent with, but does not discriminate, the Type-I intermediate state (C-04; affects F-01, F-02).** The positive χ′ peak (≈0.7–1.3 × 10⁻³ cm³/g) is 11–21 % of the full diamagnetic magnitude (≈6.2 × 10⁻³ cm³/g) in Fig. 1. The primary YbSb2 report notes that the DPE occurs in both types and that a Type-II peak cannot exceed the absolute diamagnetic susceptibility (a bound that holds for κ ≳ 1), and used a larger peak to argue for Type-I [C-014]. The OsB2 peak does not pass that test. Reversible mixed-state magnetization with very weak pinning, which [4] reports for OsB2 crystals [C-004], gives a positive dM/dH just below the transition and is not excluded. Resolution: peak height and field width against the demagnetization factor, in two orientations, or M(H) isotherms.
 
 **The first-order transition is inferred, not measured (D-04, D-05; affects F-01, F-02).** The field-enhanced peak (D-03) favours a first-order transition, and its rough size fits a latent heat; but no latent heat is extracted, the relaxation analysis across the transition is not described (a standard fit assumes no latent heat), peaks rest on one to three points, and "divergent" is not shown (finite peaks; C, not C/T, is plotted). The paper also does not say that [4] reported the same anomaly in 2010 [C-004]. Resolution: single-pulse slope analysis giving L(H), compared with Vm T Hc |dHc/dT|/4π.
-
-**The field-sweep hysteresis is not shown to belong to the sample (E-02, E-03; affects F-01, F-02).** In Fig. 3 both branches are centred at negative nominal field (≈ −2 and ≈ −10 Oe at 2.00 K; ≈ −2.5 and ≈ −11 Oe at 1.90 K), so the field at the sample differs from the nominal one by several oersted and is not corrected. A sweep-direction-dependent magnet error produces the same rigid shift of each branch as supercooling, and [4] reported a remanent field of about 25 Oe in heat-capacity measurements on OsB2 [C-004]; the hysteresis claimed is ≈8 Oe. The text also attributes supercooling to the superconducting-to-normal traversal, where it would be superheating. Resolution: field measured at the sample (Hall sensor or reference superconductor) or a magnet reset with offset subtracted; or hysteresis in temperature sweeps at fixed field.
 
 **The classification is not established (F-01, F-02).** None of the three signatures is a direct probe of the intermediate state, and the paper does not reconcile its conclusion with the measured penetration depth (λ(0) = 0.300 μm) and mean free path (ξ/ℓ ≈ 1) of [4], which give κ above 1, or with [4]'s κ = 0.86 from the thermodynamic Hc [C-004]. The theoretical κ = 0.12 of [10] is a clean-limit value [C-009]. A Rutgers check with [4]'s numbers places the measured critical field close to Hc, which favours a κ near or below the boundary but cannot separate κ = 0.6 from 0.9 (Topic 6). In the sister compound RuB2, a Type-I assignment from bulk magnetization [C-005] was followed by μSR that its authors read as type-II [C-008]. Resolution: transverse-field μSR or imaging of the intermediate state on these crystals.
 
@@ -77,9 +77,9 @@ None. The headline holds in a narrower form (evidence consistent with Type-I), s
 
 ## 8. What would settle the open questions
 
-1. **(Smallest set for the Major findings, first item.)** A direct probe of the intermediate state on these crystals: transverse-field μSR normal/Meissner volume fractions versus field in two orientations, or magneto-optical imaging (F-01, F-02, C-04).
-2. **(Smallest set, second item.)** Field-sweep loops with the field measured at the sample or the magnet offset subtracted, or temperature-sweep hysteresis at fixed field (E-02, E-03).
-3. **(Smallest set, third item.)** Single-pulse analysis of the relaxation curves through the transition, giving the latent heat as a function of field, compared with the Clausius–Clapeyron value (D-04, D-05).
+1. **(Needed with item 2 to settle the classification.)** A direct probe of the intermediate state on these crystals: transverse-field μSR normal/Meissner volume fractions versus field in two orientations, or magneto-optical imaging (F-01, F-02, C-04).
+2. **(Smallest set that resolves the Critical finding.)** Field-sweep loops with the field measured at the sample or the magnet offset subtracted, or temperature-sweep hysteresis at fixed field (E-02, E-03).
+3. Single-pulse analysis of the relaxation curves through the transition, giving the latent heat as a function of field, compared with the Clausius–Clapeyron value (D-04, D-05).
 4. DPE peak height and field width versus the demagnetization factor, with χ″ and ac-amplitude dependence, or M(H) isotherms (C-04).
 5. RRR and residual resistivity of Xtal1 and Xtal2, and κ from measured λ and ℓ; a Rutgers or free-energy comparison of the measured critical field with the thermodynamic Hc (B-06, F-01).
 6. Corrected axis label, caption, ∆C/γTc construction with γ and uncertainty, Fig. 3 sample identification, and complete references for [8], [11], [13] (D-02, D-06, C-03, B-08, F-03).
@@ -91,7 +91,7 @@ None. The headline holds in a narrower form (evidence consistent with Type-I), s
 | F-01: OsB2 established as a rare nonelemental Type-I superconductor | established in part |
 | F-02: DPE, divergent C anomaly and hysteresis confirm an intermediate state and first-order transition | established in part |
 | C-02: positive χ′ peak in small dc fields | established |
-| C-04: the χ′ peak is a signature of the Type-I intermediate state | not established |
+| C-04: the χ′ peak is a signature of the Type-I intermediate state | established in part |
 | D-03: in-field heat-capacity peak exceeds the zero-field jump | established |
 | D-04: the peak confirms latent heat of a first-order transition | established in part |
 | D-05: divergent first-order transition in C/T (abstract) | established in part |
@@ -120,7 +120,7 @@ None. The headline holds in a narrower form (evidence consistent with Type-I), s
 | C-01 | Sharp diamagnetic drop at ≈2.1 K | 1 | Supported | none | High |
 | C-02 | Positive χ′ peak in dc field | 1 | Supported | none | High |
 | C-03 | Caption field range 0–100 Oe | 1 | Partially Supported | Cosmetic | High |
-| C-04 | DPE peak is Type-I intermediate-state signature | 2 | Unsupported | Major | Medium |
+| C-04 | DPE peak is Type-I intermediate-state signature | 2 | Partially Supported | Major | Medium |
 | D-01 | Zero-field step at ≈2.1 K | 1 | Supported | none | High |
 | D-02 | ∆C/γTc ≈ 1.2 | 1 | Partially Supported | Minor | Medium |
 | D-03 | In-field peak exceeds zero-field jump | 1 | Supported | none | High |
@@ -128,13 +128,13 @@ None. The headline holds in a narrower form (evidence consistent with Type-I), s
 | D-05 | Divergent first-order transition in C/T | 2 | Partially Supported | Major | Medium |
 | D-06 | Fig. 2(b) axis label mJ/mol K² | 1 | Contradicted | Cosmetic | High |
 | E-01 | Hysteresis between sweeps observed | 1 | Supported | none | High |
-| E-02 | Hysteresis confirms supercooling | 2 | Unsupported | Major | Medium |
-| E-03 | Pronounced magnetic hysteresis, supercooling (abstract) | 2 | Unsupported | Major | Medium |
+| E-02 | Hysteresis confirms supercooling | 2 | Unsupported | Critical | Medium |
+| E-03 | Pronounced magnetic hysteresis, supercooling (abstract) | 2 | Unsupported | Critical | Medium |
 | F-01 | OsB2 established as Type-I | 2 | Partially Supported | Major | Medium |
 | F-02 | Hallmarks confirm intermediate state and first order | 2 | Partially Supported | Major | Medium |
 | F-03 | Similar to PdTe2 and YbSb2 reports | 1 | Partially Supported | Minor | Medium |
 
-Counts: 16 Supported, 10 Partially Supported, 4 Unsupported, 1 Contradicted, 0 Cannot Evaluate.
+Counts: 16 Supported, 11 Partially Supported, 3 Unsupported, 1 Contradicted, 0 Cannot Evaluate.
 
 ## Appendix B: Sources
 

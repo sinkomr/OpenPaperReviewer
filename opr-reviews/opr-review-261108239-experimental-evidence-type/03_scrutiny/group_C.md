@@ -44,7 +44,7 @@ Figure re-read at 300 dpi before writing (Fig. 1, p. 2). Readings: zero-field χ
 
 **Internal evidence.** The evidence is the existence of the peaks (C-02). The paper gives no measure of their size relative to the shielding signal, no demagnetization factor, no χ″, no dependence on ac amplitude or frequency, no statement of whether the data were taken on warming or cooling, and no M(H) curves. From Fig. 1 the peak is ≈ +0.7 to +1.3 × 10⁻³ cm³/g, i.e. 11–21 % of the full diamagnetic magnitude (6.2 × 10⁻³ cm³/g). For an ideal Type-I sample the intermediate-state slope is dM/dHa = 1/(4πN), which exceeds the Meissner magnitude 1/(4π(1−N)) by (1−N)/N; for an in-plane plate with N ≈ 0.1 that would be a peak several times larger than the shielding signal, not a fifth of it. A smaller peak is possible for a real sample (irreversibility, the finite ac amplitude), but the paper does not show that the measured peak is the intermediate-state slope.
 
-**Literature.** [14] (abstract only) reports the DPE in Sn and Ta and notes that it appears in ac measurements only when the sample shows a good Meissner effect [C-013]. Zhao et al. (YbSb2) state that the DPE "can be observed in either type I or type II superconductors", and that a Type-II DPE peak cannot exceed the absolute value of the diamagnetic susceptibility; they used a peak larger than that to argue for Type-I [C-014]. The OsB2 peak, at about a fifth of the diamagnetic value, does not pass that test. [12] notes that for PdTe2 the DPE was one of several lines of evidence, and itself used μSR to show the intermediate state directly [C-011].
+**Literature.** [14] (abstract only) reports the DPE in Sn and Ta and notes that it appears in ac measurements only when the sample shows a good Meissner effect [C-013]. Zhao et al. (YbSb2) state that the DPE "can be observed in either type I or type II superconductors", and that a Type-II DPE peak cannot exceed the absolute value of the diamagnetic susceptibility; they used a peak larger than that to argue for Type-I [C-014]. The OsB2 peak, at about a fifth of the diamagnetic value, does not pass that test. (The bound follows from the Abrikosov mixed-state slope 1/(4πβ(2κ²−1)) and holds for κ ≳ 1; closer to κ = 1/√2 even a larger peak would not discriminate on its own, so the field window below is the better test.) [12] notes that for PdTe2 the DPE was one of several lines of evidence, and itself used μSR to show the intermediate state directly [C-011].
 
 **Alternatives.** (1) Reversible magnetization of a low-κ Type-II superconductor: in the mixed state between Hc1 and Hc2, dM/dH > 0, which gives a positive χ′ peak just below Tc2(H) when pinning is weak; [4] reports that magnetization of its OsB2 crystals has a large reversible part and very weak pinning [C-004]. Nothing in the paper excludes this. (2) Surface superconductivity in an in-plane field. Not excluded. (3) The intermediate state of a Type-I superconductor, as the paper says. The data are compatible with all three.
 
@@ -52,7 +52,7 @@ Figure re-read at 300 dpi before writing (Fig. 1, p. 2). Readings: zero-field χ
 
 **Strongest reading.** In fields of 14–44 Oe a reversible positive dM/dH region appears just below the transition; this is consistent with an intermediate state but does not distinguish it from the mixed state of a weakly pinned low-κ Type-II superconductor.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 1 (peak height vs. shielding plateau); C-014; C-004
@@ -60,6 +60,6 @@ Figure re-read at 300 dpi before writing (Fig. 1, p. 2). Readings: zero-field χ
 
 ## Group C summary
 
-- Verdicts: 2 Supported, 1 Partially Supported, 1 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 2 Supported, 2 Partially Supported, 0 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: C-04 (F-01, F-02)
 - Registry changes made in this phase: none

@@ -23,7 +23,7 @@ The crystal and the field orientation used for Fig. 3 are not stated, nor the fi
 
 **Claim (verbatim).** "The hysteresis observed between field-up and field-down sweeps (Fig. 3) confirms the presence of supercooling during the superconducting-to-normal phase boundary traversal." (Sec. III.C, p. 2)
 
-**Internal evidence.** Supercooling in a symmetric field loop would make the normal-to-superconducting edge of each sweep (lower edge of the up sweep, upper edge of the down sweep) sit at smaller |H| than the superconducting-to-normal edge, so the up-sweep window would be centred at positive field and the down-sweep window at the same distance on the negative side; the two centres would straddle zero. In Fig. 3 both centres are negative (≈ −2 and ≈ −10 Oe at 2.00 K; ≈ −2.5 and ≈ −11 Oe at 1.90 K). So the nominal field is offset from the field at the sample by roughly −6 to −7 Oe on average, and this offset is not corrected. The remaining ±4 Oe could be supercooling, or a sweep-direction-dependent field error of the magnet, which has the same signature: a rigid shift of each branch with an unchanged window width. The widths of the two branches are nearly equal (22 vs 27 Oe; 52 vs 53 Oe), which both readings predict, so the data do not decide between them. The paper reports no field calibration, remanence correction or reference measurement (P-21, P-29). The wording also has the physics reversed: supercooling is the persistence of the normal state on the field-decreasing (normal-to-superconducting) traversal, not on the "superconducting-to-normal" one.
+**Internal evidence.** Supercooling in a symmetric field loop would make the normal-to-superconducting edge of each sweep (lower edge of the up sweep, upper edge of the down sweep) sit at smaller |H| than the superconducting-to-normal edge, so the up-sweep window would be centred at positive field and the down-sweep window at the same distance on the negative side; the two centres would straddle zero. In Fig. 3 both centres are negative (≈ −2 and ≈ −10 Oe at 2.00 K; ≈ −2.5 and ≈ −11 Oe at 1.90 K). So the nominal field is offset from the field at the sample by roughly −6 to −7 Oe on average, and this offset is not corrected. Read in nominal field, the up branch even has the opposite asymmetry to supercooling (normal-to-superconducting at |H| ≈ 13 Oe, superconducting-to-normal at ≈ 9 Oe at 2.00 K; 28.5 and 23.5 Oe at 1.90 K); only after an assumed offset do both branches look like supercooling of ≈4 Oe. The remaining ±4 Oe could be supercooling, or a sweep-direction-dependent field error of the magnet, which has the same signature: a rigid shift of each branch with an unchanged window width. The widths of the two branches are nearly equal (22 vs 27 Oe; 52 vs 53 Oe), which both readings predict, so the data do not decide between them. The paper reports no field calibration, remanence correction or reference measurement (P-21, P-29). The wording also has the physics reversed: supercooling is the persistence of the normal state on the field-decreasing (normal-to-superconducting) traversal, not on the "superconducting-to-normal" one.
 
 **Literature.** [4], on OsB2 crystals measured in the same kind of instrument, reports that "A remanent field of about 25 Oe was present in addition to the applied magnetic field" in its heat-capacity measurements [C-004]. Offsets of this size are therefore known for exactly this measurement; the hysteresis claimed here is ≈8 Oe.
 
@@ -34,7 +34,7 @@ The crystal and the field orientation used for Fig. 3 are not stated, nor the fi
 **Strongest reading.** In nominal field the transition occurs ≈8 Oe apart on up and down sweeps; the paper has not shown how much of this, if any, belongs to the sample.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 3 (window centres both negative); Sec. II (no field calibration); C-004
 - **Would settle it:** repeat the loops with the field measured at the sample (Hall probe or reference superconductor) or after a magnet reset with the offset subtracted, or show hysteresis in temperature sweeps at fixed field.
@@ -50,7 +50,7 @@ The crystal and the field orientation used for Fig. 3 are not stated, nor the fi
 **Strongest reading.** As in E-02.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Blocked by:** E-02
 - **Basis:** paper: Fig. 3; C-004
