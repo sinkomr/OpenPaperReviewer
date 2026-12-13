@@ -52,7 +52,7 @@ Re-read before writing: Abstract (Abs-5), Table I, Sec. II.D, Sec. III.C (pp. 3)
 
 ### D-04: What Banerjee et al. found
 
-**Claim (verbatim).** "Banerjee et al.8 found Tc ≈ 7.3 K for optimised Mo0.83 Si0.17 films of 20 nm thickness, with Tc falling to below 5 K as the Si power was increased beyond the optimum; the bulk extrapolation from the Finkel'stein model gives Tco ≈ 7.5–7.8 K" (Sec. III.C)
+**Claim (verbatim).** "Banerjee et al.8 found Tc ≈ 7.3 K for optimised Mo0.83 Si0.17 films of 20 nm thickness, with Tc falling to below 5 K as the Si power was increased beyond the optimum; the bulk extrapolation from the Finkel’stein model gives Tco ≈ 7.5–7.8 K" (Sec. III.C)
 
 **Internal evidence.** Not applicable.
 
