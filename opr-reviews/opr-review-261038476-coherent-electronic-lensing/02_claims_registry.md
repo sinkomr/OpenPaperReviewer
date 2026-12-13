@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-Seven groups, foundations first: A device and measurement; B SGM maps of Isw and G; C the n-p-n cavity and global gating; D the local effect at fixed kF,eff; E the analytical lensing model; F spatial maps and simulations; G superconducting regime, novelty and significance. 44 claims. The Supporting Information is in the PDF, so no claim needs missing material.
+Seven groups, foundations first: A device and measurement; B SGM maps of Isw and G; C the n-p-n cavity and global gating; D the local effect at fixed kF,eff; E the analytical lensing model; F spatial maps and simulations; G superconducting regime, novelty and significance. 45 claims. The Supporting Information is in the PDF, so no claim needs missing material.
 
 ## Group A: Device and measurement
 
@@ -476,4 +476,4 @@ Seven groups, foundations first: A device and measurement; B SGM maps of Isw and
 
 ## Note to the user after Phase 2
 
-44 claims in 7 groups (A 4, B 10, C 4, D 5, E 6, F 6, G 10), 16 of them headline. Cards: the seven core cards plus T-QUANTUM-TRANSPORT, T-TRANSPORT, T-FIELD-EFFECT-DEVICES, T-VAN-DER-WAALS, T-MODEL-FITTING, T-LOW-NOISE-ELECTRONICS, T-REPRODUCIBILITY-ACROSS-SAMPLES; ad hoc items for SGM and Josephson switching. Reading list: [20], [21], [33], [36], [40], [41]. No supplementary material is missing (the SI is in the PDF; no ancillary files). Because the run is automated this note is recorded here and in the final report rather than sent mid-run.
+45 claims in 7 groups (A 4, B 10, C 4, D 5, E 6, F 6, G 10), 19 of them headline. Cards: the seven core cards plus T-QUANTUM-TRANSPORT, T-TRANSPORT, T-FIELD-EFFECT-DEVICES, T-VAN-DER-WAALS, T-MODEL-FITTING, T-LOW-NOISE-ELECTRONICS, T-REPRODUCIBILITY-ACROSS-SAMPLES; ad hoc items for SGM and Josephson switching. Reading list: [20], [21], [33], [36], [40], [41]. No supplementary material is missing (the SI is in the PDF; no ancillary files). Because the run is automated this note is recorded here and in the final report rather than sent mid-run.

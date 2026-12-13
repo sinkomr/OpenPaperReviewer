@@ -70,11 +70,11 @@ Techniques with no card: scanning gate microscopy (tip-induced potential and its
 | P-42 | Is variation related to sample properties (disorder, contact doping)? | T-REPRODUCIBILITY 3 | Simulation disorder parameters |
 | P-43 | Are preparation details sufficient? | T-REPRODUCIBILITY 4 | Refs. [43, 50, 53] |
 | P-44 | Is stability over time and thermal cycles reported? | T-REPRODUCIBILITY 5 | SI p. 11–12 drift; "exceptional reproducibility" |
-| P-45 | Is the tip-induced potential characterized independently (shape, width, amplitude), rather than only fitted? | ad hoc (SGM), benchmark [C-015] | R = 430/436 nm, β, d = 100 nm |
-| P-46 | Is tip-induced perturbation shown to be in the regime the interpretation assumes (weak/perturbative vs strong)? | ad hoc (SGM), benchmark [C-015] | ηVtip, Eq. 1, S8 |
-| P-47 | Are SGM features shown to follow the tip (not topography, tip-height or capacitive artefacts), e.g. by varying tip height or bias? | ad hoc (SGM), benchmark [C-015] | Figs. 1, 3 |
+| P-45 | Is the tip-induced potential characterized independently (shape, width, amplitude), rather than only fitted? | ad hoc (SGM), benchmark [C-007] | R = 430/436 nm, β, d = 100 nm |
+| P-46 | Is tip-induced perturbation shown to be in the regime the interpretation assumes (weak/perturbative vs strong)? | ad hoc (SGM), benchmark [C-007] | ηVtip, Eq. 1, S8 |
+| P-47 | Are SGM features shown to follow the tip (not topography, tip-height or capacitive artefacts), e.g. by varying tip height or bias? | ad hoc (SGM), benchmark [C-007] | Figs. 1, 3 |
 | P-48 | Is the Isw extraction (threshold, switching statistics, heating/hysteresis) described and its spread compared with the effect? | ad hoc (JJ) | Fig. 1c,d |
-| P-49 | Is the "normal-state" conductance measured at bias above 2Δ/e, or are excess-current/MAR contributions accounted for? | ad hoc (JJ), benchmark [C-016] | G from 300–400 nA fit; lock-in at 2 µA DC |
+| P-49 | Is the "normal-state" conductance measured at bias above 2Δ/e, or are excess-current/MAR contributions accounted for? | ad hoc (JJ), benchmark [C-008] | G from 300–400 nA fit; lock-in at 2 µA DC |
 
 ## Part B: Reference triage
 
