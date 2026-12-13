@@ -106,7 +106,7 @@ The PDF has no Methods section (Fig. 1 caption refers to one) and no supplementa
 | P-2 | Analysis/code availability | departs | Topic 8; B-10, E-04 |
 | P-3 | Same value everywhere | complies | TCDW ~80 K, Tc ~7 K, 5b consistent across text and figures |
 | P-4 | Derived numbers recomputable | complies | B-07 (ratio ≈225), A-05, D-02 |
-| P-5 | Figures show what text says | departs | B-08 (two-fold symmetry); C-02 (α exceeds 3 slightly) |
+| P-5 | Figures show what text says | departs | B-08 (two-fold symmetry) |
 | P-6 | Separate panels show different data | complies | Fig. 2a vs 3f differ in scale and doping as expected; Fig. 2d vs 2e consistent |
 | P-7 | Control where effect absent | not enough detail to tell | T > TCDW shown (Fig. 1e, 2a); bilayer in S5/S6 missing; B-04 |
 | P-8 | Protection against expectation | not enough detail to tell | Topic 8 |
@@ -182,4 +182,4 @@ The PDF has no Methods section (Fig. 1 caption refers to one) and no supplementa
 
 ## Effect on verdicts
 
-No verdict changed. The methods findings were already applied in the Phase 3 blocks (B-08, C-02, C-05).
+No verdict changed in Phase 5. The methods findings were already applied in the Phase 3 blocks (B-08, C-04, C-05). (C-02 was later re-judged in Phase 7; see 07_verification.md.)

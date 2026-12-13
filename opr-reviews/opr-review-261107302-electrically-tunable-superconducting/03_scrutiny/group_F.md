@@ -27,7 +27,7 @@ Re-read before this group: abstract (p. 1), introduction (pp. 1–2), Discussion
 
 **Claim (verbatim).** "Raman spectroscopy and scanning tunneling microscopy identify the stripe order, whereas directional transport and tunneling spectroscopy reveal superconducting correlations confined to the stripe direction and insulating behavior perpendicular to it." (Abstract)
 
-**Internal evidence.** Raman and STM identify a stripe order (A-07, narrower form). Directional transport shows superconducting correlations along the direction assigned to a and insulating behaviour along b (B-01, B-02). Tunneling spectroscopy (Fig. 3g–i) is not direction-resolved: it shows a superconducting gap (D-02) but cannot show confinement to a direction. "Confined" also goes beyond what transport shows (C-04, C-05).
+**Internal evidence.** Raman and STM identify a stripe order (A-07, narrower form). Directional transport shows superconducting correlations along the direction assigned to a and insulating behaviour along b (B-01, B-02). Tunneling spectroscopy (Fig. 3g–i) is not direction-resolved: it shows a superconducting gap (D-02) but cannot show confinement to a direction. The strongest reading for the authors (Phase 7 defence pass) is that the two techniques are meant jointly — tunneling shows the pairing, transport the direction — which is fair; what remains is that "confined to the stripe direction" needs the stripe direction to be known in the transport devices (A-08, B-02) and goes beyond anisotropic correlations (C-04, C-05).
 
 **Strongest reading.** Raman and STM indicate a stripe CDW; directional transport shows superconducting correlations along one in-plane axis and insulating behaviour along the other; tunneling shows a superconducting gap.
 
@@ -36,7 +36,7 @@ Re-read before this group: abstract (p. 1), introduction (pp. 1–2), Discussion
 - **Confidence:** High
 - **Blocked by:** B-02
 - **Basis:** paper: Figs. 1, 2a, 3g–i (tunneling junction geometry, Fig. 3g inset)
-- **Would settle it:** Restating the tunneling role as evidence of pairing, or a direction-resolved tunneling probe.
+- **Would settle it:** Raman or STM establishing the stripe direction on the transport devices themselves (as for B-02).
 
 ### F-03: doping weakens the transverse insulating response and gives phase-coherent 2D superconductivity
 
