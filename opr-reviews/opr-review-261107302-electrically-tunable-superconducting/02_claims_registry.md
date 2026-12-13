@@ -392,7 +392,7 @@
 - **Checklist items:** P-2, P-64
 
 ### E-05
-- **Text (verbatim):** "The anisotropy ratio, ηs = (ρs,xx − ρs,yy)/(ρs,xx + ρs,yy), is nearly zero without CDW order and increases with the CDW gap |∆e|, reaching ∼ 70% for strong CDW order."
+- **Text (verbatim):** "The anisotropy ratio, ηs = …, is nearly zero without CDW order and increases with the CDW gap |∆e|, reaching ∼ 70% for strong CDW order."
 - **Location:** p. 5; Fig. 4d
 - **Type:** model
 - **Tier:** 2

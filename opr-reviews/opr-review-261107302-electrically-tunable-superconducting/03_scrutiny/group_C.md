@@ -22,13 +22,14 @@ Re-read before this group: pp. 4–5; Fig. 3a–f (insets of 3a and 3d and panel
 
 **Standard practice.** BKT identification usually combines α(T) with a Halperin–Nelson fit of R(T) and checks that both give the same TBKT, and considers inhomogeneity tails (P-75).
 
-**Strongest reading.** In the pristine state, α only slightly exceeds 3 and saturates near 3.4 above 1.7 K, and resistance stays at about 4% of the normal-state value down to ~1.6 K — a weaker and incomplete transition than in the hole-doped state, but not an absence of α > 3.
+**Strongest reading.** In the pristine state, α only slightly exceeds 3 and saturates near 3.4 above 1.7 K, and resistance stays at about 4% of the normal-state value down to ~1.6 K. Read literally, the claim says exactly this: no *pronounced* increase beyond 3, saturation, no zero resistance. It is therefore supported as written. The caveat belongs to the inference drawn from it (C-04, C-05): by the α = 3 criterion a weak, inhomogeneity-broadened BKT crossing near 2.3 K is not excluded, so the contrast with the hole-doped state is one of degree, within the measured range.
 
-- **Verdict:** Partially Supported
-- **Severity:** Major
+(Phase 7 defence pass: first judged Partially Supported, Major, on the reading that α does exceed 3. Re-judged Supported, because the claim's wording, "pronounced increase beyond 3", already allows for α slightly above 3; see 07_verification.md.)
+
+- **Verdict:** Supported
+- **Severity:** none
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 3a inset, Fig. 3d inset, Fig. 3f; C-007; C-010
-- **Would settle it:** Measurements below 1.6 K with a Halperin–Nelson analysis of R(T), and α with uncertainties, to show whether the pristine state has a broadened BKT transition or none.
 
 ### C-03: superconducting response to ~7 K and ~4 T
 
@@ -129,6 +130,7 @@ Re-read before this group: pp. 4–5; Fig. 3a–f (insets of 3a and 3d and panel
 
 ## Group C summary
 
-- Verdicts: 4 Supported, 4 Partially Supported, 0 Unsupported, 0 Contradicted, 1 Cannot Evaluate
+- Verdicts: 5 Supported, 3 Partially Supported, 0 Unsupported, 0 Contradicted, 1 Cannot Evaluate
+- Verdict changed in Phase 7: C-02 (Partially Supported, Major → Supported)
 - Claims that other groups depend on: C-05, C-06, C-09
 - Registry changes made in this phase: none
