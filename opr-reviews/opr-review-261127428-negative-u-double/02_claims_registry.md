@@ -265,7 +265,7 @@
 - **Location:** p. 6
 - **Type:** quantity
 - **Tier:** 2
-- **Headline:** yes (abstract: "we extract ... interdot tunnel coupling")
+- **Headline:** no (changed in Phase 7: the abstract statement is D-07; see 07_verification.md)
 - **Evidence offered in the paper:** S5 (83 ± 1, 89 ± 1, 63 ± 2 → 60 ± 30 µeV)
 - **Depends on:** D-01
 - **Supplementary material:** partly needed, available
@@ -355,7 +355,7 @@
 - **Location:** Introduction p. 2; Fig. 4c caption
 - **Type:** interpretation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (changed in Phase 3; see group_E summary)
 - **Evidence offered in the paper:** Fig. 4b,c
 - **Depends on:** E-02
 - **Supplementary material:** not needed

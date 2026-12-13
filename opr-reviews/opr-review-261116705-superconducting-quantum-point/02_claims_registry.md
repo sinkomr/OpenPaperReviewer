@@ -410,7 +410,7 @@ Quotes are verbatim from arXiv:2611.16705v1, with line-break hyphens removed. Pa
 - **Checklist items:** P-23, P-5
 
 ### E-07
-- **Text (verbatim):** "With increasing microwave power, the CPR amplitude decreases and its skewness evolves, as shown for f = 2 GHz in Fig. 5(a). Above P = −20 dBm, the CPR becomes increasingly forward-skewed, while additional features emerge near ϕ = π at the highest applied power, P = −18 dBm."
+- **Text (verbatim):** "With increasing microwave power, the CPR amplitude decreases and its skewness evolves, as shown for f = 2 GHz in Fig. 5(a)."
 - **Location:** p. 6; Fig. 5(a)
 - **Type:** observation
 - **Tier:** 2
@@ -419,6 +419,18 @@ Quotes are verbatim from arXiv:2611.16705v1, with line-break hyphens removed. Pa
 - **Depends on:** C-01
 - **Supplementary material:** partly needed (device characterization Fig. S3, S7), available
 - **Checklist items:** P-13, P-18, P-21
+
+### E-14
+- **Text (verbatim):** "Above P = −20 dBm, the CPR becomes increasingly forward-skewed, while additional features emerge near ϕ = π at the highest applied power, P = −18 dBm."
+- **Location:** p. 6; Fig. 5(a)
+- **Type:** observation
+- **Tier:** 2
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 5(a), arrows
+- **Depends on:** C-01
+- **Supplementary material:** not needed
+- **Checklist items:** P-3, P-18, P-21
+- **Note:** split from E-07 in Phase 3 (amplitude decrease and skewness change are judged separately).
 
 ### E-08
 - **Text (verbatim):** "Moreover, comparison of the two highest-power traces reveals opposite trends in the evolution of the CPR skewness at the two excitation frequencies."
@@ -454,13 +466,14 @@ Quotes are verbatim from arXiv:2611.16705v1, with line-break hyphens removed. Pa
 - **Checklist items:** P-8, P-32, AH-4
 
 ### E-11
-- **Text (verbatim):** "We observe photon-assisted multiple Andreev reflections and Shapiro replicas in different gate regimes, as well as microwave-induced CPR changes beyond the adiabatic response, reflecting the occupation of excited Andreev states."
+- **Text (verbatim):** "… as well as microwave-induced CPR changes beyond the adiabatic response, reflecting the occupation of excited Andreev states."
+- **Note:** trimmed in Phase 3 to the CPR assertion; the MAR and Shapiro parts of the same sentence are E-04 and E-06.
 - **Location:** Sec. I, p. 1
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** yes
 - **Evidence offered in the paper:** Figs. 4, 5
-- **Depends on:** E-04, E-06, E-09, E-10
+- **Depends on:** E-09, E-10
 - **Supplementary material:** partly needed, available
 - **Checklist items:** P-8, P-11
 
@@ -566,7 +579,7 @@ Quotes are verbatim from arXiv:2611.16705v1, with line-break hyphens removed. Pa
 | Conclusion 2: "The observation of conductance quantization, quantized switching-current plateaus…" | F-05 |
 | Conclusion 3: "Quantitative analysis of the CPR reveals continuous tuning…" | C-10 |
 | Conclusion 4: "Under microwave irradiation, distinct transport regimes…" | E-12 |
-| Conclusion 5: "The observed microwave-induced modifications of the CPR…" | E-09, E-10, E-11 |
+| Conclusion 5: "The observed microwave-induced modifications of the CPR…" | E-07, E-14, E-09, E-10, E-11 |
 | Conclusion 6: "Together, our results establish Ge/SiGe SQPCs…" | F-06 |
 
 ## Reading list for Phase 4

@@ -12,7 +12,7 @@ Re-read: Sec. II (pp. 2-3), Fig. 1, Fig. 2 (rendered at 100 and 220 dpi).
 
 ### A-02: Magnetization confirms full ferrimagnetic compensation
 
-**Claim (verbatim).** "Thus, magnetization measurements not only confirm the full ferrimagnetic compensation for our Ti2MnAl single crystal flakes" (Sec. II, p. 3)
+**Claim (verbatim).** "Thus, magnetization measurements not only confirm full ferrimagnetic compensation for our Ti2MnAl single crystal flakes" (Sec. II, p. 3)
 
 **Internal evidence.** Fig. 2a: for a 4.55 mg flake at 80 K, M(H) is nearly linear up to 15 kOe, reaching about 100 µemu, i.e. about 0.02 emu/g, with no saturating component visible; a 5.81 mg flake looks similar. This is consistent with a very small net moment. However, "full" compensation is not quantified: no upper bound on a spontaneous moment (in µB per formula unit) is extracted, no comparison with the moment expected for partial compensation is made, and the low-field nonlinearity the paper itself points to ("M(H) is non-linear, especially in low fields") is not decomposed. All data are at 80-150 K; transport is at 0.03-1.4 K. The flakes measured are mg-scale pieces, not the device flake (P-18).
 

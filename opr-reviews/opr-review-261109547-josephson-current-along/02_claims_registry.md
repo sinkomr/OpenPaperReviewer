@@ -15,7 +15,7 @@
 - **Checklist items:** P-19, P-20
 
 ### A-02
-- **Text (verbatim):** "Thus, magnetization measurements not only confirm the full ferrimagnetic compensation for our Ti2MnAl single crystal flakes"
+- **Text (verbatim):** "Thus, magnetization measurements not only confirm full ferrimagnetic compensation for our Ti2MnAl single crystal flakes"
 - **Location:** Sec. II, p. 3; Fig. 2 caption ("confirming fully compensated ferrimagnetic state")
 - **Type:** interpretation
 - **Tier:** 2, compensation is sensitive to disorder (ref 47) and must be shown for these crystals
@@ -410,7 +410,7 @@
 | Abstract 7: "The conclusion on the domain walls is supported by magnetization data…" | E-08, A-03, A-04 |
 | Title: "Josephson current along the domain walls in Weyl fully compensated ferrimagnet Ti2MnAl" | E-07, A-02, F-01 |
 | Conclusion (restates abstract sentences 1-7) | as above |
-| Sec. II conclusion: "magnetization measurements…confirm the full ferrimagnetic compensation…reveal contribution of domain walls" | A-02, A-04 |
+| Sec. II conclusion: "magnetization measurements…confirm full ferrimagnetic compensation…reveal contribution of domain walls" | A-02, A-04 |
 | Sec. IV conclusion: "the magnetic domains and transport through the domain walls are important" | E-07, E-06, E-08 |
 
 ## Reading list for Phase 4

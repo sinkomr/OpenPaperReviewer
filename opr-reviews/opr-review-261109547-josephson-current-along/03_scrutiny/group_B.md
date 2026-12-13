@@ -98,7 +98,7 @@ Two consistency points. (1) The 1.2 K curve in Fig. 3a and the 1.4 K curve in Fi
 
 **Internal evidence.** Rests entirely on B-07.
 
-**Literature.** Refs 60-62 report irregular Ic(B) in ferromagnetic junctions with multidomain barriers; not opened (background comparison).
+**Literature.** The paper cites refs 60-62 as examples of irregular Ic(B) in junctions with multidomain ferromagnetic barriers; they were not opened in this run, and no verdict here rests on them.
 
 **Alternatives.** (a) Undersampled interference: for a uniform 10 µm wide, 2 µm long junction in perpendicular field the Fraunhofer period is Φ0/(10 µm × 2 µm) ≈ 0.1 mT, smaller still with flux focusing by the Nb leads. Sampled every few mT, any such pattern would look like reproducible, field-controlled "aperiodic" scatter. If current flows in many channels spread over the 10 µm width (the paper's own picture, E-01), this is expected. (b) Vortex entry or flux jumps in the Nb leads, which are history-dependent; abrupt flux penetration in Nb films is documented [C-007]. (c) Changes of the magnetic domain configuration, as the paper suggests (E-06). Nothing in the paper separates these; a sweep-direction test separates (b, c) from (a), and a finer field step separates (a) from the rest.
 
