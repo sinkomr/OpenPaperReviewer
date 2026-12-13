@@ -278,7 +278,7 @@
 - **Location:** Sec. 3.4, p. 11; Fig. 5(c, d)
 - **Type:** quantity
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Fig. 5(c, d)
 - **Depends on:** C-02
 - **Supplementary material:** not needed
