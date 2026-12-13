@@ -77,7 +77,7 @@ Re-read before this group: Sec. 3.5–3.6 (pp. 13–17), Fig. 7, Fig. 8, Fig. 2(
 - **Verdict:** Partially Supported
 - **Severity:** Minor
 - **Confidence:** Medium
-- **Basis:** paper: Fig. 7; Sec. 3.5 p. 15
+- **Basis:** paper: Fig. 7; paper: Sec. 3.5 p. 15
 - **Would settle it:** Oxygen content before and after annealing (thermogravimetric reduction or iodometry).
 
 ### E-06: Oxygen content ~6.9 before, ~7.0 after
