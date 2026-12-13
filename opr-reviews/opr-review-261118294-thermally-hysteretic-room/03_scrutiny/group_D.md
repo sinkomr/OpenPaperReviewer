@@ -36,7 +36,7 @@ Conversions used: 1 µm V^-1 = 10^-4 V^-1 cm. With ρ_bb ≈ 31-34 mΩ cm on war
 
 **Claim (verbatim).** "It indicates that the extrinsic mechanism (skew scattering) should dominate the nonlinear transport behaviors at high-temperature region." (p. 4)
 
-**Internal evidence.** With the paper's own fit (D-02), the skew term ξσ^2 and the constant η can be compared directly. Warming, 280-360 K (σ^2 ≈ 1 × 10^3): ξσ^2 ≈ -0.82 µm V^-1 against η = -2.7 µm V^-1, so the skew term is about 23% of the total (-3.5 µm V^-1, matching Table S1's 3.581 at 300 K). It exceeds η only at 380 K (≈ -2.6 vs -2.7, about equal) and 400 K (≈ -12 vs -2.7). Cooling at 300 K (σ^2 ≈ 4.2 × 10^3): ξσ^2 ≈ -2.1 against η = -3.2 µm V^-1, about 40% (total ≈ -5.3, close to Table S1's 6.108). Skew scattering therefore dominates only above about 380 K on warming and above about 330 K on cooling (where σ^2 > 6 × 10^3); over most of the stated "high-temperature region", including room temperature, the η term is the larger one.
+**Internal evidence.** With the paper's own fit (D-02), the skew term ξσ^2 and the constant η can be compared directly. Warming, 280-360 K (σ^2 ≈ 1 × 10^3): ξσ^2 ≈ -0.82 µm V^-1 against η = -2.7 µm V^-1, so the skew term is about 23% of the total (-3.5 µm V^-1, matching Table S1's 3.581 at 300 K). It exceeds η only at 380 K (≈ -2.6 vs -2.7, about equal) and 400 K (≈ -12 vs -2.7). Cooling at 300 K (σ^2 ≈ 4.2 × 10^3): ξσ^2 ≈ -2.1 against η = -3.2 µm V^-1, about 40% (total ≈ -5.3, close to Table S1's 6.108). Skew scattering therefore dominates only above about 380 K on warming and above about 320 K on cooling (where σ^2 > 6 × 10^3); over most of the stated "high-temperature region", including room temperature, the η term is the larger one.
 
 **Literature.** In a temperature scan the constant term of [C-002] Eq. 10 also contains a skew-scattering piece, so attributing all of η to intrinsic and side-jump terms is itself not supported; but this does not rescue the claim as written, which rests on η being small.
 
@@ -44,7 +44,7 @@ Conversions used: 1 µm V^-1 = 10^-4 V^-1 cm. With ρ_bb ≈ 31-34 mΩ cm on war
 
 **Standard practice.** Report the fractional contribution of each term at each temperature.
 
-**Strongest reading.** At 380-400 K on warming and above about 330 K on cooling, the σ^2-proportional term is the larger one in the fit.
+**Strongest reading.** At 380-400 K on warming and above about 320 K on cooling, the σ^2-proportional term is the larger one in the fit.
 
 - **Verdict:** Contradicted
 - **Severity:** Major

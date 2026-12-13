@@ -52,13 +52,13 @@ The paper reports STM/STS on cleaved crystals of the misfit superconductor (SnS)
   - The per-pixel scatter (≈0.02 meV) is comparable to the fit uncertainty (D-04).
   - What would resolve it: maps spanning several periods on both terminations, with a Fourier analysis at the misfit wavevector.
 - **Overall "atomic-scale picture" (F-01, Partially Supported).** The termination identification and the equal gaps stand. The surface-structure part of the picture does not.
+- **Bulk misfit structure only partly confirmed (A-03, Partially Supported; headline claim in narrower form, hence Major).** (00l) XRD cannot confirm the in-plane misfit structure. The caption of Fig. 1(b) says "single crystal" while Methods says "powder sample". No composition is measured.
+- **NbS2 lattice parameter (B-03, Partially Supported; headline assignment stands, the quoted number does not, hence Major).** The stated NbS2 "lattice parameter of approximately 0.33 nm" does not follow from Fig. 2(f) as plotted. Either it is a row spacing, or the scale is off. The Fourier filter used for Fig. 2(d) is not described.
+- **Absolute gap values (D-02, Partially Supported; headline equality stands, the absolute value is conditional, hence Major).** The Dynes fit parameters (Γ, temperature, which were fixed) and the meaning of the ± are not given. By the reviewer's calculation, a zero-bias conductance of ≈0.80 at 2.0 K with Δ = 0.33 meV requires Γ ≈ 0.25 meV or a higher effective temperature. The absolute Δ therefore depends on unreported choices; the equality between the terminations does not.
 
 ## 4. Minor and cosmetic points
 
-- A-03: (00l) XRD cannot confirm the in-plane misfit structure. The caption of Fig. 1(b) says "single crystal" while Methods says "powder sample". No composition is measured.
-- B-03: the stated NbS2 "lattice parameter of approximately 0.33 nm" does not follow from Fig. 2(f) as plotted. Either it is a row spacing, or the scale is off. The Fourier filter used for Fig. 2(d) is not described.
 - B-02: identifying the adsorbates as mobile sulfur atoms is explicitly speculative and has no supporting measurement.
-- D-02: the Dynes fit parameters (Γ, temperature, which were fixed) and the meaning of the ± are not given. By the reviewer's calculation, a zero-bias conductance of ≈0.80 at 2.0 K with Δ = 0.33 meV requires Γ ≈ 0.25 meV or a higher effective temperature. The absolute Δ therefore depends on unreported choices; the equality between the terminations does not.
 - D-03: the BCS agreement holds for the onset Tc (recomputed: Δ0 = 0.410 meV; Δ(0.75Tc) = 0.318 meV). With the midpoint or zero-resistance Tc the expected gap is 0.25 or 0.19 meV. The junction temperature is not independently known.
 - D-04: the "moderate nanoscale variations" are not shown to exceed fitting noise.
 - E-01, E-02: the alternative is not addressed that the SnS-termination gap is the NbS2 gap seen through a single SnS layer. The ξc ≈ 2 nm value [25] is for 2H-NbS2 and could not be verified (C-005). [18] describes the superconductivity of this compound as two-dimensional [C-002].
