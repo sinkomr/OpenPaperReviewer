@@ -51,7 +51,6 @@
 - **Verdict:** Partially Supported
 - **Severity:** Minor
 - **Confidence:** High
-- **Blocked by:** none
 - **Basis:** paper: Fig. 1, Table S1; C-003; C-004
 - **Would settle it:** XRD at several pressures between 0.3 and 1.5 GPa on the same batch, together with TN measured on that batch.
 

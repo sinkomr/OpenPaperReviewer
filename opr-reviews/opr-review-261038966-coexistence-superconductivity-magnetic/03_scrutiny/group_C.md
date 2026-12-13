@@ -17,6 +17,7 @@
 - **Verdict:** Supported
 - **Severity:** none
 - **Confidence:** High
+- **Basis:** paper: Fig. 2; paper: Fig. S2; paper: Table S2
 
 ### C-02: Ordered moment nearly constant at 1.4 ± 0.2 µB
 
@@ -35,6 +36,7 @@
 - **Verdict:** Supported
 - **Severity:** none
 - **Confidence:** Medium
+- **Basis:** paper: Table S2; C-001; C-003; C-004
 
 ### C-03: Abrupt suppression between 7.7 and 9.9 GPa
 

@@ -77,20 +77,20 @@ Re-read for this group: abstract, p1, p5; Figs. 1b, 2, 3b, 4. Sources opened: C-
 
 | Device, bias | ITES | R | P = ITES²R |
 |---|---|---|---|
-| Square 5 %Rn (1.4 mA) | 0.40 mA | 0.45 mΩ | ≈ 71 pW |
-| Square 13 %Rn (2.0 mA) | 0.28 mA | 1.16 mΩ | ≈ 93 pW |
+| Square 5 %Rn (1.4 mA) | 0.40 mA | 0.45 mΩ | ≈ 72 pW |
+| Square 13 %Rn (2.0 mA) | 0.28 mA | 1.11 mΩ | ≈ 87 pW |
 | Square 45 %Rn (5.0 mA) | 0.22 mA | 3.9 mΩ | ≈ 189 pW |
 | Meander 11 %Rn (1.9 mA) | 0.38 mA | 0.72 mΩ | ≈ 104 pW |
 | Meander 40 %Rn (3.0 mA) | 0.195 mA | 2.6 mΩ | ≈ 98 pW |
-| Meander 68 %Rn (5.0 mA) | 0.19 mA | 4.5 mΩ | ≈ 166 pW |
+| Meander 68 %Rn (5.0 mA) | 0.19 mA | 4.6 mΩ | ≈ 165 pW |
 
-At 0 %Rn the dissipation is zero. So every in-transition image is taken with the device heated by of order 0.1 nW above a bath that is 13 % (square) or 21 % (meander) below Tc, and the transition from 0 %Rn to 5 %Rn coincides with the onset of heating. Under electrothermal feedback a voltage-biased TES is held in its transition (C-006: "device operation is well-stabilized in the superconducting transition"), that is, near its transition temperature and not at Tb. The DR suppression between 0 %Rn and the in-transition images therefore reflects the combined effect of current density and the raised device temperature. The paper does not mention self-heating as a cause of the DR changes. Its own explanation of the hysteresis (B-02) assumes the device heats.
+At 0 %Rn the dissipation is zero. So every in-transition image is taken with the device heated by of order 0.1 nW above a bath that is 13 % (square) or 21 % (meander) below Tc, and the transition from 0 %Rn to 5 %Rn coincides with the onset of heating. Under electrothermal feedback a voltage-biased TES is held in its transition (C-006: "device operation is well-stabilized in the superconducting transition"), that is, near its transition temperature and not at Tb. The DR suppression between 0 %Rn and the in-transition images therefore reflects the combined effect of current density and the raised device temperature. Self-heating is not discussed as a cause, although the paper's hysteresis explanation (B-02) assumes it.
 
-**Literature.** C-001 shows that the Tc of Mo/Au TESs is current-dependent, so a current contribution is real; C-006 on voltage-biased operation; C-005 shows that, at zero bias, raising temperature alone shrinks the DR to lead-adjacent lobes in the same hourglass shape seen here under bias.
+**Literature.** C-001: Tc of Mo/Au TESs is current-dependent, so a current contribution is real. C-005 shows that, at zero bias, raising temperature alone shrinks the DR to lead-adjacent lobes in the same hourglass shape seen here under bias.
 
-**Alternatives.** (1) Joule heating raising the device temperature, possibly non-uniformly, plus thermal gradients toward the leads, which also act as heat sinks. (2) Current-density (pair-breaking, phase-slip) suppression. The paper's data cannot separate these: a DR map under bias can be compared with zero-bias maps at matched device temperature (Fig. S9 gives zero-DC maps vs temperature, but with a 1 mA AC bias). The resemblance between the 13 %Rn DR (Fig. 2c) and the 90.6–95.6 mK zero-DC images (Fig. S9k,p) is itself a hint that temperature does much of the work.
+**Alternatives.** (1) Joule heating raising the device temperature, possibly non-uniformly, plus thermal gradients toward the leads, which also act as heat sinks. (2) Current-density (pair-breaking, phase-slip) suppression. The paper's data cannot separate these: a DR map under bias can be compared with zero-bias maps at matched device temperature (Fig. S9 gives zero-DC maps vs temperature, but with a 1 mA AC bias). The 13 %Rn DR (Fig. 2c) resembles the 90.6–95.6 mK zero-DC images (Fig. S9k,p), a hint that temperature does much of the work.
 
-**Standard practice.** T-TRANSPORT §6 and T-CRYOGENICS-THERMOMETRY §2–3 ask whether the sample is at the stated temperature under the measurement conditions (P-26, P-27). For a TES, the standard way to separate current and temperature is to compare R(T, I) data, or images at the same bias with different bath temperatures. Neither is done here.
+**Standard practice.** T-TRANSPORT §6 and T-CRYOGENICS-THERMOMETRY §2–3 ask whether the sample is at the stated temperature under the measurement conditions (P-26, P-27). Images at one bias point for different bath temperatures would separate current from temperature; none are shown.
 
 **Strongest reading.** DR imaging reveals where superconductivity is weakened or suppressed as the bias is raised. The cause is the combined current and self-heating of the biased device. The images do not isolate the effect of current.
 

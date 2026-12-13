@@ -17,7 +17,7 @@ Level reached: abstract (OpenAlex; the IOP page returned 403). Read at: https://
 - Method: ruby fluorescence in a DAC.
 - Main results: solidification and hydrostatic limits of the listed media up to 50 GPa.
 
-Supporting quotation: "These fluids are 1 : 1 and 5 : 1 iso-n pentane, 4 : 1 deuterated methanol–ethanol, 16 : 3 : 1 deuterated methanol–ethanol-water, 1 : 1 FC84-FC87 Fluorinert, Daphne 7474, silicone oil, as well as nitrogen, neon, argon and helium." (abstract)
+Supporting quotation: "These fluids are 1 : 1 and 5 : 1 iso-n pentane, 4 : 1 deuterated methanol–ethanol, … 1 : 1 FC84-FC87 Fluorinert, Daphne 7474, silicone oil, as well as nitrogen, neon, argon and helium." (abstract)
 
 ## 4. How the paper uses it
 

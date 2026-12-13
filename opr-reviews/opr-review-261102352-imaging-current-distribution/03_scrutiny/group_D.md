@@ -29,9 +29,9 @@ Re-read for this group: p3–4; Figs. 3, 4a–d, S4, S10. Fig. 3b was rendered a
 
 **Literature.** The Au-finger part is supported: C-002 found that added Au structures lower the transition, with shifts scaling "approximately as the inverse square of the in-plane N-structure separation distance"; C-005 reports that "Tcχ for much of the meander device is well below Tc0 due to the inverse proximity effect from the Au fingers". Neither source addresses a contribution from "the current distribution". C-001 shows that Tc of Mo/Au TESs depends on lead separation (it "scales as 1/L²"), so the meander's much longer lead-to-lead path alone would remove most of the longitudinal enhancement that lifts the square to 98.5 mK, above Tc0 = 92.8 mK.
 
-**Alternatives.** Loss of the longitudinal-proximity enhancement because of the longer path; wider (5 µm) banks; both are ordinary explanations the paper does not mention. The drop below Tc0 does need a suppressing mechanism, for which the fingers are the natural candidate (C-005).
+**Alternatives.** Loss of the longitudinal-proximity enhancement because of the longer path; wider (5 µm) banks; both are ordinary explanations the paper does not mention.
 
-**Standard practice.** Attribution between several geometric changes needs either a modelled comparison (C-005 has a GL model of both devices) or devices varying one feature at a time.
+**Standard practice.** Attributing a difference between devices that differ in several ways needs a model or single-variable comparison.
 
 **Strongest reading.** The meander's Tc is lower than the square's and below Tc0; inverse proximity from the Au fingers is a supported cause of the suppression below Tc0 (C-005). The role of "the current distribution" is not shown, and the longer lead-to-lead path is an unmentioned contributor to the difference from the square.
 

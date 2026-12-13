@@ -40,13 +40,13 @@
 
 **Claim (verbatim).** "The pressure uncertainty for each data point is smaller than 0.3 GPa (see Supplementary Information)." (p. 2)
 
-**Internal evidence.** SI Note 2 gives 2 ± 0.3, 5.5 ± 0.3, 7.7 ± 0.2 and 9.9 ± 0.2 GPa from the refined Pb lattice parameter. ("Smaller than 0.3" vs "± 0.3" is a wording point.) These are precisions of the Pb gauge in one cell. Comparing the sample's own unit-cell volume in the two diffraction experiments, both at low temperature, tests the accuracy of the pressure axis across cells. From Table S2 (neutron): V = 493.3, 468.3, 447.8, 429.8 Å3 at 2, 5.5, 7.7, 9.9 GPa. From Table S1 (XRD, 15 K): 495.2 Å3 at 1.5 GPa, 451.0 at 5.5 GPa, 431.1 at 10 GPa. Interpolating linearly in Table S1, the neutron volumes correspond to XRD-scale pressures of 1.7, 3.9, 6.2 and 10.2 GPa. So the neutron "5.5" and "7.7 GPa" points match the XRD volume at about 1.5–1.6 GPa lower pressure, five to eight times the stated uncertainty, while the 2 and 9.9 GPa points agree. Linear interpolation on a convex P–V curve, if anything, overestimates the equivalent pressure, so the offset is not an interpolation artefact. Either the pressure scales differ, or the powder in the Paris–Edinburgh cell (ethanol–methanol, frozen at low temperature) was compressed differently; at the nominal 5.5 GPa all three neutron lattice parameters exceed the XRD values (a by 0.9%, b by 1.3%, c by 1.6%).
+**Internal evidence.** SI Note 2 gives ±0.2–0.3 GPa from the refined Pb lattice parameter: the precision of one gauge in one cell. The sample's own unit-cell volume, measured at low temperature in both diffraction experiments, tests the pressure axis across cells. Table S2 (neutron): V = 493.3, 468.3, 447.8, 429.8 Å3 at 2, 5.5, 7.7, 9.9 GPa. Interpolating linearly in Table S1 (XRD, 15 K), these volumes correspond to 1.7, 3.9, 6.2 and 10.2 GPa. The neutron "5.5" and "7.7 GPa" points thus match the XRD volume at 1.5–1.6 GPa lower pressure, five to eight times the stated uncertainty; the 2 and 9.9 GPa points agree. Linear interpolation on a convex P–V curve overestimates the equivalent pressure, so the offset is not an interpolation artefact.
 
 **Literature.** The Pb EOS used [40] is titled "up to 8.9 GPa" (metadata only, C-015), so 9.9 GPa is a mild extrapolation.
 
-**Alternatives.** Different samples (powder vs crystal) with different compressibility; non-hydrostatic stress in the PE cell; gauge error. Nothing in the paper distinguishes them.
+**Alternatives.** Different compressibility of powder and crystals; non-hydrostatic stress in the PE cell; gauge error. Nothing in the paper distinguishes them.
 
-**Standard practice.** P-23, P-37, P-40, P-50: with four cells and three gauges, a cross-check of the pressure scale (here available for free from the lattice parameters) is expected before data from different cells are placed on one axis.
+**Standard practice.** P-23, P-37, P-40, P-50: with four cells and three gauges, the pressure scales should be cross-checked (here possible from the lattice parameters) before data from different cells share one axis.
 
 **Strongest reading.** The Pb gauge precision in the neutron cell is about 0.2–0.3 GPa; the accuracy of its pressures relative to the XRD cell is not established and appears to be off by about 1.5 GPa at 5.5–7.7 GPa.
 

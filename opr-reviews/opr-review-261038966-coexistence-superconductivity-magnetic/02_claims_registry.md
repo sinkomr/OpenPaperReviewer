@@ -473,4 +473,4 @@ Record-only: [18] (not found).
 
 ## Status note after Phase 2 (for the report)
 
-41 claims in seven groups (A 5, B 6, C 5, D 5, E 5, F 7, G 7), nine headline claims. Cards: seven core cards plus eleven technique/claim cards (list in Phase 1); XES has no card and gets four ad hoc items. Reading list as above. Supplementary material is appended to the PDF and complete except that the main text points to XES details in the SI that do not exist.
+40 claims in seven groups (A 5, B 6, C 5, D 5, E 5, F 7, G 7), nine headline claims. Cards: seven core cards plus eleven technique/claim cards (list in Phase 1); XES has no card and gets four ad hoc items. Reading list as above. Supplementary material is appended to the PDF and complete except that the main text points to XES details in the SI that do not exist.
