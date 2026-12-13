@@ -19,7 +19,7 @@ Level reached: full text (arXiv:2103.16238v2). Read at: https://arxiv.org/abs/21
 - Main results: LTS and tilted conical state only for ⟨100⟩; H_t1, H_t2 at the inflection points of χ″ (matched to SANS); small maximum of dM/dH at H_s1 and small peak at H_s2, not tracked by χ′, no χ″; lowest Hc2 for ⟨100⟩, largest for ⟨111⟩; no signature at H_c1^d after HFC for ⟨100⟩ ("no signatures may be seen in the magnetization and susceptibility at Hc1^d"); with increasing demagnetization factor the tilted conical state still forms but "the signatures of the LTS phase are smeared out and vanish".
 - Limitations its authors state: LTS formation is inferred from H_s1/H_s2 "in combination with what is known from the SANS study"; reconstruction of intrinsic behaviour difficult for large N.
 
-Supporting quotation: "Comparison with the SANS data, presented below, reveals that Ht1 and Ht2 correspond with the points of inflection in χ″." (arXiv p. 7)
+Supporting quotation: "Comparison with the SANS data, presented below, reveals that H_t1^u and H_t2^u correspond with the points of inflection in χ″." (superscripts transcribed) (arXiv p. 7)
 
 ## 4. How the paper uses it
 

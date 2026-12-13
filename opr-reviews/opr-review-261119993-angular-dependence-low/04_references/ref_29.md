@@ -30,7 +30,7 @@ Supporting quotation: "after their initial regime up to 500 cycles, both paramet
 
 ## 5. Alignment
 
-- Same system? Yes. Same regime? Field along ⟨100⟩ only; cycling amplitude 40 mT, larger than the ±4 mT used here.
+- Same system? Yes. Same regime? Field along ⟨100⟩ only; cycling between 40 and 80 mT (amplitude 20 mT), larger than the ±4 mT used here.
 - Same quantity? Yes.
 - Experiment or theory? Experiment.
 - Does the source report the opposite, or a null result? No.

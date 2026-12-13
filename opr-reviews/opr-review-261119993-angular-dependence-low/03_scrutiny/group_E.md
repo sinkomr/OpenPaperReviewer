@@ -183,7 +183,7 @@ Re-read: Abstract; Sec. I (last paragraph); Secs. IV.A, IV.B; Sec. V; Figs. 1, 2
 
 **Internal evidence.** The paper's cycle count is right: 120 Hz × 2 s × 3 points = 720 cycles per field value, "several hundred". But the hypothesis is not tested: no magnetization sweep with the AC field off, or microwave sweep with an AC field on, is reported.
 
-**Literature.** [14] (C-001) found that cycling 60 ↔ 80 mT (20 mT amplitude) increased LTS intensity; [29] (C-004) used 40 mT amplitude. Neither shows that 0.5 mT oscillations have this effect; the analogy is with amplitudes 40–80 times larger.
+**Literature.** [14] (C-001) found that cycling between 60 and 80 mT increased LTS intensity; [29] (C-004) cycled between 40 and 80 mT. These are amplitudes of 10 and 20 mT, 20 to 40 times the 0.5 mT AC amplitude. Neither shows that 0.5 mT oscillations have this effect.
 
 **Alternatives.** Other differences between the two set-ups could explain why magnetometry shows the LTS without deliberate cycling and microwaves do not: different magnets and sweep steps (1 mT vs 2 mT) and dwell times; sample movement through the gradiometer during extraction measurements; the thermal history between angles in the microwave set-up (not stated, P-35); and different sensitivities (the dM/dH maximum may be visible for a smaller LTS fraction than the CCW mode).
 
