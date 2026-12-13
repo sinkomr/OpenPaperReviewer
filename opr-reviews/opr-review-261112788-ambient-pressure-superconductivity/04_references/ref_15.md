@@ -34,7 +34,7 @@ Supporting quotation (within the rubric's limit): "Here we report the first high
 
 ## 5. Alignment
 
-- Same system, material or population? n = 5 vs n = 4 of the same La series; same family, same reducing agent class (the source's method section was not needed for that point).
+- Same system, material or population? n = 5 vs n = 4 of the same La series; same family, both reduced topotactically; the source uses a La:Ni 5:4 sol-gel precursor at 5 GPa, this paper 7:6 at 7 GPa for n = 5.
 - Same regime? Yes, ambient pressure, similar Tc (≈ 18 K) and a similar hysteretic, field-independent anomaly near 94 K.
 - Same quantity? Yes for Tc and volume fraction.
 - Experiment or theory? Experiment.

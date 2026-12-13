@@ -46,11 +46,11 @@
 
 **Internal evidence.** The text presents these values as following from Eq. (1), ξ0 = ħvF/(π∆(0)). Recomputing with ∆(0) = 1.76 kBTc = 5.1 × 10⁻¹⁶ erg (Tc = 2.1 K) gives ξ0 = 244 nm for vF = 3.71 × 10⁷ cm/s and 599 nm for 9.1 × 10⁷ cm/s, not 133–315 nm. The range quoted is not what Eq. (1) gives from the velocities quoted (P-4). No λ value is given, so κ cannot be recomputed from the paper.
 
-**Literature.** [10] reports ξ(0) = 229 nm, λL(0) = 27 nm and κ = 0.12, from a clean-limit calculation with a different coherence-length formula [C-009]. The lower end, 133 nm, matches ξ(0) = 0.133 μm in [4], which [4] derived from the measured critical field taken as Hc2 by the Ginzburg-Landau relation, not from vF [C-004]. The upper value 315 nm and the κ bounds 0.10 and 0.24 can only come from [11], which could not be found (C-010). [4] also reports a measured penetration depth λ(0) = 0.300 μm, an order of magnitude above the calculated λL = 27 nm of [10]; with λ = 0.3 μm and ξ = 133–229 nm, κ = 1.3–2.3 [C-004, C-009]. And [4] places its crystals between clean and dirty limits (ξ(0)/ℓ = 0.97), which raises κ above the clean-limit value [C-004].
+**Literature.** [10] reports ξ(0) = 229 nm, λL(0) = 27 nm and κ = 0.12, from a clean-limit calculation with a different coherence-length formula [C-009]. The lower end, 133 nm, matches ξ(0) = 0.133 μm in [4], which [4] derived from the measured critical field taken as Hc2 by the Ginzburg-Landau relation, not from vF [C-004]. The 315 nm value and the κ bounds can only come from [11], which could not be found (C-010). [4] measured λ(0) = 0.300 μm, ten times the calculated λL = 27 nm of [10]; with ξ = 133–229 nm that gives κ = 1.3–2.3, and [4]'s ξ(0)/ℓ = 0.97 also raises κ above the clean limit [C-004, C-009].
 
-**Alternatives.** The κ range depends on whether calculated λL or measured λ is used and on the mean free path; the paper does not discuss either.
+**Alternatives.** κ depends on whether calculated λL or measured λ is used, and on the mean free path; not discussed.
 
-**Standard practice.** P-34: an estimate of κ from measured quantities of the crystals used, or an explanation of why the clean-limit theoretical value applies.
+**Standard practice.** P-34: κ from measured quantities of the crystals used.
 
 **Strongest reading.** One first-principles clean-limit calculation [10] gives ξ(0) ≈ 229 nm and κ ≈ 0.12; the quoted ranges are a mixture of that value, a Ginzburg-Landau ξ from [4] and an unlocatable report [11], and they do not follow from Eq. (1).
 

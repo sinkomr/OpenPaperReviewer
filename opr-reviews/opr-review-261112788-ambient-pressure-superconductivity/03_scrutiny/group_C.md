@@ -119,13 +119,13 @@ Quantities recomputed for this group:
 
 **Literature.** For a perfectly diamagnetic rectangular cuboid, the effective demagnetising factor is N ≈ 4ab/[4ab + 3c(a+b)] with c along the field [C-005], and N = 0.39 for a cube. With the stated dimensions, N ≈ 0.31-0.39; even for the thinner platelet implied by the stated masses (≈ 36 µm) N ≈ 0.17. None is "minimal": they change the inferred fraction by a factor 1.2-1.6.
 
-**Alternatives.** If actual crystals were much thinner than stated (e.g. < 20 µm), N would be below 0.1; neither dimensions nor masses given in the paper indicate that.
+**Alternatives.** If the crystals were thin platelets, for example about 250×250×23 µm (≈ 0.01 mg), N would be about 0.1. The stated masses allow such a geometry; the stated thickness of 100-200 µm does not. Because the paper's dimensions and masses disagree (C-10), its own data do not fix N.
 
 **Standard practice.** T-MAGNETOMETRY item 6 (P-18): state the factor and how it was obtained.
 
-**Strongest reading.** In-plane field gives a smaller N than out-of-plane field, but for the stated geometry N is 0.17-0.39 and not negligible.
+**Strongest reading.** In-plane field gives a smaller N than out-of-plane field; for the stated dimensions N is 0.31-0.39, for the platelet implied by the masses about 0.17, and only for a platelet thinner than about a tenth of its width would it fall to about 0.1. No value is given, so "minimal" is not established. (Verdict lowered from Contradicted in Phase 7, defence pass.)
 
-- **Verdict:** Contradicted
+- **Verdict:** Unsupported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: p. 4 (stated dimensions); C-005
@@ -159,6 +159,6 @@ Quantities recomputed for this group:
 
 ## Group C summary
 
-- Verdicts: 4 Supported, 3 Partially Supported, 1 Unsupported, 2 Contradicted, 0 Cannot Evaluate
+- Verdicts: 4 Supported, 3 Partially Supported, 2 Unsupported, 1 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: C-04 (D-10, D-09 via comparison), C-06, C-07 (G-05)
 - Registry changes made in this phase: none
