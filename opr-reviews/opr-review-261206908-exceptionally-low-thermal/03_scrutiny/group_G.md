@@ -26,7 +26,7 @@ Passages and figures re-read before this group: Abstract (final sentence); Concl
 
 **Claim (verbatim).** "These results suggest that understanding nanoscale thermal transport in amorphous materials and multilayer heterostructures requires consideration of not only phonon scattering within interfacial films but also the spectral characteristics of phonons transmitted across interfaces." (Abstract (final sentence); Conclusions)
 
-**Internal evidence.** The paper's own support is the κapp interpretation (F-06), which is untested here, and κapp differences that are mostly within error bars (F-02).
+**Internal evidence.** The paper's own support is the κapp interpretation (F-06), which is untested here, and κapp differences that are mostly near the error bars (F-02).
 
 **Literature.** The general point is supported by earlier and related work showing interface-dependent κapp in Si [C-008] and spectrum-dependent κapp in models [C-004].
 

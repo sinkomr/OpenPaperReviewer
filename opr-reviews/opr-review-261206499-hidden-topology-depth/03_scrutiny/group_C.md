@@ -79,7 +79,7 @@ Re-read before writing: Sec. II D (p. 4), Sec. III B (pp. 6–7), Fig. 4 (page 7
 
 ### C-06: Bloch-like interior, increasingly radial towards the surfaces
 
-**Check.** Fig. 4(f) shows γ ≈ π/2 at the centre, approaching 0 and π at the two surfaces. This is the established hybrid-wall structure [C-004], [C-005]. Ref. [58], cited for the radial Néel component, was not opened; the verdict does not rest on it.
+**Check.** Fig. 4(f) shows γ ≈ π/2 at the centre, approaching 0 and π at the two surfaces. This is the established hybrid-wall structure [C-004], [C-005]. Ref. [58] [C-012, unverified], cited for the radial Néel component, was not opened; the verdict does not rest on it.
 
 - **Verdict:** Supported
 - **Severity:** none

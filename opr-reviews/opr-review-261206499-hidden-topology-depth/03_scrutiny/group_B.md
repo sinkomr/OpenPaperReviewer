@@ -8,7 +8,7 @@ Re-read before writing: Sec. II C (p. 3), Sec. III A (pp. 5–6), Figs. 1–3, T
 
 **Internal evidence.** Fig. 1(a–c) and 1(g–i) show mz maps of the same size and polarity at three depths. Fig. 3(c) and 3(f) show line scans whose mz plateaus and wall positions (about ±64 nm) coincide to within the plotted resolution. The type 2 core in Fig. 1(i) is slightly less circular near the top surface. The normal-incidence X-ray images (Fig. 8a,b) agree.
 
-**Literature.** That type 1 and type 2 bubbles share an mz profile is the standard bubble-literature picture (Sec. I, [34], [37]). Not opened in this run; not needed for the verdict.
+**Literature.** That type 1 and type 2 bubbles share an mz profile is the standard bubble-literature picture (Sec. I, [34], [37] [C-010, unverified]). Not opened in this run; not needed for the verdict.
 
 **Alternatives.** None needed: this is a statement about two simulated fields that the figures show directly.
 
@@ -27,7 +27,7 @@ Re-read before writing: Sec. II C (p. 3), Sec. III A (pp. 5–6), Figs. 1–3, T
 
 **Internal evidence.** Fig. 1(j–l) shows the in-plane angle of the type 2 wall with sectors where the hue jumps, and the colour does not cycle through the full wheel around the wall in the central layer (k). Fig. 3(e) shows my of the same sign at both wall crossings along x, which is what a wall with a net in-plane direction (two Bloch lines) gives. The two pieces of evidence agree. The paper does not locate the lines quantitatively (e.g. by the azimuth at which φip jumps, or by vorticity density).
 
-**Literature.** A type 2 bubble with two Bloch lines is standard (Sec. I, [34], [37]); not opened, not needed.
+**Literature.** A type 2 bubble with two Bloch lines is standard (Sec. I, [34], [37] [C-010, unverified]); not opened, not needed.
 
 **Alternatives.** The "interruptions" could be smooth but rapid rotations rather than lines. "Bloch-line-like" already hedges for this.
 
@@ -98,7 +98,7 @@ Re-read before writing: Sec. II C (p. 3), Sec. III A (pp. 5–6), Figs. 1–3, T
 
 **Internal evidence.** In the interior layers, Q ≈ 0 coincides with the interrupted wall in Fig. 1(k) and the same-sign my in Fig. 3(e). A wall whose in-plane moment does not wind (two Bloch lines of opposite winding) gives Q = 0 for a reversed-core bubble. That is a topological identity, so "consistent with" is the right strength.
 
-**Literature.** Standard bubble theory ([34], [37]; not opened). The identity follows from Eq. (4) and needs no outside source.
+**Literature.** Standard bubble theory ([34], [37] [C-010, unverified]). The identity follows from Eq. (4) and needs no outside source.
 
 **Alternatives.** None that would give Q ≈ 0 with a uniform background and an oppositely magnetized core other than a non-winding wall.
 

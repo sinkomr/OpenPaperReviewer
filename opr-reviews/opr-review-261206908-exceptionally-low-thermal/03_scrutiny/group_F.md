@@ -14,7 +14,7 @@ Passages and figures re-read before this group: Abstract; Sec. 2.5, p. 10; Fig. 
 
 **Claim (verbatim).** "the apparent thermal conductivity of the Si substrate varies with the crystallinity and thickness of the overlying SrTiO3 layer." (Abstract; Sec. 2.5, p. 9; Fig. 4a–c; Conclusions)
 
-**Internal evidence.** Averages read from Fig. 4a–b: c-films ≈113 (2 nm), ≈123 (4 nm), ≈123 (8 nm); a-films ≈123 (2 nm), ≈122 (4 nm), ≈104 (8 nm) W m−1 K−1; error bars ≈ ±7–8. All are below bulk Si (dashed line ≈145). Apart from the 8 nm a-film, the differences (≤10 W m−1 K−1) are about one error bar, so they do not establish a dependence on thickness or crystallinity. The 8 nm a-film is the one sample with strong Geff–κapp correlation (≈ −0.8, B-05) and partial crystallinity (A-02). No repeat measurements on the same sample are reported to show how reproducible κapp is between measurements.
+**Internal evidence.** Averages read from Fig. 4a–b: c-films ≈113 (2 nm), ≈123 (4 nm), ≈123 (8 nm); a-films ≈123 (2 nm), ≈122 (4 nm), ≈104 (8 nm) W m−1 K−1; error bars ≈ ±7–8. All are below bulk Si (dashed line ≈145). Apart from the 8 nm a-film, the differences (≤10 W m−1 K−1) are about one per-point error bar. The five-frequency ranges of the c 2 nm film (≈110–116) and the c 4/8 nm films (≈121–124) do not overlap, so that difference exceeds the frequency-to-frequency scatter; but between-sample systematic errors (spot size, Pt thickness, alignment) are not assessed, and the a 2 nm and a 4 nm ranges overlap. The 8 nm a-film is the one sample with strong Geff–κapp correlation (≈ −0.8, B-05) and partial crystallinity (A-02). No repeat measurements on the same sample are reported to show how reproducible κapp is between measurements.
 
 **Literature.** Wilson and Cahill showed that TDTR κapp of Si at room temperature falls below bulk for small spot sizes and depends on the transducer/interface (Al/11 nm SiO2/Si, Ta/2 nm SiO2/Si) [C-008]; a reduced κapp is therefore expected, and spot size, which the paper does not state, is a controlling variable (P-34).
 
@@ -22,7 +22,7 @@ Passages and figures re-read before this group: Abstract; Sec. 2.5, p. 10; Fig. 
 
 **Standard practice.** Repeat measurements, stated spot sizes and an uncertainty that includes them (P-34, P-18).
 
-**Strongest reading.** κapp is below the bulk value for all samples and markedly lower, with strong frequency dependence, for the 8 nm a-film; other differences are within the error bars.
+**Strongest reading.** κapp is below the bulk value for all samples, markedly lower with strong frequency dependence for the 8 nm a-film, and about 10 W m−1 K−1 lower for the 2 nm c-film than the thicker c-films; whether such differences exceed between-sample systematic error is not shown.
 
 - **Verdict:** Partially Supported
 - **Severity:** Major
@@ -34,7 +34,7 @@ Passages and figures re-read before this group: Abstract; Sec. 2.5, p. 10; Fig. 
 
 **Claim (verbatim).** "Because the same Si substrate was used for all samples, these variations suggest that the extracted κapp reflects not only the thermal properties of Si but also the influence of the overlying film and interfaces." (Sec. 2.5, p. 9)
 
-**Internal evidence.** 'The same Si substrate' is not explained (pieces of one wafer, or the same wafer type). Since most variations are within error bars (F-02), there is little to attribute. The general point that κapp depends on the interface is known from earlier work [C-008].
+**Internal evidence.** 'The same Si substrate' is not explained (pieces of one wafer, or the same wafer type). Since most variations are near the error bars (F-02), there is little to attribute beyond the 8 nm a-film. The general point that κapp depends on the interface is known from earlier work [C-008].
 
 **Literature.** Wilson and Cahill [C-008] show interface-dependent κapp in Si, so the statement is plausible in general.
 
@@ -94,7 +94,7 @@ Passages and figures re-read before this group: Abstract; Sec. 2.5, p. 10; Fig. 
 
 **Claim (verbatim).** "may instead be related to the spectral phonon transmission from Pt into Si, which depends on the interfacial characteristics." (Abstract; Sec. 2.5, p. 10; Fig. 4d; Conclusions)
 
-**Internal evidence.** No transmission spectrum is measured or calculated for these interfaces; Fig. 4d is a schematic. The argument is by elimination (not Geff, F-04) plus the authors' separate BTE study (F-07). The effect to be explained is mostly within error bars (F-02).
+**Internal evidence.** No transmission spectrum is measured or calculated for these interfaces; Fig. 4d is a schematic. The argument is by elimination (not Geff, F-04) plus the authors' separate BTE study (F-07). The effect to be explained is mostly near the error bars (F-02).
 
 **Literature.** The authors' preprint shows, for Al/Si, that the injected spectrum can move κapp between about 93 and 360 W m−1 K−1 [C-004]; Wilson and Cahill also link interface-dependent κapp in Si to interfacial phonon scattering [C-008]. So the mechanism is physically reasonable.
 
