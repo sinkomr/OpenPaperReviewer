@@ -36,6 +36,8 @@ The paper measures room-temperature ellipsometry on three 30-nm (Ga0.93Mn0.07)(A
 
 **The low-P features are not shown to involve hybridized Mn states (C-01).** The "broad features" are an excess of as-grown over annealed ε2 (B-04); the as-grown Mn films are not above the Mn-free references at 2.5 eV. Defect broadening of E1 in as-grown low-temperature films, interstitial- or antisite-related absorption, and overlayer changes on annealing all give the same observation and are not excluded. The paper proposes no transition energy; the Mn d⁵ levels sit near Ev − 4 eV (C-005). The authors' own earlier SE/photoreflectance work on (Ga,Mn)As concluded against coupling of a detached impurity band to the valence band (C-008), and the paper does not reconcile this with its strongly hybridized low-P picture. *Resolve:* the same SE series on Mn-free LT-grown Ga(As,P) of equal y, as-grown and annealed.
 
+**The annealing response is not shown to reflect valence-band-like states (C-02).** The weakening itself is observed (B-05), but the paper gives no mechanism with a testable consequence: hole density rises on annealing at y = 0.11 and falls at y = 0.26 (Table II) while the feature weakens in both. Removal of Mn interstitials or antisites, E1 sharpening and overlayer growth are not excluded. *Resolve:* the Lorentz amplitude against hole density across all films and Mn-free controls.
+
 **Tuning of p–d hybridization and the crossover are not demonstrated (E-02, E-03, F-01).** No quantity measuring hybridization is reported. Both ends of the crossover rest on C-01 and C-03. "Without changing the Mn concentration" is nominal (A-01), while hole density (1.4×10²⁰–1.6×10²¹ cm⁻³) and TC (27–110 K) vary widely across the series. *Resolve:* an element-specific measure of Mn 3d character (resonant photoemission, XMCD) on all three films, with HARPES on y = 0.31.
 
 ### 3.2 Major
@@ -43,7 +45,7 @@ The paper measures room-temperature ellipsometry on three 30-nm (Ga0.93Mn0.07)(A
 - **Valence-band shifts are shown for deep features, not for the band edge (D-02, D-03, E-01).** The paper itself states that the shift "vanishes as we approach 0 eV" and cannot locate the valence-band edge, and that HARPES does not show whether EF crosses the band. Only two Mn films were measured, the sample pairs differ in P, no VBM is fitted and no uncertainties are given. A rigid electrostatic offset between undoped references and heavily doped Mn films (band bending, surface photovoltage at 25 K) is not tested; the statement that bulk sensitivity "avoids" these effects is asserted (D-07). The Mn-level-to-VB separation of E-01 is never measured; it follows only if EF is pinned to the Mn levels, which is inferred from the constant E0 (C-04) rather than shown.
 - **The ellipsometry fit cannot be seen (B-12).** Every SE number depends on a model described only in the missing supplement; Fig. 1 shows no fitted curves. Uncertainties larger than the values (Gamma at y = 0.11; N for two films) show undetermined parameters.
 - **"Sharp" versus "broad" is not in the paper's own numbers (B-06, B-07).**
-- **Interpretation of the annealing response (C-02)** and of the constant E0 as Fermi-level pinning (C-04) are suggestions without a tested prediction. The causal link from the VB shift to the y = 0.31 transition (E-04) has no HARPES at y = 0.31.
+- **Interpretation of the constant E0 as Fermi-level pinning (C-04)** is a suggestion without a tested prediction. The causal link from the VB shift to the y = 0.31 transition (E-04) has no HARPES at y = 0.31.
 
 ## 4. Minor and cosmetic points
 
@@ -121,7 +123,7 @@ The paper measures room-temperature ellipsometry on three 30-nm (Ga0.93Mn0.07)(A
 | B-11 | EL vs y in Fig. 2(c) | 1 | Contradicted | Cosmetic | High |
 | B-12 | SE fits presented | 2 | Cannot Evaluate | Major | High |
 | C-01 | Low-P features = VB-hybridized Mn transitions | 2 | Unsupported | Critical | Medium |
-| C-02 | Weakening consistent with VB-like behaviour | 2 | Unsupported | Major | Medium |
+| C-02 | Weakening consistent with VB-like behaviour | 2 | Unsupported | Critical | Medium |
 | C-03 | High-P peak = atomic-like Mn d–d | 2 | Unsupported | Critical | Medium |
 | C-04 | SE demonstrates Fermi-level pinning | 2 | Unsupported | Major | Medium |
 | C-05 | "Well-known" Mn–VB hybridization near EF | 1 | Partially Supported | Minor | Medium |

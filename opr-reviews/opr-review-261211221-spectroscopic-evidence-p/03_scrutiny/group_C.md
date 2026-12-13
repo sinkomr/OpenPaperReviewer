@@ -35,10 +35,10 @@ Re-read before this group: Sec. I p. 2, Sec. IV.A pp. 6–7, Sec. V, Fig. 1, Fig
 
 **Standard practice.** A stated mechanism with a testable consequence, for example the dependence of the feature's amplitude on N across films (P-9).
 
-**Strongest reading.** The weakening is observed (B-05); its link to valence-band character is a suggestion. The headline sentence survives in that narrower, observational form (B-05, registered separately), so the failure of the interpretive half is Major rather than Critical.
+**Strongest reading.** The weakening is observed (B-05, registered separately); its link to valence-band character is a suggestion. B-05 is the other half of the abstract sentence, not a narrower form of this interpretive claim, which has no surviving narrower form; as a headline claim that does not stand it is Critical under the rubric.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Blocked by:** B-04
 - **Basis:** paper: Table II (N); Sec. IV.A p. 7
