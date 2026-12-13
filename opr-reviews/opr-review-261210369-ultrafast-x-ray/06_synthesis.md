@@ -163,7 +163,7 @@ Totals: 24 Supported, 12 Partially Supported, 13 Unsupported, 2 Contradicted, 0 
 | C-009 | Cavalleri et al., Nature 442, 664 (2006) [41] | abstract | confirmed |
 | C-010 | Chen et al., PRB 94, 180104(R) (2016) [14] | full text | confirmed |
 | C-011 | Gollwitzer et al., PRL 135, 116906 (2025) [42] | full text | confirmed |
-| C-012 | Comment on Chen et al., PRB 97, 226101 (2018) | abstract | confirmed |
+| C-012 | Durbin, Comment on Chen et al., PRB 97, 226101 (2018) | abstract | confirmed |
 | C-013 | Hoang et al., Nat. Commun. 16, 7966 (2025) [45] | full text | confirmed |
 | C-014 | Yonekura, Jin, Takizawa, JJAP 47, 5503 (2008) [S13] | abstract | confirmed |
 | C-015 | Lyford et al., Acta Cryst. A71, 255 (2015) [36] | abstract | confirmed |

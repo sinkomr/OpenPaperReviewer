@@ -542,13 +542,12 @@
 - **Checklist items:** P-12
 
 ### G-07
-- **Text (verbatim):** "These findings separate the structural transformation from the subsequent change in stoichiometry and help to define the processing and operating temperatures of copper chalcogenide nanostructures in plasmonic, photothermal and thermoelectric applications."
+- **Text (verbatim):** "…help to define the processing and operating temperatures of copper chalcogenide nanostructures in plasmonic, photothermal and thermoelectric applications."
 - **Location:** Conclusions, p. 13
 - **Type:** significance
 - **Tier:** 1
 - **Headline:** no
 - **Evidence offered in the paper:** onset temperatures (Groups B–E)
-- **Depends on:** G-01
 - **Supplementary material:** not needed
 - **Checklist items:** P-12
 
@@ -574,7 +573,7 @@
 | Conclusions 6: "CuSe begins 40 °C later than CuS despite its weaker dimer bond…" | F-07, F-08 |
 | Conclusions 7: "Once started, CuSe completes the transformation within a narrower temperature range…" | C-06, F-09, G-05 |
 | Conclusions 8: "The process continues after the parent phase has disappeared. The cubic lattice expands faster…" | B-06, F-10, E-05 |
-| Conclusions 9: "These findings separate the structural transformation… processing and operating temperatures…" | G-07 |
+| Conclusions 9: "These findings separate the structural transformation… processing and operating temperatures…" | G-01 (first half), G-07 (second half) |
 
 ## Reading list for Phase 4
 
