@@ -124,11 +124,11 @@ Not applicable (standard review).
 |---|---|---|---|---|---|
 | A-01 | Sharp (00l) XRD reflections | 1 | Supported | none | High |
 | A-02 | STEM layer alternation, no observable faults | 1 | Supported | none | High |
-| A-03 | XRD and STEM confirm bulk misfit structure | 1 | Partially Supported | Minor | High |
+| A-03 | XRD and STEM confirm bulk misfit structure | 1 | Partially Supported | Major | High |
 | A-04 | Bulk match along b ≈0.575 nm, incommensurate along a | 1 | Supported | none | High |
 | B-01 | Two regions with distinct heights and morphology | 1 | Supported | none | High |
 | B-02 | Adsorbates are mobile sulfur atoms | 2 | Unsupported | Minor | High |
-| B-03 | Lower termination NbS2, lattice parameter ≈0.33 nm | 2 | Partially Supported | Minor | Medium |
+| B-03 | Lower termination NbS2, lattice parameter ≈0.33 nm | 2 | Partially Supported | Major | Medium |
 | B-04 | Upper termination SnS | 2 | Supported | none | High |
 | B-05 | Large terraces of both terminations | 1 | Supported | none | High |
 | B-06 | SnS FFT: square 0.33 nm plus NbS2 peaks | 2 | Partially Supported | Major | Medium |
@@ -138,7 +138,7 @@ Not applicable (standard review).
 | C-01 | Metallic; Tc onset 2.7 K, zero at 2.25 K | 1 | Supported | none | High |
 | C-02 | Prior Tc ≈ 2.7 K and anisotropy [18] | 1 | Supported | none | High |
 | D-01 | Very similar gaps on both terminations | 2 | Supported | none | Medium |
-| D-02 | Δ = 0.334 ± 0.012 / 0.331 ± 0.014 meV | 2 | Partially Supported | Minor | Medium |
+| D-02 | Δ = 0.334 ± 0.012 / 0.331 ± 0.014 meV | 2 | Partially Supported | Major | Medium |
 | D-03 | Consistent with weak-coupling BCS | 1 | Partially Supported | Minor | High |
 | D-04 | Moderate gap variations, no pattern with topography | 2 | Partially Supported | Minor | Medium |
 | D-05 | No visible misfit-related gap modulation | 2 | Partially Supported | Major | Medium |

@@ -33,7 +33,7 @@ Re-read: p. 3 first paragraph, Methods pp. 8–9, Fig. 1 (rendered page 10).
 **Strongest reading.** XRD and STEM confirm the layer stacking and c-axis periodicity of (SnS)1.17NbS2; the in-plane misfit structure is taken from the literature, not confirmed by these measurements.
 
 - **Verdict:** Partially Supported
-- **Severity:** Minor
+- **Severity:** Major
 - **Confidence:** High
 - **Basis:** paper: Fig. 1(b), Fig. 1(c), Methods p. 8; C-001
 - **Would settle it:** an in-plane (hk0) diffraction pattern (single-crystal XRD or SAED) showing both sublattices and their a-axis ratio.

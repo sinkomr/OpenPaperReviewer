@@ -36,7 +36,7 @@ Re-read: p. 4, Figs. 3(b,c) and 4 (pages 12–13). Reviewer calculation: thermal
 **Strongest reading.** The two terminations give the same fitted Δ within ≈0.02 meV; the absolute value ≈0.33 meV is conditional on unreported Γ and temperature choices.
 
 - **Verdict:** Partially Supported
-- **Severity:** Minor
+- **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: Figs. 3(b,c), p. 4
 - **Would settle it:** the full set of fit parameters (Δ, Γ, T, fixed or free) with their covariance for both spectra.

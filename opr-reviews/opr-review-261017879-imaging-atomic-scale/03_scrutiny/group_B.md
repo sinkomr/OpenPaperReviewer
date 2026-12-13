@@ -47,7 +47,7 @@ Re-read: pp. 3–4, Fig. 2 (page 11 rendered at 110, 300 and 600 dpi; panels (d)
 **Strongest reading.** The lower termination is NbS2 (sixfold lattice, distinct morphology and step height); its lattice constant as measured in the paper's own scale is ≈0.38–0.39 nm, not 0.33 nm, so the scale or the reported number is off by ≈15%.
 
 - **Verdict:** Partially Supported
-- **Severity:** Minor
+- **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 2(d), Fig. 2(f), p. 3; C-001
 - **Would settle it:** the scanner calibration, and the lattice constant obtained from Fig. 2(f) with its uncertainty, stating whether 0.33 nm is a lattice constant or a row spacing.
