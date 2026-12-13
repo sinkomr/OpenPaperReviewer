@@ -107,7 +107,6 @@ Re-read before writing: Abstract (Abs-5), Table I, Sec. II.D, Sec. III.C (pp. 3)
 - **Verdict:** Partially Supported
 - **Severity:** Minor
 - **Confidence:** Medium
-- **Blocked by:** D-04
 - **Basis:** paper: Table I; C-001; C-002
 - **Would settle it:** Literature Tc at measured x ≈ 0.4, and a measured composition for the x = 0.16 and 0.40 films.
 
