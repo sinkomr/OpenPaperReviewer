@@ -18,25 +18,23 @@
 - **Severity:** none
 - **Confidence:** High
 
-### B-02: Ideal QP diode at max|Vdrive| = 2Δ/e
+### B-02: Ideal QP diode over a finite window
 
-**Claim (verbatim).** "At drive amplitudes that match the gap scale (max[|Vdrive (t)|] = 2∆/e), ideal diode efficiency is achieved with forward current flowing freely while the reverse current is suppressed over a finite voltage window." (p. 5)
+**Claim (verbatim).** "ideal diode efficiency is achieved with forward current flowing freely while the reverse current is suppressed over a finite voltage window." (p. 5)
 
-**Internal evidence.** The observation part is shown: Fig. 2c,d at θ = −π/2 give ηQP ≈ 1 from ~15 µV up to ~110 µV (Fig. 2d inset), with η falling to ~0 above ~150 µV; Supp. Fig. 9 and Ext. Fig. 8c show the same behaviour at B = 0 and on Device 2. The amplitude condition does not agree with the paper's own settings: every figure labels the ideal trace Vac = 2.10 Δ/e with V1 = Vac = 2V2, and by SI Sec. 4 the waveform peak is then 1.5 × 2.10 = 3.15 Δ/e, not 2Δ/e. Max|Vdrive| = 2Δ/e would require V1 ≈ 1.33 Δ/e (SI Eq. 45). The model fit uses yet another value (V1 ≈ 1.54 Δ/e, V2/V1 = 0.2; A-08).
+**Internal evidence.** Fig. 2c,d at θ = −π/2 give ηQP ≈ 1 from ~15 µV up to ~110 µV (Fig. 2d inset), with η falling to ~0 above ~150 µV, so "finite voltage window" is accurate. Reverse current stays at a few nA over that window (Fig. 2c). The same behaviour appears at B = 0 (Supp. Fig. 9) and on Device 2 (Ext. Fig. 8c, less sharply). The efficiency is computed from the measured I(V) and I(−V) by Eq. 2, which is the definition used in [C-002]. Recomputing from the plot: at +50 µV, I ≈ +0.15 µA and at −50 µV, |I| ≲ 0.01 µA, so η ≳ 0.87; reading accuracy of the figure limits this check, consistent with η ≈ 1 near the plateau.
 
-**Literature.** [C-002] uses the same efficiency definition (Eq. 2) and reports up to ~40%.
+**Literature.** [C-002] reports a QP tunnel diode with rectification up to ~40% using the same metric; an efficiency near 1 is a clear step beyond it.
 
-**Alternatives.** The discrepancy could be a calibration offset (A-06) rather than a wrong condition; nothing in the paper resolves which.
+**Alternatives.** Residual supercurrent at B = 0 would add a zero-voltage branch; excluded at B = 17 mT and shown to be small at B = 0. Gaussian voltage noise (σ ≈ 3 µV per the model) only smooths the onset. A voltage offset in the amplifier would shift the zero of η; the forward onset at V ≈ 0 for both phases (Figs. 2a,b) argues against a significant offset.
 
-**Standard practice.** Quote the condition with the calibrated amplitudes of both tones and their uncertainty (P-22, P-41).
+**Standard practice.** Single traces, no uncertainty on η and no statement of the noise floor of the current measurement (P-18, P-21). These are notes; the effect is far larger than plausible noise.
 
-**Strongest reading.** An ideal QP diode (ηQP ≈ 1 over a window of order 100 µV) is achieved at a drive labelled Vac = 2.10 Δ/e; the stated gap-matching condition is not consistent with that label. Because the ideal-diode observation stands (it is carried by F-02 and B-01), the claim's failing part is the amplitude condition.
+**Strongest reading.** As written.
 
-- **Verdict:** Partially Supported
-- **Severity:** Minor
+- **Verdict:** Supported
+- **Severity:** none
 - **Confidence:** High
-- **Basis:** paper: p. 5; Fig. 2 caption; Fig. 2d inset; SI Sec. 4 and Eq. 45; Supp. Fig. 12 parameters
-- **Would settle it:** the calibrated V1 and V2 at the junction for the ideal trace, with uncertainties.
 
 ### B-03: Phase reverses QP polarity
 
@@ -108,8 +106,28 @@
 - **Severity:** none
 - **Confidence:** High
 
+### B-09: Amplitude condition for the ideal diode
+
+**Claim (verbatim).** "At drive amplitudes that match the gap scale (max[|Vdrive (t)|] = 2∆/e), ideal diode efficiency is achieved" (p. 5)
+
+**Internal evidence.** Every figure labels the ideal trace Vac = 2.10 Δ/e with V1 = Vac = 2V2 (Fig. 2 caption; Supp. Fig. 9; Ext. Fig. 8c). By the paper's own SI Sec. 4–6, the waveform peak is then 1.5 × 2.10 = 3.15 Δ/e, not 2Δ/e. Max|Vdrive| = 2Δ/e would need V1 = 4Δ/3e ≈ 1.33 Δ/e (SI Eq. 45). The model fit to the same trace uses a third value, V1 ≈ 291 µV ≈ 1.54 Δ/e with V2/V1 = 0.2 (Supp. Fig. 12). So the paper's stated settings do not agree with the condition the text gives.
+
+**Literature.** None needed.
+
+**Alternatives.** The amplitude calibration (A-06, A-08) may be off by a factor ~1.5, in which case the condition could hold for the true amplitudes; the paper does not say so.
+
+**Standard practice.** Quote the condition with calibrated amplitudes of both tones and their uncertainty (P-22, P-41).
+
+**Strongest reading.** An ideal diode appears when the drive peak is of the order of the gap scale; the specific condition max|Vdrive| = 2Δ/e is not consistent with the paper's stated drive values.
+
+- **Verdict:** Contradicted
+- **Severity:** Minor
+- **Confidence:** Medium
+- **Basis:** paper: p. 5; Fig. 2 caption; SI Sec. 4 and Eq. 45; Supp. Fig. 12 parameters
+- **Would settle it:** the calibrated V1 and V2 at the junction for the ideal trace, with uncertainties.
+
 ## Group B summary
 
-- Verdicts: 6 Supported, 2 Partially Supported, 0 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 7 Supported, 1 Partially Supported, 0 Unsupported, 1 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: B-02 (D-01, F-02), B-06 (F-04), B-07 (F-03)
-- Registry changes made in this phase: none
+- Registry changes made in this phase: B-02 split into B-02 (ideal diode observation, headline) and B-09 (amplitude condition)

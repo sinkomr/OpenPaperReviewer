@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-37 claims in 6 groups. Quotations are from arXiv:2610.05536v1; symbols rendered as plain text where the PDF uses sub/superscripts.
+38 claims in 6 groups (B-02 was split into B-02 and B-09 in Phase 3). Quotations are from arXiv:2610.05536v1; symbols rendered as plain text where the PDF uses sub/superscripts.
 
 ## Group A: Device, characterisation and drive calibration
 
@@ -101,15 +101,14 @@
 - **Checklist items:** P-7, P-15, P-19, P-24
 
 ### B-02
-- **Text (verbatim):** "At drive amplitudes that match the gap scale (max[|Vdrive (t)|] = 2∆/e), ideal diode efficiency is achieved with forward current flowing freely while the reverse current is suppressed over a finite voltage window."
-- **Location:** p. 5
+- **Text (verbatim):** "ideal diode efficiency is achieved with forward current flowing freely while the reverse current is suppressed over a finite voltage window."
+- **Location:** p. 5; Fig. 2c,d
 - **Type:** observation
 - **Tier:** 2
 - **Headline:** yes
-- **Evidence offered in the paper:** Fig. 2a–d; Supp. Fig. 9
-- **Depends on:** A-06, A-08
+- **Evidence offered in the paper:** Fig. 2a–d; Ext. Fig. 8c; Supp. Fig. 9
 - **Supplementary material:** partly needed, available
-- **Checklist items:** P-3, P-22, P-39
+- **Checklist items:** P-15, P-19, P-39
 
 ### B-03
 - **Text (verbatim):** "Inverting the phase to θ = −π/2 reverses the diode polarity (Fig. 2b), confirming that the diode polarity is dynamically dictated by the spatio-temporal asymmetry of the driving waveform."
@@ -172,6 +171,17 @@
 - **Evidence offered in the paper:** Ext. Fig. 6 (2.81 GHz single tone)
 - **Supplementary material:** partly needed, available
 - **Checklist items:** P-7
+
+### B-09
+- **Text (verbatim):** "At drive amplitudes that match the gap scale (max[|Vdrive (t)|] = 2∆/e), ideal diode efficiency is achieved"
+- **Location:** p. 5 (split from B-02 in Phase 3)
+- **Type:** quantity
+- **Tier:** 2
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 2 caption (Vac = 2.10 Δ/e); SI Sec. 4, 6
+- **Depends on:** A-06, A-08
+- **Supplementary material:** partly needed, available
+- **Checklist items:** P-3, P-22, P-41
 
 ## Group C: Supercurrent diode
 
@@ -459,7 +469,7 @@
 | Abstract 6: "No single, geometrically symmetric junction…" | F-01 |
 | Abstract 7: "Here, we demonstrate a dynamically reconfigurable…" | F-02, A-01 |
 | Abstract 8: "By breaking spatiotemporal symmetry via microwave biharmonic driving…" | F-05, E-03, B-01, C-01 |
-| Abstract 9: "Varying the microwave drive amplitude induces a transition…" | F-04, B-02, C-03, B-03, C-04 |
+| Abstract 9: "Varying the microwave drive amplitude induces a transition…" | F-04, B-02, B-09, C-03, B-03, C-04 |
 | Abstract 10: "We further demonstrate AC signal rectification…" | F-08, D-01, D-03 |
 | Abstract 11: "Finally, we implement a proof-of-concept "absolute diode"…" | D-05, D-04 |
 | Abstract 12: "This tunable approach provides a versatile building block…" | F-06 |
