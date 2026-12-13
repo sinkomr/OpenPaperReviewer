@@ -50,7 +50,7 @@ Re-read for this group: p.3 para 2, p.4 para 3, p.6 para 3; S1, S2, S3; Fig. 1 s
 
 **Claim (verbatim).** "We first verify that bulk conduction is negligible near the charge neutrality point in both devices (bulk conductance is about 1 % or less of the edge conductance, Fig. S1)." (p.4)
 
-**Internal evidence.** Fig. S1 shows Gb falling below the plotted range near the CNP while Gedges ≈ 13 µS (SiO₂/Si₃N₄) and ≈17–19 µS (HfO₂). The ratio ≤1 % follows from the stated fit floor (Gb ≈ 0.13 µS). This is shown for Vg,min = −5 V only. For the least-trained HfO₂ states the measured peak R03,12 (≈60 kΩ) is lower than an edge-only estimate from the fitted λ ≈ 4.6 µm would give (R ≈ (h/e²)L/(2λ) ≈ 84 kΩ, assuming the bottom-edge probes are floating), which would be consistent with some bulk or inhomogeneous-edge contribution in those states; this is a rough estimate and not a demonstration.
+**Internal evidence.** Fig. S1 shows Gb falling below the plotted range near the CNP while Gedges ≈ 13 µS (SiO₂/Si₃N₄) and ≈17–19 µS (HfO₂). The ratio ≤1 % follows from the stated fit floor (Gb ≈ 0.13 µS). This is shown for Vg,min = −5 V only. A rough edge-only estimate, R03,12 ≈ (h/e²)ℓ/(2λ) with ℓ the edge length between the voltage probes, cannot settle whether bulk contributes in other training states: ℓ lies between about 20 and 30 µm depending on the contact width, which the paper does not give, and the estimate changes by the same factor.
 
 **Literature.** Ref. [19] found bulk resistivity >1 MΩ in the gap of comparable devices [C-001].
 
@@ -70,7 +70,7 @@ Re-read for this group: p.3 para 2, p.4 para 3, p.6 para 3; S1, S2, S3; Fig. 1 s
 
 **Claim (verbatim).** "For the SiO₂/Si₃N₄ device, a single Ge reproduces all configurations, indicating homogeneous edges. The larger uncertainties for the HfO₂ device in Fig. 2(b) reflect a slight variation in λ between individual edge segments." (p.4)
 
-**Internal evidence.** Neither the fitted configurations against data nor residuals are shown; per-segment λ for HfO₂ is not given. A rough consistency check supports the SiO₂/Si₃N₄ statement: the edge-only estimate R03,12 ≈ (h/e²)L/(2λ) gives 74 kΩ for λ = 5.2 µm and 129 kΩ for 3.0 µm, close to the measured 74 and 120 kΩ (Fig. 1a). The same estimate does not match the HfO₂ device well (Q-4), consistent with inhomogeneity but not demonstrating it.
+**Internal evidence.** Neither the fitted configurations against data nor residuals are shown; per-segment λ for HfO₂ is not given. A rough edge-only estimate of R03,12 ≈ (h/e²)ℓ/(2λ) gives 74 kΩ for λ = 5.2 µm if ℓ = 30 µm (the probe spacing), equal to the measured minimum peak in Fig. 1(a), but the effective edge length ℓ depends on the contact width, which is not given, so this check is not conclusive for either device.
 
 **Literature.** Not applicable.
 
@@ -78,7 +78,7 @@ Re-read for this group: p.3 para 2, p.4 para 3, p.6 para 3; S1, S2, S3; Fig. 1 s
 
 **Standard practice.** Show measured and fitted resistances for each configuration, or residuals (P-17, P-26).
 
-**Strongest reading.** For SiO₂/Si₃N₄ the local resistance is consistent with a single homogeneous λ; the homogeneity of all configurations and the HfO₂ segment variation are asserted.
+**Strongest reading.** Nothing shown contradicts a single λ for the SiO₂/Si₃N₄ device, but the fit to all configurations and the HfO₂ segment variation are asserted, not shown.
 
 - **Verdict:** Unsupported
 - **Severity:** Minor
