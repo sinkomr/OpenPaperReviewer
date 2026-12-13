@@ -68,7 +68,7 @@ Strongest reply available to the authors: in each "empty" strip the other family
 
 **Strongest reading.** Gating moves D2 through charge states differing by one or two electrons on each island relative to the lowest visible state.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Blocked by:** E-03
@@ -108,6 +108,6 @@ Strongest reply available to the authors: in each "empty" strip the other family
 
 ## Group E summary
 
-- Verdicts: 1 Supported, 3 Partially Supported, 2 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 1 Supported, 4 Partially Supported, 1 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: E-03 (E-04, E-06, F-01, F-02, F-06), E-04 (F-04)
-- Registry changes made in this phase: none
+- Registry changes made in this phase: none (E-04 verdict revised in Phase 7 from Unsupported to Partially Supported; see 07_verification.md)

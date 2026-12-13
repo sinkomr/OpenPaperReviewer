@@ -71,7 +71,7 @@ Supplied (inside the PDF): Fig. S1, Fig. S2, Table S1. Missing: Fig. S3, listed 
 | H4 | "In a double quantum dot, a combination of side-gate and back-gate tuning reveals a crossover from single-dot to double-dot behavior." | Abstract; pp. 5–6; Fig. 3 | 2 |
 | H5 | "No transitions appear below the lowest horizontal line or to the left of the leftmost vertical line, so we assign the lower-left region to (NL , NR ) = (0, 0); the two dots are therefore filled with one electron at a time starting from empty." | p. 7; Fig. 4 | 2 |
 | H6 | "Gating is able to tune through electron occupancies (NL ,NR ) that include (1,1), (2,0), and (0,2) in a second double quantum dot device which is relevant for singlet-triplet qubits." | Abstract; p. 8 | 2 |
-| H7 | "Such control of a double dot has not been achieved in sketched LAO/STO devices, despite extensive efforts, and is enabled here by the properties of KTO." | p. 3 | 2 |
+| H7 (not headline: corrected in Phase 7, introduction only) | "Such control of a double dot has not been achieved in sketched LAO/STO devices, despite extensive efforts, and is enabled here by the properties of KTO." | p. 3 | 2 |
 | H8 | "it remains cubic, with no ferroelastic domains, and is much more uniform, local, and reproducible in its properties." | p. 2 | 2 |
 | H9 | "These results herald, in a complex oxide, the same transition from mesoscopic physics to quantum information." | Abstract | 2 |
 | H10 | "we do not observe a characteristic diamond-doubling transition in the KTO(100) devices (Fig. S2)" | p. 8; Fig. S2 | 1 |

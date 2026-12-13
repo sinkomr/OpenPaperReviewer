@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-36 claims in six groups (35 at the end of Phase 2; C-03 was split in Phase 3). Headline claims: A-04, B-01, B-05, C-02, D-04, E-03, E-04, F-01, F-02, F-06.
+36 claims in six groups (35 at the end of Phase 2; C-03 was split in Phase 3). Headline claims: A-04, B-01, B-05, C-02, D-04, E-03, E-04, F-01, F-06 (F-02 removed in Phase 7).
 
 ## Group A: Platform, fabrication and material background
 
@@ -339,7 +339,7 @@
 - **Location:** Introduction p. 3
 - **Type:** comparison
 - **Tier:** 2, novelty plus a causal attribution to the material
-- **Headline:** yes
+- **Headline:** no (marked yes in Phase 2; corrected in Phase 7 because the sentence is in the introduction only, not in the title or abstract)
 - **Evidence offered in the paper:** asserted; motivation via [27]
 - **References cited for it:** [27], [59] (Notes, p. 9)
 - **Depends on:** A-04, C-02, E-03

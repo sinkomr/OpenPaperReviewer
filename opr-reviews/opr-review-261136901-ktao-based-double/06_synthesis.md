@@ -16,7 +16,7 @@ This is an AI-assisted review. It assesses the paper's claims and evidence, not 
 
 ## 1. Summary
 
-The paper reports single and double charge islands written by conductive-AFM lithography at the CaZrO3/KTaO3(100) interface, and claims that a double dot is loaded one electron at a time from (0,0), reaching (1,1), (2,0) and (0,2). What holds: Coulomb blockade with EC ≈ 0.45–1.0 meV in device S1, no pairing-type diamond doubling up to 18 T, side gates whose coupling depends on distance, and two-family charge-stability maps in two double-island devices whose pattern changes with side-gate voltage. What does not hold as written: the single-electron limit. The (0,0) assignment rests only on the absence of further transport lines in a narrow window where line intensity is already falling, with no charge sensor or other independent count, so the title claim, the absolute occupancies and the significance statements built on them are not established.
+The paper reports single and double charge islands written by conductive-AFM lithography at the CaZrO3/KTaO3(100) interface, and claims that a double dot is loaded one electron at a time from (0,0), reaching (1,1), (2,0) and (0,2). What holds: Coulomb blockade with EC ≈ 0.45–1.0 meV in device S1, no pairing-type diamond doubling up to 18 T, side gates whose coupling depends on distance, and two-family charge-stability maps in two double-island devices whose pattern changes with side-gate voltage. What does not hold as written: the single-electron limit. The (0,0) assignment rests only on the absence of further transport lines in a narrow window where line intensity is already falling, with no charge sensor or other independent count, so the title claim and the absolute occupancies are not established, and the significance statements built on them hold only in weaker form.
 
 **In plain language.** The authors drew tiny conducting islands on an oxide crystal with a charged AFM tip and showed that electrons enter them one at a time, as in a transistor that counts electrons. They also made pairs of islands whose behaviour can be switched between "one island" and "two islands" with gate voltages. Their claim that the pair can be emptied completely and then filled electron by electron is not proven: the measurement they use stops seeing electrons when the islands become hard to tunnel into, so "no more signal" does not have to mean "no more electrons".
 
@@ -86,10 +86,9 @@ Sound: writing parameters, the Table S1 parameter extraction (internally consist
 | C-02: sketched side gates act locally | established in part |
 | D-04: gate-tuned crossover from single-dot to double-dot behaviour | established in part |
 | E-03: (0,0) assignment, loading one electron at a time from empty | not established |
-| E-04: occupancies (1,1), (2,0), (0,2) | not established |
+| E-04: occupancies (1,1), (2,0), (0,2) | established in part (relative occupancies only) |
 | F-01: single-electron devices at CZO/KTO(100) | established in part |
-| F-02: double-dot control not achieved in sketched LAO/STO; enabled by KTO | not established |
-| F-06: results herald the transition to quantum information | not established |
+| F-06: results herald the transition to quantum information | established in part (a step toward few-electron oxide double dots) |
 
 ## Appendix A: Verdict for every claim
 
@@ -121,7 +120,7 @@ Sound: writing parameters, the Table S1 parameter extraction (internally consist
 | E-01 | slopes of the two families | 1 | Supported | none | High |
 | E-02 | side gate acts strongly on QDL; back gate couples more strongly to QDR | 2 | Partially Supported | Major | Medium |
 | E-03 | (0,0) assignment and loading one electron at a time from empty | 2 | Unsupported | Critical | Medium |
-| E-04 | occupancies (1,1), (2,0), (0,2) | 2 | Unsupported | Major | Medium |
+| E-04 | occupancies (1,1), (2,0), (0,2) | 2 | Partially Supported | Major | Medium |
 | E-05 | weak interdot coupling explains parallelograms instead of a honeycomb | 2 | Partially Supported | Minor | Medium |
 | E-06 | gate voltages alone set occupation and configuration | 2 | Partially Supported | Major | Medium |
 | F-01 | single-electron devices at CZO/KTO(100) | 2 | Partially Supported | Major | Medium |
@@ -129,7 +128,7 @@ Sound: writing parameters, the Table S1 parameter extraction (internally consist
 | F-03 | gate-defined quantum dots not yet demonstrated in KTO | 2 | Partially Supported | Minor | Medium |
 | F-04 | (2,0) and (0,2) directly relevant to singlet-triplet qubits | 2 | Unsupported | Minor | Medium |
 | F-05 | high permittivity screens charge noise; low microwave loss [58] | 2 | Partially Supported | Minor | Medium |
-| F-06 | results herald the transition to quantum information | 2 | Unsupported | Major | Medium |
+| F-06 | results herald the transition to quantum information | 2 | Partially Supported | Major | Medium |
 | F-07 | extends the c-AFM toolbox; first step toward spin and hybrid devices | 1 | Supported | none | Medium |
 
 ## Appendix B: Sources

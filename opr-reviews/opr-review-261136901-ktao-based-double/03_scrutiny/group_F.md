@@ -105,7 +105,7 @@ Passages re-read: Abstract; pp. 2–3; p. 8; p. 9 (Notes).
 
 **Strongest reading.** The results are a step toward few-electron oxide double dots.
 
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Blocked by:** E-03
@@ -122,6 +122,6 @@ Passages re-read: Abstract; pp. 2–3; p. 8; p. 9 (Notes).
 
 ## Group F summary
 
-- Verdicts: 1 Supported, 3 Partially Supported, 3 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 1 Supported, 4 Partially Supported, 2 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: none
-- Registry changes made in this phase: none (ref. [45] added to the Phase 4 reading list because F-03 turns on it)
+- Registry changes made in this phase: F-02 reclassified as not headline and F-06 verdict revised in Phase 7 (see 07_verification.md); ref. [45] added to the Phase 4 reading list because F-03 turns on it)
