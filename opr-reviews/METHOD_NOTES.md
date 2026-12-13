@@ -18,3 +18,5 @@ Observations so far:
 - Agent self-corrections repeatedly found: wrong DOIs it entered, misquoted figure values, wrong page numbers.
 - run.json/prompt.md record batch context only roughly ("batch of 10" in rounds 1-2).
 - An agent wrote a made-up author name in Phase 1 (2611.37817) and fixed it later; the method has no check that review-side author names come from a fetched record.
+- Review dates: brief4 hardcodes 2026-12-12; reviews started on later days record the wrong date. Fix: take date from the system at run time.
+- Retraction checks run only on the paper's references; a review's own outside sources are checked late (one retracted source caught only in Phase 7 of 2611.16234). Run notices on the review's sources in Phase 4.
