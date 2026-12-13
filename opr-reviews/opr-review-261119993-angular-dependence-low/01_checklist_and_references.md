@@ -67,10 +67,10 @@ Card items dropped as plainly not applicable: T-MAGNETOMETRY 2 (substrate backgr
 | P-39 | Is variation related to measured sample properties (shape)? | T-REPRODUCIBILITY 3 | Sample-shape dependence acknowledged p. 7 |
 | P-40 | Are preparation details sufficient? | T-REPRODUCIBILITY 4 | CVT growth, by citation |
 | P-41 | Is the comparison with other labs' results set against their conditions? | T-REPRODUCIBILITY 6 | [14], [24], [17] comparisons |
-| AH-1 | Is the identification of the CCW gyration mode based on its frequency position below the ±Q modes, its field dependence, and its appearance only after nucleation protocols, as established for Cu2OSeO3? Benchmark: [27] Aqeel et al., PRL 126, 017202 (2021); [32] Schwarze et al., Nat. Mater. 14, 478 (2015). | ad hoc | Sec. III.C |
-| AH-2 | Is the excitation-field geometry (in-plane vs out-of-plane components relative to the static field) stated, given that CCW and ±Q modes couple to transverse fields and the breathing mode to longitudinal ones? Benchmark: [32]. | ad hoc | Sec. II.B, p. 6 |
-| AH-3 | Is the spectral weight compared at matched fields and normalised to account for changing coupling with angle, before reading it as a volume-fraction proxy? Benchmark: [27], [29] Lee et al., JPCM 34, 095801 (2022). | ad hoc | Fig. 5, Sec. IV.B |
-| AH-4 | Is the field-cycling protocol (amplitude, number, rate, Hcyc relative to boundaries) specified and comparable across angles? Benchmark: [29]; [14] Chacon et al., Nat. Phys. 14, 936 (2018). | ad hoc | Sec. II.B |
+| AH-1 | Is the identification of the CCW gyration mode based on its frequency position below the ±Q modes, its field dependence, and its appearance only after nucleation protocols, as established for Cu2OSeO3? Benchmark: [27] Aqeel et al., PRL 126, 017202 (2021) (C-003); [32] Schwarze et al., Nat. Mater. 14, 478 (2015) (C-008). | ad hoc | Sec. III.C |
+| AH-2 | Is the excitation-field geometry (in-plane vs out-of-plane components relative to the static field) stated, given that CCW and ±Q modes couple to transverse fields and the breathing mode to longitudinal ones? Benchmark: [32] (C-008). | ad hoc | Sec. II.B, p. 6 |
+| AH-3 | Is the spectral weight compared at matched fields and normalised to account for changing coupling with angle, before reading it as a volume-fraction proxy? Benchmark: [27] (C-003), [29] Lee et al., JPCM 34, 095801 (2022) (C-004). | ad hoc | Fig. 5, Sec. IV.B |
+| AH-4 | Is the field-cycling protocol (amplitude, number, rate, Hcyc relative to boundaries) specified and comparable across angles? Benchmark: [29] (C-004); [14] Chacon et al., Nat. Phys. 14, 936 (2018) (C-001). | ad hoc | Sec. II.B |
 
 No user concerns (standard review).
 
