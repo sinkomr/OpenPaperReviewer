@@ -15,7 +15,7 @@ Groups: A samples and setup; B nuclear-spin-limited coherence; C dimensionality 
 - **Checklist items:** P-33, P-34
 
 ### A-02
-- **Text (verbatim):** "flakes of varying thicknesses are then exfoliated onto a silicon substrate (Table I)." with "irradiated at different fluences to control the V_B^− defect density [42–46]"
+- **Text (verbatim):** "neutron irradiated at different fluences to control the V_B^− defect density [42–46]; flakes of varying thicknesses are then exfoliated onto a silicon substrate (Table I)."
 - **Location:** main p. 2; SM I.A
 - **Type:** method
 - **Tier:** 1, standard sample preparation

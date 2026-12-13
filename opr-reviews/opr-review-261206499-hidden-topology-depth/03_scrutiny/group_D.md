@@ -30,7 +30,7 @@ Re-read before writing: Sec. II E (p. 4), Sec. III C (pp. 7–8), Fig. 5; Wang e
 
 **Claim (verbatim).** "D is varied from 0 to 1 mJ/m2 in 20 equally spaced steps, while Ku = 1.68 × 10^5 J/m3 is held fixed." (Sec. II E, p. 4)
 
-**Internal evidence.** Fig. 5(b,c) plots 12 points, at a spacing of about 0.05 mJ/m², from 0 to about 0.55–0.6 mJ/m². The text quotes results "at D = 0.6 mJ/m2". Nothing is shown or said for 0.6 < D ≤ 1 mJ/m², which by the stated spacing is 8 of the 20 runs. "20 equally spaced steps" from 0 to 1 also implies 21 values (or a step of 1/19), which is ambiguous. One likely explanation, that above about 0.6 mJ/m² the bubble at this field expands, deforms into a strip or leaves the axisymmetric form so the fit fails, is consistent with the growth of R in Fig. 5(b). It is not stated, and if true it is a result worth reporting.
+**Internal evidence.** Fig. 5(b,c) plots 12 points, at a spacing of about 0.05 mJ/m², from 0 to about 0.55–0.6 mJ/m². The text quotes results "at D = 0.6 mJ/m2". Nothing is shown or said for 0.6 < D ≤ 1 mJ/m², which by the stated spacing is about eight or nine of the runs. "20 equally spaced steps" from 0 to 1 also implies 21 values (or a step of 1/19), which is ambiguous. One likely explanation, that above about 0.6 mJ/m² the bubble at this field expands, deforms into a strip or leaves the axisymmetric form so the fit fails, is consistent with the growth of R in Fig. 5(b). It is not stated, and if true it is a result worth reporting.
 
 **Literature.** Not applicable.
 
