@@ -2,7 +2,7 @@
 
 Done in a fresh context: no. This run had no tool for spawning sub-agents, so every phase, including this one, was run by the same agent (SKILL.md allows a single-agent run). To compensate, sources were re-opened and numbers recomputed from the paper rather than from earlier notes.
 Web access: yes
-Resumed run: no (the output folder did not exist at start).
+Resumed run: no (the output folder did not exist at start). A message from the orchestrating session arrived after Phase 7 was finished. It said a usage-limit interruption had happened and asked the run to continue from Phase 4 using the saved files. When it arrived, every phase file (00 to 07, all five 04_references files, claims.json and citations.json) was already written and the validator had passed. So no phase was redone and nothing was changed except this note.
 
 ## 1. Sources
 
