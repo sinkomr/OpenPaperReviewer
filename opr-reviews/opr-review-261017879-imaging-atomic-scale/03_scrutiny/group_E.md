@@ -28,7 +28,7 @@ Re-read: pp. 4–5 (Discussion), Fig. 2(a) profile, Fig. 2(f), Fig. 3.
 
 **Internal evidence.** The interlayer distance ≈0.6 nm agrees with the step height in Fig. 2(a) and with c/2 ≈ 0.59 nm [C-001]. The paper introduces the mechanism as "one possible scenario" but then states it as fact.
 
-**Literature.** The abstract of [25] [C-005] concerns critical currents and pinning in thin NbS2 flakes; it does not state a c-axis coherence length, and the full text could not be reached, so the ≈2 nm value is unverified. Even if it is right for bulk 2H-NbS2, the cited value is for 2H-NbS2, whereas here NbS2 is a monolayer-like 1H layer between SnS layers, and [18] finds 2D superconductivity in this compound [C-002]. The c-axis coherence length of the misfit compound itself (obtainable from out-of-plane and in-plane Hc2) is the relevant quantity and is not used. The Guillamón et al. STM work [22] confirms bulk 2H-NbS2 superconducts [C-007]; SnS is a semiconductor in bulk ([23], [24], not opened; nothing here turns on them).
+**Literature.** The abstract of [25] [C-005] concerns critical currents and pinning in thin NbS2 flakes; it does not state a c-axis coherence length, and the full text could not be reached, so the ≈2 nm value is unverified. Even if it is right for bulk 2H-NbS2, the cited value is for 2H-NbS2, whereas here NbS2 is a monolayer-like 1H layer between SnS layers, and [18] finds 2D superconductivity in this compound [C-002]. The c-axis coherence length of the misfit compound itself (obtainable from out-of-plane and in-plane Hc2) is the relevant quantity and is not used. The Guillamón et al. STM work [22] confirms bulk 2H-NbS2 superconducts [C-007]; SnS is a semiconductor in bulk ([23], [24] [C-013, C-014], not opened; nothing here turns on them).
 
 **Alternatives.** Tunnelling through SnS into NbS2 (E-01). Intrinsic metallicity of SnS in the misfit due to charge transfer [C-003] could also let the layer carry pairing without proximity from a distant source.
 
@@ -45,7 +45,7 @@ Re-read: pp. 4–5 (Discussion), Fig. 2(a) profile, Fig. 2(f), Fig. 3.
 
 ### E-03: Bulk 2H-NbS2 has no static long-range CDW
 
-**Check.** [27], read in full (arXiv:1801.08617) [C-006], describes NbS2 as "often considered as the archetypal compound that does not have a charge density wave" and finds only "extremely weak" diffuse satellites attributed to local 1T-like environments. [22], read in full (arXiv:0807.1809) [C-007], finds no CDW in STM on 2H-NbS2. [26] was not opened. Supported as worded ("static long-range").
+**Check.** [27], read in full (arXiv:1801.08617) [C-006], describes NbS2 as "often considered as the archetypal compound that does not have a charge density wave" and finds only "extremely weak" diffuse satellites attributed to local 1T-like environments. [22], read in full (arXiv:0807.1809) [C-007], finds no CDW in STM on 2H-NbS2. [26] [C-012] was not opened. Supported as worded ("static long-range").
 
 - **Verdict:** Supported
 - **Severity:** none

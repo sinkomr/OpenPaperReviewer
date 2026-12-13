@@ -72,7 +72,7 @@ Re-read: §III.B.1–2 (pp. 3–6), Fig. 4 (p. 4, panel (a) zoomed at 250 dpi), 
 
 ### C-05: HoAlGe metamagnetic transitions in all three directions
 
-**Claim (verbatim).** "Fig. 6(a) shows magnetization … for B ∥ a, where MMTs at 1.8 K with significant hysteresis are observed on the slopes of the M (B) curves near 1.7 T, 2.7 T, and 3.5 T, whereas B ∥ b and B ∥ c show such MMTs above 5 T of magnetic field." (§III.B.2, p. 6)
+**Claim (verbatim).** "… for B ∥ a, where MMTs at 1.8 K with significant hysteresis are observed on the slopes of the M (B) curves near 1.7 T, 2.7 T, and 3.5 T, whereas B ∥ b and B ∥ c show such MMTs above 5 T of magnetic field." (§III.B.2, p. 6)
 
 **Internal evidence.** Fig. 6(a), 1.8 K: M ≈ 0 up to ≈ 1.4 T, then steps at ≈ 1.4, ≈ 2.5 and ≈ 3.2 T; the plotted fields are 0.2–0.3 T below the quoted ones (perhaps a different criterion). Fig. 6(b): hysteretic steps at ≈ 6.7 and ≈ 10.5 T. Fig. 6(c): a step near 5 T (and a tiny feature near 0.3 T). Hysteresis is plain for B ∥ b; for B ∥ a it is small at the plotted scale.
 

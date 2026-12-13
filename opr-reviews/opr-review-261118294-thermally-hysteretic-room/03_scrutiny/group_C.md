@@ -110,7 +110,15 @@ Values read from the figures (5 mA): rho_bb at 340 K is about 33.5 mΩ cm on war
 
 ### C-07: χ hysteresis similar to V2ω and rho hysteresis
 
-**Check.** Fig. 4(a) and Fig. S5 show χabb and χaaa hysteretic above about 250 K, as stated. The hysteresis is opposite in sense to that of V2ω (|χ| larger on cooling, |V2ω| larger on warming), and χabb also differs between branches at 100-160 K, outside the rho_bb loop; "similar" holds only in that loops exist. χ rests on the ρa ≈ ρb assumption (A-05).
+**Claim (verbatim).** "Both χabb and χaaa exhibit pronounced thermal hysteresis behaviors above about 250 K, similar to those hysteresis of V2ω(T) and ρbb(T)." (p. 3)
+
+**Internal evidence.** Fig. 4(a) and Fig. S5 show χabb and χaaa hysteretic above about 250 K, as stated. The hysteresis is opposite in sense to that of V2ω (|χ| larger on cooling, |V2ω| larger on warming; see C-04), and χabb also differs between branches at 100-160 K, outside the rho_bb loop. χ rests on the ρa ≈ ρb assumption (A-05).
+
+**Literature.** Not needed.
+
+**Alternatives.** An anisotropic ρaa hysteresis different from ρbb would change χ (A-05).
+
+**Strongest reading.** χ is hysteretic above about 250 K; it is "similar" to V2ω and rho only in that loops exist, and its sense is reversed relative to V2ω.
 
 - **Verdict:** Partially Supported
 - **Severity:** Minor

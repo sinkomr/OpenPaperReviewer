@@ -27,7 +27,7 @@ Re-read: p. 4, Figs. 3(b,c) and 4 (pages 12–13). Reviewer calculation: thermal
 
 **Internal evidence.** The fitted curves follow the data in Figs. 3(b,c). The paper does not give the other fit parameters (broadening Γ, the temperature used, any fixed parameters), the fitting range, or what the ± represents (P-20, P-21). Reviewer calculation: for Δ = 0.33 meV at T = 2.0 K, the zero-bias conductance would be ≈0.51 for Γ ≈ 0, ≈0.65 for Γ = 0.1 meV and ≈0.78 for Γ = 0.25 meV; matching the observed ≈0.80 with a coherence peak ≈1.03 needs Γ ≈ 0.25 meV (Γ/Δ ≈ 0.8) at 2.0 K, or an effective temperature of ≈2.5–3 K with Γ ≈ 0.1–0.2 meV. In this regime Δ, Γ and T are strongly correlated in a fit; the absolute Δ depends on which were fixed. The *equality* of the two gaps does not depend on this, because the two raw spectra are alike.
 
-**Literature.** Dynes broadening is the standard phenomenological model [21] (not opened in this run; nothing here turns on it).
+**Literature.** Dynes broadening is the standard phenomenological model [21] [C-011] (not opened in this run; nothing here turns on it).
 
 **Alternatives.** A different effective temperature or broadening would shift both values together.
 

@@ -195,7 +195,7 @@ Groups: A samples and structure; B susceptibility and transition temperatures; C
 - **Checklist items:** P-6, P-26
 
 ### C-05
-- **Text (verbatim):** "Fig. 6(a) shows magnetization as a function of the field at different temperatures between 1.8-20 K for B ∥ a, where MMTs at 1.8 K with significant hysteresis are observed on the slopes of the M (B) curves near 1.7 T, 2.7 T, and 3.5 T, whereas B ∥ b and B ∥ c show such MMTs above 5 T of magnetic field."
+- **Text (verbatim):** "… for B ∥ a, where MMTs at 1.8 K with significant hysteresis are observed on the slopes of the M (B) curves near 1.7 T, 2.7 T, and 3.5 T, whereas B ∥ b and B ∥ c show such MMTs above 5 T of magnetic field."
 - **Location:** §III.B.2, p. 6; Fig. 6
 - **Type:** observation
 - **Tier:** 2
