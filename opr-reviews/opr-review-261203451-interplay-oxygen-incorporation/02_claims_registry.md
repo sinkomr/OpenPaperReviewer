@@ -157,7 +157,7 @@ Six groups, 45 claims (44 at first registration; D-05 was split into D-05 and D-
 - **Checklist items:** P-31
 
 ### C-03
-- **Text (verbatim):** "LCO_200 exhibits the strongest FM behavior, reaching a saturation magnetization (Ms) of 1.1 μB/u.c. ... In contrast, LCO_0 and LCO_400 display much weaker saturation magnetizations (0.65 μB/u.c. and 0.8 μB/u.c., respectively)."
+- **Text (verbatim):** "LCO_200 exhibits the strongest FM behavior, reaching a saturation magnetization (Ms) of ∼1.1 μB/u.c. ... In contrast, LCO_0 and LCO_400 display much weaker saturation magnetizations (∼0.65 μB/u.c. and ∼0.8 μB/u.c., respectively)."
 - **Location:** p. 7, Fig. 6b, d
 - **Type:** quantity
 - **Tier:** 2, the values carry the magnetic comparison
@@ -177,7 +177,7 @@ Six groups, 45 claims (44 at first registration; D-05 was split into D-05 and D-
 - **Checklist items:** P-50, P-3
 
 ### C-05
-- **Text (verbatim):** "reaching a saturation magnetization (Ms) of 1.1 μB/u.c. (Fig. 6 (b)), closely matching previously reported values for the LCO films under identical strain conditions."
+- **Text (verbatim):** "reaching a saturation magnetization (Ms) of ∼1.1 μB/u.c. (Fig. 6 (b)), closely matching previously reported values for the LCO films under identical strain conditions."
 - **Location:** p. 7
 - **Type:** comparison
 - **Tier:** 1, comparison with literature

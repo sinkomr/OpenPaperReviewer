@@ -8,7 +8,7 @@ Passages re-read: Experimental (p. 2), Fig. 1 (p. 3), Fig. 2 (p. 4), Fig. 5a–b
 
 **Internal evidence.** Two pieces. (1) Nominal: the La/Co flux ratio was kept the same, calibrated in situ by QCM (p. 2); no calibration uncertainty is given. (2) Measured: after each spectrum is scaled by its La 4d area, the Co 3p areas are comparable (Fig. 5b). The Co 3p curves overlap within their noise, which supports the same surface La/Co ratio to within roughly 10 %, read from the figure. No ratio, sensitivity factor or uncertainty is reported (P-39). XPS samples a few nm of a ~30 nm film (P-23). The author contributions say that "N.B.B. performed chemical analysis of the films composition by inductively coupled plasma mass spectrometry (ICP-MS)", and the acknowledgements thank colleagues for SEM-EDX and RBS measurements. No result from any of these bulk-sensitive methods appears in the paper or the SI.
 
-**Literature.** No reference is cited for this. Cation non-stoichiometry in LCO films is known to change c and the magnetism. The paper's own ref. 12 ("Manipulation of the Ferromagnetism in LaCoO3 Thin Films Through Cation-Stoichiometric Engineering", record checked only) shows that this matters here.
+**Literature.** No reference is cited for this. Cation non-stoichiometry in LCO films is known to change c and the magnetism. The paper's own ref. 12 ("Manipulation of the Ferromagnetism in LaCoO3 Thin Films Through Cation-Stoichiometric Engineering", record checked only) shows that this matters here [C-007].
 
 **Alternatives.** A small change in La/Co, or a difference confined below the XPS depth, would also change cOOP, Ms and ρ. Surface-sensitive XPS does not exclude it. An RBS or ICP-MS result would.
 

@@ -2,6 +2,8 @@
 
 50 claims in 7 groups. Page numbers are those printed on the PDF pages.
 
+Headline marking follows Phase 2's rule (claims the title and abstract depend on): D-04 and G-01 to G-05. Of the Phase 0 headline list, H7 to H9 are statements from the Conclusions that elaborate the abstract's two-step claim (G-01) and are registered as supporting claims (B-08, E-05, F-07, F-08, F-10, F-11, F-12); H10, the abstract's closing outlook sentence, is registered as G-06 and not marked headline because no finding of the abstract rests on it.
+
 ## Group A: Samples and preparation
 
 ### A-01
@@ -137,7 +139,7 @@
 - **Location:** Discussion, p. 10; Fig. 6c,d; Conclusions p. 13 ("The layer orientation is preserved, (001) hex ∥ {111} fcc")
 - **Type:** interpretation
 - **Tier:** 2, orientation relationship from new data
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Fig. 2d–i, S3, Fig. 6; XRD texture (Fig. 3b)
 - **References cited for it:** [36], [50], [51]
 - **Supplementary material:** partly needed, available
@@ -335,7 +337,7 @@
 - **Location:** p. 9; Conclusions p. 13 ("the carrier population changes without any change of crystal symmetry")
 - **Type:** interpretation
 - **Tier:** 2, carries the second stage
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Fig. 5c vs Fig. 3c, S4c
 - **Depends on:** F-02
 - **Supplementary material:** not needed
@@ -411,7 +413,7 @@
 - **Location:** Discussion, p. 12; Conclusions p. 13 ("CuSe begins 40 °C later than CuS")
 - **Type:** comparison
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** C-01, C-06 (XRD onsets 200 vs 240 °C)
 - **Depends on:** A-05
 - **Supplementary material:** partly needed, available
@@ -422,7 +424,7 @@
 - **Location:** Discussion, p. 12; Conclusions p. 13
 - **Type:** interpretation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** F-07; bond energies [16]; boiling points [55]
 - **References cited for it:** [16], [55]
 - **Depends on:** F-07, A-05
@@ -445,7 +447,7 @@
 - **Location:** Discussion, pp. 12–13; Conclusions p. 13 ("The cubic lattice expands faster than thermal expansion allows … which we attribute to further chalcogen loss.")
 - **Type:** interpretation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** B-06, C-07, XRD (220) shift 1.3%; Fig. S7 (not supplied)
 - **References cited for it:** [8], [41], [42], [56], [57]
 - **Depends on:** B-06
@@ -457,7 +459,7 @@
 - **Location:** Conclusions, p. 13
 - **Type:** quantity
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** D-06 (EDS, CuS only); product stoichiometry Cu1.8E assumed
 - **Depends on:** D-06, B-08
 - **Supplementary material:** fully needed, available (Fig. S6)
@@ -468,7 +470,7 @@
 - **Location:** Conclusions, p. 13; Discussion p. 10 (reaction equation)
 - **Type:** interpretation
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** charge-balance argument; equation p. 10
 - **References cited for it:** [11], [12], [45], [47], [52], [53], [54]
 - **Depends on:** D-05, F-11
@@ -536,7 +538,7 @@
 - **Location:** Abstract p. 1; Introduction p. 3
 - **Type:** significance
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** asserted without evidence
 - **Supplementary material:** not needed
 - **Checklist items:** P-12
@@ -582,4 +584,4 @@ Added as main outside support for claims: [30] Hu 2024 and [31] Rivest 2011 (F-0
 
 ## Interim note (Phase 2 report)
 
-50 claims in 7 groups (A 5, B 8, C 7, D 6, E 5, F 12, G 7), 14 headline. Cards: the seven core cards plus CL-PHASE-TRANSITIONS, T-ELECTRON-MICROSCOPY, T-ANALYTICAL-EM, T-XRD, T-VIBRATIONAL-SPECTROSCOPY, T-OPTICAL-SPECTROSCOPY, T-NANOCRYSTAL-SYNTHESIS, T-IMAGE-ANALYSIS, T-REPRODUCIBILITY-ACROSS-SAMPLES, T-SAMPLE-ENVIRONMENT. Reading list as above. Missing supplementary item: Figure S7 (expansion fits; ⟨112⟩ view), and the FFT script. The run is automated, so this is recorded here and in the final report rather than sent mid-run.
+50 claims in 7 groups (A 5, B 8, C 7, D 6, E 5, F 12, G 7), 6 headline (D-04, G-01 to G-05). Cards: the seven core cards plus CL-PHASE-TRANSITIONS, T-ELECTRON-MICROSCOPY, T-ANALYTICAL-EM, T-XRD, T-VIBRATIONAL-SPECTROSCOPY, T-OPTICAL-SPECTROSCOPY, T-NANOCRYSTAL-SYNTHESIS, T-IMAGE-ANALYSIS, T-REPRODUCIBILITY-ACROSS-SAMPLES, T-SAMPLE-ENVIRONMENT. Reading list as above. Missing supplementary item: Figure S7 (expansion fits; ⟨112⟩ view), and the FFT script. The run is automated, so this is recorded here and in the final report rather than sent mid-run.

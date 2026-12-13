@@ -20,7 +20,7 @@ Passages re-read: pp. 7–8; Fig. 6 (Fig. 6c also at 250 dpi); Fig. S5 and SI p.
 
 ### C-03: Ms values 1.1, 0.65, 0.8 μB/u.c.
 
-**Claim (verbatim).** "LCO_200 exhibits the strongest FM behavior, reaching a saturation magnetization (Ms) of 1.1 μB/u.c. ... In contrast, LCO_0 and LCO_400 display much weaker saturation magnetizations (0.65 μB/u.c. and 0.8 μB/u.c., respectively)." (p. 7)
+**Claim (verbatim).** "LCO_200 exhibits the strongest FM behavior, reaching a saturation magnetization (Ms) of ∼1.1 μB/u.c. ... In contrast, LCO_0 and LCO_400 display much weaker saturation magnetizations (∼0.65 μB/u.c. and ∼0.8 μB/u.c., respectively)." (p. 7)
 
 **Internal evidence.** Read from Fig. 6b at 5 T: ~1.12, ~0.66 and ~0.78 μB/u.c. The figure agrees with the text. Converting Fig. S5d (emu/cm3) with the 57.43 Å3 cell: 175 emu/cm3 ≈ 1.08 μB/u.c., so the two figures are consistent. Not stated: how the STO diamagnetic background was removed, the film area and thickness used for normalisation, and any uncertainty (P-29, P-30, P-3). A ±5 % thickness error (XRR gives "~30 nm") moves every Ms by ±5 %. That does not change the ordering. The high-field slopes in Fig. 6b are small, consistent with a linear background having been subtracted.
 
@@ -47,7 +47,7 @@ Passages re-read: pp. 7–8; Fig. 6 (Fig. 6c also at 250 dpi); Fig. S5 and SI p.
 
 ### C-05: Ms "closely matching" previously reported values
 
-**Claim (verbatim).** "reaching a saturation magnetization (Ms) of 1.1 μB/u.c. (Fig. 6 (b)), closely matching previously reported values for the LCO films under identical strain conditions." (p. 7, ref. 1)
+**Claim (verbatim).** "reaching a saturation magnetization (Ms) of ∼1.1 μB/u.c. (Fig. 6 (b)), closely matching previously reported values for the LCO films under identical strain conditions." (p. 7, ref. 1)
 
 **Internal evidence.** Ms = 1.1 μB/u.c. is measured (C-03). The only source cited for the comparison is ref. 1.
 
