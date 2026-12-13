@@ -84,14 +84,12 @@ The Supporting Information (pp. S1–S25) is included in the reviewed PDF, with 
 3. Cubic (La,Th)H10 "reaches onset Tc = 232 K at 134 GPa" (abstract; title; Fig. 5a) — tier 2.
 4. "Superconductivity was verified by two independent methods: electrical resistance and contactless radio-frequency measurements under applied magnetic fields" (abstract; conclusions) — tier 2.
 5. Pulsed-current Jc(T) gives "a single superconducting gap within s-wave model: Δ(0) = 37 ± 4.5 meV and 2Δ(0)/kTc = 4.9 ± 0.6" in P63/mmc-(La,Th)H9 at 173 GPa (abstract; Fig. 3d) — tier 2.
-6. "a record-high pulsed current of 380 mA" (abstract) — tier 2.
-7. Tc of XH10 "higher than in the Ce-containing analogues at similar pressures"; "increase of the onset critical temperature by 20-40 K" (conclusions; p. 7) — tier 2.
-8. fcc XH10 persists on decompression to 93–95 GPa and XH9 to ~90 GPa (conclusions; Fig. 1e) — tier 1–2.
-9. Side phases: nanocrystalline I4/mmm-(La,Th)H4 (5–6 nm), (La,Th)H6, hP13/cF80/A15 XH5.75–6.25, possible XH16 (abstract) — tier 2.
-10. XH5.75–6.25 phases "Tc ≈ 83 K at 70-80 GPa" (abstract; Fig. 4e) — tier 2.
-11. Possible (La,Th)H16 "responsible for a strong signal in RF transmission near 253 K" (conclusions) — tier 3 (would exceed the Tc of LaH10 at that pressure).
-12. La2Th/La3Th films "air-stable for hours" (abstract "relatively air-stable"; conclusions) — tier 1.
-13. Empirical bound max Tc ≈ 2P and "superhydrides cannot be stabilized at pressures below 70 GPa while maintaining a critical temperature well above 140 K" (discussion) — tier 2.
+6. Tc of XH10 "higher than in the Ce-containing analogues at similar pressures" (conclusions) — tier 2.
+7. fcc XH10 persists on decompression to 93–95 GPa and XH9 to ~90 GPa (conclusions; Fig. 1e) — tier 2.
+8. Side phases: nanocrystalline I4/mmm-(La,Th)H4 (5–6 nm), (La,Th)H6, hP13/cF80/A15 XH5.75–6.25, possible XH16 (abstract) — tier 1–2.
+9. XH5.75–6.25 phases "Tc ≈ 83 K at 70-80 GPa" (abstract; Fig. 4e) — tier 2.
+
+Statements in the abstract that qualify rather than carry it ("relatively air-stable" alloys, "record-high pulsed current") are registered as non-headline claims. Other notable conclusions: possible (La,Th)H16 "responsible for a strong signal in RF transmission near 253 K" (conclusions, tier 3); the empirical bound max Tc ≈ 2P and the statement that superhydrides "cannot be stabilized at pressures below 70 GPa while maintaining a critical temperature well above 140 K" (discussion, tier 2).
 
 ## 9. Open questions
 

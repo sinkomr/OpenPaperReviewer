@@ -84,13 +84,12 @@ Data: an OSF storage link on the title page, with no statement of what it contai
 | H2 | Annealing gives more metallic-like R(T) | Abstract; Sec. 3.5; Fig. 7 | 2 |
 | H3 | Annealing changes TDW only slightly | Abstract; Sec. 3.5; Fig. 7 | 2 |
 | H4 | Tb and Dy samples develop long-range magnetic order below ~13 and ~11 K | Abstract; Secs. 3.3–3.4; Figs. 4–6 | 2 |
-| H5 | The order is antiferromagnetic (spin-flop-like transitions at ~1.1 and 0.8 T) | Intro; Sec. 3.3; Fig. 4 | 2 |
+| H5 | Spin-flop-like transitions at ~1.1 and 0.8 T in the Tb and Dy samples | Intro; Sec. 3.3; Fig. 4 | 2 |
 | H6 | The order belongs to the Amam-327 phase, not an impurity | Sec. 3.4; Figs. 5–6 | 2 |
 | H7 | Annealing strongly suppresses the magnetic signatures | Abstract; Sec. 3.6; Fig. 8 | 2 |
 | H8 | The suppression is possibly associated with the structural modifications | Abstract; Sec. 3.6 | 2 |
 | H9 | Tb and Dy differ from Pr, Nd, Sm, which do not introduce magnetic ordering | Abstract; Sec. 4 | 2 |
 | H10 | La3-xTbxNi2O7 and La3-xDyxNi2O7 are promising platforms for MO / pressure-SC interplay | Abstract; Sec. 5 | 2 |
-| H11 | Tb and Dy give the strongest per-Ln suppression of θNi-O-Ni to date | Sec. 3.4; Table 1 | 2 |
 
 ## 9. Open questions
 
