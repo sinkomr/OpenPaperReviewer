@@ -66,10 +66,10 @@ Dropped card items: T-STM-STS 6 (tip-induced band bending; Nb is a metal), T-STM
 | P-40 | Is the model from Q0 to Rs (geometry factor) and from Rs(T) to Δ stated? | T-CIRCUIT-QED 6 | Eq. (5), Fig. 1b |
 | P-41 | How long were PCT samples left to equilibrate at 1.8 K and in the 85 K hold? | T-CRYOGENICS-THERMOMETRY 7 | p. 7 |
 | P-42 | Are bake pressures stated for the coupons as for the cavities? | T-VACUUM-SURFACES 1 | Section II |
-| P-43 | Is the Rs(T) fit form standard: the BCS surface resistance has a prefactor ∝ ω²/T (and a mean-free-path dependence) in front of exp(−Δ/kBT); omitting the 1/T changes the fitted Δ. Benchmark: Gurevich, Supercond. Sci. Technol. 30, 034004 (2017) [paper ref. 30]; H. Padamsee, RF Superconductivity (Wiley, 2009) [paper ref. 18]. | ad hoc | Eq. (5), Table I |
-| P-44 | Is the HFQS onset field defined by a stated criterion, and is EMAX of a cavity without HFQS treated as a censored (lower-bound) onset value? Benchmark: Ciovati et al., Phys. Rev. ST Accel. Beams 13, 022002 (2010) [paper ref. 4]. | ad hoc | Table I, Fig. 13 |
-| P-45 | Is the Bpk/Eacc ratio of the cavity shape stated (4.26 mT per MV/m for TESLA)? Benchmark: Aune et al., Phys. Rev. ST Accel. Beams 3, 092001 (2000). | ad hoc | p. 12, Fig. 13 |
-| P-46 | Is the cooldown rate through 75–150 K of each cavity and each coupon stated, since hydride formation depends on it? Benchmark: Knobloch, AIP Conf. Proc. 671, 133 (2003) [paper ref. 13]. | ad hoc | Section II, p. 7 |
+| P-43 | Is the Rs(T) fit form standard: the BCS surface resistance has a prefactor ∝ ω²/T (and a mean-free-path dependence) in front of exp(−Δ/kBT); omitting the 1/T changes the fitted Δ. Benchmark: Gurevich & Kubo, Phys. Rev. B 96, 184515 (2017), Eq. (85) [paper ref. 17], opened in Phase 4 (C-001). | ad hoc | Eq. (5), Table I |
+| P-44 | Is the HFQS onset field defined by a stated criterion, and is EMAX of a cavity without HFQS treated as a censored (lower-bound) onset value? Benchmark: Ciovati et al., Phys. Rev. ST Accel. Beams 13, 022002 (2010) [paper ref. 4]; record only, so this item is unverified judgement. | ad hoc | Table I, Fig. 13 |
+| P-45 | Is the Bpk/Eacc ratio of the cavity shape stated (4.26 mT per MV/m for TESLA)? Benchmark: Aune et al., Phys. Rev. ST Accel. Beams 3, 092001 (2000), opened in Phase 4 (C-013). | ad hoc | p. 12, Fig. 13 |
+| P-46 | Is the cooldown rate through 75–150 K of each cavity and each coupon stated, since hydride formation depends on it? Benchmark: Sung et al., Sci. Rep. 14, 26916 (2024) [paper ref. 12], opened in Phase 4 (C-006), on hydride formation below ~150 K during cooling. | ad hoc | Section II, p. 7 |
 
 ## Part B: Reference triage
 
@@ -96,7 +96,7 @@ Record checks were made with `scripts/verify_citations.py` on 22 references that
 | [15] Groll et al., RSI 86, 095111 (2015) | Basis of the PCT method | pp. 2 | matches (DOI 10.1063/1.4931066; the paper gives no DOI) | none | medium |
 | [16] Dynes et al., PRL 41, 1509 (1978) | Basis of the Dynes model | p. 2 | matches | none | low (standard) |
 | [26] MacVicar, PRB 2, 97 (1970) | Source of a number (Nb gap 1.4–1.6 meV) | p. 4 | matches | none | low |
-| [11] Proslier et al., APL 92 (2008) | Background: magnetic impurities; prior PCT on cavity-grade Nb, relevant to novelty | p. 1 | matches | none | medium (novelty of "first direct evidence") |
+| [11] Proslier et al., APL 92, 212505 (2008) | Background: magnetic impurities; prior PCT on cavity-grade Nb, relevant to novelty | p. 1 | matches | none | medium (novelty of "first direct evidence") |
 | [8] Matricon & Saint-James (1967) | Source of a number (HSH = 1.2 HC) | p. 1 | matches (found by search) | none | low |
 
 Background, low priority (record checked where an identifier exists, all match unless named): [1], [2], [4], [9], [19], [20]; not checked (no identifier): [10], [18], [24] (found in INSPIRE, DOI 10.18429/JACoW-SRF2019-TUP061), [25].
