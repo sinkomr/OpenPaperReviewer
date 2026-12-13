@@ -70,6 +70,10 @@ What would resolve it: repeat the comparison with the crystal flipped so the pro
 - Laser heating at 350 W/cm2 during the temperature series is not checked (D-02, D-03).
 - Cosmetic: "Phys. Chem. Lett." for J. Phys. Chem. Lett. in Refs. [5], [14], [40]; Ref. [19] lacks a year; Ref. [40] title "ts relation"; "Fog. 1" (Sec. VII); the garbled sentence "Thus, we means that" around Eq. (8); two sections titled Conclusions (VIII, IX).
 
+## 5. Concerns raised at intake
+
+None (standard review).
+
 ## 6. References
 
 - Supports: Ref. [7] [C-002] is accurately summarized (F-03). Ref. [29] [C-005] gives the g-factor ranges used (B-01).
