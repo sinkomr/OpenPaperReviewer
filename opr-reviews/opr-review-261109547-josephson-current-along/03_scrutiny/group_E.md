@@ -122,7 +122,7 @@ No measurement connects the transport to magnetic domains: there is no domain im
 
 **Claim (verbatim).** "The conclusion on the domain walls is supported by magnetization data for small Ti2MnAl flakes." (Abstract)
 
-**Internal evidence.** The magnetization flakes weigh 4.55 and 5.81 mg (Fig. 2); a device flake of about 100 µm × 100 µm × a few µm weighs of order 0.1 mg or less, so "small flakes" are not the device flake. The data are at 80-150 K; transport at 0.03-1.4 K. The domain-wall reading of the loop is itself unsupported (A-04). At most, the magnetization makes a multidomain state in bulk flakes plausible at 80-150 K. It says nothing about domain walls in the junction region, their spacing or their orientation relative to the leads.
+**Internal evidence.** The magnetization flakes weigh 4.55 and 5.81 mg (Fig. 2); a device flake of about 100 µm × 100 µm × 2 µm weighs of order 0.1 µg (taking a density near 5 g/cm³), some 10^4-10^5 times less, so "small flakes" are not the device flake. The data are at 80-150 K; transport at 0.03-1.4 K. The domain-wall reading of the loop is itself unsupported (A-04). At most, the magnetization makes a multidomain state in bulk flakes plausible at 80-150 K. It says nothing about domain walls in the junction region, their spacing or their orientation relative to the leads.
 
 **Strongest reading.** Magnetization of mg-scale flakes at 80-150 K shows a small inverted loop that is compatible with, but does not establish, a multidomain compensated state.
 
