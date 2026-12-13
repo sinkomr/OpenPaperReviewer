@@ -66,7 +66,7 @@ Conversions used: 1 µm V^-1 = 10^-4 V^-1 cm. With ρ_bb ≈ 31-34 mΩ cm on war
 
 **Internal evidence.** The premise is not met: η is not negligibly small, but the larger term at 280-360 K on warming (D-03). The argument applies a 55 K gap to 280-400 K, where ρ_bb ≈ 10-34 mΩ cm and where the paper itself describes metallic domain boundaries and thermally excited carriers (pp. 2, 4). A "vanishingly small" Fermi-surface property would also suppress the skew-scattering term the paper relies on, since both come from carriers at the Fermi level. η also contains side-jump terms (stated on p. 4) and, in a temperature scan, a skew contribution [C-002]; it cannot be used to bound the Berry curvature dipole alone.
 
-**Literature.** [C-003] supports the 55 K gap, not a gapless-free state at 300-400 K; it reports that the gap is hysteretic with temperature.
+**Literature.** [C-003] supports the gap at 55 K; it does not show the state at 280-400 K to be free of carriers, and it reports that the gap is hysteretic with temperature.
 
 **Alternatives.** A finite BCD from thermally excited or in-gap carriers, which the paper mentions in the next sentence, would make η finite.
 
