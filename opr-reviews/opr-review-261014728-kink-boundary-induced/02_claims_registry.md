@@ -9,7 +9,7 @@
 - **Location:** Introduction, p. 2
 - **Type:** method
 - **Tier:** 1, CVD growth of FTS nanosheets is established [32]; the formation mechanism is asserted
-- **Headline:** yes
+- **Headline:** no (the abstract sentence that contains it is judged as headline claim F-02)
 - **Evidence offered in the paper:** Fig. 1(a, b); Experimental details (growth recipe). Mechanism ("stress relaxation") asserted without evidence.
 - **References cited for it:** [32], [33]
 - **Supplementary material:** not needed

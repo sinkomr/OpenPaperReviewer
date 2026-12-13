@@ -65,7 +65,7 @@
 | # | Claim (quoted) | Location | Tier |
 |---|---|---|---|
 | H1 | "we demonstrate nonreciprocal charge transport in an otherwise centrosymmetric superconductor, FeTe0.7Se0.3 (FTS), through kink boundary-induced strain engineering" | Abstract | 2 |
-| H2 | "The stress relaxation during growth generates a cusp-like kink-band boundary with asymmetric curvature" | Abstract | 1 |
+| H2 | "The stress relaxation during growth generates a cusp-like kink-band boundary with asymmetric curvature" | Abstract | 1 (registered within F-02; A-01 covers the growth statement) |
 | H3 | "producing a spatially nonuniform strain field and an effective in-plane polarity that breaks inversion symmetry" | Abstract | 2 |
 | H4 | "Pronounced nonreciprocal transport is observed under out-of-plane magnetic fields, with strong dependence on current and temperature across the superconducting transition, in contrast to the negligible response in flat nanosheets." | Abstract | 2 |
 | H5 | "These results establish that the dominant nonreciprocal response couples to Bz, consistent with previously reported behavior in intrinsic polar superconductors [11,39,40], supporting the interpretation that the asymmetric strain distribution across the kink boundary generates an effective in-plane polarity." | p. 7, Fig. 3 | 2 |
