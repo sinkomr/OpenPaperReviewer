@@ -80,7 +80,7 @@ Passages re-read: p. 3–4; Fig. 1(a)–(e) at 300 dpi; Fig. 2(a).
 
 **Internal evidence.** Not derived from the paper's own data.
 
-**Literature.** [5] [C-004], the source of the Cmcm assignment, gives a = 4.2818(14) Å, b = 17.468(6) Å, c = 4.2582(15) Å at 100 K (SI Table S1), not the values quoted. The abstracts of [9] [C-006] and [10] [C-009] do not give lattice parameters, and their full texts could not be opened (APS browser check). The quoted Cmcm numbers may come from [9]; this could not be verified. The substantive point, that a and c are nearly equal and the two cells are almost the same size, holds with [5]'s values too (a − c = 0.024 Å, 0.56 %, versus 0.005 Å quoted).
+**Literature.** [5] [C-004], the source of the Cmcm assignment, gives a = 4.2818(14) Å, b = 17.468(6) Å, c = 4.2582(15) Å at 100 K (SI Table S1), not the values quoted. The abstracts of [9] [C-006] and [10] [C-009] do not give lattice parameters, and their full texts could not be opened (APS browser check). The quoted Cmcm numbers may come from [9]; this could not be verified. The substantive point, that a and c are nearly equal and the two cells are almost the same size, holds with [5]'s values too (a − c = 0.024 Å, 0.55 %, versus 0.005 Å quoted).
 
 **Alternatives.** Differences may reflect temperature (100 K in [5] versus presumably room temperature) or sample.
 
