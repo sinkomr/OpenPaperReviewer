@@ -22,7 +22,7 @@ Passages re-read: pp. 10-12; Fig. 2 (viewed at 250 dpi); Fig. 4a and Fig. 5d for
 
 **Claim (verbatim).** "We further find that a low flux suppresses radial growth, enabling linear length tuning from 0.8 to 2.6 μm with growth time, while diameter stays nearly constant." (Abstract)
 
-**Internal evidence.** Two growth times per flux (25 and 60 min), one SEM image each (Fig. 2c,d). Two points cannot show that length is linear in time; any two points lie on a line. The implied rates are not proportional: 0.8 μm / 25 min = 0.032 μm/min and 2.6 μm / 60 min = 0.043 μm/min, so a straight line through both points has a non-zero intercept (length −0.68 μm at t = 0 by extrapolation: slope (2.6 − 0.8)/35 = 0.051 μm/min, intercept 0.8 − 0.051×25 = −0.49 μm; see 07 §2 for the check). Moreover 2.6 μm is described in the text as "a maximum", not a typical length, and the wires in Fig. 2d differ widely in height. The comparison high versus low flux does show a real effect on width (Fig. 2a,b against c,d). Q-1 is unaddressed: both fluxes give ~0.8 μm at 25 min although the BEPs differ by a factor of 0.97×10⁻⁶ / 1.53×10⁻⁷ = 6.3.
+**Internal evidence.** Two growth times per flux (25 and 60 min), one SEM image each (Fig. 2c,d). Two points cannot show that length is linear in time; any two points lie on a line. The implied rates are not proportional: 0.8 μm / 25 min = 0.032 μm/min and 2.6 μm / 60 min = 0.043 μm/min, so a straight line through both points does not pass through the origin (slope (2.6 − 0.8)/35 = 0.051 μm/min, intercept 0.8 − 0.051×25 ≈ −0.49 μm at t = 0). Moreover 2.6 μm is described in the text as "a maximum", not a typical length, and the wires in Fig. 2d differ widely in height. The comparison high versus low flux does show a real effect on width (Fig. 2a,b against c,d). Q-1 is unaddressed: both fluxes give ~0.8 μm at 25 min although the BEPs differ by a factor of 0.97×10⁻⁶ / 1.53×10⁻⁷ = 6.3.
 
 **Literature.** For self-catalyzed III-V nanowires, linear length growth with time is reported where measured over a series ([C-008], abstract: "the nanowire length increases linearly and the radius enlarges sub-linearly with time"), so linearity is plausible, but it has to be measured here.
 
@@ -55,7 +55,6 @@ Passages re-read: pp. 10-12; Fig. 2 (viewed at 250 dpi); Fig. 4a and Fig. 5d for
 - **Verdict:** Unsupported
 - **Severity:** Minor
 - **Confidence:** Medium
-- **Blocked by:**
 - **Basis:** paper: Fig. 2; pp. 11-12; C-008; C-015
 - **Would settle it:** Axial and radial growth rates over at least three total fluxes at fixed BEP ratio, with droplet size measured at each.
 

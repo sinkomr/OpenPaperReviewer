@@ -68,7 +68,6 @@ The SI (sections A–D, Figs. S1–S6) is appended to the PDF and was read. Ever
 7. "Averaging over all fitted transitions, we find u× = (0.23 ± 0.03) × 10¹¹ cm⁻²." (p. 8) / crossover "at an energy scale of ∼ 1 meV" (p. 8). Tier 2.
 8. "The result demonstrates that the picture where the top and bottom states are treated as independent Dirac carriers is not valid when the carrier density is symmetric." (Abstract) Tier 3.
 9. "This confirms the coexistence of the (p-type) massive Volkov-Pankratov states and the massless (topological) surface states at the top surface" (p. 8) Tier 2.
-10. "This is in contrast with two-dimensional systems, where spin splitting is caused by absence of inversion symmetry." (Abstract) Tier 1.
 
 ## 9. Open questions
 

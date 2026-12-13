@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-44 claims in six groups. Headline claims are marked.
+47 claims in six groups. Headline claims are marked.
 
 ## Group A: Sample, device and data processing
 
@@ -405,7 +405,7 @@
 - **Location:** Abstract
 - **Type:** model
 - **Tier:** 1
-- **Headline:** yes
+- **Headline:** no (framing statement; reclassified in Phase 7)
 - **Evidence offered in the paper:** asserted; ref. [4] in the text
 - **References cited for it:** [4]
 - **Supplementary material:** not needed
@@ -459,7 +459,7 @@
 - **Location:** Abstract; Sec. I, p. 2; Sec. III, p. 9
 - **Type:** comparison
 - **Tier:** 1
-- **Headline:** yes
+- **Headline:** no (framing statement; reclassified in Phase 7)
 - **Evidence offered in the paper:** refs. [12]–[16]
 - **References cited for it:** [12], [13], [14], [15], [16]
 - **Supplementary material:** not needed
@@ -531,4 +531,4 @@
 
 ## Progress note (Phase 2)
 
-44 claims in six groups (A 5, B 11, C 8, D 9, E 4, F 10). Cards: seven core cards plus topological insulators, quantum transport, transport, field-effect devices, thin-film growth, model fitting, cryogenics, reproducibility across samples, sample environment; four ad hoc items. Reading list: [19], [20], [4], [9]. Supplementary Information is included in the PDF; the data set [27] has no identifier.
+47 claims in six groups (A 5, B 11, C 8, D 9, E 4, F 10). Cards: seven core cards plus topological insulators, quantum transport, transport, field-effect devices, thin-film growth, model fitting, cryogenics, reproducibility across samples, sample environment; four ad hoc items. Reading list: [19], [20], [4], [9]. Supplementary Information is included in the PDF; the data set [27] has no identifier.
