@@ -19,7 +19,7 @@ Level reached: full text (arXiv:1604.03706). Read at: https://arxiv.org/pdf/1604
 - Main results: long-range transport is dominated by the magnon chemical potential; the computed magnon chemical potential near the injector in Fig. 6 is of order 1-8 µV (expressed as µm/e).
 - Limitations its authors state: model parameters fitted to their devices.
 
-Supporting quotation: "We show that long-range transport is dominated by the magnon chemical potential." (abstract)
+Supporting quotation: "For yttrium iron garnet (YIG) at room temperature we find that long-range transport is dominated by the magnon chemical potential." (abstract)
 
 ## 4. How the paper uses it
 

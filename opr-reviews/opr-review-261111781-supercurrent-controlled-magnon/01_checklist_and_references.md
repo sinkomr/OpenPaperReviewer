@@ -100,7 +100,7 @@ None. Every bracketed citation has an entry. The Fig. 7 caption contains overlap
 
 ### Relevant work not cited
 
-- J. R. Clem and V. G. Kogan, "Kinetic impedance and depairing in thin and narrow superconducting films", PRB 86, 174521 (2012) (C-007). A reader would expect a treatment of how the gap depends on current up to the depairing current, and of when a film carries a uniform current; this work gives both for dirty thin films and shows that in Ginzburg-Landau theory the order parameter stays at or above 2/3 of its zero-current value up to the depairing current, unlike Eq. (2).
+- J. R. Clem and V. G. Kogan, "Kinetic impedance and depairing in thin and narrow superconducting films", PRB 86, 174521 (2012) (C-007). A reader would expect a treatment of how the gap depends on current up to the depairing current, and of when a film carries a uniform current; this work gives both for dirty thin films and shows that in Ginzburg-Landau theory the reduced order parameter stays at or above √(2/3) ≈ 0.82 of its zero-current value up to the depairing current, unlike Eq. (2).
 
 ### Reading list for Phase 4 (provisional; fixed in Phase 2)
 
