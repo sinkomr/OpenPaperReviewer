@@ -260,7 +260,7 @@ Quotations are verbatim from arXiv:2611.31816v1. Superscripts and subscripts tha
 
 ### C-08
 - **Text (verbatim):** "This is what we measure, 2ΔR = +7.6 mΩ and −8.9 mΩ, which confirms that the signal is a genuine interconversion signal."
-- **Location:** S2, p. 14; Fig. S2
+- **Location:** S2, p. 12; Fig. S2
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** no
@@ -270,7 +270,7 @@ Quotations are verbatim from arXiv:2611.31816v1. Superscripts and subscripts tha
 
 ### C-09
 - **Text (verbatim):** "The simulations show that the AHE accounts for only a small part of the signal measured in the main text."
-- **Location:** S4, p. 16; Fig. S7
+- **Location:** S4, p. 15; Fig. S7 (p. 17)
 - **Type:** model
 - **Tier:** 2
 - **Headline:** no

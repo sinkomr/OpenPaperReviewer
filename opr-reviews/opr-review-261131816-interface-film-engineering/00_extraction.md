@@ -28,7 +28,7 @@ Intake: standard review, stated in the request ("do a standard review, do not wa
 | Electrical measurements | p. 6 | Lock-in measurement, 2ΔRxy definition, spurious Hall effects, baseline |
 | Spin-charge interconversion | pp. 7–8 | Samples 1–3, output signals, scaling, Pt comparison, failed ferroelectric switching (Fig. 4, Table 2) |
 | Conclusions | p. 8 | Summary, gap to 100 mV, routes to improvement, FESO outlook |
-| Supplementary information S1–S5 | pp. 14–18 | S1 R(T) of full stack; S2 direct/inverse (Onsager) check; S3 full EDX maps; S4 FEM of AHE and spin Hall angle; S5 poling attempt and sidewall shunting |
+| Supplementary information S1–S5 | pp. 12–18 | S1 R(T) of full stack; S2 direct/inverse (Onsager) check; S3 full EDX maps; S4 FEM of AHE and spin Hall angle; S5 poling attempt and sidewall shunting |
 
 ## 4. Figures, tables and equations
 
@@ -61,7 +61,7 @@ Intake: standard review, stated in the request ("do a standard review, do not wa
 
 ## 6. Supplementary material
 
-Supplementary information S1–S5 is included in the PDF (pp. 14–18) and was read. Nothing referred to is missing, except that the growth conditions are deferred to "a future publication".
+Supplementary information S1–S5 is included in the PDF (pp. 12–18) and was read. Nothing referred to is missing, except that the growth conditions are deferred to "a future publication".
 
 ## 7. Data and code availability
 
