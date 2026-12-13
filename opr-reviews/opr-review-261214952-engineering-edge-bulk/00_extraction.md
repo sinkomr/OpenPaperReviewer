@@ -9,7 +9,7 @@
 - **Identifier:** arXiv:2612.14952 (DOI 10.48550/arXiv.2612.14952, pending registration)
 - **Version reviewed:** v1, submitted 9 Dec 2026
 - **Public:** yes
-- **Notices:** The arXiv landing page (https://arxiv.org/abs/2612.14952v1, opened 2026-12-12) shows a single version, no comments field, no ancillary files, and no correction, expression of concern or withdrawal notice.
+- **Notices:** The arXiv landing page (https://arxiv.org/abs/2612.14952v1, opened 2026-12-13) shows a single version, no comments field, no ancillary files, and no correction, expression of concern or withdrawal notice.
 
 ## 2. Abstract (verbatim)
 
@@ -87,7 +87,7 @@ No data-availability or code-availability statement appears in the paper or the 
 - **Q-2.** The two Hall bars differ also in dielectric thickness (≈100 nm vs ≈75 nm), deposition process and training range (−2 V vs 0 V start). Is "differing only in their gate dielectrics" (p.3) accurate?
 - **Q-3.** Text gives HfO₂ λ "after the first training cycle" as 5.0 ± 0.9 µm; Fig. 2(b) first plotted point (Vg,min = −0.5 V) reads ≈4.6 µm, while ≈5.0–6.1 µm occurs only at the most negative Vg,min. Which point is meant?
 - **Q-4.** For SiO₂/Si₃N₄ the peak R03,12 (120→74 kΩ) is close to what an edge-only model with the fitted λ gives (R ≈ (h/e²)L/(2λ)). For HfO₂ the peak R (≈60→44 kΩ) corresponds to a simple-estimate λ of ≈6.5–8.8 µm, not 4.6–7.8 µm. Is the difference due to inhomogeneous edges or to bulk shunting in the least-trained states, where bulk negligibility is shown only for Vg,min = −5 V?
-- **Q-5.** Fig. S1 text gives Gedges ≈ 19 µS for HfO₂ at Vg,min = −5 V, which gives λ ≈ 7.4 µm, while Fig. 2(b) shows λ ≈ 6.2–6.7 µm near Vg,min = −5 V. Are these the same quantity?
+- **Q-5.** Fig. S1 text gives Gedges ≈ 19 µS for HfO₂ at Vg,min = −5 V, which gives λ = (h/e²)·Gedges·L/2 ≈ 7.4 µm. Is this the same quantity as the λ ≈ 7.3 µm plotted near Vg,min = −5 V in Fig. 2(b)? (Checked in Phase 3 at higher magnification: yes, they agree.)
 - **Q-6.** S3 states that σb near the CNP is below the fit sensitivity of ≈0.2 µS (≈5 MΩ/□). Table S1 gives 5.9 and 5.8 MΩ/□ for the wafer-A Hall bars from the same multiprobe fit. Are these values resolved, or are they lower bounds?
 - **Q-7.** At temperatures above 4.2 K, the Corbino disk had already been trained at lower temperatures and was only returned to Vg = 0 V. What state does the "untrained down-sweep" at 30–95 K represent?
 - **Q-8.** Fig. 3 shows the Vg,min = 0 V up-sweep already above the down-sweep at 30 K and 60 K. How much of the high-temperature "gain" is up/down sweep hysteresis rather than training?

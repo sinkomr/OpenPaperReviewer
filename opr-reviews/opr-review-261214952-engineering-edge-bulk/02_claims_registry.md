@@ -293,15 +293,27 @@
 - **Checklist items:** P-13, P-25, P-27
 
 ### E-03
-- **Text (verbatim):** "For ES hopping, assuming a given effective dielectric constant yields ξ ≈ 250–350 nm. For Mott hopping, assuming that the density of localized states near the Fermi level is predominantly determined by gate screening yields ξ ≈ 300–400 nm (see Supporting Information)."
+- **Text (verbatim):** "For ES hopping, assuming a given effective dielectric constant yields ξ ≈ 250–350 nm."
+- **Location:** p.9 para 3 (refers to "see Supporting Information")
+- **Type:** quantity
+- **Tier:** 2, model-dependent derived values
+- **Headline:** no
+- **Evidence offered in the paper:** asserted; the ES calculation, the dielectric constant used and TES values are not in S5
+- **References cited for it:** [63]
+- **Depends on:** E-01
+- **Supplementary material:** fully needed, not available (S5 has no ES estimate)
+- **Checklist items:** P-4, P-15
+
+### E-07
+- **Text (verbatim):** "For Mott hopping, assuming that the density of localized states near the Fermi level is predominantly determined by gate screening yields ξ ≈ 300–400 nm (see Supporting Information)."
 - **Location:** p.9 para 3; S5
 - **Type:** quantity
 - **Tier:** 2, model-dependent derived values
 - **Headline:** no
-- **Evidence offered in the paper:** S5 (Mott estimate only)
+- **Evidence offered in the paper:** S5 worked estimate (α ≈ 0.1, d = 120 nm, κ ≈ 17.4, TM = 130 K → ξ ≈ 350 nm)
 - **References cited for it:** [60], [63], SI [7]
 - **Depends on:** E-01, E-02
-- **Supplementary material:** fully needed, partly available (ES estimate missing)
+- **Supplementary material:** fully needed, available
 - **Checklist items:** P-4, P-15
 
 ### E-04
@@ -312,7 +324,7 @@
 - **Headline:** no
 - **Evidence offered in the paper:** E-03 vs decay length
 - **References cited for it:** [36], [62]
-- **Depends on:** E-03
+- **Depends on:** E-03, E-07
 - **Supplementary material:** not needed
 - **Checklist items:** P-7
 
