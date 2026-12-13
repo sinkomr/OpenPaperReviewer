@@ -30,11 +30,9 @@ The paper sputters 24 Ta films on c-plane sapphire at four temperatures and six 
 
 ## 3. Main problems
 
-No finding is Critical: each headline survives in a narrower form.
-
 ### 3.1 Critical
 
-None.
+**K1. The 1.07 ± 0.16 eV selection energy (E-01) and its comparison with oxygen diffusion (G-05) do not stand.** These two headline claims are quantitative, and no narrower form of either is established. The qualitative decrease of β with temperature is a separate claim (D-05), which stands. Details are under M2 below, which was the original Major classification; it was reclassified in Phase 7 because the narrower statement first offered was a different claim, not a weaker form of these. Basis: III.E p. 11, Fig. 8, Fig. 4(b,c) top bars, Fig. 2(c), II.A p. 5. What would resolve it: items 1 and 2 of Section 8.
 
 ### 3.2 Major
 
@@ -46,7 +44,7 @@ None.
 
 At 500–900 °C, the text's α(111)/α(110) ratios are about twice the Fig. 4 values, which suggests an unstated convention. The 700 °C β discrepancy (×20) is not explained by any constant factor. Fig. 6 and Fig. 5(c) agree with the text in some places and with Fig. 4 in others. To resolve this, tabulate the integrated areas, I₀, G and Cᵢ for every film, and give the exact formulae behind each quoted ratio.
 
-**M2. The 1.07 ± 0.16 eV selection energy is not established (E-01), so its agreement with oxygen diffusion is not evidence for a mechanism (G-05, G-08).** The value comes from two films, and one of its inputs conflicts with Fig. 4 (M1). The uncertainty covers only the assigned coefficient scatter, which C-02 finds understated. It excludes substrate-temperature error: the thermocouple is on the heater and the substrate is transparent sapphire (A-07, Topic 2), and an offset that grows with temperature changes the slope. The 1.10 eV comparison value is confirmed from the abstract of [47] [C-001], for bulk Ta at 300–700 K. Even a correct two-point energy close to 1.1 eV would not single out oxygen diffusion among other activated processes, as the Discussion itself says. The Conclusions nevertheless say the agreement "supports" the kinetic interpretation (G-08). What would resolve it: more temperatures in the mixed regime at ratio 19, with a calibrated surface temperature, and a deposition-rate series, which the diffusion-length picture predicts should matter.
+**M2. (Detail for K1; G-08 Major.) The 1.07 ± 0.16 eV selection energy is not established (E-01), so its agreement with oxygen diffusion is not evidence for a mechanism (G-05 Critical, G-08 Major).** The value comes from two films, and one of its inputs conflicts with Fig. 4 (M1). The uncertainty covers only the assigned coefficient scatter, which C-02 finds understated. It excludes substrate-temperature error: the thermocouple is on the heater and the substrate is transparent sapphire (A-07, Topic 2), and an offset that grows with temperature changes the slope. The 1.10 eV comparison value is confirmed from the abstract of [47] [C-001], for bulk Ta at 300–700 K. Even a correct two-point energy close to 1.1 eV would not single out oxygen diffusion among other activated processes, as the Discussion itself says. The Conclusions nevertheless say the agreement "supports" the kinetic interpretation (G-08). What would resolve it: more temperatures in the mixed regime at ratio 19, with a calibrated surface temperature, and a deposition-rate series, which the diffusion-length picture predicts should matter.
 
 **M3. The "processing windows" are not yet shown to be reproducible or transferable (H-03).** Each condition is one film, and no growth was repeated (Topic 5). The window is expressed as a pre-Ar O₂ reading. The O₂ supply during sputtering was not measured (A-02, A-05). The Ar impurity check was made 3200× below working pressure and cannot exclude an Ar-borne supply comparable to the trace dose (A-03). The Conclusions' "reproducible Ta films" is untested. What would resolve it: repeat growths at the trace and no-added-O₂ settings, and RGA spectra with Ar flowing and the heater on.
 
@@ -91,10 +89,10 @@ Not applicable (standard review).
 
 ## 8. What would settle the open questions
 
-There are no Critical findings. The smallest set that would resolve the Major findings is the first three items below.
+The smallest set that would resolve the Critical finding K1 is items 1 and 2. Items 1–3 together would resolve the Major findings as well.
 
-1. **(Major set)** A table of integrated areas, I₀, absorption factors and Cᵢ for all 24 films, with the exact formula for each quoted ratio and weight. This settles M1, and with it the inputs to E-01.
-2. **(Major set)** A calibration of substrate-surface temperature against the heater reading, plus films at three or more additional temperatures between 450 and 800 °C at the highest dose. This settles E-01 and so G-05 and G-08.
+1. **(Critical and Major set)** A table of integrated areas, I₀, absorption factors and Cᵢ for all 24 films, with the exact formula for each quoted ratio and weight. This settles M1, and with it the inputs to E-01.
+2. **(Critical and Major set)** A calibration of substrate-surface temperature against the heater reading, plus films at three or more additional temperatures between 450 and 800 °C at the highest dose. This settles E-01 and so G-05 and G-08.
 3. **(Major set)** Repeat growths of the trace-dose and no-added-O₂ films at one temperature, with RGA spectra (m/z 18, 28, 32) recorded with Ar flowing and the heater on (H-03, A-03, A-05).
 4. Multi-order (Williamson–Hall) size/strain analysis of α(110)/(220), and the fitted breadths for the 300 °C, 0.087 film (F-02, F-05).
 5. An XRD φ scan or pole figure for in-plane variants, and AFM at two scan angles (F-09, F-10).
@@ -148,7 +146,7 @@ There are no Critical findings. The smallest set that would resolve the Major fi
 | D-07 | β dominates at 500 °C | 2 | Partially Supported | Minor | Medium |
 | D-08 | Nonmonotonic reversals | 2 | Partially Supported | Minor | Medium |
 | D-09 | 900 °C: 4 of 6 α(110); 65–78% α(111) | 2 | Partially Supported | Minor | Medium |
-| E-01 | ΔE = 1.07 ± 0.16 eV | 2 | Unsupported | Major | Medium |
+| E-01 | ΔE = 1.07 ± 0.16 eV | 2 | Unsupported | Critical | Medium |
 | E-02 | Bounds consistent with fit | 1 | Supported | none | High |
 | E-03 | Trace-dose ratio 130–200, no Arrhenius | 2 | Partially Supported | Minor | Medium |
 | E-04 | Trace dose raises ratio 10²–10⁴ | 2 | Supported | none | Medium |
@@ -168,7 +166,7 @@ There are no Critical findings. The smallest set that would resolve the Major fi
 | G-02 | (111) net within 1.7% of sapphire | 1 | Supported | none | High |
 | G-03 | Oxygen dose arithmetic | 1 | Supported | none | High |
 | G-04 | Trace O acts at nucleation | 2 | Partially Supported | Minor | Medium |
-| G-05 | ΔE comparable to O diffusion | 2 | Unsupported | Major | Medium |
+| G-05 | ΔE comparable to O diffusion | 2 | Unsupported | Critical | Medium |
 | G-06 | Diffusion lengths 5 nm – 1.6 µm | 1 | Supported | none | Medium |
 | G-07 | β onset between 0.087 and 19 | 1 | Supported | none | High |
 | G-08 | Agreement supports kinetic interpretation | 2 | Unsupported | Major | Medium |

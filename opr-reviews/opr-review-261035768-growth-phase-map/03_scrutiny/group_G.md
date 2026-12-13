@@ -59,10 +59,10 @@ Passages re-read: IV.A–IV.C (pp. 13–16), V (pp. 16–17). References [47] an
 
 **Standard practice.** Testing a diffusion-controlled mechanism normally needs ΔE at several flux ratios, a deposition-rate dependence (the diffusion-length argument predicts a rate dependence), or isotope or oxygen-profile data (P-8).
 
-**Strongest reading.** At the highest dose, β formation is suppressed at higher temperature, which is qualitatively consistent with many thermally activated processes, oxygen redistribution among them. No quantitative link to oxygen diffusion is established.
+**Strongest reading.** At the highest dose, β formation is suppressed at higher temperature, which is qualitatively consistent with many thermally activated processes, oxygen redistribution among them. No quantitative link to oxygen diffusion is established. Since the energy it compares (E-01) does not stand, this headline comparison does not stand either. No narrower form of it remains, so the severity is Critical (revised from Major in Phase 7).
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Blocked by:** E-01
 - **Basis:** paper: III.E p. 11; IV.B p. 15; C-001

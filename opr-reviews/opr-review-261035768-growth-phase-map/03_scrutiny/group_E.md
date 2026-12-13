@@ -14,10 +14,10 @@ Passages re-read: III.E (pp. 11–12), Fig. 8, II.A (temperature measurement), I
 
 **Standard practice.** An Arrhenius energy normally rests on several temperatures within the mixed regime, a calibrated sample temperature, and replicate films (P-21, P-33, P-15).
 
-**Strongest reading.** At the highest dose the β texture weight falls with temperature between 500 and 700 °C. An activation-energy value is not established, because the 700 °C input conflicts with the paper's own Fig. 4 and the uncertainty omits temperature calibration and the two-point design.
+**Strongest reading.** At the highest dose the β texture weight falls with temperature between 500 and 700 °C. That trend is a separate claim (D-05, D-06), not a narrower form of this one. The paper's own plotted coefficients give an apparent energy anywhere from about 0.3 to 1.07 eV, so the value, which is the content of this headline, does not stand. Severity is therefore Critical. It was revised from Major in Phase 7; see 07_verification.md.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Blocked by:** D-06, C-02
 - **Basis:** paper: III.E p. 11; Fig. 8; Fig. 4(b,c) top bars; II.A p. 5 (thermocouple on heater)
