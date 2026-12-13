@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Paper | arXiv:2612.02567, v1 (1 Dec 2026), main text and Supplemental Material in one PDF |
-| Notices on the paper | none found (arXiv landing page checked 2026-12-12) |
-| Review | standard; 2026-12-12 |
+| Notices on the paper | none found (arXiv landing page checked 2026-12-13) |
+| Review | standard; 2026-12-13 |
 | Concerns given | none (standard review) |
 | Method | OpenPaperReviewer 0.1.0 |
 | Model | Claude Opus 5.5 (claude-opus-5-5); effort: medium |

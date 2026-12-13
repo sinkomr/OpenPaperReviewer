@@ -4,7 +4,7 @@
 |---|---|
 | Paper | arXiv:2611.31896v1 (24 Nov 2026); journal DOI 10.1103/jvzb-xh9d (Phys. Rev. Lett.) not compared |
 | Notices on the paper | none found (arXiv page and Crossref record checked; journal page not reachable) |
-| Review | standard; 2026-12-12 |
+| Review | standard; 2026-12-13 |
 | Concerns given | none (standard review) |
 | Method | OpenPaperReviewer 0.1.0 |
 | Model | Claude Opus 5.5 (claude-opus-5-5); effort: medium |

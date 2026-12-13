@@ -13,7 +13,7 @@ Mode: standard. Intake: stated_in_request ("This is an automated run: do a stand
 - **Identifier:** arXiv:2612.02567, version v1 (submitted 1 Dec 2026; PDF dated December 3, 2026). arXiv DOI 10.48550/arXiv.2612.02567 (pending registration per the landing page).
 - **Version reviewed:** v1, 35-page PDF: main text (pp. 1-8, 4 numbered pages of text, 3 figures, 1 table, 77 references) followed by the Supplemental Material (pp. 9-35, own numbering, 17 figures, 3 tables, 32 references).
 - **Public:** yes (arXiv).
-- **Notices:** The arXiv landing page (https://arxiv.org/abs/2612.02567, opened 2026-12-12) shows only v1, no comments field, no journal reference, no ancillary files, and no correction, withdrawal or other notice.
+- **Notices:** The arXiv landing page (https://arxiv.org/abs/2612.02567, opened 2026-12-13) shows only v1, no comments field, no journal reference, no ancillary files, and no correction, withdrawal or other notice.
 
 ## 2. Abstract (verbatim)
 

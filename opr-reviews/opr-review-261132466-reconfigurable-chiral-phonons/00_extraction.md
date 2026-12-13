@@ -11,7 +11,7 @@ Intake: standard review, stated in the request (automated run; the intake questi
 - **Identifier:** arXiv:2611.32466 (DataCite DOI 10.48550/arXiv.2611.32466, pending registration).
 - **Version reviewed:** v1, dated 24 Nov 2026 on the PDF; 11 pages, 5 figures.
 - **Public:** yes.
-- **Notices:** the arXiv abstract page (https://arxiv.org/abs/2611.32466, opened 2026-12-12) lists only v1 and shows no withdrawal, correction or other notice. No journal version found.
+- **Notices:** the arXiv abstract page (https://arxiv.org/abs/2611.32466, opened 2026-12-13) lists only v1 and shows no withdrawal, correction or other notice. No journal version found.
 
 ## 2. Abstract (verbatim)
 

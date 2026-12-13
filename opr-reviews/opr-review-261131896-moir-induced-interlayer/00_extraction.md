@@ -10,7 +10,7 @@ Intake: standard review, stated in the request ("do a standard review, do not wa
 - **Venue:** arXiv preprint, cond-mat.mes-hall. The arXiv landing page links a journal DOI, 10.1103/jvzb-xh9d; Crossref gives it as Physical Review Letters, published 2026-11-20, title "Moire-induced interlayer electron-phonon coupling in graphene/hBN superlattices". The journal page could not be opened (HTTP 403/404 through the proxy), so the published version was not compared with v1.
 - **Identifier:** arXiv:2611.31896, version v1 (submitted 24 Nov 2026). Reviewed version: v1 PDF, 7 pages, 4 figures.
 - **Public:** yes (arXiv).
-- **Notices:** none found on the arXiv landing page (https://arxiv.org/abs/2611.31896v1), checked 2026-12-12. The Crossref record for 10.1103/jvzb-xh9d lists no update or correction. The journal landing page was not reachable.
+- **Notices:** none found on the arXiv landing page (https://arxiv.org/abs/2611.31896v1), checked 2026-12-13. The Crossref record for 10.1103/jvzb-xh9d lists no update or correction. The journal landing page was not reachable.
 
 ## 2. Abstract (verbatim)
 

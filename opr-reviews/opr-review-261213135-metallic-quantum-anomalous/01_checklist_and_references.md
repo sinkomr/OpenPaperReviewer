@@ -55,7 +55,7 @@ Unverified judgement: the ad hoc benchmarks are checked in Phase 7.
 
 ## Part B: Reference triage
 
-All 61 references carry a DOI (taken from the PDF's link annotations) and were checked with `scripts/verify_citations.py` (run 2026-12-12; output kept outside the review folder). All 61 records match the reference text (authors, year, title; titles containing MathML were compared by hand and agree). Notices returned: correction notices on [13] (doi:10.1038/s41586-020-2237-5), [54] (doi:10.1038/ncomms2844) and [39] (the notice identifier equals the article's own DOI, so this looks like a registry artefact rather than a correction; not followed further).
+All 61 references carry a DOI (taken from the PDF's link annotations) and were checked with `scripts/verify_citations.py` (run 2026-12-13; output kept outside the review folder). All 61 records match the reference text (authors, year, title; titles containing MathML were compared by hand and agree). Notices returned: correction notices on [13] (doi:10.1038/s41586-020-2237-5), [54] (doi:10.1038/ncomms2844) and [39] (the notice identifier equals the article's own DOI, so this looks like a registry artefact rather than a correction; not followed further).
 
 ### References that claims, numbers, methods or the argument lean on
 

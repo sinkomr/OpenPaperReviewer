@@ -4,7 +4,7 @@
 
 - **Title:** Metallic quantum anomalous Hall effect in a topological crystalline insulator
 - **Authors and affiliations (as printed):** Yanmiao Han (1), Rundong Zhao (1, contact author), Yu-Hao Wan (2, contact author). (1) School of Physics, Beihang University, Beijing 102206, China. (2) International Center for Quantum Materials and School of Physics, Peking University, Beijing 100871, China.
-- **Venue:** arXiv preprint, cond-mat.mes-hall. The arXiv record (export.arxiv.org API, opened 2026-12-12) gives journal reference "Phys. Rev. B 2026" and DOI 10.1103/gkrr-drnn; the Crossref record for that DOI (opened in this run) gives Physical Review B, published 2026-11-30, with no update, correction or retraction relation.
+- **Venue:** arXiv preprint, cond-mat.mes-hall. The arXiv record (export.arxiv.org API, opened 2026-12-13) gives journal reference "Phys. Rev. B 2026" and DOI 10.1103/gkrr-drnn; the Crossref record for that DOI (opened in this run) gives Physical Review B, published 2026-11-30, with no update, correction or retraction relation.
 - **Identifier:** arXiv:2612.13135
 - **Version reviewed:** v1, submitted 8 Dec 2026 (the only version listed). The published PRB version was not compared with v1.
 - **Publicly available:** yes (arXiv).

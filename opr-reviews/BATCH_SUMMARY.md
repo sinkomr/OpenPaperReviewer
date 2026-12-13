@@ -1,4 +1,4 @@
-# Batch summary: 30 OpenPaperReviewer reviews of arXiv cond-mat experimental papers
+# Batch summary: 131 OpenPaperReviewer reviews of arXiv cond-mat experimental papers (rounds 1–4)
 
 Method: OpenPaperReviewer v0.1.0 (commit e9d91da), skill entry, standard review, run 2026-12-12 with Claude Code 2.1.346, model claude-opus-5-5, effort medium. One agent per paper; no sub-agents were available inside the paper agents, so Phase 7 verification was not done in a fresh context in any review. Every folder passes `validate_review.py`; every folder fails `--posting` only because `00_extraction.md` reproduces the abstract. Human check: none. These are AI-assisted drafts for a qualified person to check.
 
@@ -57,3 +57,13 @@ Totals from the 52 `claims.json` files: 2349 claims; 1079 Supported, 769 Partial
 Two usage-limit stops interrupted 10 reviews; each resumed from its saved phase files and logged the interruption in `07_verification.md`.
 
 For the ranked list of the worst findings across all rounds see `CRITICAL_FINDINGS.md` (regenerate with `python3 opr-reviews/make_critical_findings.py opr-reviews`). Method observations collected during the runs are in `METHOD_NOTES.md`.
+
+## Round 4 (49 reviews)
+
+Round 4 queued 50 papers. 1 was skipped at Phase 0 as non-experimental (2612.04931, ML molecular dynamics), so 49 were reviewed. Two non-experimental papers were reviewed before the Phase 0 check was added to the brief: 2612.13135 (theory) and 2612.06499 (micromagnetic simulation).
+
+Totals from the 49 `claims.json` files: 2067 claims; 993 Supported, 630 Partially Supported, 297 Unsupported, 70 Contradicted, 77 Cannot Evaluate; 40 Critical and 420 Major. Citation verification: 5 all, 44 partial.
+
+Two usage-limit stops interrupted reviews; each resumed from its saved phase files and logged the interruption in `07_verification.md`.
+
+Date correction: the round-4 brief at first hardcoded the review date as 2026-12-12. The 9 reviews written under it (2612.13135, 2612.06908, 2612.06499, 2612.02567, 2612.00954, 2611.32466, 2611.32115, 2611.31896, 2611.31816) were written on 2026-12-13; their dates were corrected afterwards by text replacement, and each folder passes the validator. The round-3 reviews dated 2026-12-12 were written on that date and are unchanged.
