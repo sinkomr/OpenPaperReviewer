@@ -90,7 +90,7 @@ Re-read: Sec. II.B (pp. 3–5); Fig. 3 rendered at 250 dpi; Fig. 1(d) at 250 dpi
 
 **Claim (verbatim).** "The unconstrained three-mode fits reproduce the mode occupation inferred independently from normal-state conductance quantization (Fig. 3(d)). Specifically, one mode contributes significantly on the first conductance plateau, two on the second, and three on the third." (p. 5)
 
-**Internal evidence.** Fig. 3(d) shows one mode with τ > 0 on the first plateau, two on the second and three on the third, with noisy values near the onsets. The fit has at most three modes ("We consider three modes across the full gate-voltage range", p. 3) and "a gate-independent scaling factor for the oscillation amplitude". With one global current scale, each mode at τ ≈ 0.8 contributes a fixed amplitude. A stepwise amplitude of ≈5, 10 and 15 nA (C-03) therefore forces the fit to use one, two and three modes regardless of the skewness. The mode count from the fit thus repeats the amplitude steps of C-03, which already match the conductance; it is not a second, independent test. No fit uncertainties, residuals or correlations between τ_n and the scale factor are reported (P-26, P-27, P-29). The fitted scale factor itself is not given, although it must be about 0.5 to reconcile ≈5 nA steps with τ ≈ 0.8 and 18 nA (D-02).
+**Internal evidence.** Fig. 3(d) shows one mode with τ > 0 on the first plateau, two on the second and three on the third, with noisy values near the onsets. The fit has at most three modes ("We consider three modes across the full gate-voltage range", p. 3) and "a gate-independent scaling factor for the oscillation amplitude". With one global current scale, each mode at τ ≈ 0.8 contributes a fixed amplitude. A stepwise amplitude of ≈5, 10 and 15 nA (C-03) therefore forces the fit to use one, two and three modes regardless of the skewness. The mode count from the fit thus repeats the amplitude steps of C-03, which already match the conductance; it is not a second, independent test. Shape alone cannot count modes here: N modes of equal transmission give the same CPR shape as one mode, scaled N times. No fit uncertainties, residuals or correlations between τ_n and the scale factor are reported (P-26, P-27, P-29). The fitted scale factor itself is not given, although it must be about 0.5 to reconcile ≈5 nA steps with τ ≈ 0.8 and 18 nA (D-02).
 
 **Literature.** The short-junction model is standard [C-001]; Spanton et al. fit N and τ from CPR shape and amplitude together and note the difficulty of "distinguishing between the effects of elevated temperature and lowered transmission" [C-003].
 
@@ -205,6 +205,6 @@ Re-read: Sec. II.B (pp. 3–5); Fig. 3 rendered at 250 dpi; Fig. 1(d) at 250 dpi
 
 ## Group C summary
 
-- Verdicts: 4 Supported, 8 Partially Supported, 0 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 5 Supported, 7 Partially Supported, 0 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: C-01 (E-07, E-14), C-03 (D-01, F-02, F-05), C-04, C-05 (F-05), C-06 (C-08)
 - Registry changes made in this phase: none
