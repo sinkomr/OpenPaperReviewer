@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-39 claims in 6 groups. Supplementary material: none exists; Ref. [23] (unpublished) is cited as the source of XRR and ellipsometry results and is unavailable.
+40 claims in 6 groups (39 at Phase 2; E-06 split into E-06 and E-08 in Phase 3). Supplementary material: none exists; Ref. [23] (unpublished) is cited as the source of XRR and ellipsometry results and is unavailable.
 
 ## Group A: Plasma treatment, structure and thickness
 
@@ -399,13 +399,13 @@
 - **Checklist items:** P-7, P-9
 
 ### E-06
-- **Text (verbatim):** "At these doses, oxygen narrows the temperature range of the supercurrent from above but does not systematically reduce the low-temperature current-carrying capacity of the wires."
+- **Text (verbatim):** "At these doses, oxygen narrows the temperature range of the supercurrent from above"
 - **Location:** Abstract; Sec. I; Sec. V
 - **Type:** interpretation
 - **Tier:** 2
 - **Headline:** yes
-- **Evidence offered in the paper:** D-02, D-07, E-02
-- **Depends on:** D-02, E-02
+- **Evidence offered in the paper:** E-02, Fig. 3(a)
+- **Depends on:** E-02
 - **Supplementary material:** not needed
 - **Checklist items:** P-8, P-43
 
@@ -419,6 +419,18 @@
 - **References cited for it:** [36], [46]
 - **Supplementary material:** not needed
 - **Checklist items:** P-47
+
+### E-08
+- **Text (verbatim):** "but does not systematically reduce the low-temperature current-carrying capacity of the wires"
+- **Location:** Abstract; Sec. I; Sec. V
+- **Type:** interpretation
+- **Tier:** 2
+- **Headline:** yes
+- **Evidence offered in the paper:** D-01, D-02, D-07, Table II
+- **Depends on:** D-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-12, P-43
+- **Note:** split from E-06 in Phase 3.
 
 ## Group F: Significance
 
@@ -455,7 +467,7 @@
 | Abstract 7: "The switching current densities of 4.9–6.2 MA/cm2..." | D-01, D-02 |
 | Abstract 8: "Their temperature dependence follows..." | D-03, D-06, D-07, D-08 |
 | Abstract 9: "The oxygen signature is confined to temperatures near Tc..." | E-01, E-02, E-05 |
-| Abstract 10: "At these doses, oxygen narrows..." | E-06 |
+| Abstract 10: "At these doses, oxygen narrows..." | E-06, E-08 |
 | Conclusion: "XPS before and after sputtering locates the plasma-induced oxygen in a surface layer..." | B-02, B-08 |
 | Conclusion: "GIXRD shows that the crystalline δ-NbN below the surface remains intact." | A-02 |
 | Conclusion: "The total film thickness saturates between 40 and 60 s..." | A-06 |
@@ -463,7 +475,7 @@
 | Conclusion: "The switching currents at 4.2 K and the depairing efficiencies η = 0.39–0.46..." | D-02, D-07 |
 | Conclusion: "However, the current density is decreased with increasing oxygen dose, mainly in the vicinity of Tc..." | E-01, E-02 |
 | Conclusion: "This temperature-selective suppression is consistent with... proximity effect." | E-05 |
-| Conclusion: "At these doses the oxygen therefore narrows..." | E-06 |
+| Conclusion: "At these doses the oxygen therefore narrows..." | E-06, E-08 |
 | Conclusion: future THz, Bc2 and SNSPD work | no claim |
 
 ## Reading list for Phase 4
@@ -472,4 +484,4 @@
 
 ## Status note after Phase 2
 
-39 claims in groups A (7), B (8), C (7), D (8), E (7), F (2). Cards: 7 core plus 10 technique/method cards (Phase 1). Missing material: Ref. [23] (unpublished) carrying the XRR and ellipsometry data. No supplementary files exist.
+39 claims in groups A (7), B (8), C (7), D (8), E (7), F (2) at the end of Phase 2; after the Phase 3 split, E has 8 and the total is 40. Cards: 7 core plus 10 technique/method cards (Phase 1). Missing material: Ref. [23] (unpublished) carrying the XRR and ellipsometry data. No supplementary files exist.
