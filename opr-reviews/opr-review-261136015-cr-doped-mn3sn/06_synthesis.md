@@ -9,7 +9,7 @@
 | Method | OpenPaperReviewer 0.1.0 |
 | Model | Claude Opus 5.5 (claude-opus-5-5); effort: medium |
 | Tool | Claude Code 2.1.346 |
-| Citation verification | partial |
+| Citation verification | all |
 | Human check | none |
 
 This is an AI-assisted review. It assesses the paper's claims and evidence, not its authors.
@@ -173,7 +173,7 @@ Counts: 18 Supported, 11 Partially Supported, 10 Unsupported, 1 Contradicted, 1 
 | C-007 | Sawicki, Stefanowicz, Ney, Semicond. Sci. Technol. 26, 064006 (2011), arXiv:1101.4764 | full_text | confirmed |
 | C-008 | Nagaosa et al., Rev. Mod. Phys. 82, 1539 (2010), arXiv:0904.4154 | full_text | confirmed |
 
-The citation verification is partial: statements attributed to [10] and [21] beyond their abstracts (Mn surplus, Bridgman growth, Bc values), and the methods detail of [1]/[14], could not be checked. They are marked as such in the claim blocks. References [4], [33], [15], [17], [35] and [22], which the paper cites, were not opened; no verdict rests on them.
+Citation verification is `all`: every outside source this review relies on was opened (full text or abstract) and confirmed. Statements the paper attributes to [10], [21] and [1]/[14] beyond what their abstracts say (Mn surplus, Bridgman growth, Bc values, growth method) could not be checked; the review treats them as unchecked (A-05 Cannot Evaluate, A-06 and E-03) and rests no verdict on them. References [4], [15], [17], [22], [33] and [35], which the paper cites, were not opened, and no verdict rests on them.
 
 ## Appendix C: Limits of this review
 
