@@ -63,13 +63,13 @@ Values read from Fig. 4(b) (Mo, 14 T system, 4.5 K): zero-voltage plateau from �
 
 - **Verdict:** Contradicted
 - **Severity:** Major
-- **Confidence:** High
+- **Confidence:** Medium
 - **Basis:** paper: p. 8 definitions of IC+ and IC−; Abstract sentence 1; C-004
 - **Would settle it:** Recompute η from switching currents of opposite polarity, each measured from the superconducting state.
 
 ### C-04: η = 0.71 (CCR) and 0.16 (14 T) for Mo
 
-**Check.** From Fig. 4(a): (12.5 − 2)/(12.5 + 2) ≈ 0.72; from Fig. 4(b): (4.5 − 3.5)/8 ≈ 0.13. Both agree with the quoted values within the ±0.5 mA reading error and the 1 mA step. That error is large for the 14 T value: η could lie anywhere from about 0.05 to 0.3. No uncertainty is given (P-3). The numbers are right as values of the paper's hysteresis parameter; what they mean is judged in C-03.
+**Check.** From Fig. 4(a): (12.5 − 2)/(12.5 + 2) ≈ 0.72; from Fig. 4(b): (4.5 − 3.5)/8 ≈ 0.13. Both agree with the quoted values within the ±0.5 mA reading error and the 1 mA step. That error is large for the 14 T value: η could lie anywhere from about 0 to 0.3. No uncertainty is given (P-3). The numbers are right as values of the paper's hysteresis parameter; what they mean is judged in C-03.
 
 - **Verdict:** Supported
 - **Severity:** none
