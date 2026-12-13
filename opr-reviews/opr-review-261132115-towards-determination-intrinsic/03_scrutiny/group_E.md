@@ -6,7 +6,7 @@
 
 **Internal evidence.** Eq. (8) recomputed: λ = hc/Ep = 765 nm, h²c²/(16π n² Ep²) = λ²/(16π × 2.7²) = 1.60 × 10^-11 cm²; D = 0.5 × 10^-3 cm²/s corresponds to ΔFWHM ≈ 31 MHz, consistent with "few tens of MHz". The formula is the back-scattering Dq² broadening with q = 2nk. The free-γ fits from which ΔFWHM is taken are not shown, but Fig. 8 shows that fixed widths reproduce the back-scattered spectra. Diffusion length l = sqrt(D T2*) is 13 nm (T2* = 3.5 ns) to 23 nm (11 ns), i.e. about 1.4–3.8 aloc, not "1–2" as stated (Sec. VII); this does not change the conclusion.
 
-**Literature.** The method follows Refs. [27], [39] (abstract of [27] read, C-013: "the electron spin diffusion constant and spin relaxation rates are determined"); Ref. [39] carries an erratum not read (C-012).
+**Literature.** The method follows Refs. [27], [39] (abstract of [27] read, C-012: "the electron spin diffusion constant and spin relaxation rates are determined"); Ref. [39] carries an erratum not read (C-011).
 
 **Alternatives.** None that would hide diffusion: the bound is an upper limit.
 
@@ -17,7 +17,7 @@
 - **Verdict:** Supported
 - **Severity:** none
 - **Confidence:** Medium
-- **Basis:** paper: Eq. (8), Fig. 8; C-013
+- **Basis:** paper: Eq. (8), Fig. 8; C-012
 
 ### E-02: Amplitudes differ between geometries; h1 very weak in back-scattering at high energy
 
