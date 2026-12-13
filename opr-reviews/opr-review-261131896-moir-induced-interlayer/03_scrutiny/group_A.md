@@ -6,13 +6,13 @@ Re-read: p. 1 para 3, Fig. 1(a), Fig. 3 caption, p. 4-5 and Fig. 4(a)-(b); [11] 
 
 **Claim (verbatim).** "In a perfectly aligned ABC trilayer graphene (TLG)/hBN moiré device with λM ≈ 14.5 nm [11] (Fig. 1(a))" (p. 1, para 3)
 
-**Internal evidence.** The main text gives no measurement of λM for this device: no transport data, no satellite resistance peaks, no density of full filling. Fig. 1(a) is an optical micrograph and cannot show alignment. The value is attached to [11]. λM is used again as the dashed line of Fig. 3(a), so it sets which line-cut of the model is compared with the data. A rough check: for graphene on hBN with lattice mismatch δ ≈ 1.7-1.8 %, the maximum moiré period is about a(1+δ)/δ = 0.246 nm × 1.017 / 0.017 ≈ 14.7 nm (δ = 1.7 %) to 0.246 × 1.018 / 0.018 ≈ 13.9 nm (δ = 1.8 %). 14.5 nm is therefore close to perfect alignment, and the value is plausible.
+**Internal evidence.** The main text gives no measurement of λM for this device: no transport data, no satellite resistance peaks, no density of full filling. Fig. 1(a), a micrograph, cannot show alignment. The value is attached to [11]. λM is used again as the dashed line of Fig. 3(a), so it sets which line-cut of the model is compared with the data. A rough check: for graphene on hBN with lattice mismatch δ ≈ 1.7-1.8 %, the maximum moiré period is about a(1+δ)/δ = 0.246 nm × 1.017 / 0.017 ≈ 14.7 nm (δ = 1.7 %) to 0.246 × 1.018 / 0.018 ≈ 13.9 nm (δ = 1.8 %). 14.5 nm is therefore close to perfect alignment, and the value is plausible.
 
 **Literature.** [11] reports a TLG/hBN device in which "a moiré superlattice with a period of 15 nm" forms (C-001). The paper's 14.5 nm is close to this but not identical, and the main text does not say whether the device here is the device of [11] or how 14.5 nm was obtained.
 
 **Alternatives.** If λM were nearer 13-14 nm, Fig. 3(a) shows the calculated γEPC and EEPC at a given Δ change appreciably. The comparison in Fig. 3(b) would then use a different line-cut.
 
-**Standard practice.** A moiré period is normally obtained from the carrier density at full filling of the superlattice band in transport on the same device (P-24). Its uniformity over the infrared spot also matters (P-25). Neither is shown in the main text; either may be in the SM.
+**Standard practice.** λM is normally obtained from the full-filling density in transport on the same device (P-24), with its uniformity over the infrared spot (P-25). Neither is shown in the main text.
 
 **Strongest reading.** The device is described as aligned, and its λM is taken to be about 14.5 nm. How this was measured is not in the material available.
 

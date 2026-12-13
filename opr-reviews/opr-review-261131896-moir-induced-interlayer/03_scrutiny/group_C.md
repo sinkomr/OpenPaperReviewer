@@ -73,13 +73,13 @@ Re-read: p. 1 para 1, p. 2 last paragraph, p. 3 (both columns), p. 4 left column
 
 **Claim (verbatim).** "Using η as an adjustable parameter, with an intrinsic broadening γ0 = 0.12 meV and an intrinsic (bare) ZO-phonon energy E0 = 101.93 meV, consistent with previously reported values of ∼102 meV [33, 59–61], we find a good agreement between the fitting results and calculated values" (p. 3-4)
 
-**Internal evidence.** In Fig. 3(b) the curves follow the data's main features: γ rising towards −100 meV and peaking near +70 meV; EΩ dropping steeply above +60 meV. One η scales both γEPC and EEPC, which is a real constraint. There are discrepancies. At Δ ≈ −95 meV the data (0.72-0.77 meV) lie above the curve (about 0.57 meV). At +85 meV, one EΩ point (101.3 meV) lies about 0.3 meV below the curve. The plotted values also depend on γ0 and E0. E0 is quoted to 0.01 meV, which suggests it was fitted, and the paper does not say whether γ0 and E0 were fitted or fixed independently (P-38). So the comparison may have three adjustable parameters. No data exist for |Δ| < 40 meV, where the model predicts its sharpest feature, the γ minimum of about 0.3 meV near Δ = 0 (P-19). The placement of the points also depends on C-04.
+**Internal evidence.** In Fig. 3(b) the curves follow the data's main features: γ rising towards −100 meV and peaking near +70 meV; EΩ dropping steeply above +60 meV. One η scales both γEPC and EEPC, which is a real constraint. Discrepancies: at Δ ≈ −95 meV the data (0.72-0.77 meV) lie above the curve (about 0.57 meV); at +85 meV one EΩ point (101.3 meV) lies about 0.3 meV below the curve. The plotted values also depend on γ0 and E0. E0 is quoted to 0.01 meV, which suggests it was fitted, and the paper does not say whether γ0 and E0 were fitted or fixed independently (P-38). So the comparison may have three adjustable parameters. No data exist for |Δ| < 40 meV, where the model predicts its sharpest feature, the γ minimum of about 0.3 meV near Δ = 0 (P-19). Point placement depends on C-04.
 
-**Literature.** E0 agrees with the reported ZO energies: ≈103 meV (C-008), ~820 cm⁻¹ = 101.7 meV (C-009), 102.5 meV DFT (C-010).
+**Literature.** E0 agrees with reported ZO energies: ≈103 meV (C-008), ~820 cm⁻¹ = 101.7 meV (C-009), 102.5 meV DFT (C-010).
 
-**Alternatives.** With three parameters and two gentle trends, a model of a different coupling could also fit, unless its Δ dependence differs in shape. The sharp drop of EΩ above +60 meV, reproduced with the same η, is the most discriminating feature shown.
+**Alternatives.** With three parameters and two gentle trends, another coupling model could also fit; the sharp drop of EΩ above +60 meV, reproduced with the same η, is the most discriminating feature.
 
-**Standard practice.** Report which parameters were fitted, a goodness of fit, and residuals (P-35, P-37, P-38). These are needed to call the agreement quantitative (C-07). For the qualitative statement "good agreement", the figure is sufficient.
+**Standard practice.** Report which parameters were fitted, a goodness of fit, and residuals (P-35, P-37, P-38). These are needed for a quantitative claim (C-07); for "good agreement" the figure suffices.
 
 **Strongest reading.** With η and the offsets γ0 and E0, the model reproduces the main Δ trends of γ and EΩ over the measured range |Δ| ≈ 40-100 meV, with a few points off by up to about 0.2-0.3 meV.
 

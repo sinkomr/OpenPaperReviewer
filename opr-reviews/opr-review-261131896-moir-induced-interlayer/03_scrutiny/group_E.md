@@ -28,7 +28,7 @@ Re-read: abstract, p. 1 paras 2-3, p. 4 para 1, p. 5 summary; sources C-002, C-0
 
 **Internal evidence.** The EPC part of the width is γ − γ0 ≈ 0.5-1.0 − 0.12 ≈ 0.4-0.9 meV (Fig. 3b).
 
-**Literature.** In gated BLG, "the additional broadening of the phonon width due to electron-phonon coupling reaches 1.4 meV" (C-005). In BLG, the Eu phonon linewidth is "∼ 20-30 cm−1", that is 2.5-3.7 meV, at low doping (C-006). Few-layer graphene shows strong Fano-type phonon coupling to interband transitions (C-007). Recomputed: 0.4-0.9 meV against 1.4 meV is a factor of 1.6-3.5, the same order of magnitude.
+**Literature.** In gated BLG, "the additional broadening of the phonon width due to electron-phonon coupling reaches 1.4 meV" (C-005). In BLG, the Eu phonon linewidth is "∼ 20-30 cm−1", that is 2.5-3.7 meV, at low doping (C-006). Few-layer graphene shows strong Fano-type phonon coupling to interband transitions (C-007). Recomputed: 0.4-0.9 meV against 1.4 meV is a factor of 1.6-3.7, the same order of magnitude.
 
 **Alternatives.** None that affects the arithmetic.
 
