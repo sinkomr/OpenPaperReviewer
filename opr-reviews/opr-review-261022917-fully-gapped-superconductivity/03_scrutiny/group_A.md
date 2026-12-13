@@ -28,7 +28,7 @@ Re-read for this group: Sec. II and III.A-B (pp. 2-4), Figs. 1 and 2(a)-(b), Eqs
 
 **Internal evidence.** Fig. 1 shows a pattern from 10° to 60° with all visible peaks labelled with (hkl) indices of a hexagonal cell; I see no unlabelled peak at the plot's scale. There is no reference pattern overlay, no lattice parameters, no refinement and no statement of the detection limit. The pattern is from a polished pellet surface, so it samples the surface layer only.
 
-**Literature.** [24] [C-001] reports In2Bi as P63/mmc and shows that air exposure forms In5Bi3 and InBi at the surface; it does not give the pattern of a polished polycrystal for direct comparison in the main text. The "good agreement" cannot be checked as no values are compared.
+**Literature.** [24] [C-001] reports In2Bi as P63/mmc and shows that air exposure forms In5Bi3 and InBi at the surface; its Supporting Information includes a powder pattern of a mechanically prepared polycrystal, but the paper compares no peak positions or intensities with it, so the "good agreement" cannot be checked.
 
 **Alternatives.** Minor In5Bi3/InBi or elemental In at a few percent could be below detection; In5Bi3 (Tc ≈ 4.2 K) and In (3.4 K) are superconductors. The magnetization and heat-capacity data show a single transition near 5.7-5.9 K, which argues against a large secondary superconducting fraction but not against small amounts.
 

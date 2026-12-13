@@ -137,10 +137,10 @@ Re-read for this group: Sec. III.B-C (pp. 3-5), Figs. 2(c)-(d), 3, 4(a)-(b), 4(d
 
 **Standard practice.** C-CONSISTENCY item 2 (P-4): derived numbers should be reproducible from the stated inputs.
 
-**Strongest reading.** From the paper's own Hc1 and ξ, λGL(0) ≈ 70-80 nm and κ ≈ 2.0-2.3; In2Bi is type-II with a modest κ in this sample.
+**Strongest reading.** From the paper's own Hc1 and ξ, λGL(0) ≈ 70-80 nm and κ ≈ 2.0-2.3; In2Bi is type-II with a modest κ in this sample. The type-II conclusion is a separate claim (B-10) and stands; the stated value itself, which the abstract gives and the TDO analysis reuses, does not, so under the rubric this headline claim is Critical (revised in Phase 7 from Major, see `07_verification.md`).
 
 - **Verdict:** Contradicted
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** High
 - **Basis:** paper: Eq. 7, Sec. III.C p. 5, Fig. 4(b) (Hc1 = 391.83 Oe), B-07 (ξ = 35.43 nm)
 - **Would settle it:** the calculation of λ from Eq. 7 with every input stated, or a corrected λ and κ propagated into the TDO analysis.

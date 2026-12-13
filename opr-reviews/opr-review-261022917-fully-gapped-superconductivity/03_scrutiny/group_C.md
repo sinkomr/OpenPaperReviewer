@@ -11,7 +11,7 @@ Re-read for this group: Sec. III.C (pp. 4-5) and III.D (pp. 5-7), Figs. 4(b)-(c)
 
 **Internal evidence.** Fig. 4(c) shows Hc1(T)/Hc1(0) for 0.3 ≤ t ≤ 1 with an s-wave curve through the points. The normalisation Hc1(0) = 391.83 Oe comes from the parabolic GL fit (Fig. 4(b)), so the ρs points inherit that extrapolation. The relation ρs ∝ Hc1 ignores the slow temperature dependence of ln κ in Eq. 7. With no data below 0.3 Tc, the flat low-T part that distinguishes a gap from nodes is not measured, and the fitted gap is set by the slope at intermediate T. Four significant figures are not justified; no uncertainty.
 
-**Literature.** Standard practice treats Hc1-derived superfluid density as semi-quantitative because of pinning and surface barriers [C-004]; this is a judgement, not a cited rule.
+**Literature.** No source opened in this run addresses Hc1-derived superfluid density; that pinning and surface barriers bias the first-penetration field is this review's judgement, not a cited rule.
 
 **Alternatives.** Any curve with similar curvature above 0.3 Tc (anisotropic gap, two similar gaps) would fit; the data do not discriminate.
 
@@ -42,7 +42,6 @@ Re-read for this group: Sec. III.C (pp. 4-5) and III.D (pp. 5-7), Figs. 4(b)-(c)
 - **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
-- **Blocked by:** B-09
 - **Basis:** paper: Fig. 5(a), Eq. 10, p. 6; B-09; C-003; C-004
 - **Would settle it:** Δλ(T) measured to ≈0.1 Tc (e.g., in a ³He or dilution system), fitted below Tc/3 with λ(0) uncertainty propagated.
 
@@ -72,7 +71,7 @@ Re-read for this group: Sec. III.C (pp. 4-5) and III.D (pp. 5-7), Figs. 4(b)-(c)
 
 **Internal evidence.** The "results" are the comparison in Fig. 5(a) (C-03). As shown there, the data exclude line nodes and make dirty point nodes unlikely, but do not distinguish a full gap from a steep power law, and a single exponential does not identify the order-parameter symmetry: an s± or anisotropic-s state is also fully gapped. "Conventional s-wave pairing symmetry" is a further inference that Δλ cannot make.
 
-**Literature.** [C-003] (as C-03); [C-004] on the limits of λ(T) in fixing symmetry.
+**Literature.** [C-003] (as C-03): fully gapped states with pair breaking also give power laws, so the exponent alone does not fix the pairing state.
 
 **Alternatives.** Anisotropic or multigap nodeless states (see C-03); nothing in Sec. III.D excludes them.
 
@@ -84,14 +83,14 @@ Re-read for this group: Sec. III.C (pp. 4-5) and III.D (pp. 5-7), Figs. 4(b)-(c)
 - **Severity:** Major
 - **Confidence:** Medium
 - **Blocked by:** C-03
-- **Basis:** paper: Fig. 5(a), p. 7; C-003; C-004
+- **Basis:** paper: Fig. 5(a), p. 7; C-003
 - **Would settle it:** low-temperature Δλ (to ≈0.1 Tc) together with an impurity or irradiation series or a phase-sensitive probe.
 
 ### C-05: TDO superfluid density, 2Δ0/kBTc = 4.02, fully gapped
 
 **Claim (verbatim).** "The superfluid density ρs(T) reveals a fully gapped superconductivity with a gap 2∆0/kBTc = 4.02." (abstract)
 
-**Internal evidence.** Fig. 5(b) shows ρs(T) = [λ(0)/λ(T)]² from t ≈ 0.26 to 1, with a single-gap s-wave curve following the data closely. Two things limit it. First, ρs depends on λ(0); the paper says λ(0) comes from "the upper critical field analysis" (C-06), but λ cannot be obtained from Hc2, and the only λ(0) given (101.9 nm) does not follow from the paper's own Hc1 and ξ (B-09). Check 1 shows that with λ(0) = 71-81 nm the same Δλ data refit to 2Δ0/kBTc ≈ 3.5-3.65, i.e., close to weak coupling; so "4.02" is not a robust number. Second, the flat part below 0.26 Tc in Fig. 5(b) is the fitted curve, not data; above 0.26 Tc a single gap fits, but so would two gaps of similar size or a moderately anisotropic gap, as is usual for superfluid density above ≈0.3 Tc. The Δλ calibration for a polycrystalline pellet (C-07) is undescribed, and in a polycrystal the effective λ includes intergranular effects [C-004]. ρs does not reach zero at Tc (≈0.05 tail in Fig. 5(b)), not discussed.
+**Internal evidence.** Fig. 5(b) shows ρs(T) = [λ(0)/λ(T)]² from t ≈ 0.26 to 1, with a single-gap s-wave curve following the data closely. Two things limit it. First, ρs depends on λ(0); the paper says λ(0) comes from "the upper critical field analysis" (C-06), but λ cannot be obtained from Hc2, and the only λ(0) given (101.9 nm) does not follow from the paper's own Hc1 and ξ (B-09). Check 1 shows that with λ(0) = 71-81 nm the same Δλ data refit to 2Δ0/kBTc ≈ 3.5-3.65, i.e., close to weak coupling; so "4.02" is not a robust number. Second, the flat part below 0.26 Tc in Fig. 5(b) is the fitted curve, not data; above 0.26 Tc a single gap fits, but so would two gaps of similar size or a moderately anisotropic gap, as is usual for superfluid density above ≈0.3 Tc. The Δλ calibration for a polycrystalline pellet (C-07) is undescribed, and for granular samples [C-004] converts the response to λ with a model of the grain sizes, which the paper does not mention. ρs does not reach zero at Tc (≈0.05 tail in Fig. 5(b)), not discussed.
 
 **Literature.** Prozorov and Giannetta [C-004]: "The determination of λ(0) itself is still a difficult problem"; for powder samples one needs the grain-size distribution.
 
@@ -132,9 +131,9 @@ Re-read for this group: Sec. III.C (pp. 4-5) and III.D (pp. 5-7), Figs. 4(b)-(c)
 
 **Claim (verbatim).** "The measured frequency shift, ∆F(T) was converted to change in the penetration depth as ∆F(T) = G∆λ(T), where G is a geometrical factor ... For our setup G = 2.27 /Hz." (Sec. III.D, pp. 5-6)
 
-**Internal evidence.** The unit is incomplete (presumably Å/Hz, which makes G the inverse of the factor in the stated equation), and the paper gives no resonator frequency, filling factor, sample dimensions, or how G was obtained (calculated from geometry or by removing the sample). For a polycrystalline pellet, the effective field-penetrated surface includes grain surfaces, which complicates any geometric G [C-004]. Δλ's absolute scale feeds ρs (C-05).
+**Internal evidence.** The unit is incomplete (presumably Å/Hz, which makes G the inverse of the factor in the stated equation), and the paper gives no resonator frequency, filling factor, sample dimensions, or how G was obtained (calculated from geometry or by removing the sample). For granular samples, [C-004] treats the grains individually and averages over the grain-size distribution; a pellet calibrated as a solid slab would need justification. Δλ's absolute scale feeds ρs (C-05).
 
-**Literature.** [C-004] describes calibration by extracting the sample from the coil and the role of geometry.
+**Literature.** [C-004] describes calibration by moving the sample out of the coil in situ, and the geometric models used to convert frequency to λ.
 
 **Alternatives.** An error of tens of percent in G scales all Δλ and shifts the ρs fit like an error in λ(0).
 

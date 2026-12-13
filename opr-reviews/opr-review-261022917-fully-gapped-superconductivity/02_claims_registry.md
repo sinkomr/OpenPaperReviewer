@@ -115,7 +115,7 @@ Six groups: A sample and normal state; B critical fields and superconducting par
 - **Location:** Sec. III.B, p. 4, Fig. 2(d), Eq. 4
 - **Type:** quantity
 - **Tier:** 1, standard extrapolation
-- **Headline:** yes (abstract: Hc2(0) from resistivity)
+- **Headline:** no (the abstract's Hc2 statement is covered by B-05 and B-06; these extrapolated values are not in the abstract)
 - **Evidence offered in the paper:** Fig. 2(c), 2(d)
 - **Supplementary material:** not needed
 - **Checklist items:** P-13, P-19, P-29
@@ -561,4 +561,4 @@ Six groups: A sample and normal state; B critical fields and superconducting par
 
 ## Status note after Phase 2
 
-48 claims in six groups (A 9, B 11, C 7, D 10, E 5, F 6), 16 marked headline. Cards: the 7 core cards plus superconductivity, specific heat, magnetometry, transport, crystal growth, XRD, model fitting and reproducibility; 5 ad hoc items for TDO and α-model analysis. Reading list: [24], [29]. Missing supplementary material: "fig.(2) of supplementary" (air-exposure magnetization), which only A-03 needs.
+48 claims in six groups (A 9, B 11, C 7, D 10, E 5, F 6), 15 marked headline. Cards: the 7 core cards plus superconductivity, specific heat, magnetometry, transport, crystal growth, XRD, model fitting and reproducibility; 5 ad hoc items for TDO and α-model analysis. Reading list: [24], [29]. Missing supplementary material: "fig.(2) of supplementary" (air-exposure magnetization), which only A-03 needs.

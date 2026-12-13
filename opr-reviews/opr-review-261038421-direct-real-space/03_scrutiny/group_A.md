@@ -35,9 +35,9 @@ Passages re-read: p. 3, Methods p. 17, SM p. 17, figs. S1, S2, S4.
 
 **Internal evidence.** Fig. S1B–E show ring-like q1 and q2,3 features; fig. S1F shows an electron-like dispersion of q1 from −30 to 30 mV. The absence of q4 (electron–hole scattering) is negative evidence: a hole band just below EF or weak matrix elements would also give no q4. "Confirmed" therefore rests on consistency with the much stronger ARPES evidence the paper cites (ref. 20).
 
-**Literature.** Electron-only pockets in 1-UC FeSe/STO are established by ARPES (ref. 20, record checked; ref. 51 [C-006] also resolves two electron ellipses at M). For Fe(Te,Se)/STO the paper does not cite ARPES directly, though ref. 52 (record checked) concerns it.
+**Literature.** Zhang et al. (ref. 51) [C-006] report by ARPES one Fermi surface at M and none at Γ in 1ML FeSe/STO, "consistent with previous studies"; the paper's own citation for this (ref. 20) was checked as a record only. For Fe(Te,Se)/STO the paper does not cite ARPES directly, though ref. 52 (record checked) concerns it.
 
-**Alternatives.** A hole pocket at Γ with weak QPI would escape detection; not excluded by the QPI alone, but excluded by the cited ARPES on this family.
+**Alternatives.** A hole pocket at Γ with weak QPI would escape detection; not excluded by the QPI alone, but excluded for FeSe/STO by ARPES [C-006], and not separately shown for Fe(Te,Se)/STO.
 
 **Standard practice.** QPI plus ARPES is the usual combination; ARPES on these films is in the literature.
 

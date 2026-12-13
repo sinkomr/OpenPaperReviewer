@@ -19,7 +19,7 @@
 - **Location:** p. 3, para. 4; also Abs-2, Abs-6
 - **Type:** method
 - **Tier:** 2, the stoichiometry is the paper's stated advantage over alloyed Fe(Te,Se)
-- **Headline:** yes
+- **Headline:** no (a descriptor in Abs-2 and Abs-6; the abstract's results do not depend on it, and its use in the headline platform claim is judged under F-04)
 - **Evidence offered in the paper:** asserted without evidence
 - **Depends on:** A-01
 - **Supplementary material:** partly needed, not available

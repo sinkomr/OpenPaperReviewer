@@ -87,9 +87,8 @@ Not supplied. The arXiv page lists no ancillary files. Missing items referred to
 | H-6 | Moiré superlattice modulates (two) superconducting gaps | Abs-3; p. 4; Fig. 1 | 2 |
 | H-7 | Dispersive X-shaped branch from Bi2Te3 | Abs-4; p. 6; Fig. 3F | 2 |
 | H-8 | Integer-quantized discrete CdGM levels with the ZBCP | Abs-4; p. 7; Fig. 3G | 2 |
-| H-9 | Heterostructure is stoichiometric | Abs-2, Abs-6 | 2 |
-| H-10 | Platform enabling isolated and few-vortex Majorana configurations for fusion | Abs-6; p. 10 | 3 |
-| H-11 | Superconductivity confined to Bi2Te3-covered islands | p. 5; p. 9 | 2 |
+| H-9 | Stoichiometric platform enabling isolated and few-vortex Majorana configurations for fusion | Abs-6; p. 10 | 3 |
+| H-10 | Superconductivity confined to Bi2Te3-covered islands | p. 5; p. 9 | 2 |
 
 ## 9. Open questions
 

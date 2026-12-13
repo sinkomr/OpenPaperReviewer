@@ -19,7 +19,6 @@ Re-read for this group: Table I (p. 9), Sec. III.D-E closing paragraphs, Sec. IV
 - **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
-- **Blocked by:** B-09
 - **Basis:** paper: Table I, p. 9; C-01, C-02, C-05, D-10
 - **Would settle it:** gap values with uncertainties, from data extending below 0.15 Tc, with λ(0) determined independently.
 

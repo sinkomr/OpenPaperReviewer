@@ -77,7 +77,6 @@ Re-read for this group: abstract, Sec. I (pp. 1-2), Sec. III.E last paragraphs (
 - **Verdict:** Unsupported
 - **Severity:** Cosmetic
 - **Confidence:** Low
-- **Blocked by:** D-10
 - **Basis:** paper: Sec. III.E p. 9
 - **Would settle it:** a table of the cited materials' 2Δ0/kBTc values.
 
