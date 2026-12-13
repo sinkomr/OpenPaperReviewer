@@ -5,7 +5,7 @@ Re-read: pp. 4–6, Eqs. 8–18, Fig. 2 at 250 dpi, Fig. S2 at 300 dpi, Fig. S6.
 Recomputed quantities used below:
 - e²/(πh) = 12.3 μS; e²/h = 38.7 μS.
 - Bφ = ħ/(4eℓφ²): 0.34 T (ℓφ = 21.9 nm, 80 K), 0.22 T (27.5 nm, 82 K), 0.14 T (34.8 nm, 90 K).
-- HLN at 82 K, B = 0.8 T, α′ = 0.85: ΔG ≈ −0.85 × 12.3 μS × [ψ(½ + Bφ/B) − ln(Bφ/B)] ≈ −2.4 μS, matching Fig. 2(f) (≈ −2.6 μS).
+- HLN at 82 K, B = 0.8 T, α′ = 0.85: ΔG ≈ −0.85 × 12.3 μS × [ψ(½ + Bφ/B) − ln(Bφ/B)] ≈ −2.8 μS, matching Fig. 2(f) (≈ −2.6 μS) to within 10%.
 - Eq. 13: D = πkBTc/(2γeBc2(0)) ≈ 5.1 × 10⁻³ m²T/s ÷ Bc2(0) for Tc = 66.5 K, i.e. 1.0 × 10⁻⁴ (50 T) to 3.4 × 10⁻⁵ m²/s (150 T).
 - D = ℓφ²/τφ: 1.9 × 10⁻⁴ m²/s at 68 K (ℓφ = 277.8 nm, τφ ≈ 4 × 10⁻¹⁰ s); 2.0 × 10⁻⁵ m²/s at 78 K (ℓφ = 28.0 nm, τφ ≈ 4 × 10⁻¹¹ s), taking the endpoints of the τφ range in the text.
 - Maximum single-layer 2D AL conductance at 68 K: e²/(16ħε) with ε = ln(68/66.5) = 0.022, ≈0.68 mS per square.
@@ -99,7 +99,7 @@ Recomputed quantities used below:
 
 **Internal evidence.** Only one HLN fit is shown at or below 80 K: 80 K itself, α′ = 3.76 (Fig. 2e). No HLN fits at 68–78 K are shown. The jump from μS to mS happens between 78 K (≈ −50 μS, Fig. 2d) and 72 K (≈ −3 mS, Fig. 2c), not at 80 K.
 
-**Strongest reading.** At 80 K the HLN fit needs α′ ≈ 3.8. The MC magnitude grows by about 60 times between 78 and 72 K.
+**Strongest reading.** At 80 K the HLN fit needs α′ ≈ 3.8. The MC magnitude at 0.8 T grows by roughly 75 times between 78 K (≈ −38 μS) and 72 K (≈ −2.9 mS).
 
 - **Verdict:** Partially Supported
 - **Severity:** Minor
@@ -190,7 +190,7 @@ Recomputed quantities used below:
 
 **Claim (verbatim).** "we report magnetotransport measurements on thin films of the high-temperature superconductor Bi2 Sr2 CaCu2 O8+𝛿 (BSCCO) that establish SF as the dominant mechanism governing MC across the transition regime." (Abstract)
 
-**Internal evidence.** In favour: in B08D the MC grows by about 200 times between 90 and 68 K (≈ −1 μS to ≈ −12 mS at 0.8–1 T) as T approaches Tc, and the AL+MT form reproduces its shape at 68–78 K (C-08). Strong field suppression of fluctuation conductivity just above Tc is the expected behaviour. Against the claim as written:
+**Internal evidence.** In favour: in B08D the MC at 0.8 T grows by about 10⁴ times between 90 and 68 K (≈ −0.9 μS to ≈ −11 mS) as T approaches Tc, and the AL+MT form reproduces its shape at 68–78 K (C-08). Strong field suppression of fluctuation conductivity just above Tc is the expected behaviour. Against the claim as written:
 (i) The fits have four free parameters, including an ad hoc multiplier C, whose values are not given. The implied D varies about tenfold and breaks its own bound (C-09, C-10).
 (ii) At 68 K |ΔG| ≈ 12 mS. That exceeds the normal-state conductance (≈4.5 mS at ≈220 Ω) and is ≈20 times the maximum single-layer AL conductance (≈0.68 mS per square). So the Gaussian formulas are applied outside their small-correction regime (P-54), and the number of CuO2 layers and the device geometry are not accounted for.
 (iii) "Across the transition regime" is not covered. Below Tc (B08D 55–66.5 K, where R is finite; Fig. 2a) no MC is analysed. SI §2 says that below Tc the cusp "can be attributed to vortex-driven transport" without analysis.
