@@ -1,6 +1,6 @@
 # Group E: Context, interpretation and significance
 
-Passages re-read: Abstract; pp. 4-6; pp. 16-17. References [25]-[33] (abstracts) and uncited works Gazibegovic et al. 2017, Fan et al. 2015 (full texts) consulted.
+Passages re-read: Abstract; pp. 4-6; pp. 16-17. References [25]-[33] (abstracts) and uncited works Gül et al. 2017 and Fan et al. 2015 (full texts) consulted. Gazibegovic et al. 2017 was first used for E-01 and then dropped because it has been retracted (see 07_verification.md).
 
 ### E-01: MOCVD wires and "unavoidable" interface disorder
 
@@ -8,16 +8,16 @@ Passages re-read: Abstract; pp. 4-6; pp. 16-17. References [25]-[33] (abstracts)
 
 **Internal evidence.** Background; no citation in this passage and no data in the paper (this paper deposits no superconductor).
 
-**Literature.** That an MOVPE reactor does not itself deposit metals in situ is uncontested. But disorder is not unavoidable for MOVPE wires: InSb wires grown by MOVPE and "transferred ex-situ to a molecular beam epitaxy (MBE) chamber where the atomic hydrogen clean … is first done" received Al shells with "an epitaxial superconductor-semiconductor interface" and "a proximity-induced hard superconducting gap" ([C-003], full text).
+**Literature.** That an MOVPE reactor does not itself deposit metals in situ is uncontested. But disorder is not unavoidable for MOVPE wires: with Au-catalysed MOVPE InSb wires and superconductors deposited ex situ after surface cleaning, a hard induced gap was obtained ([C-018], full text: "Step by step, we improve the homogeneity of the interface while ensuring a barrier-free electrical contact to the superconductor, and obtain a hard gap in the InSb nanowire.").
 
 **Alternatives.** Not applicable.
 
-**Strongest reading.** MOCVD tools cannot deposit superconductors in situ, and interface disorder has been a recurring problem in hybrid devices; that the disorder is unavoidable for MOCVD-grown wires is not so, since ex situ transfer with hydrogen cleaning has given epitaxial interfaces and hard gaps.
+**Strongest reading.** MOCVD tools cannot deposit superconductors in situ, and interface disorder has been a recurring problem in hybrid devices; that the disorder is unavoidable for MOCVD-grown wires is not so, since ex situ deposition after careful surface cleaning has given hard induced gaps.
 
 - **Verdict:** Partially Supported
 - **Severity:** Minor
 - **Confidence:** Medium
-- **Basis:** C-003
+- **Basis:** C-018
 - **Would settle it:** Rewording to "makes clean interfaces harder", with citations to both in situ and ex situ results.
 
 ### E-02: Sb as a surfactant suppressing axial growth

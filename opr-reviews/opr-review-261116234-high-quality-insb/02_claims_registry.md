@@ -407,7 +407,7 @@
 - [33] Dukhan et al. 2021 (sole outside support for the mechanism in A-05).
 - [35] Dubrovskii and Leshchenko 2022 (theoretical basis for B-04).
 - [30] Arif et al. 2020 (E-05; prior self-catalyzed InSb axial growth).
-- Uncited comparison works opened in Phase 3 and used for verdicts: Gazibegovic et al. 2017 (E-01), Kammhuber et al. 2016 (D-06, D-07), Fan et al. 2015 (E-06, D-07), Badawy et al. 2019 (D-03).
+- Uncited comparison works opened in Phase 3 and used for verdicts: Gül et al. 2017 (E-01; replaces the retracted Gazibegovic et al. 2017), Kammhuber et al. 2016 (D-06, D-07), Fan et al. 2015 (E-06, D-07), Badawy et al. 2019 (D-03).
 
 ## Note after Phase 2 (would have been told to the user)
 

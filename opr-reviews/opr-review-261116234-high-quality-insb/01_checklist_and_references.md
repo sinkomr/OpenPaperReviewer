@@ -125,7 +125,7 @@ Background, low priority, records checked: [1]-[9], [11]-[15], [17]-[24], [29]; 
 ### Relevant work not cited
 
 - Fan et al., Nanoscale 7, 14822 (2015) [C-004]: quantum dots in Au-seeded gas-source MBE InSb nanowires, g-factors 18-48. A reader would expect it for the claim that MBE InSb studies are limited, and for comparison of g ≈ 25 and of QD results in MBE InSb.
-- Gazibegovic et al., Nature 548, 434 (2017) [C-003]: MOVPE InSb with Al deposited after ex situ transfer and atomic-hydrogen cleaning gives an epitaxial interface and a hard gap. Relevant to the claim that MOCVD wires have unavoidable interface disorder.
+- Gül et al., Nano Lett. 17, 2690 (2017) [C-018]: hard induced superconducting gap in MOVPE-grown InSb wires with superconductor deposited ex situ after surface cleaning. Relevant to the claim that MOCVD wires have unavoidable interface disorder. (Gazibegovic et al., Nature 548, 434 (2017) [C-003] was first listed here and removed because it was retracted in 2022.)
 - Kammhuber et al., Nano Lett. 16, 3482 (2016) [C-002]: conductance quantization at zero field in InSb nanowires; g-factors from bias spectroscopy; benchmark for the quasi-ballistic and g-factor claims.
 - Badawy et al., Nano Lett. 19, 3575 (2019) [C-005]: stemless InSb nanowires with average mobility 4.4×10⁴ cm²/Vs and the observation that stem material is incorporated into InSb segments. Relevant to the mobility comparison and the As/Ga incorporation.
 - Glas, Phys. Rev. B 74, 121302 (2006) [C-017]: critical dimensions for coherent axial heterointerfaces in nanowires; relevant to the dislocation-free interface claim.
