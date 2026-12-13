@@ -345,7 +345,7 @@ Quotations are from the arXiv v1 PDF; line-end hyphenation introduced by typeset
 - **Location:** p. 12
 - **Type:** interpretation
 - **Tier:** 3, excluding the ordinary explanation of two-fold anisotropy in moiré devices
-- **Headline:** yes
+- **Headline:** no (main support for "intrinsic" and "spontaneously" in F-01, F-02; listed as H6 in Phase 0, reclassified because the abstract does not state it)
 - **Evidence offered in the paper:** argument from Fig. 4r (abrupt changes; contact independence)
 - **References cited for it:** [47]
 - **Depends on:** D-06, D-08
@@ -600,4 +600,4 @@ Quotations are from the arXiv v1 PDF; line-end hyphenation introduced by typeset
 
 ## Status note (for the final report)
 
-53 claims in six groups (A 8, B 8, C 8, D 12, E 9, F 8); 9 marked headline (B-01, C-01, D-03, D-09, F-01, F-02, F-03, F-04, F-06). Cards: seven core cards plus superconductivity, exotic ground states, STM/STS, transport, van der Waals materials, sample environment, model fitting, reproducibility, cryogenics, low-noise electronics. Missing material: Methods and Extended Data Figs. 1–5.
+53 claims in six groups (A 8, B 8, C 8, D 12, E 9, F 8); 8 marked headline (B-01, C-01, D-03, F-01, F-02, F-03, F-04, F-06). Cards: seven core cards plus superconductivity, exotic ground states, STM/STS, transport, van der Waals materials, sample environment, model fitting, reproducibility, cryogenics, low-noise electronics. Missing material: Methods and Extended Data Figs. 1–5.
