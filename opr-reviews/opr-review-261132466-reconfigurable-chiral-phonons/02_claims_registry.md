@@ -57,8 +57,8 @@ Quotations are verbatim from the PDF, with superscripts and subscripts written i
 - **Supplementary material:** not needed
 
 ### A-06
-- **Text (verbatim):** "we prepared t(2+1)LG-CW samples with θ = 11.0°, 12.0°, and 13.2°" (with the twist-sense definition "t(2+1)LG-CW, namely t(2+1)LG with a clockwise twist of the bottom 1LG relative to the top 2LG", p. 5)
-- **Location:** p. 8; p. 5
+- **Text (verbatim):** "we prepared t(2+1)LG-CW samples with θ = 11.0°, 12.0°, and 13.2°"
+- **Location:** p. 8 (twist-sense definition on p. 5: "t(2+1)LG-CW, namely t(2+1)LG with a clockwise twist of the bottom 1LG relative to the top 2LG")
 - **Type:** method
 - **Tier:** 2, the sign and blueshift arguments depend on correctly determined twist angles and senses
 - **Headline:** no
@@ -384,7 +384,7 @@ Quotations are verbatim from the PDF, with superscripts and subscripts written i
 ## Group F: Significance
 
 ### F-01
-- **Text (verbatim):** "These results establish asymmetrically stacked graphene moiré superlattices as a versatile platform for generating and controlling chiral phonons, with implications for optoelectronic and quantum technologies."
+- **Text (verbatim):** "These results establish asymmetrically stacked graphene moiré superlattices as a versatile platform for generating and controlling chiral phonons"
 - **Location:** Abs-7; Conclusion
 - **Type:** significance
 - **Tier:** 2
@@ -393,6 +393,18 @@ Quotations are verbatim from the PDF, with superscripts and subscripts written i
 - **Depends on:** B-02, B-08, D-09, E-06
 - **Supplementary material:** not needed
 - **Checklist items:** P-12
+
+### F-02
+- **Text (verbatim):** "with implications for optoelectronic and quantum technologies."
+- **Location:** Abs-7; Conclusion
+- **Type:** significance
+- **Tier:** 1, an outlook statement
+- **Headline:** no
+- **Evidence offered in the paper:** asserted without evidence
+- **Supplementary material:** not needed
+- **Checklist items:** P-12
+
+(F-01 and F-02 were one claim until Phase 3, where they were split because the two parts received different verdicts.)
 
 ## Coverage
 
@@ -404,13 +416,13 @@ Quotations are verbatim from the PDF, with superscripts and subscripts written i
 | Abs-4: "A chiral-phonon Raman-tensor model attributes this response..." | C-01, C-02, C-03, C-04 |
 | Abs-5: "Reversing either the twist sense or the stacking order..." | B-04, B-06, B-08 |
 | Abs-6: "By tuning the excitation energy and twist angle..." | D-02, D-06, D-07, D-09, E-03, E-06 |
-| Abs-7: "These results establish asymmetrically stacked..." | F-01 |
+| Abs-7: "These results establish asymmetrically stacked..." | F-01, F-02 |
 | Conclusion 1: "In summary, the chiral phonons in asymmetrically stacked GMSs are highly reconfigurable..." | B-08, D-09, E-06 |
 | Conclusion 2: "HRRS measurements on t(m+n)LGs reveal a pronounced DoCP..." | B-02 |
 | Conclusion 3: "A chiral-phonon Raman-tensor analysis, supported by first-principles calculations..." | C-04, C-05, C-06 |
 | Conclusion 4: "By varying the excitation energy and twist angle..." | D-09 |
 | Conclusion 5: "In addition, electric-field gating provides substantial and reversible..." | E-05, E-06 |
-| Conclusion 6: "These results establish asymmetrically stacked GMSs..." | F-01 |
+| Conclusion 6: "These results establish asymmetrically stacked GMSs..." | F-01, F-02 |
 
 ## Reading list for Phase 4
 
@@ -418,4 +430,4 @@ High priority from Phase 1: [24], [43], [39], [37], [31]. Added because they are
 
 ## Interim note (after Phase 2)
 
-36 claims in six groups (A 6, B 8, C 6, D 9, E 6, F 1); 8 headline claims (B-02, B-03, B-04, B-08, C-04, D-09, E-06, F-01). Cards: seven core plus vibrational spectroscopy, van der Waals materials, field-effect devices, first-principles evidence, reproducibility across samples, sample environment. Supplementary Materials (Methods, Notes 1–4, Figs. S1–S9) are missing; they could not be requested in this automated run.
+36 claims in six groups (A 6, B 8, C 6, D 9, E 6, F 1; F-01 was later split, giving 37 claims and F 2); 8 headline claims (B-02, B-03, B-04, B-08, C-04, D-09, E-06, F-01). Cards: seven core plus vibrational spectroscopy, van der Waals materials, field-effect devices, first-principles evidence, reproducibility across samples, sample environment. Supplementary Materials (Methods, Notes 1–4, Figs. S1–S9) are missing; they could not be requested in this automated run.
