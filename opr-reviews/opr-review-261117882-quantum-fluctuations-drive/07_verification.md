@@ -61,9 +61,11 @@ Appendix A of the synthesis was compared programmatically with `claims.json` (ti
 | 1 | Phase 1 referred to citation ids before they were assigned (C-008, C-009 mismatched) | ids renumbered to the final table (C-007 for [64], C-008 for Altshuler-Aronov-Lee, C-009 for [53]) | 01_checklist_and_references.md | none | no |
 | 2 | Group B summary first listed a wrong count | corrected to 3 Supported, 3 Unsupported, 1 Cannot Evaluate | 03_scrutiny/group_B.md | none | no |
 
+| 3 | Four headline claims judged Unsupported (B-04, C-04, E-05, F-05) had been given severity Major on the reasoning that the abstract sentence has a narrower form that stands. But those narrower forms were registered as separate claims (B-03, C-03, E-04, C-01), so each of these claims, as registered, is an interpretation that does not stand; the rubric defines that as Critical. The validator flagged it; the change is made because the rubric rule applies on the merits, and each has a checkable basis in the paper's figures (Fig. 1b, 2a, 2c, 3c-e) and, for C-04, the full-text source C-003. No verdict, tier or confidence changed. | severity Major → Critical | 03_scrutiny/group_B.md, group_C.md, group_E.md, group_F.md, 06_synthesis.md, claims.json | B-04, C-04, E-05, F-05 | no (severity only) |
+
 Final sweep: after corrections, a search of every phase file found no remaining use of a source marked as an error (no source was marked as an error).
 
 ## 7. Outcome
 
 Citation verification: partial.
-Sources still unverified and the statements that rest on them: C-009 (Hebard-Fiory, BKT benchmark) supports only ad hoc checklist item P-52; no verdict rests on it. Abstract-level sources (C-001, C-002, C-004, C-006, C-008) are confirmed for the statements quoted; no Contradicted verdict or Critical severity exists in this review.
+Sources still unverified and the statements that rest on them: C-009 (Hebard-Fiory, BKT benchmark) supports only ad hoc checklist item P-52; no verdict rests on it. Abstract-level sources (C-001, C-002, C-004, C-006, C-008) are confirmed for the statements quoted; no Contradicted verdict exists, and the four Critical severities (B-04, C-04, E-05, F-05) rest on locations in the paper and, for C-04, on C-003 (full text, confirmed); none rests on an unverified source.

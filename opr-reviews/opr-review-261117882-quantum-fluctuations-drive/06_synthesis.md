@@ -33,15 +33,15 @@ The paper reports transport on a dual-gated alternating twisted trilayer graphen
 
 ### 3.1 Critical
 
-These four headline claims are interpretations whose narrower observational forms are registered, and stand, as separate claims (B-03, C-03, E-04); the interpretations themselves are not established.
+These four headline claims are interpretations whose narrower observational forms are registered, and stand, as separate claims (B-03, C-03, E-04, and for F-05 the field-tuned transition itself, C-01); the interpretations themselves are not established.
 
 **Pairing at ~6 K is not shown (B-04; also D-06, F-04).** T* is a shallow resistance minimum (a few percent; Fig. 1b, Fig. 3e inset), insensitive to field up to 1 T (Fig. 2a). No probe of pair amplitude is shown. The coincidence with T∆ and with the end of the high-bias plateau comes from the same normal-state curve. Resolve with tunnelling, Nernst or diamagnetism measurements across 6 K.
 
 **zνB ≈ 2.3 does not identify quantum percolation (C-04).** A single exponent product without an uncertainty does not identify a mechanism, and the paper's own doping-driven SIT gives 1.5. [68] (C-003, full text) found 2.3 ± 0.2 only for strong insulators with Rc ≈ RQ, whereas films with Rc close to the normal-state resistance and weak insulators, as here (Fig. 2a), gave ≈1.3. [69] (C-004, abstract) concerns quantum Hall plateau transitions. Resolve with an uncertainty, a fixed 4/3 vs 7/3 comparison, and devices with different disorder.
 
-**High-bias convergence does not show shared paired carriers (E-05).** At 200 nA both branches are well above Ic, and the common value is ρN; Joule power ≈160 pW gives an electron temperature estimated at order 2-3 K, inside the 2-6 K plateau. No heating analysis is given.
+**High-bias convergence does not show shared paired carriers (E-05).** At 200 nA both branches are well above Ic, and the common value is ρN; Joule power ≈160 pW gives an electron temperature estimated at order 2-3 K, inside the 2-6 K plateau. No heating analysis is given. Resolve with an electron-temperature calibration under bias.
 
-**"Clean platform" (F-05).** No disorder metric is given; ρN ≈ 4 kΩ implies kF·l ≈ 3; the paper's model relies on emergent puddles, and twist-angle disorder in TTG is documented in [64] (C-007).
+**"Clean platform" (F-05).** No disorder metric is given; ρN ≈ 4 kΩ implies kF·l ≈ 3; the paper's model relies on emergent puddles, and twist-angle disorder in TTG is documented in [64] (C-007). Resolve with a mean free path and twist-angle homogeneity across contact pairs.
 
 ### 3.2 Major
 
