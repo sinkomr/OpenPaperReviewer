@@ -140,10 +140,10 @@ Re-read for this group: pp. 7–8, Table 1, Fig. 4 (PDF p. 23, viewed at 250 and
 
 **Internal evidence.** Table 1 gives ΔTc = 6.554 K for 860 °C/3 h (B44c) and 6.148 K for 860 °C/4 h (B53e); Fig. S14(f) shows "ΔTc = 6.15 K" for the 4 h film and Fig. 4(d) plots the 4 h ΔTc below the 3 h value. The paper's own data therefore give the narrowest transition to the 4 h film. The difference (0.4 K, 6 %) has no uncertainty; the Gaussian fit in Fig. S14(a) is visibly poor for the 3 h film (asymmetric, noisy dR/dT), so neither value is precise to 0.4 K.
 
-**Strongest reading.** 860 °C/3 h has one of the two narrowest transitions (6.55 K vs 6.15 K for 4 h), within an unquantified fit uncertainty.
+**Strongest reading.** 860 °C/3 h has one of the two narrowest transitions (6.55 K vs 6.15 K for 4 h), within an unquantified fit uncertainty. Its failure changes no conclusion: the optimum rests on Tc (C-10), not on the width.
 
 - **Verdict:** Contradicted
-- **Severity:** Major
+- **Severity:** Minor
 - **Confidence:** High
 - **Basis:** paper: Table 1 (B44c, B53e); Fig. S14(a,f); Fig. 4(d)
 - **Would settle it:** ΔTc with fit uncertainties, or rewording to "among the narrowest".

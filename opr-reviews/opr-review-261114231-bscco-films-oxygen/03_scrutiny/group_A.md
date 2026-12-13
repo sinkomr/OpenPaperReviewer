@@ -46,7 +46,7 @@ Re-read for this group: pp. 4–6, Figs. 1–2 (PDF pp. 20–21, viewed as image
 
 ### A-04: c increase attributed to tensile strain from thermal expansion
 
-**Claim (verbatim).** "…an increase in the lattice constant ‘c’ from 30.46 Åto 30.58 Å, confirming the development of tensile strain due to thermal expansion and suggesting the onset of structural defects and disorder." (p. 4)
+**Claim (verbatim).** "…an increase in the lattice constant ‘c’ from 30.46 Åto 30.58 Å, confirming the development of tensile strain due to thermal expansion and suggesting the onset of structural defects and disorder." (p. 4)
 
 **Internal evidence.** The c values (Table S1) rise 30.46 → 30.58 Å. A check of the stated peak: (0010) at 2θ = 29.2° with Cu Kα (λ = 1.5406 Å, assumed; the wavelength is not stated) gives d = 3.056 Å and c = 30.56 Å, consistent. XRD was measured at room temperature, after cooling at 5 °C/min, so thermal expansion during the anneal does not by itself leave a larger c at room temperature; a residual strain would need a mechanism (e.g. thermal mismatch with STO on cooling), and only out-of-plane c is measured, no in-plane a for the films (P-33). No angular calibration is described (P-39).
 

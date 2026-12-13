@@ -36,7 +36,7 @@
 - **Checklist items:** P-3, P-16, P-40
 
 ### A-04
-- **Text (verbatim):** "with increasing annealing temperature, the BSCCO-2212 phase exhibits an increase in the lattice constant ‘c’ from 30.46 Åto 30.58 Å, confirming the development of tensile strain due to thermal expansion and suggesting the onset of structural defects and disorder."
+- **Text (verbatim):** "with increasing annealing temperature, the BSCCO-2212 phase exhibits an increase in the lattice constant ‘c’ from 30.46 Åto 30.58 Å, confirming the development of tensile strain due to thermal expansion and suggesting the onset of structural defects and disorder."
 - **Location:** p. 4; Fig. 1(c); SI p. 6
 - **Type:** interpretation
 - **Tier:** 2, attribution of a lattice change
@@ -282,7 +282,7 @@
 - **Location:** Abstract; Table 1; Fig. 4(d); Fig. S14
 - **Type:** observation
 - **Tier:** 1
-- **Headline:** yes
+- **Headline:** no (a descriptor in the abstract's optimum sentence; the optimum itself is C-10)
 - **Evidence offered in the paper:** Table 1, Fig. 4(b,d), Fig. S14
 - **Supplementary material:** partly needed, available
 - **Checklist items:** P-16
@@ -533,4 +533,4 @@
 
 ## Summary after Phase 2 (for the final report)
 
-47 claims in six groups (A 10, B 6, C 12, D 6, E 10, F 3), 12 marked headline. Cards: seven core cards plus superconductivity, thin-film growth, XRD, photoelectron spectroscopy, transport, quantum transport (item 3) and reproducibility across samples; ad hoc items for Josephson weak links and hole-doping estimation. Supplementary Text is included in the PDF; no supplementary item is missing; raw data are not available.
+47 claims in six groups (A 10, B 6, C 12, D 6, E 10, F 3), 11 marked headline. Cards: seven core cards plus superconductivity, thin-film growth, XRD, photoelectron spectroscopy, transport, quantum transport (item 3) and reproducibility across samples; ad hoc items for Josephson weak links and hole-doping estimation. Supplementary Text is included in the PDF; no supplementary item is missing; raw data are not available.

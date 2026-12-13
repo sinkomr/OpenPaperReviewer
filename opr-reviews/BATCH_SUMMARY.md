@@ -47,3 +47,13 @@ S = Supported, PS = Partially Supported, U = Unsupported, C = Contradicted, CE =
 - **Access limits.** Most publisher full texts (APS, AIP, Elsevier, IOP, Springer, ACS, Wiley) returned 403 or were blocked; many references were read at abstract level only. nature.com became reachable from review 19 onward.
 - **Missing supplements** drove most Cannot Evaluate verdicts (Supporting Information not on arXiv for about a third of the papers).
 - **Request text.** Each `prompt.md` records the request as given to the agent, which says "a batch of 10"; the batch was later extended to 30.
+
+## Round 3 (52 reviews)
+
+Round 3 queued 53 papers (50 picked plus 3 replacements); 1 was skipped before review as theory, 52 were reviewed. Two non-experimental papers slipped through selection and were reviewed anyway: 2611.34471 (theory) and 2612.12384 (review article). 2611.16679 turned out to be a 2020 published paper (Commun. Phys. 3, 75) posted late to arXiv.
+
+Totals from the 52 `claims.json` files: 2349 claims; 1079 Supported, 769 Partially Supported, 329 Unsupported, 91 Contradicted, 81 Cannot Evaluate; 70 Critical and 435 Major. Citation verification: 13 all, 39 partial.
+
+Two usage-limit stops interrupted 10 reviews; each resumed from its saved phase files and logged the interruption in `07_verification.md`.
+
+For the ranked list of the worst findings across all rounds see `CRITICAL_FINDINGS.md` (regenerate with `python3 opr-reviews/make_critical_findings.py opr-reviews`). Method observations collected during the runs are in `METHOD_NOTES.md`.

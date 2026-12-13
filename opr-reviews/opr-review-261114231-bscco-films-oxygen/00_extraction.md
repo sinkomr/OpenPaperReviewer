@@ -105,7 +105,7 @@ No data- or code-availability statement in the paper.
 - Q-10. FWHM2212 at 0.5 h (0.2448°) is almost equal to 3 h (0.2398°); does Fig. 2(b) support "significant sharpening" from 30 min to 3 h? No fit uncertainties are given.
 - Q-11. The increase of c is attributed to "tensile strain due to thermal expansion"; XRD is at room temperature, and c in Bi-2212 also depends on oxygen content and cation composition. Is the attribution tested?
 - Q-12. Device D3: R(T) in Fig. 5(c) has not reached zero at 55 K, and the 55 K I–V in Fig. S16(a) is smooth with no visible switching, while the 2 K I–V switches near 110 µA. How is Ic = 113 µA at 55 K defined, and why is it larger than the 2 K switching current?
-- Q-13. Fig. 5(d) is a single field sweep with ~3–7 % modulation that does not approach zero; is the "reproducible" periodicity shown (repeat sweeps, both sweep directions, other temperatures)?
+- Q-13. Fig. 5(d) is a single field sweep whose side features modulate Ic by about 1 % on a background falling ~7 % over ±12 mT, with no minima near zero; is the "reproducible" periodicity shown (repeat sweeps, both sweep directions, other temperatures)?
 - Q-14. The constriction width of D3 is not stated; the comparison area "1 µm²" is not tied to the device geometry.
 - Q-15. One film per annealing condition; no repeat samples. What is the sample-to-sample scatter of Tc?
 - Q-16. 830 °C film assigned 100 % "amorphous Bi2O3" in Table S1, yet amorphous material gives no Bragg peaks.
