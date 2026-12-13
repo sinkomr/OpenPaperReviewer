@@ -2,7 +2,7 @@
 
 Done in a fresh context: no. This session had no sub-agent tool, so the whole method, Phase 7 included, was run by a single agent that had seen the reasoning behind the review (SKILL.md allows a single-agent run). To make up for this in part, the checks below were done mechanically where possible: scripted quotation matching against the paper text, scripted consistency checks between the scrutiny files, the synthesis and `claims.json`, and `verify_citations.py` on `citations.json`.
 Web access: yes
-Run: not resumed (the output folder did not exist at the start).
+Run: started fresh (the output folder did not exist at the start). During Phase 7 the coordinating session reported that the run had been interrupted by a usage limit, at the point of the F-08/F-12 registry split, and asked for the run to continue from saved files. On checking, the saved files were complete. The split was present in `02_claims_registry.md` (57 entries, F-12 at its own heading) and in `03_scrutiny/group_F.md`, and all phase files 00–07 and `claims.json` (57 claims) were present and consistent. Work continued from the saved files with nothing redone: run.json was finalized and the validator was run.
 
 ## 1. Sources
 

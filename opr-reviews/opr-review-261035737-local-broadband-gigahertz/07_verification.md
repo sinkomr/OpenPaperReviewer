@@ -2,7 +2,7 @@
 
 Done in a fresh context: no. This agent had no tool for spawning sub-agents, so the whole method, Phase 7 included, ran in one agent, as SKILL.md allows. Each check below was re-done against the source files and the rendered PDF pages, not from memory. Reasoning shared with earlier phases may still bias this check, so an independent human check is advisable.
 Web access: yes
-Run status: a fresh run (the output folder did not exist at start); not resumed.
+Run status: a fresh run (the output folder did not exist at start). While Phase 7 was being finished, the coordinating session sent a message saying a usage limit had interrupted the run and asking that it continue from the saved files. From this agent's side no work was lost: phases 0–6 and this log were already on disk and complete when the message arrived, were reused as they stood, and nothing was redone. The only steps after the message were the final `verify_citations.py` and validator runs and this note.
 
 ## 1. Sources
 
@@ -12,7 +12,7 @@ Run status: a fresh run (the output folder did not exist at start); not resumed.
 | C-014 | Likharev (1986), book | none | could not open | – | kept as unverified; A-03's verdict rests on the paper's own measured range, not on this source |
 | C-015 | Pozar (2011), book | none | could not open | – | kept as unverified; A-05 uses the review's own energy-balance calculation (Section 2 below) |
 
-Valid: C-001, C-002, C-003, C-004, C-005, C-006, C-007, C-008, C-009, C-010, C-011, C-012 (12 sources). Each was opened again in this phase: the arXiv PDFs for C-001, C-002, C-003, C-007, C-008; nature.com for C-004 and its correction; OpenAlex abstract records for C-005, C-006, C-009, C-010, C-011, C-012. Each quotation in `citations.json` was compared with the opened text. Records were cross-checked with `scripts/verify_citations.py` (run in Phase 1 on the paper's reference list, and again on `citations.json` below).
+Valid: C-001, C-002, C-003, C-004, C-005, C-006, C-007, C-008, C-009, C-010, C-011, C-012 (12 sources). Each was opened again in this phase: the arXiv PDFs for C-001, C-002, C-003, C-007, C-008; nature.com for C-004 and its correction; OpenAlex abstract records for C-005, C-006, C-009, C-010, C-011, C-012. Each quotation in `citations.json` was compared with the opened text. Records were cross-checked with `scripts/verify_citations.py` (run in Phase 1 on the paper's reference list, and again on `citations.json`: 12 matches, 2 without identifier (books), 1 mismatch, C-007, on year only: Crossref 2019 vs volume year 2020, already noted; not an error in the review's use).
 
 ## 2. Numbers
 
