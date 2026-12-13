@@ -8,7 +8,7 @@
 
 **Literature.** Prior neutron data reached ≤2.6 GPa [C-003, C-004]; this is a genuine extension.
 
-**Alternatives.** A spurious peak from the cell (Pb, WC, ZrO2 anvils) at that angle: the peak is absent at 9.9 GPa in the same D20 setup, which argues against a cell origin. A different magnetic structure fitting one peak equally well: one reflection constrains the model weakly (P-43), but the claim is about persistence of the stripe fingerprint.
+**Alternatives.** A spurious peak from the cell (Pb marker, anvils, gasket) at that angle: the peak is absent at 9.9 GPa in the same D20 setup, which argues against a cell origin. A different magnetic structure fitting one peak equally well: one reflection constrains the model weakly (P-43), but the claim is about persistence of the stripe fingerprint.
 
 **Standard practice.** P-35, P-42, P-45: temperature dependence and an empty-cell measurement are customary; their absence weakens but does not remove the evidence, given the clean disappearance at 9.9 GPa.
 
