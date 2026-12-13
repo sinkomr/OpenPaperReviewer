@@ -330,7 +330,7 @@ Groups follow the paper's logic: A synthesis; B structure and stoichiometry; C f
 - **Location:** §IV, p. 6
 - **Type:** interpretation
 - **Tier:** 2, the main argument that the 5.9 K superconductivity is not from FCC La
-- **Headline:** yes (the attribution of SC to LaN rests on it together with B-05)
+- **Headline:** no (a supporting argument in the Discussion; the headline attribution, G-03, rests on it together with B-05, E-01 and E-05)
 - **Evidence offered in the paper:** Fig. 5; reference [36]
 - **References cited for it:** [36]
 - **Depends on:** F-01, D-04
@@ -445,7 +445,7 @@ Groups follow the paper's logic: A synthesis; B structure and stoichiometry; C f
 | Abstract 4: "Our data establish LaN as the first bulk superconducting member…" | G-03 |
 | Conclusion 1: "In summary, bulk LaN0.94 was synthesized via a novel processing route…" | A-02 |
 | Conclusion 2: "Phase-pure polycrystalline samples were obtained whose rocksalt structure is stabilized…" | B-03, B-05, C-04 |
-| Conclusion 2 (cont.): "…shown to host a type-II superconducting ground state below Tc = 5.95 K" | D-03, D-05, F-02 |
+| Conclusion 2 (cont.): "…shown to host a type-II superconducting ground state below Tc = 5.95 K" | D-03, D-05 |
 | Conclusion 3: "Our work establishes the first bulk SC ground state within the broader LnN series…" | G-03 |
 
 ## Reading list for Phase 4

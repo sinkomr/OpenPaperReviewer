@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-38 claims in 6 groups (B-02 was split into B-02 and B-09 in Phase 3). Quotations are from arXiv:2610.05536v1; symbols rendered as plain text where the PDF uses sub/superscripts.
+42 claims in 6 groups (41 in Phase 2; B-02 was split into B-02 and B-09 in Phase 3). Quotations are from arXiv:2610.05536v1; symbols rendered as plain text where the PDF uses sub/superscripts.
 
 ## Group A: Device, characterisation and drive calibration
 

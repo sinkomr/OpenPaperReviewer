@@ -100,5 +100,5 @@ Passages re-read: §III last paragraph (p. 6), §IV paragraphs 2–5 (p. 6), Fig
 ## Group F summary
 
 - Verdicts: 3 Supported, 2 Partially Supported, 0 Unsupported, 1 Contradicted, 1 Cannot Evaluate
-- Claims that other groups depend on: F-02 (D-05, G-03), F-04 (G-01, G-02)
-- Registry changes made in this phase: none
+- Claims that other groups depend on: F-02 (G-03), F-04 (G-01, G-02)
+- Registry changes made in this phase: F-02's Headline flag set to no (it is a Discussion argument that the headline G-03 relies on, not itself a title, abstract or conclusion statement); coverage table updated accordingly
