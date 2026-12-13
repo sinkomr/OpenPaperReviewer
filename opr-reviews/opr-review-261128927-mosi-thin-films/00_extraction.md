@@ -88,7 +88,7 @@ No data-availability or code-availability statement.
 | H7 | Tc of ≈42 nm reference films between 5.2 and 7.7 K, decreasing (monotonically) with Si content | Abs-5; Table I | 1 |
 | H8 | No systematic R□ difference between Si/SiO2 and Si/Si3N4 | Abs-6; III.E | 1 |
 | H9 | Films on Al2O3 show elevated R□ at the lower thicknesses | Abs-6; III.E | 2 |
-| H10 | LK ≈ 42–79 pH/□ for x = 0.27–0.32, a range relevant for SNSPDs | III.F; IV | 1 |
+| H10 | LK ≈ 42–79 pH/□ for x = 0.27–0.32, a range relevant for SNSPDs (conclusion only; not in the title or abstract, so the registry does not mark it headline) | III.F; IV | 1 |
 | H11 | The results characterise the accessible parameter space and provide a basis for stoichiometry selection | Abs-7 | 1 |
 
 ## 9. Open questions
