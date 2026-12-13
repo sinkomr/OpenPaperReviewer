@@ -210,7 +210,7 @@ Seven groups, foundations first: A device and measurement; B SGM maps of Isw and
 - **Location:** p. 6, para 2; Fig. 2d–f
 - **Type:** quantity
 - **Tier:** 1, FFT of line cuts
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Fig. 2e,f (three of the line cuts shown); the Lc vs Vtip values themselves not plotted
 - **Checklist items:** P-3, P-11, P-16, P-24, P-37
 
@@ -476,4 +476,4 @@ Seven groups, foundations first: A device and measurement; B SGM maps of Isw and
 
 ## Note to the user after Phase 2
 
-45 claims in 7 groups (A 4, B 10, C 4, D 5, E 6, F 6, G 10), 19 of them headline. Cards: the seven core cards plus T-QUANTUM-TRANSPORT, T-TRANSPORT, T-FIELD-EFFECT-DEVICES, T-VAN-DER-WAALS, T-MODEL-FITTING, T-LOW-NOISE-ELECTRONICS, T-REPRODUCIBILITY-ACROSS-SAMPLES; ad hoc items for SGM and Josephson switching. Reading list: [20], [21], [33], [36], [40], [41]. No supplementary material is missing (the SI is in the PDF; no ancillary files). Because the run is automated this note is recorded here and in the final report rather than sent mid-run.
+45 claims in 7 groups (A 4, B 10, C 4, D 5, E 6, F 6, G 10), 18 of them headline. Cards: the seven core cards plus T-QUANTUM-TRANSPORT, T-TRANSPORT, T-FIELD-EFFECT-DEVICES, T-VAN-DER-WAALS, T-MODEL-FITTING, T-LOW-NOISE-ELECTRONICS, T-REPRODUCIBILITY-ACROSS-SAMPLES; ad hoc items for SGM and Josephson switching. Reading list: [20], [21], [33], [36], [40], [41]. No supplementary material is missing (the SI is in the PDF; no ancillary files). Because the run is automated this note is recorded here and in the final report rather than sent mid-run.

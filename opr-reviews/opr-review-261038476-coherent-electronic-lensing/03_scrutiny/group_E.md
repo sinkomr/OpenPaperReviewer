@@ -41,7 +41,7 @@ Passages re-read: p. 6–7, Eqs. 1–3, Fig. 2g (rendered at 250 dpi), SI p. 12�
 **Strongest reading.** In the model, the tip acts as a thin, smooth phase element on the FP paths; its "lensing" is the phase-profile part of the optical analogy.
 
 - **Verdict:** Partially Supported
-- **Severity:** Minor
+- **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: p. 6, Eq. 3, SI p. 12–13; C-006
 - **Would settle it:** a calculation or measurement of a focusing property (e.g. tip-induced change of the angular distribution of transmitted carriers)

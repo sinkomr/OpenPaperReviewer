@@ -39,7 +39,7 @@ Passages re-read: p. 2 paras 7–9, Fig. 1a,b,d and caption, SI p. 10 (fabricati
 
 ### A-04: Extraction of Isw and G from V–Ibias curves
 
-**Check.** The method is shown in Fig. 1d: Isw at the voltage jump, G from a linear fit at 300–400 nA. The threshold voltage, the number of sweeps per pixel and the sweep rate are not stated (P-48); the step at Isw is sharp in both curves of Fig. 1d, so the threshold choice is unlikely to move Isw by more than a few nA. The fitted G is a sub-gap slope (V ≈ 45–90 µV, see B-06 and Topic 4), which the paper acknowledges on p. 4.
+**Check.** The method is shown in Fig. 1d: Isw at the voltage jump, G from a linear fit at 300–400 nA. The threshold voltage, the number of sweeps per pixel and the sweep rate are not stated (P-48); the step at Isw is sharp in both curves of Fig. 1d, so the threshold choice is unlikely to move Isw by more than a few nA. The fitted G is a sub-gap slope (V ≈ 45–90 µV, see B-06 and Topic 2), which the paper acknowledges on p. 4.
 
 - **Verdict:** Supported
 - **Severity:** none

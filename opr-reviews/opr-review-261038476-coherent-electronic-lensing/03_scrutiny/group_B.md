@@ -111,7 +111,7 @@ Passages re-read: p. 3–4, Fig. 1c–f (rendered at 400 dpi), SI p. 10–12, Fi
 **Strongest reading.** The fringe positions in G and Isw coincide along ytip = 0, so the spatial origin of the fringes can be studied in G; the size of the Isw modulation is not accounted for by G.
 
 - **Verdict:** Partially Supported
-- **Severity:** Major
+- **Severity:** Minor
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 1d, 1f; C-002
 - **Would settle it:** a pixel-by-pixel comparison of Isw and G (correlation and Isw·R maps), showing whether the Isw fringe contrast follows from G alone

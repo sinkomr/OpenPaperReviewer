@@ -6,7 +6,7 @@ Passages re-read: abstract, p. 2 para 6, p. 3–4, p. 8–9, Fig. 1c–f.
 
 **Claim (verbatim).** "Strikingly, the lensing mechanism determines also the pattern observed in Fig. 1c for the switching current when the Josephson junction operates in the superconducting regime." (p. 8; abstract: "The measured fringe patterns in the switching current indicate that this mechanism affects superconducting transport")
 
-**Internal evidence.** The only link between the Isw map and the lensing analysis is that Isw and G fringes coincide (Fig. 1f, B-07), and that the G maps are analysed as tip-tuned FP (F-02, F-05). No calculation of Isw with the tip is given; the Kwant model is normal-state only. The relative Isw modulation is four times that of G (B-06), so Isw does not follow G in amplitude. The G used for the comparison is itself measured in the dissipative state of the junction at V ≈ 45–90 µV (Fig. 1d), well below 2Δ/e for Nb (Topic 4), so the "normal-state" G and Isw are both properties of the proximitized junction.
+**Internal evidence.** The only link between the Isw map and the lensing analysis is that Isw and G fringes coincide (Fig. 1f, B-07), and that the G maps are analysed as tip-tuned FP (F-02, F-05). No calculation of Isw with the tip is given; the Kwant model is normal-state only. The relative Isw modulation is four times that of G (B-06), so Isw does not follow G in amplitude. The G used for the comparison is itself measured in the dissipative state of the junction at V ≈ 45–90 µV (Fig. 1d), well below 2Δ/e for Nb (Topic 2), so the "normal-state" G and Isw are both properties of the proximitized junction.
 
 **Literature.** FP oscillations of the critical current in ballistic graphene junctions, aligned with those in the normal conductance, are established [C-002], [C-003]. That Isw follows tip-tuned FP resonances is therefore the expected outcome, whatever produces the phase shift in the normal state.
 
@@ -143,7 +143,7 @@ Passages re-read: abstract, p. 2 para 6, p. 3–4, p. 8–9, Fig. 1c–f.
 
 **Claim (verbatim).** "Spatial maps of the superconducting switching current and normal-state conductance reveal circular interference fringes arising from two distinct effects of the SGM tip potential." (abstract)
 
-**Internal evidence.** The fringes are shown (B-02, B-04). The two effects are separated in the tip-parked data (Fig. 2, G-09). In the maps, the separation is argued (F-03 global term gives the shape; F-04 local term distorts it) but the local part is not shown map by map (F-04 Unsupported, F-05 qualitative). The FP origin of the map fringes at off-centre positions lacks a control (F-02). "Normal-state conductance" is a sub-gap dissipative-branch conductance (Topic 4).
+**Internal evidence.** The fringes are shown (B-02, B-04). The two effects are separated in the tip-parked data (Fig. 2, G-09). In the maps, the separation is argued (F-03 global term gives the shape; F-04 local term distorts it) but the local part is not shown map by map (F-04 Unsupported, F-05 qualitative). The FP origin of the map fringes at off-centre positions lacks a control (F-02). "Normal-state conductance" is a sub-gap dissipative-branch conductance (Topic 2).
 
 **Literature.** Not needed.
 

@@ -72,6 +72,8 @@ Passages re-read: p. 5–6, Fig. 2b–f (rendered at 250 and 400 dpi), SI p. 12 
 
 **Standard practice.** An exclusion needs a test whose sensitivity exceeds the size of the effect (P-8, P-37).
 
+A rough estimate from the paper's own simulation parameters points the same way. Table S1 gives a peak tip energy µ0,tip = β√10 V ≈ 68 meV at Vtip = 10 V and R = 436 nm, so at the interfaces (≈220 nm from the centre) the local tip energy is ≈ 0.8 × 68 ≈ 54 meV, while its average over the 3 µm × 0.6 µm junction, which sets kF,eff, is only ≈ 28 meV (πR/W ≈ 0.46 times the peak, times ≈ 0.9 for the y average). The contact profile of Table S1 changes µ by ≈ 164 meV over m = 80 nm, ≈ 2 meV/nm. At fixed kF,eff, the ≈ 25 meV excess near xtip would therefore move each interface by roughly 10 nm, comparable with the 12 nm that swaps maxima and minima. This is a crude, unscreened, linear-profile estimate; it suggests that interface displacement is part of the tip's local action and is not separable from the phase term that the model attributes to lensing at fixed Lc.
+
 **Strongest reading.** Lc does not change by more than ~25–50 nm; a change of ~12 nm, enough to produce the fringe crossings, is not excluded.
 
 - **Verdict:** Unsupported
