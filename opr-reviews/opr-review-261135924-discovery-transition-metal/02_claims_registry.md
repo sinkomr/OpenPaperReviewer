@@ -1,6 +1,6 @@
 # Phase 2: Claims registry
 
-Six groups: A samples and structure; B transport; C photoemission and valence; D magnetism; E anomalous Hall effect and coupling; F novelty, significance and imported claims. 44 claims.
+Six groups: A samples and structure; B transport; C photoemission and valence; D magnetism; E anomalous Hall effect and coupling; F novelty, significance and imported claims. 51 claims (after the Phase 3 splits: A-09 split into A-09 and A-12; E-11 separated from E-01).
 
 ## Group A: Samples and structure
 
@@ -85,14 +85,24 @@ Six groups: A samples and structure; B transport; C photoemission and valence; D
 - **Checklist items:** P-33
 
 ### A-09
-- **Text (verbatim):** "The in-plane and out-of-plane lattice constants extracted from RSM were 0.403 and 0.400 nm for EuTaO3/GSO, and 0.399 and 0.402 nm for EuTaO3/LSAT, respectively."
-- **Location:** p. 4; Fig. 1(c-e)
+- **Text (verbatim):** "The in-plane and out-of-plane lattice constants extracted from RSM were 0.403 and 0.400 nm for EuTaO3/GSO"
+- **Location:** p. 4; Fig. 1(c,d)
 - **Type:** quantity
 - **Tier:** 1
 - **Headline:** no
-- **Evidence offered in the paper:** Fig. 1(d,e); (002) peak positions 45.14° and 44.90°
+- **Evidence offered in the paper:** Fig. 1(d); (002) peak at 45.14°
 - **Supplementary material:** not needed
 - **Checklist items:** P-3, P-14, P-15, P-33
+
+### A-12
+- **Text (verbatim):** "and 0.399 and 0.402 nm for EuTaO3/LSAT, respectively."
+- **Location:** p. 4; Fig. 1(c,e)
+- **Type:** quantity
+- **Tier:** 1
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 1(e); (002) peak at 44.90°
+- **Supplementary material:** not needed
+- **Checklist items:** P-3, P-14, P-33
 
 ### A-10
 - **Text (verbatim):** "The lattice mismatches between the EuTaO3 films and the GSO and LSAT substrates are 1.8% and 3.2%, respectively. The higher crystallinity of EuTaO3/GSO is considered to result from the smaller lattice mismatch."
@@ -101,7 +111,7 @@ Six groups: A samples and structure; B transport; C photoemission and valence; D
 - **Tier:** 1
 - **Headline:** no
 - **Evidence offered in the paper:** lattice constants (A-09), rocking curves (A-06)
-- **Depends on:** A-06, A-09
+- **Depends on:** A-06, A-09, A-12
 - **Supplementary material:** partly needed, available
 - **Checklist items:** P-14, P-33
 
@@ -110,7 +120,7 @@ Six groups: A samples and structure; B transport; C photoemission and valence; D
 - **Location:** Abstract s1 (structure part; novelty part is F-01)
 - **Type:** observation
 - **Tier:** 2, a crystal-structure assignment for a new compound
-- **Headline:** yes
+- **Headline:** no (structural detail of abstract sentence 1; the headline content of that sentence is A-02 and F-01)
 - **Evidence offered in the paper:** (00l) and (103) reflections; near-equal in-plane and out-of-plane constants
 - **Supplementary material:** partly needed, available
 - **Checklist items:** P-36
@@ -346,10 +356,10 @@ Six groups: A samples and structure; B transport; C photoemission and valence; D
 
 ### E-01
 - **Text (verbatim):** "A finite anomalous Hall resistance (RAHE) emerges below 20 K for both EuTaO3/GSO and EuTaO3/LSAT."
-- **Location:** p. 8; Fig. 4(a,b); Abstract s7
+- **Location:** p. 8; Fig. 4(a,b)
 - **Type:** observation
 - **Tier:** 1
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Fig. 4(a,b) after linear high-field subtraction
 - **Supplementary material:** not needed
 - **Checklist items:** P-7, P-8, P-9, P-26
@@ -452,6 +462,16 @@ Six groups: A samples and structure; B transport; C photoemission and valence; D
 - **Depends on:** E-07
 - **Supplementary material:** partly needed, available
 
+### E-11
+- **Text (verbatim):** "A pronounced anomalous Hall effect was observed in the temperature range where the magnetization saturation occurs."
+- **Location:** Abstract s7; Fig. 4(a-c)
+- **Type:** observation
+- **Tier:** 1
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 4(a,b) (AHE, GSO and LSAT films) with Fig. 4(c) (M, STO film)
+- **Supplementary material:** not needed
+- **Checklist items:** P-26, P-39
+
 ## Group F: Novelty, significance and imported claims
 
 ### F-01
@@ -535,7 +555,7 @@ Six groups: A samples and structure; B transport; C photoemission and valence; D
 | Abstract 4: "Owing to improved crystallinity, the resistivity…" | B-04, B-05, A-06 |
 | Abstract 5: "Furthermore, a sharp drop in resistivity…" | B-06, B-07 |
 | Abstract 6: "At low temperatures and high magnetic fields…" | D-01 |
-| Abstract 7: "A pronounced anomalous Hall effect was observed…" | E-01 |
+| Abstract 7: "A pronounced anomalous Hall effect was observed…" | E-11, E-01 |
 | Abstract 8: "These results demonstrate the presence of a ferromagnetic interaction…" | E-02, E-03 |
 | Summary 1: "In summary, we fabricated epitaxial thin films… Tc ≈ 3 K" | A-08, D-04, D-05 |
 | Summary 2: "We found that high-energy deposition stabilizes mixed-valence Ta…" | C-03, C-07, C-01, E-03 |

@@ -14,10 +14,10 @@ Re-read before this group: Sec. I p. 2, Sec. IV.A pp. 6–7, Sec. V, Fig. 1, Fig
 
 **Standard practice.** Alternatives tested by measurement (P-9); a control in which the effect should be absent (P-7); a second technique that sees the same states (P-11) — HARPES was done only on annealed films, where the feature is weakest.
 
-**Strongest reading.** As-grown (Ga,Mn)(As,P) films with low P show extra ε2 at 1.7–3 eV that annealing reduces; its origin is not identified.
+**Strongest reading.** As-grown (Ga,Mn)(As,P) films with low P show extra ε2 at 1.7–3 eV that annealing reduces; its origin is not identified. That is not a narrower form of the claim, which is an assignment: not even its Mn origin is shown, since the as-grown Mn films are not above the Mn-free references at 2.5 eV (B-04).
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Blocked by:** B-04
 - **Basis:** paper: Fig. 1(a–c); Fig. 5; Sec. I p. 2; C-005; C-008
@@ -35,7 +35,7 @@ Re-read before this group: Sec. I p. 2, Sec. IV.A pp. 6–7, Sec. V, Fig. 1, Fig
 
 **Standard practice.** A stated mechanism with a testable consequence, for example the dependence of the feature's amplitude on N across films (P-9).
 
-**Strongest reading.** The weakening is observed (B-05); its link to valence-band character is a suggestion.
+**Strongest reading.** The weakening is observed (B-05); its link to valence-band character is a suggestion. The headline sentence survives in that narrower, observational form (B-05, registered separately), so the failure of the interpretive half is Major rather than Critical.
 
 - **Verdict:** Unsupported
 - **Severity:** Major
@@ -90,7 +90,7 @@ Re-read before this group: Sec. I p. 2, Sec. IV.A pp. 6–7, Sec. V, Fig. 1, Fig
 
 **Internal evidence.** A citation claim.
 
-**Literature.** [12] (C-009, full text) argues that EF lies in a Mn impurity band and that TC depends on its position there, and calls the valence-band versus impurity-band question "vigorously debated". [36] (C-010, abstract) concerns Mn interstitials, compensation and the TC limit, and does not discuss the DOS near EF. Fujii et al. (C-011, full text) report Mn 3d weight redistributed by hybridization up to EF. Mn-derived states with weight near EF are reported, but their nature is disputed, which the paper itself acknowledges in the next sentence ("the exact orbital character of these levels remains unsettled").
+**Literature.** [12] (C-009, full text) argues that EF lies in a Mn impurity band and that TC depends on its position there, and calls the valence-band versus impurity-band question "vigorously debated". The abstract of [36] (C-010) concerns Mn interstitials, compensation and an upper limit on hole density and TC, and does not mention a DOS near EF; the full text was not read. Fujii et al. (C-011, full text) report Mn 3d weight redistributed by hybridization up to EF. Mn-derived states with weight near EF are reported, but their nature is disputed, which the paper itself acknowledges in the next sentence ("the exact orbital character of these levels remains unsettled").
 
 **Alternatives.** Not applicable.
 
