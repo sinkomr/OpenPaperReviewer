@@ -14,7 +14,7 @@
 
 "Magnetic textures inferred from projected imaging contrast can conceal different three-dimensional spin structures and topologies. Motivated by X-ray imaging of a 50 nm-thick ferrimagnetic DyCo3 film, we use micromagnetic simulations to resolve the internal structure of magnetic bubbles in this system. At zero Dzyaloshinskii–Moriya interaction (DMI), we find two metastable bubble states with nearly identical out-of-plane magnetization profiles. One is a continuously wound type 1 bubble with topological charge |Q| ≃ 1 in every layer. The other is a type 2 bubble whose Bloch-line-like defects suppress Q in the film interior. Layer-resolved fitting shows that the type 1 bubble has an almost cylindrical core but a helicity that twists through the film thickness, driven by the depth-dependent demagnetising field. Interfacial DMI biases the wall towards Néel chirality and changes the bubble radius and wall width. A reduced parameter sweep maps the competition between effective anisotropy and DMI. Simulated imaging shows that normal-incidence X-ray microscopy cannot distinguish the two bubble states. In contrast, the differential contrast from opposite tilts in the xz plane separates them clearly, and Lorentz transmission electron microscopy provides a complementary fingerprint. These results offer an experimentally testable route to resolving hidden bubble topology in ferrimagnetic thin films."
 
-(Ten sentences; numbered Abs-1 to Abs-10 below.)
+(Eleven sentences; numbered Abs-1 to Abs-11 in the registry coverage table.)
 
 ## 3. Structure
 
