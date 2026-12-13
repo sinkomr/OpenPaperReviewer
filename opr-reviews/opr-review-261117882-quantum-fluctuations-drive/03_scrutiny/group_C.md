@@ -74,7 +74,7 @@
 **Strongest reading.** The fitted product is numerically close to the quantum-percolation value; the mechanism is not established.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 2(a), 2(c); C-003; C-004
 - **Would settle it:** zνB with an uncertainty and a fixed-exponent comparison (4/3 vs 7/3), plus Rc and zνB in devices with different disorder

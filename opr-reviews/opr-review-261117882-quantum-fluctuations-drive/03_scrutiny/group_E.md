@@ -64,7 +64,7 @@
 **Strongest reading.** At large bias both branches show the same differential resistance, equal to the field-independent normal-state resistance; this does not show shared paired carriers.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 2(a), Fig. 3(c)-(e)
 - **Would settle it:** an electron-temperature calibration under bias (e.g. matching dV/dI(Idc) to R(T)) and a pair-sensitive probe at large bias

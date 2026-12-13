@@ -87,7 +87,7 @@
 **Strongest reading.** Gate-tunable ATTG is a platform in which a field-tuned SIT can be studied; that it is clean is not shown.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 2(a) (ρN ≈ 4 kΩ); p. 2; p. 8; C-007
 - **Would settle it:** mean free path, twist-angle homogeneity across contact pairs, and comparison of Rc and zνB between regions

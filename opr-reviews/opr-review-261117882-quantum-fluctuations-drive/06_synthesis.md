@@ -33,25 +33,27 @@ The paper reports transport on a dual-gated alternating twisted trilayer graphen
 
 ### 3.1 Critical
 
-None. No claim was found whose failure removes a headline entirely; each headline that fails has a narrower form that the data support.
+These four headline claims are interpretations whose narrower observational forms are registered, and stand, as separate claims (B-03, C-03, E-04); the interpretations themselves are not established.
+
+**Pairing at ~6 K is not shown (B-04; also D-06, F-04).** T* is a shallow resistance minimum (a few percent; Fig. 1b, Fig. 3e inset), insensitive to field up to 1 T (Fig. 2a). No probe of pair amplitude is shown. The coincidence with T∆ and with the end of the high-bias plateau comes from the same normal-state curve. Resolve with tunnelling, Nernst or diamagnetism measurements across 6 K.
+
+**zνB ≈ 2.3 does not identify quantum percolation (C-04).** A single exponent product without an uncertainty does not identify a mechanism, and the paper's own doping-driven SIT gives 1.5. [68] (C-003, full text) found 2.3 ± 0.2 only for strong insulators with Rc ≈ RQ, whereas films with Rc close to the normal-state resistance and weak insulators, as here (Fig. 2a), gave ≈1.3. [69] (C-004, abstract) concerns quantum Hall plateau transitions. Resolve with an uncertainty, a fixed 4/3 vs 7/3 comparison, and devices with different disorder.
+
+**High-bias convergence does not show shared paired carriers (E-05).** At 200 nA both branches are well above Ic, and the common value is ρN; Joule power ≈160 pW gives an electron temperature estimated at order 2-3 K, inside the 2-6 K plateau. No heating analysis is given.
+
+**"Clean platform" (F-05).** No disorder metric is given; ρN ≈ 4 kΩ implies kF·l ≈ 3; the paper's model relies on emergent puddles, and twist-angle disorder in TTG is documented in [64] (C-007).
 
 ### 3.2 Major
 
 **The "universal" critical resistance is the normal-state resistance (C-02, D-12, E-05, E-03).** In Fig. 2(a) every curve from 0 to 1 T converges to ≈3.9-4.0 kΩ between ~3 and 6 K; Rc = 3980 Ω equals this value, and the high-bias dV/dI on both branches (Fig. 3e) is the same number. A separatrix at ρN is expected when the field does not change the normal state, so 0.62RQ is a property of this device's disorder and filling, not a universal constant; the text itself says Rc is "not expected to be strictly universal" (p. 5) while the abstract calls it "universal". In [68] (C-003, full text), films whose Rc is well below RQ and close to ρN fall on the weak-disorder branch. Resolve with Rc from devices or fillings with different ρN.
 
-**Pairing at ~6 K is not shown (B-04, D-06, F-04).** T* is a shallow resistance minimum (a few percent; Fig. 1b, Fig. 3e inset), insensitive to field up to 1 T (Fig. 2a). No probe of pair amplitude is shown. The coincidence with T∆ and with the end of the high-bias plateau comes from the same normal-state curve. Resolve with tunnelling, Nernst or diamagnetism measurements across 6 K.
-
-**zνB ≈ 2.3 is given without uncertainty, and its mechanism is not identified (C-03, C-04).** No fit procedure, error or window dependence is reported; the window stops at 0.3 K although curves on both sides of Bc flatten below it (Fig. 2a: 0.2 T and 0.3 T saturate at ≈1.7 and ≈3.4 kΩ instead of reaching zero). [68] (C-003) found 2.3 ± 0.2 only for strong insulators with Rc ≈ RQ; the ATTG device has the opposite markers. [69] (C-004, abstract) concerns quantum Hall plateau transitions. Resolve with a quoted uncertainty, window and Bc sensitivity, and a 4/3 vs 7/3 comparison.
+**zνB ≈ 2.3 is given without uncertainty or robustness tests (C-03).** No fit procedure, error or window dependence is reported; the window stops at 0.3 K although curves on both sides of Bc flatten below it (Fig. 2a: 0.2 T and 0.3 T saturate at ≈1.7 and ≈3.4 kΩ instead of reaching zero). The collapse itself (Fig. 2c) is reasonable. Resolve with a quoted uncertainty and window and Bc sensitivity.
 
 **The bosonic character of the insulator is not established (D-12, with D-02, D-05, D-08, D-11).** Near-zero Hall is expected for an ordinary carrier density (≈0.25 kΩ at 1 T, ~4% of Rxx; D-02), and Fisher's theory [62] (C-002) predicts a finite Hall resistivity at the transition. The lnT and the zero-bias anomaly are produced, in the paper's own source [67] (C-005, full text), by Coulomb effects in normal-metal grains, equivalent to Altshuler-Aronov corrections (C-008), with lnT unaffected by field. The zero-bias peak is not separated from self-heating. In a closely related TTG device a weak insulator with Rc ≪ RQ was attributed to Anderson localization (C-007); the paper does not say what distinguishes its device. Resolve with a probe of pair charge (h/2e periodicity in a patterned array, shot-noise charge) in the insulating state.
 
 **"Nearly quantized" RQ saturation (D-11).** The low-T saturation value depends on field (≈4.7, ≈5.4, ≈6.7 kΩ at 0.4, 0.5, 1 T in Fig. 2a), and flattening below ~0.3 K also occurs below Bc, pointing to a common low-temperature cutoff (anomalous metal or electron temperature). No geometric-factor uncertainty or electron-temperature check is given.
 
-**High-bias convergence does not show shared paired carriers (E-05).** At 200 nA both branches are well above Ic, and the common value is ρN; Joule power ≈160 pW gives an electron temperature estimated at order 2-3 K, inside the 2-6 K plateau. No heating analysis is given.
-
 **Replication and the in-plane-field transition are in missing supplementary material (C-05, E-02).** The abstract's "driven by both out-of-plane and in-plane magnetic fields" and the "universality" across contacts and a second device rest on SM Notes 3 and 7, which were not supplied.
-
-**"Clean platform" (F-05).** No disorder metric is given; ρN ≈ 4 kΩ implies kF·l ≈ 3; the paper's model relies on emergent puddles, and twist-angle disorder in TTG is documented in [64] (C-007).
 
 ## 4. Minor and cosmetic points
 
@@ -87,7 +89,7 @@ Sound: the superconducting baseline (zero resistance, stated Tc criterion with e
 5. Antisymmetrized Hall data at fine resolution, compared with the normal-state Hall coefficient (D-02).
 6. Comparison of the lnT slope with electron-interaction theory (D-05).
 
-No Critical findings; items 1-3 are the smallest set that would resolve the Major findings on the headline.
+Smallest set for the Critical findings: item 1 (B-04, and the pair basis of C-04), item 2 (E-05), item 3 (C-04), and for F-05 a disorder measure (mean free path, twist-angle homogeneity across contact pairs).
 
 ## 9. Assessment of the headline claims
 
@@ -120,14 +122,14 @@ No Critical findings; items 1-3 are the smallest set that would resolve the Majo
 | B-01 | Peak at ν ≈ 2.5 with max Tc | 2 | Supported | none | High |
 | B-02 | Peak is a density wave | 2 | Unsupported | Minor | Medium |
 | B-03 | Two scales T* ≈ 6 K, Tc ≈ 1.2 K | 2 | Supported | none | High |
-| B-04 | T* is pairing | 3 | Unsupported | Major | Medium |
+| B-04 | T* is pairing | 3 | Unsupported | Critical | Medium |
 | B-05 | U/t ~ 1 | 2 | Unsupported | Minor | High |
 | B-06 | 6.8 kΩ in field near RQ | 1 | Supported | none | High |
 | B-07 | Peaks at D = 0 and second device | 1 | Cannot Evaluate | Minor | High |
 | C-01 | Crossing Bc = 0.345 T, Rc = 3980 Ω | 2 | Supported | none | High |
 | C-02 | Universal Rc ≈ 0.62RQ | 2 | Partially Supported | Major | High |
 | C-03 | FTS collapse zνB = 2.3 | 2 | Partially Supported | Major | Medium |
-| C-04 | Quantum-percolative collapse | 3 | Unsupported | Major | Medium |
+| C-04 | Quantum-percolative collapse | 3 | Unsupported | Critical | Medium |
 | C-05 | Replication across contacts, second device | 2 | Cannot Evaluate | Major | High |
 | C-06 | Doping SIT zνB = 1.5 | 2 | Cannot Evaluate | Minor | High |
 | C-07 | Prior moiré SITs fermionic or Mott-obscured | 1 | Supported | none | Medium |
@@ -147,12 +149,12 @@ No Critical findings; items 1-3 are the smallest set that would resolve the Majo
 | E-02 | In-plane FTS identical | 2 | Cannot Evaluate | Major | High |
 | E-03 | Same phase-fluctuation regime for both fields | 2 | Unsupported | Minor | Medium |
 | E-04 | High-bias dV/dI ≈ 0.62RQ to ~6 K | 1 | Supported | none | High |
-| E-05 | Shared paired degrees of freedom | 2 | Unsupported | Major | Medium |
+| E-05 | Shared paired degrees of freedom | 2 | Unsupported | Critical | Medium |
 | F-01 | Model captures data | 2 | Partially Supported | Minor | Medium |
 | F-02 | G_inc fits, C* grows | 2 | Cannot Evaluate | Minor | High |
 | F-03 | Powerful evidence from nonlinear + model | 2 | Unsupported | Minor | Medium |
 | F-04 | Organizing principle | 3 | Partially Supported | Major | Medium |
-| F-05 | Clean platform | 2 | Unsupported | Major | Medium |
+| F-05 | Clean platform | 2 | Unsupported | Critical | Medium |
 
 Counts: 17 Supported, 8 Partially Supported, 11 Unsupported, 0 Contradicted, 6 Cannot Evaluate (42 claims).
 

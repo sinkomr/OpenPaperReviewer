@@ -51,7 +51,7 @@
 **Strongest reading.** At ν = 2.5 the resistance stops decreasing near 6 K and becomes zero near 1 K; the origin of the 6 K feature is not identified.
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 1(b), Fig. 2(a), Fig. 3(e) inset
 - **Would settle it:** tunnelling or Nernst/diamagnetism measurements showing a pairing signal setting in near 6 K and absent above it
