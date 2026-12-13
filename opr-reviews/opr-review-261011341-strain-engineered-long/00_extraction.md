@@ -4,10 +4,10 @@ Review date: 2026-12-13. Mode: standard (stated in the request; no concerns give
 
 ## 1. Bibliographic header
 
-- **Title:** Strain-engineered long-distance supercurrent in an altermagnetic CrSb based-Josephson junction
+- **Title:** Strain-engineered long-distance supercurrent in an altermagnetic CrSb based Josephson junction
 - **Authors (as printed):** Yifan Gao, Jin Yan, Junjie Wei, Yifan Zhang, Zhiyuan Zhou, Tong Zou, Ruiyue Chu, Gui Wang, Kaiwen Shen, Zhiwei Zhang, Fang Chen, Yingfen Wei, Hao Jiang, Xumeng Zhang, Ming Wang, Liyang Liao, Jingli Wang, Yijun Yu, Wu Shi, Qi Yao, Xiaobing Chen, Qihang Liu, Yizheng Wu, Yuhang Li, Xufeng Kou, Cheng Song, Xianzhe Chen, Qi Liu, Xincheng Xie, Ming Liu (30 authors; first three equal contribution).
 - **Affiliations (as printed):** Fudan University (Frontier Institute of Chip and System; Department of Physics; State Key Laboratory of Surface Physics; ICTPIS), Shanghai Institute of Microsystem and Information Technology / ShanghaiTech University, Tsinghua University, SUSTech, Quantum Science Center of Guangdong-Hong Kong-Macao Greater Bay Area, Nankai University, Peking University, Hefei National Laboratory.
-- **Venue:** arXiv preprint, cond-mat.supr-con.
+- **Venue:** arXiv preprint, cond-mat.supr-con. (The arXiv metadata spells the title "...CrSb based-Josephson junction"; the PDF title page has no hyphen, which is used here.)
 - **Identifier:** arXiv:2610.11341. Version reviewed: v1 (submitted 8 Oct 2026). 6 pages, 4 figures, 2 numbered equations, 42 references.
 - **Public:** yes (arXiv, CC BY 4.0).
 - **Notices:** the arXiv abstract page (https://arxiv.org/abs/2610.11341, opened 2026-12-13) shows only v1, no withdrawal, no comments field, and no ancillary files. No correction or retraction notice found.

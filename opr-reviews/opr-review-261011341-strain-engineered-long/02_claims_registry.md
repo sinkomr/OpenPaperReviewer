@@ -303,7 +303,7 @@ Review date: 2026-12-13. 33 claims in six groups. Locations use page and column 
 ## Group F: Significance and framing
 
 ### F-01
-- **Text (verbatim):** "Strain-engineered long-distance supercurrent in an altermagnetic CrSb based-Josephson junction"
+- **Text (verbatim):** "Strain-engineered long-distance supercurrent in an altermagnetic CrSb based Josephson junction"
 - **Location:** Title; p.3 right (pristine vs strained comparison)
 - **Type:** interpretation
 - **Tier:** 3, that strain is what enables the supercurrent

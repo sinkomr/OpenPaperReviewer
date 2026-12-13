@@ -4,7 +4,7 @@ Re-read: title, abstract, p.1 right, p.2 right, p.3 right, p.5 right.
 
 ### F-01: the supercurrent is strain-engineered
 
-**Claim (verbatim).** "Strain-engineered long-distance supercurrent in an altermagnetic CrSb based-Josephson junction" (Title)
+**Claim (verbatim).** "Strain-engineered long-distance supercurrent in an altermagnetic CrSb based Josephson junction" (Title)
 
 **Internal evidence.** The evidence that strain enables the supercurrent is one strained and one pristine device (Fig. 3(b)). The two differ in much more than strain: normal resistance by ≈ 30× (≈ 0.27 vs ≈ 9 Ω), and in growth conditions that are not stated (A-05). There is no series of strain values, no strain-free device of matched resistance, and in-plane strain is not measured (A-07). "Long-distance" rests on D-04, which is unsupported.
 

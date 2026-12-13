@@ -200,7 +200,7 @@ Page numbers are those printed on the PDF (arXiv:2609.21865v2).
 - **Location:** pp. 12–13; Eq. (3)
 - **Type:** quantity
 - **Tier:** 2, derived length scale
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Eq. (3); fitted α not shown
 - **References cited for it:** [17]
 - **Depends on:** C-01
@@ -245,10 +245,10 @@ Page numbers are those printed on the PDF (arXiv:2609.21865v2).
 
 ### D-03
 - **Text (verbatim):** "We further identify an irreversible influence of cooling after electropolishing, which diminishes the beneficial effect of the subsequent two-step bake, consistent with previous observations [3]."
-- **Location:** p. 12; pp. 8 (EP 200 µm before/after)
+- **Location:** p. 12; p. 8 (EP 200 µm before/after)
 - **Type:** interpretation
 - **Tier:** 2, causal inference from a sample comparison
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** EP 200 µm + two-step (15%) vs EP 100 µm + two-step (1%)
 - **References cited for it:** [3]
 - **Depends on:** B-05, B-06
@@ -372,7 +372,7 @@ Page numbers are those printed on the PDF (arXiv:2609.21865v2).
 - **Location:** p. 14; Table II; Conclusion ("mean quasiparticle broadening parameters Γ/Δ consistent with the residual resistance")
 - **Type:** comparison
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Table II, Eq. (6)
 - **Depends on:** E-07
 - **Supplementary material:** not needed
@@ -403,8 +403,8 @@ Page numbers are those printed on the PDF (arXiv:2609.21865v2).
 ## Group F: Significance
 
 ### F-01
-- **Text (verbatim):** "These results provide direct microscopic evidence that low-temperature baking suppresses regions of degraded surface superconductivity in cavity-grade Nb." (Abstract); "These results provide the first direct evidence of the low-temperature baking effect on the surface superconducting properties of electropolished, cavity-grade Nb." (p. 12)
-- **Location:** Abstract; p. 12
+- **Text (verbatim):** "These results provide direct microscopic evidence that low-temperature baking suppresses regions of degraded surface superconductivity in cavity-grade Nb."
+- **Location:** Abstract
 - **Type:** significance
 - **Tier:** 2
 - **Headline:** yes
@@ -454,6 +454,16 @@ Page numbers are those printed on the PDF (arXiv:2609.21865v2).
 - **Evidence offered in the paper:** the paper as a whole
 - **Supplementary material:** not needed
 
+### F-06
+- **Text (verbatim):** "These results provide the first direct evidence of the low-temperature baking effect on the surface superconducting properties of electropolished, cavity-grade Nb."
+- **Location:** Section III.B, p. 12
+- **Type:** significance
+- **Tier:** 2, a priority claim
+- **Headline:** no
+- **Evidence offered in the paper:** asserted without evidence
+- **Supplementary material:** not needed
+- **Checklist items:** P-12
+
 ## Coverage
 
 | Sentence: where it is, and its first words | Claim ids |
@@ -475,6 +485,7 @@ Page numbers are those printed on the PDF (arXiv:2609.21865v2).
 | Conclusion 8: "Beyond these localized features, the samples exhibit mean quasiparticle broadening…" | E-08, E-10 |
 | Conclusion 9: "Overall, these results establish a microscopic connection…" | F-04 |
 | Conclusion 10: "They further demonstrate tunneling spectroscopy as a relevant tool…" | F-05 |
+| Results summary p. 12: "These results provide the first direct evidence…" | F-06 |
 | Results summary p. 12: "We further identify an irreversible influence of cooling…" | D-03 |
 
 ## Reading list for Phase 4

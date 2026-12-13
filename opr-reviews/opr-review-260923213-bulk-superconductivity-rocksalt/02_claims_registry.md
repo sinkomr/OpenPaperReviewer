@@ -224,7 +224,7 @@ Groups follow the paper's logic: A synthesis; B structure and stoichiometry; C f
 - **Tier:** 2
 - **Headline:** yes
 - **Evidence offered in the paper:** Fig. 5 (Hc2 = 1.15 T); "Using a Ginzburg-Landau framework for a type-II superconductor"
-- **Depends on:** D-03, D-04, F-02
+- **Depends on:** D-03, D-04
 - **Supplementary material:** not needed
 - **Checklist items:** P-22, P-23
 
