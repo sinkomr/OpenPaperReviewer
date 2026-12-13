@@ -14,10 +14,10 @@ Passages re-read: title; Sec. III paragraphs on Weyl superconductivity (p. 6); C
 
 **Standard practice.** A tier-3 attribution needs a measurement that responds to the proposed surface states and not to ordinary surface damage, and more than one line of evidence (P-10, P-11, P-12).
 
-**Strongest reading.** Residual loss differs between modes in a way that partly tracks estimated current direction; the paper proposes, as one possibility, that a topological surface state is responsible. "Evidence of ... surface state residual loss" is not shown.
+**Strongest reading.** Residual loss differs between modes in a way that partly tracks estimated current direction; that part is judged separately as C-01. The title's distinctive assertion, that this residual loss is surface-state loss, has no narrower form that the evidence establishes: the paper proposes it only as one possibility. Severity is Critical because this is the title claim and it does not stand (rubric rule; changed from Major in Phase 7).
 
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Critical
 - **Confidence:** High
 - **Basis:** paper: Title; Sec. III ("could possibly indicate", "not necessarily unique"); Conclusions ("conceivable"); App. A.1; C-002
 - **Would settle it:** a residual-loss measurement that varies the surface (re-preparation, controlled oxidation, thickness or surface-to-volume ratio) on the same crystal at fixed w_i, showing which part of R0 tracks surface states.

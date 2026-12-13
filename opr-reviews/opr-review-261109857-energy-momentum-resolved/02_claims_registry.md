@@ -271,7 +271,7 @@
 - **Location:** p. 4, right column; Fig. 4f
 - **Type:** quantity
 - **Tier:** 2
-- **Headline:** yes
+- **Headline:** no (the specific values are not in the title or abstract; the abstract sentence on broadening is carried by D-01 and D-02)
 - **Evidence offered in the paper:** Fig. 4e,f
 - **Depends on:** D-01
 - **Supplementary material:** not needed
@@ -414,7 +414,7 @@
 | Abstract 1: "Superconductivity arises from Cooper pairing, but conventional photoemission…" | background (no testable claim) |
 | Abstract 2: "Here we report the observation of Cooper-pair emission…" | B-05, F-01 |
 | Abstract 3: "Below the superconducting transition, we observe a distinct two-electron emission peak…" | B-01, B-02, B-03, B-04, C-01, C-02, B-06 |
-| Abstract 4: "Unexpectedly, the joint energy distribution broadens markedly…" | D-01, D-02, D-03 |
+| Abstract 4: "Unexpectedly, the joint energy distribution broadens markedly…" | D-01, D-02 (values in D-03) |
 | Abstract 5: "This anomalous behavior cannot be explained by…" | E-01, E-02, E-03, E-04 |
 | Abstract 6: "Our results establish 2e-ARPES as a probe…" | F-03 |
 | Conclusion p. 5: "The observation of a superconducting condensate-associated peak establishes 2e-ARPES…" | B-06, F-03 |
@@ -429,4 +429,4 @@
 
 ## Note to the user after Phase 2 (not interactive; recorded here)
 
-37 claims in six groups (A 11, B 8, C 3, D 3, E 9, F 3; 15 headline). Cards: seven core cards, T-ARPES, T-DETECTOR-EFFICIENCY, T-MODEL-FITTING, T-VACUUM-SURFACES, T-REPRODUCIBILITY-ACROSS-SAMPLES, plus two ad hoc items for double-photoemission coincidence practice. Reading list: [20], [33], [29]. Missing supplementary material: the "Source Data files" named in SI III D were not supplied and are not on arXiv; the SI itself is in the PDF.
+37 claims in six groups (A 11, B 8, C 3, D 3, E 9, F 3; 14 headline). Cards: seven core cards, T-ARPES, T-DETECTOR-EFFICIENCY, T-MODEL-FITTING, T-VACUUM-SURFACES, T-REPRODUCIBILITY-ACROSS-SAMPLES, plus two ad hoc items for double-photoemission coincidence practice. Reading list: [20], [33], [29]. Missing supplementary material: the "Source Data files" named in SI III D were not supplied and are not on arXiv; the SI itself is in the PDF.
