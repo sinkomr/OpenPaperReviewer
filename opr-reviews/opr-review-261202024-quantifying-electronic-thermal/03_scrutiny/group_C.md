@@ -6,7 +6,7 @@ Re-read: Sec. III C, III E; Eq. (4); Figs. 4, 6 (Fig. 6 at 250 dpi); SM Sec. II 
 
 **Claim (verbatim).** "In Eq. (4), we use previously reported parameters [19, 23, 44–58] except for the recombination coefficients B and C." (Sec. III C, p. 6)
 
-**Internal evidence.** SM II lists the eTTM inputs. Several come from the literature: Gep = 1.44e17 W m⁻³ K⁻¹ (from polycrystalline Si [47]), τep ≈ 0.3 ps [23], τpl ≈ 10 ps, Cl = ρcp = 2200 × 850 = 1.87e6 J m⁻³ K⁻¹, and kl = 1.6 W m⁻¹ K⁻¹. Others are not reported values. Ce "although not explicitly measured or reported, was approximated as Ce = τep Gep = 4·10⁴ J m⁻³ K⁻¹". Cp is set to 10% of Cl. The mobility law µ = µd + a(Te − Tl), with a = 0.5 cm² V⁻¹ s⁻¹ K⁻¹, has no cited source. The model as a whole also uses quantities fitted or chosen by the authors: CBF (fitted), EF = 2.8 eV, the CS(t) form, and the per-delay scaling factors floated in Figs. S4/S7 (SM III). I recomputed µe = eτD/m* = 7.33 cm² V⁻¹ s⁻¹ from m* = 0.12 m0 and τD = 0.5 fs, which agrees with the SM.
+**Internal evidence.** SM II lists the eTTM inputs. Several come from the literature: Gep = 1.44e17 W m⁻³ K⁻¹ (from a study of polycrystalline Si, [47] [C-009, record only]), τep ≈ 0.3 ps [23], τpl ≈ 10 ps, Cl = ρcp = 2200 × 850 = 1.87e6 J m⁻³ K⁻¹, and kl = 1.6 W m⁻¹ K⁻¹. Others are not reported values. Ce "although not explicitly measured or reported, was approximated as Ce = τep Gep = 4·10⁴ J m⁻³ K⁻¹". Cp is set to 10% of Cl. The mobility law µ = µd + a(Te − Tl), with a = 0.5 cm² V⁻¹ s⁻¹ K⁻¹, has no cited source. The model as a whole also uses quantities fitted or chosen by the authors: CBF (fitted), EF = 2.8 eV, the CS(t) form, and the per-delay scaling factors floated in Figs. S4/S7 (SM III). I recomputed µe = eτD/m* = 7.33 cm² V⁻¹ s⁻¹ from m* = 0.12 m0 and τD = 0.5 fs, which agrees with the SM.
 
 **Literature.** I checked only the records of the cited sources (Phase 1), not their content for these values.
 
@@ -64,7 +64,7 @@ Re-read: Sec. III C, III E; Eq. (4); Figs. 4, 6 (Fig. 6 at 250 dpi); SM Sec. II 
 
 **Internal evidence.** In Fig. 6(a), ΔTe peaks at ~12 K and then sits at ~3.5 K from 1 to ~30 ps, locked to ΔTp. Both relax to ΔTl ≈ 1 K by ~200 ps. That is what the model does with Ce = 4e4 J m⁻³ K⁻¹ (SM II A). This Ce is about 280 times the heat capacity of the photoexcited carriers themselves (3/2 N kB = 1.5 × 7e24 × 1.381e-23 ≈ 145 J m⁻³ K⁻¹ at N = 7e18 cm⁻³). For a carrier gas, 0.666 eV of excess energy per carrier (Es = 2.384 eV, Eg = 1.7185 eV) corresponds to ~5000 K, not ~12 K. So Te in this model is an energy-bookkeeping variable with a large assumed heat capacity. A "temperature" a few kelvin above the lattice does not show that carriers stay hot. In the model, "elevated" means a few kelvin.
 
-**Literature.** The support cited, [63], is a perspective on carrier cooling in lead-halide perovskites (title, record checked). Whether a hot-phonon bottleneck there transfers to a-Si:H is not argued.
+**Literature.** The support cited, [63] [C-008, record only], is by its title a perspective on carrier cooling in lead-halide perovskites. Whether a hot-phonon bottleneck there transfers to a-Si:H is not argued.
 
 **Alternatives.** Carriers may have fully thermalized into tail states within ~1 ps, with the slow optical-phonon population only heating the lattice. In the model this would make no difference to the optics except through the imposed links of µ and CS to Te/Tp.
 
