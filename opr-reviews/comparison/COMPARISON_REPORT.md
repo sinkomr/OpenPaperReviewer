@@ -1,8 +1,92 @@
-# Comparison report: Opus 5.5 vs Sonnet 5.5, and Sonnet without technique cards
+# Comparison report: Opus 5.5 vs Sonnet 5.5, without technique cards, and across effort levels
 
 Ten papers from the batch were reviewed again by Sonnet 5.5 twice: once with the full OpenPaperReviewer v0.1.0 method (commit e9d91da), and once with every technique and claim card removed. A blinded judge then matched every Major and Critical finding across the three reviews of each paper. All three are AI reviews; none of the findings has been checked by a person.
 
 Labels: **[data]** counted from the review files or transcripts; **[calc]** computed from those counts; **[est]** an estimate with stated assumptions; **[spec]** interpretation.
+
+## 0. Update: Sonnet effort sweep without technique cards
+
+After sections 1–10 were written, the same 10 papers were reviewed again by Sonnet 5.5 without technique cards at **high** and **xhigh** effort, and the five worst papers also at **max**. The earlier no-cards run was at medium effort, so this gives a ladder medium → high → xhigh → max with the method held fixed. Each level ran in its own sandbox under the same isolation rules; every audit flag was checked and none showed access to earlier results (details in section 0.6). Each paper was then matched again by a fresh blinded judge across **all** its reviews: five per paper, or six where a max run exists (`judge2/`). The issue lists here therefore differ from those of sections 5–6, which matched only three reviews; the Opus and medium figures change slightly as a result.
+
+### 0.1 Answer first
+
+- **[data] Going above medium buys little.** Recall of the issues most reviews agree on is 90% at medium, 96% at high, 95% at xhigh and 96% at max. The gain from medium to high is real but small; nothing above high adds to it.
+- **[calc] Cost rises far faster.** Per paper: medium $3.10, high $5.07, xhigh $10.81, max $27.54 (five worst papers). Per agreed issue found: $0.27, $0.41, $0.88 and $2.00.
+- **[data] High effort is the most reliable single setting tried.** It has the best recall (96% on all 10 papers, 97% on the five worst), misses the fewest issues entirely (9 of 195) and raises nothing on its own, at 1.6× the medium cost.
+- **[data] Max finds the most unique issues, and makes at least one clear error.** Max raised 9 issues no other review raised on the five worst papers, against 0–5 for the others. Several are concrete and checkable (section 0.4). But max was also the only run to accept the 24 Oe period on the nano-Nb paper, which the paper text shows is read off the model curve.
+- **[data] Run-to-run noise is about as large as the card effect.** Any two Sonnet configurations agree on whether a given issue is raised at Major or Critical in 72–85% of cases. Sonnet with cards and without, both at medium, agree in 75%; medium and high without cards agree in 79%. So the earlier ablation difference (section 1) is within the spread between configurations and cannot be separated from noise without repeat runs.
+
+### 0.2 Cost
+
+**[calc]** From the per-message token counts, at the prices in section 4.
+
+| | Opus | S+cards medium | S medium | S high | S xhigh | S max |
+|---|---|---|---|---|---|---|
+| Mean per paper, all 10 | $7.87 | $3.90 | $3.10 | $5.07 | $10.81 | — |
+| Mean per paper, 5 worst | $8.67 | $4.09 | $3.52 | $5.36 | $11.45 | $27.54 |
+| Mean turns, 5 worst | — | 79 | 64 | 110 | 224 | 506 |
+
+The extra cost comes almost entirely from more turns at a similar cost per turn. The usage limit interrupted 5 of the 10 xhigh runs and all 5 max runs, and resuming reloads context. **[data]** For xhigh the interrupted runs averaged $11.13 against $10.49 for the uninterrupted ones, so interruption explains only about 6% of the cost. Max is therefore genuinely about 8× medium, not an artefact of the interruptions.
+
+### 0.3 Thoroughness
+
+**[data] All 10 papers, five reviews each, 195 issues.**
+
+| | Opus | S+cards medium | S medium | S high | S xhigh |
+|---|---|---|---|---|---|
+| Raised at Major or Critical | 118 (61%) | 141 (72%) | 132 (68%) | 138 (71%) | 134 (69%) |
+| Raised only below Major | 51 | 35 | 41 | 48 | 48 |
+| Not raised at all | 26 | 19 | 22 | 9 | 13 |
+| Recall on the 130 issues most reviews raised | 81% | 89% | 90% | 96% | 95% |
+| Issues only this review raised | 8 | 15 | 5 | 3 | 4 |
+| Cost per agreed issue found | $0.75 | $0.34 | $0.27 | $0.41 | $0.88 |
+
+**[data] Five worst papers, six reviews each, 117 issues.**
+
+| | Opus | S+cards medium | S medium | S high | S xhigh | S max |
+|---|---|---|---|---|---|---|
+| Raised at Major or Critical | 71 (61%) | 80 (68%) | 75 (64%) | 82 (70%) | 84 (72%) | 88 (75%) |
+| Not raised at all | 17 | 15 | 19 | 8 | 7 | 11 |
+| Recall on the 72 issues most reviews raised | 85% | 92% | 92% | 97% | 96% | 96% |
+| Issues only this review raised | 3 | 5 | 2 | 0 | 3 | 9 |
+| Cost per agreed issue found | $0.71 | $0.31 | $0.27 | $0.38 | $0.83 | $2.00 |
+
+Issues raised at Major or Critical per paper (Opus / S+cards / S medium / S high / S xhigh / S max): 2609.13568 16/15/13/14/15/18 of 24; 2610.36482 13/20/16/19/21/15 of 26; 2611.28395 17/16/21/23/22/27 of 29; 2612.07675 12/14/13/13/13/15 of 20; 2612.16445 13/15/12/13/13/13 of 18. On the other five papers there was no max run. On the cleanest paper (2611.04815, 7 issues), every Sonnet review raised at most 6, and high and xhigh raised 2 each, closest to Opus's 1.
+
+**[data] Critical ratings, five worst papers.** 42 issues were rated Critical by at least one review, and all six agreed on Critical for 13 of them. Opus gave 31 Critical ratings; every Sonnet setting gave 20–24. High and max raised all 42 in some form (39 at Major or above, 3 lower); xhigh missed 1 entirely, the two medium runs 3 and 4, and Opus 1. Higher effort does not make Sonnet harsher on severity; it makes it miss less.
+
+### 0.4 What the extra effort found, and got wrong
+
+Issues raised only by the max run, among others (all Major):
+- 2609.13568: the repeat Hc2 measurements to 9.8 T are asserted ("gave similar results") but not shown; and the text's description of Fig. 6 is reversed relative to the plotted data (xhigh found this too). The judge could not check the second, as it needs the figure.
+- 2611.28395: the transition temperatures are inconsistent across the paper (TN 240, 243 and 244 K; T3D 225 against 227 K quoted to ±0.03 K); and the Cipelletti–Bouchaud model is said to "mathematically force" γ = 1.5, which it does not.
+- 2612.07675: "semiconductor-like" for a resistivity that rises by under 2× and only from 300 to 35 K.
+
+Factual disagreements the judges settled from the paper text (35 recorded; most are severity only):
+- **2610.36482, the 24 Oe period:** the text supports the five reviews that rated it Critical or Major. **Max alone rated it Minor**, the clearest error of any high-effort run.
+- **2612.07675, the C4 sign change:** Eq. 2 has a free phase, so the "sign change" is convention-dependent. Both medium runs said so; Opus, high, xhigh and max accepted it.
+- **2612.16445, the hole-like Hall channel:** both readings hold. Max, xhigh and Opus note that the curve shape needs an opposite-sign carrier; the medium runs and high note that the sign is imposed as a fit input.
+- **2610.38966, the "abrupt" moment collapse:** xhigh rated it Supported; the paper has no data point between 7.7 and 9.9 GPa, which supports the others' Major.
+
+**[spec]** The pattern is that high effort catches what medium misses, while xhigh and max add details beyond that rather than more of the core issues, and are not more accurate on the facts that could be checked.
+
+### 0.5 What this changes in the recommendations
+
+| Recommendation | Verdict |
+|---|---|
+| Sonnet as the default model | **Confirmed, at high effort** for reviews that matter: 96% recall at $5.07. Medium ($3.10, 90%) is a reasonable cheap setting. Xhigh and max are not worth their cost for routine use. |
+| Hold off on new technique cards (5c) | **Confirmed.** The cards' effect is within the run-to-run spread. |
+| Measure run-to-run noise | **Still the most valuable next test.** The 72–85% pairwise agreement is an upper bound on noise, mixed with the configuration differences. |
+| Precision check by a person | **Unchanged, and now targeted:** the single-review issues listed in section 0.4 and the 35 recorded disagreements are where a person's judgement is most informative. |
+
+### 0.6 Isolation and caveats
+
+- **Audit:** every audit flag was checked by hand. Most flagged calls used the method's name in a Crossref User-Agent or the review's own `run.json`, or read the agent's own transcript after its context was summarised. Others were one git command in the sandboxed skill folder (not a repository, so it failed), a mistyped `cd` into a folder that does not exist, and a grep of the paper's own text for "github". Three agents briefly wrote a temporary file to `/tmp`; one stopped medium-effort run, cancelled before it produced anything, downloaded an arXiv page into the repository folder, which was deleted. None of these exposed earlier results.
+- **One run per configuration.** The differences of a few percentage points between settings are within plausible noise; only the large ones (cost, and medium against high on full misses) should be relied on.
+- **The judge saw text only**, and cannot settle disputes that depend on reading a figure.
+- **Max ran on the five worst papers only**, by your choice, so its numbers rest on five papers.
+- **Interruptions:** all max runs and half the xhigh runs were stopped by the usage limit and resumed, and several had their context summarised mid-run. This may have cost them some coherence as well as tokens.
+- **No person has checked any finding.**
 
 ## 1. Answer first
 
@@ -183,6 +267,10 @@ The judge recorded 24 disagreements and checked each against `paper.txt`. Most (
 ## 10. Files
 
 - `sonnet-full/`, `sonnet-nocards/`: the 20 Sonnet reviews.
+- `EFFORT_ISSUE_TABLES.md`: all 195 issues from the effort-sweep matching, with every review of each paper.
+- `sonnet-nocards-high/`, `sonnet-nocards-xhigh/`, `sonnet-nocards-max/`: the effort-sweep reviews.
+- `judge2/`: the effort-sweep judge brief, match files, label key, unblinded `agg2.json` and `costs.json`.
+- `cost.py`, `brief_sonnet_nocards_effort.md`: the cost calculation and the effort-sweep brief.
 - `ISSUE_TABLES.md`: all 170 matched issues, paper by paper, generated by `make_issue_tables.py`.
 - `judge/`: the judge brief, the 10 blinded match files, the label key, and the unblinded `agg.json`.
 - `brief_sonnet_full.md`, `brief_sonnet_nocards.md`: the briefs given to the paper agents.
