@@ -18,6 +18,7 @@ After sections 1–10 were written, the same 10 papers were reviewed again by So
 | Sonnet no cards, high | Sonnet 5.5 | no | high | 10 |
 | Sonnet no cards, xhigh | Sonnet 5.5 | no | xhigh | 10 |
 | Sonnet no cards, max | Sonnet 5.5 | no | max | 5 worst |
+| Opus high (section 0.7) | Opus 5.5 | no | high | 5 worst |
 
 Opus against Sonnet +cards compares the models with method and effort fixed; Sonnet +cards against Sonnet no cards (both medium) is the card ablation; the no-cards columns from medium to max are the effort sweep.
 
@@ -27,6 +28,7 @@ Opus against Sonnet +cards compares the models with method and effort fixed; Son
 - **[calc] Cost rises far faster.** Per paper: medium $3.10, high $5.07, xhigh $10.81, max $27.54 (five worst papers). Per agreed issue found: $0.27, $0.41, $0.88 and $2.00.
 - **[data] High effort is the most reliable single setting tried.** It has the best recall (96% on all 10 papers, 97% on the five worst), misses the fewest issues entirely (9 of 195) and raises nothing on its own, at 1.6× the medium cost.
 - **[data] Max finds the most unique issues, and makes at least one clear error.** Max raised 9 issues no other review raised on the five worst papers, against 0–5 for the others. Several are concrete and checkable (section 0.4). But max was also the only run to accept the 24 Oe period on the nano-Nb paper, which the paper text shows is read off the model curve.
+- **[data] Opus does not catch up at high effort** (section 0.7). On the five worst papers Opus high recalls 83% of the agreed issues, the same as Opus medium, against 95% for Sonnet high, at $13.54 per paper against $5.36.
 - **[data] Run-to-run noise is about as large as the card effect.** Any two Sonnet configurations agree on whether a given issue is raised at Major or Critical in 72–85% of cases. Sonnet with cards and without, both at medium, agree in 75%; medium and high without cards agree in 79%. So the earlier ablation difference (section 1) is within the spread between configurations and cannot be separated from noise without repeat runs.
 
 ### 0.2 Cost
@@ -100,6 +102,38 @@ Factual disagreements the judges settled from the paper text (35 recorded; most 
 - **Max ran on the five worst papers only**, by your choice, so its numbers rest on five papers.
 - **Interruptions:** all max runs and half the xhigh runs were stopped by the usage limit and resumed, and several had their context summarised mid-run. This may have cost them some coherence as well as tokens.
 - **No person has checked any finding.**
+
+### 0.7 Opus at high effort, without cards (five worst papers)
+
+The Opus reviews in sections 1–6 ran at medium effort, so "Sonnet high beats Opus" mixed effort with model. To separate them, Opus 5.5 reviewed the five worst papers at **high** effort without technique cards: the same method copy and the same brief (byte-identical apart from sandbox paths) as the Sonnet high runs, each in its own fresh sandbox. All five hit the usage limit once and resumed from their saved files. A fresh blinded judge then matched all **seven** reviews of each paper (`judge3/`), which gives 120 issues; three more than the six-review matching, because the union of issues changed.
+
+**[data] Five worst papers, seven reviews each, 120 issues.**
+
+| | Opus med +cards | Opus high | Sonnet med +cards | Sonnet med | Sonnet high | Sonnet xhigh | Sonnet max |
+|---|---|---|---|---|---|---|---|
+| [calc] Cost per paper | $8.67 | $13.54 | $4.09 | $3.52 | $5.36 | $11.45 | $27.54 |
+| Raised at Major or Critical | 71 (59%) | 76 (63%) | 80 (67%) | 79 (66%) | 83 (69%) | 87 (72%) | 87 (72%) |
+| Raised only below Major | 29 | 28 | 25 | 24 | 26 | 25 | 21 |
+| Not raised at all | 20 | 16 | 15 | 17 | 11 | 8 | 12 |
+| Recall on the 78 issues most reviews raised | 83% | 83% | 87% | 87% | **95%** | **95%** | 91% |
+| Issues only this review raised | 1 | 2 | 4 | 3 | 0 | 2 | 5 |
+| Critical ratings | 33 | 25 | 23 | 27 | 23 | 22 | 23 |
+| [calc] Cost per agreed issue found | $0.67 | $1.04 | $0.30 | $0.26 | $0.36 | $0.77 | $1.94 |
+
+Opus high cost per paper: 2610.36482 $10.74, 2611.28395 $12.63, 2612.16445 $12.91, 2609.13568 $15.14, 2612.07675 $16.27 (Opus prices, section 4).
+
+**Findings**
+- **[data] More effort did not raise Opus's recall.** Opus high recalls 83% of the agreed issues, the same as Opus medium with cards, and well below Sonnet high's 95%, at 2.5× the cost. Effort explains the Sonnet gains of section 0.1; it does not explain the gap between the models.
+- **[data] The gap is concentrated in one paper.** Issues raised per paper (Opus med / Opus high / Sonnet high): ZrN 15/15/14 of 24; nano-Nb 13/18/20 of 26; Sr₂IrO₄ 16/16/22 of 30; DyPtSb 12/12/13 of 19; SrTaO₃ 15/15/14 of 21. On four papers Opus high is within two issues of Sonnet high. On Sr₂IrO₄ both Opus runs raise 16, as does Sonnet medium with cards, against 22–26 for the four no-cards Sonnet runs; so on that paper the gap is not purely a model difference.
+- **[data] The two Opus runs resemble each other more than either resembles Sonnet.** They agree on whether an issue is raised in 79% of issues, against 71% between Opus high and Sonnet high, and 83% between Sonnet high and xhigh. [spec] Which issues get raised seems to be a property of the model more than of effort or cards.
+- **[data] High effort made Opus rate fewer issues Critical**, 25 against 33. That brings it close to the Sonnet runs (22–27).
+- **[data] What Opus high missed that most others raised:** the robustness of the compressed exponents γ > 1 on Sr₂IrO₄ (raised by all six others), the interface attribution of the thickness anomaly on SrTaO₃ (4 of 6), and the C4 free-phase point on DyPtSb (2 of 6; the text supports it). It also rated the printed ζ = 0.065 inconsistency on nano-Nb only Minor; 4 of 6 others rated it Major. **[calc]** 2π/0.065 ≈ 97 Oe, while 2.7 × 1.5 / 15 Oe = 0.27 Oe⁻¹ gives the stated ≈ 24 Oe, so the printed ζ is indeed inconsistent.
+- **[data] What only Opus high raised (2):** the Hc2 points of Fig. 4b on ZrN sit 0.15–0.4 K above the stated 50% resistive criterion; and the fitted substrate density on SrTaO₃ has undefined units and depends on a fixed mobility. Neither has been checked by a person.
+- **[data] The recall figures move with the issue union.** Adding one review changed Sonnet max's recall from 96% to 91% and Sonnet high's from 97% to 95%. Differences of about 5 points between settings are within this sensitivity.
+
+**What this changes:** Sonnet at high effort stays the recommended default. Opus at high effort costs 2.5× as much with lower recall and few unique catches, so it is not worth it even as a second opinion on this evidence. **[spec]** The Opus card ablation at high effort that you had on hold is now effectively done (this run is Opus without cards). A run of Opus high *with* cards would only show whether the cards help Opus more than they help Sonnet; nothing so far suggests they would.
+
+**Caveats:** five papers, one run each; the Opus high runs differ from the original Opus runs in both effort and cards; all five were interrupted by the usage limit. The judge for Sr₂IrO₄ wrote a helper script to the scratchpad root, outside its brief's allowed files; it read only its bundle and wrote only its match file.
 
 ## 1. Answer first
 
@@ -280,6 +314,8 @@ The judge recorded 24 disagreements and checked each against `paper.txt`. Most (
 ## 10. Files
 
 - `sonnet-full/`, `sonnet-nocards/`: the 20 Sonnet reviews.
+- `SEVEN_WAY_ISSUE_TABLES.md`: all 120 issues on the five worst papers across seven reviews, including Opus at high effort (section 0.7).
+- `opus-nocards-high/`, `judge3/`, `make_seven_way_tables.py`: the Opus high-effort reviews, the seven-review judge files, and the table generator.
 - `EFFORT_ISSUE_TABLES.md`: all 195 issues from the effort-sweep matching, with every review of each paper.
 - `sonnet-nocards-high/`, `sonnet-nocards-xhigh/`, `sonnet-nocards-max/`: the effort-sweep reviews.
 - `judge2/`: the effort-sweep judge brief, match files, label key, unblinded `agg2.json` and `costs.json`.
