@@ -19,6 +19,7 @@ After sections 1–10 were written, the same 10 papers were reviewed again by So
 | Sonnet no cards, xhigh | Sonnet 5.5 | no | xhigh | 10 |
 | Sonnet no cards, max | Sonnet 5.5 | no | max | 5 worst |
 | Opus high (section 0.7) | Opus 5.5 | no | high | 5 worst |
+| Sonnet high, repeat (section 0.8) | Sonnet 5.5 | no | high | 10 |
 
 Opus against Sonnet +cards compares the models with method and effort fixed; Sonnet +cards against Sonnet no cards (both medium) is the card ablation; the no-cards columns from medium to max are the effort sweep.
 
@@ -26,6 +27,7 @@ Opus against Sonnet +cards compares the models with method and effort fixed; Son
 
 - **[data] Going above medium buys little.** Recall of the issues most reviews agree on is 90% at medium, 96% at high, 95% at xhigh and 96% at max. The gain from medium to high is real but small; nothing above high adds to it.
 - **[calc] Cost rises far faster.** Per paper: medium $3.10, high $5.07, xhigh $10.81, max $27.54 (five worst papers). Per agreed issue found: $0.27, $0.41, $0.88 and $2.00.
+- **Correction (section 0.8):** a repeat run showed that the advantage of high over medium in the next bullet is within run-to-run noise, and that the count of issues missed entirely is not reproducible.
 - **[data] High effort is the most reliable single setting tried.** It has the best recall (96% on all 10 papers, 97% on the five worst), misses the fewest issues entirely (9 of 195) and raises nothing on its own, at 1.6× the medium cost.
 - **[data] Max finds the most unique issues, and makes at least one clear error.** Max raised 9 issues no other review raised on the five worst papers, against 0–5 for the others. Several are concrete and checkable (section 0.4). But max was also the only run to accept the 24 Oe period on the nano-Nb paper, which the paper text shows is read off the model curve.
 - **[data] Opus does not catch up at high effort** (section 0.7). On the five worst papers Opus high recalls 83% of the agreed issues, the same as Opus medium, against 95% for Sonnet high, at $13.54 per paper against $5.36.
@@ -134,6 +136,68 @@ Opus high cost per paper: 2610.36482 $10.74, 2611.28395 $12.63, 2612.16445 $12.9
 **What this changes:** Sonnet at high effort stays the recommended default. Opus at high effort costs 2.5× as much with lower recall and few unique catches, so it is not worth it even as a second opinion on this evidence. **[spec]** The Opus card ablation at high effort that you had on hold is now effectively done (this run is Opus without cards). A run of Opus high *with* cards would only show whether the cards help Opus more than they help Sonnet; nothing so far suggests they would.
 
 **Caveats:** five papers, one run each; the Opus high runs differ from the original Opus runs in both effort and cards; all five were interrupted by the usage limit. The judge for Sr₂IrO₄ wrote a helper script to the scratchpad root, outside its brief's allowed files; it read only its bundle and wrote only its match file.
+
+### 0.8 Run-to-run jitter: a repeat of Sonnet high on all ten papers
+
+Every comparison above rests on one run per setting. To measure the noise, Sonnet 5.5 at high effort without cards was run a **second time** on all ten papers: same method copy and same brief (byte-identical apart from the sandbox path), fresh sandbox, no access to the first run. A fresh blinded judge then matched every review of each paper (`judge4/`): six per paper, eight on the five worst. That gives 198 issues on the ten papers. The repeat cost $4.91 per paper, against $5.07 for the first run.
+
+**[data] How much two identical runs differ (all ten papers, 198 issues)**
+
+| | First high run | Repeat | Agreement |
+|---|---|---|---|
+| Issues raised at Major or Critical | 135 | 122 | 113 raised by both, of 144 raised by either (78%) |
+| Issues not raised at all | 13 | 23 | |
+| Critical ratings | 30 | 26 | 18 rated Critical by both, of 38 rated Critical by either (47%) |
+| Recall on the 119 issues most reviews raised | 96% | 94% | |
+| When both raise an issue: same severity / same verdict | | | 82% / 77% (of 113) |
+
+Agreement on whether each issue is raised at Major or above: **84%** (95% interval 81–88%, resampling papers). 11 issues were raised at Major or above by one run and not at all by the other.
+
+**[data] Pairwise agreement of the other settings, against that noise floor (all ten papers)**
+
+| Pair | Agreement [95% interval] |
+|---|---|
+| Sonnet high vs its repeat (noise floor) | **84% [81–88]** |
+| Sonnet high vs Sonnet xhigh | 84% [81–88] |
+| Sonnet high repeat vs Sonnet xhigh | 82% [79–85] |
+| Sonnet medium vs Sonnet high | 77% [74–81] |
+| Sonnet +cards vs Sonnet no cards (both medium) | 74% [67–81] |
+| Opus medium vs the four Sonnet no-cards runs | 73–79% |
+| Opus medium vs Sonnet +cards | 68% [61–73] |
+
+On the five worst papers (eight reviews, 119 issues) the repeat pair agrees 85% [81–89]; Opus medium and Opus high agree 81% [76–88], and Sonnet +cards medium agrees with the repeat 86%.
+
+**What this means for the earlier conclusions**
+- **[data] Recall differences of 2–3 points are noise.** The two identical runs recall 96% and 94% (97% and 96% on the five worst). The gap between Sonnet medium (92%) and Sonnet high (94–96%) is about that size, so **the advantage of high over medium is not established.** Section 0.1 said high was clearly better; that was too strong.
+- **[data] The count of issues missed entirely is very noisy.** It was 13 for the first high run and 23 for the repeat, the same as the medium runs (24–25). The earlier claim that high effort "misses the fewest issues" (sections 0.1 and 0.3) does not survive the repeat; I withdraw it.
+- **[data] Xhigh is indistinguishable from high.** Their agreement (82–84%) equals the noise floor, at twice the cost.
+- **[data] The model difference is real.** Opus agrees with the Sonnet runs at 68–79%, below the noise floor, and its recall (83–84%) is 6–13 points below every Sonnet setting; the repeat moved recall by 2. This holds for Opus at high effort too.
+- **[data] The cards change which issues get raised, but not how many.** Sonnet with and without cards agree 74% [67–81], at or just below the noise floor, with the same recall (92%). There is weak evidence the cards steer attention; there is none that they improve recall.
+- **[data] Critical ratings are the least reproducible output.** Only half of the issues either identical run rated Critical were rated Critical by both. Differences in Critical counts between Sonnet settings (26–31 on the ten papers) are within this noise. Opus medium's 41 is well above it, but it reflects a stricter severity habit, not more issues found.
+- **[data] Issues raised by one review alone are mostly noise.** With eight reviews of each of the five worst papers, the first high run and its repeat raised no issue alone; max raised 7, Sonnet +cards 5. Whether those unique catches are real needs a person to check.
+
+**[calc] Two cheap runs beat one expensive run.** Combining two runs (an issue counts if either raised it) recalls more than any single run:
+
+| Combination | Cost per paper | Recall on the 119 agreed issues |
+|---|---|---|
+| Sonnet high, single run | $4.91–5.07 | 94–96% |
+| Sonnet xhigh, single run | $10.81 | 95% |
+| Sonnet high + its repeat | ≈ $10.0 | 99% |
+| Sonnet medium + Sonnet +cards medium | ≈ $7.0 | 98% |
+
+The agreed-issue set is defined by majority across these same reviews, which favours combinations, so the gain is an upper estimate. A merged review also costs a person more time to read, and needs a merging step the method does not yet have.
+
+**Updated recommendations**
+| Recommendation | Verdict after the repeat |
+|---|---|
+| Sonnet as the default model | **Confirmed.** The gap to Opus is larger than run-to-run noise. |
+| Effort level | **Medium or high; the data cannot separate them.** Medium is the cheaper default ($3.10–3.90). Do not use xhigh or max. |
+| For a review that matters | **Run Sonnet twice at medium (or high) and merge**, rather than one run at higher effort or with Opus. This needs a merge step in the method (new). |
+| Severity, especially Critical | **Treat a single run's Critical ratings as provisional.** Report an issue as Critical only if it reproduces, or have a person confirm it. This argues for moving the headline-severity rule earlier and making it more mechanical (recommendation 3). |
+| Technique cards | **Unchanged: hold.** |
+| Next test | A second repeat, or a repeat at medium, would firm up the noise floor; it now rests on one pair. A person checking about 20 issues raised by only one or two reviews would tell whether unique catches are real. |
+
+**Caveats:** the noise floor comes from a single repeated pair on ten papers; intervals resample papers, not runs, so they understate the uncertainty. The same blinded judge procedure matched every paper, and judge variation is not measured. All judges read text only. No person has checked any finding.
 
 ## 1. Answer first
 
@@ -314,6 +378,8 @@ The judge recorded 24 disagreements and checked each against `paper.txt`. Most (
 ## 10. Files
 
 - `sonnet-full/`, `sonnet-nocards/`: the 20 Sonnet reviews.
+- `ALL_REVIEWS_ISSUE_TABLES.md`: all 198 issues on the ten papers across every review, including the repeat run (section 0.8).
+- `sonnet-nocards-high-repeat/`, `judge4/` (with `jitter.json`), `make_all_reviews_tables.py`: the repeat reviews, the all-review judge files and the jitter analysis, and the table generator.
 - `SEVEN_WAY_ISSUE_TABLES.md`: all 120 issues on the five worst papers across seven reviews, including Opus at high effort (section 0.7).
 - `opus-nocards-high/`, `judge3/`, `make_seven_way_tables.py`: the Opus high-effort reviews, the seven-review judge files, and the table generator.
 - `EFFORT_ISSUE_TABLES.md`: all 195 issues from the effort-sweep matching, with every review of each paper.
