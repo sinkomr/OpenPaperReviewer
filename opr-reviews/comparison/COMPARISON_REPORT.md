@@ -8,6 +8,19 @@ Labels: **[data]** counted from the review files or transcripts; **[calc]** comp
 
 After sections 1–10 were written, the same 10 papers were reviewed again by Sonnet 5.5 without technique cards at **high** and **xhigh** effort, and the five worst papers also at **max**. The earlier no-cards run was at medium effort, so this gives a ladder medium → high → xhigh → max with the method held fixed. Each level ran in its own sandbox under the same isolation rules; every audit flag was checked and none showed access to earlier results (details in section 0.6). Each paper was then matched again by a fresh blinded judge across **all** its reviews: five per paper, or six where a max run exists (`judge2/`). The issue lists here therefore differ from those of sections 5–6, which matched only three reviews; the Opus and medium figures change slightly as a result.
 
+**Column key.** Every review below ran OpenPaperReviewer v0.1.0 (commit e9d91da); `run.json` records model and effort for each.
+
+| Column | Model | Technique cards | Effort | Papers |
+|---|---|---|---|---|
+| Opus | Opus 5.5 | yes (full method) | medium | 10 |
+| Sonnet +cards, medium | Sonnet 5.5 | yes (full method) | medium | 10 |
+| Sonnet no cards, medium | Sonnet 5.5 | no | medium | 10 |
+| Sonnet no cards, high | Sonnet 5.5 | no | high | 10 |
+| Sonnet no cards, xhigh | Sonnet 5.5 | no | xhigh | 10 |
+| Sonnet no cards, max | Sonnet 5.5 | no | max | 5 worst |
+
+Opus against Sonnet +cards compares the models with method and effort fixed; Sonnet +cards against Sonnet no cards (both medium) is the card ablation; the no-cards columns from medium to max are the effort sweep.
+
 ### 0.1 Answer first
 
 - **[data] Going above medium buys little.** Recall of the issues most reviews agree on is 90% at medium, 96% at high, 95% at xhigh and 96% at max. The gain from medium to high is real but small; nothing above high adds to it.
@@ -20,7 +33,7 @@ After sections 1–10 were written, the same 10 papers were reviewed again by So
 
 **[calc]** From the per-message token counts, at the prices in section 4.
 
-| | Opus | S+cards medium | S medium | S high | S xhigh | S max |
+| | Opus | Sonnet +cards, medium | Sonnet no cards, medium | Sonnet no cards, high | Sonnet no cards, xhigh | Sonnet no cards, max |
 |---|---|---|---|---|---|---|
 | Mean per paper, all 10 | $7.87 | $3.90 | $3.10 | $5.07 | $10.81 | — |
 | Mean per paper, 5 worst | $8.67 | $4.09 | $3.52 | $5.36 | $11.45 | $27.54 |
@@ -32,7 +45,7 @@ The extra cost comes almost entirely from more turns at a similar cost per turn.
 
 **[data] All 10 papers, five reviews each, 195 issues.**
 
-| | Opus | S+cards medium | S medium | S high | S xhigh |
+| | Opus | Sonnet +cards, medium | Sonnet no cards, medium | Sonnet no cards, high | Sonnet no cards, xhigh |
 |---|---|---|---|---|---|
 | Raised at Major or Critical | 118 (61%) | 141 (72%) | 132 (68%) | 138 (71%) | 134 (69%) |
 | Raised only below Major | 51 | 35 | 41 | 48 | 48 |
@@ -43,7 +56,7 @@ The extra cost comes almost entirely from more turns at a similar cost per turn.
 
 **[data] Five worst papers, six reviews each, 117 issues.**
 
-| | Opus | S+cards medium | S medium | S high | S xhigh | S max |
+| | Opus | Sonnet +cards, medium | Sonnet no cards, medium | Sonnet no cards, high | Sonnet no cards, xhigh | Sonnet no cards, max |
 |---|---|---|---|---|---|---|
 | Raised at Major or Critical | 71 (61%) | 80 (68%) | 75 (64%) | 82 (70%) | 84 (72%) | 88 (75%) |
 | Not raised at all | 17 | 15 | 19 | 8 | 7 | 11 |
@@ -51,7 +64,7 @@ The extra cost comes almost entirely from more turns at a similar cost per turn.
 | Issues only this review raised | 3 | 5 | 2 | 0 | 3 | 9 |
 | Cost per agreed issue found | $0.71 | $0.31 | $0.27 | $0.38 | $0.83 | $2.00 |
 
-Issues raised at Major or Critical per paper (Opus / S+cards / S medium / S high / S xhigh / S max): 2609.13568 16/15/13/14/15/18 of 24; 2610.36482 13/20/16/19/21/15 of 26; 2611.28395 17/16/21/23/22/27 of 29; 2612.07675 12/14/13/13/13/15 of 20; 2612.16445 13/15/12/13/13/13 of 18. On the other five papers there was no max run. On the cleanest paper (2611.04815, 7 issues), every Sonnet review raised at most 6, and high and xhigh raised 2 each, closest to Opus's 1.
+Issues raised at Major or Critical per paper (Opus / Sonnet +cards medium / Sonnet no cards at medium, high, xhigh, max): 2609.13568 16/15/13/14/15/18 of 24; 2610.36482 13/20/16/19/21/15 of 26; 2611.28395 17/16/21/23/22/27 of 29; 2612.07675 12/14/13/13/13/15 of 20; 2612.16445 13/15/12/13/13/13 of 18. On the other five papers there was no max run. On the cleanest paper (2611.04815, 7 issues), every Sonnet review raised at most 6, and high and xhigh raised 2 each, closest to Opus's 1.
 
 **[data] Critical ratings, five worst papers.** 42 issues were rated Critical by at least one review, and all six agreed on Critical for 13 of them. Opus gave 31 Critical ratings; every Sonnet setting gave 20–24. High and max raised all 42 in some form (39 at Major or above, 3 lower); xhigh missed 1 entirely, the two medium runs 3 and 4, and Opus 1. Higher effort does not make Sonnet harsher on severity; it makes it miss less.
 
