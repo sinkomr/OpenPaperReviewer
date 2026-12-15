@@ -1,0 +1,204 @@
+{
+ "paper": "arXiv:2609.13568",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "assessment": "valid",
+   "severity": "Critical",
+   "reason": "Fig. 7 T0 values run from ~6e-5 to ~0.65 K while the fits are at 5-50 K, so (T0/T)^1/4 < 1 everywhere and the Mott conditions (hop length > localization length, hop energy > kT) fail; the 'VRH' fit only parametrises a weak (~15 %) resistance rise (Fig. 5), so the abstract's hopping/insulating-regime identification does not stand.",
+   "evidence": "Abstract; Sec. III p.4-5; Fig. 5 (ln R 6.345-6.485, axis spans 5-50 K); Fig. 7 (T0 axis 1e-4 to 1 K); Conclusion p.6",
+   "checked_figure": true,
+   "recomputed": "(T0/T)^1/4: max (0.65/5)^0.25=0.60, min (6e-5/50)^0.25=0.033; R_hop/xi=(3/8)(T0/T)^1/4=0.012-0.23 (<1). Digitized Fig. 5: slope 0.485 K^1/4 -> T0=0.485^4=0.055 K; delta lnR=0.13-0.14 -> R changes 14-15 % over 5-50 K."
+  },
+  {
+   "issue_id": "X2",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The Mott/ES/Arrhenius ranking rests on one film's linearisation judged by eye, with no residuals or exponent analysis; T^-1/4 is indeed straighter than T^-1/2 and 1/T as the paper says, but an untested ln T (weak power-law) form fits the same curve better, so the mechanism assignment needs a quantitative comparison. Caption says 15-50 K but the axes span 5-50 K.",
+   "evidence": "Fig. 5 and caption, p.4; Sec. III p.4-5",
+   "checked_figure": true,
+   "recomputed": "Digitized blue curve of Fig. 5 (980 points, 5.4-45 K), linear fits of ln R: T^-1/4 R2=0.9981 (rms 1.6e-3); T^-1/2 R2=0.987; 1/T R2=0.938; ln T R2=0.9992 (rms 1.05e-3). Restricted to 15-50 K: T^-1/4 0.9994, T^-1/2 0.9965, ln T 0.9998."
+  },
+  {
+   "issue_id": "X3",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Fig. 7 shows only that films with larger sheet resistance have a steeper low-T upturn; both quantities are transport summaries of the same films, T0 = slope^4 turns a ~10x slope change into four decades, and with T0 << T it is not a Mott localization scale, so 'confirms disorder-driven localization as the governing mechanism' is not supported. The empirical correlation itself is real (with scatter, not strictly monotonic).",
+   "evidence": "Fig. 7; Sec. III p.5; Conclusion p.6; Abstract",
+   "checked_figure": true,
+   "recomputed": "T0 range in Fig. 7 ~6e-5 to ~0.65 K = 4.0 decades -> slope T0^(1/4) changes by 10^(4/4)=10x; R_s axis spans roughly 1.5-1.7 decades. Text quotes 1e-5 to 1e-1 K, which does not match the plotted end points."
+  },
+  {
+   "issue_id": "X4",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The sentence is the textbook Mott relation and is hedged ('within the Mott framework'), but N(E_F) is neither measured nor assumed and the localization lengths the fitted T0 would imply are tens to hundreds of nm, i.e. not shorter than the ~25 nm columns and for low-T0 films exceeding the 200 nm thickness; this is a correct self-consistency check that mainly restates X1.",
+   "evidence": "Sec. III p.5 ('larger values of T0 correspond to reduced localization lengths'); Fig. 7; Fig. 3d",
+   "checked_figure": true,
+   "recomputed": "xi=(18/(kB*T0*N))^(1/3) with N(E_F)=1e47 J^-1 m^-3: T0=0.65 K -> 27 nm; T0=6e-5 K -> 600 nm."
+  },
+  {
+   "issue_id": "X5",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Disorder is never measured independently of resistance, and the main knob (N2 flow through the ion source) changes N/Zr, which the paper itself acknowledges gives nitrogen-rich ZrNx (refs 19-22, 29) and whose (111) shift to larger lattice spacing fits a composition change; no XPS/RBS/EDS, Hall or density data are given, so 'disorder-driven' and 'without chemical substitution' are not separated from stoichiometry/phase evolution.",
+   "evidence": "Sec. III p.2-3 and p.5; Conclusion p.6; Fig. 2; Methods (no composition measurement listed)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X6",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Confirmed in the figures: within the 4.82 W/cm2 series R_s rises with p(N2), but the highest-R_s films in Fig. 7 are 2.41 W/cm2 films at low p(N2), and that power series has the highest Tc in Fig. 8 (3.2-3.8 K; cf. the 788 ohm/sq film with Tc 3.2 K in Fig. 2), so R_s is not a single ordering variable for Tc. The Fig. 1 trend at fixed power still stands; a film table with flow, power, R_s and Tc is needed.",
+   "evidence": "Fig. 7 (symbols/colour bar), Fig. 8, Fig. 1, Fig. 2 caption; Abstract; Sec. III p.2",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X7",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "No repeat growths or per-film parameter table are given, and the films used for the hopping analysis have only ~10-15 % upturns; but 'only weak upturns' is wrong for the 6 sccm film in Fig. 1, whose resistance rises to ~6x R(90 K) by ~0.1 K (then saturates), which is non-metallic/insulating-side behaviour in the usual loose sense even though no diverging insulator is demonstrated.",
+   "evidence": "Fig. 1 (6 sccm curve reaching ~6, flat below ~0.1 K; 4 sccm superconducting near 0.1 K); Abstract; Conclusion p.5",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X8",
+   "assessment": "partly_valid",
+   "severity": "Minor",
+   "reason": "The 'localization' half of the platform claim inherits the failure of the VRH analysis and 'establish' is too strong, but tunability of R_s and Tc with flow, power and temperature is shown, and the abstract does not claim superiority over non-IBAS growth, so a reactive-sputtering comparison is desirable context rather than a requirement for this sentence.",
+   "evidence": "Abstract last sentence; Conclusion p.6; Figs. 1, 6, 7",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X9",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The abstract's 'no measurable change in long range crystallinity or order' is contradicted by the text on p.2-3, which reports a systematic (111) shift to lower angle and a (200) intensity that changes with R_s (in Fig. 2 the (200) peak is absent for the 1300 ohm/sq film); no peak positions, widths, lattice parameters or uncertainties are given. The same (111)-textured cubic phase persists, so 'little change' is defensible but 'no measurable change' is not.",
+   "evidence": "Abstract; Sec. III p.2-3; Fig. 2",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X10",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Only the orbital-limit WHH expression (Eq. 2) is fitted, although the measured Hc2(2 K)=5 T already approaches the weak-coupling Pauli field and the orbital extrapolation is nearly twice it, so the spin-paramagnetic and spin-orbit terms of the very WHH paper cited (ref. 26) are the obvious untested explanation for the extra curvature; the text also calls the data 'consistent with dirty-limit orbital pair breaking' while the abstract says WHH does not describe them.",
+   "evidence": "Abstract; Sec. III p.3-4, Eq. 2; Fig. 4b; Conclusion p.5-6",
+   "checked_figure": true,
+   "recomputed": "Tc ~3.08 K from Fig. 4b -> H_P=1.84 T/K x 3.08 K = 5.7 T; orbital WHH Hc2(0)=10.9 T -> Maki alpha=sqrt(2)x10.9/5.7 = 2.7."
+  },
+  {
+   "issue_id": "X11",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "It is true that n=3.47 and Hc2(0) are quoted without uncertainties from a three-parameter fit over T/Tc>0.65 where n and Hc2(0) are strongly correlated, but the paper says explicitly that Eq. 3 is treated 'only empirically as it carries an additional free parameter', so lack of physical basis is a stated caveat rather than a hidden flaw.",
+   "evidence": "Sec. III p.4 (Eq. 3 and following paragraph); Fig. 4b; Abstract",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X12",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "Correct that 6.4 T is an unconstrained extrapolation from data at T >= 2.0 K with no uncertainty and that the abstract/conclusion carry it as a single number, but the paper itself states the model dependence in the text and in the Fig. 4 caption (6.4, 10.9, 13.0 T; 'none of them is anchored near T = 0') and the abstract says 'extrapolates'.",
+   "evidence": "Sec. III p.4; Fig. 4 caption; Abstract; Conclusion p.6",
+   "checked_figure": true,
+   "recomputed": "Data in Fig. 4b span 2.0-3.05 K, i.e. T/Tc = 0.65-0.99 for Tc=3.08 K; highest measured point 5.0 T."
+  },
+  {
+   "issue_id": "X13",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Arithmetic is right and the text does give the 5.0-5.5 nm alternatives, but the abstract generalises one unidentified film's best-case extrapolation to 'the films have ... 7 nm' with no uncertainty; the true statement is xi(0) ~5-7 nm for one film.",
+   "evidence": "Abstract; Sec. III p.4; Fig. 4 (film not identified)",
+   "checked_figure": false,
+   "recomputed": "xi=sqrt(Phi0/(2 pi B)): 6.4 T -> 7.17 nm; 10.9 T -> 5.49 nm; 13.0 T -> 5.03 nm."
+  },
+  {
+   "issue_id": "X14",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "xi(0) below the column width is satisfied by essentially every polycrystalline nitride superconductor and does not show that superconductivity is confined to columns; near the measured transition xi(T) is comparable to the column width, the films reach zero resistance across the boundaries, and the column width of the Fig. 4 film is not given. The ratio itself (about 3-5) is correctly stated.",
+   "evidence": "Sec. III p.4 ('indicating that superconductivity develops within individual columns'); Fig. 3d (21-34 nm); Fig. 4",
+   "checked_figure": true,
+   "recomputed": "xi(T)=xi(0)/sqrt(1-t): 7.17 nm/sqrt(0.1) = 22.7 nm at t=0.9, vs column widths 21-34 nm."
+  },
+  {
+   "issue_id": "X15",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The interior-versus-boundary explanation offered in the Results and repeated as a conclusion is not tested by any measurement (no local probe, no variation of xi/width), and it is undercut by the paper's own next sentence, which says the resistive transition marks phase coherence across the columnar array, i.e. the measured Tc depends on the same intercolumnar boundaries said to set T0.",
+   "evidence": "Sec. III p.5 (last paragraph before Conclusion); Conclusion p.6",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X16",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Fig. 8 contains about 17 films, all with Tc between ~2.1 and 3.8 K (none of the low-Tc or non-superconducting films of Fig. 1), and Tc separates by sputtering power (2.41 W/cm2 high, '4.39 W/cm2' low), so a pooled null trend in this truncated, confounded subset cannot establish absence of dependence; Fig. 8 also does not match Fig. 7 (more 3.29 W/cm2 points, triangles at T0~0.1 K absent from Fig. 7, 4.39 vs 4.82 W/cm2).",
+   "evidence": "Fig. 8; Fig. 7 legend (n=5/5/15); Sec. III p.5; Abstract",
+   "checked_figure": true,
+   "recomputed": "Counted in Fig. 8: 3 circles, ~11 squares, 3 triangles = ~17 points; T0 range ~1.7e-3 to ~0.13 K; Tc range ~2.1-3.8 K."
+  },
+  {
+   "issue_id": "X17",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The decoupling claim in the abstract needs T0 to measure localization (it does not, X1), a complete and unconfounded sample (Fig. 8 is neither, X16), and it contradicts the paper's own first result: in Fig. 1 Tc falls from ~2.9 K to ~0.1 K and then vanishes exactly as the low-T resistance upturn grows. Only the narrow statement that Tc does not track the fitted T0 among Tc>2 K films survives.",
+   "evidence": "Abstract; Sec. III p.5; Fig. 8; Fig. 1",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X18",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Fig. 6 panels carry no deposition-temperature labels, and in the top and middle panels the data lie on the Mott line at the low-temperature end and leave it at the high-temperature end, the reverse of the text ('agreement down to ~15 K', 'deviate below ~8 K'); the fitted segments are therefore at ~3-16 K, outside the 15-50 K window said to be used for T0 (Fig. 7 caption says 5-50 K). Table I (300-500 C) also disagrees with the RT/250/500 C in the text.",
+   "evidence": "Fig. 6 (three panels) and caption; Sec. III p.5; Table I; Fig. 7 caption",
+   "checked_figure": true,
+   "recomputed": "x=T^-1/4 -> T=x^-4: top panel data and fit coincide for x~0.50-0.76 (T~16 K down to 3.0 K) and separate for x<0.5 (T>16 K); middle panel coincide for x~0.58-0.78 (T~8.8-2.7 K) and separate for x<0.57 (T>9.5 K). 15-50 K corresponds to x=0.376-0.508."
+  },
+  {
+   "issue_id": "X19",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Confirmed by pixel measurement: the Fig. 4b points sit at ~82 % (0.25 T) to ~66 % (5 T) of the normal resistance on the Fig. 4a curves, not at the stated midpoint, and the criterion drifts with field; since the transitions are ~1 K wide, the curvature (n and the WHH comparison) depends on this, while Hc2(0) and xi(0) change only modestly.",
+   "evidence": "Fig. 4a vs Fig. 4b and caption ('extracted from the midpoint of the resistive transition')",
+   "checked_figure": true,
+   "recomputed": "Fig. 4a axis calibration 532 px/K, 505.5 px per unit R: 0.25 T curve crosses R/R(4.5K)=0.5 at 2.71 K, 5 T curve at ~1.81 K. Fig. 4b: lowest-field point at ~3.03-3.05 K (+0.33 K), 50 kOe point at 2.00 K (+0.19 K). On Fig. 4a the 0.25 T curve at 3.04 K is at R=0.82 and the 5 T curve at 2.00 K is at R=0.66."
+  },
+  {
+   "issue_id": "X20",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The 9.8 T repeat is asserted in one sentence with no data, film identity or field orientation; and since every form puts Hc2(1.8 K) near 5.4-6 T, fields above that would show no transition above the 1.8 K base temperature, so the repeat as described cannot add points that test the 6.4 T extrapolation.",
+   "evidence": "Sec. III p.4 ('Measurements repeated in fields up to 9.8 T ...')",
+   "checked_figure": false,
+   "recomputed": "Eq. 3 with 6.4 T, n=3.47, Tc=3.08 K: Hc2(1.8 K)=6.4x(1-0.584^3.47)=5.4 T."
+  },
+  {
+   "issue_id": "X21",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Eq. 1 (1-t^2) is the two-fluid thermodynamic-field parabola, not a BCS prediction for Hc2, and the curve labelled BCS in Fig. 4b is not Eq. 1: it follows (1-t^2)/(1+t^2) with a 13 T intercept. The printed equation, the plotted curve and the quoted R2 therefore cannot all refer to the same function; the ranking of the parabolic form as poorest is unaffected and nothing else rests on it.",
+   "evidence": "Eq. 1 and text p.3-4; Fig. 4b dotted curve; Abstract ('standard BCS model')",
+   "checked_figure": true,
+   "recomputed": "Dotted curve read from Fig. 4b: 123 kOe at 0.5 K, 107.5 at 1.0 K, 83.6 at 1.5 K, 55 at 2.0 K. 130 kOe x(1-t^2) with Tc=3.08 K gives 126.6, 116.3, 99.2, 75.2; 130x(1-t^2)/(1+t^2) gives 123.3, 105.2, 80.2, 52.9."
+  },
+  {
+   "issue_id": "X22",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Fig. 3d shows the column width falling only from ~34 to ~21 nm while R_s rises from 52.8 to 1300 ohm/sq; boundary scattering at fixed boundary transparency scales at most roughly as 1/width, so the width change alone cannot carry the resistance change and something else (boundary composition/transparency, N content) must vary. The caption only says 'consistent with', so this is an over-reading in a caption rather than a conclusion.",
+   "evidence": "Fig. 3d and caption, p.3",
+   "checked_figure": true,
+   "recomputed": "Width ratio 34/21 = 1.6; R_s ratio 1300/52.8 = 24.6."
+  }
+ ],
+ "overall": "This issue set is largely reliable: every issue points at something real in the paper, and the quantitative ones (T0 far below the fit temperatures, the Fig. 4a/4b criterion mismatch, the plotted 'BCS' curve differing from Eq. 1, the reversed reading of Fig. 6, ln T fitting Fig. 5 at least as well as T^-1/4) were reproduced from the figures. The most important real problems are that the 3D Mott VRH identification and everything built on T0 (localization scaling, Tc-T0 'decoupling') do not stand, that disorder is never separated from nitrogen stoichiometry, and that the Hc2(T) analysis tests only orbital WHH on points that do not follow the stated midpoint criterion. The overstated items are those that present caveats the paper already states (model dependence of Hc2(0), empirical status of the power law) as hidden flaws, the 'only weak upturns' description of Fig. 1, and the demand for a non-IBAS comparison."
+}
