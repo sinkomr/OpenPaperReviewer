@@ -1,8 +1,12 @@
-"""usage: cost.py <agentid>... -> Sonnet cost per agent transcript (dedup by message id)."""
+"""usage: cost.py [--opus] <agentid>... -> cost per agent transcript (dedup by message id).
+Sonnet 5.5 prices by default; --opus uses Opus 5.5 prices (2x Sonnet, as in PROCESS_REVIEW.md)."""
 import json,sys
 D='/root/.claude/projects/-home-user-OpenPaperReviewer/fcdf2b8a-b9b9-5781-8767-7d13a8cf0ee8/subagents'
 P=dict(i=2e-6,o=10e-6,cr=0.1e-6,cw=2.5e-6)
-for a in sys.argv[1:]:
+args=sys.argv[1:]
+if args and args[0]=='--opus':
+    P={k:2*v for k,v in P.items()}; args=args[1:]
+for a in args:
     seen={};turns=0
     for l in open(f'{D}/agent-{a}.jsonl'):
         d=json.loads(l); m=d.get('message')
