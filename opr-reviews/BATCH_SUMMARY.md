@@ -60,7 +60,7 @@ For the ranked list of the worst findings across all rounds see `CRITICAL_FINDIN
 
 ## Round 4 (49 reviews)
 
-Round 4 queued 50 papers. 1 was skipped at Phase 0 as non-experimental (2612.04931, ML molecular dynamics), so 49 were reviewed. Two non-experimental papers were reviewed before the Phase 0 check was added to the brief: 2612.13135 (theory) and 2612.06499 (micromagnetic simulation).
+Round 4 queued 50 papers. 1 was skipped as non-experimental (2612.04931, ML molecular dynamics) by the batch brief's experimental-only check, which is not part of the skill, so 49 were reviewed. Two non-experimental papers were reviewed before that check was added to the brief: 2612.13135 (theory) and 2612.06499 (micromagnetic simulation).
 
 Totals from the 49 `claims.json` files: 2067 claims; 993 Supported, 630 Partially Supported, 297 Unsupported, 70 Contradicted, 77 Cannot Evaluate; 40 Critical and 420 Major. Citation verification: 5 all, 44 partial.
 

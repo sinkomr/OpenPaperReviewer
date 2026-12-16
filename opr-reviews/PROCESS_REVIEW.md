@@ -1,6 +1,6 @@
 # OpenPaperReviewer process review after 131 batch reviews
 
-Date: 2026-12-14. Scope: the method (skill v0.1.0), not the papers. Every number below comes from the 132 paper-agent transcripts (131 reviews plus one paper skipped at Phase 0) and the 131 review folders in `opr-reviews/`, unless it is marked as an estimate.
+Date: 2026-12-14. Scope: the method (skill v0.1.0), not the papers. Every number below comes from the 132 paper-agent transcripts (131 reviews plus one paper skipped as non-experimental) and the 131 review folders in `opr-reviews/`, unless it is marked as an estimate.
 
 Labels: **[data]** measured from transcripts or files; **[calc]** derived from data; **[est]** estimate or hypothesis, with its assumptions.
 
@@ -90,7 +90,7 @@ Ranked by estimated saving per paper. All savings are estimates [est], based on 
 
 Items 1–5 together: roughly $2.5–4 per paper, or 35–50%, which would bring a review to about $4–5. [est] The biggest uncertainty is item 1: whether light-tracking tier 1 also cuts the model's thinking, which can't be separated out in the output tokens.
 
-**Keep:** the Phase 0 non-experimental gate (the skipped paper cost $0.27), the citation-record script, and the claim-level structure.
+**Keep:** the citation-record script and the claim-level structure. (The experimental-only check that skipped one paper for $0.27 was part of this batch's agent brief, not the skill, and should stay out of it.)
 
 ## 5. Other changes to the standard
 

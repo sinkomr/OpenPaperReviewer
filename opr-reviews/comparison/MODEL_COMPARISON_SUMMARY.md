@@ -164,7 +164,6 @@ Ordered by expected effect on quality, then cost. The evidence column says what 
 | --- | --- | --- |
 | 13 | **Mark Critical findings as provisional** in the report unless a second run or a person confirms them. | Only about half of Critical ratings recur in an identical run. |
 | 14 | **Take dates from the system clock**, and run the retraction check on the review's own sources. | Nine round-4 reviews carried a date fixed in the brief. |
-| 15 | **Phase 0 experimental-paper check** before any work starts. | Three non-experimental papers got through the selection filter; one was caught only by a late check. |
 
 **\[calc\]** The savings for items 3, 9 and 10 were estimated on Opus reviews at about $7.40 each. Scaled to Sonnet's half price, items 3 and 9–11 would cut a Sonnet high review (already without cards) from about $5.40 to roughly $4.00–4.50. Item 2 would add back about $1–2 \[spec\], so the net is roughly flat, in exchange for an independent check of every serious finding.
 
