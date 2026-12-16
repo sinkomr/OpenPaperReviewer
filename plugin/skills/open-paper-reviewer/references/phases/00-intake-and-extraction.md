@@ -21,18 +21,16 @@ Start `run.json` and `prompt.md` now, following the `run-record` template, and c
 
 ## Extraction
 
-Read the whole paper: text, captions, footnotes, methods, appendices and any supplementary material supplied. Look at the figures themselves where you can, not only their captions. Then write `00_extraction.md` with these sections.
+Read the whole paper: text, captions, footnotes, methods, appendices and any supplementary material supplied. Look at the figures themselves where you can, not only their captions. Then write `00_extraction.md`: a map of where the evidence is, for later phases to look things up in, not a retelling of the paper. Later phases read the paper itself, so do not summarise its sections or restate its text. It has these sections.
 
-1. **Bibliographic header.** Title, authors and affiliations as printed, venue or preprint server, identifier (DOI, arXiv id or URL), the version or date reviewed, and whether the paper is publicly available. Where you have web access, open the paper's own landing page and record any correction, expression of concern or retraction notice on it, with its link and its stated reason.
-2. **Abstract**, verbatim.
-3. **Structure.** Each section with its location and one line on what it contains.
-4. **Figures, tables and numbered equations.** One line each: what it shows and which part of the argument relies on it.
-5. **Methods summary.** Samples or subjects, instruments and settings, procedures, sample sizes, statistics, and every data-processing step described. Record what is stated and note what is left unstated. Do not fill gaps with assumptions.
-6. **Supplementary material.** What was supplied, and every supplementary item the main text refers to that you do not have.
-7. **Data and code availability**, as the paper states it.
-8. **Headline claims.** The five to fifteen claims that the title, abstract and conclusions depend on, each with its location and a tier from the rubric.
-9. **Open questions.** Things a careful reader would want checked: a number given without an uncertainty, a conclusion with no figure behind it, values that disagree between sections, placeholders, a control that seems to be missing, a reference that looks incomplete. Number them Q-1, Q-2, … and write them as questions, not findings.
-10. **Summary.** At most 150 words, in plain language, of what the paper says it shows.
+1. **Bibliographic header.** Title, authors as printed, venue or preprint server, identifier (DOI, arXiv id or URL), the version or date reviewed, and whether the paper is publicly available. Where you have web access, open the paper's own landing page and record any correction, expression of concern or retraction notice on it, with its link and its stated reason.
+2. **Abstract**, verbatim. Phase 2 checks its coverage sentence by sentence.
+3. **Figures and tables.** One entry per figure, table and numbered equation, with its page: what it shows, in one line, then the values a later phase will need, as printed or read off the plot. For a value read off a plot, give the reading uncertainty that the axis allows, such as "Tc ≈ 4.1 ± 0.1 K, read from Fig. 2b, p. 4". Values stated in the text go here too, under the figure or table they belong to, with their page.
+4. **Methods.** A list, with pages: samples or subjects, instruments and settings, procedures, sample sizes, statistics and data-processing steps, as stated. Then a list of what a reader would need that is left unstated. Do not fill gaps with assumptions.
+5. **Supplementary material.** What was supplied, and every supplementary item the main text refers to that you do not have.
+6. **Data and code availability**, as the paper states it, in one line.
+7. **Headline claims.** The five to fifteen claims that the title, abstract and conclusions depend on, each with its location and a tier from the rubric.
+8. **Open questions.** Things a careful reader would want checked: a number given without an uncertainty, a conclusion with no figure behind it, values that disagree between sections, placeholders, a control that seems to be missing, a reference that looks incomplete. Number them Q-1, Q-2, …, one line each, with the page, and write them as questions, not findings.
 
 ## Supplementary-material check
 

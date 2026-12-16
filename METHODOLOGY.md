@@ -137,11 +137,13 @@ Every verdict, severity and status in a review comes from one fixed list, so tha
 
 ## Checklist cards
 
-A card is a short list of questions an experienced referee would ask. Core cards apply to every empirical paper. Technique cards apply to claims that rest on a given technique, and claim cards to a given kind of claim, such as a claim of superconductivity, whatever evidence is offered for it. Phase 1 builds the review's checklist from every core card, from the technique and claim cards that match the paper, and from the person's concerns. Phase 5 closes the checklist out: every item is marked complies, departs, not enough detail to tell, or not applicable.
+A card is a short list of questions an experienced referee would ask. The method uses seven core cards, which apply to every empirical paper. Phase 1 builds the review's checklist from every core card, from the person's concerns, and from up to five ad hoc items for each technique the paper's headline rests on, drawn from that field's standard practice. Phase 5 closes the checklist out: every item is marked complies, departs, not enough detail to tell, or not applicable.
+
+Version 0.1 also loaded technique cards, for claims resting on a given technique, and claim cards, for a given kind of claim. A test on ten papers found no measurable benefit from them at about 20% extra cost per review, so from version 0.2 they are not part of the method. They are kept in [`optional-cards/`](optional-cards/) for later tests.
 
 Cards ask questions; they do not accuse. A paper that does not address an item has not thereby failed.
 
-Every benchmark a card cites was opened by the card's author, and a file in [`card-sources/`](card-sources/) records where in the source the support is. Reviews do not read those files, so they cost nothing to run. The format and rules are in [`checklists/README.md`](plugin/skills/open-paper-reviewer/references/checklists/README.md). The starter library covers experimental physics; cards for other fields are welcome.
+Every benchmark a card cites was opened by the card's author, and a file in [`card-sources/`](card-sources/) records where in the source the support is. Reviews do not read those files, so they cost nothing to run. The format and rules are in [`optional-cards/README.md`](optional-cards/README.md).
 
 ## The run record
 

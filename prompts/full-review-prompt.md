@@ -170,18 +170,16 @@ Start `run.json` and `prompt.md` now, following the `run-record` template, and c
 
 #### Extraction
 
-Read the whole paper: text, captions, footnotes, methods, appendices and any supplementary material supplied. Look at the figures themselves where you can, not only their captions. Then write `00_extraction.md` with these sections.
+Read the whole paper: text, captions, footnotes, methods, appendices and any supplementary material supplied. Look at the figures themselves where you can, not only their captions. Then write `00_extraction.md`: a map of where the evidence is, for later phases to look things up in, not a retelling of the paper. Later phases read the paper itself, so do not summarise its sections or restate its text. It has these sections.
 
-1. **Bibliographic header.** Title, authors and affiliations as printed, venue or preprint server, identifier (DOI, arXiv id or URL), the version or date reviewed, and whether the paper is publicly available. Where you have web access, open the paper's own landing page and record any correction, expression of concern or retraction notice on it, with its link and its stated reason.
-2. **Abstract**, verbatim.
-3. **Structure.** Each section with its location and one line on what it contains.
-4. **Figures, tables and numbered equations.** One line each: what it shows and which part of the argument relies on it.
-5. **Methods summary.** Samples or subjects, instruments and settings, procedures, sample sizes, statistics, and every data-processing step described. Record what is stated and note what is left unstated. Do not fill gaps with assumptions.
-6. **Supplementary material.** What was supplied, and every supplementary item the main text refers to that you do not have.
-7. **Data and code availability**, as the paper states it.
-8. **Headline claims.** The five to fifteen claims that the title, abstract and conclusions depend on, each with its location and a tier from the rubric.
-9. **Open questions.** Things a careful reader would want checked: a number given without an uncertainty, a conclusion with no figure behind it, values that disagree between sections, placeholders, a control that seems to be missing, a reference that looks incomplete. Number them Q-1, Q-2, … and write them as questions, not findings.
-10. **Summary.** At most 150 words, in plain language, of what the paper says it shows.
+1. **Bibliographic header.** Title, authors as printed, venue or preprint server, identifier (DOI, arXiv id or URL), the version or date reviewed, and whether the paper is publicly available. Where you have web access, open the paper's own landing page and record any correction, expression of concern or retraction notice on it, with its link and its stated reason.
+2. **Abstract**, verbatim. Phase 2 checks its coverage sentence by sentence.
+3. **Figures and tables.** One entry per figure, table and numbered equation, with its page: what it shows, in one line, then the values a later phase will need, as printed or read off the plot. For a value read off a plot, give the reading uncertainty that the axis allows, such as "Tc ≈ 4.1 ± 0.1 K, read from Fig. 2b, p. 4". Values stated in the text go here too, under the figure or table they belong to, with their page.
+4. **Methods.** A list, with pages: samples or subjects, instruments and settings, procedures, sample sizes, statistics and data-processing steps, as stated. Then a list of what a reader would need that is left unstated. Do not fill gaps with assumptions.
+5. **Supplementary material.** What was supplied, and every supplementary item the main text refers to that you do not have.
+6. **Data and code availability**, as the paper states it, in one line.
+7. **Headline claims.** The five to fifteen claims that the title, abstract and conclusions depend on, each with its location and a tier from the rubric.
+8. **Open questions.** Things a careful reader would want checked: a number given without an uncertainty, a conclusion with no figure behind it, values that disagree between sections, placeholders, a control that seems to be missing, a reference that looks incomplete. Number them Q-1, Q-2, …, one line each, with the page, and write them as questions, not findings.
 
 #### Supplementary-material check
 
@@ -205,13 +203,13 @@ Purpose: decide in advance what this review must look at and which references it
 
 Build a numbered list, P-1, P-2, …, of things to check, from three sources.
 
-1. Every core card. They apply to any empirical paper.
-2. Every technique or claim card whose `applies_when` line matches the paper: a technique in the methods summary, or a kind of claim the paper makes. Find them through the card index, and open only the cards you select. Say which cards you selected, with their paths, and which techniques used in the paper have no card.
-3. Every user concern from intake, as the question you restated it into, tagged `user`.
+1. Every core card, listed in `references/checklists/INDEX.md`. They apply to any empirical paper.
+2. Every user concern from intake, as the question you restated it into, tagged `user`.
+3. For each technique that matters to the paper's headline, up to five items from that field's standard practice, tagged `ad hoc`. List the techniques the paper uses, and say which ones you wrote items for.
 
-For a technique that matters to the paper's headline and has no card, write up to five items from that field's standard practice, tagged `ad hoc`. Each must name a benchmark source, which goes through verification in Phase 7 like any other citation. An item whose benchmark cannot be verified stays on the list, marked as unverified judgement.
+Ad hoc items are the method's only technique-specific checks. Each must name a benchmark source, which goes through verification in Phase 7 like any other citation. An item whose benchmark cannot be verified stays on the list, marked as unverified judgement.
 
-Give each item: the question, its source (card id, `user` or `ad hoc`), and where in the paper it applies. Drop card items that plainly do not apply to this paper, and say which you dropped.
+Give each item: the question, its source (card id, `user` or `ad hoc`), and where in the paper it applies. Drop core-card items that plainly do not apply to this paper, and say which you dropped.
 
 The items are questions for Phase 3 and Phase 5 to answer. A paper that does not address an item has not thereby failed; whether the gap matters is decided claim by claim.
 
@@ -299,7 +297,7 @@ Give the verdict, severity, confidence, blocked-by and basis defined in the rubr
 
 - One verdict per claim. If part of a claim holds and part does not, go back to the registry, split the claim, and judge the parts separately.
 - Severity is the consequence for the paper's headline if the claim fails. It is empty when the verdict is Supported.
-- A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major.
+- A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major. Copy the claim's headline flag from the registry into the block, and set the severity by this rule when you give the verdict, not later. If the rule gives a severity that looks wrong for the paper, the open question is whether the claim is really headline: settle that now, in the registry and the block, and say why in the block.
 - If a claim fails only because a claim it depends on fails, list that claim under blocked-by, and still judge this one on its own evidence as far as you can.
 - Contradicted, or a severity of Critical, needs a basis anyone can check: a location in the paper, or a citation whose source you opened.
 - Evidence that a correction or retraction notice on the paper has withdrawn counts as absent. A claim that rested on it is Unsupported, with the notice as its basis.
@@ -312,7 +310,7 @@ Supported is an ordinary verdict, and most routine claims in most papers earn it
 
 Use the `claim-block` template. A routine tier-1 claim whose evidence is plain takes the short form. Other claims stay within the word budget in the rubric, with the larger budget for headline and tier-3 claims.
 
-End each group file with its summary. If you split or merged claims, apply the same change to `02_claims_registry.md`.
+End each group file with its summary. If you split or merged claims, apply the same change to `02_claims_registry.md`. Then check the group against the registry: every claim has a block, every value is in the rubric's words, and every headline claim's severity follows the rule above. A problem found here costs a line to fix; found in Phase 7, it costs a pass back through the files.
 
 ### Phase 4: Reference deep-dives
 
@@ -385,11 +383,11 @@ Where your tool allows, do this phase in a fresh context, or give it to a separa
 2. **Check each source.** Open it. Confirm the record (authors, title, venue, year, identifier), and confirm that it supports the specific statement the review attaches to it. Record the access level reached, a supporting quotation and the URL. The result is one of: valid; error (misattributed, unsupported, nonexistent or other); could not open.
 3. **Decide what to do about each error.** Patch in place, if a correct source exists and the argument survives; redo the analysis that depended on it, if it does not; or drop the statement.
 4. **Check the numbers.** Recompute every figure the review itself derived: conversions, ratios, estimates, orders of magnitude. Show each calculation.
-5. **Check the quotations.** Every claim text and every quotation from the paper must be verbatim and correctly located.
-6. **Check consistency.** Each claim has the same verdict, severity and confidence in its scrutiny block, in the synthesis table and in `claims.json`.
+5. **Check the quotations.** Every claim text and every quotation from the paper must be verbatim and correctly located. Match them against the paper's text mechanically where you can, and check by hand only those the match cannot find: symbols, line breaks and figure captions defeat a plain text match.
+6. **Check consistency.** Each claim has the same verdict, severity and confidence in its scrutiny block, in the synthesis table and in `claims.json`. Build `claims.json` from the registry and the blocks rather than retyping it, so that the two cannot drift apart. This step and the counts are bookkeeping: spend the phase's effort on steps 2, 4 and 7.
 7. **Defence pass.** For each Critical or Major finding, write the strongest reply the authors could make from the paper itself. If the review does not already answer it, either answer it with evidence or lower the verdict.
 8. **Repair.** Make every correction everywhere it applies, re-judge any verdict that leaned on an error, and log what changed. Then search all the phase files to confirm that no source marked as an error is still in use.
-9. **Finalize.** Write `claims.json` and `citations.json` following the `claims-and-citations` template. Set each source's status as the rubric defines it: confirmed, corrected, removed or unverified. Set the citation-verification line in the synthesis to `all`, `partial` or `none`. Complete `run.json`.
+9. **Finalize.** Write `claims.json` and `citations.json` following the `claims-and-citations` template. Each claim's summary is the Summary line of its block. Set each source's status as the rubric defines it: confirmed, corrected, removed or unverified. Set the citation-verification line in the synthesis to `all`, `partial` or `none`. Complete `run.json`.
 
 #### What unverified means for the review
 
@@ -403,7 +401,7 @@ Write the log to `07_verification.md` using the `verification` template.
 
 ### Template: claim-block
 
-One block per claim in the Phase 3 scrutiny files. Field values come from the rubric, in its exact words. Leave out the Blocked by line when there are none.
+One block per claim in the Phase 3 scrutiny files. Field values come from the rubric, in its exact words. Headline is copied from the registry. Summary is the one line on why that goes into `claims.json`. Leave out the Blocked by line when there are none.
 
 #### Full form
 
@@ -422,12 +420,14 @@ One block per claim in the Phase 3 scrutiny files. Field values come from the ru
 
 **Strongest reading.** The most that the evidence shown supports.
 
+- **Headline:** yes | no
 - **Verdict:** Supported | Partially Supported | Unsupported | Contradicted | Cannot Evaluate
 - **Severity:** Critical | Major | Minor | Cosmetic | none (when Supported)
 - **Confidence:** High | Medium | Low
 - **Blocked by:** claim ids
 - **Basis:** paper: location; C-001
 - **Would settle it:** the one experiment, analysis or piece of information that would most directly decide the question (omit when Supported)
+- **Summary:** one line on why
 ```
 
 #### Short form
@@ -439,9 +439,11 @@ For a routine tier-1 claim whose evidence is plain. Its verbatim text is in the 
 
 **Check.** One to three sentences covering whichever of the four checks apply.
 
+- **Headline:** no
 - **Verdict:** Supported
 - **Severity:** none
 - **Confidence:** High
+- **Summary:** one line on why
 ```
 
 #### Group summary
@@ -721,6 +723,7 @@ Field notes:
 - **method.entry** is `skill` or `prompt`. **method.modified** is true if the instructions were changed in any way; `prompt.md` must then contain the full changed text. **method.commit** is the repository commit if known, otherwise null.
 - **paper.identifier** is `doi:…`, `arXiv:…` or a URL. **paper.version** is the version reviewed: an arXiv version, "published version", or the date on a draft. **paper.public** says whether anyone can obtain the paper.
 - **review.mode** is `standard` or `focused`. **review.concerns** holds the concerns as given, verbatim; it is empty for a standard review. **review.intake** is `asked`, `stated_in_request` (the request already said standard review or listed concerns) or `not_interactive` (the question could not be asked; the review is standard). **review.status** is `active`; `corrected` and `withdrawn` are set after posting, as `CONTRIBUTING.md` describes.
+- **review.started** and **review.finished** are the dates the review started and ended, written YYYY-MM-DD, read from the system clock (where you can run commands, the output of `date -u +%F`) or from the date your tool shows. Read the clock when Phase 0 starts and again at the end of Phase 7. Never take the date from the request, a brief, the paper, a file name or your own sense of what day it is: a date copied from a brief written days earlier is the most common error in this field. If you have no way to read the date, ask the person running the review; if you cannot ask, write the date given in the request and say so in `prompt.md`.
 - **review.citation_verification** is `all`, `partial` or `none`, set in Phase 7 from the citations table.
 - **tool.version** is the version the tool reports, or the one the person running the review gives. Some tools do not show it, and a command that prints it may need approval you cannot get. If neither is available, write `unknown`. The validator warns about an unknown tool version but accepts it.
 - **models** has one entry for each model that did any of the work, and together they must cover phases 0 to 7.
@@ -891,7 +894,7 @@ Sources still unverified and the statements that rest on them:
 
 ## Checklist cards
 
-Phase 1 builds the checklist from these. Use every core card below. The index after them lists every other folder of cards in the OpenPaperReviewer repository, with the names of the cards in each. For each folder with a card whose name could apply to the paper, open the folder's index at its link: it gives each card's "Applies when" line. If a card's line matches the paper, open the card from that index, or ask the person running the review to paste it in. If the paper uses a technique that has no card, follow the Phase 1 instructions for a technique without a card.
+Phase 1 builds the checklist from these. Use every card below.
 
 ### Card C-AVAILABILITY: Availability of data, code and supplementary material
 
@@ -926,58 +929,47 @@ Whether a reader could check the work.
 | 1 | M. D. Wilkinson et al., The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data 3, 160018 (2016) | doi:10.1038/sdata.2016.18 |
 | 2 | M. R. Munafò et al., A manifesto for reproducible science, Nature Human Behaviour 1, 0021 (2017) | doi:10.1038/s41562-016-0021 |
 
-### Card C-CONSISTENCY: Internal consistency
+### Card C-UNCERTAINTY: Calibration and uncertainty
 
-Applies when: always
+Applies when: the paper reports measured or derived quantities
 
-Whether the paper agrees with itself.
+Whether the numbers the paper reports come with enough information to judge how far they can be trusted.
 
-#### 1. The same quantity, the same value
+#### 1. Uncertainty stated
 
-**Question.** Does each quantity have the same value, with the same units, wherever it appears: abstract, text, tables, figures, captions and supplementary material?
+**Question.** Does each reported quantity carry an uncertainty, and does the paper say how it was obtained?
 
-**Why it matters.** A value that changes between sections leaves the reader unable to say which one the conclusions rest on.
+**Why it matters.** A value with no uncertainty cannot be compared with another value, with a prediction or with a reference, so no claim of agreement or difference can rest on it.
 
-**Resolved by.** One value per quantity throughout, or an explanation where two legitimately differ.
-
-**Benchmark.** None needed: this is a matter of logic.
-
-#### 2. Numbers that can be recomputed
-
-**Question.** Can the statistics and derived numbers the paper quotes be reproduced from the values it gives?
-
-**Why it matters.** Reported statistics that do not follow from their own inputs are common in published work, and some of them change the conclusion.
-
-**Resolved by.** Recomputing percentages, ratios, test statistics and unit conversions from the reported inputs and getting the reported outputs.
+**Resolved by.** An uncertainty on each headline quantity, with its components listed and the way each was evaluated.
 
 **Benchmark.** [1]
 
-#### 3. Figures that show what the text says
+#### 2. Uncertainty carried through
 
-**Question.** Does each figure show what the text says it shows, with axes, units, scales and labels that allow the reader to check?
+**Question.** Are uncertainties propagated into derived quantities, including those from calibration, from corrections and from the assumptions of any model used?
 
-**Why it matters.** Claims are often carried by a figure. If the figure cannot be read quantitatively, or shows something other than the text describes, the claim has no visible support.
+**Why it matters.** A derived quantity inherits the uncertainty of everything that went into it. Quoting only the statistical scatter of the final step understates it.
 
-**Resolved by.** Labelled axes with units, scale bars on images, legends that identify every element, and text that matches the figure.
+**Resolved by.** A combined uncertainty for each derived quantity, with the corrections and constants used and where they came from.
 
-**Benchmark.** None needed: this is a matter of logic.
+**Benchmark.** [1]
 
-#### 4. Separate measurements, separate data
+#### 3. Calibration described
 
-**Question.** Where two figures or panels are presented as separate measurements (different samples, conditions or times), do they show different data?
+**Question.** Is the calibration of each instrument described: the reference used, when it was done, and how the calibration enters the result?
 
-**Why it matters.** Independent measurements do not share their noise or their fine detail, even on the same sample. A trace or image that appears twice under different labels, possibly rescaled, shifted or cropped, is one measurement, so at least one of the labels describes something the figure does not show.
+**Why it matters.** An uncalibrated or miscalibrated instrument shifts every value it produces, and the shift does not show up as scatter.
 
-**Resolved by.** Panels whose noise and fine detail differ as independent measurements do, or a statement that a panel is repeated, rescaled or replotted from another.
+**Resolved by.** The calibration procedure and reference for each quantitative measurement, described so that the analysis could be repeated.
 
-**Benchmark.** [2]
+**Benchmark.** [1]
 
 #### Sources
 
 | # | Reference | Identifier |
 |---|---|---|
-| 1 | M. B. Nuijten et al., The prevalence of statistical reporting errors in psychology (1985-2013), Behavior Research Methods 48, 1205 (2016) | doi:10.3758/s13428-015-0664-2 |
-| 2 | E. M. Bik et al., The prevalence of inappropriate image duplication in biomedical research publications, mBio 7(3), e00809-16 (2016) | doi:10.1128/mBio.00809-16 |
+| 1 | Joint Committee for Guides in Metrology, Evaluation of measurement data: Guide to the expression of uncertainty in measurement, JCGM 100:2008 (2008) | doi:10.59161/JCGM100-2008E |
 
 ### Card C-CONTROLS: Controls and nulls
 
@@ -1021,6 +1013,49 @@ Whether the design can tell the claimed effect apart from everything else that c
 |---|---|---|
 | 1 | N. Percie du Sert et al., The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research, PLoS Biology 18(7), e3000410 (2020) | doi:10.1371/journal.pbio.3000410 |
 | 2 | M. R. Munafò et al., A manifesto for reproducible science, Nature Human Behaviour 1, 0021 (2017) | doi:10.1038/s41562-016-0021 |
+
+### Card C-PROCESSING: Data processing
+
+Applies when: the paper shows or quotes data that were processed after acquisition
+
+Whether what happened between the raw data and the published figure or number is visible to the reader.
+
+#### 1. Every step described
+
+**Question.** Is each step between the raw data and the plotted or quoted result described well enough to repeat: background subtraction, smoothing, filtering, normalization, fitting?
+
+**Why it matters.** Processing can create features, remove them or move them. A reader who does not know what was done cannot tell a property of the sample from a property of the processing.
+
+**Resolved by.** The procedure and its parameters for each step, in the methods or the figure legend.
+
+**Benchmark.** [1], [2]
+
+#### 2. Unprocessed data available
+
+**Question.** For the results that carry the headline, is the unprocessed data shown or available alongside the processed version?
+
+**Why it matters.** Processing that removes information present in the original cannot be assessed from the processed version alone.
+
+**Resolved by.** Raw and processed data side by side for the key results, or a pointer to where the raw data can be obtained.
+
+**Benchmark.** [2]
+
+#### 3. Robustness to processing choices
+
+**Question.** Do the features a claim rests on survive reasonable changes to the processing parameters?
+
+**Why it matters.** A feature that appears only for one choice of window, threshold or fitting range may belong to that choice.
+
+**Resolved by.** The result shown for a range of reasonable parameter choices, or the unprocessed data in which the feature is already visible.
+
+**Benchmark.** None needed: this is a matter of logic.
+
+#### Sources
+
+| # | Reference | Identifier |
+|---|---|---|
+| 1 | Joint Committee for Guides in Metrology, Evaluation of measurement data: Guide to the expression of uncertainty in measurement, JCGM 100:2008 (2008) | doi:10.59161/JCGM100-2008E |
+| 2 | M. Rossner and K. M. Yamada, What's in a picture? The temptation of image manipulation, Journal of Cell Biology 166, 11 (2004) | doi:10.1083/jcb.200406019 |
 
 ### Card C-EVIDENCE: Evidence in proportion to the claim
 
@@ -1074,48 +1109,58 @@ Whether the strength of the evidence matches how much a claim asks the reader to
 |---|---|---|
 | 1 | J. P. A. Ioannidis, Why most published research findings are false, PLoS Medicine 2(8), e124 (2005) | doi:10.1371/journal.pmed.0020124 |
 
-### Card C-PROCESSING: Data processing
+### Card C-CONSISTENCY: Internal consistency
 
-Applies when: the paper shows or quotes data that were processed after acquisition
+Applies when: always
 
-Whether what happened between the raw data and the published figure or number is visible to the reader.
+Whether the paper agrees with itself.
 
-#### 1. Every step described
+#### 1. The same quantity, the same value
 
-**Question.** Is each step between the raw data and the plotted or quoted result described well enough to repeat: background subtraction, smoothing, filtering, normalization, fitting?
+**Question.** Does each quantity have the same value, with the same units, wherever it appears: abstract, text, tables, figures, captions and supplementary material?
 
-**Why it matters.** Processing can create features, remove them or move them. A reader who does not know what was done cannot tell a property of the sample from a property of the processing.
+**Why it matters.** A value that changes between sections leaves the reader unable to say which one the conclusions rest on.
 
-**Resolved by.** The procedure and its parameters for each step, in the methods or the figure legend.
-
-**Benchmark.** [1], [2]
-
-#### 2. Unprocessed data available
-
-**Question.** For the results that carry the headline, is the unprocessed data shown or available alongside the processed version?
-
-**Why it matters.** Processing that removes information present in the original cannot be assessed from the processed version alone.
-
-**Resolved by.** Raw and processed data side by side for the key results, or a pointer to where the raw data can be obtained.
-
-**Benchmark.** [2]
-
-#### 3. Robustness to processing choices
-
-**Question.** Do the features a claim rests on survive reasonable changes to the processing parameters?
-
-**Why it matters.** A feature that appears only for one choice of window, threshold or fitting range may belong to that choice.
-
-**Resolved by.** The result shown for a range of reasonable parameter choices, or the unprocessed data in which the feature is already visible.
+**Resolved by.** One value per quantity throughout, or an explanation where two legitimately differ.
 
 **Benchmark.** None needed: this is a matter of logic.
+
+#### 2. Numbers that can be recomputed
+
+**Question.** Can the statistics and derived numbers the paper quotes be reproduced from the values it gives?
+
+**Why it matters.** Reported statistics that do not follow from their own inputs are common in published work, and some of them change the conclusion.
+
+**Resolved by.** Recomputing percentages, ratios, test statistics and unit conversions from the reported inputs and getting the reported outputs.
+
+**Benchmark.** [1]
+
+#### 3. Figures that show what the text says
+
+**Question.** Does each figure show what the text says it shows, with axes, units, scales and labels that allow the reader to check?
+
+**Why it matters.** Claims are often carried by a figure. If the figure cannot be read quantitatively, or shows something other than the text describes, the claim has no visible support.
+
+**Resolved by.** Labelled axes with units, scale bars on images, legends that identify every element, and text that matches the figure.
+
+**Benchmark.** None needed: this is a matter of logic.
+
+#### 4. Separate measurements, separate data
+
+**Question.** Where two figures or panels are presented as separate measurements (different samples, conditions or times), do they show different data?
+
+**Why it matters.** Independent measurements do not share their noise or their fine detail, even on the same sample. A trace or image that appears twice under different labels, possibly rescaled, shifted or cropped, is one measurement, so at least one of the labels describes something the figure does not show.
+
+**Resolved by.** Panels whose noise and fine detail differ as independent measurements do, or a statement that a panel is repeated, rescaled or replotted from another.
+
+**Benchmark.** [2]
 
 #### Sources
 
 | # | Reference | Identifier |
 |---|---|---|
-| 1 | Joint Committee for Guides in Metrology, Evaluation of measurement data: Guide to the expression of uncertainty in measurement, JCGM 100:2008 (2008) | doi:10.59161/JCGM100-2008E |
-| 2 | M. Rossner and K. M. Yamada, What's in a picture? The temptation of image manipulation, Journal of Cell Biology 166, 11 (2004) | doi:10.1083/jcb.200406019 |
+| 1 | M. B. Nuijten et al., The prevalence of statistical reporting errors in psychology (1985-2013), Behavior Research Methods 48, 1205 (2016) | doi:10.3758/s13428-015-0664-2 |
+| 2 | E. M. Bik et al., The prevalence of inappropriate image duplication in biomedical research publications, mBio 7(3), e00809-16 (2016) | doi:10.1128/mBio.00809-16 |
 
 ### Card C-STATISTICS: Statistics and sample size
 
@@ -1173,97 +1218,3 @@ Whether the amount of data, and the way it was analysed, can carry the conclusio
 | 4 | J. P. Simmons et al., False-positive psychology: undisclosed flexibility in data collection and analysis allows presenting anything as significant, Psychological Science 22, 1359 (2011) | doi:10.1177/0956797611417632 |
 | 5 | Joint Committee for Guides in Metrology, Evaluation of measurement data: Guide to the expression of uncertainty in measurement, JCGM 100:2008 (2008) | doi:10.59161/JCGM100-2008E |
 | 6 | J. B. Carlisle, Data fabrication and other reasons for non-random sampling in 5087 randomised, controlled trials in anaesthetic and general medical journals, Anaesthesia 72, 944 (2017) | doi:10.1111/anae.13938 |
-
-### Card C-UNCERTAINTY: Calibration and uncertainty
-
-Applies when: the paper reports measured or derived quantities
-
-Whether the numbers the paper reports come with enough information to judge how far they can be trusted.
-
-#### 1. Uncertainty stated
-
-**Question.** Does each reported quantity carry an uncertainty, and does the paper say how it was obtained?
-
-**Why it matters.** A value with no uncertainty cannot be compared with another value, with a prediction or with a reference, so no claim of agreement or difference can rest on it.
-
-**Resolved by.** An uncertainty on each headline quantity, with its components listed and the way each was evaluated.
-
-**Benchmark.** [1]
-
-#### 2. Uncertainty carried through
-
-**Question.** Are uncertainties propagated into derived quantities, including those from calibration, from corrections and from the assumptions of any model used?
-
-**Why it matters.** A derived quantity inherits the uncertainty of everything that went into it. Quoting only the statistical scatter of the final step understates it.
-
-**Resolved by.** A combined uncertainty for each derived quantity, with the corrections and constants used and where they came from.
-
-**Benchmark.** [1]
-
-#### 3. Calibration described
-
-**Question.** Is the calibration of each instrument described: the reference used, when it was done, and how the calibration enters the result?
-
-**Why it matters.** An uncalibrated or miscalibrated instrument shifts every value it produces, and the shift does not show up as scatter.
-
-**Resolved by.** The calibration procedure and reference for each quantitative measurement, described so that the analysis could be repeated.
-
-**Benchmark.** [1]
-
-#### Sources
-
-| # | Reference | Identifier |
-|---|---|---|
-| 1 | Joint Committee for Guides in Metrology, Evaluation of measurement data: Guide to the expression of uncertainty in measurement, JCGM 100:2008 (2008) | doi:10.59161/JCGM100-2008E |
-
-## Index of card folders
-
-### Physics
-
-#### [Astrophysics and cosmology](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/astrophysics/INDEX.md)
-
-Asteroseismology and stellar parameters; Astronomical spectroscopy and redshifts; Astrophysical transients; Claims of indirect dark matter signals; Claims of molecular detections in space and planetary atmospheres; Claims of multi-messenger associations; Cosmic microwave background measurements; Distance ladder and the Hubble constant; Exoplanet atmospheres; Exoplanet radial velocities; Exoplanet transits; Galaxy surveys and large-scale structure; Gravitational lensing; Gravitational-wave detection; High-contrast and direct imaging; Photometry and light curves; Radio astronomy and interferometry; Supernova cosmology; X-ray and gamma-ray astronomy
-
-#### [Atomic, molecular and optical physics](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/amo/INDEX.md)
-
-Atom interferometry; Atomic clocks and frequency metrology; Atomic magnetometers; Attosecond physics and high-harmonic generation; Bose-Einstein condensates and degenerate Fermi gases; Cavity quantum electrodynamics; Cold and ultracold molecules; Collisions and Feshbach resonances; Ion storage rings and highly charged ions; Laser cooling and trapping of neutral atoms; Optical lattices and quantum-gas microscopy; Optical tweezers and levitated optomechanics; Precision spectroscopy and frequency combs; Rydberg atoms and atom arrays; Strong-field ionization and momentum imaging; Trapped ions
-
-#### [Biological physics](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/biological/INDEX.md)
-
-Biomolecular NMR; Cell mechanics; Claims of quantum effects in biology; Cryo-electron microscopy; Fluorescence correlation spectroscopy and diffusion; Macromolecular crystallography; Membranes and electrophysiology; Molecular dynamics as evidence; Molecular motors and step detection; Optical recording of neural activity; Single-molecule fluorescence and FRET; Single-molecule force spectroscopy; Super-resolution fluorescence microscopy
-
-#### [Condensed matter and materials](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/condensed-matter/INDEX.md)
-
-Analytical electron microscopy; Angle-resolved photoemission spectroscopy; Bulk crystal growth and phase purity; Claims of a phase transition; Claims of new magnetic, ferroic or exotic ground states; Claims of superconductivity; Composition and stoichiometry measurement; Electrical transport measurements; Electron microscopy imaging and diffraction; Electron spin and ferromagnetic resonance; Field-effect and gated devices; High-pressure experiments; Local magnetic imaging; Neutron scattering; NMR, NQR and muon spin rotation; Optical absorption, reflectivity and ellipsometry; Persistent currents; Photoelectron spectroscopy; Photoluminescence and ultrafast spectroscopy; Quantum oscillations and high magnetic fields; Quantum transport in mesoscopic devices; Raman and infrared vibrational spectroscopy; Resonant and inelastic X-ray scattering; Scanning probe microscopy; Scanning tunnelling microscopy and spectroscopy; Solution synthesis and characterization of nanocrystals; Specific heat and calorimetry; SQUID and vibrating-sample magnetometry; Thermal and thermoelectric transport; Thin-film growth and epitaxy; Topological insulators; Topological semimetals; Two-dimensional materials and van der Waals heterostructures; X-ray absorption spectroscopy and magnetic dichroism; X-ray diffraction
-
-#### [Gravitation and precision tests](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/gravitation-precision/INDEX.md)
-
-Antimatter gravity and spectroscopy; Claims of anomalous thrust; Electric dipole moment searches; Exotic spin-dependent forces; Laboratory searches for dark energy; Measurements of G and short-range gravity; Neutron lifetime and neutron interferometry; Small-force measurements; Tests of Lorentz and CPT invariance; Tests of quantum mechanics at large scales; Tests of the equivalence principle; Variation of fundamental constants
-
-#### [Methods used across experimental physics](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/methods/INDEX.md)
-
-Cryogenics and low-temperature thermometry; Detector efficiency and dead time; First-principles calculations as supporting evidence; Fitting models to data; Low-noise electronics and lock-in detection; Machine learning in data analysis; Measurements at large facilities; Monte Carlo and simulation-based inference; Quantitative image analysis; Sample environment control; Vacuum, surface preparation and contamination; Variation between samples and laboratories
-
-#### [Nuclear physics](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/nuclear/INDEX.md)
-
-Activity and dosimetry measurements; Charged-particle detection and identification; Claims of anomalous nuclear effects in condensed matter; Fission yields and isotope production; Gamma-ray spectroscopy; Half-life and decay measurements; Ion-beam analysis; Laser spectroscopy of nuclei; Low-energy nuclear astrophysics; Neutrinoless double-beta decay searches; Neutron detection and spectroscopy; Nuclear cross-section measurements; Nuclear mass measurements
-
-#### [Optics and photonics](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/optics-photonics/INDEX.md)
-
-Cavity optomechanics; Claims of optoelectronic device efficiency; Integrated photonics; Laser characterization; Metamaterials and metasurfaces; Microresonators and frequency combs; Nonlinear optics and frequency conversion; Optical fibres, fibre lasers and amplifiers; Photodetectors; Plasmonics and nanophotonics; Squeezed and non-classical light; Super-resolution and computational imaging; Topological photonics; Ultrafast pulse characterization
-
-#### [Particle physics](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/particle/INDEX.md)
-
-Accelerator and beam physics; Axion and hidden-sector searches; Blind analysis; Calorimetry, jets and missing energy; Claims of deviations from the Standard Model; Cosmic-ray and air-shower arrays; Dark matter direct detection; Detector development and performance; Fixed-target and beam-dump experiments; Monte Carlo generators and detector simulation; Neutrino oscillation experiments; Precision measurements at colliders; Rare decays and lepton-flavour violation; Searches and statistical inference in particle physics; Tracking and particle identification; Trigger, selection efficiency and luminosity
-
-#### [Plasma physics and fusion](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/plasma/INDEX.md)
-
-Claims for alternative fusion concepts; Claims of fusion performance in magnetic confinement; Claims of inertial-fusion yield and gain; Dusty and complex plasmas; Interferometry and reflectometry; Langmuir probes; Laser-plasma acceleration; Low-temperature and processing plasmas; Magnetic diagnostics and equilibrium reconstruction; Neutron and fusion-product diagnostics; Space plasmas measured in situ; Spectroscopic plasma diagnostics; Thomson scattering; Turbulence and transport in plasmas
-
-#### [Quantum information and quantum devices](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/quantum-information/INDEX.md)
-
-Analog quantum simulation; Claims of Majorana modes and topological qubits; Claims of quantum advantage; Claims of quantum-enhanced sensing; Defect qubits; Entanglement and Bell tests; Gate benchmarking; Microwave resonators and circuit QED; Photonic quantum computing and boson sampling; Quantum error correction; Quantum key distribution and networks; Quantum state and process tomography; Semiconductor spin qubits; Single-photon sources; Superconducting qubits
-
-#### [Soft matter, fluids and nonlinear physics](https://raw.githubusercontent.com/sinkomr/OpenPaperReviewer/main/plugin/skills/open-paper-reviewer/references/checklists/physics/soft-matter/INDEX.md)
-
-Active matter; Claims of chaos and pattern formation; Colloidal systems; Foams and emulsions; Glass transition and dynamic heterogeneity; Granular materials; Liquid crystals; Microfluidics; Particle tracking and microrheology; Polymer experiments; Rheology; Scattering from soft matter; Turbulence measurement; Wetting, interfaces and surface tension

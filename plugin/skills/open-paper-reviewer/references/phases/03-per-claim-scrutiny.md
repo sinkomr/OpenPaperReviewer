@@ -23,7 +23,7 @@ Give the verdict, severity, confidence, blocked-by and basis defined in the rubr
 
 - One verdict per claim. If part of a claim holds and part does not, go back to the registry, split the claim, and judge the parts separately.
 - Severity is the consequence for the paper's headline if the claim fails. It is empty when the verdict is Supported.
-- A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major.
+- A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major. Copy the claim's headline flag from the registry into the block, and set the severity by this rule when you give the verdict, not later. If the rule gives a severity that looks wrong for the paper, the open question is whether the claim is really headline: settle that now, in the registry and the block, and say why in the block.
 - If a claim fails only because a claim it depends on fails, list that claim under blocked-by, and still judge this one on its own evidence as far as you can.
 - Contradicted, or a severity of Critical, needs a basis anyone can check: a location in the paper, or a citation whose source you opened.
 - Evidence that a correction or retraction notice on the paper has withdrawn counts as absent. A claim that rested on it is Unsupported, with the notice as its basis.
@@ -36,4 +36,4 @@ Supported is an ordinary verdict, and most routine claims in most papers earn it
 
 Use the `claim-block` template. A routine tier-1 claim whose evidence is plain takes the short form. Other claims stay within the word budget in the rubric, with the larger budget for headline and tier-3 claims.
 
-End each group file with its summary. If you split or merged claims, apply the same change to `02_claims_registry.md`.
+End each group file with its summary. If you split or merged claims, apply the same change to `02_claims_registry.md`. Then check the group against the registry: every claim has a block, every value is in the rubric's words, and every headline claim's severity follows the rule above. A problem found here costs a line to fix; found in Phase 7, it costs a pass back through the files.

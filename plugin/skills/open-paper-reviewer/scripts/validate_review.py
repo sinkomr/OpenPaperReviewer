@@ -151,6 +151,10 @@ def check_run(run, rubric, posting, report):
             report.error(where, f"review.{key} must be a date written YYYY-MM-DD")
     if len(dates) == 2 and dates["finished"] < dates["started"]:
         report.error(where, "review.finished is earlier than review.started")
+    # One day of slack for time zones. A date ahead of the clock was not read from it.
+    for key, value in dates.items():
+        if (value - date.today()).days > 1:
+            report.error(where, f"review.{key} is {value}, which is later than today: take it from the system clock")
     mode_ok = check_enum(report, f"{where} review.mode", review.get("mode"), values(rubric, "mode"))
     check_enum(report, f"{where} review.intake", review.get("intake"), values(rubric, "intake"))
     check_enum(report, f"{where} review.status", review.get("status"), values(rubric, "review_status"))

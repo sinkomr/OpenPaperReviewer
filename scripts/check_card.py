@@ -6,9 +6,11 @@ Usage:
 
 With no arguments, checks every card, that no two cards share an id, and that
 every file in card-sources/ belongs to a card. Prints each problem and exits 1
-if there are any. The rules are those in
-plugin/skills/open-paper-reviewer/references/checklists/README.md; the tests
+if there are any. The rules are those in optional-cards/README.md; the tests
 use the same function.
+
+Core cards live in the skill, under references/checklists/core/. Technique and
+claim cards are optional and live outside the skill, in optional-cards/.
 
 Each card lists its sources by number, reference and identifier. What its author
 found where in each source is kept in card-sources/, at the card's own path, so
@@ -27,6 +29,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CARDS = ROOT / "plugin" / "skills" / "open-paper-reviewer" / "references" / "checklists"
+OPTIONAL = ROOT / "optional-cards"
+ROOTS = (CARDS, OPTIONAL)
 SOURCE_NOTES = ROOT / "card-sources"
 FRONTMATTER_KEYS = ["id", "name", "type", "field", "applies_when", "version"]
 LABELS = ["Question.", "Why it matters.", "Resolved by.", "Benchmark."]
@@ -64,8 +68,21 @@ def parse(path):
     return meta, items, sources
 
 
+def relative(card):
+    """A card's path below whichever card root holds it, e.g. core/evidence.md or physics/amo/x.md."""
+    card = Path(card).resolve()
+    for root in ROOTS:
+        if card.is_relative_to(root):
+            return card.relative_to(root)
+    raise ValueError(f"{card} is not under {CARDS} or {OPTIONAL}")
+
+
+def in_skill(card):
+    return Path(card).resolve().is_relative_to(CARDS)
+
+
 def notes_path(card):
-    return SOURCE_NOTES / Path(card).resolve().relative_to(CARDS)
+    return SOURCE_NOTES / relative(card)
 
 
 def parse_notes(path):
@@ -79,7 +96,7 @@ def parse_notes(path):
 
 
 def card_files():
-    return sorted(path for path in CARDS.rglob("*.md") if path.name not in ("README.md", "INDEX.md"))
+    return sorted(path for root in ROOTS for path in root.rglob("*.md") if path.name not in ("README.md", "INDEX.md"))
 
 
 def wording_problems(text):
@@ -104,16 +121,16 @@ def problems(path):
     if found:
         return found
 
-    folder = path.parent.relative_to(CARDS).as_posix()
+    folder = relative(path).parent.as_posix()
     kind = meta["type"]
     if kind not in PREFIX:
         return [f"type must be core, technique or claim, not {kind!r}"]
     if kind == "core":
-        if folder != "core" or meta["field"] != "any":
-            found.append("a core card lives in core/ and has field: any")
+        if folder != "core" or meta["field"] != "any" or not in_skill(path):
+            found.append("a core card lives in the skill's checklists/core/ and has field: any")
     else:
-        if folder == "core":
-            found.append("only core cards live in core/")
+        if folder == "core" or in_skill(path):
+            found.append("technique and claim cards live in optional-cards/, not in the skill")
         if meta["field"] != folder:
             found.append(f"field must be the card's folder, {folder!r}, not {meta['field']!r}")
     if not meta["id"].startswith(PREFIX[kind]) or not re.fullmatch(r"[A-Z]+-[A-Z0-9-]+", meta["id"]):
@@ -182,13 +199,13 @@ def duplicate_ids(paths):
         meta, _, _ = parse(path)
         if meta and "id" in meta:
             if meta["id"] in seen:
-                found.append(f"id {meta['id']} is used by {seen[meta['id']]} and {path.relative_to(CARDS)}")
-            seen.setdefault(meta["id"], path.relative_to(CARDS))
+                found.append(f"id {meta['id']} is used by {seen[meta['id']]} and {relative(path)}")
+            seen.setdefault(meta["id"], relative(path))
     return found
 
 
 def notes_without_card():
-    cards = {path.relative_to(CARDS) for path in card_files()}
+    cards = {relative(path) for path in card_files()}
     return sorted(path.relative_to(ROOT).as_posix() for path in SOURCE_NOTES.rglob("*.md")
                   if path.name != "README.md" and path.relative_to(SOURCE_NOTES) not in cards)
 

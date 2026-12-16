@@ -35,9 +35,9 @@ Run the phases in order. Read each phase file when you reach it, and read a temp
 | 6 Synthesis | `references/phases/06-synthesis.md` | `06_synthesis.md` |
 | 7 Verification | `references/phases/07-verification.md` | `07_verification.md`, `claims.json`, `citations.json` |
 
-Checklist cards for Phase 1 are in `references/checklists/`. Start at its `INDEX.md`, which says how to choose them.
+The core checklist cards for Phase 1 are listed in `references/checklists/INDEX.md`.
 
-After Phase 2, tell the user in a few lines what you found: how many claims in which groups, which cards were selected, which references are on the reading list, and any supplementary material that is missing. Then carry on without waiting for a reply.
+After Phase 2, tell the user in a few lines what you found: how many claims in which groups, which techniques got ad hoc checklist items, which references are on the reading list, and any supplementary material that is missing. Then carry on without waiting for a reply.
 
 ## The intake question
 
@@ -47,7 +47,6 @@ Phase 0 opens with the intake question. Ask it in the phase file's words, then s
 
 The whole method works in a single agent from start to finish. Where your tool can run sub-agents, these phases can go to them; it is worth doing for a long paper, and seldom for a short one:
 
-- Phase 1, Part A: one sub-agent selects the cards and writes the checklist, with the path of each card it selected, into `01_checklist_and_references.md`, so the indexes and cards stay out of your context for the rest of the run. Give it the concerns as restated at intake. Then read the checklist and write Part B yourself. If a later phase needs the detail of a card, open that card.
 - Phase 3: one sub-agent per claim group, up to about six at a time.
 - Phase 4: one sub-agent for every one or two references.
 - Phase 7: a fresh sub-agent that has not seen the reasoning behind the review.
@@ -56,8 +55,9 @@ Give each sub-agent `references/rules.md`, `references/rubric.json`, the phase f
 
 ## Scripts
 
-Both scripts need only Python 3 and its standard library.
+The scripts need only Python 3 and its standard library.
 
+- `scripts/build_claims.py <output folder> [--paper <text file>] [--write]` does the bookkeeping. It reports claims without a block, values not in the rubric, headline claims whose severity breaks the headline rule, and differences between the blocks and `claims.json`; with `--paper`, a text extraction such as `pdftotext paper.pdf paper.txt` makes, it also lists claim texts it cannot find in the paper, for a hand check. Run it after each Phase 3 group and in Phase 7, where `--write` builds `claims.json` from the registry and the blocks.
 - `scripts/validate_review.py <output folder>` checks the finished folder against the method's rules. Run it at the end of Phase 7 and fix everything it reports. Add `--posting` for a review that will be posted publicly.
 - `scripts/verify_citations.py <file>` looks up DOIs and arXiv identifiers and reports records that do not match the reference text, and any correction or retraction on them. It needs network access and sends only the identifiers. In Phase 1, run it once on a JSON list of the paper's references that have an identifier, `[{"id": "12", "reference": "Authors, Title, Venue (year)", "identifier": "doi:…"}]`, instead of looking up each record. In Phase 7, run it on `citations.json`. It checks records, not content: whether a source supports a statement still has to be judged by reading it.
 

@@ -174,6 +174,10 @@ class RunRecord(ReviewCase):
         self.edit_json("run.json", lambda d: d["review"].update(finished="15 Jan 2026"))
         self.assert_fails("review.finished must be a date")
 
+    def test_dates_cannot_be_in_the_future(self):
+        self.edit_json("run.json", lambda d: d["review"].update(finished="2999-01-01"))
+        self.assert_fails("later than today")
+
     def test_synthesis_must_name_the_model_and_effort(self):
         self.edit_text("06_synthesis.md", "example-model-1", "a model")
         self.assert_fails("must name the model used")
