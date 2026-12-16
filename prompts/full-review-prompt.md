@@ -62,9 +62,9 @@ Every value below is used in its exact words.
 
 ### Severity
 
-- **Critical**: A headline claim of the paper does not stand if this claim fails.
-- **Major**: A substantial conclusion changes if this claim fails, but the headline could survive in a narrower form.
-- **Minor**: A supporting detail changes if this claim fails; no conclusion does.
+- **Critical**: If this finding is right, a headline claim of the paper does not stand, as written or in any narrower form its evidence supports.
+- **Major**: If this finding is right, a headline claim or a substantial conclusion must be narrowed, weakened or given evidence it lacks, but survives in that changed form.
+- **Minor**: The finding calls for a caveat, a missing uncertainty, a clarification or a correction after which every conclusion stands as written.
 - **Cosmetic**: An error of wording, labelling, formatting or citation form that affects no conclusion.
 
 ### Confidence
@@ -137,13 +137,14 @@ Every value below is used in its exact words.
 
 1. Use the exact words of this rubric. A value that is not listed here is invalid.
 2. One verdict per claim. If part of a claim holds and part does not, split the claim in the registry and judge the parts separately.
-3. Severity is the consequence for the paper's headline if the claim fails. It is empty when the verdict is Supported.
+3. Severity says what the finding does to the paper's conclusions if it is right, by the test each level states. It is empty when the verdict is Supported.
 4. A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major.
-5. A claim that fails only because a claim it depends on fails lists that claim under blocked-by.
-6. Contradicted, or a severity of Critical, requires a basis anyone can check: a location in the paper, or a citation whose source was opened in this run.
-7. A statement too vague to test is Unsupported, and its block says what would make it testable. Plausibility is recorded in the reasoning and the confidence, not in the verdict.
-8. A missing optional control is a note, not a reason to lower a verdict.
-9. Tier describes how much evidence a claim needs. It is not a judgement of whether the claim is right.
+5. A limitation the paper itself states, in its text or a caption, is at most Minor, unless the paper's conclusions go on to ignore it.
+6. A claim that fails only because a claim it depends on fails lists that claim under blocked-by.
+7. Contradicted, or a severity of Critical, requires a basis anyone can check: a location in the paper, or a citation whose source was opened in this run.
+8. A statement too vague to test is Unsupported, and its block says what would make it testable. Plausibility is recorded in the reasoning and the confidence, not in the verdict.
+9. A missing optional control is a note, not a reason to lower a verdict.
+10. Tier describes how much evidence a claim needs. It is not a judgement of whether the claim is right.
 
 ## Phases
 
@@ -174,7 +175,7 @@ Read the whole paper: text, captions, footnotes, methods, appendices and any sup
 
 1. **Bibliographic header.** Title, authors as printed, venue or preprint server, identifier (DOI, arXiv id or URL), the version or date reviewed, and whether the paper is publicly available. Where you have web access, open the paper's own landing page and record any correction, expression of concern or retraction notice on it, with its link and its stated reason.
 2. **Abstract**, verbatim. Phase 2 checks its coverage sentence by sentence.
-3. **Figures and tables.** One entry per figure, table and numbered equation, with its page: what it shows, in one line, then the values a later phase will need, as printed or read off the plot. For a value read off a plot, give the reading uncertainty that the axis allows, such as "Tc ≈ 4.1 ± 0.1 K, read from Fig. 2b, p. 4". Values stated in the text go here too, under the figure or table they belong to, with their page.
+3. **Figures and tables.** One entry per figure, table and numbered equation, with its page: what it shows, in one line, then the values that a headline claim or an open question rests on, as printed or read off the plot. Leave out values nothing depends on; a later phase can read them when it needs them. For a value read off a plot, give the reading uncertainty that the axis allows, such as "Tc ≈ 4.1 ± 0.1 K, read from Fig. 2b, p. 4". Values stated in the text go here too, under the figure or table they belong to, with their page.
 4. **Methods.** A list, with pages: samples or subjects, instruments and settings, procedures, sample sizes, statistics and data-processing steps, as stated. Then a list of what a reader would need that is left unstated. Do not fill gaps with assumptions.
 5. **Supplementary material.** What was supplied, and every supplementary item the main text refers to that you do not have.
 6. **Data and code availability**, as the paper states it, in one line.
@@ -183,7 +184,7 @@ Read the whole paper: text, captions, footnotes, methods, appendices and any sup
 
 #### Supplementary-material check
 
-If a headline claim depends on a supplementary item you do not have, tell the user before going on: name the items and ask whether they can be supplied. If they cannot, or you cannot ask, continue. Claims whose evidence is only in the missing material will receive the verdict Cannot Evaluate, and the synthesis will say what was missing.
+If the main text refers to supplementary material that was not supplied, look for it before going on: in the preprint's ancillary files, and, if the paper has a published version, on the publisher's page for it, reached through its DOI. Record what you found and where. If a headline claim depends on a supplementary item you still do not have, tell the user before going on: name the items and ask whether they can be supplied. If they cannot, or you cannot ask, continue. Claims whose evidence is only in the missing material will receive the verdict Cannot Evaluate, and the synthesis will say what was missing.
 
 #### Corrections and retractions
 
@@ -280,7 +281,7 @@ Work through the groups in order, foundations first, writing one file per group 
 
 #### The four checks
 
-1. **Internal evidence.** What in the paper supports the claim: which figure, table, number or derivation. Is the evidence shown, or only asserted? Is it consistent between abstract, text, captions and supplementary material? Where it matters, look at signal against noise, whether uncertainties are given and carried through, sample size, and evidence of calibration. Recompute simple quantities yourself (unit conversions, ratios, values read from a plot) and say whether they agree. Look at the figures themselves: where two figures or panels are presented as separate measurements, compare them and check that they show different data, and check that the data scatter as much as the stated measurement should make them. Check quoted and plotted values against limits you know to be established. Where one of these checks fails, describe what is seen and what it does to the claim, and say nothing about how it came about.
+1. **Internal evidence.** What in the paper supports the claim: which figure, table, number or derivation. Is the evidence shown, or only asserted? Is it consistent between abstract, text, captions and supplementary material? Where it matters, look at signal against noise, whether uncertainties are given and carried through, sample size, and evidence of calibration. Recompute simple quantities yourself (unit conversions, ratios, values read from a plot) and say whether they agree. Look at the figures themselves: where two figures or panels are presented as separate measurements, compare them and check that they show different data, and check that the data scatter as much as the stated measurement should make them. Check quoted and plotted values against limits you know to be established. For each headline quantity, compare its values in the figures, tables and text against each other, measuring from the figure where needed and giving the reading uncertainty; a disagreement larger than that uncertainty is a finding. For each headline observation, ask two questions from first principles: whether the stated geometry and symmetry allow it at all, and whether its size is right for the mechanism claimed, from an order-of-magnitude estimate written out with units. Where one of these checks fails, describe what is seen and what it does to the claim, and say nothing about how it came about.
 2. **Literature.** A citation is not itself support. Check that the references cited for this claim say what they are cited for, and that each cited result is applied within the conditions of the cited work. Check whether established work agrees, including later work that tested the claim. Give each source a citation id (`C-001`, …) and record it in the citations table with the access level you actually reached. A source you are recalling and have not opened in this run is recorded as unverified and cannot be the basis for a negative verdict. Blogs, news and forum comments can lead you to a source but are not evidence; cite the underlying work.
 3. **Alternatives.** List the ordinary explanations that would produce the same observation (instrumental, statistical, artefactual, or simply a better-known mechanism), and for each say what in the paper rules it out, or that nothing does. For a claim of interpretation this is the check that matters most.
 4. **Standard practice.** What a careful demonstration of this kind of claim normally includes (controls, calibration, statistics, replication) against what was done. Use the Phase 1 checklist items that apply and cite them by number. Separate what the claim needs from what would merely be good to have: a missing optional control is a note, not a reason to lower a verdict.
@@ -289,14 +290,15 @@ If a verdict turns on what a reference on the reading list says, read that refer
 
 #### Before the verdict
 
-State the strongest reading: the most that the evidence shown does support. If that is the claim as written, the verdict is Supported. If it is something narrower, say exactly what.
+State the strongest reading: the most that the evidence shown does support. If that is the claim as written, the verdict is Supported. If it is something narrower, say exactly what. Then test each objection against it: an objection that the strongest reading already answers, or that the paper answers elsewhere, is not a finding. Say what the data do establish before saying what they do not.
 
 #### Verdict block
 
 Give the verdict, severity, confidence, blocked-by and basis defined in the rubric, in its exact words. All of the rubric's rules apply. The ones that matter most in practice:
 
 - One verdict per claim. If part of a claim holds and part does not, go back to the registry, split the claim, and judge the parts separately.
-- Severity is the consequence for the paper's headline if the claim fails. It is empty when the verdict is Supported.
+- Severity says what the finding does to the paper's conclusions if it is right. Apply the rubric's test for each level: Critical, a headline claim does not stand in any form; Major, a headline claim or a substantial conclusion must be narrowed or given evidence it lacks; Minor, a caveat or correction after which every conclusion stands. Severity is empty when the verdict is Supported.
+- A limitation the paper itself states is at most Minor, unless its conclusions go on to ignore it. Missing error bars, a fit with fixed parameters or an unreplicated run are Minor unless the claim's conclusion depends on the precision they would show.
 - A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major. Copy the claim's headline flag from the registry into the block, and set the severity by this rule when you give the verdict, not later. If the rule gives a severity that looks wrong for the paper, the open question is whether the claim is really headline: settle that now, in the registry and the block, and say why in the block.
 - If a claim fails only because a claim it depends on fails, list that claim under blocked-by, and still judge this one on its own evidence as far as you can.
 - Contradicted, or a severity of Critical, needs a basis anyone can check: a location in the paper, or a citation whose source you opened.
@@ -375,7 +377,7 @@ Say what the paper establishes, including methods done well, before what it does
 
 Purpose: check the review itself before anyone relies on it. The most damaging error an AI-assisted review makes is a citation that is misattributed, misdescribed or does not exist, stated with full confidence. The second is a finding the authors could answer from their own paper. This phase looks for both.
 
-Where your tool allows, do this phase in a fresh context, or give it to a separate agent, that has the phase files but not the reasoning that produced them. A checker that remembers why a sentence was written tends to see what it expects.
+Do this phase in a fresh context, or give it to a separate agent, that has the phase files but not the reasoning that produced them, wherever your tool allows it. A checker that remembers why a sentence was written tends to see what it expects. If it can only be done in the same context, say so in the verification log and record it in the run record: that check is weaker, and a reader should know.
 
 #### Steps
 
@@ -385,7 +387,7 @@ Where your tool allows, do this phase in a fresh context, or give it to a separa
 4. **Check the numbers.** Recompute every figure the review itself derived: conversions, ratios, estimates, orders of magnitude. Show each calculation.
 5. **Check the quotations.** Every claim text and every quotation from the paper must be verbatim and correctly located. Match them against the paper's text mechanically where you can, and check by hand only those the match cannot find: symbols, line breaks and figure captions defeat a plain text match.
 6. **Check consistency.** Each claim has the same verdict, severity and confidence in its scrutiny block, in the synthesis table and in `claims.json`. Build `claims.json` from the registry and the blocks rather than retyping it, so that the two cannot drift apart. This step and the counts are bookkeeping: spend the phase's effort on steps 2, 4 and 7.
-7. **Defence pass.** For each Critical or Major finding, write the strongest reply the authors could make from the paper itself. If the review does not already answer it, either answer it with evidence or lower the verdict.
+7. **Defence pass.** For each Critical or Major finding, write the strongest reply the authors could make from the paper itself. If the review does not already answer it, either answer it with evidence or lower the verdict. Then re-rate its severity on the rubric's tests alone, as if you had not seen the rating given: a caveat the paper already states, or a gap that leaves every conclusion standing, is Minor. Log each change of severity with its reason.
 8. **Repair.** Make every correction everywhere it applies, re-judge any verdict that leaned on an error, and log what changed. Then search all the phase files to confirm that no source marked as an error is still in use.
 9. **Finalize.** Write `claims.json` and `citations.json` following the `claims-and-citations` template. Each claim's summary is the Summary line of its block. Set each source's status as the rubric defines it: confirmed, corrected, removed or unverified. Set the citation-verification line in the synthesis to `all`, `partial` or `none`. Complete `run.json`.
 
@@ -694,7 +696,8 @@ Two files record how the review was produced: `run.json` and `prompt.md`. Start 
     "intake": "asked",
     "concerns": [],
     "status": "active",
-    "citation_verification": "all"
+    "citation_verification": "all",
+    "verification_context": "separate"
   },
   "tool": {
     "name": "Name of the tool the review ran in",
@@ -725,6 +728,7 @@ Field notes:
 - **review.mode** is `standard` or `focused`. **review.concerns** holds the concerns as given, verbatim; it is empty for a standard review. **review.intake** is `asked`, `stated_in_request` (the request already said standard review or listed concerns) or `not_interactive` (the question could not be asked; the review is standard). **review.status** is `active`; `corrected` and `withdrawn` are set after posting, as `CONTRIBUTING.md` describes.
 - **review.started** and **review.finished** are the dates the review started and ended, written YYYY-MM-DD, read from the system clock (where you can run commands, the output of `date -u +%F`) or from the date your tool shows. Read the clock when Phase 0 starts and again at the end of Phase 7. Never take the date from the request, a brief, the paper, a file name or your own sense of what day it is: a date copied from a brief written days earlier is the most common error in this field. If you have no way to read the date, ask the person running the review; if you cannot ask, write the date given in the request and say so in `prompt.md`.
 - **review.citation_verification** is `all`, `partial` or `none`, set in Phase 7 from the citations table.
+- **review.verification_context** is `separate` when Phase 7 was done by an agent or a fresh context that had not seen the reasoning behind the review, and `same` when it was done in the context that wrote the review. Record what happened, not what was intended.
 - **tool.version** is the version the tool reports, or the one the person running the review gives. Some tools do not show it, and a command that prints it may need approval you cannot get. If neither is available, write `unknown`. The validator warns about an unknown tool version but accepts it.
 - **models** has one entry for each model that did any of the work, and together they must cover phases 0 to 7.
   - `id` is the exact identifier and `effort` the reasoning-effort or thinking setting, as the tool shows them. If the tool has no such setting, write `none exposed`. Where the request states either, use that.

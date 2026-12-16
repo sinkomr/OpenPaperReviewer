@@ -28,7 +28,8 @@ Two files record how the review was produced: `run.json` and `prompt.md`. Start 
     "intake": "asked",
     "concerns": [],
     "status": "active",
-    "citation_verification": "all"
+    "citation_verification": "all",
+    "verification_context": "separate"
   },
   "tool": {
     "name": "Name of the tool the review ran in",
@@ -59,6 +60,7 @@ Field notes:
 - **review.mode** is `standard` or `focused`. **review.concerns** holds the concerns as given, verbatim; it is empty for a standard review. **review.intake** is `asked`, `stated_in_request` (the request already said standard review or listed concerns) or `not_interactive` (the question could not be asked; the review is standard). **review.status** is `active`; `corrected` and `withdrawn` are set after posting, as `CONTRIBUTING.md` describes.
 - **review.started** and **review.finished** are the dates the review started and ended, written YYYY-MM-DD, read from the system clock (where you can run commands, the output of `date -u +%F`) or from the date your tool shows. Read the clock when Phase 0 starts and again at the end of Phase 7. Never take the date from the request, a brief, the paper, a file name or your own sense of what day it is: a date copied from a brief written days earlier is the most common error in this field. If you have no way to read the date, ask the person running the review; if you cannot ask, write the date given in the request and say so in `prompt.md`.
 - **review.citation_verification** is `all`, `partial` or `none`, set in Phase 7 from the citations table.
+- **review.verification_context** is `separate` when Phase 7 was done by an agent or a fresh context that had not seen the reasoning behind the review, and `same` when it was done in the context that wrote the review. Record what happened, not what was intended.
 - **tool.version** is the version the tool reports, or the one the person running the review gives. Some tools do not show it, and a command that prints it may need approval you cannot get. If neither is available, write `unknown`. The validator warns about an unknown tool version but accepts it.
 - **models** has one entry for each model that did any of the work, and together they must cover phases 0 to 7.
   - `id` is the exact identifier and `effort` the reasoning-effort or thinking setting, as the tool shows them. If the tool has no such setting, write `none exposed`. Where the request states either, use that.

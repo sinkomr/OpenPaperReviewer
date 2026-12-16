@@ -174,6 +174,10 @@ class RunRecord(ReviewCase):
         self.edit_json("run.json", lambda d: d["review"].update(finished="15 Jan 2026"))
         self.assert_fails("review.finished must be a date")
 
+    def test_verification_context_is_required(self):
+        self.edit_json("run.json", lambda d: d["review"].pop("verification_context"))
+        self.assert_fails("review.verification_context")
+
     def test_dates_cannot_be_in_the_future(self):
         self.edit_json("run.json", lambda d: d["review"].update(finished="2999-01-01"))
         self.assert_fails("later than today")

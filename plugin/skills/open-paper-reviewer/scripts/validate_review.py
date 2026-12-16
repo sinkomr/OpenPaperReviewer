@@ -164,6 +164,12 @@ def check_run(run, rubric, posting, report):
         review.get("citation_verification"),
         values(rubric, "verification"),
     )
+    check_enum(
+        report,
+        f"{where} review.verification_context",
+        review.get("verification_context"),
+        values(rubric, "verification_context"),
+    )
     concerns = review.get("concerns")
     if not isinstance(concerns, list) or any(not isinstance(item, str) or not item.strip() for item in concerns):
         report.error(where, "review.concerns must be a list of non-empty strings (an empty list for a standard review)")

@@ -49,7 +49,7 @@ The whole method works in a single agent from start to finish. Where your tool c
 
 - Phase 3: one sub-agent per claim group, up to about six at a time.
 - Phase 4: one sub-agent for every one or two references.
-- Phase 7: a fresh sub-agent that has not seen the reasoning behind the review.
+- Phase 7: a fresh sub-agent that has not seen the reasoning behind the review. This is the one worth doing for every paper. Record in `run.json` whether Phase 7 was done separately or in the same context.
 
 Give each sub-agent `references/rules.md`, `references/rubric.json`, the phase file, the templates that phase names, and the earlier outputs it needs: `00_extraction.md` for Phase 1; the paper, `00_extraction.md`, the checklist and the registry for Phases 3 and 4; the paper and every file for Phase 7. In a run nobody is watching, run sub-agents in the foreground, or do not end your turn until all of them have finished: the session can stop when your turn ends, and their work is lost. This matters most for Phase 7, the last thing a run does. Read what each sub-agent wrote, and correct any value that is not in the rubric. Add a sub-agent that ran on a different model or effort to `models` in `run.json`, with its phases.
 
@@ -57,7 +57,7 @@ Give each sub-agent `references/rules.md`, `references/rubric.json`, the phase f
 
 The scripts need only Python 3 and its standard library.
 
-- `scripts/build_claims.py <output folder> [--paper <text file>] [--write]` does the bookkeeping. It reports claims without a block, values not in the rubric, headline claims whose severity breaks the headline rule, and differences between the blocks and `claims.json`; with `--paper`, a text extraction such as `pdftotext paper.pdf paper.txt` makes, it also lists claim texts it cannot find in the paper, for a hand check. Run it after each Phase 3 group and in Phase 7, where `--write` builds `claims.json` from the registry and the blocks.
+- `scripts/build_claims.py <output folder> [--paper <text file>] [--write]` does the bookkeeping. It reports claims without a block, values not in the rubric, headline claims whose severity breaks the headline rule, and differences between the blocks and `claims.json`; with `--paper`, a text extraction such as `pdftotext paper.pdf paper.txt` makes, it also lists claim texts it cannot find in the paper, for a hand check. Run it once after each Phase 3 group and once in Phase 7, where `--write` builds `claims.json` from the registry and the blocks, and again only after you change a block. It is a check, not a step to repeat after every edit.
 - `scripts/validate_review.py <output folder>` checks the finished folder against the method's rules. Run it at the end of Phase 7 and fix everything it reports. Add `--posting` for a review that will be posted publicly.
 - `scripts/verify_citations.py <file>` looks up DOIs and arXiv identifiers and reports records that do not match the reference text, and any correction or retraction on them. It needs network access and sends only the identifiers. In Phase 1, run it once on a JSON list of the paper's references that have an identifier, `[{"id": "12", "reference": "Authors, Title, Venue (year)", "identifier": "doi:…"}]`, instead of looking up each record. In Phase 7, run it on `citations.json`. It checks records, not content: whether a source supports a statement still has to be judged by reading it.
 

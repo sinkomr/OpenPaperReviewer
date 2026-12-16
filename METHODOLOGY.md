@@ -105,9 +105,9 @@ Every verdict, severity and status in a review comes from one fixed list, so tha
 
 ### Severity
 
-- **Critical**: A headline claim of the paper does not stand if this claim fails.
-- **Major**: A substantial conclusion changes if this claim fails, but the headline could survive in a narrower form.
-- **Minor**: A supporting detail changes if this claim fails; no conclusion does.
+- **Critical**: If this finding is right, a headline claim of the paper does not stand, as written or in any narrower form its evidence supports.
+- **Major**: If this finding is right, a headline claim or a substantial conclusion must be narrowed, weakened or given evidence it lacks, but survives in that changed form.
+- **Minor**: The finding calls for a caveat, a missing uncertainty, a clarification or a correction after which every conclusion stands as written.
 - **Cosmetic**: An error of wording, labelling, formatting or citation form that affects no conclusion.
 
 ### Confidence
@@ -126,13 +126,14 @@ Every verdict, severity and status in a review comes from one fixed list, so tha
 
 1. Use the exact words of this rubric. A value that is not listed here is invalid.
 2. One verdict per claim. If part of a claim holds and part does not, split the claim in the registry and judge the parts separately.
-3. Severity is the consequence for the paper's headline if the claim fails. It is empty when the verdict is Supported.
+3. Severity says what the finding does to the paper's conclusions if it is right, by the test each level states. It is empty when the verdict is Supported.
 4. A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major.
-5. A claim that fails only because a claim it depends on fails lists that claim under blocked-by.
-6. Contradicted, or a severity of Critical, requires a basis anyone can check: a location in the paper, or a citation whose source was opened in this run.
-7. A statement too vague to test is Unsupported, and its block says what would make it testable. Plausibility is recorded in the reasoning and the confidence, not in the verdict.
-8. A missing optional control is a note, not a reason to lower a verdict.
-9. Tier describes how much evidence a claim needs. It is not a judgement of whether the claim is right.
+5. A limitation the paper itself states, in its text or a caption, is at most Minor, unless the paper's conclusions go on to ignore it.
+6. A claim that fails only because a claim it depends on fails lists that claim under blocked-by.
+7. Contradicted, or a severity of Critical, requires a basis anyone can check: a location in the paper, or a citation whose source was opened in this run.
+8. A statement too vague to test is Unsupported, and its block says what would make it testable. Plausibility is recorded in the reasoning and the confidence, not in the verdict.
+9. A missing optional control is a note, not a reason to lower a verdict.
+10. Tier describes how much evidence a claim needs. It is not a judgement of whether the claim is right.
 <!-- END GENERATED: rubric -->
 
 ## Checklist cards

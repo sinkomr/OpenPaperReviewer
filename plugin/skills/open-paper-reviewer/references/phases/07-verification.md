@@ -2,7 +2,7 @@
 
 Purpose: check the review itself before anyone relies on it. The most damaging error an AI-assisted review makes is a citation that is misattributed, misdescribed or does not exist, stated with full confidence. The second is a finding the authors could answer from their own paper. This phase looks for both.
 
-Where your tool allows, do this phase in a fresh context, or give it to a separate agent, that has the phase files but not the reasoning that produced them. A checker that remembers why a sentence was written tends to see what it expects.
+Do this phase in a fresh context, or give it to a separate agent, that has the phase files but not the reasoning that produced them, wherever your tool allows it. A checker that remembers why a sentence was written tends to see what it expects. If it can only be done in the same context, say so in the verification log and record it in the run record: that check is weaker, and a reader should know.
 
 ## Steps
 
@@ -12,7 +12,7 @@ Where your tool allows, do this phase in a fresh context, or give it to a separa
 4. **Check the numbers.** Recompute every figure the review itself derived: conversions, ratios, estimates, orders of magnitude. Show each calculation.
 5. **Check the quotations.** Every claim text and every quotation from the paper must be verbatim and correctly located. Match them against the paper's text mechanically where you can, and check by hand only those the match cannot find: symbols, line breaks and figure captions defeat a plain text match.
 6. **Check consistency.** Each claim has the same verdict, severity and confidence in its scrutiny block, in the synthesis table and in `claims.json`. Build `claims.json` from the registry and the blocks rather than retyping it, so that the two cannot drift apart. This step and the counts are bookkeeping: spend the phase's effort on steps 2, 4 and 7.
-7. **Defence pass.** For each Critical or Major finding, write the strongest reply the authors could make from the paper itself. If the review does not already answer it, either answer it with evidence or lower the verdict.
+7. **Defence pass.** For each Critical or Major finding, write the strongest reply the authors could make from the paper itself. If the review does not already answer it, either answer it with evidence or lower the verdict. Then re-rate its severity on the rubric's tests alone, as if you had not seen the rating given: a caveat the paper already states, or a gap that leaves every conclusion standing, is Minor. Log each change of severity with its reason.
 8. **Repair.** Make every correction everywhere it applies, re-judge any verdict that leaned on an error, and log what changed. Then search all the phase files to confirm that no source marked as an error is still in use.
 9. **Finalize.** Write `claims.json` and `citations.json` following the `claims-and-citations` template. Each claim's summary is the Summary line of its block. Set each source's status as the rubric defines it: confirmed, corrected, removed or unverified. Set the citation-verification line in the synthesis to `all`, `partial` or `none`. Complete `run.json`.
 
