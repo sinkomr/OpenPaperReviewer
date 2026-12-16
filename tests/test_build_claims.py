@@ -88,6 +88,19 @@ class BuildClaimsCase(unittest.TestCase):
         self.assertIn("confidence is", result.stdout)
 
 
+    def test_written_claims_pass_the_validator(self):
+        self.edit_text("03_scrutiny/group_B.md", "- **Basis:** paper: Table 1", "- **Basis:** paper: Table 1; Sec. 2")
+        self.assertEqual(self.run_script("--write").returncode, 0)
+        validator = SCRIPT.with_name("validate_review.py")
+        result = subprocess.run([sys.executable, str(validator), str(self.folder)], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stdout)
+
+    def test_basis_entries(self):
+        self.assertEqual(builder.basis_entries("paper: Fig. 2; Sec. IV p. 5; C-003"),
+                         ["paper: Fig. 2", "paper: Sec. IV p. 5", "C-003"])
+        self.assertEqual(builder.basis_entries("paper: Fig. 1, C-002, C-004"), ["paper: Fig. 1", "C-002", "C-004"])
+
+
 class QuoteMatchCase(unittest.TestCase):
     def check(self, quote, paper):
         claims = [{"id": "A-01", "text": quote}]

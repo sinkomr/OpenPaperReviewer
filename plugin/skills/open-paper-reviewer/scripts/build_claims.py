@@ -126,6 +126,24 @@ def check_quotes(claims, paper_text):
     return only_words, missing
 
 
+def basis_entries(text):
+    """Split a Basis line into claims.json entries: "paper: <location>" or a citation id.
+
+    A line such as "paper: Fig. 2; Sec. IV; C-003" lists two paper locations, so every
+    part that is not a citation id is a paper location, written with the prefix.
+    """
+    entries = []
+    for part in (part.strip() for part in text.split(";")):
+        if not part:
+            continue
+        if part.casefold().startswith("paper:"):
+            part = part[6:].strip()
+        for item in re.split(r",\s*(?=C-\d{3}\b)", part):
+            item = item.strip()
+            entries.append(item if re.fullmatch(r"C-\d{3,}", item) else f"paper: {item}")
+    return entries
+
+
 def build(folder, rubric):
     problems, warnings = [], []
     registry_text = (folder / "02_claims_registry.md").read_text(encoding="utf-8")
@@ -176,7 +194,7 @@ def build(folder, rubric):
         blocked_by = [other for other in ids_in(field(block, "Blocked by")) if other != claim_id]
         if blocked_by and verdict == "Supported":
             problems.append(f"{where}: blocked by {', '.join(blocked_by)} but judged Supported")
-        basis = [part.strip() for part in (field(block, "Basis") or "").split(";") if part.strip()]
+        basis = basis_entries(field(block, "Basis") or "")
         claims.append({
             "id": claim_id,
             "group": re.match(r"[A-Z]+", claim_id).group(0),
