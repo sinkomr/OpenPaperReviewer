@@ -31,6 +31,7 @@ What it can see:
 What it cannot see:
 
 - Problems that leave no repeated pattern, such as data that were invented point by point, or images that were retouched rather than copied.
+- Repeated regions inside an image laid out as a regular grid, such as a row of sample photographs or a panel of small plots embedded as one image. Such an image reads as periodic, so it is checked only for whole-image copies; look at it by eye.
 - Copies between this paper and other papers.
 - Tables. Digit tests on tables have a high false-positive rate in physics papers and are not part of the screen.
 
