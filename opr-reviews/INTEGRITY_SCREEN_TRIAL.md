@@ -1,8 +1,10 @@
 # Integrity screen: trial on the 133-paper batch
 
+> The screen is now hibernated, in `hibernated/integrity-screen/`: a proper version has to run across many papers at once. See the README there.
+
 Status: tool test, AI-run. No flag below has been judged by a person, and no flag says anything about how a figure came to look as it does. Labels: [data] counted from the screen's output, [calc] derived, [spec] judgement.
 
-The screen is the optional addendum in `plugin/skills/open-paper-reviewer/references/addenda/integrity-screen.md`, implemented in `scripts/integrity_screen.py` (commit ac7fb52 and later). It looks for images, image regions and plotted data that appear twice, and for curves that share their point-to-point noise.
+The screen was an optional addendum to the skill, implemented in `integrity_screen.py` (commit ac7fb52 and later; now in `hibernated/integrity-screen/`). It looks for images, image regions and plotted data that appear twice, and for curves that share their point-to-point noise.
 
 ## Summary
 
@@ -66,5 +68,5 @@ One attempted fix made things worse, and was reverted: masking the whole central
 The per-paper reports and crops stay in the session scratchpad, because the crops reproduce parts of the papers. The script and its tests are in the repository; anyone can rerun it on the same arXiv PDFs:
 
 ```
-python3 plugin/skills/open-paper-reviewer/scripts/integrity_screen.py paper.pdf --out <working folder>
+python3 hibernated/integrity-screen/integrity_screen.py paper.pdf --out <working folder>
 ```

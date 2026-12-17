@@ -61,8 +61,6 @@ The scripts need only Python 3 and its standard library.
 - `scripts/validate_review.py <output folder>` checks the finished folder against the method's rules. Run it at the end of Phase 7 and fix everything it reports. Add `--posting` for a review that will be posted publicly.
 - `scripts/verify_citations.py <file>` looks up DOIs and arXiv identifiers and reports records that do not match the reference text, and any correction or retraction on them. It needs network access and sends only the identifiers. In Phase 1, run it once on a JSON list of the paper's references that have an identifier, `[{"id": "12", "reference": "Authors, Title, Venue (year)", "identifier": "doi:…"}]`, instead of looking up each record. In Phase 7, run it on `citations.json`. It checks records, not content: whether a source supports a statement still has to be judged by reading it.
 
-- `scripts/integrity_screen.py <paper.pdf> --out <working folder>` is the optional integrity addendum, described in `references/addenda/integrity-screen.md`. It flags images, image regions and plotted data that appear twice, and curves that share their noise. Run it only when the person asks for it, or when Phase 3 finds a figure that looks duplicated or data that look too clean. Unlike the other scripts it needs numpy, Pillow and pdfplumber, and poppler's `pdfimages`.
-
 If you cannot run scripts, check the same things by hand against `references/templates/claims-and-citations.md`.
 
 ## Without web access

@@ -1,5 +1,7 @@
 # Addendum: integrity screen
 
+> Hibernated: this addendum is not part of the skill. See `README.md` in this folder.
+
 An optional check, run when the person asking for the review wants it, or when Phase 3 finds something that looks like a duplicated figure or data that are too clean. It is not part of the standard review, and a review without it is complete.
 
 Purpose: look for patterns in the paper's figures and plotted data that independent measurements do not produce. The screen finds candidates mechanically; the reviewer decides whether the paper explains each one.
@@ -20,7 +22,7 @@ Independent measurements do not share noise or fine detail, even on the same sam
 
 ## How to run it
 
-The script, its requirements and its options are described in SKILL.md. It reads the paper's PDF and writes `integrity_screen.md`, with a crop of every flagged image region, into a working folder. Look at the crops beside the figures. The crops reproduce parts of the paper, so like the paper they stay out of the review's output folder; only the report goes into it.
+The script is `integrity_screen.py` in this folder; it needs numpy, Pillow, pdfplumber and poppler's `pdfimages`. It reads the paper's PDF and writes `integrity_screen.md`, with a crop of every flagged image region, into a working folder. Look at the crops beside the figures. The crops reproduce parts of the paper, so like the paper they stay out of the review's output folder; only the report goes into it.
 
 What it can see:
 

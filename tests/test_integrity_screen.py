@@ -14,7 +14,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "plugin" / "skills" / "open-paper-reviewer" / "scripts" / "integrity_screen.py"
+SCRIPT = ROOT / "hibernated" / "integrity-screen" / "integrity_screen.py"
 HAVE_DEPENDENCIES = all(importlib.util.find_spec(name) for name in ("numpy", "PIL", "pdfplumber")) and shutil.which("pdfimages")
 
 if HAVE_DEPENDENCIES:
