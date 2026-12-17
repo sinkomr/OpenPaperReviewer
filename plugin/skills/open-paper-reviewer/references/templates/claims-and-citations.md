@@ -22,6 +22,7 @@ One entry per claim in the registry.
       "severity": null,
       "confidence": "High",
       "blocked_by": [],
+      "depends_on": [],
       "basis": ["paper: Fig. 2a"],
       "summary": "One line on why."
     },
@@ -37,6 +38,7 @@ One entry per claim in the registry.
       "severity": "Critical",
       "confidence": "Medium",
       "blocked_by": [],
+      "depends_on": ["A-01"],
       "basis": ["paper: Sec. 4, no control shown", "C-002"],
       "summary": "One line on why."
     }
@@ -49,6 +51,7 @@ Rules:
 - `text` is verbatim and within the rubric's quote limit; `summary` is within its summary limit.
 - `severity` is null exactly when the verdict is Supported.
 - `blocked_by` lists claim ids. A blocked claim is never Supported.
+- `depends_on` copies the registry entry's Depends on line: the claims this claim rests on. It is optional, and lets a reader list every finding a headline claim rests on, whatever its severity.
 - `basis` entries are either `paper: <location>` or a citation id. A Contradicted verdict or a Critical severity needs at least one basis that can be checked: a location in the paper, or a citation whose status is confirmed or corrected.
 
 ## citations.json

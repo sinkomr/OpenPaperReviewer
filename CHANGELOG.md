@@ -17,10 +17,14 @@ Tested on Sonnet 5.5 at high effort, with Phase 7 run by a separate agent. The t
 - `00_extraction.md` is a map of the evidence: figure and table values with page numbers and a reading uncertainty, for values a headline claim or open question rests on. The section summaries are gone.
 - Phase 7 re-rates the severity of every Critical and Major finding in its defence pass. A lower verdict or severity must name the passage of the paper that answers the objection, and say why the conclusion survives.
 - Run dates come from the system clock.
+- Section 3 of the synthesis groups Critical and Major findings into numbered issues (I-1, I-2, …), each heading naming its claims. The validator checks every Critical or Major claim has one.
+- Values read off a plot are read from the panel cropped and enlarged, not from a whole page.
 
 **Scripts and records**
 - New `scripts/build_claims.py` does Phase 7's bookkeeping: it builds `claims.json` from the registry and the scrutiny blocks, matches each claim text against the paper text, and checks counts. Reviews run it once after each Phase 3 group and once in Phase 7.
 - `run.json` records `review.verification_context`, `separate` or `same`, and the validator requires it.
+- `claims.json` carries `depends_on`, copied from the registry, so the findings a headline claim rests on can be listed whatever their severity.
+- `verify_citations.py` can share a record cache and its request pauses across parallel runs (`OPR_RECORD_CACHE`).
 
 **Not adopted**
 - A rule that made any finding a headline conclusion depends on at least Major (commit 4100d67) was tested and reverted: it recovered recall but rated about twice as many findings Major as the grader did.

@@ -14,11 +14,17 @@ for still has to be judged by reading the source.
 
 Standard library only. Contacts api.crossref.org and export.arxiv.org, and
 sends nothing but the identifiers themselves.
+
+When many reviews run at once, set OPR_RECORD_CACHE to a shared directory.
+Records found are then cached there, and the pause between requests to each
+registry is kept across all processes that use the same directory (POSIX only).
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import os
 import re
 import sys
 import time
@@ -147,13 +153,69 @@ def compare(record, reference):
     return checks, mismatched
 
 
+def _cache_dir():
+    path = os.environ.get("OPR_RECORD_CACHE")
+    if not path:
+        return None
+    os.makedirs(path, exist_ok=True)
+    return path
+
+
+def _throttled(kind, cache, call):
+    """Run call() after the registry's pause, counted across every process sharing the cache."""
+    pause = ARXIV_PAUSE if kind == "arxiv" else CROSSREF_PAUSE
+    try:
+        import fcntl
+    except ImportError:
+        return call()
+    with open(os.path.join(cache, f"{kind}.lock"), "a+") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        try:
+            stamp = os.path.join(cache, f"{kind}.last")
+            try:
+                last = float(open(stamp).read() or 0)
+            except (OSError, ValueError):
+                last = 0.0
+            wait = last + pause - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            try:
+                return call()
+            finally:
+                with open(stamp, "w") as handle:
+                    handle.write(str(time.time()))
+        finally:
+            fcntl.flock(lock, fcntl.LOCK_UN)
+
+
+def lookup(kind, value, timeout):
+    """The registry record for one identifier, from the shared cache when one is set."""
+    call = (lambda: crossref_record(value, timeout)) if kind == "doi" else (lambda: arxiv_record(value, timeout))
+    cache = _cache_dir()
+    if cache is None:
+        return call()
+    name = os.path.join(cache, hashlib.sha256(f"{kind}:{value.lower()}".encode()).hexdigest()[:24] + ".json")
+    if os.path.exists(name):
+        try:
+            return json.load(open(name, encoding="utf-8"))
+        except (OSError, ValueError):
+            pass
+    record = _throttled(kind, cache, call)
+    if record is not None:
+        tmp = name + f".{os.getpid()}.tmp"
+        with open(tmp, "w", encoding="utf-8") as handle:
+            json.dump(record, handle)
+        os.replace(tmp, name)
+    return record
+
+
 def check_one(entry_id, reference, kind, value, timeout):
     result = {"id": entry_id, "identifier": f"{kind}:{value}" if kind else None, "reference": reference}
     if not kind:
         result.update(result="no identifier", detail="no DOI or arXiv identifier to look up")
         return result
     try:
-        record = crossref_record(value, timeout) if kind == "doi" else arxiv_record(value, timeout)
+        record = lookup(kind, value, timeout)
     except urllib.error.HTTPError as exc:
         if exc.code == 404:
             result.update(result="not found", detail="the registry has no record for this identifier")
@@ -190,7 +252,7 @@ def run(entries, timeout):
     results = []
     for entry_id, reference, kind, value in entries:
         results.append(check_one(entry_id, reference, kind, value, timeout))
-        if kind:
+        if kind and _cache_dir() is None:
             time.sleep(ARXIV_PAUSE if kind == "arxiv" else CROSSREF_PAUSE)
     return results
 

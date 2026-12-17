@@ -175,7 +175,7 @@ Read the whole paper: text, captions, footnotes, methods, appendices and any sup
 
 1. **Bibliographic header.** Title, authors as printed, venue or preprint server, identifier (DOI, arXiv id or URL), the version or date reviewed, and whether the paper is publicly available. Where you have web access, open the paper's own landing page and record any correction, expression of concern or retraction notice on it, with its link and its stated reason.
 2. **Abstract**, verbatim. Phase 2 checks its coverage sentence by sentence.
-3. **Figures and tables.** One entry per figure, table and numbered equation, with its page: what it shows, in one line, then the values that a headline claim or an open question rests on, as printed or read off the plot. Leave out values nothing depends on; a later phase can read them when it needs them. For a value read off a plot, give the reading uncertainty that the axis allows, such as "Tc ≈ 4.1 ± 0.1 K, read from Fig. 2b, p. 4". Values stated in the text go here too, under the figure or table they belong to, with their page.
+3. **Figures and tables.** One entry per figure, table and numbered equation, with its page: what it shows, in one line, then the values that a headline claim or an open question rests on, as printed or read off the plot. Leave out values nothing depends on; a later phase can read them when it needs them. For a value read off a plot, give the reading uncertainty that the axis allows, such as "Tc ≈ 4.1 ± 0.1 K, read from Fig. 2b, p. 4". Read such values from the panel cropped and enlarged, rendered at 300 dpi or more, not from a whole page at screen resolution. Values stated in the text go here too, under the figure or table they belong to, with their page.
 4. **Methods.** A list, with pages: samples or subjects, instruments and settings, procedures, sample sizes, statistics and data-processing steps, as stated. Then a list of what a reader would need that is left unstated. Do not fill gaps with assumptions.
 5. **Supplementary material.** What was supplied, and every supplementary item the main text refers to that you do not have.
 6. **Data and code availability**, as the paper states it, in one line.
@@ -371,6 +371,8 @@ Purpose: one document a reader can rely on without opening the others. A compete
 
 Write `06_synthesis.md` following the `synthesis-outline` template. If your tool tends to cut off long outputs, write it a section at a time and save as you go.
 
+Group the Critical and Major findings into issues in section 3: one issue per underlying problem, numbered I-1, I-2, …, with every claim it involves named in its heading. Several claims that fail for one reason are one issue.
+
 Say what the paper establishes, including methods done well, before what it does not. Draw the experiments and analyses that would settle the open questions from the claim blocks. Do not add the verdicts up into a score, and do not characterize the authors.
 
 ### Phase 7: Verification
@@ -512,6 +514,7 @@ One entry per claim in the registry.
       "severity": null,
       "confidence": "High",
       "blocked_by": [],
+      "depends_on": [],
       "basis": ["paper: Fig. 2a"],
       "summary": "One line on why."
     },
@@ -527,6 +530,7 @@ One entry per claim in the registry.
       "severity": "Critical",
       "confidence": "Medium",
       "blocked_by": [],
+      "depends_on": ["A-01"],
       "basis": ["paper: Sec. 4, no control shown", "C-002"],
       "summary": "One line on why."
     }
@@ -539,6 +543,7 @@ Rules:
 - `text` is verbatim and within the rubric's quote limit; `summary` is within its summary limit.
 - `severity` is null exactly when the verdict is Supported.
 - `blocked_by` lists claim ids. A blocked claim is never Supported.
+- `depends_on` copies the registry entry's Depends on line: the claims this claim rests on. It is optional, and lets a reader list every finding a headline claim rests on, whatever its severity.
 - `basis` entries are either `paper: <location>` or a citation id. A Contradicted verdict or a Critical severity needs at least one basis that can be checked: a location in the paper, or a citation whose status is confirmed or corrected.
 
 #### citations.json
@@ -797,9 +802,13 @@ The claims that stand, by id, and what they amount to. Include methods that were
 
 ### 3.1 Critical
 
-One subsection per finding: the claims involved, what is wrong, the evidence (locations in the paper and verified sources), and what would resolve it.
+#### I-1: Short title of the issue (B-02, B-05)
+
+One subsection per issue, not per claim: claims that fail for the same reason go under one issue. Number the issues I-1, I-2, … across the whole section, and put the ids of every claim involved in the heading in parentheses. Each Critical or Major claim appears in exactly one issue heading; the validator checks this. An issue sits under the most severe of its claims. The body says what is wrong, the evidence (locations in the paper and verified sources), and what would resolve it.
 
 ### 3.2 Major
+
+#### I-2: Short title (C-04)
 
 ## 4. Minor and cosmetic points
 

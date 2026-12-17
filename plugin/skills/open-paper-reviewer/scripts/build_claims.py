@@ -207,6 +207,7 @@ def build(folder, rubric):
             "severity": severity,
             "confidence": confidence,
             "blocked_by": blocked_by,
+            "depends_on": [other for other in ids_in(field(entry, "Depends on")) if other != claim_id],
             "basis": basis,
             "summary": field(block, "Summary") or "",
         })

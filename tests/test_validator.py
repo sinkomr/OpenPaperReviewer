@@ -205,6 +205,14 @@ class Claims(ReviewCase):
         self.edit_json("claims.json", lambda d: self.claim(d, "B-02").update(blocked_by=["Z-09"]))
         self.assert_fails("blocked_by names Z-09")
 
+    def test_depends_on_must_name_a_real_claim(self):
+        self.edit_json("claims.json", lambda d: self.claim(d, "B-02").update(depends_on=["Z-09"]))
+        self.assert_fails("depends_on names Z-09")
+
+    def test_serious_claim_needs_an_issue_heading(self):
+        self.edit_text("06_synthesis.md", "#### I-1: The cause of the increase is asserted, not measured (B-02)", "**The cause of the increase is asserted.**")
+        self.assert_fails("missing: B-02")
+
     def test_blocked_claim_cannot_be_supported(self):
         self.edit_json("claims.json", lambda d: self.claim(d, "B-01").update(blocked_by=["A-02"]))
         self.assert_fails("cannot be Supported")
