@@ -61,6 +61,8 @@ MIN_BLOCK_LEVELS = 14        # distinct gray levels (of 64): fewer is text or li
 MIN_GRAY_LEVELS = 64         # distinct levels in an image: fewer is a drawing, a mask or a coarse simulation map
 MIN_NOISE_FLOOR = 0.5        # gray levels of pixel noise: less is a rendered graphic, which repeats exactly by design
 CENTRAL_PEAK_LEVEL = 0.3     # autocorrelation that bounds the central peak, which is not a repeat
+MIN_LATTICE_PEAK = 0.35      # a weaker repeat still marks a lattice if the autocorrelation dips before it
+MIN_LATTICE_DIP = 0.25       # by at least this much
 MAX_PERIODICITY = 0.6        # image autocorrelation away from the origin: more is a lattice, moire or fringe pattern
 MIN_TWO_WAY_STD = 3.0        # gray levels left after row and column means: less is stripes or a 1-D profile
 MAX_EXTREME_FRACTION = 0.5   # of a block's pixels near its darkest or lightest: more is ink on paper
@@ -136,10 +138,13 @@ def image_kind(array, work):
     spectrum = np.fft.fft2(centred)
     auto = np.fft.fftshift(np.real(np.fft.ifft2(spectrum * np.conj(spectrum))))
     auto /= max(float(auto.max()), 1e-12)
-    # Mask only the central peak, however narrow: a lattice with a period of a few pixels has
-    # its first repeats close to the centre, and a fixed mask would hide them.
+    # Mask the central peak, which is not a repeat, but never more than BLOCK pixels around
+    # the centre: a lattice with a period of a few pixels has its first repeats close in.
     cy, cx = np.array(auto.shape) // 2
     above = auto > CENTRAL_PEAK_LEVEL
+    box = np.zeros_like(above)
+    box[max(0, cy - BLOCK):cy + BLOCK + 1, max(0, cx - BLOCK):cx + BLOCK + 1] = True
+    above &= box
     lobe = np.zeros_like(above)
     lobe[cy, cx] = True
     while True:
@@ -153,7 +158,18 @@ def image_kind(array, work):
             break
         lobe = grown
     auto[lobe] = 0
-    return "periodic" if float(auto.max()) > MAX_PERIODICITY else "photograph"
+    peak = float(auto.max())
+    if peak > MAX_PERIODICITY:
+        return "periodic"
+    # A real lattice image, with defects and uneven contrast, can repeat more weakly: its
+    # autocorrelation falls, then rises again at the period. Smooth texture only falls.
+    py, px = np.unravel_index(int(np.argmax(auto)), auto.shape)
+    steps = max(abs(py - cy), abs(px - cx))
+    line = [auto[cy + round((py - cy) * k / steps), cx + round((px - cx) * k / steps)] for k in range(1, steps)] if steps > 1 else []
+    line = [v for v in line if v != 0]  # inside the masked central peak
+    if peak > MIN_LATTICE_PEAK and line and peak - min(line) >= MIN_LATTICE_DIP:
+        return "periodic"
+    return "photograph"
 
 
 def orientations(array):
