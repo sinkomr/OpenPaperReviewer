@@ -139,12 +139,13 @@ Every value below is used in its exact words.
 2. One verdict per claim. If part of a claim holds and part does not, split the claim in the registry and judge the parts separately.
 3. Severity says what the finding does to the paper's conclusions if it is right, by the test each level states. It is empty when the verdict is Supported.
 4. A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major.
-5. A limitation the paper itself states, in its text or a caption, is at most Minor, unless the paper's conclusions go on to ignore it.
-6. A claim that fails only because a claim it depends on fails lists that claim under blocked-by.
-7. Contradicted, or a severity of Critical, requires a basis anyone can check: a location in the paper, or a citation whose source was opened in this run.
-8. A statement too vague to test is Unsupported, and its block says what would make it testable. Plausibility is recorded in the reasoning and the confidence, not in the verdict.
-9. A missing optional control is a note, not a reason to lower a verdict.
-10. Tier describes how much evidence a claim needs. It is not a judgement of whether the claim is right.
+5. Before setting a severity, ask whether a headline claim or a substantial conclusion depends on the finding. If one does, the severity is at least Major, whether or not the paper states the limitation and however small the change of wording that would fix it.
+6. A limitation the paper itself states, in its text or a caption, is Minor only when every conclusion survives it.
+7. A claim that fails only because a claim it depends on fails lists that claim under blocked-by.
+8. Contradicted, or a severity of Critical, requires a basis anyone can check: a location in the paper, or a citation whose source was opened in this run.
+9. A statement too vague to test is Unsupported, and its block says what would make it testable. Plausibility is recorded in the reasoning and the confidence, not in the verdict.
+10. A missing optional control is a note, not a reason to lower a verdict.
+11. Tier describes how much evidence a claim needs. It is not a judgement of whether the claim is right.
 
 ## Phases
 
@@ -298,7 +299,8 @@ Give the verdict, severity, confidence, blocked-by and basis defined in the rubr
 
 - One verdict per claim. If part of a claim holds and part does not, go back to the registry, split the claim, and judge the parts separately.
 - Severity says what the finding does to the paper's conclusions if it is right. Apply the rubric's test for each level: Critical, a headline claim does not stand in any form; Major, a headline claim or a substantial conclusion must be narrowed or given evidence it lacks; Minor, a caveat or correction after which every conclusion stands. Severity is empty when the verdict is Supported.
-- A limitation the paper itself states is at most Minor, unless its conclusions go on to ignore it. Missing error bars, a fit with fixed parameters or an unreplicated run are Minor unless the claim's conclusion depends on the precision they would show.
+- Before setting a severity, ask whether a headline claim or a substantial conclusion depends on the finding. If one does, the severity is at least Major, whether or not the paper states the limitation and however small the change of wording that would fix it. Examples: a quantity the headline result is computed from, quoted without an uncertainty; "determined" or "shown" resting on a search or test that does not cover the alternatives; the one test of a model that could fail, argued only in words.
+- A limitation the paper itself states is Minor only when every conclusion survives it. Missing error bars, a fit with fixed parameters or an unreplicated run are Minor unless a conclusion depends on the precision they would show.
 - A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major. Copy the claim's headline flag from the registry into the block, and set the severity by this rule when you give the verdict, not later. If the rule gives a severity that looks wrong for the paper, the open question is whether the claim is really headline: settle that now, in the registry and the block, and say why in the block.
 - If a claim fails only because a claim it depends on fails, list that claim under blocked-by, and still judge this one on its own evidence as far as you can.
 - Contradicted, or a severity of Critical, needs a basis anyone can check: a location in the paper, or a citation whose source you opened.
@@ -387,7 +389,7 @@ Do this phase in a fresh context, or give it to a separate agent, that has the p
 4. **Check the numbers.** Recompute every figure the review itself derived: conversions, ratios, estimates, orders of magnitude. Show each calculation.
 5. **Check the quotations.** Every claim text and every quotation from the paper must be verbatim and correctly located. Match them against the paper's text mechanically where you can, and check by hand only those the match cannot find: symbols, line breaks and figure captions defeat a plain text match.
 6. **Check consistency.** Each claim has the same verdict, severity and confidence in its scrutiny block, in the synthesis table and in `claims.json`. Build `claims.json` from the registry and the blocks rather than retyping it, so that the two cannot drift apart. This step and the counts are bookkeeping: spend the phase's effort on steps 2, 4 and 7.
-7. **Defence pass.** For each Critical or Major finding, write the strongest reply the authors could make from the paper itself. If the review does not already answer it, either answer it with evidence or lower the verdict. Then re-rate its severity on the rubric's tests alone, as if you had not seen the rating given: a caveat the paper already states, or a gap that leaves every conclusion standing, is Minor. Log each change of severity with its reason.
+7. **Defence pass.** For each Critical or Major finding, write the strongest reply the authors could make from the paper itself. If the review does not already answer it, either answer it with evidence or lower the verdict. Then re-rate its severity on the rubric's tests alone, as if you had not seen the rating given: a gap that leaves every conclusion standing is Minor; one that a headline claim or a substantial conclusion depends on stays at least Major, even if the paper states it. A lower verdict or severity must name the passage of the paper that answers the objection, by its location, and say why the conclusion survives. A passage that restates the limitation, or calls the paper's own account qualitative or preliminary, concedes the objection rather than answering it, and is no reason to lower anything. Log each change of severity with its reason and that passage.
 8. **Repair.** Make every correction everywhere it applies, re-judge any verdict that leaned on an error, and log what changed. Then search all the phase files to confirm that no source marked as an error is still in use.
 9. **Finalize.** Write `claims.json` and `citations.json` following the `claims-and-citations` template. Each claim's summary is the Summary line of its block. Set each source's status as the rubric defines it: confirmed, corrected, removed or unverified. Set the citation-verification line in the synthesis to `all`, `partial` or `none`. Complete `run.json`.
 
@@ -879,9 +881,9 @@ Any claim whose verdict, severity or confidence differed between its scrutiny bl
 
 ## 5. Defence pass
 
-| Finding | Strongest reply for the authors | Answered in the review? | Action |
-|---|---|---|---|
-| B-02 | … | yes, in Topic 3 \| no | none \| answered with evidence \| verdict lowered |
+| Finding | Strongest reply for the authors | Answered in the review? | Action | Passage that answers the objection |
+|---|---|---|---|---|
+| B-02 | … | yes, in Topic 3 \| no | none \| answered with evidence \| verdict lowered \| severity lowered | for a lowering: its location in the paper, and why the conclusion survives; otherwise — |
 
 ## 6. Corrections made
 

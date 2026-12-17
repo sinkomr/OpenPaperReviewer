@@ -33,9 +33,9 @@ Any claim whose verdict, severity or confidence differed between its scrutiny bl
 
 ## 5. Defence pass
 
-| Finding | Strongest reply for the authors | Answered in the review? | Action |
-|---|---|---|---|
-| B-02 | … | yes, in Topic 3 \| no | none \| answered with evidence \| verdict lowered |
+| Finding | Strongest reply for the authors | Answered in the review? | Action | Passage that answers the objection |
+|---|---|---|---|---|
+| B-02 | … | yes, in Topic 3 \| no | none \| answered with evidence \| verdict lowered \| severity lowered | for a lowering: its location in the paper, and why the conclusion survives; otherwise — |
 
 ## 6. Corrections made
 
