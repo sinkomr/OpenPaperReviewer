@@ -128,13 +128,12 @@ Every verdict, severity and status in a review comes from one fixed list, so tha
 2. One verdict per claim. If part of a claim holds and part does not, split the claim in the registry and judge the parts separately.
 3. Severity says what the finding does to the paper's conclusions if it is right, by the test each level states. It is empty when the verdict is Supported.
 4. A headline claim that does not stand is itself Critical. If a narrower form of it stands, it is Major.
-5. Before setting a severity, ask whether a headline claim or a substantial conclusion depends on the finding. If one does, the severity is at least Major, whether or not the paper states the limitation and however small the change of wording that would fix it.
-6. A limitation the paper itself states, in its text or a caption, is Minor only when every conclusion survives it.
-7. A claim that fails only because a claim it depends on fails lists that claim under blocked-by.
-8. Contradicted, or a severity of Critical, requires a basis anyone can check: a location in the paper, or a citation whose source was opened in this run.
-9. A statement too vague to test is Unsupported, and its block says what would make it testable. Plausibility is recorded in the reasoning and the confidence, not in the verdict.
-10. A missing optional control is a note, not a reason to lower a verdict.
-11. Tier describes how much evidence a claim needs. It is not a judgement of whether the claim is right.
+5. A limitation the paper itself states, in its text or a caption, is at most Minor, unless the paper's conclusions go on to ignore it.
+6. A claim that fails only because a claim it depends on fails lists that claim under blocked-by.
+7. Contradicted, or a severity of Critical, requires a basis anyone can check: a location in the paper, or a citation whose source was opened in this run.
+8. A statement too vague to test is Unsupported, and its block says what would make it testable. Plausibility is recorded in the reasoning and the confidence, not in the verdict.
+9. A missing optional control is a note, not a reason to lower a verdict.
+10. Tier describes how much evidence a claim needs. It is not a judgement of whether the claim is right.
 <!-- END GENERATED: rubric -->
 
 ## Checklist cards

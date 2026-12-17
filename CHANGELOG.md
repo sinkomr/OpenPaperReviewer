@@ -1,0 +1,31 @@
+# Changelog
+
+Reviews record the method version they were made with in `run.json`. A change to the rubric, the phases or the rules raises the version.
+
+## 0.2.0 (2026-12-17)
+
+Tested on Sonnet 5.5 at high effort, with Phase 7 run by a separate agent. The test runs and their grading are in `opr-reviews/comparison/` (`V02_STAGE1_BASELINE.md`, `V02_STAGE2_COMPARISON.md`, `V02_STAGE2_REPEAT_AND_SEVERITY.md`); the decision to freeze is in `opr-reviews/SCALE_UP_REVIEW.md`.
+
+**Checklists**
+- The technique and claim cards are no longer installed with the skill. They are kept, unchanged, in `optional-cards/`. The skill keeps the seven core cards, listed in one short table in `checklists/INDEX.md`.
+
+**Method**
+- Severity is set by a test for each level: Critical, a headline claim does not stand in any form; Major, a headline claim or a substantial conclusion must be narrowed or given evidence it lacks; Minor, every conclusion stands. A limitation the paper itself states is at most Minor, unless its conclusions go on to ignore it.
+- The headline-severity rule is applied in Phase 3, when the verdict is given, rather than found by the validator at the end.
+- Phase 3 adds a cross-figure consistency check, an order-of-magnitude and symmetry check on headline observations, and a step that tests each objection against the strongest reading of the data.
+- Phase 0 looks for supplementary material that the arXiv version lacks: ancillary files, and the published version's page.
+- `00_extraction.md` is a map of the evidence: figure and table values with page numbers and a reading uncertainty, for values a headline claim or open question rests on. The section summaries are gone.
+- Phase 7 re-rates the severity of every Critical and Major finding in its defence pass. A lower verdict or severity must name the passage of the paper that answers the objection, and say why the conclusion survives.
+- Run dates come from the system clock.
+
+**Scripts and records**
+- New `scripts/build_claims.py` does Phase 7's bookkeeping: it builds `claims.json` from the registry and the scrutiny blocks, matches each claim text against the paper text, and checks counts. Reviews run it once after each Phase 3 group and once in Phase 7.
+- `run.json` records `review.verification_context`, `separate` or `same`, and the validator requires it.
+
+**Not adopted**
+- A rule that made any finding a headline conclusion depends on at least Major (commit 4100d67) was tested and reverted: it recovered recall but rated about twice as many findings Major as the grader did.
+- An image and data integrity screen was built and moved to `hibernated/integrity-screen/`; it needs a cross-paper design.
+
+## 0.1.0
+
+First version.
