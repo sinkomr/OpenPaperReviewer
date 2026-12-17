@@ -46,3 +46,13 @@ python3 -I batch/run.py --run $RUN prepare --root $ROOT --tool-version "$(claude
 - Don't discuss or change the method during a run. Agents receive the session's recent chat messages as context.
 - Don't edit any review yourself; corrections go through the Phase 7 agent.
 - Never commit PDFs or work folders. `check` exports only the review files.
+
+## Quick human check
+
+`human_check.py` builds a checking page for every Critical and Major issue in a run. For each issue the page shows the paper's abstract and plain-language summary, the claims the issue names (verbatim, with location and verdict), the reviewer's argument and full reasoning, and crops of the figures and tables it cites. The crops are found by caption, cut from the paper PDFs, and each links to its page. The reader marks every issue as real, overstated, not real or unsure.
+
+```
+python3 batch/human_check.py --reviews opr-runs/<run>/reviews --pdfs <folder of <id><version>.pdf> --out <folder outside the repo> --manifest opr-runs/<run>/manifest.tsv
+```
+
+The output (index.html, data.json, figs/) holds images cut from the papers. Like the PDFs, it stays out of the repository.
