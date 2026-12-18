@@ -10,7 +10,7 @@ Review arXiv:{arxiv_id}{version}, "{title}", with OpenPaperReviewer. This is row
 ## Review
 
 - A standard review: there are no concerns from a user. Record in `prompt.md` that the intake question was not asked because the run is automated, and put this whole message in `prompt.md` as the request, verbatim.
-- Run every phase in order, with sub-agents as SKILL.md says: Phase 7 in a fresh sub-agent that has not seen the reasoning behind the review, so that `review.verification_context` is `separate`. Wait for a sub-agent's result; do not poll its files with `sleep`.
+- Run every phase in order, with sub-agents as SKILL.md says: Phase 7 in a fresh sub-agent that has not seen the reasoning behind the review, so that `review.verification_context` is `separate`. Start the Phase 7 sub-agent in the foreground (`run_in_background: false`), so that your call returns when it has finished; do not poll with `sleep`.
 - In `run.json`: method version "{method_version}", commit "{commit}", entry "skill", modified false; reviewer "{reviewer}"; the model and effort you are running at (call `get_session` with no arguments if you need them) and the tool and its version.
 - Finish with `python3 -I {skill}/scripts/validate_review.py opr-runs/{run}/out/{run_id}` and fix what it reports until it passes.
 
