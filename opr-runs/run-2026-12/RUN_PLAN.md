@@ -26,7 +26,10 @@ The sample is equal per category, not proportional: supr-con is over-represented
 
 ## Method
 
-- OpenPaperReviewer 0.2.0, skill pinned at commit 539be44. Each agent uses a copy taken from that commit, and `batch/run.py check` rejects any review whose `run.json` names another version or commit.
+- Pilot (R0001-R0020): OpenPaperReviewer 0.2.0, skill pinned at commit 539be44.
+- Main run and repeats: OpenPaperReviewer 0.2.1, pinned at commit e9a5cda. It adds one check, on lists of samples across sections (`CHANGELOG.md`), found missing in the pilot. Every repeat is of a main-run paper, so each repeat pair uses one version.
+- Each agent uses a copy of the skill taken from the pinned commit, and `batch/run.py check` rejects any review whose `run.json` names another version or commit than `run.json` here. `earlier_pins` there records the pilot's pin.
+- To switch an existing run root to the new pin: delete `<root>/skill` and run `prepare` again; it re-copies the skill and rewrites the briefs.
 - Sonnet 5.5 at high effort for both agents. One agent does Phases 0–6; a fresh agent does Phase 7 (`verification_context: separate`).
 - Briefs: `batch/brief_p06.md` and `batch/brief_p7.md`.
 
