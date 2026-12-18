@@ -129,7 +129,8 @@ def cmd_draw(args):
 # ---------------------------------------------------------------- brief / next / mark
 
 def branch_for(config, row):
-    return f"opr-run/{config['run']}/{row['run_id']}"
+    # The method version is in the name so that a row rerun under a new pin gets a fresh branch.
+    return f"opr-run/{config['run']}/{config['method_version']}/{row['run_id']}"
 
 
 def cmd_brief(args):
