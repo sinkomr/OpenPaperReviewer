@@ -1,0 +1,550 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The program suppresses azimuthally localized diamond scattering, subtracts background, fits and tracks reflections between frames, matches known phases using pressure-dependent lattice parameters, subtracts confidently assigned contributions, and groups persistent unexplained reflections for follow-up as candidate sample-associated or unknown-phase features.",
+      "location": "Abstract (p. 1); Sec. 2 (pp. 2–6); Fig. 1 (p. 3)",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2",
+        "paper: Figs. 1, 2, 4"
+      ],
+      "summary": "The workflow is described and its stage outputs are shown; code, thresholds and parameters were not available to check."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Their difference, … provides a measure of azimuthally localized scattering.",
+      "location": "Sec. 2.1, Eq. (1) (p. 3)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "s = m − r is a defined difference, and Fig. 2 shows it isolating spikes."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the program also compares the mean and spot-suppressed channels and can revert to a less aggressive channel when suppression removes substantial sample intensity.",
+      "location": "Sec. 2.1 (pp. 3–4); Sec. 4 (p. 9: \"SeriesXRD tests for this failure mode and can switch fitting channels\")",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1, Sec. 4",
+        "paper: no test shown"
+      ],
+      "summary": "The fallback is described but its criterion and effect are not shown on any frame."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "This series-resolved treatment both reduces missed detections and provides the trajectories needed to distinguish persistent sample reflections from isolated artifacts.",
+      "location": "Sec. 2.2 (p. 4)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2",
+        "paper: no comparison shown"
+      ],
+      "summary": "The improvement over frame-by-frame fitting is asserted with no comparison."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Additional synthetic and labelled-pattern benchmarks of the ranker are provided with the software and Supplementary Material.",
+      "location": "Sec. 2.3 (p. 5)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.3",
+        "paper: supplementary material not supplied"
+      ],
+      "summary": "The benchmarks are in material that was not available."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The end-to-end test comprises 1288 detector frames collected at the Advanced Photon Source with wavelength λ = 0.3066 Å. The series spans 22 pressures from 3.5 to 50.7 GPa and 56 spatial positions in the sample chamber.",
+      "location": "Sec. 3.1 (p. 6); Abstract (p. 1)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1 p. 6",
+        "paper: Fig. 3 p. 7"
+      ],
+      "summary": "Frame count and wavelength are stated, but 22 × 56 ≠ 1288 and Fig. 3 pressures lie below the stated range."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Pressure was measured independently by ruby fluorescence and carried into the analysis as frame metadata.",
+      "location": "Sec. 3.1 (p. 6)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Ruby pressure was used as metadata, as stated; the scale is unnamed."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The present count is approximately 48 of 1288 frames, or about 4%.",
+      "location": "Sec. 3.1 (p. 6); Abstract (p. 1: \"detectable UOTe diffraction in only approximately 4% of the frames\")",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1 p. 6"
+      ],
+      "summary": "The ratio is right; the criterion, source and frames are not given."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The sample is orders of magnitude thinner than the X-ray path through the diamond anvils and pressure medium, and the spatial scan contains sample diffraction only near the flake.",
+      "location": "Sec. 3.1 (p. 6); Intro (p. 2: \"approximately 2 mm of diamond on each side of the cell and approximately 10 µm of pressure medium\")",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "About 4 mm of path against 30 nm of sample is a ratio near 10⁵."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "SeriesXRD recovered the sample-associated reflections identified in the original manual analysis",
+      "location": "Abstract (p. 1); Sec. 3.2 (p. 6: \"The same sample reflections are identified at the same pressures in the two treatments\"); Fig. 3 (p. 7)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3 p. 7 (no markers or lists",
+        "paper: panels show the same peaks)",
+        "paper: Sec. 3.2 p. 6"
+      ],
+      "summary": "Fig. 3 shows matching 1D patterns for eight pressures below 10 GPa, not identified reflections or any comparison above 9.8 GPa."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The automated analysis recovered the same sample-bearing frames as the prior manual inspection.",
+      "location": "Sec. 3.2 (p. 6); Sec. 5 (p. 10: \"SeriesXRD reproduced the sample-bearing frames selected by manual analysis\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Sec. 3.2 p. 6 (no frame-level data)",
+        "paper: Fig. 3 p. 7"
+      ],
+      "summary": "Frame-level agreement over 1288 frames is asserted; nothing beyond eight patterns is shown."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "reducing the corresponding phase-assignment and residual-analysis workflow from more than two months of researcher time to an overnight automated run.",
+      "location": "Abstract (p. 1); Sec. 3.1, 3.5 (pp. 6, 9); Sec. 5 (p. 10)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Secs. 3.1, 3.5 (no timing data)"
+      ],
+      "summary": "The two durations are stated without timing data, hardware or a breakdown of the manual effort."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Across the full series, 17 143 peaks were fitted, 14 395 passed quality criteria, and 90% of accepted peaks were assigned to known background or reference phases.",
+      "location": "Abstract (p. 1); Sec. 3.3 (p. 7)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.3 p. 7 (recomputed ratios)",
+        "paper: Fig. 4b"
+      ],
+      "summary": "Reported counts reproduce from each other; the 90% reflects library coverage, not accuracy."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Of these assignments, 6626 were attributed to the tungsten pressure marker and 6330 to tungsten from the gasket.",
+      "location": "Sec. 3.3 (p. 7); Fig. 4b legend (p. 8)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. 3.3 p. 7 (sum 12 956 vs 12 958)",
+        "paper: Fig. 4b legend p. 8"
+      ],
+      "summary": "The tungsten counts sum to 12 956, not 12 958, and the marker/gasket separation is unexplained."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Re-fitting after subtraction recovered 1569 additional peaks that had been obscured by the dominant known phases.",
+      "location": "Sec. 3.3 (p. 7); Fig. 4a (p. 8); Sec. 5 (p. 10: \"exposed additional weak reflections after subtraction and re-fitting\")",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a p. 8 (residual shape, position of re-fitted peak)",
+        "paper: Fig. 4b–c p. 8 (coincidence with assigned lines, measured)"
+      ],
+      "summary": "The refit adds 1569 detections; they are not shown to be real, and the one example sits on the shoulder of a tungsten residual."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "These were linked into 187 tracks and grouped into 104 co-occurring clusters, of which 22 contained at least three tracks.",
+      "location": "Sec. 3.3 (p. 7); Fig. 4c (p. 8)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Sec. 3.3 p. 7",
+        "paper: Fig. 4c legend"
+      ],
+      "summary": "The counts are stated and not contradicted by Fig. 4c; what n means is undefined."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "groups persistent unexplained reflections for follow-up as candidate sample-associated or unknown-phase features.",
+      "location": "Abstract (p. 1); Sec. 2.4 (p. 5); Sec. 3.3 (p. 7: \"a coherent set of reflections can be surfaced automatically\"); Fig. 4c (p. 8)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-03"
+      ],
+      "depends_on": [
+        "D-03",
+        "D-04",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b and 4c p. 8, measured coincidence",
+        "paper: Sec. 2.4 p. 5"
+      ],
+      "summary": "Most clustered points in Fig. 4c coincide in q with assigned tungsten points, and none is linked to UOTe."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "SeriesXRD therefore converts large, background-dominated diffraction series into a tractable set of phase assignments and coherent unexplained reflections while retaining a traceable record of each decision.",
+      "location": "Abstract (p. 1); Sec. 3.5 (p. 9)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-03",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Secs. 2.2, 3.3, 3.5",
+        "paper: Fig. 4"
+      ],
+      "summary": "The reduction in volume is shown; \"coherent unexplained\" depends on D-05 and the record is not shown."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the diffraction-derived pressure agreed with the independent ruby measurement to a median absolute difference of 0.72 GPa over the 1036 frames below 20 GPa.",
+      "location": "Sec. 3.4 (p. 7)",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. 3.4 p. 7",
+        "C-001"
+      ],
+      "summary": "One median is given with no spread, scale names or plot."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "At higher pressures the two scales diverged, where both ruby uncertainty under nonhydrostatic conditions and the spatial separation between tungsten in the gasket and ruby in the sample chamber become relevant.",
+      "location": "Sec. 3.4 (p. 7)",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. 3.4 p. 7",
+        "paper: Fig. 4b p. 8 (measured)"
+      ],
+      "summary": "A divergence is stated without size; Fig. 4b implies about 14 GPa at 50.7 GPa on a recalled EOS."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Without the constraint, 18% of tungsten fits differed from the recorded pressure by more than 5 GPa, and neon was assigned in more than ten times as many frames, often at pressures far from the measurement conditions. The pressure prior therefore acts as a physical rejection criterion against otherwise plausible positional coincidences.",
+      "location": "Sec. 3.4 (p. 8)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. 3.4 p. 8 (no counts)",
+        "paper: Sec. 4 p. 9",
+        "paper: Fig. 4b p. 8"
+      ],
+      "summary": "The with/without effect is large; its reading as spurious matches rests on no counts or ground truth."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "At low pressure, the UOTe diffraction contains reflections associated with a monoclinically distorted, supermodulated structure. With increasing pressure below 10 GPa, these reflections evolve into those of a monoclinic structure with restored translational symmetry.",
+      "location": "Sec. 3.2 (p. 6); Fig. 3 caption (p. 7)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2 p. 6",
+        "paper: evidence in a separate study not available"
+      ],
+      "summary": "The structural description rests on a separate study not available."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The low-pressure subset also establishes that the residual features are physically meaningful rather than arbitrary unassigned peaks.",
+      "location": "Sec. 3.2 (p. 6)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01",
+        "F-01"
+      ],
+      "basis": [
+        "paper: Sec. 3.2 p. 6",
+        "paper: Fig. 3 p. 7 (no marking)"
+      ],
+      "summary": "Fig. 3 does not mark residual features, so physical meaning is asserted."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "The principal benefit is therefore not simply faster peak fitting. It is the ability to reduce a large, sparse diffraction series to an auditable set of sample-associated and unexplained reflections that a scientist can inspect directly.",
+      "location": "Sec. 5 (p. 10)",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "C-01",
+        "D-05",
+        "D-06"
+      ],
+      "basis": [
+        "paper: Sec. 5 p. 10",
+        "paper: D-05",
+        "paper: D-06"
+      ],
+      "summary": "Volume reduction is shown; \"sample-associated\" and \"auditable\" depend on D-05 and D-06."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "SeriesXRD is a screening and phase-assignment workflow, not a replacement for crystallographic refinement.",
+      "location": "Sec. 4 (p. 9); Intro (p. 2); Sec. 2.5 (p. 5)",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The paper states and keeps to a screening scope."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Any diffraction experiment that produces a sequence of related patterns and contains repeated known contributions could in principle use the same approach, provided appropriate metadata and phase models are supplied.",
+      "location": "Sec. 4 (p. 9)",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4 p. 9 (scope limited by the paper itself)"
+      ],
+      "summary": "A hedged generality statement with no test; the paper confines its validation to one dataset."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "These tools are effective for individual patterns or for a series in which the user already knows which phases contribute to each frame. The remaining bottleneck is the series-level analysis",
+      "location": "Introduction (p. 1); Abstract (p. 1)",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction p. 1",
+        "paper: C-006 (abstract)",
+        "paper: C-004 (abstract)"
+      ],
+      "summary": "The three cited tools are fairly characterized; other automated analysis work is not discussed."
+    }
+  ]
+}
