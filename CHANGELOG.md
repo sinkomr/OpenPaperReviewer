@@ -2,6 +2,14 @@
 
 Reviews record the method version they were made with in `run.json`. A change to the rubric, the phases or the rules raises the version.
 
+## 0.2.2 (2026-12-18)
+
+Cost. The first two reviews of run-2026-12s, each run as a top-level session that followed the skill's advice on sub-agents, cost $19.43 and $21.37, against $7.30 for the pilot's one agent for Phases 0 to 6 plus a separate Phase 7. About a third went on Phase 7, which reread every file and reopened sources Phase 4 had already checked, and about a quarter on Phase 4 sub-agents, each of which read the rules and the paper again.
+
+**Method**
+- Phases 0 to 6 run in one agent. Sub-agents for Phases 3 and 4 are only for a long paper (more than about 60 claims, or more than about 15 references to deep-dive). Phase 7 still runs in a fresh sub-agent for every paper. Wait for a sub-agent's result rather than polling its files.
+- Phase 7 spends its effort on the sources, numbers and findings behind Critical and Major findings and Contradicted verdicts, and checks the rest with the scripts and by searching the files. It confirms every record (with `verify_citations.py` where scripts run), and opens a source again only when a Critical or Major finding or a Contradicted verdict rests on it, or when Phase 4 recorded no quotation and URL for it. It looks at a figure image again only for a value a Critical or Major finding rests on.
+
 ## 0.2.1 (2026-12-18)
 
 **Checklists**
