@@ -35,3 +35,16 @@ Compared issue by issue (section 3 of `06_synthesis.md`), by the orchestrating s
 10 of 10 raised, 2 rated one step lower. Earlier repeat runs of the same version moved by about 9 points of recall, so two papers cannot separate this from run-to-run variation.
 
 Citation verification is weaker: the share of sources confirmed or corrected fell from 76% and 75% to 47% and 56% on the two papers, and is 14% and 20% on S0003 and S0004; over the ten 0.2.2 reviews it is 91 of 229 (40%). Unverified sources are marked as such in the reviews.
+
+## Where the money goes in 0.2.2 (S0006, $16.98)
+
+From the session's transcript (all 286 API calls read; input-side cost at Sonnet 5.5 prices, output tokens from the session total):
+
+| Part | Calls | Context | Cost |
+|---|---|---|---|
+| Phase 7 sub-agent | 158 | 82k to 526k | $6.73 input + its share of output |
+| Main agent, Phases 0 to 6 | 113 | 89k to 485k | $5.14 |
+| Main agent, waiting for Phase 7 (polled with `sleep`) and finishing | 15 | about 495k | $0.80 |
+| Output tokens, both agents | | 430k | $4.30 |
+
+Almost all of it is re-reading a large context on every call: cache reads are $9.76 of the $12.71 input side. Downloads and images are small. The Phase 7 agent, despite the narrower instructions, still made 158 calls and grew to 526k tokens; the pilot's Phase 7 agents cost $2.67 on average. The main agent still polled with `sleep` while Phase 7 ran, against the brief.
