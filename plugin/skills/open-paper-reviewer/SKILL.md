@@ -4,7 +4,7 @@ description: Review a scientific paper claim by claim. Use when the user asks to
 license: MIT
 metadata:
   short-description: Claim-by-claim review of a scientific paper
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # OpenPaperReviewer

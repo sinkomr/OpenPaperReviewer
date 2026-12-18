@@ -83,4 +83,4 @@ The method uses seven core checklist cards. Technique and claim cards for experi
 
 Everything in this repository, including the method, templates, checklist cards, prompts, scripts and posted reviews, is released under the [MIT License](LICENSE).
 
-To cite the method: OpenPaperReviewer, version 0.2.0, https://github.com/sinkomr/OpenPaperReviewer.
+To cite the method: OpenPaperReviewer, version 0.2.1, https://github.com/sinkomr/OpenPaperReviewer.

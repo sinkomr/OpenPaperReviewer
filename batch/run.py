@@ -467,7 +467,7 @@ def main():
     p.add_argument("--repeats", type=int, default=10)
     p.add_argument("--pilot", type=int, default=20)
     p.add_argument("--commit", required=True)
-    p.add_argument("--method-version", default="0.2.0")
+    p.add_argument("--method-version", default="0.2.1")
     p.add_argument("--reviewer", required=True)
     p.add_argument("--force", action="store_true")
     for name in ("prepare", "next", "check", "stats"):

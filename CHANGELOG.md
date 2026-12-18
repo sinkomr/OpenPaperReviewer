@@ -2,6 +2,14 @@
 
 Reviews record the method version they were made with in `run.json`. A change to the rubric, the phases or the rules raises the version.
 
+## 0.2.1 (2026-12-18)
+
+**Checklists**
+- Item 1 of the internal-consistency card now covers lists of samples as well as values: the abstract, methods, results, conclusion and preprint listing should name the same samples, and the samples that carry the data should appear in each list. Found on the pilot of run-2026-12, where the abstract and conclusion of one paper listed compositions without the one most of its data came from; the review missed it, as did 3 of 10 earlier reviews of the same paper.
+
+**Method**
+- Phase 0 quotes the list of samples each time the paper gives one, says which samples the figures and tables show data for, and quotes the preprint listing's abstract as well when it differs from the paper's.
+
 ## 0.2.0 (2026-12-17)
 
 Tested on Sonnet 5.5 at high effort, with Phase 7 run by a separate agent. The test runs and their grading are in `opr-reviews/comparison/` (`V02_STAGE1_BASELINE.md`, `V02_STAGE2_COMPARISON.md`, `V02_STAGE2_REPEAT_AND_SEVERITY.md`); the decision to freeze is in `opr-reviews/SCALE_UP_REVIEW.md`.
