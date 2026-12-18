@@ -2,6 +2,15 @@
 
 Reviews record the method version they were made with in `run.json`. A change to the rubric, the phases or the rules raises the version.
 
+## 0.2.3 (2026-12-18)
+
+Cost, second step. Ten papers under 0.2.2 cost $10.96 on average ($6.51 to $16.98). In the most expensive, the Phase 7 agent made 158 calls with its context growing to 526k tokens, about half the bill; the main agent read the paper text twice and polled with `sleep` while Phase 7 ran. Under 0.2.2 the share of sources confirmed or corrected fell to 40%, from about 75%. The test is written up in `opr-runs/run-2026-12s/cost_test/README.md`.
+
+**Method**
+- Phase 7 has a fixed scope: mechanical checks first; full reading only of the synthesis, the citations table, the registry and the blocks behind Critical and Major findings and Contradicted verdicts; numbers recomputed for those findings plus up to five others; quotations checked by hand only for those findings; about forty actions.
+- Phase 4 opens every source a Critical or Major severity or a Contradicted verdict rests on, including sources the review brings in itself, and records its quotation and URL, so that Phase 7 can rely on it.
+- SKILL.md: read the paper's text in full once; start Phase 7 so that the call waits for it; run the scripts first in Phase 7.
+
 ## 0.2.2 (2026-12-18)
 
 Cost. The first two reviews of run-2026-12s, each run as a top-level session that followed the skill's advice on sub-agents, cost $19.43 and $21.37, against $7.30 for the pilot's one agent for Phases 0 to 6 plus a separate Phase 7. About a third went on Phase 7, which reread every file and reopened sources Phase 4 had already checked, and about a quarter on Phase 4 sub-agents, each of which read the rules and the paper again.

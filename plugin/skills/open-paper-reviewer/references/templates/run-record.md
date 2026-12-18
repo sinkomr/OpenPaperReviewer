@@ -9,7 +9,7 @@ Two files record how the review was produced: `run.json` and `prompt.md`. Start 
   "schema_version": "0.1",
   "method": {
     "name": "OpenPaperReviewer",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "commit": null,
     "entry": "skill",
     "modified": false
