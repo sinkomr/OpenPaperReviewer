@@ -16,11 +16,13 @@ Fictional example used to test the validator.
 
 **Strongest reading.** The claim as written, for one site and one season.
 
+- **Headline:** yes
 - **Verdict:** Supported
 - **Severity:** none
 - **Confidence:** High
 - **Blocked by:** none
 - **Basis:** paper: Table 1
+- **Summary:** 4.1 / 3.2 = 1.28, and the difference is about four standard errors.
 
 ### B-02: cause of the increase
 
@@ -36,12 +38,14 @@ Fictional example used to test the validator.
 
 **Strongest reading.** Mulching raised yield at this site; reduced evaporation is one plausible reason.
 
+- **Headline:** yes
 - **Verdict:** Unsupported
 - **Severity:** Critical
 - **Confidence:** Medium
 - **Blocked by:** none
 - **Basis:** paper: Methods, soil moisture was not measured; C-001
 - **Would settle it:** soil-moisture readings in both treatments through the season, with weeded and unweeded control plots.
+- **Summary:** Soil moisture was never measured, and weed suppression or soil warming would give the same result.
 
 ### B-03: largest reported response
 
@@ -57,12 +61,14 @@ Fictional example used to test the validator.
 
 **Strongest reading.** The response is large but not the largest on record.
 
+- **Headline:** no
 - **Verdict:** Contradicted
 - **Severity:** Minor
 - **Confidence:** High
 - **Blocked by:** none
 - **Basis:** C-002
 - **Would settle it:** removing the sentence, or restricting it to mulch of this depth.
+- **Summary:** An earlier study reports a 35% response under deeper mulch.
 
 ### B-04: soil nitrogen
 
@@ -70,12 +76,14 @@ Fictional example used to test the validator.
 
 **Check.** Table S2 was not supplied (P-4), so the claim cannot be judged.
 
+- **Headline:** no
 - **Verdict:** Cannot Evaluate
 - **Severity:** Minor
 - **Confidence:** High
 - **Blocked by:** none
 - **Basis:** paper: Table S2 was not supplied
 - **Would settle it:** the supplementary table.
+- **Summary:** The evidence is in supplementary material that was not available.
 
 ## Group B summary
 

@@ -49,7 +49,7 @@ Then ask for a review, or invoke the skill directly with `$open-paper-reviewer`.
 
 ### In any other LLM
 
-Paste [`prompts/full-review-prompt.md`](prompts/full-review-prompt.md) into a new conversation and follow [`prompts/README.md`](prompts/README.md). It includes the core checklist cards and an index of the others, with links. For models with a small context, each [release](https://github.com/sinkomr/OpenPaperReviewer/releases/latest) has a set of single-phase prompts, `open-paper-reviewer-phase-prompts-<version>.zip`.
+Paste [`prompts/full-review-prompt.md`](prompts/full-review-prompt.md) into a new conversation and follow [`prompts/README.md`](prompts/README.md). It includes the core checklist cards. For models with a small context, each [release](https://github.com/sinkomr/OpenPaperReviewer/releases/latest) has a set of single-phase prompts, `open-paper-reviewer-phase-prompts-<version>.zip`.
 
 ## Posted reviews
 
@@ -77,10 +77,12 @@ To post one, see [`CONTRIBUTING.md`](CONTRIBUTING.md). Authors of a reviewed pap
 | [`tests/`](tests/) | Tests for the validator and the checklist cards, with a small fictional review as the fixture |
 | `reviews` branch | Posted reviews |
 
-The checklist cards cover experimental physics so far. Cards for other fields are welcome; the format is in [`checklists/README.md`](plugin/skills/open-paper-reviewer/references/checklists/README.md).
+The method uses seven core checklist cards. Technique and claim cards for experimental physics are kept in [`optional-cards/`](optional-cards/README.md) but are not part of the method: a test found no measurable benefit from them.
 
 ## Licence
 
 Everything in this repository, including the method, templates, checklist cards, prompts, scripts and posted reviews, is released under the [MIT License](LICENSE).
 
-To cite the method: OpenPaperReviewer, version 0.1.0, https://github.com/sinkomr/OpenPaperReviewer.
+To cite the method: OpenPaperReviewer, version 0.2.3, https://github.com/sinkomr/OpenPaperReviewer.
+
+Version 0.1.0 is deprecated. The changes since then, and the tests behind them, are in [`CHANGELOG.md`](CHANGELOG.md).

@@ -1,12 +1,18 @@
 # Checklist cards
 
-A card is a short list of questions an experienced referee would ask. Phase 1 builds a review's checklist from them: every card in `core/`, plus every other card whose `applies_when` line matches the paper. The index of cards has two levels, so that a review reads only what it needs: `INDEX.md` lists the core cards and every folder of other cards with the names of the cards in it, and each folder's own `INDEX.md` gives the `applies_when` line of every card in that folder. A review reads the top-level index, then the index of each folder that could apply, and opens only the cards that match.
+A card is a short list of questions an experienced referee would ask. This README is the guide for card authors: the kinds of card, the format, the rules and the folders.
 
-Cards exist so that a review asks the questions an experienced referee in that area would ask, whoever or whatever is doing the reviewing.
+## Which cards the method uses
+
+From version 0.2, the method uses only the seven core cards, which live in the skill at [`plugin/skills/open-paper-reviewer/references/checklists/core/`](../plugin/skills/open-paper-reviewer/references/checklists/core/). Phase 1 reads every one.
+
+The technique and claim cards in this folder are **not part of the method**, and reviews do not read them. Version 0.1 loaded them in Phase 1. A comparison on ten papers, with the same model run with and without them, found no measurable benefit (the run without them scored and recalled at least as well, within run-to-run noise) at about 20% extra cost per review. The models already know these checks, and Phase 1 now writes up to five ad hoc items for each headline technique instead. The details are in [`opr-reviews/comparison/`](https://github.com/sinkomr/OpenPaperReviewer/tree/e296968b7c969b0da1e3dafba1783efd2e4cf755/opr-reviews/comparison) on the development branch.
+
+The cards are kept, with their indexes, so that a later test can try them again, for example a narrow card for a technique that reviews keep getting wrong. A proposal to bring any of them back into the method should come with a comparison run showing that it helps.
 
 ## Three kinds of card
 
-- **Core** cards (`core/`) apply to any empirical paper: evidence, controls, statistics, uncertainty, processing, consistency, availability. The phase instructions check citations.
+- **Core** cards (in the skill, under `checklists/core/`) apply to any empirical paper: evidence, controls, statistics, uncertainty, processing, consistency, availability. The phase instructions check citations.
 - **Technique** cards apply to claims that rest on a measurement, synthesis or analysis technique, such as neutron scattering or Thomson scattering.
 - **Claim** cards apply to a kind of claim, whatever technique supports it, such as a claim of superconductivity or of quantum advantage. They ask what evidence a careful demonstration of that kind of claim needs, and which ordinary explanations it must exclude.
 
@@ -56,7 +62,7 @@ What the card's author found in each source is kept out of the card, so that rev
 - `type` is `core`, `technique` or `claim`. The `id` is upper case and starts with `C-` for a core card, `T-` for a technique card and `CL-` for a claim card.
 - `field` is `any` for a core card. For any other card it is the folder the card is in, for example `physics/condensed-matter`.
 - `name` is plain: no parentheses. Define an abbreviation at its first use in an item, or in one Abbreviations line under the title.
-- `applies_when` is at most 45 words. It goes into the folder's `INDEX.md`, which every review of a paper in that area reads.
+- `applies_when` is at most 45 words. It goes into the folder's `INDEX.md`.
 - A reference names the first author followed by "et al." when there are three or more authors, and gives the first page only.
 - `Access` is `full text` or `abstract`: the level the card's author actually reached when checking the source.
 
@@ -74,7 +80,7 @@ What the card's author found in each source is kept out of the card, so that rev
 
 ## Folders
 
-Cards live in a folder for their field and, for large fields, a subfolder for the subfield. The index takes each folder's title from this table, so a new folder needs a row here.
+Optional cards live in a folder for their field and, for large fields, a subfolder for the subfield. The index takes each folder's title from this table, so a new folder needs a row here.
 
 | Folder | Title |
 |---|---|
@@ -92,10 +98,8 @@ Cards live in a folder for their field and, for large fields, a subfolder for th
 | `physics/quantum-information/` | Quantum information and quantum devices |
 | `physics/soft-matter/` | Soft matter, fluids and nonlinear physics |
 
-The `INDEX.md` files, the top-level one and one per folder, are generated from the cards by `scripts/build_prompts.py`; do not edit them by hand.
-
-Physics is the only field so far, so the top-level index lists its subfields directly. Once other fields are added, the index may need a third level to keep the top level short: fields, then subfields, then cards. A test flags the top-level index when it passes 20,000 bytes.
+The `INDEX.md` files, the top-level one here and one per folder, are generated from the cards by `scripts/build_prompts.py`, as is the table of core cards the skill reads; do not edit them by hand.
 
 ## Adding a card
 
-Put it in the folder for its field and subfield, with its file of source notes at the same path under `card-sources/`, run `python3 scripts/build_prompts.py` to update the indexes, and open a pull request. `CONTRIBUTING.md` in the repository describes the review a new card goes through.
+Put an optional card in the folder for its field and subfield here, or a core card in the skill's `checklists/core/`, with its file of source notes at the same path under `card-sources/`, run `python3 scripts/build_prompts.py` to update the indexes, and open a pull request. `CONTRIBUTING.md` in the repository describes the review a new card goes through.

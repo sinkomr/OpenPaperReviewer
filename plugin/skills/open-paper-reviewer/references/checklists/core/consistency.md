@@ -4,20 +4,20 @@ name: Internal consistency
 type: core
 field: any
 applies_when: always
-version: "0.1"
+version: "0.2"
 ---
 
 # Internal consistency
 
 Whether the paper agrees with itself.
 
-## 1. The same quantity, the same value
+## 1. The same samples and values, everywhere
 
-**Question.** Does each quantity have the same value, with the same units, wherever it appears: abstract, text, tables, figures, captions and supplementary material?
+**Question.** Wherever they appear (abstract, text, tables, figures, captions, conclusion, supplementary material and the preprint listing), are the same samples named, with the same compositions, conditions and numbers, and does each quantity have the same value and units? Do the samples that carry the data appear in every list of samples?
 
-**Why it matters.** A value that changes between sections leaves the reader unable to say which one the conclusions rest on.
+**Why it matters.** A value that changes between sections leaves the reader unable to say which one the conclusions rest on. A list of samples that names some with no data shown, or leaves out those that were measured, misstates what the work rests on.
 
-**Resolved by.** One value per quantity throughout, or an explanation where two legitimately differ.
+**Resolved by.** One list of samples and one value per quantity throughout, with data shown for each sample named, or an explanation where two legitimately differ.
 
 **Benchmark.** None needed: this is a matter of logic.
 
