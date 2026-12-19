@@ -1,0 +1,743 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Derived from an energy balance, the EB model is thermodynamically consistent and vectorial by construction.",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The energy-based dry-friction model is described as energy-consistent and vectorial in the source I opened."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Its constitutive law leads to well-posed FE formulations that can be solved efficiently [10].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 1",
+        "C-005"
+      ],
+      "summary": "The cited FE paper could not be opened, so the statement is unchecked."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Although anisotropic extensions of the EB model exist [11], [12], they have only been developed and validated for electrical steel sheets.",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 1",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "Neither cited source on anisotropic EB models could be opened."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "To the best of the authors’ knowledge, no anisotropic EB model has been reported for hard magnetic materials.",
+      "location": "Introduction, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Introduction, p. 1",
+        "C-001"
+      ],
+      "summary": "No counterexample found in a short search, but the paper shows no search and absence is not established."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Most of these nonlinear models, however, are scalar along the easy axis.",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 1",
+        "C-008",
+        "C-009"
+      ],
+      "summary": "The cited surveys could not be opened."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Even the most comprehensive anisotropic nonlinear models developed for AlNiCo are formulated in two dimensions (2D) [3], [4].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 1",
+        "C-004",
+        "C-010"
+      ],
+      "summary": "The two cited AlNiCo models could not be opened."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Both Preisach-type and Jiles–Atherton-based approaches have been applied to PMs, but they are largely scalar or empirical [5].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 1",
+        "C-011"
+      ],
+      "summary": "The cited review could not be opened."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "These approaches are often computationally expensive.",
+      "location": "Introduction, p. 1",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 1 (no evidence offered)"
+      ],
+      "summary": "The statement is untestable as written and no evidence is given."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "Capturing these effects consistently requires a 3D vector description.",
+      "location": "Introduction, p. 1",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 1"
+      ],
+      "summary": "A device-level argument that is reasonable as stated."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "This work extends the energy-based vector play model to anisotropic materials by replacing the spherical pinning region of each particle with an ellipsoid, whose semi-axes represent direction-dependent pinning forces.",
+      "location": "Abstract; Sec. III-A, Eqs. (6)–(7), Fig. 1, p. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (6)–(7), Fig. 1",
+        "C-001"
+      ],
+      "summary": "The ellipsoidal pinning region is defined as stated."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "For anisotropic materials, only (13) satisfies both the boundary condition and the direction requirement (see Figure 2), which makes it the geometrically consistent generalization of (3).",
+      "location": "Sec. III-A, p. 2; Abstract (\"geometrically consistent adaptation of the update formula\"); Appendix A, Eqs. (19)–(28)",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Eqs. (3), (9)–(13), Appendix A, Fig. 2, Sec. II",
+        "C-001"
+      ],
+      "summary": "(13) is the unique update meeting (i) and (ii); \"geometrically consistent\" is relative to the VPM requirement (ii)."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "By just replacing κ by κ in (3), as done in [16], results in",
+      "location": "Sec. III-A, p. 2 (the formula that follows is Eq. 8)",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (8), p. 2",
+        "C-001"
+      ],
+      "summary": "[16] reports the explicit rule is less accurate for anisotropy but does not print (8); its first iterate equals (13)."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "(ii) hrev,new lies on the line defined by h − hrev,old , as required by the VPM [15].",
+      "location": "Sec. III-A, p. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III-A, p. 2, Eq. (3), Sec. II",
+        "C-001"
+      ],
+      "summary": "(ii) defines the isotropic VPM and holds for (13); for an ellipsoid it is a choice, not shown to follow from the energy balance."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "In this case, the VPM is exact, not an approximation of the energy-based model [15].",
+      "location": "Sec. III-A, p. 2 (the case is a unidirectional excitation)",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. III-A, p. 2",
+        "C-001"
+      ],
+      "summary": "The exactness is taken from an isotropic source and is not shown, and probably does not hold, for tilted excitation of an ellipsoid."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The misalignment introduces an error that accumulates with every evaluation of (8).",
+      "location": "Sec. III-A, p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "(8) drifts off the excitation line in Figs. 3–5 and in my reproduction."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Only the proposed formula yields a unidirectional locus. The locus from (8) is not unidirectional, and the resulting J–H curve (Figure 4) is therefore not physical.",
+      "location": "Sec. III-A, p. 3, Figs. 3–4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "B-05"
+      ],
+      "basis": [
+        "paper: Figs. 3–5"
+      ],
+      "summary": "(8) is clearly wrong in the test; \"unidirectional\" as the standard rests on B-04 and B-05."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Furthermore, the direct update formula (8) depends on the time discretization: both the loci of j and the J–H curves change with Nt . It is therefore not rate independent.",
+      "location": "Sec. III-A, p. 3, Figs. 3–4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Figs. 3 and 4 show step-count dependence of (8)."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "In contrast, the results of the proposed update formula are independent of Nt .",
+      "location": "Sec. III-A, p. 3, Figs. 3–4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3–4",
+        "paper: calculation"
+      ],
+      "summary": "Shown for unidirectional excitation only; for rotation it converges but changes at coarse steps."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "The proposed update (13) thus remains consistent for all ratios κhard /κeasy , whereas (8) does not.",
+      "location": "Sec. III-A, p. 3, Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 shows direction consistency of (13), which at saturation is a weak test."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "For isotropic materials, κ = κI, both formulas reduce to (3).",
+      "location": "Sec. III-A, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Both rules reduce to Eq. (3) for κ = κI."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The anhysteretic part of the model is also given an angular dependency.",
+      "location": "Abstract; Sec. III-B, Eqs. (14)–(17), Table I",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (14)–(17), Table I, Fig. 6"
+      ],
+      "summary": "The angle-dependent anhysteresis is defined and reproduces Fig. 6 from Table I."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "each anhysteresis parameter p ∈ {Js , a, b, c} is a convex combination of its easy- and hard-axis fit",
+      "location": "Sec. III-B, p. 3 (Eq. 17 follows)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (17)",
+        "paper: Table I caption"
+      ],
+      "summary": "The interpolation is geometric, convex only in the logarithm."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The only additional fitting parameter is the exponent n for every anhysteresis parameter, and the axis fits are unaffected because w = 0 and w = 1 on the easy and hard axes, respectively.",
+      "location": "Sec. III-B, p. 4; Sec. IV, p. 4 (\"one interpolation exponent np per parameter ... 12 parameters in total\"); Table I",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I",
+        "paper: Sec. IV, p. 4"
+      ],
+      "summary": "Four exponents are fitted, not one, which matters for judging a fit."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The proposed model is fitted to pulsed-field measurements of an NdFeB magnet at different inclination angles ϕ of the applied field.",
+      "location": "Sec. IV, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV, Figs. 6–9"
+      ],
+      "summary": "The fit to pulsed-field data at seven angles is shown; measurement details are missing."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "A single pinning cell is used because the measurements only include the major loop and no inner loops.",
+      "location": "Sec. IV, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV, p. 4"
+      ],
+      "summary": "A single cell is a justified choice for major-loop data."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "J meas is the anhysteresis extracted from the measured loops as the mean of the ascending and descending branch fields at equal polarization.",
+      "location": "Sec. IV, p. 4; Fig. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV, p. 4",
+        "paper: Fig. 6"
+      ],
+      "summary": "Consistent with the single-particle model; not compared with an independent anhysteresis."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The model shows how well it can represent the measured behavior, not how well it can predict conditions it has not encountered before. This is because the same data are used for both fitting and comparison.",
+      "location": "Sec. IV, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV, p. 4",
+        "paper: Eq. (18)"
+      ],
+      "summary": "The paper states that the comparison is a fit, not a prediction."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "It can be observed that the ratio κhard /κeasy = 0.9127",
+      "location": "Sec. IV, p. 4; Table II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II",
+        "paper: Sec. IV"
+      ],
+      "summary": "The ratio follows from Table II."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "is near 1 (isotropic materal), because the coercivity is only decreasing for high inclination angles, as seen in Figure 7",
+      "location": "Sec. IV, p. 4 (continuing the sentence of C-08)",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Table II",
+        "paper: calculation"
+      ],
+      "summary": "Coercivity is flat to about 45° as stated, but the near-1 ratio is a fit compromise, not isotropy."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The model is compared to measurements taken from an NdFeB magnet and reproduces the measured loops for field inclinations of up to 30° from the easy axis.",
+      "location": "Abstract; Sec. IV, p. 4 (\"For small inclination angles up to 30◦ , the model reproduces the measured curves well.\"); Conclusion, p. 5; Figs. 6–9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Figs. 7–9",
+        "paper: Sec. IV, p. 4",
+        "paper: Table II",
+        "paper: calculation"
+      ],
+      "summary": "A 14-parameter fit describes the 0°–30° loops to 3–5% of Js, as the paper says; it is a fit, and no noise level is given."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "For angles above 45◦ , however, it deviates from the measurements, which can be observed from the plot of the root mean square error (RMSE) of the fitted j shown in Figure 8.",
+      "location": "Sec. IV, p. 4; Fig. 8; Conclusion, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 8 shows the RMSE growing with angle beyond 30°."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "A possible explanation is that the model does not represent the crystalline anisotropy explicitly: anisotropy enters only through the easy- and hard-axis anhysteretic fits and the pinning ellipsoid.",
+      "location": "Sec. IV, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. IV, p. 4",
+        "paper: Fig. 7"
+      ],
+      "summary": "A hedged explanation with no test, and alternatives are not considered."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "These J–H deviations are less visible when the loops are evaluated in terms of the flux density b.",
+      "location": "Sec. IV, p. 4; Fig. 9 (p. 5)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The B–H plot hides J deviations because μ0h dominates."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Uniaxial anisotropy and angle-dependent switching are incorporated via the anhysteresis and geometrically consistent pinning description.",
+      "location": "Introduction, p. 1; Secs. III–IV; Table II",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table II",
+        "paper: Fig. 7",
+        "paper: calculation"
+      ],
+      "summary": "Included by construction; its contribution to the data is not shown, and the measured angle dependence is larger."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Recoil lines are obtained inherently from the single-cell model",
+      "location": "Conclusion, p. 5; Fig. 9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (3)–(4)",
+        "paper: Fig. 9",
+        "paper: Sec. IV"
+      ],
+      "summary": "True as a model property; not tested against recoil data."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "whereas many existing PM models must switch between a major-loop description and a separate description of the recoil lines [4].",
+      "location": "Conclusion, p. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06"
+      ],
+      "basis": [
+        "paper: Conclusion, p. 5",
+        "C-004"
+      ],
+      "summary": "The cited source could not be opened."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "A geometrically consistent, three-dimensional anisotropic extension of the VPM was presented, consisting of an ellipsoidal pinning region and an angle-dependent anhysteretic function.",
+      "location": "Conclusion, p. 5; Abstract; Introduction, p. 1 (\"This work therefore presents a three dimensional (3D) anisotropic EB material model for permanent magnets.\")",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "C-01",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Eqs. (6), (13), (16)",
+        "paper: Conclusion, p. 5",
+        "paper: Figs. 2–9"
+      ],
+      "summary": "The formulation is 3D by construction, as claimed; it is shown only for fixed-direction excitation in one plane."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The model is by design three-dimensional, and since the isotropic VPM is already used in finite element formulations, this extension should also be usable in that context.",
+      "location": "Conclusion, p. 5",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Conclusion, p. 5",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "A hedged expectation with no FE test."
+    }
+  ]
+}
