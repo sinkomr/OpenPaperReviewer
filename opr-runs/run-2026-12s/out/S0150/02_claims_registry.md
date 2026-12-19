@@ -149,7 +149,7 @@
 
 ### C-01
 - **Text (verbatim):** "The thermal conductivity increases from 1.83 +0.19 −0.18 W/m·K to 2.26 +0.35 −0.40 W/m·K as the thicknesses increase from 159 nm to 689 nm."
-- **Location:** Abstract; p. 3; p. 5; Figs. 2(c), 3
+- **Location:** Abstract; p. 3; p. 4; Figs. 2(c), 3
 - **Type:** quantity
 - **Tier:** 2, a new result within an established framework
 - **Headline:** yes
@@ -172,7 +172,7 @@
 
 ### C-03
 - **Text (verbatim):** "This weak thickness dependence indicates that the majority of the intrinsic phonon mean free paths are smaller than the range of investigated film thicknesses."
-- **Location:** Abstract; p. 5 (conclusion: "heat transport in κ-Ga2 O3 is predominantly limited by intrinsically short phonon MFPs rather than phonon-boundary scattering")
+- **Location:** Abstract; p. 4 (conclusion: "heat transport in κ-Ga2 O3 is predominantly limited by intrinsically short phonon MFPs rather than phonon-boundary scattering")
 - **Type:** interpretation
 - **Tier:** 2, the central interpretation
 - **Headline:** yes
@@ -394,10 +394,10 @@
 | Abstract 7: "At comparable film thicknesses, our measured…" | C-04, C-07 |
 | Abstract 8: "Our experimental observations are supported by prior predictions…" | F-01, C-05 |
 | Abstract 9: "Thermal management strategies…" | F-03, F-04 |
-| Conclusion 1 (p. 5): "We measured the cross-plane thermal conductivity of (001) κ-Ga2O3…" | C-01, A-01, B-04 |
-| Conclusion 2 (p. 5): "Across this thickness range, kκ-Ga2O3 ranges from…" | C-01, C-02, C-03 |
-| Conclusion 3 (p. 5): "We also performed first-principles-based calculations…" | D-01, D-03 |
-| Conclusion 4 (p. 5): "Temperature-dependent measurements between 293 and 400 K…" | E-01, E-02, E-04 |
+| Conclusion 1 (p. 4): "We measured the cross-plane thermal conductivity of (001) κ-Ga2O3…" | C-01, A-01, B-04 |
+| Conclusion 2 (p. 4): "Across this thickness range, kκ-Ga2O3 ranges from…" | C-01, C-02, C-03 |
+| Conclusion 3 (p. 4): "We also performed first-principles-based calculations…" | D-01, D-03 |
+| Conclusion 4 (p. 4): "Temperature-dependent measurements between 293 and 400 K…" | E-01, E-02, E-04 |
 | Conclusion 5 (p. 5): "When compared with literature-reported data…" | C-07, F-02 |
 | Conclusion 6 (p. 5): "Our findings highlight the need for alternative thermal management strategies…" | F-03, F-04 |
 | Intro (p. 1): "However, extensive measurements of the thermal conductivity of κ-Ga2O3…" | C-06 |

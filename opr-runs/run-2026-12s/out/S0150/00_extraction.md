@@ -53,14 +53,14 @@ The PDF has no SI. The main text refers to: Figs. S1–S14 and Tables S1–S7 (s
 
 ## 7. Headline claims
 
-1. H1 (abstract; p. 3, p. 5): the cross-plane k of (001) κ-Ga2O3 films rises from 1.83 to 2.26 W/m·K between 159 and 689 nm (quantity; tier 2).
+1. H1 (abstract; p. 3, p. 4): the cross-plane k of (001) κ-Ga2O3 films rises from 1.83 to 2.26 W/m·K between 159 and 689 nm (quantity; tier 2).
 2. H2 (abstract; p. 3): the size dependence is present but weak, less prominent than in β and γ (observation/comparison; tier 2).
-3. H3 (abstract; p. 5): the weak dependence indicates that most intrinsic phonon MFPs are shorter than 159–689 nm, i.e. transport is limited by intrinsic short MFPs rather than boundary scattering (interpretation; tier 2).
+3. H3 (abstract; p. 4): the weak dependence indicates that most intrinsic phonon MFPs are shorter than 159–689 nm, i.e. transport is limited by intrinsic short MFPs rather than boundary scattering (interpretation; tier 2).
 4. H4 (abstract; p. 4): first-principles calculations with phonon-phonon and boundary scattering capture the size dependence (model; tier 2).
 5. H5 (abstract; p. 4): k decreases with temperature from 293 to 400 K (observation; tier 1).
 6. H6 (abstract; p. 4): the 159 nm film has a weaker temperature dependence because boundary scattering is more prominent (observation + interpretation; tier 2).
 7. H7 (abstract; p. 3): at comparable thicknesses κ-Ga2O3 has lower cross-plane k than the other measured polymorphs (comparison; tier 2).
-8. H8 (abstract; p. 5): prior predictions attribute the low k to the complex crystal structure (anharmonicity, lower group velocities) (citation/interpretation; tier 2).
+8. H8 (abstract; p. 4): prior predictions attribute the low k to the complex crystal structure (anharmonicity, lower group velocities) (citation/interpretation; tier 2).
 9. H9 (abstract; p. 5): thermal management strategies such as high-k substrates may be required (significance; tier 1).
 
 ## 8. Open questions

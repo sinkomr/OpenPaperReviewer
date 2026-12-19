@@ -55,7 +55,7 @@ R_s of 3–10 is the G23 range of B-05 (assumed scale); 10–20 is possible with
 
 ### C-03: Weak thickness dependence means most intrinsic MFPs are short
 
-**Claim (verbatim).** "This weak thickness dependence indicates that the majority of the intrinsic phonon mean free paths are smaller than the range of investigated film thicknesses." (Abstract; p. 5 "predominantly limited by intrinsically short phonon MFPs rather than phonon-boundary scattering")
+**Claim (verbatim).** "This weak thickness dependence indicates that the majority of the intrinsic phonon mean free paths are smaller than the range of investigated film thicknesses." (Abstract; p. 4 "predominantly limited by intrinsically short phonon MFPs rather than phonon-boundary scattering")
 
 **Internal evidence.** The measurement gives k(689)/k(159) = 1.23 (1.02–1.49, C-02), i.e. between 67% and 98% of k(689 nm) is already present at 159 nm. In the Matthiessen picture this means most of the heat is carried by phonons with effective MFP shorter than roughly the thinnest film. The paper's own curve (read) gives 1.87 at 159 nm, 2.35 at 689 nm and 2.50 at 1250 nm: 75% of the 1250 nm value at 159 nm, with the curve still rising. No MFP spectrum or accumulation function is shown in the main text. The adjective "intrinsic" is not tested: the measured k is 7–12% below the calculation (D-03) and the authors themselves cite defects and the transition layer (D-04).
 
