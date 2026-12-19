@@ -4,7 +4,7 @@ Reviews record the method version they were made with in `run.json`. A change to
 
 ## 0.2.3 (2026-12-18)
 
-Cost, second step. Ten papers under 0.2.2 cost $10.96 on average ($6.51 to $16.98). In the most expensive, the Phase 7 agent made 158 calls with its context growing to 526k tokens, about half the bill; the main agent read the paper text twice and polled with `sleep` while Phase 7 ran. Under 0.2.2 the share of sources confirmed or corrected fell to 40%, from about 75%. The test is written up in `opr-runs/run-2026-12s/cost_test/README.md`.
+Cost, second step. Ten papers under 0.2.2 cost $10.96 on average ($6.51 to $16.98). In the most expensive, the Phase 7 agent made 158 calls with its context growing to 526k tokens, about half the bill; the main agent read the paper text twice and polled with `sleep` while Phase 7 ran. Under 0.2.2 the share of sources confirmed or corrected fell to 40%, from about 75%. The test is written up in [`opr-runs/run-2026-12s/cost_test/README.md`](https://github.com/sinkomr/OpenPaperReviewer/tree/e296968b7c969b0da1e3dafba1783efd2e4cf755/opr-runs/run-2026-12s/cost_test/README.md) on the development branch.
 
 **Method**
 - Phase 7 has a fixed scope: mechanical checks first; full reading only of the synthesis, the citations table, the registry and the blocks behind Critical and Major findings and Contradicted verdicts; numbers recomputed for those findings plus up to five others; quotations checked by hand only for those findings; about forty actions.
@@ -29,7 +29,7 @@ Cost. The first two reviews of run-2026-12s, each run as a top-level session tha
 
 ## 0.2.0 (2026-12-17)
 
-Tested on Sonnet 5.5 at high effort, with Phase 7 run by a separate agent. The test runs and their grading are in `opr-reviews/comparison/` (`V02_STAGE1_BASELINE.md`, `V02_STAGE2_COMPARISON.md`, `V02_STAGE2_REPEAT_AND_SEVERITY.md`); the decision to freeze is in `opr-reviews/SCALE_UP_REVIEW.md`.
+Tested on Sonnet 5.5 at high effort, with Phase 7 run by a separate agent. The test runs and their grading are in [`opr-reviews/comparison/`](https://github.com/sinkomr/OpenPaperReviewer/tree/e296968b7c969b0da1e3dafba1783efd2e4cf755/opr-reviews/comparison) on the development branch (`V02_STAGE1_BASELINE.md`, `V02_STAGE2_COMPARISON.md`, `V02_STAGE2_REPEAT_AND_SEVERITY.md`); the decision to freeze is in [`opr-reviews/SCALE_UP_REVIEW.md`](https://github.com/sinkomr/OpenPaperReviewer/tree/e296968b7c969b0da1e3dafba1783efd2e4cf755/opr-reviews/SCALE_UP_REVIEW.md).
 
 **Checklists**
 - The technique and claim cards are no longer installed with the skill. They are kept, unchanged, in `optional-cards/`. The skill keeps the seven core cards, listed in one short table in `checklists/INDEX.md`.
@@ -55,6 +55,6 @@ Tested on Sonnet 5.5 at high effort, with Phase 7 run by a separate agent. The t
 - A rule that made any finding a headline conclusion depends on at least Major (commit 4100d67) was tested and reverted: it recovered recall but rated about twice as many findings Major as the grader did.
 - An image and data integrity screen was built and moved to `hibernated/integrity-screen/`; it needs a cross-paper design.
 
-## 0.1.0
+## 0.1.0 (deprecated)
 
-First version.
+First version. Deprecated on 2026-12-19 and superseded by 0.2.x; use the latest release. Reviews made with 0.1.0 record the version in `run.json` and stay interpretable, but 0.1.0 is no longer maintained. In a blind comparison on 24 papers reviewed with both versions, 80% of the Critical and Major findings raised under 0.2.3 were judged valid and not overstated, against 66% under 0.1.0, and 0.2.3 gave 2 Critical ratings (both confirmed) against 18 (2 confirmed). The comparison is in [`opr-runs/run-2026-12s/grading-v01-vs-v023/REPORT.md`](https://github.com/sinkomr/OpenPaperReviewer/tree/e296968b7c969b0da1e3dafba1783efd2e4cf755/opr-runs/run-2026-12s/grading-v01-vs-v023/REPORT.md).
