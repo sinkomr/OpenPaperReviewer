@@ -1,0 +1,82 @@
+# Phase 0: Extraction
+
+## 1. Bibliographic header
+
+- Title: "Cubic-Zn1-xMnxTe optical modes across the phonon and phonon-polariton regimes"
+- Authors as printed: M. Mina, A. Elmahjoubi, T. Ngulezhu, S. Thiam, A. V. Postnikov, T. Tite, P. Bourges, F. Bourdarot, N. Biniskos, A. Polian, Y. Le Godec, N. Guignot, J.-P. Itié, S. Diliberto, S. Michel, A. Maillard, A. En Naciri, L. Broch, P. Franchetti, K. Strzałkowski and O. Pagès.
+- Server and identifier: arXiv:2610.40157, version v1, submitted 29 Oct 2026 (cond-mat.mtrl-sci; physics.optics). Comments field: "14 pages, 5 figures and supplementary information".
+- Version reviewed: v1 PDF, 30 pages (main text pp. 1-14, references pp. 15-17, Figs. 1-5 pp. 18-22, supplementary information pp. 23-30, all in one file).
+- Public: yes.
+- Landing page (https://arxiv.org/abs/2610.40157v1, opened 2026-12-19): no correction, expression of concern, retraction or ancillary-file listing found. The listing's abstract matches the paper's in content; it writes "x<0.7" where the paper has "x ≤0.7" (plain-text rendering of the symbol).
+
+## 2. Abstract (verbatim, paper p. 1)
+
+Alloying offers a convenient route to tune the physical properties of semiconductors, at the price, however, of local lattice/bond distortions needed to accommodate the lattice mismatch. Being nearly lattice-matched and moreover highly resistant to lattice/bond distortions thanks to a largely covalent bonding, cubic-Zn1-xMnxTe sets a benchmark to test the sensitivity of lattice vibrations to minimum lattice/bond distortions induced by alloying. We explore experimentally the two transverse optical regimes of cubic-Zn1-xMnxTe (x ≤0.7), with ab initio calculations in support: (i) the phonon-polariton regime at quasi-infinite (photon-like) wavelengths "averaging" over the alloy disorder, probed by forward-Raman scattering, and (ii) the purely-mechanical phonon regime down to minimum wavelengths nearly matching the lattice constant "zooming" into the alloy disorder, achieved by inelastic neutron scattering. The short Zn-Te bond is found to exhibit a compact optical-duo distinguishing homo from hetero local bond environments (1-bond→2-mode), as explained by the percolation model. This deviates from the historical Zn1-xMnxTe MREI (modified-random-element-isodisplacement) scheme inspired from "classical" Raman and infrared studies, in which the optical modes are "blind" to the bond environment (1-bond→1-mode). So, the test is positive, reinforcing the status of the percolation scheme as a robust decryptor of (even small) lattice distortions induced by alloying through the lattice dynamics.
+
+## 3. Figures, tables and equations
+
+The paper has no numbered equations and no tables. Values read from enlarged crops (300 dpi) carry the reading uncertainty stated.
+
+- **Fig. 1 (p. 18).** Overview of mTO (filled symbols) and LO (empty symbols) frequencies versus x, literature (Oles 1985, IR) and this work (circles, Raman), with MREI (2-mode, black) and percolation (3-mode, red) Raman cross sections (RCS) at x = 0.12, 0.37, 0.67. Read values (±1 cm-1): at x = 0.67 the mTO^Zn_Zn-Te ≈ 167.5, mTO^Mn_Zn-Te ≈ 171, mTO_Mn-Te ≈ 189.7 cm-1; theoretical LO^- ≈ 169 and LO^int ≈ 176 cm-1 for the 3-mode scheme (re-read at 600 dpi in Phase 7; first read as ≈ 168 and ≈ 173-174), LO^+ ≈ 213 cm-1. At x = 0.37 the MREI LO^- is ≈ 183.5 cm-1 and LO^+ ≈ 213 cm-1. Circles (this work) are plotted at x = 0.12, 0.37, 0.51 and 0.67.
+- **Fig. 2 (p. 19).** (a) Ab initio Γ-projected mTO PhDOS of a Zn31Mn1Te32 supercell: Zn-projected main peak ≈ 191 cm-1, small upper peak (mTO^Mn_Zn-Te) ≈ 197 cm-1, Mn peak ≈ 222 cm-1 (±2 cm-1). (b) Bond-length distributions: l_Zn-Te ≈ 2.619 Å, a shoulder l^Mn_Zn-Te ≈ 2.614 Å, l_Mn-Te ≈ 2.641 Å (±0.003 Å). (c) Crossed-polarised backward-RS spectra, x = 0, 0.12, 0.37, 0.51, 0.67; at x = 0.67 the Zn-Te band peaks near 167 cm-1 with an upper shoulder/arrow near 173-178 cm-1, Mn-Te near 190, LO+ near 212 cm-1 (±2 cm-1). (d) Greek-cross/butterfly polar plot of the Zn-Te intensity at x = 0.37. (e) INS spectra of Zn0.33Mn0.67Te: BZB-(330) with three Gaussians at ≈ 20.3, 22.1 and 23.9 meV (±0.2 meV; ≈ 164, 178, 193 cm-1), BZC-(3 3 0.9) with two Gaussians at ≈ 20.1 and 23.0 meV; a backward-RS spectrum at BZC-(000) with peaks at ≈ 20.2 meV, ≈ 23.0 meV and LO+ ≈ 25.9 meV (≈ 163, 186 and 209 cm-1 on the panel's axis, against ≈ 167, 190 and 212 cm-1 in panel c).
+- **Fig. 3 (p. 20).** Calculated PP-RCS for Zn0.63Mn0.37Te (3-mode plus an assumed "triple fine structure" of the Mn-Te oscillator, 30%-40%-30%), with Raman scan lines for θ = 0, 0.9, 1.4, 1.9, 2.4°. Photon-like extinction near θ ≈ 0.9°.
+- **Fig. 4 (p. 21).** (a) Forward-RS spectra of the crystal labelled Zn0.63Mn0.37Te in the panel and Zn0.67Mn0.33Te in the caption title, θ from 180° (backward) through 1.6, 0.85, 0.4 to ~0°; features PP^- ≈ 138, PP^int- ≈ 167-168, PP^int+ ≈ 187-188, LO^int ≈ 183, LO+ ≈ 213 cm-1 (±2 cm-1); the arrows mark offsets of ≈ 2-5 cm-1 between the PP^int± peaks and the dashed lines. (b) Calculated 3-mode (red) and truncated 2-mode (black) PP-RCS at q_min: red PP^- ≈ 133.5, black PP^- ≈ 138 cm-1 (±1 cm-1); black PP^int- ≈ 167.5; red PP^int+ ≈ 188.5 cm-1.
+- **Fig. 5 (p. 22).** Tilted 3D views of the 3-oscillator mTO, uncoupled-LO and coupled-LO RCS versus x (0 to 1, "virtually expanded").
+- **Fig. S1 (p. 26).** (a) Synchrotron powder XRD, x = 0.12 and 0.37, with Au lines. (b) a(x) with three points from this work plus a point for x = 0 from the literature, and a line labelled Liu et al. Read (±0.01 in x, ±0.005 Å in a): points at x ≈ 0.12 (a ≈ 6.13 Å), x ≈ 0.325 (a ≈ 6.19 Å), x ≈ 0.67 (a ≈ 6.28 Å); line from a ≈ 6.107 Å at x = 0 to a ≈ 6.36 Å at x = 1, i.e. a relative extrapolated difference of ≈ 4.1 ± 0.3%.
+- **Fig. S2 (p. 27).** Polarised backward-RS series at x = 0.12, 0.37, 0.67 (panels a-f); panel (g) is labelled x = 0.12 and panel (h) is labelled x = 0.37 in the figure itself, while the caption and text say (h) is x = 0.67.
+- **Fig. S3 (p. 28).** Forward-RS series for Zn0.33Mn0.67Te, θ from 180° to ~0.12°; calculated PP-RCS in (b). Caption and text say "Zn0.63Mn0.67Te" (inset), "Mg-Te", and "q_min (θ~12°)" while the figure writes θ ~ 0.12°.
+- **Fig. S4 (p. 29).** Raw forward-RS spectra versus azimuth α at θ ~ 0°, x = 0.12, 0.37, 0.67 (panel c title reads Zn0.31Mn0.67Te).
+- **Fig. S5 (p. 30).** Frontal views of the 3-mode and 2-mode MREI LO RCS versus x, and the mixing parameter τ(x) with a maximum ≈ 0.48 near x ≈ 0.10 (±0.01 in x).
+- Values stated only in text: oscillator fractions f = (1−x)^3 + 2x(1−x)^2 (homo) and x^2(1−x) (hetero) (p. 12); intensity ratios ~2:1 at x = 0.51, ~1:1 at x = 0.67, ~6:1 at x ~ 0.3, ~50:1 at x ~ 0.1 (p. 4); ab initio duo gap ~5 cm-1 (p. 4); INS resolution ~13 cm-1 at ~160 cm-1 (p. 4) and 1-2 meV for 0-30 meV transfer (p. 10); Δθ ≈ ±0.5° (p. 7); θ_c ~ 0.90° (p. 24); mismatch Δa/a ~ 2.75%, Δm/m ~ 15%, ΔR_c/R_c ~ 12% (pp. 2-3); parent parameters (ε∞, ω_TO, ω_LO, C_FH) for ZnTe (7.3, 177.5, 207.0, −0.11) and MnTe (7.0, 188.0, 214.5, −6.65×10^-3) (pp. 11-12).
+
+## 4. Methods
+
+- Samples (p. 10): Bridgman-grown single crystals at x = 0, 0.12, 0.37, 0.51, 0.67 (ZnTe 5N, Mn 2N). zb structure "attested throughout" by powder XRD (lab Cu Kα and/or PSICHÉ synchrotron, 0.3738 Å). Composition by ICP-OES on powders, "accuracy better than 1 at.%". Which samples have which measurement: XRD patterns shown for x = 0.12 and 0.37 (synchrotron, Fig. S1a), x = 0.67 "not shown" (SI p. 23); a(x) plotted for x ≈ 0.12, 0.33, 0.67; none shown for x = 0 or 0.51. Backward Raman: x = 0, 0.12, 0.37, 0.51, 0.67 (Fig. 2c); polarisation series: 0.12, 0.37, 0.67 (Fig. S2); forward Raman angle series: 0.37 (Fig. 4), 0.67 (Fig. S3); raw θ~0° series 0.12, 0.37, 0.67 (Fig. S4). INS: x = 0.67 only. Ab initio: x ~ 0.03 (one Mn in 64 atoms). No sample is reported for x = 0.51 in forward RS or XRD.
+- Ab initio (p. 10): SIESTA, 2×2×2 64-atom ZnTe supercell with one Mn, finite-displacement force constants after full relaxation; no long-range electric field; Γ-projected mTO PhDOS taken as the Raman signal. Not stated: exchange-correlation functional, basis, pseudopotentials, k-mesh, treatment of Mn spin/3d correlation, thermal or temperature handling.
+- INS (p. 10): IN22 (ILL) thermal triple-axis, room temperature, large crystal (~75 mm³), W configuration, constant k_f = 2.662 Å-1, PG(002) monochromator and analyser, PG filter; scans along [001̄] at (3 3 0.9) and (3 3 0); two or three Gaussians fitted after subtracting oblique baselines; error bars √counts; six hours per spectrum (p. 5). A second minor crystal tilted ~7° and twinning are acknowledged (p. 10). Not stated: fit parameters and uncertainties, goodness of fit, count rates, how the baseline was chosen, resolution function used.
+- Raman (p. 11): 632.8 nm, ambient, near-normal incidence/detection, cleaved (110) faces of few-mm³ crystals; crossed polarisations mainly; azimuth series in 20° steps; peak areas from Lorentzian/Gaussian models. Not stated: spectrometer and resolution, laser power, objective and collection numerical aperture, spot size, integration time, calibration, temperature. Forward-scattering cone Δθ ≈ ±0.5° is taken from a GaN measurement (Ref. 41).
+- Modelling (pp. 11-12): linear dielectric formalism of Hon and Faust (Eq. 1 of Ref. 29); input ε∞, ω_TO, ω_LO for ZnTe and MnTe from Ref. 24, with ω_TO, ω_LO and C_FH of MnTe "adjusted in this work so as to best fit the experimental data"; ω_T,p(x) and γ_p(x) taken from backward spectra; S_p and C_p scale with oscillator fraction; θ per spectrum derived so that the Raman scan line crosses the calculated PP dispersion at the observed PP frequency; refractive index from ellipsometry on epitaxial layers (Ref. 15), not on these crystals; MATLAB implementation.
+- Left unstated: any numerical comparison of a two-oscillator (MREI) fit with the three-oscillator fit on the same spectra; uncertainty on any frequency, intensity ratio or fraction; the sample-to-sample or spot-to-spot reproducibility of the duo shoulder; the supplementary link (given as "https://...", p. 13).
+
+## 5. Supplementary material
+
+Supplied: SI pages 23-30 (text SI/SII, Figs. S1-S5) inside the same PDF. Referred to but not supplied: the supplementary web link itself (placeholder "https://..." on p. 13); XRD at x = 0.67 "(not shown)"; symmetry analysis at x = 0.51 "(not shown)"; MnTe Faust-Henry fit "(not shown)"; attempts to model PP^int- with other fine structures "(not shown)"; ellipsometry on the crystals (not performed, p. 12). No ancillary files on the arXiv page.
+
+## 6. Data and code availability
+
+"The data that support the findings of this study are available from the corresponding author upon reasonable request." (p. 13). No code statement; the RCS code is MATLAB, author-written.
+
+## 7. Headline claims (five to fifteen)
+
+1. "The short Zn-Te bond is found to exhibit a compact optical-duo distinguishing homo from hetero local bond environments (1-bond→2-mode), as explained by the percolation model." (Abstract; p. 1). Tier 3.
+2. "So, the test is positive, reinforcing the status of the percolation scheme as a robust decryptor of (even small) lattice distortions induced by alloying through the lattice dynamics." (Abstract). Tier 3.
+3. "Altogether, the three PPs support an effective change of paradigm from MREI/2-mode to percolation/3-mode for zb-Zn1-xMnxTe (x ≤0.7)." (p. 5; Conclusion p. 8). Tier 3.
+4. "A Zn-Te TO-duo marking a difference in lattice relaxation around Zn-Te depending on its local homo/hetero environment, in the spirit of the percolation model, is evidenced in the mTO regime." (Conclusion, p. 8). Tier 2.
+5. "Being nearly lattice-matched and moreover highly resistant to lattice/bond distortions ... cubic-Zn1-xMnxTe sets a benchmark to test the sensitivity of lattice vibrations to minimum lattice/bond distortions" (Abstract). Tier 2.
+6. INS: the Zn-Te duo "eventually divides into a distinct duo near the BZB (λ → a, top curve), as expected." (p. 5). Tier 2.
+7. "the slight homo/hetero difference in local lattice distortions around the Zn-Te bonds ... suffices to prevent an effective E_T-coupling between the related PP^- and PP^int- modes." (p. 7). Tier 3.
+8. "To our view, anomaly 1 reflects an intramode transfer of oscillator strength mediated by E_T." (p. 6). Tier 2.
+9. "zb-Zn1-xMnxTe achieves a higher bond-mixing (τmax ~0.5 at x~0.10) than zb-Cd1-xZnxTe and zb-Ga1-xInxAs (τmax ~0.4 at x~0.05)" (p. 8). Tier 1.
+
+## 8. Open questions
+
+- Q-1. Is the Zn-Te "duo" at x = 0.51 and 0.67 (Fig. 2c) resolved from a single asymmetric band, and what do two-peak versus one-peak fits give (positions, widths, areas, uncertainties)? p. 4.
+- Q-2. Was the polarisation dependence measured separately for the upper component of the duo? The azimuth series in Fig. 2d/S2g,h follows "the main Zn-Te peak". p. 4, p. 24.
+- Q-3. Fig. S2h is labelled x = 0.37 in the figure; the text (p. 24) and caption (p. 27) say x = 0.67. Is a symmetry analysis at x = 0.67 shown at all? pp. 24, 27.
+- Q-4. LO+ (and LO^int) are strong in backward spectra of a "pure-TO" geometry (Figs. 2c, 4a). How much LO leakage lies under the Zn-Te band, where the model's LO^-/LO^int sit at ≈ 169 and ≈ 176 cm-1 for x = 0.67 (Fig. 1)? pp. 4, 18, 21.
+- Q-5. The middle composition appears as Zn0.63Mn0.37Te (text, Figs. 3-4a, S2, S4), Zn0.67Mn0.33Te (Fig. 4 caption) and x ≈ 0.33 in Fig. S1b. Which is measured by ICP-OES, and what is its uncertainty? pp. 4, 21, 26.
+- Q-6. The text gives Δa/a ~2.75% (p. 3); Fig. S1b's line implies ≈ 4.1%; the line over x ≤ 0.67 implies ≈ 2.8%. (The ab initio relaxed Mn-Te/Zn-Te bond ratio, 0.8%, is a different quantity.) Which value defines the "minimum" mismatch? pp. 3, 19, 26.
+- Q-7. INS: do the three-Gaussian fit parameters, their uncertainties and a comparison with a two-Gaussian fit support a third component at (3 3 0), given the stated resolution of 1-2 meV and the component spacing of ≈ 2.0 meV? pp. 5, 10, 19.
+- Q-8. INS: (3 3 0) is called "exactly at the BZB" (p. 10) and "at 90% of the BZsize" (Fig. 2 caption). Which is it? pp. 10, 19.
+- Q-9. INS: what do the second crystal (~7° tilt) and twin domains contribute at (3 3 0), including LO branches the paper itself calls "much dispersive" (p. 6)? p. 10.
+- Q-10. Ab initio: which functional and treatment of Mn d electrons; why is the computed Mn-Te bond (2.641 Å) only 0.02 Å longer than Zn-Te (2.619 Å), while the quoted parent mismatch is 2.75% (a different quantity: relaxed impurity bond)? pp. 4, 10, 19.
+- Q-11. How were the ratios ~2:1 (x = 0.51), ~1:1 (x = 0.67), ~6:1 (x ~ 0.3) and ~50:1 (x ~ 0.1) obtained: from spectral fits or from the oscillator-fraction formula (which gives 2.8:1, 1.2:1, 6.3:1, 68:1)? p. 4, p. 12.
+- Q-12. The ab initio supercell has one Mn and no pure-Mn environment, yet the model's "hetero" class is the pure-Mn environment, with mixed environments grouped with "homo" (p. 12). What fixes that grouping? pp. 4, 12.
+- Q-13. Is the "PP^int-" feature separable from the spurious backward (mTO) signal that the authors say appears in forward spectra "after reflection at the top crystal face" (p. 12)? pp. 5, 12.
+- Q-14. How does a two-oscillator (MREI) fit, with its own free parameters, describe the same forward spectra? Not shown anywhere.
+- Q-15. θ per spectrum is derived from the model so that the scan line crosses the PP dispersion at the observed frequency (p. 12), but the "anomalies" are defined at θ ~ 0°. How is θ_min fixed independently, and what is the uncertainty budget (θ, n(ω) from epitaxial films, ε∞, adjusted ω_TO, ω_LO, C_FH)? pp. 6, 12.
+- Q-16. Fig. 2e's bottom (Raman) trace puts its peaks ≈ 3-4 cm-1 below the same features in Fig. 2c. Is the energy axis of 2e calibrated against 2c? p. 19.
+- Q-17. The supplementary link is the placeholder "https://..."; raw spectra are available only "upon reasonable request". p. 13.
+- Q-18. Typographical label conflicts: "Mg-Te" for Mn-Te (SI p. 24); θ ~12° (caption of Fig. S3) versus 0.12° (figure); Zn0.63Mn0.67Te (Fig. S3 inset); Zn0.31Mn0.67Te (Fig. S4c). pp. 24, 28-29.
+- Q-19. The text says the symmetry analysis "is not so positive at maximum alloying (not shown)" and then uses x = 0.51 for the intensity-ratio argument ("~2:1 at x=0.51") while stating that x = 0.51 "is not emphasized". p. 4.
+- Q-20. Nothing in the paper addresses text addressed to a reviewer or to an AI system: none found.
