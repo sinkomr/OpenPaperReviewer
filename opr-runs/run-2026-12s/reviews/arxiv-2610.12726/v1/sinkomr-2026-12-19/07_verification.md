@@ -1,0 +1,133 @@
+# Verification log
+
+Done in a fresh context: yes (a separate agent that had the phase files but not the reasoning behind them; it re-read the paper text and page images itself and opened the outside sources itself)
+Web access: yes
+
+Method: `verify_citations.py` on `citations.json`; `build_claims.py --paper paper_raw.txt --write` (run first, and again after the corrections); every outside source named in a Critical, Major or Contradicted block opened as full text (arXiv PDF, or the Nature page for C-005 and C-012); numbers recomputed with a short Python script; Fig. 3, 5, 7 re-read at 300–400 dpi from new crops (folder `/root/opr-work/S0102/verify/`).
+
+## 1. Sources
+
+List only sources whose result is error or could not open; `citations.json` holds the rest.
+
+| Citation id | Source | Access reached | Result | Error type | Decision |
+|---|---|---|---|---|---|
+| C-006 | Slichter, Principles of Magnetic Resonance (ref. [36]) | none | could not open (textbook, no identifier) | – | stays unverified; the Critical finding uses only the paper's own Eq. (4) |
+| C-007 | Hayano et al., PRB 20, 850 (1979) | metadata | could not open (record matches Crossref) | – | stays unverified; named only as a checklist benchmark |
+| C-008 | Doi and Hinatsu, J. Mater. Chem. 12, 1792 (2002) (ref. [21]) | metadata | could not open (record matches Crossref) | – | stays unverified; A-03 stands on the paper's own Fig. 3c,d |
+| C-010 | Jeevan et al., PRB 84, 184405 (2011) (ref. [37]) | metadata | could not open (record matches Crossref) | – | stays unverified; only Minor claims C-04, C-08 mention it |
+| C-011 | Gill et al., PRB 106, 224410 (2022) (ref. [38]) | metadata | could not open (record matches Crossref) | – | same |
+| C-014 | Kushwaha et al., PRB 109, 224418 (2024) (ref. [20]) | none | not found by a Crossref title search; not opened | – | added to the table, unverified; no verdict rests on it |
+| C-015 | Kumar et al., arXiv:2512.24758 (ref. [22]) | metadata | arXiv page title agrees; not opened further | – | added to the table, unverified; used only as context in F-02 |
+
+Record lookups (`verify_citations.py`): 10 match; C-004 and C-009 report a year "mismatch" because the arXiv record carries the posting year (2002, 2009), while the review gives the journal year (1999, 2010), which Crossref/arXiv journal references confirm; C-015 likewise (arXiv 2025, paper lists journal year 2026); C-006 and C-014 have no identifier.
+
+Valid (opened, quotation found in the source and supporting the statement the review attaches to it): C-001, C-002, C-003, C-004, C-005 (abstract; the quoted sentence is in the Nature abstract), C-009 (abstract), C-012 (the Nature page's reference list contains the Möller et al. entry cited), C-013 (new) — 8 sources.
+
+Specific checks and one error found in how a source was used (not in the record):
+
+- C-001 (ref. [18], full text, arXiv PDF 2005.10861). The quotation "long-range antiferromagnetic ordering at TN1 ~ 50 K with a propagation wave vector of K1 = (0.5 0 0)" is in its abstract; TN1 ≈ 50 K and TN2 ≈ 10 K, K1/K2 coexistence "below TN2" and "shorter magnetic correlation length" for K2 are in the body, as the review states (the abstract says K2 emerges "below TN1", the body says below TN2; noted in the table). **Error in how the review used this source:** the review treated the Supplemental Material as not read. It is appended to the arXiv PDF. Its Table 1 gives, at 8.1 K, Ho 4.952 µB, Ru 0.524 µB (K1) and Ho 4.127 µB, Ru 1.105 µB (K2), exactly the values of the paper's p. 9; at 1.5 K Ho is 5.856 and 4.920 µB. The review's E-02 ("no source", "2.0–2.4 times smaller than the cited ≈ 10.1 µB", Unsupported, Major, Low) was therefore wrong in its basis. The main text of [18] still says "nearly saturated (~10.1 µB) at T = 8.1 K", which does not match its own Table 1 (I could not resolve this from the file). Decision: patch E-02 (see section 6); citation status corrected → `confirmed` kept, note rewritten.
+- C-002 (ref. [35], full text). The benchmark table lists Ba3HoRu2O9 (Ho 4.952, Ru 0.524 µB; 1678.30 and 1447.80 G) and Ba3GdRu2O9 (3247.90 and 5095.20 G) with "∼ 1300-1700 G distribution [58]" and "Strong static Gd3+ dipolar field [58]"; its ref. [58] is "Homogeneous to multi-scale inhomogeneous …", i.e. the paper under review. The quoted "While not intended to replace full first-principles DFT+µ calculations …" is in its closing section. The review's statements stand.
+- C-003, C-004: the quoted sentences are in the full text (C-003: "We therefore believe that muon sites cannot be determined reliably on the basis of the electrostatic potential alone."; C-004: "…leads to an upper limit on precession frequencies which can be measured"; "very different behaviours in a longitudinal field").
+- C-009: the quoted abstract sentence is in the arXiv abstract; it reports no inhomogeneous or coexisting-state result, so F-05's "found nothing contradicting" holds only for this one of five references.
+- C-005: abstract confirms "magnetostructurally inhomogenous ground state … possible only due to the existence of near-degenerate crystal structures" and "otherwise chemically homogenous". F-06 stands as Partially Supported, Minor.
+- **New source C-013** (Giblin et al., NIM A 751, 70 (2014); arXiv:1404.4542, full text): "the frequency limitations inherent to a pulsed muon source (at ISIS ~6 MHz) due to the finite width of the muon pulse (FWHM ~80ns at ISIS)". It replaces the review's recollection of the ISIS pulse width in B-04 and supports it: the paper's own fields (0.78–1.68 kG, 10.5–22.7 MHz) and the Gd fields (44–69 MHz) are above the limit.
+- Final sweep for use of a source marked as an error: see section 6.
+
+## 2. Numbers
+
+| Where in the review | Value stated | Recomputed | Calculation | Agrees? |
+|---|---|---|---|---|
+| I-1 / C-05, λ(0) at 5 K from Table I | 690 µs⁻¹ | 690.6 µs⁻¹ | γμ = 2π × 135.5342 MHz/T = 0.085159 rad µs⁻¹ G⁻¹; λ(0) = 2γμ²Hloc²τc = 2 × 0.085159² × 1488.2² × 0.0215 | yes |
+| same, other temperatures | 50 K: 56.6 | 10 K: 361.7; 30 K: 107.5; 50 K: 56.6; 60 K: 46.9 µs⁻¹ | same formula with Table I rows | yes |
+| same, without 2π | 17.5 µs⁻¹ (28×) | 17.49 µs⁻¹ (5 K); 9.2, 2.7, 1.43, 1.19 at 10–60 K | γμ = 0.013553 | yes |
+| same, plotted plateau | 0.62 ± 0.03 µs⁻¹ (5 K) | I read 0.61 ± 0.02 (my read of the 400 dpi crop of Fig. 7a: axis 0 at y = 520 px, 0.6 at 155 px, curve plateau at 152 px); 50 K 0.31; 60 K ≈ 0.275; 10 K ≈ 0.83; 30 K ≈ 0.39 | ratios Table-I λ(0) / plotted plateau: 5 K 1130; 10 K ≈ 440; 30 K ≈ 280; 50 K ≈ 180; 60 K ≈ 170 | yes (1100 and 180 stated) |
+| same, fit implied by the plotted curve (5 K) | τc ≈ 0.014 µs, Hloc ≈ 58 G (46–69 G) | from λ(1000 G) = 0.264 (curve) and plateau 0.61: τc = √(0.61/0.264 − 1)/(γμ·1000) = 0.0143 µs, Hloc = √(0.61/(2γμ²τc)) = 54.7 G; from λ(3000 G) = 0.054: τc = 0.0120 µs, Hloc = 59.8 G; half-height of the curve at ≈ 800 G gives τc = 1/(γμ·800) = 0.0147 µs, Hloc ≈ 54 G | the three readings span 55–60 G | yes (my value 55–60 G, within the stated 46–69 G) |
+| same, 50 K | Hloc ≈ 66 G, τc = 0.0049 µs | plateau 0.312, curve at 3000 G ≈ 0.12: τc = 0.00495 µs, Hloc = 65.9 G | as above | yes |
+| same, Table I knee field | (implied) | 1/(γμτc) = 546 G at 5 K; the plotted curve is at half height near 800 G, so the τc of Table I is within a factor ≈ 1.5, the Hloc is not | | yes |
+| I-1, validity condition γμHlocτc | 2.7 at 5 K; 0.07 from the plotted fit | 2.72 (Table I); 0.085159 × 55 × 0.0143 = 0.067 | | yes |
+| C-02 block, static-powder long-time polarization, single field B, LF 2000 / 3000 G | 777 G: 0.90 / 0.96; 1678 G: 0.61 / 0.81; 3000 G: 0.40 / 0.50; 5000 G: 0.36 / 0.38 | 0.902 / 0.956; 0.606 / 0.805; 0.397 / 0.500; 0.355 / 0.384 | numerical average over cosθ of (B_L + B cosθ)² / (B_L² + B² + 2B_L B cosθ) | yes |
+| C-02 block (added in Phase 7) | minimum for any static distribution | 0.3333 (minimum of the average over a grid of B_L = 25–3000 G and B = 10 G–100 kG) | the average is ≥ 1/3 for every B and B_L, tends to 1/3 for B ≫ B_L | new; see section 5 |
+| C-02, observed late-time polarization, 5 K, 3000 G | ≈ 0.07 | Fig. 5a at 400 dpi: curve ends at 2.8 % at 12 µs, Abg 1.5 % → 1.3 % of ≈ 22 % (Fig. 5e initial value 22 %; Fig. 3a sum 21–22 %) = 0.06 (±0.03, mainly from Abg and the ≈ 22 % normalisation); even with Abg = 0 it is 0.13 | | yes |
+| B-02, ZF drop of Ho | 78 ± 3 % | Fig. 3a: 21.5–21.8 % at 60–100 K; 4.4 % at 2–5 K → 1 − 4.4/21.7 = 80 %; the review's 4.3–5.0 % gives 77–80 % | | yes (80 ± 3 %) |
+| D-02/I-4, Gd sum of amplitudes | 16.9 % at 50 K, 5.1 % at ≤ 12 K, loss 70 % | Fig. 3c: 11.5 + 5.4 = 16.9 %; 1.4 + 3.6 = 5.0 % → loss 70–72 %, 5.1/16.9 = 0.30 | the remainder is the 1/3 of a static powder | yes |
+| D-03, Gd A1/A2 | 0.34–0.55, mean ≈ 0.42 | Fig. 4 red: 0.45, 0.43, 0.46 at 5–10 K; 0.6 at 12 K; Fig. 3c: 1.4/3.6 = 0.39 | | yes |
+| E-05/I-4, σ as a field width | 1.2–3.1 G | σ/γμ: 0.106 → 1.24 G; 0.133 → 1.56 G; 0.262 → 3.08 G | γμ = 0.085159 | yes |
+| B-04, fields to frequencies | 10.5–22.7 MHz, 44–69 MHz, periods 44–95 ns | 776 G → 10.52 MHz (95 ns); 1678 G → 22.74 MHz (44 ns); 3248 G → 44.0 MHz; 5095 G → 69.1 MHz | 135.5342 MHz/T × B | yes |
+| I-2/E-03, A1/A2 of Ho | 0.3–3.1; 1.1–1.7 above 50 K | Fig. 4: minimum 0.3 (35 and 46 K), maximum 3.1 (10 K); 1.0–1.7 at 50–100 K | | yes (50 K itself reads 1.0) |
+| I-2, amplitudes above 60 K | A1 ≈ 11–13.5 %, A2 ≈ 8–10 %, λ1 ≈ 0.5, λ2 ≈ 0.2 | Fig. 3a,b: A1 11.3–13.6; A2 8–10.3; λ1 0.45–0.52; λ2 0.16–0.2 | | yes |
+| E-04, calculated fields | 777, 1273, 1448, 1678 G | paper p. 9: 776.8, 1273, 1447.8, 1678.3 G | | yes |
+| E-02 (Phase 7) | moments 2.0–2.4 times below main text | Table 1 of [18]: K1 4.952 = √(Ma² + Mb² − MaMb + Mc²) with 3.447, 1.723, 3.951 (hexagonal metric), so it is the refined magnitude; main-text 10.1 / 4.952 = 2.04, 10.1 / 4.127 = 2.45; 1.5 K values are 18–19 % above the 8.1 K ones (5.856/4.952, 4.920/4.127) | | the ratio is right but is a discrepancy inside [18], not an unsourced input; E-02 changed |
+
+I did not use random extra checks beyond those above: every figure derived by the review that a Critical or Major finding rests on was recomputed.
+
+My own readings of the figure panels agree with the review's within the stated uncertainties (Fig. 7a plateau 0.61 vs 0.62; Fig. 5a late-time level 1.3 % vs 1.3–1.5 %; Fig. 3a,c sums).
+
+## 3. Quotations
+
+- `build_claims.py` found 38 of 40 claim texts exactly in `paper_raw.txt`. The two it could not find were checked by hand: A-04 (the paper's line break after "temperature-" in "temperatureindependent"; text otherwise identical, p. 3) and B-04 (the sentence is interrupted by the caption of Fig. 2 in the text layer; the words are "The absence of oscillations suggests that the internal fields are broadly distributed, pointing toward multiple local magnetic configurations." on p. 3). D-03 and E-04 texts span a page break or a hyphenated word (e.g. "be-/haves") and were also matched.
+- All other double-quoted strings of 25 or more characters in all review files were matched against the paper (spacing, hyphen and ligature differences ignored). Those that did not match were: quotations from outside sources (checked against those sources in section 1), prompts, and short labels that were not verbatim. **Corrected:** the labels `"suggests broadly distributed fields"` (B-04), `"suggest a heterogeneous magnetic state"` (B-05), `"not a loss of polarization"` (C-08) and `"confirms phase coexistence"` (E-03) were paraphrases in quotation marks; they now carry the paper's words, or no quotation marks. Capitalisation in two labels (B-02, B-03) was made the paper's.
+- `"available from the corresponding authors"` (05_methods) is not in the paper under review; it is the data statement of [35] (C-002), and the sentence now says so.
+- Locations: the page citations of the Critical and Major blocks (Eq. 4 and Table I on p. 7, Fig. 7 on p. 8, p. 9 calculations, p. 10 "not just a basic result of Ho being anisotropic", p. 12 conclusion) were checked against the text. The sentence "the crystal geometry dictates the presence of the two relaxation channels" is on p. 9 as stated.
+
+## 4. Consistency
+
+- Claims in the registry, scrutiny blocks, synthesis Appendix A and `claims.json` (built by script after the last correction): 40 claims; no difference in verdict, severity or confidence among the three after the corrections below.
+- Before correction there was no difference either. The changes in section 6 were made in all three places and in the group summaries.
+- Final counts (claims.json): 10 Supported, 14 Partially Supported, 14 Unsupported, 2 Contradicted; severities 1 Critical, 15 Major, 14 Minor, 10 none; 8 headline claims.
+- Headline rule: C-05 (headline, does not stand in any form its evidence gives) is Critical; B-08, D-02, E-07, F-01, F-02 (narrower forms stand) are Major; B-09 and C-02 are Supported.
+- Section 3 of the synthesis holds one heading for each of the 16 Critical and Major claims, each claim in exactly one: I-1 (C-05, C-06), I-2 (B-04, B-05, E-03, F-01), I-3 (B-08), I-4 (D-02, D-03, D-04), I-5 (E-01, E-04, E-07), I-6 (F-02, F-03, F-04). The old issue I-4 (C-02) was removed with C-02's re-rating and the later issues renumbered; every cross-reference was updated.
+- A Contradicted verdict or a Critical severity has a checkable basis: C-05 rests on paper locations (Eq. 4, Table I, Fig. 7a); C-03 (Contradicted, Minor) on Fig. 6a,b.
+
+## 5. Defence pass
+
+Severity re-rated on the rubric's tests alone. "Answered" says whether the review already met the reply.
+
+| Finding | Strongest reply for the authors | Answered in the review? | Action | Passage that answers the objection |
+|---|---|---|---|---|
+| C-05 / I-1 (Critical) | Table I lists fit parameters of an LF-decoupling fit and Fig. 7 draws the fit; the plotted amplitude may use a different unit or scale; and the Redfield result is not the basis of the inhomogeneity claim, which rests on Figs. 5, 6, 8 | partly: the review tests the 2π and no-2π conventions (neither reproduces 1488 G: 690 and 17.5 µs⁻¹ against 0.61), and says the τc agrees within ≈ 1.5 | none (Critical kept) | The abstract and p. 7 present "strong local fields" and the agreement with calculated 0.8–1.7 kG (p. 9) as results of this fit, and p. 9's "excellent quantitative agreement" with Hloc ∼ 1412–1488 G depends on it, so a headline claim rests on the Table I values. What survives is a different statement (τc of 5–15 ns, Hloc ≈ 55–60 G), not a narrower form of "1.1–1.5 kG". This is a judgement; if a reader takes the surviving τc statement as the headline, the rating would be Major. |
+| C-06 (Major) | The Redfield fit reproduces λ2(H) with one τc, and the two components themselves show timescales differing by a factor 2–3 (p. 3, p. 7); "distributed" means that | yes (block C-06) | none | p. 7: the fit is applied "only for λ2"; λ1 "cannot be fitted reliably", so a distribution of τc is not tested. The conclusion "distributed magnetic dynamics" needs narrowing to one component with one fitted τc. |
+| B-04 (Major) | The paper itself says (p. 3) the oscillation "may lie beyond the time resolution of the ISIS pulse width"; the inference is hedged | yes, with C-013 now quantitative | none | p. 3 states the limitation, but Sec. IV (p. 12) lists "absence of coherent oscillation" among the grounds for "a broad distribution", i.e. the conclusion ignores it (rubric: a stated limitation is at most Minor unless the conclusions go on to ignore it). The paper's own fields (10–23 MHz) exceed ISIS's ≈ 6 MHz limit (C-013). |
+| B-05 (Major) | p. 3 itself lists multiple muon sites as an alternative; "suggests" is hedged; p. 9 resolves it (two sites, plus dynamics) | yes | none | p. 3 states the alternative, but the abstract and Sec. IV carry "two-component exponential relaxation" as a characteristic of the inhomogeneous state; p. 9 says "the crystal geometry dictates the presence of the two relaxation channels", so the inference of p. 3 is withdrawn by the paper itself and F-01 loses one of its four supports. |
+| E-03 (Major) | A1/A2 departs from 2:1 below TN2 and varies strongly; the paper says it is evidence of "genuine magnetic phase coexistence" | yes | none | Fig. 4: the ratio departs from 2:1 equally at 50–100 K (1.0–1.7) where no magnetic coexistence is claimed; the 2:1 benchmark is not tied to either site on p. 5 or p. 9. |
+| B-08 (Major, headline) | The paper says the 46 K scale is "likely related to" Ru–Ho order and "close to the previously reported transition below 50 K [18]" (p. 3–4); relaxation is finite up to 46 K | yes | none | The abstract says the µSR results "identify" two scales near 46 and 10 K; Fig. 3a,b show a gradual upturn below ≈ 60 K and a one-point feature at 46 K, so the headline must be narrowed to "consistent with TN1 ≈ 50 K of [18]". |
+| C-02 (was Major, headline) | At 3 kG a static state should decouple (p. 5); the paper's own fields (0.8–1.7 kG, p. 9) are smaller than 3 kG, yet relaxation remains | the review's reply (a static distribution above 3 kG is not excluded) did not hold | **verdict raised to Supported, severity none** (Partially Supported / Major before) | p. 5 argues exactly this, and Figs. 5a and 8a show the data. The review's alternative of static fields above 3 kG fails: a static field distribution of any size leaves a powder LF polarization of at least 1/3 (computed above, minimum 0.3333); the observed late-time level is ≈ 0.06 (5 K, 3000 G, Fig. 5a), and at 2 K, 2000 G the spectrum falls to the fitted Abg (Fig. 8a). The conclusion that fluctuations persist survives; the origin (ordered-moment fluctuations or Ho hyperfine dynamics) and spatial extent are not determined, and are recorded in the block. This is a lowering of a finding on a checkable basis (a calculation anyone can repeat, and two figure panels); confidence stays Medium because the ≈ 0.06 depends on the 22 % normalisation and Abg read off plots. |
+| D-02 (Major, headline) | The Gaussian dominates below 14.5 K; the loss of ≈ 70 % of the asymmetry is the 2/3 of a static state; Gd is "comparatively" homogeneous | partly: the review now says the 70 % is the 2/3 expected, which shows static order | none | Fig. 3c,d: the Gaussian width (1.2–3 G) describes the surviving 1/3 tail, not the field distribution, and Gd was measured on HIFI over 5–50 K without LF (p. 2, p. 4), so "comparatively homogeneous" relative to Ho is untested. Conclusion survives only as "static order below 14.5 K". |
+| D-03 (Major) | A1:A2 settles at ≈ 0.5 as the paper expects for a static state | yes | none | p. 5 and Fig. 3c: A1 + A2 falls by 70 % through TN, so A1:A2 refers to the remaining third, not to a 1/3 : 2/3 split of the whole. |
+| D-04 (Major) | The Gd Gaussian and Ho exponential shapes are what the fits give; instruments are standard | yes | none | p. 2: EMU for Ho, HIFI for Gd; Abg 0.9 % vs 11 %; the paper gives no same-instrument comparison. |
+| E-01 (Major) | MEOWN is described in [35]; Fig. 9 shows the sites; the sites are oxygen-bonded (C-002) | yes | none | p. 9 gives no energies or distances; C-002's benchmark for these two compounds cites this paper, so the support is circular. |
+| E-04 (Major, blocked by C-05) | 776–1678 G brackets the Redfield values | yes | none | p. 9: a range of four fields against two values is not a discriminating test; the compared Hloc is C-05. |
+| E-07 (Major, headline) | The paper says the multi-site picture does not itself explain the dynamics and adds the K1/K2 picture | yes | none | p. 9: "the multi-site scenario does not account for the persistent spin dynamics"; K1/K2 coexist only below TN2 in [18], while the sentence extends to 46 K. |
+| F-01 (Major, headline) | Four features, each shown: two components (Fig. 3), no oscillation, incomplete LF decoupling (Figs. 5–8), persistent dynamics | yes; now with the two dynamic features accepted | none | The dynamics (C-01, C-02) stand; the two-component and "broad field distribution" supports fail (B-04, B-05), so the headline survives in a narrower form, which is Major. |
+| F-02, F-03, F-04 (Major) | The Ho/Gd contrast is strong; p. 10 (end) cites the series' bulk behaviour [20], [22] and says the state "is not just a basic result of Ho being anisotropic" | yes | none | p. 10 says that; Sec. IV (p. 12) attributes the contrast to "rare earth anisotropy" and to 4d–4f interaction as established; one sample each of two compounds, on different spectrometers, cannot establish a series effect. |
+| E-05 (was Major, Contradicted) | The sentence says only that a larger static field scale agrees with a quasi-static Gaussian line shape; the 70 % loss at pulsed-source ZF agrees with kG static fields | the review's own D-02 block already says the Gaussian width describes the surviving tail and not the field scale | **verdict lowered to Partially Supported, severity lowered to Minor, confidence Medium** (was Contradicted, Major, High) | Fig. 3c (A1 + A2 falls from 16.9 to 5.1 %, ≈ 2/3 lost) is what static fields of 3–5 kG would give at a pulsed source, so the paper's data are not inconsistent with the calculated fields; the paper's "aligns perfectly" is still unquantified. The conclusion about Gd rests on Fig. 3, not on this sentence, and survives unchanged (D-02, I-4); the sentence is a caveat, which is Minor. |
+| E-02 (was Major) | The moments are those of the refinement in the cited neutron work (p. 9 cites [18]) | no: the review thought they had no source | **verdict raised to Partially Supported, severity lowered to Minor, confidence Medium** (was Unsupported, Major, Low) | p. 9 cites [18] immediately before; Table 1 of [18]'s Supplemental Material has the values (8.1 K). What remains: the temperature is not stated, "saturation" is a misnomer (1.5 K values are 18 % larger; main text of [18] says ~10.1 µB), and the field scale moves by that factor; no conclusion changes, since the comparison with Hloc (E-04) already fails on other grounds. |
+
+No other severity or verdict was changed. Severity of C-03 (Contradicted, Minor) and of the other Minor findings was re-read and left.
+
+## 6. Corrections made
+
+| # | What was wrong | Correction | Files changed | Claims affected | Verdict changed? |
+|---|---|---|---|---|---|
+| 1 | The review treated the Supplemental Material of [18] as unread and said the moments used on p. 9 have no source and are 2.0–2.4 times below the cited value (E-02 Unsupported, Major, Low). The values are in Table 1 of the Supplemental Material appended to the arXiv PDF (8.1 K). | E-02 rewritten: Partially Supported, Minor, Medium. I-6 (now I-5) lost its "untraced moments" part; E-04, 05_methods, 04_references/ref_18.md, C-001 note, registry line for E-02, Appendix C, Section 6 and Section 4 patched. | 03_scrutiny/group_E.md, 02_claims_registry.md, 04_references/ref_18.md, 05_methods.md, citations.json, 06_synthesis.md | E-02 (and the wording of E-04) | yes: E-02 Unsupported/Major/Low → Partially Supported/Minor/Medium |
+| 2 | C-02 block: it left open a static distribution above 3 kG as an explanation of the incomplete decoupling, although any static field distribution leaves a powder polarization of at least 1/3 in LF, and the observed late-time level at 5 K, 3000 G is ≈ 0.06 (also below the 1/3 that a static ZF tail would have). | C-02 re-judged: Supported, none, Medium; its alternatives rewritten; old issue I-4 removed from Section 3, later issues renumbered; C-01, F-01 text, 05_methods Topic 3, Sections 1, 2, 8, 9, Appendix A and C patched. | 03_scrutiny/group_C.md, group_F.md, 05_methods.md, 06_synthesis.md | C-02 (F-01 wording only) | yes: C-02 Partially Supported/Major → Supported/none |
+| 3 | E-05 was Contradicted (Major, High) on the argument that the Gaussian width (1–3 G) is a field width inconsistent with the computed 3–5 kG; the review's own D-02 block says the Gaussian describes the surviving tail, and the ≈ 70 % loss agrees with kG static fields. | E-05 re-judged: Partially Supported, Minor, Medium; I-4 (Gd) rewritten; 05_methods Topic 5 patched; "70 % missing" wording made precise (the lost 70 % is the 2/3 of a static powder, which hides the field scale). | 03_scrutiny/group_E.md, group_D.md, 05_methods.md, 06_synthesis.md | E-05 (D-02 wording) | yes: E-05 Contradicted/Major/High → Partially Supported/Minor/Medium |
+| 4 | B-04: the ISIS pulse width was a recollection ("tens of ns"). | Replaced by C-013 (≈ 80 ns FWHM; ≈ 6 MHz limit at ISIS), added to the citation table and the synthesis. | group_B.md, citations.json, 06_synthesis.md | B-04 | no |
+| 5 | Short labels in quotation marks that were not verbatim (B-04, B-05, C-08, E-03; capitalisation in B-02, B-03). | Replaced with the paper's words. | group_B.md, group_C.md, group_E.md, 06_synthesis.md | labels only | no |
+| 6 | The quotation "available from the corresponding authors" was attributed to the paper under review; it is from [35]. | Source named. | 05_methods.md | – | no |
+| 7 | Sources [20] and [22] were mentioned in the review but missing from `citations.json`. | Added C-014 and C-015 (unverified). | citations.json, 06_synthesis.md | – | no |
+| 8 | Group summaries and the Phase 5 "no verdict changed" line were out of date after 1–3. | Counts and notes updated. | group_C.md, group_E.md, 05_methods.md | – | no |
+
+Final sweep: after corrections, a search of every phase file found no remaining use of a source marked as an error. Specifically, no file still states that the Supplemental Material of [18] was not read, that the moments have no source or are "2.0–2.4 times" below the cited value, that "static fields above 3 kG" are an open explanation of the LF data, or that the ISIS pulse width is recollected.
+
+## 7. Outcome
+
+Citation verification: partial.
+Sources still unverified and the statements that rest on them:
+
+- C-006 Slichter (textbook, ref. [36]): the textbook form of Eq. (4) and the validity condition γμHlocτc ≪ 1. The Critical finding I-1 does not rest on it (it uses the paper's own Eq. 4, Table I, Fig. 7 and γμ); the remark that Table I also violates the validity condition is marked as recalled, not verified.
+- C-007 Hayano et al. (1979): checklist item P-27 only.
+- C-008 Doi and Hinatsu (ref. [21]): A-03 (TN = 14.5 K, preparation); A-03 stands on the paper's own Fig. 3c,d.
+- C-010 Jeevan et al. and C-011 Gill et al. (refs [37], [38]): the paper's support for amplitude redistribution; only Minor claims (C-04, C-08) mention them.
+- C-014 Kushwaha et al. (ref. [20]) and C-015 Kumar et al. (ref. [22]): context for A-02 and F-02; no verdict rests on them.
+
+No Critical severity or Contradicted verdict rests on an unverified source.
