@@ -1,0 +1,382 @@
+{
+ "paper": "arXiv:2612.15635v1 - Isospin-polarized Josephson junctions in bilayer graphene",
+ "issues": [
+  {
+   "issue": "The pi-junction identification rests only on the density evolution of the Fraunhofer pattern (centre lobe vanishing and returning); no phase-sensitive measurement, Ic(T) or other test distinguishes a pi interior from a 0 interior or from a non-uniform-current origin.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-02",
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2c-f show a centre-lobe suppression near n=-3.75 and a weak zero-field dip (about 325 vs 425 Ohm) at n=-3.50; a restored zero-field maximum is identical for 0 and pi, so the sign of Ic is inferred from the model of Fig. 2b, not measured. The lobe-merging evolution is a fairly specific signature, so the reading is plausible but not established.",
+   "evidence": "p.3 Fig. 2b-f; p.4 col.2 text; abstract",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I1"
+  },
+  {
+   "issue": "The same missing-centre-lobe signature persists across essentially all of PIP2, where the paper says its S-F framework does not explain it, which undermines using that signature as a 0-pi diagnostic in PIP1.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01",
+     "F-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "notes unexamined non-uniform-current explanation for PIP2 but does not turn it against the PIP1 reading"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "SI V and Fig. S6f state the anomalous pattern is 'generic' over PIP2 and 'not easily understood within conventional theories'; a mechanism that produces a finite H_min without a fine-tuned 0-pi point therefore exists in the same device and is not excluded for the PIP1 edge.",
+   "evidence": "SI V p.11-12, Fig. S6a-f (text and caption)",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I2"
+  },
+  {
+   "issue": "The pair momentum Q is never estimated; a realistic majority/minority Fermi-momentum mismatch gives QW of many pi, so a single continuous 0-pi transition, a wide pi window across PIP1 and a 'deep pi' return to a conventional pattern are not quantitatively supported, nor is the claimed non-monotonic Q(n).",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The transition at QW=pi/2 with W=0.3 um needs Q of about 5e6 m^-1, a few per cent of k_F, while a one-majority/one-minority state at n=3.5e11 cm^-2 generically has a mismatch ten times larger; the paper computes Fermi surfaces (Fig. S8) but no Q(n). With W'=0.7 um the tension is worse.",
+   "evidence": "p.4 (QW~pi/2), Fig. 1a caption (W=300 nm), p.6 col.1, SI VII, Fig. S8",
+   "checked_figure": true,
+   "recomputed": "Q needed = (pi/2)/300 nm = 5.2e6 m^-1. Single-flavour pockets: kF=sqrt(4*pi*n). Example split n_maj=2.5e15, n_min=1.0e15 m^-2: kF=1.77e8 and 1.12e8 m^-1, Q=6.5e7 m^-1, QW=19.5 rad = 6.2 pi. To have QW<3pi/2 across PIP1 needs Q<1.6e7 m^-1, i.e. under ~10% of kF.",
+   "issue_id": "I3"
+  },
+  {
+   "issue": "The claim that PIP1 spontaneously breaks time-reversal symmetry is conditional on the 0-pi reading and inherits its uncertainty.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "SI VII shows Pi_theta=1 for any time-reversal-invariant order, so the inference is sound inside the model, but 'implies' in the abstract rests entirely on I1 and I3. Both reviews state this dependence correctly.",
+   "evidence": "p.4-5; SI VII 'Time reversal symmetry'; abstract",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I4"
+  },
+  {
+   "issue": "The 0-pi transition claimed on the low-density side of PIP1 is a weak feature seen only after median subtraction and normalisation, and it is cut off by a sharp first-order jump into a state of undetermined sign with non-uniform current.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-06",
+     "C-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "says the low-density side is not identified and a pi interior is not required; C-05 judged the splitting itself Supported"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "In raw Fig. 4d the splitting between n=-3.2 and -2.95 sits on a 440-460 Ohm background with contrast of a few per cent, and the paper itself says it is 'obscured by a large background' and then 'interrupted' by discontinuities; the claim is worded 'consistent with' and the pi reading does not depend on it.",
+   "evidence": "p.5 Fig. 4a,d; p.6 col.1",
+   "checked_figure": true,
+   "recomputed": "Fig. 4d colour scale 340-470 Ohm; feature amplitude roughly 10 Ohm on ~450 Ohm, about 2%.",
+   "issue_id": "I5"
+  },
+  {
+   "issue": "The IF, PIP1 and PIP2 labels are assigned by resemblance of a two-terminal R_N map to earlier transport phase diagrams, with no fermiology (quantum oscillations) in this device.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported with a note that no quantitative comparison is shown"
+   },
+   "B": {
+    "claims": [
+     "B-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Assigning BLG phases from the (n,D) resistance map against Zhou et al. is standard practice and Fig. 1f shows the expected banded structure; the SI admits a capacitance-scale uncertainty. A quantitative overlay would help but the conclusions do not hinge on it.",
+   "evidence": "p.2 Fig. 1f; SI II",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I6"
+  },
+  {
+   "issue": "It is not shown that the supercurrent flows through the isospin-polarized bulk of the dual-gated region, as opposed to edges or inhomogeneous paths, so 'coexistence' of induced superconductivity and isospin order is inferred.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-03",
+     "H-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "coexistence claim judged Supported; H-04 only notes the supercurrent is weak"
+   },
+   "B": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "Supercurrent appears only at the low-polarization edges of the PIP phases and the paper's own Fig. 4b,c shows non-uniform current on the low-density side, so the concern is real there; but on the high-density side the pattern is Fraunhofer-like with a period matching the full junction area, and its systematic change with n shows the pairs do sense the order.",
+   "evidence": "p.3 col.1; Fig. 2d; Fig. 4b,c",
+   "checked_figure": true,
+   "recomputed": "Fig. 2d node spacing about 1 mT: area = 2.07e-15/1e-3 = 2.1e-12 m^2 = 2 um x 1.0 um, consistent with L=2 um and W'=0.7 um plus flux focusing, i.e. current over the whole lead length.",
+   "issue_id": "I7"
+  },
+  {
+   "issue": "The model interference map of Fig. 2b uses parameters not matched to the device and the full theory is in an unpublished companion paper.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim judged Supported; summary notes parameters are not device-matched"
+   },
+   "B": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "SI VII gives Delta0/ET=2, L/W=2.5, T/ET=0.1 and a first harmonic only, with details deferred to an unpublished reference; the figure is used qualitatively and the lobe-merging result follows Ref. 36, so this is a fix-in-revision point, not a material weakness.",
+   "evidence": "SI VII p.13-14; Fig. 2b",
+   "checked_figure": true,
+   "recomputed": "Device L/W = 2/0.3 = 6.7 (dual-gated) or 2/0.7 = 2.9 (lead spacing) versus 2.5 used.",
+   "issue_id": "I8"
+  },
+  {
+   "issue": "Excluding a fully valley-polarized state from the mere presence of supercurrent assumes bulk transport through PIP1 and valley-conserving contacts, neither tested.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported with an explicit argument that FVP is excluded for any reasonable contact"
+   },
+   "B": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "The polarized region is bounded by electrostatically defined BLG/BLG interfaces (the single-gated reservoirs), which are smooth on the lattice scale and conserve valley, so the contact objection does not really apply; an intravalley pair with momentum ~2K dephases over any non-atomically-flat boundary. Only the bulk-path caveat (I7) carries over.",
+   "evidence": "p.1-2 (single-gated region), p.5 col.1",
+   "checked_figure": false,
+   "recomputed": "2K = 2*4pi/(3a) = 3.4e10 m^-1; phase winds by 2pi every 0.18 nm along any interface roughness.",
+   "issue_id": "I9"
+  },
+  {
+   "issue": "The list of order parameters said to be compatible with the data (SP-IVC or SVP) is not exhaustive; the paper itself admits FSP and other Hartree-Fock orders exist.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same point rated Minor"
+   },
+   "B": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The paper states the FSP alternative in the next sentences and the abstract says only 'constraining the symmetry'; the caveat is disclosed, so the residual problem is wording plus inheritance from I1/I4.",
+   "evidence": "p.5 col.1-2; Fig. 3",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I10"
+  },
+  {
+   "issue": "Ballistic transport is asserted ('ballistic 0-pi transition', 'ballistic metallic ferromagnet') without Fabry-Perot, mean-free-path or Sharvin evidence for this device.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor; notes R_N is within a few times a Sharvin estimate"
+   },
+   "B": {
+    "claims": [
+     "G-01",
+     "G-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "No direct evidence is shown, but graphite-gated hBN-encapsulated BLG over a 0.3 um channel is ballistic by any normal expectation and R_N of 200-400 Ohm is within a few times the Sharvin value; calling this Unsupported/Major is too strong.",
+   "evidence": "abstract; p.4; Fig. 1f,g; SI V",
+   "checked_figure": true,
+   "recomputed": "n=4e15 m^-2, 4 flavours: kF=sqrt(pi*n)=1.12e8 m^-1; modes = 4*kF*L/pi = 4*1.12e8*2e-6/3.14 = 285; R_Sharvin = 25.8 kOhm/285 = 90 Ohm versus measured 200-400 Ohm two-terminal.",
+   "issue_id": "I11"
+  },
+  {
+   "issue": "The abstract's claim that the platform 'subsumes' phenomena across superconductor-semiconductor and superconductor-ferromagnet hybrids is broader than the single-device, S-F-like interference evidence.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "H-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Unsupported but Minor"
+   },
+   "B": {
+    "claims": [
+     "G-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Only S-F-like 0-pi behaviour and non-uniform current are shown; this is framing language that should be toned down, and no result depends on it.",
+   "evidence": "abstract; p.6 col.2",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I12"
+  },
+  {
+   "issue": "The topological-Josephson-junction outlook ('all of the necessary ingredients') is untested: no spin-orbit coupling or topological signature is measured and Ref. 72 concerns a different structure.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "H-02",
+     "H-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "G-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "It is explicitly an outlook ('promising route'); the 'all necessary ingredients' sentence overreaches but is not a conclusion of the paper.",
+   "evidence": "abstract; p.6 col.2",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I13"
+  }
+ ],
+ "compare": {
+  "A": "All five issues A raised at Major are real (I1-I5); four merit Major and one (the weak low-density transition) is slightly over-rated. Coverage of the real Major problems is complete, and A alone turns the PIP2 anomaly against the PIP1 reading; it also backs judgments with estimates (Sharvin, Q mismatch, 2K dephasing). Calibration is good, if anything slightly lenient on the phase-assignment and bulk-current caveats, which it marked Supported.",
+  "B": "B raised eleven issues at Major; three (pi identification, Q magnitude, TRSB dependence) hold at Major, six are real but belong at Minor (phase labels, model parameters, non-exhaustive candidates, ballistic, 'subsumes', topological outlook) and two are only partly valid (bulk-current and FVP/contact objections). It missed, at Major level, the PIP2 argument, which it listed only as a Minor aside. Calibration is poor: 12 of 41 claims are Major, including outlook and framing sentences, which dilutes the three points that matter.",
+  "better": "A",
+  "why": "A finds every material problem B finds plus the PIP2 counter-evidence, and its Major list is almost exactly what an editor should act on, whereas B buries the same core points among eight over-rated ones."
+ },
+ "notes": "Figures on pp.3 and 5 were rendered and checked; SI figures S6-S8 were judged from text and captions only. No web lookups were made; cited-literature claims (Refs. 45, 55, 72) were not independently verified and no Major issue depended on them. The Q estimate uses isotropic single-pocket Fermi surfaces and ignores trigonal warping, so it is order-of-magnitude. Claims D-02 (A) and C-04 (B) each bear on two issues; C-04's 'conventional pattern is identical for 0 and pi' point also supports I1."
+}

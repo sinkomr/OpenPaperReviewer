@@ -1,0 +1,551 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "ensure better than 95% polarization purity at the sample position",
+      "location": "Sec. \"Helicity Dependent Polarization Rotation inside 6H-SiC\", p. 5; S4, p. 23-25",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Analyzer scans in Fig. S4.3 support at least 95 % circular purity; the quantity is not defined."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The pump spectrum lay entirely within the Reststrahlen band and the SiC sample thickness was sufficient to suppress the pump transmission to the GaP detector.",
+      "location": "p. 7; S6.2, p. 26",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: S6.2, p. 26",
+        "paper: Fig. 2c, p. 4"
+      ],
+      "summary": "Control and thickness support isolation, but the control data are not shown."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The sensitivity of these detectors was calibrated using the same polarization analysis setup used for the measurements.",
+      "location": "S7, p. 28",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S7.1, p. 27",
+        "paper: Fig. 4b, p. 7"
+      ],
+      "summary": "In-situ Helmholtz calibration gives 10.5 nrad per microtesla, as the text says; the right axis of Fig. 4b implies 14.4, which is unexplained."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "reach a polarization uncertainty of ~5 nrad per point as demonstrated in the data shown in Figure 4, the total acquisition time was ~110 hours",
+      "location": "S3.2, p. 21",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Error bars (3 to 4 nrad on my reading, 5 in the text) are near the 3.3 nrad shot-noise limit and equal the scatter."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Upon photo-excitation a time-dependent polarization rotation signal was observed, peaking at ~3 µrad.",
+      "location": "p. 5; Fig. 3b, p. 6; Figs. S5.1, S9.1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b p. 6",
+        "paper: Fig. S5.1c p. 25",
+        "paper: Fig. S9.1 p. 31"
+      ],
+      "summary": "A few-urad odd signal is clear; its peak differs by up to a factor of two between three figures."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "averaged the measured rotation over these angles to extract the polarization independent component, suppressing contributions from pump-induced linear birefringence and dichroism",
+      "location": "p. 5; S1.3, p. 17; S5, p. 25",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S5.1a,b p. 25",
+        "paper: S1.3 p. 17"
+      ],
+      "summary": "Averaging removes linear birefringence as calculated; a large unexplained helicity-even part remains."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "this could correspond to magnetizations as high as ... 0.3 T",
+      "location": "Abstract; p. 5-6; S2, p. 19",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "3 urad and 19 rad/T/m give 0.16 to 0.3 T depending on the unstated depth."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "or as low as 4 µT",
+      "location": "Abstract; p. 6; S2, p. 18",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [],
+      "summary": "The product of the stated susceptibility and equivalent field is 4 microtesla."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "we observe a colossal polarization rotation inside a driven SiC crystal, similar to what was reported in previous work.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Fig. 3b p. 6"
+      ],
+      "summary": "The 3 urad is shown; \"colossal\" and \"similar\" are not quantified and the pump field is not defined."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "with a fluence of 10 mJ/cm2, above the saturation fluence threshold",
+      "location": "Fig. 3 caption, p. 6; S9, p. 31-32",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S9.1 and S9 text, p. 31-32"
+      ],
+      "summary": "The plotted data and curve imply F_sat of about 25 mJ/cm2 (16 to 43), not 6.17, so 10 mJ/cm2 is not above it."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "can produce large anomalous Faraday rotations that are unrelated to magnetism",
+      "location": "p. 2; S1, p. 15-18",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: S1.1 p. 15-16",
+        "C-003",
+        "C-005"
+      ],
+      "summary": "Symmetry derivation and two theory sources support the possibility; no magnitude for SiC."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Hence, it is very doubtful that polarization rotation in the driven solid can be used at all to establish the magnitude of the phonon-induced magnetization.",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "B-04",
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 5-6",
+        "paper: S1",
+        "C-005"
+      ],
+      "summary": "The five-orders spread between two readings and S1 support doubting the rotation as a magnitude."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "spurious effects related to nonlinear mixing do not",
+      "location": "p. 2 (the sentence begins \"Yet, while an induced magnetization generates a magnetic stray field that extends outside the photo-excited volume\")",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A magnetization has a stray field and a dielectric change does not."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "significant controversy has arisen on whether sizeable “true” magnetizations accompany circular phonons",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited work shows a dispute about whether large rotations imply large magnetizations."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The optical excitation of circular phonons has opened up non-equilibrium phenomena with no equilibrium counterparts",
+      "location": "Abstract; p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A background statement consistent with the sources opened; most cited sources were not read."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "No pump-induced magnetic stray field was resolved within an experimental uncertainty of better than 1 µT, corresponding to a Faraday rotation of 10 nrad for the specific detector thickness considered here",
+      "location": "p. 8; Fig. 4b, p. 7; S3.2, S7",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 4b p. 7",
+        "paper: S3.2 p. 21",
+        "paper: S7 p. 27-28"
+      ],
+      "summary": "All 16 points are consistent with zero at about 3 to 5 nrad each; no positive control in this stack."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "A ~60 µm thick GaP (100) detector was placed 5 µm above a 35 µm thick 6H-SiC crystal.",
+      "location": "p. 8 (simulation geometry); S6.1, p. 26; S8, p. 29",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: S6.1 p. 26",
+        "paper: Fig. S6.1a p. 26",
+        "paper: Fig. S7.1 p. 27"
+      ],
+      "summary": "The 5 um gap is assumed for a wedged GaP lifted by 70 um; the bound scales with it."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The photo-induced magnetization was assumed to be spatially homogeneous within a thin disk whose diameter matched that of the pump beam and whose thickness corresponded to the pump penetration depth.",
+      "location": "p. 8; S8, p. 29 (\"The spatial profile of the magnetization was assumed Gaussian\")",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 8",
+        "paper: S8 p. 29",
+        "paper: Fig. S8.2 p. 30",
+        "paper: Fig. 5b p. 10",
+        "paper: Fig. S8.3 p. 31"
+      ],
+      "summary": "Fig. 5b matches a uniform disk and S8.2 a Gaussian; the two differ by 1.9, which loosens the bound."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The experimental uncertainty sets an upper bound for the phonon-induced magnetization of ... < 1 mT",
+      "location": "p. 9; Fig. 5c, p. 10; Abstract (mu0 M < 0.001 T)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02",
+        "E-01",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 5b,c p. 10",
+        "paper: S8 p. 29-31",
+        "paper: Fig. S8.2 p. 30",
+        "paper: S6.1 p. 26"
+      ],
+      "summary": "The 1 mT figure matches a uniform disk at 5 um; the Gaussian profile and an undocumented gap give 1 to 4 mT."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The experiments reported here exclude a transient magnetization of this magnitude.",
+      "location": "p. 9 (this magnitude: 300 mT); Fig. 5c",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "A 300 mT signal would exceed the noise band about 300 times, far beyond the calibration uncertainties."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "changing the assumption of the penetration depth between these values rescales the upper bound given for the phonon generated magnetization by no more than a factor of two",
+      "location": "S8, p. 30; Fig. S8.3, p. 31",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [],
+      "summary": "The curves of Fig. S8.3 give factors of 2.0 and 0.65 for the stated depth range."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "This bound is more than two orders of magnitude smaller than what one would conclude by estimating an induced magnetization generating a magnetic induction equal to the field",
+      "location": "p. 9 (the field is B_eq, 0.3 T)",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "A ratio of 300 (175 with the Gaussian profile) exceeds two orders; only bounds above 3 mT would change it."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Circular phonons generate negligible magnetization in insulators",
+      "location": "Title",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: title and p. 3, 8-9",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The data are for one material and one mode; \"in insulators\" is not tested."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "we unambiguously determine that the magnetization in SiC is negligibly small",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "The null excludes the 0.3 T reading independent of the rotation's interpretation; the quoted bound is judged under E-02."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "the observation of a large helicity-dependent polarization rotation in an insulator does not imply a comparably large magnetization",
+      "location": "Discussion and Conclusions, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "One material shows a rotation reading as 0.3 T with a stray-field bound far below."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "validating the original theoretical estimates",
+      "location": "Discussion and Conclusions, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02",
+        "F-05"
+      ],
+      "basis": [
+        "paper: p. 2, p. 9",
+        "C-001"
+      ],
+      "summary": "The bound of 1 to 4 mT is consistent with Ref. 11 (about 0.4 mT for SiC) and excludes a 1000-fold enhancement; at or above the theory value, it cannot validate it."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "these moments are expected to be small even under strong excitation",
+      "location": "p. 2 (followed by \"(~10-4 microB)\" and Ref. 11)",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Ref. 11 supports \"small\"; the strong-excitation moment is ten times the 1e-4 microB quoted."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "ultrafast stray-field magnetometry provides an experimental basis to extract macroscopic magnetization in driven and non-equilibrium quantum solids, bypassing many of the controversial interpretations that have plagued the field of optomagnetism",
+      "location": "Discussion and Conclusions, p. 9",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: p. 9, S7 p. 27-28",
+        "C-004"
+      ],
+      "summary": "One null bound shows the method can bound, not yet extract, a magnetization."
+    }
+  ]
+}

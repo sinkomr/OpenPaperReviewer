@@ -1,0 +1,65 @@
+{
+ "paper": "2612.16445v1",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "issue": "The low-field MR cusp is called weak antilocalization, but the fitted magnetoconductance is of classical size (~1e6 e^2/pi h, ~45% of sigma) and classical/STO contributions are not excluded, so WAL is not demonstrated.",
+   "grader_reason": "The 2 K magnetoconductance fitted with HLN is a large fraction of the total conductivity (about 45% for 22.3 nm, about 97% for 11.4 nm), i.e. roughly 1e6 times e^2/(pi h) per sheet, and the curves in Fig. 5(a)/S8 start flat and smooth at B=0 rather than as a logarithmic cusp; this is classical multi-carrier MR of a very high-mobility stack, so WAL (and everything derived from it) is not demonstrated."
+  },
+  {
+   "issue_id": "X2",
+   "issue": "The HLN prefactor alpha ~1e6 is justified as 'commonly observed in multi-channel 3D conductors', but theory gives order one per channel and a 10-55 nm film cannot host ~1e6 coherent channels; the prefactor just rescales a classical signal.",
+   "grader_reason": "The paper itself states alpha=-1 per channel for WAL and then fits alpha~1e6 for 11-41 nm films (at most ~100 unit cells, with l_phi quoted as exceeding the thickness, i.e. a single 2D channel); the prefactor simply equals the classical-size sheet magnetoconductance divided by e^2/(pi h), and no source is given for the 'commonly observed' justification."
+  },
+  {
+   "issue_id": "X5",
+   "issue": "The quoted alpha_R = 1.2e-12 eV m cannot be reproduced from the stated alpha_R = hbar^2/(2 m l_so): the effective mass, film and temperature are not given (needs m ~2.5-8 m0), l_so varies 4-12 nm, and no uncertainty is given.",
+   "grader_reason": "alpha_R = hbar^2/(2 m l_so) cannot be evaluated without m, and neither m, the film nor the temperature is stated; with m = m0 the plotted l_so of 4-12 nm gives 3-10e-12 eV m, so 1.2e-12 requires an unstated m of about 2.8 m0 (at l_so = 11.5 nm) up to about 8 m0, and no uncertainty is quoted for a headline number."
+  },
+  {
+   "issue_id": "X7",
+   "issue": "The Rashba SOC is called 'interfacial' (STA/STO interface) although nothing separates film, interface and conducting STO: l_so is thickness-independent, [30] finds a similar alpha_R for STA on insulating LSAT, and the paper's own fit gives the interface channel <0.1% of the conductance.",
+   "grader_reason": "Nothing in the paper localises the spin-orbit signal at the interface: l_so is essentially the same for all four thicknesses (Fig. 5f), the fitted magnetoconductance is that of the whole stack, the paper's own three-carrier fit gives the '2DEG' about 0.05% of the measured sheet conductance, and ref. [30] (abstract: STA films on insulator substrates, alpha_R up to 9.9e-13 eV m) finds a similar value with no STO interface. 'Interfacial' in title and abstract is therefore an unsupported attribution."
+  },
+  {
+   "issue_id": "X8",
+   "issue": "The claim that alpha_R ranks 'among the highest reported for oxide heterointerfaces' is contradicted by the paper's own Fig. 5(d), which places LAO/STO, AlOx/KTO, EuO/KTO and CaZrO3/STO above it.",
+   "grader_reason": "The paper's own Fig. 5(d) places STA/STO (about 1.2e-3 eV nm) below Al/KTO (~7e-3), EuO/KTO (~8.5e-3), CaZrO3/STO (~1.2e-2) and LaAlO3/STO (~2e-3) and above only SrNbO3/STO and SrIrO3/STO, i.e. fifth of seven oxide systems; 'among the highest'/'giant' is contradicted by the figure cited for it. (One reviewer's 'below five of seven others' is a miscount; it is four of six others.)"
+  },
+  {
+   "issue_id": "X10",
+   "issue": "The title/abstract claim of 'observation of giant Rashba spin splitting' is not supported: no measurement (ARPES, spin-resolved, oscillations) resolves a splitting; only a model-derived alpha_R is given.",
+   "grader_reason": "No spin splitting is measured or even computed (no k_F, no Delta_R = 2 alpha_R k_F, no ARPES or quantum-oscillation beating); the only basis is alpha_R from an HLN fit, which is itself not a WAL fit. Inferring Rashba coupling from WAL is accepted practice in the field, so the wording alone would be a lesser point, but here the inference chain behind the title claim does not hold."
+  },
+  {
+   "issue_id": "X11",
+   "issue": "The concluding claim that the results 'establish STA/STO as a high-mobility platform with exceptionally strong SOC' for spin-orbitronics rests on the unsupported alpha_R, mobility and interface claims and on no device or spin-charge measurement.",
+   "grader_reason": "The 'establish ... platform' sentence is a summary of the alpha_R, 2DEG-mobility and interface claims, none of which is established (X1, X7, X16), and the mobility (Hall fit, hole-like channel) and the SOC (magnetoconductance of the whole stack) are never shown to belong to the same channel. Asking for device data for an outlook sentence is more than a referee would require, but the underlying objection is right; this is derivative of the primary issues."
+  },
+  {
+   "issue_id": "X13",
+   "issue": "The thickness anomaly is attributed specifically to an STO/STA interfacial 2DEG plus oxygen-deficient STO, but no control separates the interface channel from reduced-substrate (or thickness-dependent film) conduction.",
+   "grader_reason": "The thickness trend (nominal sheet resistance at 300 K is about 63-92 Ohm for all films from 11 to 57 nm) does show that a uniform STA slab is not the conductor, but the paper has no control (insulating substrate, anneal, or back-side/etched substrate measurement) that distinguishes an interfacial 2DEG from vacancy-doped bulk STO or a thickness-dependent film; the specific two-channel attribution is taken from [28], not demonstrated here."
+  },
+  {
+   "issue_id": "X14",
+   "issue": "The deduction that high-temperature conduction is 'overwhelmingly dominated by the intrinsic bulk STA layer' is at odds with the thickness-independent sheet density/resistance (Fig. S9(c)) and with the 100 K single-band mobility of ~740-1060 cm2/Vs.",
+   "grader_reason": "Fig. S9(c) gives n of about 2.0-2.4e21 cm^-3 for 11.4 nm but only about 0.7-0.8e21 cm^-3 for 32.5 nm, i.e. the same sheet density (~2.6e15 cm^-2) in both, and the sheet resistance is also thickness-independent; a bulk-dominated film of fixed density would scale with thickness. The 100 K single-band mobilities of 740 and 1060 cm^2/Vs are also far above what the STA film (25 cm^2/Vs at 300 K) plausibly carries. These high-T values are then used as fixed inputs to the three-carrier fit."
+  },
+  {
+   "issue_id": "X16",
+   "issue": "The three-carrier Hall fit (Eqs. 3-4) fixes mu_STA at its 300 K value (25 cm2/Vs) although Fig. S9(b)/RRR show it rising 30-40-fold on cooling, fits only R_xy, and the resulting channel parameters give ~0.1 S against ~32 S measured.",
+   "grader_reason": "Using the paper's own fit values, the three channels sum to about 0.1 S at B=0 against about 32 S measured for the 11.4 nm film at 2 K (factor ~300); the same parameters do reproduce R_xy(9 T) of about -7.9 Ohm, confirming that only R_xy was fitted and rho_xx was ignored. mu_STA is fixed at its 300 K value (25 cm^2/Vs) although Fig. S9(b) already shows 740-1060 cm^2/Vs at 100 K. The fit behind the headline 2DEG density and mobility is therefore inconsistent with the paper's own longitudinal data."
+  },
+  {
+   "issue_id": "X17",
+   "issue": "The existence, hole-like sign, interfacial location and two-dimensionality of the 'hole-like interfacial 2DEG' are not measured; they are fit assumptions (s2DEG = +1 set by hand), and reduced STO could carry the same signal.",
+   "grader_reason": "The interfacial location and two-dimensionality of the channel are indeed model labels, not measurements (no thickness scaling, angle dependence, oscillations or insulating-substrate control), and the fit that yields its parameters fails the conductance check (X16). The issue overstates on the sign: the superlinear R_xy in Fig. 6(a) does require a hole-like term in a classical model, which n-type reduced STO alone would not give; what is chosen by hand is assigning that term to an interfacial 2DEG (as [28] did, noting there are no physical hole pockets)."
+  },
+  {
+   "issue_id": "X18",
+   "issue": "The headline mu_2DEG ~3000 cm2/Vs is an output of the invalid constrained fit, has no uncertainty, and is inconsistent with the 9 T Hall angle (~18-20), which requires a channel mobility of at least ~2e4 cm2/Vs.",
+   "grader_reason": "mu_2DEG ~3000 cm^2/Vs is an output of the R_xy-only constrained fit, with no uncertainty and coupled to an n_2DEG that drifts 3-4x. The paper's own data require a far more mobile dominant channel: the 9 T Hall angle is about 19, and the low-field Hall slope over sheet resistance gives a Hall mobility near 1e5 cm^2/Vs, neither reachable with channels of 3000, 1000 and 25 cm^2/Vs."
+  }
+ ]
+}

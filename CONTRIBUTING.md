@@ -44,7 +44,7 @@ Open an issue with the "Author response" template. You can point out an error, s
 
 ## Checklist cards
 
-Cards live in `plugin/skills/open-paper-reviewer/references/checklists/`. The [README there](plugin/skills/open-paper-reviewer/references/checklists/README.md) sets out the kinds of card, the format, the rules and the folders; a new folder needs a row in its Folders table.
+The method uses the core cards in `plugin/skills/open-paper-reviewer/references/checklists/core/`. Technique and claim cards live in [`optional-cards/`](optional-cards/README.md), outside the skill; reviews do not read them, because a test found no measurable benefit from them. The [README there](optional-cards/README.md) sets out the kinds of card, the format, the rules and the folders; a new folder needs a row in its Folders table. A proposal to bring technique cards back into the method should come with a comparison run showing they help.
 
 Before opening a pull request:
 
@@ -60,7 +60,7 @@ python3 scripts/check_card_sources.py path/to/your-card.md
 python3 scripts/build_prompts.py
 ```
 
-The first checks the format. The second looks up each DOI and compares the record with your reference text. The third adds your card to its folder's index and to the top-level list the skill reads. None of them can tell whether a source supports an item, so a reviewer will open a sample of your sources.
+The first checks the format. The second looks up each DOI and compares the record with your reference text. The third adds your card to the indexes. None of them can tell whether a source supports an item, so a reviewer will open a sample of your sources.
 
 ## Changing the method
 

@@ -1,6 +1,6 @@
 # Template: claim-block
 
-One block per claim in the Phase 3 scrutiny files. Field values come from the rubric, in its exact words. Leave out the Blocked by line when there are none.
+One block per claim in the Phase 3 scrutiny files. Field values come from the rubric, in its exact words. Headline is copied from the registry. Summary is the one line on why that goes into `claims.json`. Leave out the Blocked by line when there are none.
 
 ## Full form
 
@@ -19,12 +19,14 @@ One block per claim in the Phase 3 scrutiny files. Field values come from the ru
 
 **Strongest reading.** The most that the evidence shown supports.
 
+- **Headline:** yes | no
 - **Verdict:** Supported | Partially Supported | Unsupported | Contradicted | Cannot Evaluate
 - **Severity:** Critical | Major | Minor | Cosmetic | none (when Supported)
 - **Confidence:** High | Medium | Low
 - **Blocked by:** claim ids
 - **Basis:** paper: location; C-001
 - **Would settle it:** the one experiment, analysis or piece of information that would most directly decide the question (omit when Supported)
+- **Summary:** one line on why
 ```
 
 ## Short form
@@ -36,9 +38,11 @@ For a routine tier-1 claim whose evidence is plain. Its verbatim text is in the 
 
 **Check.** One to three sentences covering whichever of the four checks apply.
 
+- **Headline:** no
 - **Verdict:** Supported
 - **Severity:** none
 - **Confidence:** High
+- **Summary:** one line on why
 ```
 
 ## Group summary

@@ -1,0 +1,613 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Thus, the established mechanisms of quantum Hall quantization are intrinsically connected to integer-valued topology or many-body mechanisms leading to rational values, but provide no obvious route toward a quantized response characterized by an irrational value.",
+      "location": "Intro, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard background on integer and rational quantization; the \"no obvious route\" is a fair judgement of the field."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the resulting value need not be rational even when all local circuit parameters are rational",
+      "location": "Main text, pp. 3-4 (after Eq. 1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Mathematically correct and illustrated by Eqs. S6 and S11."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the equivalent resistance between two nodes can be written as (a + b/π)R0, where a and b are rational numbers",
+      "location": "Fig. 1 caption, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established result for the square lattice; confirmed in the opened source C-004."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The corresponding quantized resistances provide experimentally accessible circuit elements with precisely defined rational values when expressed in appropriate resistance units",
+      "location": "Main text, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard idea (quantum Hall element networks), with contact resistance as the caveat that matters, addressed under D-02."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the leading finite-size error is exponentially small",
+      "location": "Main text, p. 5 (Fig. 2a, Eq. S11)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Closed form and exponential error reproduced numerically."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Although the configuration shown in Fig. 2b exhibits power-law convergence, a different measurement configuration can yield much faster convergence",
+      "location": "Main text, p. 5 (Fig. 2b, 2c, Eqs. S11-S13)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Eq. S12 reproduced; convergence behaviour as stated."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The convergence is even faster than that described by Eq. S11.",
+      "location": "Suppl. B, p. 13 (Fig. 3a, Eq. S14, Table S1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Table S1 and Eq. S14 reproduced from the continued fraction; the definition of L for the pattern is implicit."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "we identify a planar network whose normalized resistance converges to the irrational value √3",
+      "location": "Abstract; Fig. 3a; Eq. S14",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [],
+      "summary": "The network and its √3 limit are correct as mathematics; recomputed."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The calculated resistance of this finite network differs from the infinite-network limit by only approximately 4 × 10−6 in relative terms",
+      "location": "Main text, pp. 6-7 (Table S1, L = 4)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [],
+      "summary": "Arithmetic from Eq. S14 reproduced."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "irrational forms involving the square root of any rational number can be obtained by adjusting the parameters",
+      "location": "Suppl. B, p. 14 (Eq. S15)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Eq. S15 reproduced numerically; the √rational statement follows."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "when the limiting value is rational, a well-designed network can converge to the exact value at a finite size",
+      "location": "Conclusion, p. 9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Stated without an example or derivation; the families analysed never converge exactly."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Our results suggest that increasing the dimensionality of the structure may expand the range of irrational number limits accessible to the network.",
+      "location": "Conclusion, p. 9",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [],
+      "summary": "A hedged extrapolation with no analysis of higher dimension."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "A sequence of finite systems may possess rational or otherwise conventional responses at every finite size while converging to an irrational value in the infinite-size limit.",
+      "location": "Conclusion, p. 9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [],
+      "summary": "True for ideal rational networks; exact fractions recomputed."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "As illustrated in Fig. 3a, we implement a finite network with L = 4",
+      "location": "Main text, p. 6 (Fig. 3a, Fig. 4b inset)",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 3a, Fig. 4b inset, p. 6"
+      ],
+      "summary": "A ladder network was built and measures near the design value, but its mapping to L = 4 is not shown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "realize a finite approximation with high-precision geometric control",
+      "location": "Abstract, p. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "No evidence of geometric precision is offered, and it is not what sets the resistance."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "At 300 mK, several well-developed IQH plateaus are observed, as shown in Fig. 4b.",
+      "location": "Main text, p. 7 (Fig. 4b)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Values at ν = 1 to 4 are shown, the plateaus themselves are not."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This establishes the accuracy of the measurement system and provides a reference for the network measurements under the same conditions.",
+      "location": "Main text, p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4b, p. 7"
+      ],
+      "summary": "Control points lie on the line to plot resolution; accuracy at ±0.001 is not shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The measured normalized resistance is 1.735 ± 0.001 … for a fully occupied Landau level in the designed pattern.",
+      "location": "Abstract; main text, p. 7; Fig. 4b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 4a, Fig. 4b, p. 7"
+      ],
+      "summary": "The value is plausible and consistent with Fig. 4b, but its ±0.001 is not substantiated and ν = 1 is not shown."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The measured value is slightly higher than the theoretical value, as expected because the finite ohmic contact resistance contributes positively to the measured value.",
+      "location": "Main text, p. 7; repeated p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b, p. 7"
+      ],
+      "summary": "The offset is explained by contact resistance without any measurement of it, and its growth at ν = 3, 4 does not fit a fixed series resistance."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the observed deviation from the ideal value is dominated by experimental factors rather than by the finite size of the network",
+      "location": "Main text, p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "The offset is about 450 times larger than the finite-size error, so finite size is not responsible."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The measured quantized resistance is consistent with the predicted limiting value with experimental accuracy.",
+      "location": "Intro, p. 2; conclusion p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: p. 7, Fig. 4b"
+      ],
+      "summary": "Agreement is at the 0.2 % level, 2.9 times the paper's own uncertainty, not \"within experimental accuracy\"."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the quantized network resistance remains essentially unchanged over this temperature range",
+      "location": "Main text, p. 7 (Fig. 4a)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The ν = 2 plateau level is the same at 0.3, 0.6 and 1.2 K to within about 0.003."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the network resistance for the IQH states follows the same dependence with a slope smaller by a factor of √3",
+      "location": "Main text, p. 7 (Fig. 4b)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b, p. 7"
+      ],
+      "summary": "The slope is larger, not smaller, by √3 and holds to 0.2 to 4 % depending on ν."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The agreement across multiple integer filling factors provides a quantitative verification of the predicted irrational scaling.",
+      "location": "Main text, p. 7 (Fig. 4b)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b, p. 7"
+      ],
+      "summary": "The ratio is near √3 at four ν, but the agreement is only 0.2 to 4 %, with no error bars, and 1/ν scaling does not test the coefficient."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "demonstrating that the irrational coefficient is a systematic consequence of the network structure rather than an isolated feature of a particular quantum Hall plateau",
+      "location": "Main text, p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "The ratio is near √3 at four filling factors, so it is a property of the network."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "indicating that the fractional states themselves are quantized with acceptable experimental uncertainty",
+      "location": "Main text, p. 7 (Fig. 4b, Fig. S1)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The fractional Hall plateaus are near the expected values to 1 to 2.5 %, with \"acceptable\" undefined."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "the network resistances at these fractional filling factors deviate from the √3 scaling established by the integer states beyond the experimental uncertainty",
+      "location": "Main text, p. 7 (Suppl. C, Fig. S1)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A 6 to 10 % discrepancy at the fractional states, reported as such."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "the finite contact resistance and reduced contact quality may have a stronger influence on FQH transport and edge-state equilibration",
+      "location": "Main text, p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-06"
+      ],
+      "basis": [],
+      "summary": "An untested hedged explanation for the fractional-state discrepancy."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Here we show that such a quantized response can emerge from the limiting behavior of a finite, experimentally realizable geometric network.",
+      "location": "Abstract, p. 1; conclusion p. 8",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-04"
+      ],
+      "depends_on": [
+        "B-04",
+        "D-01",
+        "D-04",
+        "E-03"
+      ],
+      "basis": [
+        "paper: pp. 7-9, Fig. 4, Table S1",
+        "C-001"
+      ],
+      "summary": "The design and a near-√3 plateau are shown; emergence from a limit and irrationality are not tested at the precision reached."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Our experimental results extend the concept of quantization beyond rational values and demonstrate that an irrational quantized response can be approached through a finite physical system.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01",
+        "D-04",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Abstract, p. 9 (F-03), Fig. 4"
+      ],
+      "summary": "\"Approached\" is shown to 0.2 %; \"extend the concept of quantization\" is not shown and the paper calls it open."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Whether such asymptotic responses constitute a distinct form of quantization remains an open question.",
+      "location": "Conclusion, p. 9",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The paper's own caveat, and an accurate one."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "our approach shows how the limiting properties of geometric networks can provide well-defined quantized responses beyond conventional rational values, offering a framework for exploring quantization associated with non-periodic or infinite structures using finite physical systems",
+      "location": "Conclusion, p. 9",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01",
+        "B-04"
+      ],
+      "basis": [],
+      "summary": "A design method for periodic ladders is shown; non-periodic structures are not."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "If contact resistance could be eliminated by replacing conventional ohmic contacts with artificial contacts based on density-mismatch junctions21, more complex networks of edge currents might provide a more direct realization of the theoretical result.",
+      "location": "Conclusion, p. 9",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The cited junctions equilibrate only fractional modes, so the outlook holds only for fractional-state networks."
+    }
+  ]
+}

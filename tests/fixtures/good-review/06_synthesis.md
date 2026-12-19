@@ -30,7 +30,9 @@ The paper shows that mulching raised tomato yield by 28% at one site in one seas
 
 ### 3.1 Critical
 
-**The cause of the increase is asserted, not measured (B-02).** Soil moisture was not measured. Weed suppression and soil warming are known effects of mulch [C-001] and are not separated from evaporation. Moisture readings in both treatments, with weeded control plots, would resolve it.
+#### I-1: The cause of the increase is asserted, not measured (B-02)
+
+Soil moisture was not measured. Weed suppression and soil warming are known effects of mulch [C-001] and are not separated from evaporation. Moisture readings in both treatments, with weeded control plots, would resolve it.
 
 ### 3.2 Major
 

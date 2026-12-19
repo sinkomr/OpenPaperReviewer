@@ -1,0 +1,517 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Band spectra and biorthogonal nested Wilson loops identify a loss-driven topological transition accompanied by closure and reopening of the real line gap.",
+      "location": "Abstract; p. 2 (Model, topology), Fig. 1b; SM S2-S3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2, Fig. 1b",
+        "C-002"
+      ],
+      "summary": "The model transition is stated with a closed-form boundary and agrees with an earlier paper on the same model; the SM numerics were not seen."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "At the experimental coupling ratio λ = 10, the threshold is γ̄c ≃ 19.8.",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "The value follows from the paper's own formula."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Thus the capacitances and grounding resistances independently tune the hopping ratio and loss.",
+      "location": "p. 2 (Model, topology, and circuit design), Eq. (2)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The algebra for gamma_bar and the independence of R and C hold at the design frequency; the SM matching conditions were not seen."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The impedance depends on the inverse admittance matrix and its modal … weights [66, 75], connecting the predicted topology to observable corner responses.",
+      "location": "pp. 1-2; Eq. (3)",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The impedance-from-Green's-function method is the standard one in [66]; [75] gives the biorthogonal response form for a mechanical system."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The ideal model therefore lies in the quadrupole phase.",
+      "location": "p. 3 (Hermitian quadrupole topology); Fig. 1b point A",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "lambda = 0.1 is below the stated critical ratio."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "concentrated at the corners with unequal amplitudes, consistent with the predicted Hermitian corner modes.",
+      "location": "p. 3; Fig. 2c, 2f",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c, 2f",
+        "paper: Fig. 4a"
+      ],
+      "summary": "The map shows corner-dominated response as stated, with the unequal amplitudes and frequency offset the paper itself notes."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "whereas that at ω/ωc = 0.350 is bulk-dominated",
+      "location": "p. 3; Fig. 2d, 2e, 2g",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The maps show the described edge and bulk responses."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Patterned grounding resistors introduce on-site loss while the conservative couplings remain fixed.",
+      "location": "Abstract; Conclusion; p. 3-4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [],
+      "summary": "The same board is measured before and after adding the resistors, so the reactive network is unchanged."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The nominal components give fc ≃ 1.027 MHz and γ̄ ≈ 2.3 × 103 , well above γ̄c .",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: p. 4, p. 5-6 (ratios 2.677, 7.671, 1.452, 3.870), Fig. 4c, 4d",
+        "paper: calculation above"
+      ],
+      "summary": "The nominal gamma_bar is arithmetically right, but the paper's own corner ratios imply grounded-node impedances 6 to 60 times the bound R, so the real loss strength and its margin over the threshold are not established."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we experimentally realize loss-induced quadrupole topology in a square-octagon RLC circuit whose ideal Hermitian limit is a gapped trivial insulator",
+      "location": "Abstract; Conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "C-02",
+        "D-03",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 1b, Fig. 3c, Fig. 4b-d, p. 5-6",
+        "C-003"
+      ],
+      "summary": "A corner-dominated impedance response appears with grounding and not without; no transition, topology measurement or strong-loss-limit control is shown."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Figures 3(a)–(c) progress from predominantly bulk to edge to corner responses at the frequencies specified in the caption.",
+      "location": "p. 4; Fig. 3a-c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The three maps show bulk-, edge- and corner-dominated patterns at the stated frequencies."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Impedance spectroscopy and spatial maps reveal corner-localized responses consistent with the predicted quadrupole phase.",
+      "location": "Abstract; p. 4-5; Figs. 3c, 4d",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3c, Fig. 4d, p. 5"
+      ],
+      "summary": "The maps show corner-localized response at the smaller R, as stated; the wording only claims consistency with the predicted phase."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The experimental peak near ω/ωc = 1 and the map in Fig. 3(c) jointly identify a localized corner response.",
+      "location": "p. 4; Fig. 3e, Eq. (4)",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3e, Fig. 3a-c, p. 4"
+      ],
+      "summary": "The map identifies the corner response; the P curve peak does not separate it from the bulk and edge frequencies."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Increasing the coupling ratio to λ = 10 removes this corner concentration, while resonances associated with other modes remain, as shown in Fig. 4(b).",
+      "location": "p. 5; Fig. 4a, 4b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "The unresisted lambda = 10 board shows no corner concentration in the map."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "These observations are consistent with the Hermitian quadrupole and trivial phases, respectively, separated by the critical hopping ratio λc .",
+      "location": "p. 5; Fig. 4a, 4b",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "D-05"
+      ],
+      "basis": [],
+      "summary": "The two Hermitian maps are consistent with a quadrupole and a trivial phase."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "For (a), (b), and (d), the measured spectra qualitatively agree with theory and simulations, while the maps support the predicted presence or absence of corner localization.",
+      "location": "pp. 5-6; Fig. 4a, 4b, 4d",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "D-05"
+      ],
+      "basis": [],
+      "summary": "Qualitative agreement holds as worded; measured peaks are lower and broader, as the paper notes."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Comparing two finite-loss configurations, we observe enhanced corner contrast at stronger patterned loss within the same predicted phase.",
+      "location": "Abstract; pp. 5-6; Fig. 4c, 4d",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 4c, 4d",
+        "paper: pp. 5-6"
+      ],
+      "summary": "Both ratio definitions and both maps show higher corner contrast at the smaller R; phase membership rests on nominal loss values."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The contrast difference between Figs. 4(c) and (d) is consistent with Eq. (3), although the measurements do not isolate a unique cause.",
+      "location": "p. 6; SM S6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: p. 6",
+        "paper: SM S6 not available"
+      ],
+      "summary": "The explanation is offered as qualitative and untested by the data; consistency is all that is claimed."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Along the present tuning path, stronger loss improves corner visibility within the same predicted phase; a nontrivial bulk index alone does not guarantee a corner-dominated response.",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4c, 4d",
+        "paper: p. 6"
+      ],
+      "summary": "The ordering is established for two samples; a monotonic trend is not."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Corner enhancement is quantified by the ratio of the mean impedance magnitude at the four corner nodes to the mean over all noncorner nodes, including edge nodes.",
+      "location": "p. 5; Fig. 1b; SM S5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5, Fig. 1b, Fig. 4c",
+        "paper: calculation 124/60"
+      ],
+      "summary": "The metric as defined has a null baseline of about 2 for grounded circuits, so the 1.1 threshold is uninformative there; the ungrounded-node ratios fix this."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "In the loss-induced circuit simulated with R = 10 mΩ, corner enhancement also persists: at W = 10%, the mean impedance magnitude at the four corner nodes is 12.007 times the mean over all noncorner nodes [SM, Fig. S4]",
+      "location": "p. 5; SM Fig. S4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The number comes from a supplementary figure that was not supplied, for one realization."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Disorder simulations further show that corner enhancement survives finite variations of both capacitances and inductances in the tested realizations.",
+      "location": "Conclusion, p. 6; p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [],
+      "summary": "The supporting figures were not supplied; the paper's own wording is limited to the tested realizations."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Previous theory identifies a finite-disorder regime of corner localization in both Hermitian and non-Hermitian quadrupole insulators [61].",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "[61] reports corner-state persistence at weak disorder in both Hermitian and non-Hermitian cases."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "A distinct route uses patterned on-site loss to drive an already gapped trivial insulator into a quadrupole phase through bulk-gap closure and reopening at fixed conservative couplings [59].",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "An opened earlier paper on the same model states the route; the abstract of [59] says the same; its full text was not read."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "Experimentally, loss-induced topological states have been observed in both first-order [55, 56] and higher-order systems [57, 58], where dissipation opens a topological gap in an initially gapless Hermitian system [57, 58].",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "[57] reports loss-induced higher-order topology from a gapless Hermitian system, as stated; [55] and [58] abstracts do not state the Hermitian limit; [56] not opened."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "These results connect dissipation-driven topology to observable boundary responses in RLC circuits.",
+      "location": "Abstract; Conclusion",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-03",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Figs. 3-4, p. 5-6",
+        "C-003"
+      ],
+      "summary": "Corner responses are shown, but a link to the topology is by calculation only."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "These observations demonstrate loss-controlled higher-order boundary responses and show that their visibility depends on modal contributions as well as the bulk topological phase.",
+      "location": "Conclusion, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 4b-d, p. 6"
+      ],
+      "summary": "Corner contrast is controlled by the grounding; the modal explanation is untested."
+    }
+  ]
+}

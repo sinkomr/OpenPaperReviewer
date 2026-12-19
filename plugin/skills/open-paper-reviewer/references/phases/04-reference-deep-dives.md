@@ -4,7 +4,7 @@ Purpose: for the references the paper's argument leans on most, compare what the
 
 ## What to read
 
-Complete the reading list fixed at the end of Phase 2, less anything already done during Phase 3. Add any reference that a Major or Critical verdict now rests on and that has not been read. If the list is longer than you can finish, do the references behind headline claims first, and say plainly in the synthesis which were not read.
+Complete the reading list fixed at the end of Phase 2, less anything already done during Phase 3. Add any source that a Critical or Major severity or a Contradicted verdict now rests on and that has not been read, including sources the review itself brings in. These are the sources the verification phase relies on you to have opened, so record each one's access level, supporting quotation and URL. If the list is longer than you can finish, do the references behind headline claims first, and say plainly in the synthesis which were not read.
 
 ## For each reference
 

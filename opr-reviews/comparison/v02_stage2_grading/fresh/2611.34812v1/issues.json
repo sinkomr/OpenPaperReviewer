@@ -1,0 +1,299 @@
+{
+ "paper": "2611.34812v1",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "issue": "The headline localization box (x 1 nm, y 31 nm, z 4 nm in the ALD oxide) is the surviving set of one nominal model on a 1 nm grid; its physical precision and confidence are not established and no systematic budget (geometry, model form) supports nanometre-scale localization.",
+   "kind": "overclaim/interpretation",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "The TLF was localized to a region bounded by x = -157 nm and x = -156 nm, y = 230 nm and y = 261 nm, and z = 6 nm and z = 10 nm, as shown in Fig. 2(c).",
+     "location": "Results, p. 4; Abstract 4; Conclusion; Fig. 2(c), (d)",
+     "reviewer_reasoning": "The 1 x 31 x 4 nm region is the surviving set of one model on a 1 nm grid; physical localization at that precision is not shown."
+    },
+    {
+     "paper_quote": "The TLF was localized to a region bounded by x = -157 nm and x = -156 nm, y = 230 nm and y = 261 nm, and z = 6 nm and z = 10 nm, as shown in Fig. 2(c).",
+     "location": "Results, p. 4; Abstract 4; Fig. 2c, 2d; Conclusion",
+     "reviewer_reasoning": "a nominal-model region exists, but its 1 nm width and its confidence are not established and no systematic budget supports them"
+    },
+    {
+     "paper_quote": "We localize the fluctuator to a region spanning 31 nm by 1 nm laterally and 4 nm vertically within the bulk of the atomic layer deposited aluminum oxide",
+     "location": "Abstract; Intro p. 1 to 2; Results p. 4; Conclusion p. 5; Fig. 2c, 2d",
+     "reviewer_reasoning": "One compatible cluster is found under the stated model; its nanometre size is a precision under limited uncertainties and untested geometry."
+    }
+   ]
+  },
+  {
+   "issue_id": "X2",
+   "issue": "Uncertainty propagation (Appendix B, Fig. 6) varies only the ALD oxide dielectric constant and sensing-dot electron number (plus a mesh test) along one linecut; gate/device geometry and other model-form inputs are not propagated, and the claim that only two inputs are imprecise is not justified.",
+   "kind": "method/measurement-practice",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "For each parameter, we take the maximum relative deviation from the nominal result along the linecut as the corresponding uncertainty and propagate it into the simulated detuning lever arms and gate-referred voltage shifts.",
+     "location": "Appendix B, p. 7; Fig. 6",
+     "reviewer_reasoning": "Three parameters were varied along one linecut with no stated combination; model-form terms are absent."
+    },
+    {
+     "paper_quote": "On the modeling side, two inputs are not precisely known: the dielectric constant of the ALD aluminum oxide and the number of electrons in the sensing dot.",
+     "location": "App. B, p. 7; Fig. 6",
+     "reviewer_reasoning": "two inputs were varied, at one linecut; others, notably geometry, were not, and the claim that only two are imprecise is not shown"
+    },
+    {
+     "paper_quote": "On the modeling side, two inputs are not precisely known: the dielectric constant of the ALD aluminum oxide and the number of electrons in the sensing dot.",
+     "location": "App. B, p. 7; Fig. 6",
+     "reviewer_reasoning": "Only two inputs, both of small effect, are propagated; geometry, which sets the nm-scale position near a gate edge, is not."
+    }
+   ]
+  },
+  {
+   "issue_id": "X3",
+   "issue": "The claim to simulate 'the exact device' of [15] is not backed by documented gate-layer geometry or any validation of the simulated device against the measured one (only stack thicknesses match).",
+   "kind": "missing-data/SI",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "We simulated the exact device used in recent experimental characterization of a single TLF [15]",
+     "location": "Simulation Framework, p. 2; Fig. 1",
+     "reviewer_reasoning": "Stack thicknesses follow [15], but \"exact\" geometry and any validation against the device are not shown."
+    },
+    {
+     "paper_quote": "We simulated the exact device used in recent experimental characterization of a single TLF [15] using self-consistent Schrodinger-Poisson simulations.",
+     "location": "Simulation framework, p. 2; Fig. 1a",
+     "reviewer_reasoning": "stack matches [15]; geometry is of a nominally identical device and the P3/P4 occupancy is mirrored relative to [15]"
+    },
+    {
+     "paper_quote": "We simulated the exact device used in recent experimental characterization of a single TLF [15] using selfconsistent Schrodinger-Poisson simulations.",
+     "location": "Simulation framework, p. 2; Fig. 1a, 2d",
+     "reviewer_reasoning": "The stack matches [15]; the gate-layer geometry behind the nanometre precision is not documented."
+    }
+   ]
+  },
+  {
+   "issue_id": "X4",
+   "issue": "The measured sensor chemical-potential / gate-referred shift (~200 uV) that sets the dipole range is quoted without an uncertainty or tolerance, so the interval used in the inversion is unstated.",
+   "kind": "missing-data/SI",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "In our simulations, we determine the change in chemical potential at the sensing dot due to the fluctuating TLF and match this to an experimentally determined \u2206\u00b5.",
+     "location": "Simulation Framework, p. 3; Appendix A (200 \u00b5V)",
+     "reviewer_reasoning": "Only \"about 200 \u00b5V\" is given, with no uncertainty or tolerance, yet it fixes the final dipole range."
+    },
+    {
+     "paper_quote": "We varied the location, orientation and magnitude of displacement of the monopole and determined the configurations consistent with each dataset within 95 % confidence.",
+     "location": "Results, p. 4",
+     "reviewer_reasoning": "95 % holds per lever arm; the shift's interval and the combined confidence are not given"
+    },
+    {
+     "paper_quote": "the experimentally measured value of 200 \u00b5V[15]",
+     "location": "App. A, p. 7",
+     "reviewer_reasoning": "About 200 \u00b5V is what the source reports; the interval used in the inversion is not stated."
+    }
+   ]
+  },
+  {
+   "issue_id": "X5",
+   "issue": "Each observable is accepted at its own 95% interval, but the intersected localization region carries no stated joint confidence/coverage.",
+   "kind": "statistics/replication",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "We varied the location, orientation and magnitude of displacement of the monopole and determined the configurations consistent with each dataset within 95 % confidence.",
+     "location": "Results, p. 4; acceptance rule p. 3",
+     "reviewer_reasoning": "Each observable is matched at its own interval; the final region has no stated coverage."
+    },
+    {
+     "paper_quote": "We varied the location, orientation and magnitude of displacement of the monopole and determined the configurations consistent with each dataset within 95 % confidence.",
+     "location": "Results, p. 4",
+     "reviewer_reasoning": "95 % holds per lever arm; the shift's interval and the combined confidence are not given"
+    },
+    {
+     "paper_quote": "We varied the location, orientation and magnitude of displacement of the monopole and determined the configurations consistent with each dataset within 95 % confidence.",
+     "location": "Results, p. 4; p. 3 (acceptance rule)",
+     "reviewer_reasoning": "Each dataset is tested at 95 %; the intersection carries no stated confidence."
+    }
+   ]
+  },
+  {
+   "issue_id": "X6",
+   "issue": "Numerical accuracy of the search is asserted: spline interpolation error for the small potential differences is not quantified and the mesh-refinement test is shown only for one plane near the well, not for the oxide positions that carry the result.",
+   "kind": "method/measurement-practice",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "Since the simulated observables varied smoothly as a function of TLF position, we used higher-order spline interpolation to efficiently sample the large parameter space while retaining the accuracy needed to resolve angstrom-scale charge motion.",
+     "location": "Appendix C, p. 8",
+     "reviewer_reasoning": "Only a mesh test is given; interpolation accuracy of the small potential differences is asserted."
+    },
+    {
+     "paper_quote": "On the simulation side, locally adaptive meshing and interpolation of the smoothly varying simulated observables enabled an efficient search over TLF configurations while maintaining the numerical accuracy required (Appendix C)",
+     "location": "Intro, p. 2; App. B, App. C, pp. 7 to 8",
+     "reviewer_reasoning": "mesh error is quantified at one plane; interpolation error and the numerical accuracy required are not"
+    },
+    {
+     "paper_quote": "we estimate the discretization error from a mesh-refinement test, which changes the sensing dot's chemical potential and excluded potential by 3% and 0.1% in the plane 1 nm above the quantum well; this error is included in the same way.",
+     "location": "App. B, p. 7",
+     "reviewer_reasoning": "The mesh test is shown for one plane near the well, not for the oxide positions that carry the result."
+    },
+    {
+     "paper_quote": "These simulation advances made it possible to compare experimental measurements against a large parameter space of TLF positions, orientations, and dipole magnitudes with sufficient accuracy to identify a unique surviving spatial cluster as shown in Fig. 2(c).",
+     "location": "App. C, p. 8",
+     "reviewer_reasoning": "One cluster in the searched domain and model; interpolation accuracy is asserted, not shown."
+    }
+   ]
+  },
+  {
+   "issue_id": "X7",
+   "issue": "Assignment of the TLF to the bulk of the ALD aluminium oxide ('identifying the material') is model-conditional: layer interfaces were excluded from the search grid, depth robustness and oxide-vs-SiGe discrimination are untested, and there is no validation.",
+   "kind": "overclaim/interpretation",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "we determine that the TLF is located in the ALD aluminum oxide.",
+     "location": "Results, p. 4; Abstract 4; Fig. 2(c)",
+     "reviewer_reasoning": "Surviving depth 6 to 10 nm sits inside the oxide, but gate-side hosts and interfaces were not searchable."
+    },
+    {
+     "paper_quote": "within the bulk of the atomic layer deposited aluminum oxide",
+     "location": "Abstract 4",
+     "reviewer_reasoning": "Interface sites were excluded by construction, so bulk rather than interface was not tested."
+    },
+    {
+     "paper_quote": "within the bulk of the atomic layer deposited aluminum oxide, identifying the material hosting this individual charge-noise source.",
+     "location": "Abstract 4; Intro, p. 2",
+     "reviewer_reasoning": "the oxide is the model-best location; \"identifying the material\" is stronger than a model-conditional position, with no validation"
+    },
+    {
+     "paper_quote": "Based on the overlap of the configurations consistent with the various experimental measurements, we determine that the TLF is located in the ALD aluminum oxide.",
+     "location": "Results, p. 4; Fig. 2c",
+     "reviewer_reasoning": "in the oxide in the nominal model, with a 5 to 6 nm margin whose robustness is untested"
+    },
+    {
+     "paper_quote": "identifying the material hosting this individual charge-noise source",
+     "location": "Abstract",
+     "reviewer_reasoning": "In the model the cluster lies in the oxide interior; interfaces were excluded from the search and the discrimination from the SiGe rests on one poorly specified input."
+    }
+   ]
+  },
+  {
+   "issue_id": "X8",
+   "issue": "The orientation/magnitude result ('determined to be vertically oriented', 3-4 eA) rests on a search over only three axis-aligned orientations; tilted orientations, sign and tolerance dependence are untested.",
+   "kind": "overclaim/interpretation",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "The TLF was determined to be vertically oriented, with an electric dipole moment consistent with charge displacements of both 3 \u00c5 and 4 \u00c5.",
+     "location": "Results, p. 4; Abstract 5; Fig. 8",
+     "reviewer_reasoning": "Vertical, 3 to 4 e\u00c5 is the only surviving axis-aligned grid case; tilt, sign and tolerance dependence are untested."
+    },
+    {
+     "paper_quote": "The TLF was determined to be vertically oriented, with an electric dipole moment consistent with charge displacements of both 3 \u00c5 and 4 \u00c5.",
+     "location": "Results, p. 4; Fig. 8 (split from D-03 in Phase 3: the Results sentence is stronger than the hedged Abstract sentence, so the two are judged separately)",
+     "reviewer_reasoning": "vertical is the only axis-aligned orientation that passes; \"determined\" is stronger than the search supports"
+    },
+    {
+     "paper_quote": "The measurements are consistent with a vertically oriented TLF with a magnitude of 3 to 4 e\u00c5.",
+     "location": "Abstract 5; Fig. 8; Fig. 2b caption",
+     "reviewer_reasoning": "the abstract's hedged statement is what Fig. 8 shows; a rough plate-capacitor estimate gives the same order, about 3 e\u00c5, for a vertical dipole"
+    },
+    {
+     "paper_quote": "The TLF was determined to be vertically oriented, with an electric dipole moment consistent with charge displacements of both 3 \u00c5 and 4 \u00c5.",
+     "location": "Results, p. 4",
+     "reviewer_reasoning": "Vertical is the only axis-aligned solution; \"determined\" is stronger than a three-axis search allows."
+    },
+    {
+     "paper_quote": "The measurements are consistent with a vertically oriented TLF with a magnitude of 3 to 4 e\u00c5.",
+     "location": "Abstract; Results p. 4; Fig. 8",
+     "reviewer_reasoning": "Within the stated model the only surviving configurations are vertical at 3 and 4 e\u00c5, and a simple capacitor estimate agrees."
+    }
+   ]
+  },
+  {
+   "issue_id": "X9",
+   "issue": "The triangulation method is claimed as demonstrated but is validated only on synthetic fluctuators generated by the same simulator, never on a known/deliberately placed source or real defect, so its accuracy under model error is unknown.",
+   "kind": "missing-control/alternative",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "Here, we demonstrate a spatial triangulation method that combines the gate dependence of a TLF's detuning with the chemical potential shifts it induces in a sensing dot.",
+     "location": "Abstract 2; Introduction; Conclusion",
+     "reviewer_reasoning": "The procedure is explicit and new, but validated only against its own simulator and unapplied to a known source."
+    },
+    {
+     "paper_quote": "In this work, we demonstrate a spatial triangulation method for locating individual charge fluctuators in three dimensions in semiconductor spin qubit devices.",
+     "location": "Intro, p. 1; Abstract 2",
+     "reviewer_reasoning": "the procedure is demonstrated in self-generated cases; accuracy on a real defect and generality to horizontal dipoles are not shown"
+    },
+    {
+     "paper_quote": "Here, we demonstrate a spatial triangulation method that combines the gate dependence of a TLF's detuning with the chemical potential shifts it induces in a sensing dot.",
+     "location": "Abstract; Introduction p. 1",
+     "reviewer_reasoning": "The procedure is defined and run; the claim says \"demonstrate a method\", not that it is validated."
+    },
+    {
+     "paper_quote": "Validation of the localization procedure using synthetic fluctuators and its sensitivity to measurement uncertainty.",
+     "location": "Fig. 3 caption, p. 3; Results p. 4; App. D",
+     "reviewer_reasoning": "Same-model synthetic tests recover the true location where it is shown and tighter inputs shrink the region; the caption claims no more, and model error is untested (see C-01, E-02)."
+    }
+   ]
+  },
+  {
+   "issue_id": "X10",
+   "issue": "The Fig. 3 synthetic demonstration is a single same-simulator vertical 6 eA case, and the text does not state whether the true position lies inside the recovered region.",
+   "kind": "statistics/replication",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "In Fig. 3, we demonstrate localization for one of the vertically oriented synthetic fluctuators with an electric dipole moment of 6 e\u00c5.",
+     "location": "Results, p. 4; Fig. 3",
+     "reviewer_reasoning": "One same-simulator case; whether the true position lies in the region is not stated for Fig. 3."
+    },
+    {
+     "paper_quote": "The tighter uncertainty bounds substantially improve the localization. Only vertically oriented TLF configurations remain consistent with the simulated measurements, all with a dipole moment magnitude of 6 e\u00c5 except for one with a magnitude of 5 e\u00c5.",
+     "location": "Results, p. 4; Fig. 3c",
+     "reviewer_reasoning": "Fig. 3c shows what the text states, for one synthetic TLF generated with the same model"
+    },
+    {
+     "paper_quote": "Validation of the localization procedure using synthetic fluctuators and its sensitivity to measurement uncertainty.",
+     "location": "Fig. 3 caption, p. 3; Results p. 4; App. D",
+     "reviewer_reasoning": "Same-model synthetic tests recover the true location where it is shown and tighter inputs shrink the region; the caption claims no more, and model error is untested (see C-01, E-02)."
+    }
+   ]
+  },
+  {
+   "issue_id": "X11",
+   "issue": "The abstract's claim that the approach 'provides a route to determining which materials and interfaces host' fluctuators is unsupported for interfaces: interface discrimination needs untested few-nm z accuracy, and the route is applied once without validation.",
+   "kind": "overclaim/interpretation",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "This approach provides a route to determining which materials and interfaces host active charge fluctuators in semiconductor spin qubit devices.",
+     "location": "Abstract 6; Conclusion",
+     "reviewer_reasoning": "A plausible route for vertical sources in layers, but interface discrimination and validation are not shown."
+    },
+    {
+     "paper_quote": "This approach provides a route to determining which materials and interfaces host active charge fluctuators in semiconductor spin qubit devices.",
+     "location": "Abstract 6",
+     "reviewer_reasoning": "a model-based route, shown once and not validated; it separates a layer from its interfaces only if the model's z accuracy, untested, is a few nm or better"
+    },
+    {
+     "paper_quote": "This approach provides a route to determining which materials and interfaces host active charge fluctuators in semiconductor spin qubit devices.",
+     "location": "Abstract; Conclusion p. 5",
+     "reviewer_reasoning": "A route is outlined and used once; the paper itself says validation is outstanding."
+    }
+   ]
+  },
+  {
+   "issue_id": "X12",
+   "issue": "'This method is generally more effective at localizing vertically oriented fluctuators' rests on only five synthetic cases (two vertical, three horizontal), confounded with position, with no statistic.",
+   "kind": "statistics/replication",
+   "reviewer_arguments": [
+    {
+     "paper_quote": "This method is generally more effective at more precisely localizing vertically oriented fluctuators.",
+     "location": "Results, p. 4; Appendix D; Fig. 3, 7",
+     "reviewer_reasoning": "The direction is plausible and shown in two of five cases; \"generally\" rests on very few cases confounded with position."
+    },
+    {
+     "paper_quote": "This method is generally more effective at more precisely localizing vertically oriented fluctuators.",
+     "location": "Results, p. 4; App. D, p. 8; Fig. 7",
+     "reviewer_reasoning": "the five cases show the trend; \"generally\" is not supported by a statistic"
+    },
+    {
+     "paper_quote": "This method is generally more effective at more precisely localizing vertically oriented fluctuators.",
+     "location": "Results, p. 4; Conclusion p. 5; App. D; Fig. 3, 7",
+     "reviewer_reasoning": "Two vertical against three horizontal synthetic cases support a plausible trend, not \"generally\"."
+    }
+   ]
+  }
+ ]
+}

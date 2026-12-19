@@ -1,0 +1,711 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We synthesize Cu, Ru, W, Mo, Co, and Ir thin films with thicknesses ranging from 5 to 100 nm by physical vapor deposition (PVD).",
+      "location": "SI p. 5 (the main text, p. 2, gives \"thicknesses ranging from 25 to 100 nm\")",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI p. 5, p. 2, Fig. S5",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "The 5-100 nm range holds for Ir, Mo, Co, Ru, W but not Cu (27 nm-5 µm), and text and SI disagree on the range."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "These results demonstrate that the chosen SSTR configuration provides sufficient sensitivity to accurately determine the in-plane thermal conductivity of Ir, Mo, and Co thin films.",
+      "location": "SI p. 9, Fig. S3 (figure on p. 10)",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Figs S3, S5, Table S1",
+        "C-005"
+      ],
+      "summary": "\"Accurately\" holds at 50-100 nm; at 25 nm the sensitivity is small and the uncertainty about ±45-50%."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The total uncertainty reported in the thermal conductivity is calculated using Eq. S15, combining the fitting residual, spot-to-spot measurement variability, and propagated uncertainties in the thermophysical properties and thermal boundary resistances listed in Table S1.",
+      "location": "SI p. 10 (and SI p. 8)",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: SI p. 8, p. 10, Table S1, Fig. S5",
+        "paper: Figs 2b, 3 captions"
+      ],
+      "summary": "The κ uncertainty is derived and plotted only in Fig. S5; σ, κσ and every main-text comparison carry none, although it is ±45-50% at 25 nm."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "For all three metals, the SSTR-measured thermal conductivity consistently exceeds the electronic contribution estimated from the Wiedemann–Franz relation.",
+      "location": "SI p. 10, Fig. S5 (figure on p. 12)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03"
+      ],
+      "basis": [
+        "paper: SI Fig. S5",
+        "C-006",
+        "C-012",
+        "C-005"
+      ],
+      "summary": "All central values lie above κ_e, but only Ir (all) and Mo (50, 100 nm) clear the plotted bars; Co does not."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Representative fits for the 100 nm Ir, Mo, and Co films are presented in Fig. S2a, demonstrating excellent agreement between the measured response and the model.",
+      "location": "SI p. 8, Fig. S2a, Table S1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Table S1, Figs S2, S5"
+      ],
+      "summary": "Fits are good, but TDTR κ∥ is 1.8-3 times below SSTR and 1.5-2.1 below WF values and the TBR derived from it feeds the SSTR model."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The Cu, Ru, and W datasets are obtained from our previous studies [4, 15]",
+      "location": "p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The earlier studies contain the Cu, Ru, W data used; two thin points sit at their stated sensitivity limits."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "(c) Effective κeffσeff values for barrierless Ru, W, Co, Mo, and Ir thin films, demonstrating their transport performance in the absence of adhesion and diffusion-barrier layers.",
+      "location": "Fig. 3 caption, p. 4; SI p. 5 (\"Cu and W films are deposited on 3 nm Ta/100 nm SiO2/Si substrates\")",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI p. 5, Fig. 3 caption",
+        "C-005"
+      ],
+      "summary": "W was deposited on 3 nm Ta, so \"barrierless W\" in Fig. 3c contradicts the SI."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Assuming (i) the Wiedemann–Franz relation for the electronic contribution to thermal conductivity, (ii) Matthiessen’s rule for the effective electron mean free path via Kinetic Theory considerations, and (iii) thermal and electrical conductivities scale with the effective mean free path, the normalized FOM becomes",
+      "location": "p. 2, Eq. 1-2; SI Eqs S1-S9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Eq. 1 is the algebraic consequence of the assumptions and reproduces the Cu, Ru, Ir curves of Fig. 2a."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "we establish a predictive figure of merit (FOM) that quantifies how intrinsic scattering mechanisms limit the overall transport performance of candidate interconnect metals",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Eq. 1, SI Eqs S4-S9, Fig. S5",
+        "C-005",
+        "C-003",
+        "C-002"
+      ],
+      "summary": "One-parameter boundary-scattering estimate; omits grain boundaries and the thickness-independent phonon part; not validated quantitatively."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Bulk electron mean free paths are taken from Ref. [12]. The model predicts that Cu exhibits the most pronounced degradation owing to its relatively long bulk mean free path (λbulk ≈ 39.9 nm).",
+      "location": "p. 2, Fig. 2a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "The Cu curve follows Eq. 1 with 39.9 nm; the value from [12] was checked only against the authors' earlier paper."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "metals with shorter mean free paths, including Ru (≈ 6 nm), Co (≈ 11.8 nm), and Ir (≈ 7.1 nm), retain their transport performance even below 10 nm",
+      "location": "p. 2, Fig. 2a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Eq. 1, Fig. 2a, p. 2"
+      ],
+      "summary": "Eq. 1 gives 0.2-0.4 of bulk at 10 nm, and the Co curve does not match the stated 11.8 nm."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The experimental results qualitatively agree with the model predictions and support the selection of alternative interconnect metals beyond Cu at nanoscale dimensions, as shown in Fig. 2(b).",
+      "location": "p. 3, Figs 2a, 2b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-06"
+      ],
+      "depends_on": [
+        "B-01",
+        "B-06",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Figs 2a, 2b, S5",
+        "paper: Eq. 1"
+      ],
+      "summary": "Only the Cu contrast is tested; for the alternatives the sizes and ordering disagree or are within the ±45-50% uncertainty."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Normalized figures of merit facilitate comparisons relative to bulk properties but can obscure differences in the absolute transport performance relevant to practical interconnect applications.",
+      "location": "p. 3; Fig. 2b y-axis \"[κ(d)·σ(d)]/[κbulk·σbulk]\"; SI Eq. S7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b, Fig. 3a, SI Eq. S7"
+      ],
+      "summary": "All thickest films sit at 1.00 and Mo, Ir exceed 1, so Fig. 2b is not normalized to bulk as labelled, and cannot be compared with Eq. 1 (which is)."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Ru, W, Co, and Ir exhibit substantially weaker thickness dependence, consistent with their shorter electron mean free paths. Among these materials, Mo and Ir retain the highest transport performance over the investigated thickness range.",
+      "location": "p. 3, Fig. 2b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Figs 2b, 3a, 3c"
+      ],
+      "summary": "The alternatives fall less than Cu; the λ-based explanation and the \"highest\" ranking are not shown."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Cu exhibits the highest transport performance for thicknesses exceeding approximately 20 nm because of its intrinsically high electrical and thermal conductivity.",
+      "location": "p. 3, Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [],
+      "summary": "Fig. 3a shows Cu's κσ 4-25 times above all other metals at ≥27 nm."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Cu exhibits the most pronounced reduction in transport performance with decreasing thickness, and annealing further degrades its performance because of defect formation [4].",
+      "location": "p. 3, Figs 2b, 3a; Abstract (\"substantially reduced by thickness scaling\")",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Figs 2b, 3a",
+        "C-001"
+      ],
+      "summary": "Fig. 3a and the Cu study [4] show the large fall of κσ with thickness and annealing."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Owing to the relatively low electrical and thermal conductivity of Ta, its inclusion substantially degrades the effective transport performance of Cu, particularly at reduced dimensions where the liner occupies an increasingly large fraction of the interconnect cross section.",
+      "location": "p. 3, Fig. 3b; SI Eqs S10-S14; Abstract (\"Ta liner resistance\")",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: SI Eqs S10-S14, Fig. 3a, Fig. 3b, p. 3",
+        "C-001"
+      ],
+      "summary": "The direction is right, but the factors 2.7-5.2 in Fig. 3b follow neither a series nor a parallel stack from the stated inputs."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The impact of a 3 nm Ta adhesion layer is considered for Cu, leading to a reduction in its effective κσ and eliminating its performance advantage at lower thicknesses.",
+      "location": "Fig. 3 caption (b), p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "C-03"
+      ],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Fig. 3b shows as-deposited Cu with Ta still 2.5 times above Co at 27 nm; only annealed Cu loses the lead."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The electrical conductivity of Ta is obtained from its measured electrical resistivity, while its electronic thermal conductivity is estimated using the Wiedemann–Franz relation with the Sommerfeld Lorenz number.",
+      "location": "p. 3; SI p. 6 (ρ_Ta = 2.69e-6 Ω·m, σ_Ta = 3.69e5 S/m, κ_Ta ≈ 2.66 W/m·K)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The Ta values are used without a description of the measurement, and σ and κ are about 1% inconsistent with each other."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "In contrast, W and Ir show lower κσ values over the investigated thickness range, with Ir exhibiting the lowest transport performance owing to its relatively low electrical conductivity.",
+      "location": "p. 3, Fig. 3a, 3c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Figs 3a, 3c, S5",
+        "C-013"
+      ],
+      "summary": "Ir has the lowest central value but not resolved from W, Mo, Ru as-deposited, and its low σ is film-specific."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "annealing produces only minor changes in the normalized performance of Cu and Ru",
+      "location": "p. 3, Fig. 2b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b, Fig. 3a, p. 3"
+      ],
+      "summary": "For Cu the normalized value falls by a factor 3 on annealing at 27 nm, not \"minor\"; true for Ru."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the unnormalized κσ reveals an improvement in Ru arising from microstructural modifications, as discussed below",
+      "location": "p. 3, Figs 3a, 3c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [],
+      "summary": "The ≈1.5-fold gain in Fig. 3 is shown; the grain-size origin is in [15], not here, and \"discussed below\" is dangling."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "In contrast, Ru and Mo maintain favorable transport properties",
+      "location": "Abstract; p. 3 (\"Among the candidate materials, Ru, Mo and Cu provide a favorable balance between transport performance and practical integration as shown in Fig. 3c\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03",
+        "A-04",
+        "B-07",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs 2b, 3b, 3c, S5",
+        "C-011",
+        "C-002"
+      ],
+      "summary": "\"Favorable\" holds for low thickness dependence; in absolute κσ Mo is mid-field and below Co, annealed Ru second, within large uncertainties."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Unlike Cu, both materials are compatible with barrierless integration while exhibiting excellent electromigration resistance [5, 13].",
+      "location": "p. 3; Abstract (\"while enabling barrierless integration\"). This entry covers Ru; the Mo part is judged in D-03.",
+      "type": "citation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "Literature (opened: [5] full text, [17,18] abstracts) supports barrierless Ru with EM resistance; a thin adhesion liner may be needed."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Previous studies further show that Mo adheres well to dielectric materials, including SiO2, low-κ organosilicate glass, and SiCO, without requiring adhesion or barrier layers [17, 18].",
+      "location": "p. 3; Abstract (\"Mo ... enabling barrierless integration\")",
+      "type": "citation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-009",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "The statement is supported by the review [5]; an uncited Ru/Mo study adds only the diffusion point, and the cited [17,18] concern Ru (a citation fix)."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "relatively high cohesive energies and melting points of these aforementioned metals suggest intrinsically superior electromigration resistance [5, 13] and the potential for barrierless integration.",
+      "location": "p. 1",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "[5] gives the cohesive-energy argument for EM and barrierless reliability; [13] unopened."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Although Co exhibits competitive transport performance (Fig. 3c) , its adhesion reliability and resistance to delamination require further investigation [19].",
+      "location": "pp. 3-4 (the sentence continues over the page break)",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-010",
+        "C-002"
+      ],
+      "summary": "Co's integration problem is real but is barrier/drift [5]; [19]'s abstract is favourable and silent on delamination."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Within this framework, Ru and Mo emerge as the most promising candidates for future logic and memory interconnects.",
+      "location": "p. 4; Abstract (\"identifying them as promising candidates for next-generation CMOS interconnects\")",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02",
+        "D-03",
+        "D-05",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Figs 3b, 3c",
+        "C-002",
+        "C-011"
+      ],
+      "summary": "Ru, Mo are credible and match the literature's view; the paper's κσ ranking puts Co first and does not measure the integration arguments."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Our results identify Ru and Mo as particularly promising candidates, exhibiting reduced resistivity scaling and enhanced transport efficiency relative to the other metals investigated.",
+      "location": "p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 3c, Fig. S5"
+      ],
+      "summary": "Fig. 3c puts Co above Mo and Ru throughout and Fig. S5 does not show Mo's σ scaling ahead of Ir."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "we establish a transport framework by combining independently measured thermal and electrical conductivities with normalized and unnormalized transport figures of merit",
+      "location": "Abstract; p. 4 (\"we establish a quantitative framework for evaluating nanoscale interconnect materials\")",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-05",
+        "A-03"
+      ],
+      "basis": [
+        "paper: pp. 2-4, Figs 2, 3, SI Eqs S1-S14",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Measured κ, σ and a κσ product are presented; the metric has no stated link to circuit performance, no uncertainty, and the model is not validated."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Although several alternative metals have been proposed, a quantitative framework for evaluating their transport performance under nanoscale confinement remains unavailable.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003",
+        "C-011"
+      ],
+      "summary": "Quantitative size-effect frameworks for these metals exist in the cited literature; only the combined κσ figure is new."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "this work establishes a comprehensive framework for evaluating nanoscale interconnect materials and provides a critical experimental dataset for the selection of metals in next-generation integrated circuits.",
+      "location": "p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "A-03"
+      ],
+      "basis": [
+        "paper: SI Fig. S5, Table S1, Figs 2b, 3"
+      ],
+      "summary": "The new dataset is nine thermal values with large errors at 25 nm, untabulated and uncharacterized; \"critical\" is overstated."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The results demonstrate that intrinsic transport performance alone is insufficient for material selection once thickness scaling and integration constraints are considered.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-03"
+      ],
+      "depends_on": [
+        "C-02",
+        "C-03",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs 3a, 3b",
+        "C-002"
+      ],
+      "summary": "Cu still tops κσ in Fig. 3b except annealed 27 nm; the liner magnitude and the integration constraints are not demonstrated."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Copper (Cu), the industry-standard material, exhibits a precipitous rise in resistivity near 25 nm due to enhanced surface and grain boundary scattering [4].",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established; [4] and [5] describe the size-dependent rise for Cu down to ≈27 nm."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "As CMOS technology continues to scale, metallic interconnects increasingly limit circuit performance through rising resistivity, self-heating, and reliability degradation.",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established background confirmed in [5]."
+    }
+  ]
+}

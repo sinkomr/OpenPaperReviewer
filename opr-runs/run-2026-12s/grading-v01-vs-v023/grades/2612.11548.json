@@ -1,0 +1,43 @@
+{
+ "paper": "arXiv:2612.11548v1 Heat-Driven Voltage Amplification in a Superconducting Tunnel Junction",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The abstract/introduction say the results 'establish' bipolar thermoelectricity (and its 'viability') for direct voltage-to-voltage amplification at mixing-chamber temperatures, although only quasi-static (DC-3 Hz) gain was shown, with no noise or bandwidth measurement and with the load and heater-bias resistor at room temperature.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-03",
+     "D-04",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05",
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The wording 'establish ... viability' outruns DC-3 Hz data, but Sec. II p.5 itself states that 68 pW is not the amplifier power budget, that RL and Rs were at room temperature, and that bandwidth and input-referred noise 'remain to be measured'; the Conclusions use the weaker 'demonstrated quasi-static' and 'could enable'. The measured claim (gain >10 dB at 25 mK, Figs. 3, 5a, 7) stands, so this is a toning-down request for two sentences, not a materially weakened conclusion.",
+   "evidence": "Abstract last sentence; Sec. I last sentence (p.2); Sec. II p.5 paragraphs on heat budget and dynamical response; Sec. III; App. A2 (DC-3 Hz filter, room-temperature load).",
+   "checked_figure": false,
+   "recomputed": "Heater-bias dissipation: IH^2*Rs = (125e-9 A)^2 * 1e6 ohm = 15.6 nW (at room temperature), heaters 137 pW, so PH=68 pW is ~0.4% of ~15.8 nW total, as A states. RC cutoff for this device: C ~ 50 um^2 * ~50 fF/um^2 ~ 2.5 pF, R ~ |rd| = 19.2 kohm, f = 1/(2*pi*R*C) ~ 3 MHz, i.e. MHz not 100 MHz (A's 1-2 MHz is the right order)."
+  }
+ ],
+ "compare": {
+  "A": "Its single Major (D-03) is a real wording overclaim but is rated one notch too high because the paper states the missing noise, bandwidth and heat-budget items itself; it also places the Major on the abstract's 'establish ... as a mechanism' sentence, which is the more defensible of the two sentences. It missed no real Major problem that B found. Its Minor items are quantitatively the more useful (15.6 nW in the bias resistor, MHz-scale RC cutoff for a 50 um^2 junction, output inferred rather than measured, no heater-on-cold-electrode control).",
+  "B": "Its single Major (E-05) is the same overclaim, also rated one notch too high, but it is aimed at the right sentence ('establishing its viability') and it correctly accepts the abstract's weaker 'mechanism' wording. It missed no real Major problem that A found. Its Minor items are fewer and more descriptive (heating power not given for the 100 and 200 mK data, Device B characteristic not shown), and it accepts the 100 MHz cutoff and the 'converts thermal imbalance into work' statement without the caveats A adds.",
+  "better": "tie",
+  "why": "Both reports reach the same single Major point with the same slight over-rating and agree that the central demonstration stands; A's extra quantitative Minor checks and B's slightly better targeting of the overclaim roughly cancel."
+ },
+ "notes": "The paper has no Critical or clearly Major flaw that either review raised; the only Major-rated item in each review is a wording overclaim, so the comparison rests on one issue plus Minor-level differences. A's D-03 and B's E-05 quote different sentences (abstract vs introduction) and B rates the abstract sentence Supported, hence medium match confidence. Reference [24] was not fetched; the RC estimate uses a typical AlOx specific capacitance. No figure pages were rendered because the issue does not depend on a figure."
+}

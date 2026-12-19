@@ -1,0 +1,790 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Kane’s theory for semiconductors showed that the exponent n reflects the excitation process, the scattering of photoelectrons before escape, and the origin of the emission [1]",
+      "location": "Sec. 1, p. 1; Table S6, p. 25",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S6",
+        "C-001"
+      ],
+      "summary": "exponents agree with recalled Kane theory; source not opened."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Gobeli and Allen [2] analyzed the spectrum of a cleaved Si surface in ultrahigh vacuum as the sum of a direct and an indirect transition",
+      "location": "Sec. 1, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1",
+        "paper: S4.2",
+        "C-002"
+      ],
+      "summary": "matches recalled Gobeli–Allen analysis; source not opened."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Here, we avoid the logarithmic transformation and scan n continuously on the 1/n-power fit (1/n-Scan).",
+      "location": "Sec. 2.1, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "a described procedure whose output is shown in Fig. 2."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The error scale, which is common to all models, is not counted in k. Our previous work [5] counted it; this shifts all AIC values by a constant and leaves the differences between models unchanged.",
+      "location": "Sec. 2.1, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "a constant shift leaves ΔAIC unchanged; the reported ΔAIC reproduces."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Because P increases approximately in inverse proportion to the step width ∆n, the product is independent of the step width.",
+      "location": "Sec. 2.2, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "P × Δn ≈ 4.13σ for a smooth peak, independent of step width; Fig. 2b agrees."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the spread of the resulting Akaike weights (P × ∆n) quantifies the uncertainty of the estimate",
+      "location": "Abstract, p. 1 (Introduction, p. 2: \"quantifies the uncertainty of the estimate through the Akaike weights\"; Sec. 2.2, p. 3: \"the effective width of the estimate\")",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. S3",
+        "paper: Fig. 2b",
+        "paper: Sec. 2.2",
+        "C-006"
+      ],
+      "summary": "P × Δn is a sharpness measure; unvalidated, it is about 1.5 times narrower than the repeat scatter of n on Au."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "An exponent can be assigned to a single process when this width is below half the spacing (0.25); allowing a margin for measurement error, we set the criterion to P × ∆n ≤ 0.3",
+      "location": "Sec. 2.2, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-06"
+      ],
+      "basis": [
+        "paper: S7",
+        "paper: Fig. S3",
+        "paper: Sec. 2.2"
+      ],
+      "summary": "a narrow weight width separates n from Kane's neighbours, but does not assign a single process."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Here we present residual diagnostics that separate the two causes.",
+      "location": "Abstract, p. 1 (the two causes: the data or the model)",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03",
+        "B-04",
+        "B-05",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. S3",
+        "paper: Fig. 3",
+        "paper: Table 2",
+        "paper: Table S5",
+        "paper: Table S3"
+      ],
+      "summary": "DW responds to smooth misfit as designed, but detection power, false-alarm rate and drift as a cause are untested."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "it increases when isolated spikes are present: because the fit minimizes the MAE, a spike remains in the residuals and raises the RMSE more than the MAE.",
+      "location": "Sec. 2.3, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "RMSE/MAE rises with outliers by construction; simulated values are given."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "When components with different thresholds overlap, a single power law deviates smoothly from the spectrum, and the residuals show positive first-order correlation even when NMAE and RMR are within their criteria.",
+      "location": "Sec. 2.3, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "smooth residual structure lowers DW, shown by Fig. 4."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "As the criterion, we use the lower bound of the 5% one-sided test for positive autocorrelation, dL ≈ 1.46 (N ≈ 50) [7, 8].",
+      "location": "Sec. 2.3, p. 4; S6, p. 24",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: S6, Table S5",
+        "C-005",
+        "C-007"
+      ],
+      "summary": "the tabulated bound matches recall; the null distribution is simulated."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Under shot noise, 14% of individual spectra that follow a single power law give DW below dL ; with a window of ten measurements, the probability that the rule flags such spectra is below 10−3",
+      "location": "Sec. 2.4, p. 5; Table S5, p. 24",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Table S5",
+        "paper: S6"
+      ],
+      "summary": "window probabilities follow from the stated rates; the 14 % rate rests on Table S5, not independently reproduced."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Even when σi varies between points, as for shot noise, the mean of DW remains close to 2 as long as the residuals are independent",
+      "location": "Sec. 2.3, p. 5; S6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "simulation confirms mean DW ≈ 2 with unequal variances."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "We set the criteria empirically 5–20% above these means: NMAE ≤ 5%, RMR ≤ 1.7 (upper warning level 2.0), ∆R2 ≤ 0.05, and P × ∆n ≤ 0.3.",
+      "location": "Sec. 4.1, p. 6; S6, p. 23; Abstract (\"With criteria set from an Au reference\")",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02",
+        "B-08"
+      ],
+      "basis": [
+        "paper: Sec. 4.1",
+        "paper: S3",
+        "paper: S6",
+        "paper: Fig. S3",
+        "paper: Sec. 5"
+      ],
+      "summary": "the criteria were set 5–20 % above the Au means, as stated; the resulting exceedances on Au are partly reported by the paper."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Because the criteria were derived from the means, some individual Au spectra exceeded them: NMAE in 2 and RMR in 2 of the 10 measurements.",
+      "location": "Sec. 4.1, p. 6; S3, p. 20",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3",
+        "paper: Sec. 4.1",
+        "paper: S3",
+        "paper: Sec. 5"
+      ],
+      "summary": "ΔR² (2) and P × Δn (3) exceedances are not reported; the criteria sit at the Au means, so 6 of 10 reference spectra fail one."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The residuals were close to white noise, and a single power law described the spectra within the noise.",
+      "location": "Sec. 4.1, p. 6; S3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "mean DW 2.15 on ten Au spectra; one outlier at 3.19 is reported."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The exponent was 1.65–2.02 (mean 1.84), slightly below the Fowler value of n = 2 for metals [9].",
+      "location": "Sec. 4.1, p. 6; S3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "values read from Fig. S3 reproduce range and mean; the offset from 2 is stated."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "For heavily doped p-type Si, DW fell below its criterion, whereas the means of NMAE and RMR remained within their criteria.",
+      "location": "Abstract, p. 1; Sec. 4.2, p. 6; Fig. 3 (right); Table 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Table 2",
+        "paper: Sec. 4.2"
+      ],
+      "summary": "DW is far below the bound in all 60 PL spectra; the NMAE and RMR means pass."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "These spectra therefore fall into the second row of Table 1: a breakdown of the single power-law approximation.",
+      "location": "Sec. 4.2, p. 6; Table 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "B-03",
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. 4",
+        "paper: Table 1"
+      ],
+      "summary": "structured residuals and low DW in all passing PL spectra show the single law is inadequate; cause not claimed."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The change of NL during air exposure was therefore consistent with a single component.",
+      "location": "Sec. 4.2, p. 6; Abstract; Conclusions; S4.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: S4.3",
+        "paper: S6",
+        "paper: Table 2 note a",
+        "paper: Fig. 3"
+      ],
+      "summary": "the DW rule is silent on NL, yet the paper's own two-component ΔAIC exceeds 10 in 27 of 60 spectra; the SM states the overlap is small."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "DW was below dL in 51 and 48 of the 60 measurements, respectively, from the start of the series (mean 1.15 and 1.17), and the moving median was below dL throughout.",
+      "location": "Sec. 4.2, p. 6; S4.1; Fig. S5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "main text and SM counts agree for PH and NH."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "spectra are consistent with the overlap of the indirect and direct transitions of the Si valence band [2, 3]",
+      "location": "Sec. 4.2, pp. 6–7 (\"Their\" is on p. 6); S4.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: S4.2",
+        "paper: S4.3",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "hedged reading; no two-component fit is shown for PH or NH."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "NMAE, RMR, and ∆R2 of PL are comparable to those of Au and NL, whereas the mean DW of PL (0.65) is far below dL",
+      "location": "Sec. 4.2, p. 7; Table 2",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Table 2 values support the comparison."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "A two-component fit with the exponents of Section S5 improved the AIC of NL by a median of 9 (more than 10 in 27 of the 60 spectra), compared with 53 for PL",
+      "location": "S4.3, p. 22",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: S4.3"
+      ],
+      "summary": "per-spectrum two-component results are stated, not shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The AIC (Eq. (3)) decreased from 434.0 for the single power law to 378.4 for the two-component model.",
+      "location": "Sec. 4.3, p. 7; Fig. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the reported AICs are mutually consistent with the Eq. 3 and the residual amplitudes."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "DW increased from 0.86 to 1.99 (Fig. 4).",
+      "location": "Sec. 4.3, p. 7; Fig. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the values appear in Fig. 4 and agree with the residual traces."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "In the optimum, the n = 1 component sets in at 4.70 eV and the n = 2.5 component at 5.28 eV.",
+      "location": "Sec. 4.3, p. 7; Abstract; Fig. 4; S5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: S5",
+        "paper: Abstract"
+      ],
+      "summary": "model-conditional fit values for one spectrum, with no uncertainty."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "A two-component fit confirmed the breakdown for the p-type sample",
+      "location": "Conclusions, p. 9; Sec. 4.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Sec. 4.3",
+        "paper: S4.3",
+        "paper: S5",
+        "C-006"
+      ],
+      "summary": "a better-fitting two-law model confirms inadequacy of the single law, not the presence of two emitters."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Because the constrained and free models have the same number of parameters, the improvement of the free model results from the order of the thresholds",
+      "location": "Sec. 4.3, p. 7; S5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "equal-parameter models differ by ΔAIC ≈ 55, so the structure, not k, carries the gain."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Within the fixed exponents used here, the direct transition from the valence band near the surface is therefore not supported as the origin of the low-threshold component.",
+      "location": "Sec. 4.3, p. 7; S5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [],
+      "summary": "conditional on the fixed exponents, the constrained model fails to describe the data."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The spectrum is consistent with two possible origins that the present data do not distinguish: the valence band on the bulk side, raised toward the Fermi level by downward band bending, and surface or gap states near the Fermi level",
+      "location": "Sec. 4.3, p. 7; S4.2, S5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: S4.2",
+        "paper: S5",
+        "paper: Fig. 4",
+        "C-003"
+      ],
+      "summary": "hedged, but each origin has a size problem the paper only partly states."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The work functions Φ of PH, NH, and NL measured by CPD agreed within 0.1 eV (4.11–4.22 eV), and PL had the largest Φ",
+      "location": "Sec. 4.4, p. 7; Table S3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Table S3 supports \"agreed within 0.1 eV\" and PL largest."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The XPS Si 2p binding energies of the four HF-treated samples agreed within 0.11 eV, suggesting that the Fermi level is pinned at a common position at the surface",
+      "location": "Sec. 4.4, p. 7; S2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S2",
+        "paper: S1",
+        "paper: S2",
+        "paper: Table S3"
+      ],
+      "summary": "equal C 1s-referenced energies are suggestive; referencing is unverified and uncertainty is not given."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "For PH, NH, and NL, Ith exceeds Φ by 0.9–1.0 eV, consistent with emission from the valence band below the pinned Fermi level.",
+      "location": "Sec. 4.4, p. 8; Table S4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "the table values give 0.88–1.03 eV; the interpretation is hedged and stated as an upper estimate."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "For PL, Ith ≈ Φ, which suggests emission from occupied states near the Fermi level, consistent with the low-threshold component in Section 4.3.",
+      "location": "Sec. 4.4, p. 8; Tables S3, S4; S2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Table S3",
+        "paper: Table S4",
+        "paper: S2"
+      ],
+      "summary": "Ith − Φ is −0.2 to +0.4 eV depending on when Φ is taken; Ith does not follow Φ as in the other samples."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "During the series, Ith of PH, NH, and NL decreased by 0.27–0.32 eV up to the CPD measurement after the series, and Φ decreased by 0.17–0.28 eV; this agreement within about 0.1 eV is consistent with the threshold following the vacuum level",
+      "location": "Sec. 4.4, p. 8; Table S4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the Table S4 differences are within 0.1 eV for three samples."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "The diagnostics thus identify the spectra that require a multi-component analysis without assuming an emission mechanism.",
+      "location": "Abstract, p. 1; Conclusions, p. 9",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-04",
+        "D-04",
+        "A-07"
+      ],
+      "basis": [
+        "paper: Sec. 4.2",
+        "paper: Sec. 4.3",
+        "paper: S4.3",
+        "paper: S6",
+        "paper: Sec. 2.2"
+      ],
+      "summary": "the rule flags misfit; detection of what \"requires\" multiple components, sensitivity and mechanism-independence are not shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "a single goodness-of-fit value would not have distinguished the overlap of components from noisy data",
+      "location": "Sec. 5, p. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [],
+      "summary": "Table 2 supports the statement for size-of-residual metrics."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "simulated spectra with Ybg = 2 showed an apparent increase in n of 0.02–0.05, which is small compared with the spacing of 0.5 and with the changes of 0.1–0.3 observed in the series",
+      "location": "Sec. 5, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5"
+      ],
+      "summary": "a stated simulation result, not shown."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The RIKEN KEIKI AC series keeps Ybg at a few counts per second over the measurement range [15]",
+      "location": "Sec. 5, p. 8",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5",
+        "C-010"
+      ],
+      "summary": "cited source not read; baseline in the figures looks small."
+    }
+  ]
+}

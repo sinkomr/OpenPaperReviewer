@@ -8,9 +8,11 @@ Fictional example used to test the validator.
 
 **Check.** Fig. 1 shows six blocks, each containing one mulched and one unmulched plot. The design answers checklist item P-3: the plot is the unit of replication and there are six per treatment.
 
+- **Headline:** no
 - **Verdict:** Supported
 - **Severity:** none
 - **Confidence:** High
+- **Summary:** The plot map in Fig. 1 shows six blocks with both treatments in each.
 
 ### A-02: mean yields
 
@@ -18,9 +20,11 @@ Fictional example used to test the validator.
 
 **Check.** Table 1 gives 4.1 kg (SD 0.3, six plots) and 3.2 kg (SD 0.4, six plots). The text and the table agree.
 
+- **Headline:** no
 - **Verdict:** Supported
 - **Severity:** none
 - **Confidence:** High
+- **Summary:** Table 1 gives these means with standard deviations and six plots per treatment.
 
 ## Group A summary
 

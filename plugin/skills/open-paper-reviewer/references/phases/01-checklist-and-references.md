@@ -6,13 +6,13 @@ Purpose: decide in advance what this review must look at and which references it
 
 Build a numbered list, P-1, P-2, …, of things to check, from three sources.
 
-1. Every core card. They apply to any empirical paper.
-2. Every technique or claim card whose `applies_when` line matches the paper: a technique in the methods summary, or a kind of claim the paper makes. Find them through the card index, and open only the cards you select. Say which cards you selected, with their paths, and which techniques used in the paper have no card.
-3. Every user concern from intake, as the question you restated it into, tagged `user`.
+1. Every core card, listed in `references/checklists/INDEX.md`. They apply to any empirical paper.
+2. Every user concern from intake, as the question you restated it into, tagged `user`.
+3. For each technique that matters to the paper's headline, up to five items from that field's standard practice, tagged `ad hoc`. List the techniques the paper uses, and say which ones you wrote items for.
 
-For a technique that matters to the paper's headline and has no card, write up to five items from that field's standard practice, tagged `ad hoc`. Each must name a benchmark source, which goes through verification in Phase 7 like any other citation. An item whose benchmark cannot be verified stays on the list, marked as unverified judgement.
+Ad hoc items are the method's only technique-specific checks. Each must name a benchmark source, which goes through verification in Phase 7 like any other citation. An item whose benchmark cannot be verified stays on the list, marked as unverified judgement.
 
-Give each item: the question, its source (card id, `user` or `ad hoc`), and where in the paper it applies. Drop card items that plainly do not apply to this paper, and say which you dropped.
+Give each item: the question, its source (card id, `user` or `ad hoc`), and where in the paper it applies. Drop core-card items that plainly do not apply to this paper, and say which you dropped.
 
 The items are questions for Phase 3 and Phase 5 to answer. A paper that does not address an item has not thereby failed; whether the gap matters is decided claim by claim.
 

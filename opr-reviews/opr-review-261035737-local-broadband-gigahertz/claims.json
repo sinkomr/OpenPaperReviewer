@@ -1,0 +1,815 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The measured oscillation period, Bosc = 28.3 mT, corresponds to a SQUID area of A = Φ0/(Bosc sin 66°) = 0.08 µm², in good agreement with the geometrical area of the device as obtained from SEM imaging (A = 0.06 µm²)",
+      "location": "Sec. 2, p. 3; Fig. 1a,b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 2, p. 3; Fig. 1a,b"
+      ],
+      "summary": "Recomputed area 0.080 µm² from the 28.3 mT period; effective area above SEM area is ordinary flux focusing."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the SQUID reaches a maximum critical current Ic = 76.5 µA. The normal-state resistance of the SQUID is Rn = 2.6 Ω, resulting in a characteristic voltage Vc = Rn Ic = 199 µV.",
+      "location": "Sec. 2, p. 3; Fig. 1c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 2, p. 3; Fig. 1c"
+      ],
+      "summary": "Vc = 2.6 Ω × 76.5 µA = 199 µV, consistent with Fig. 1c."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the characteristic frequency fc = Vc/Φ0 = 96.2 GHz ... For fac > fc, the junction cannot follow the drive on its natural timescale, and the steps are suppressed. As such, the device is ideally suited for probing the 1–20 GHz frequency range",
+      "location": "Sec. 2, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 2 p. 4",
+        "paper: SI 7.3 Fig. 8",
+        "C-009"
+      ],
+      "summary": "fc = 96.2 GHz is correct, but the 1–20 GHz range is inferred; only 2–6 GHz is measured, with strong probe self-resonances."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "driving the waveguide with a −20 dBm microwave signal, which corresponds to Bµw = 1.8 µT (all reported powers represent the power arriving at the waveguide, see SI 7.6)",
+      "location": "Sec. 2, p. 5; SI 7.6, Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: SI 7.6, Table 1",
+        "paper: SI Fig. 7a",
+        "paper: Sec. 2 p. 5 (300 nm)"
+      ],
+      "summary": "Table 1 arithmetic checks, but the field rests on an estimated cable loss, a 100 nm simulation height and no uncertainty."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "At the shorted end of the resonator the current is enhanced with respect to the feedline by a factor of ∼ 1.6 √Ql, where Ql is the loaded quality factor of the resonator.",
+      "location": "Sec. 3, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 3, p. 6"
+      ],
+      "summary": "Energy balance gives 1.1–1.6√Ql depending on coupling; the approximate factor is consistent."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Gray lines in Figure 1c corresponding to Vn = nΦ0fac, with n an integer, show perfect correspondence between the expected step height and the experimental value.",
+      "location": "Sec. 2, p. 5; Fig. 1c",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 1c, SI Fig. 6, Fig. 2e"
+      ],
+      "summary": "Step voltages at 2.873 GHz match nΦ0f (5.9, 11.9, 17.8 µV); steps to n = 7 at 4.10 GHz."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Solutions of the RSJ model (see SI 7.4) show that only even Shapiro steps (V2n) would be present if the coupling were determined by a microwave field threading the SQUID.",
+      "location": "Sec. 2, p. 5; SI 7.4, Fig. 9",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: SI 7.4 Eqs. 5–6",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "Cited models show even-step dominance only at zero DC flux; odd steps appear with DC flux offset."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "In contrast, the curves in Figure 1c exhibit both even and odd steps, as would be the case for a SQUID driven by a microwave current. [...] the device is predominantly driven by an oscillating microwave current flowing through the SQUID.",
+      "location": "Sec. 2, p. 5; SI 7.4, p. 15",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 1b, 1c, 1d",
+        "paper: Fig. 2e",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "Prominent odd steps near zero DC flux plus linear Ic suppression support current drive."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We propose that the superconducting leads contacting the SQUID act as antennas and convert the incident microwave field into an AC current through the SQUID",
+      "location": "Sec. 2, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 4 Fig. 3d,e",
+        "paper: Sec. 5 Fig. 4",
+        "paper: SI Fig. 8"
+      ],
+      "summary": "Extended pickup consistent with lead antennas is reproduced qualitatively; electric-field pickup is not excluded."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "A measurable suppression of Ic is first observed at an input power of −31.8 dBm (0.5 µT), indicated by the gray dashed line in the figure.",
+      "location": "Sec. 2, p. 5; Fig. 1d; Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: SI 7.3",
+        "paper: Table 1"
+      ],
+      "summary": "Threshold read from Fig. 1d agrees within ~1 dB, but no noise criterion, no uncertainty, and taken on a probe self-resonance."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Below the detection limit of −31.8 dBm, the critical current is determined by thermal fluctuations, not included in the simulations",
+      "location": "Sec. 2, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Sec. 2 p. 5"
+      ],
+      "summary": "Thermal-fluctuation origin of the threshold is asserted from an RSJ mismatch; no temperature or noise test."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Above the detection threshold, Ic exhibits a linear dependence on the applied microwave current. This behavior is consistent with the RSJ simulations of a microwave current driven junction shown in Figure 1d (right panel)",
+      "location": "Sec. 2, p. 5; Fig. 1d",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 2, p. 5; Fig. 1d"
+      ],
+      "summary": "Ic falls linearly with drive amplitude, as in the current-driven RSJ; Fig. 2d scaling confirms it."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "The nonlinear Josephson response converts local GHz excitations into Shapiro steps, enabling quantitative measurements of microwave frequency signals and their excitation strength using only DC readout.",
+      "location": "Abstract; Sec. 2, p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 2 p. 5 (unknown coupling factor)",
+        "paper: SI 7.3 Fig. 8",
+        "paper: Fig. 1c,d",
+        "C-008"
+      ],
+      "summary": "Frequency readout is exact; amplitude gives current in the SQUID only, with unknown, frequency- and position-dependent coupling and no uncertainties."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "based on RSJ simulations at the resonant frequency and following the approach used in Figure 1d, we find that a reduction in Ic of 12.3 µA corresponds to a maximum detected microwave current amplitude of 13.9 µA in the SQUID.",
+      "location": "Sec. 4, p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 4 p. 7",
+        "paper: Fig. 3b colour bar",
+        "paper: Fig. 2d"
+      ],
+      "summary": "No uncertainty or 4.1 GHz simulation shown; colour bar and Fig. 2d scaling are in tension with 12.3 µA at −29 dBm."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "The microwave conversion introduces an a priori unknown coupling factor between the field amplitude in the waveguide and the current amplitude in the SQUID. Because this process depends on the SQUID geometry and the spatial electromagnetic field distribution, the conversion factor is difficult to estimate accurately.",
+      "location": "Sec. 2, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 2, p. 5"
+      ],
+      "summary": "A stated limitation, supported by the paper's frequency and position dependence of coupling."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The sample shows a resonance frequency of fr = 4.1024 GHz (red curve) and a loaded quality factor of 5030.",
+      "location": "Sec. 3, p. 6; Fig. 2c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 3, p. 6; Fig. 2c"
+      ],
+      "summary": "Read from Fig. 2c: minimum at 4.1024 GHz and width giving Q of about 5000."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "As the drive power is increased from −40 dBm to −26 dBm, the resonance shifts towards lower frequencies due to the onset of non-linear behavior in the resonator. This non-linearity leads to a bifurcation of the resonance curve, resulting in a pronounced jump on the low-frequency side at higher powers",
+      "location": "Sec. 3, p. 6; Fig. 2c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 3, p. 6; Fig. 2c"
+      ],
+      "summary": "Fig. 2c shows downshift, asymmetry and a low-frequency jump, as in the cited nonlinear-resonator source."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "A reduction in Ic (black dots) is observed only at the resonance frequency of the resonator due to the enhanced microwave fields at resonance. Furthermore, Shapiro steps can be seen up to n = 7.",
+      "location": "Sec. 3, p. 6; Fig. 2e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 3, p. 6; Fig. 2e"
+      ],
+      "summary": "Fig. 2e shows Ic suppression only near resonance in the 5 MHz window and about seven steps."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Upon increasing the microwave drive power, the same bifurcation behavior observed in the transmission measurements in Figure 2c is also reflected in the DC response of the SQUID in Figure 2d. [...] local spectroscopy reproduces the power-dependent resonance and nonlinear bifurcation observed in microwave transmission measurements.",
+      "location": "Abstract; Sec. 3, p. 6; Fig. 2c,d",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 2c, 2d, 2e"
+      ],
+      "summary": "SOT ΔIc qualitatively reproduces the power-dependent line shape and bifurcation of S21, with an unexplained offset of up to 0.6 MHz."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The agreement between S21 measurements and the SQUID critical current demonstrates that the SOT can serve as a local broadband microwave probe.",
+      "location": "Sec. 3, p. 6; title",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 2d",
+        "paper: SI 7.3 Fig. 8",
+        "paper: Sec. 5 Fig. 4",
+        "C-009"
+      ],
+      "summary": "Agreement spans 5 MHz at one frequency; response 2–6 GHz is strongly non-uniform, and pickup extends tens to hundreds of µm."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Between 2 and 3.1 GHz, several dips in Ic appear. As these frequencies are far away from the CPW resonance frequency, these resonances are attributed to self-resonances of the whole probe.",
+      "location": "SI 7.3, p. 13; Fig. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: SI Fig. 7a, Fig. 8",
+        "C-007"
+      ],
+      "summary": "Dips are not the CPW resonance, but the transmission check misses the two lowest and probe origin is untested."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "due to the non-local coupling of the superconducting contact leads, the CPW resonance can be seen in this measurement at 4.102 GHz, even when the tip is not positioned near the resonator.",
+      "location": "SI 7.3, p. 13; Fig. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: SI 7.3, p. 13; Fig. 8"
+      ],
+      "summary": "Fig. 8 shows the resonator line with the tip over the feedline, consistent with non-local pickup."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "c) S21 of the CPW resonator scaled by the input power as function of frequency from the linear (red curve, −40 dBm) to the non-linear regime (purple and blue curve −33 dBm and −26 dBm, respectively).",
+      "location": "Fig. 2c caption, p. 7; Sec. 3 (\"the change in transmission (S21), scaled by the input power\")",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 2c axis",
+        "paper: SI 7.6"
+      ],
+      "summary": "Plotted S21·Pin dip exceeds the stated input power by a factor of about 2.5, so the axis quantity is undefined."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "In Figure 3b, a pronounced increase in ∆Ic is observed above the shorted end of the resonator (white region), where the microwave field is expected to reach its maximum amplitude.",
+      "location": "Sec. 4, p. 7; Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 4, p. 7; Fig. 3b"
+      ],
+      "summary": "Largest ΔIc sits over the shorted end where the simulated field peaks."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "In the previous section, we demonstrated that the SOT is sensitive to the magnetic component of an applied microwave field, and that its critical current can serve as a probe for the field amplitude.",
+      "location": "Sec. 4, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 3 p. 6",
+        "paper: Fig. 2a (probe position)",
+        "paper: Figs. 3d,e, 4"
+      ],
+      "summary": "Response peaks where the magnetic field does, but the open end was never measured, so electric pickup is not excluded."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Spatially resolved measurements map the microwave response while simultaneously recording topography and static magnetic features, including vortices and Meissner screening currents.",
+      "location": "Abstract; Sec. 4; Fig. 3a–c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-05",
+        "D-06"
+      ],
+      "basis": [
+        "paper: Fig. 3a–c, 3f",
+        "paper: Sec. 4 p. 8",
+        "C-001"
+      ],
+      "summary": "Simultaneous channels are shown; identification of vortices and Meissner currents rests on appearance alone."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "However, in the experiment, these sharp features are washed out, and a non-zero change in critical current remains present even when the SQUID has moved beyond the edge of the resonator. These observations are attributed to the point spread function (PSF) of the probe.",
+      "location": "Sec. 4, p. 8; Fig. 3d,e",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 3d,e",
+        "C-003"
+      ],
+      "summary": "Measured line scans are much broader than the simulated field; attribution to the probe PSF is the ordinary reading."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "In Figure 3c, inside the T-piece a red (and white) part is present, representing an increased (decreased) differential resistance. These are Meissner currents flowing along the edge of the resonator, with the color contrast reflecting their opposite polarity.",
+      "location": "Sec. 4, p. 8; Fig. 3c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 3c, 3d"
+      ],
+      "summary": "Edge contrast of both signs is consistent with screening currents but could include microwave or topographic contributions."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Despite the limited pixel density of the images, vortices can still be discerned as dots in the upper part of the panel. ... The resulting image is shown in Figure 3f, where each red and white feature corresponds to an individual vortex.",
+      "location": "Sec. 4, p. 8; Fig. 3c,f",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 3f",
+        "paper: Sec. 2 p. 3 (B·n)",
+        "C-001"
+      ],
+      "summary": "Dot-like features are consistent with vortices, but the 66° tilt makes each vortex bipolar and no field-cooling control is shown."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Since the differential resistance at half the first Shapiro step depends sensitively on the magnetic flux through the SQUID (see Figure 1b), it allows detection of small DC magnetic features even when the Ic reduction is dominated by microwave excitation.",
+      "location": "Sec. 4, p. 8",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 4, p. 8"
+      ],
+      "summary": "Fig. 1b shows the step pattern following Ic(By), so dV/dI at fixed voltage tracks DC flux."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Away from the resonator and into the ground plane, ∆Ic recovers to zero (red region).",
+      "location": "Sec. 4, p. 7; Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 3b colour bar",
+        "paper: Fig. 3d",
+        "paper: Sec. 4 p. 8",
+        "paper: SI Fig. 11b"
+      ],
+      "summary": "Fig. 3b colour bar, Fig. 3d and SI Fig. 11b show ΔIc of 1.5–3.5 µA remaining in the ground plane."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The resulting normalized total flux through the probe, shown as green curves in Figures 3d and e, reproduces the main experimental trends.",
+      "location": "Sec. 4, p. 8; Fig. 3d,e; SI 7.5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 3d,e",
+        "paper: SI 7.5"
+      ],
+      "summary": "Flux model reproduces peak, kink and decay qualitatively; tails differ and no residuals are given."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Indeed, the simulations reproduce the smearing out into the upper right corner that is seen in the experimental data, confirming that the coupling is largely mediated by the superconducting contact leads.",
+      "location": "Sec. 5, p. 9; Fig. 4a,b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 4a,b",
+        "paper: Sec. 5 p. 9"
+      ],
+      "summary": "Smearing direction is reproduced, but signed flux disagrees in sign at position 1 and only one model is tested."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Under these conditions, oppositely directed microwave currents induced in different parts of the probe can cancel, yielding a negligible net microwave current through the SQUID despite the presence of substantial magnetic flux.",
+      "location": "Sec. 5, p. 10; Fig. 4c position 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 5 p. 10",
+        "paper: SI 7.7 p. 17"
+      ],
+      "summary": "The cancellation explanation is not calculated; the model omits arm-resolved currents."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Therefore, it is the contact lead geometry which determines the PSF, not the geometry of the SQUID, as is the case for DC field measurements",
+      "location": "Sec. 4, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 3d,e",
+        "paper: Fig. 4",
+        "C-003",
+        "C-001"
+      ],
+      "summary": "Pickup over the leads dominates at tens of µm; that the SQUID loop plays no role is not tested."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Experimentally validated electromagnetic simulations reveal that coupling through the superconducting contact leads dominates the point spread function and currently limits spatial resolution.",
+      "location": "Sec. 6, p. 11; Abstract (\"Electromagnetic simulations reveal how coupling through the superconducting probe leads limits spatial resolution\")",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Figs. 3d,e, 4, 11",
+        "paper: SI 7.5, 7.7",
+        "C-003"
+      ],
+      "summary": "Simulations agree qualitatively on one probe and sample; 'experimentally validated' overstates a visual, normalised comparison with acknowledged failures."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "These results demonstrate that the effective spatial resolution is strongly determined by the geometry of the superconducting leads. Consequently, reducing the area of the contacts provides a straightforward route toward improved spatial resolution.",
+      "location": "SI 7.7, p. 17; also Abstract \"guides localized detector designs\"",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-05"
+      ],
+      "basis": [
+        "paper: SI 7.7 Fig. 11",
+        "paper: Sec. 2 p. 5"
+      ],
+      "summary": "Inferred from simulation; shrinking leads would also shrink the induced signal, a trade-off not discussed."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "Furthermore, Sonnet simulations show that the electromagnetic fields extend up to 80 µm above the waveguide (see SI 7.8), below which the contact leads on the sloped tip can still feel a microwave flux.",
+      "location": "Sec. 4, p. 8; SI 7.8, Fig. 12",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Sec. 4, p. 8; SI 7.8, Fig. 12"
+      ],
+      "summary": "Fig. 12 shows the simulated field below 1 % at 80 µm."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "...microwave spectroscopy through its Shapiro response, where the current detection sensitivity is limited primarily by the probe temperature.",
+      "location": "Sec. 6, p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Sec. 2 p. 5",
+        "paper: Sec. 6 p. 10"
+      ],
+      "summary": "No temperature series or noise model; the threshold's cause is not established."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Here, we combine microwave spectroscopy, nanoscale magnetic sensing, and topographic imaging in a single tapping-mode SQUID-on-tip microscope.",
+      "location": "Abstract; Sec. 1, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Figs. 2, 3a–c",
+        "paper: Sec. 2 p. 3",
+        "C-001"
+      ],
+      "summary": "One instrument records microwave spectroscopy, a nanoscale-SQUID flux channel and topography."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Crucially, these implementations do not combine microwave detection with simultaneous topographic imaging, limiting the ability to correlate microwave signals with local device structure.",
+      "location": "Sec. 1, p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "C-009",
+        "C-010",
+        "C-011"
+      ],
+      "summary": "Abstracts of the cited SQUID microwave microscopes mention no topographic imaging."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Together, these capabilities establish a platform for correlating microwave circuit dynamics with the local structural and magnetic environment of superconducting devices.",
+      "location": "Abstract; Sec. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Sec. 5",
+        "paper: Sec. 6 p. 11"
+      ],
+      "summary": "Simultaneous acquisition is shown, but no microwave feature is correlated with a structural or magnetic one."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Looking ahead, the demonstrated technique could enable local spectroscopy of individual resonators in densely integrated superconducting circuits ... this approach could help identify frequency collisions, parasitic coupling, and fabrication defects.",
+      "location": "Sec. 6, p. 11",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: SI 7.3 Fig. 8",
+        "paper: Sec. 5",
+        "paper: Sec. 6 p. 11"
+      ],
+      "summary": "Outlook not testable from the paper; non-local pickup works against resolving individual resonators."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "Superconducting microwave circuits are shaped by their local electromagnetic environment, yet standard microwave measurements do not resolve the local fields and device features that govern their behavior.",
+      "location": "Abstract; Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: Abstract; Sec. 1, p. 2"
+      ],
+      "summary": "Global S21 measurements do not resolve local fields by construction."
+    }
+  ]
+}
