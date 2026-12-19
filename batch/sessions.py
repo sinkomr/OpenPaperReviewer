@@ -152,9 +152,12 @@ def cmd_next(args):
     rows = read_tsv(folder / "manifest.tsv")
     running = sum(r["status"] == "running" for r in rows)
     new_used = sum(r["stratum"] == "new" and r["status"] in ("running", "done") for r in rows)
+    done = sum(r["status"] == "done" for r in rows)
     out = []
     for r in rows:
         if running + len(out) >= args.max:
+            break
+        if args.stop_at and done + running + len(out) >= args.stop_at:
             break
         if r["status"] != "queued":
             continue
@@ -315,6 +318,8 @@ def main():
     b.add_argument("--parent", required=True, help="session to notify when done")
     n = sub.add_parser("next")
     n.add_argument("--max", type=int, default=10)
+    n.add_argument("--stop-at", type=int, default=0,
+                   help="start nothing once done + running reviews reach this number (0: no cap)")
     m = sub.add_parser("mark")
     m.add_argument("run_id")
     m.add_argument("status", choices=STATUSES)
