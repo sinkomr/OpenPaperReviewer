@@ -36,7 +36,7 @@ No Critical finding. No headline claim is judged to fail in every form its evide
 
 ### 3.2 Major
 
-#### I-1: Optical-axis anomalies near indentations are not shown to be polar-domain reconfiguration (B-04, E-01; the inference step B-07 is Minor)
+#### I-1: Optical-axis anomalies near indentations are not shown to be polar-domain reconfiguration (E-01; the inference step B-07 is Minor, and the headline B-04 is taken up in I-2)
 
 The central step of the paper is the inference from a change of the optical principal axis (Fig. 4c: a dip of ≈ 55–65° below the local baseline, ≈ 0.4–0.5 µm wide at half depth, in a map of otherwise uniform φ ≈ 90–100°) to a change in the polar/structural domain (p. 4, "strongly suggests"; abstract, "reconfigures these domains"; "establish local mechanical-field domain engineering"). Four things keep this from being established in the main text.
 
