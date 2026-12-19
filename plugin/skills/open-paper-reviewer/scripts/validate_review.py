@@ -151,6 +151,10 @@ def check_run(run, rubric, posting, report):
             report.error(where, f"review.{key} must be a date written YYYY-MM-DD")
     if len(dates) == 2 and dates["finished"] < dates["started"]:
         report.error(where, "review.finished is earlier than review.started")
+    # One day of slack for time zones. A date ahead of the clock was not read from it.
+    for key, value in dates.items():
+        if (value - date.today()).days > 1:
+            report.error(where, f"review.{key} is {value}, which is later than today: take it from the system clock")
     mode_ok = check_enum(report, f"{where} review.mode", review.get("mode"), values(rubric, "mode"))
     check_enum(report, f"{where} review.intake", review.get("intake"), values(rubric, "intake"))
     check_enum(report, f"{where} review.status", review.get("status"), values(rubric, "review_status"))
@@ -159,6 +163,12 @@ def check_run(run, rubric, posting, report):
         f"{where} review.citation_verification",
         review.get("citation_verification"),
         values(rubric, "verification"),
+    )
+    check_enum(
+        report,
+        f"{where} review.verification_context",
+        review.get("verification_context"),
+        values(rubric, "verification_context"),
     )
     concerns = review.get("concerns")
     if not isinstance(concerns, list) or any(not isinstance(item, str) or not item.strip() for item in concerns):
@@ -287,7 +297,7 @@ def check_claims(data, rubric, report):
                     )
         check_enum(report, f"{label} confidence", claim.get("confidence"), values(rubric, "confidence"))
 
-        for key in ("blocked_by", "basis"):
+        for key in ("blocked_by", "depends_on", "basis"):
             entries = claim.get(key, [])
             if not isinstance(entries, list) or any(not isinstance(item, str) or not item.strip() for item in entries):
                 report.error(label, f"{key} must be a list of non-empty strings")
@@ -378,6 +388,11 @@ def check_claim_links(claims, citations, report):
                     report.error(label, f"blocked_by names {other}, which is not a claim id")
             if blocked and claim.get("verdict") == "Supported":
                 report.error(label, "a claim that is blocked by another cannot be Supported")
+        depends = claim.get("depends_on", [])
+        if isinstance(depends, list):
+            for other in depends:
+                if isinstance(other, str) and other != claim["id"] and other not in ids:
+                    report.error(label, f"depends_on names {other}, which is not a claim id")
 
         basis = claim.get("basis", [])
         if not isinstance(basis, list):
@@ -461,6 +476,19 @@ def check_ids_in_phases(folder, claims, report):
             report.error(f"claims.json {claim['id']}", "has no block in the scrutiny files")
 
 
+ISSUE_HEADING = re.compile(r"^#{3,5}\s*I-\d+\s*[:.].*$", re.MULTILINE)
+CLAIM_ID = re.compile(r"\b[A-Z]{1,3}-\d{2,3}\b")
+
+
+def main_problems(text):
+    """The text of section 3 (Main problems), or None if there is no such section."""
+    start = re.search(r"^##\s*3\.?\s+Main problems.*$", text, re.MULTILINE | re.IGNORECASE)
+    if not start:
+        return None
+    end = re.search(r"^##\s+\S", text[start.end():], re.MULTILINE)
+    return text[start.end(): start.end() + end.start()] if end else text[start.end():]
+
+
 def check_synthesis(folder, run, claims, citations, report):
     text = phase_text(folder, "06_synthesis")
     if text is None:
@@ -471,6 +499,17 @@ def check_synthesis(folder, run, claims, citations, report):
     absent = [claim["id"] for claim in claims if not mentions(text, claim["id"])]
     if absent:
         report.error(where, "the verdict table must list every claim; missing: " + ", ".join(absent))
+    problems = main_problems(text)
+    serious = [claim["id"] for claim in claims if claim.get("severity") in ("Critical", "Major")]
+    if problems is None:
+        if serious:
+            report.error(where, 'a section headed "3. Main problems" is required when any finding is Critical or Major')
+    else:
+        headed = {cid for heading in ISSUE_HEADING.findall(problems) for cid in CLAIM_ID.findall(heading)}
+        unheaded = [cid for cid in serious if cid not in headed]
+        if unheaded:
+            report.error(where, "each Critical or Major claim must appear in the heading of an issue in section 3, "
+                         "such as \"#### I-1: Title (B-02, B-03)\"; missing: " + ", ".join(unheaded))
     stated = VERIFICATION_LINE.search(text)
     if not stated:
         report.error(where, 'the header must carry the line "Citation verification: all | partial | none"')

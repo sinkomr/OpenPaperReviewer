@@ -18,7 +18,7 @@ class CardFormat(unittest.TestCase):
 
     def test_every_card(self):
         for path in checker.card_files():
-            with self.subTest(card=str(path.relative_to(checker.CARDS))):
+            with self.subTest(card=str(checker.relative(path))):
                 self.assertEqual(checker.problems(path), [])
 
     def test_ids_are_unique(self):
@@ -30,21 +30,28 @@ class CardFormat(unittest.TestCase):
 
 class CardIndex(unittest.TestCase):
     def test_every_folder_has_a_title(self):
-        # The index takes each folder's title from the Folders table in the checklists README.
+        # The optional-cards index takes each folder's title from the Folders table in its README.
         _builder_spec = importlib.util.spec_from_file_location("build_prompts", ROOT / "scripts" / "build_prompts.py")
         builder = importlib.util.module_from_spec(_builder_spec)
         _builder_spec.loader.exec_module(builder)
         titles = builder.folder_titles()
-        folders = {path.parent.relative_to(checker.CARDS).as_posix() for path in checker.card_files() if path.parent.name != "core"}
+        folders = {checker.relative(path).parent.as_posix() for path in checker.card_files() if not checker.in_skill(path)}
         folders |= {folder.split("/", 1)[0] for folder in folders}
         for folder in sorted(folders):
             with self.subTest(folder=folder):
-                self.assertIn(folder, titles, "add the folder and its title to the Folders table in the checklists README")
+                self.assertIn(folder, titles, "add the folder and its title to the Folders table in optional-cards/README.md")
 
-    def test_top_level_index_stays_short(self):
-        # Every review reads the top-level index. Past this size it needs a third level (see the checklists README).
+    def test_only_core_cards_are_in_the_skill(self):
+        # Technique and claim cards were dropped from the method in 0.2: an ablation found no
+        # measurable benefit at about 20% extra cost per review.
+        in_skill = [checker.relative(path).as_posix() for path in checker.card_files() if checker.in_skill(path)]
+        self.assertTrue(in_skill)
+        self.assertTrue(all(path.startswith("core/") for path in in_skill), in_skill)
+
+    def test_skill_index_stays_short(self):
+        # Every review reads the skill's card index.
         size = (checker.CARDS / "INDEX.md").stat().st_size
-        self.assertLess(size, 20000, f"the top-level card index is {size} bytes")
+        self.assertLess(size, 4000, f"the skill's card index is {size} bytes")
 
 
 if __name__ == "__main__":

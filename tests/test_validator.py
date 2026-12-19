@@ -174,6 +174,14 @@ class RunRecord(ReviewCase):
         self.edit_json("run.json", lambda d: d["review"].update(finished="15 Jan 2026"))
         self.assert_fails("review.finished must be a date")
 
+    def test_verification_context_is_required(self):
+        self.edit_json("run.json", lambda d: d["review"].pop("verification_context"))
+        self.assert_fails("review.verification_context")
+
+    def test_dates_cannot_be_in_the_future(self):
+        self.edit_json("run.json", lambda d: d["review"].update(finished="2999-01-01"))
+        self.assert_fails("later than today")
+
     def test_synthesis_must_name_the_model_and_effort(self):
         self.edit_text("06_synthesis.md", "example-model-1", "a model")
         self.assert_fails("must name the model used")
@@ -196,6 +204,14 @@ class Claims(ReviewCase):
     def test_blocked_by_must_name_a_real_claim(self):
         self.edit_json("claims.json", lambda d: self.claim(d, "B-02").update(blocked_by=["Z-09"]))
         self.assert_fails("blocked_by names Z-09")
+
+    def test_depends_on_must_name_a_real_claim(self):
+        self.edit_json("claims.json", lambda d: self.claim(d, "B-02").update(depends_on=["Z-09"]))
+        self.assert_fails("depends_on names Z-09")
+
+    def test_serious_claim_needs_an_issue_heading(self):
+        self.edit_text("06_synthesis.md", "#### I-1: The cause of the increase is asserted, not measured (B-02)", "**The cause of the increase is asserted.**")
+        self.assert_fails("missing: B-02")
 
     def test_blocked_claim_cannot_be_supported(self):
         self.edit_json("claims.json", lambda d: self.claim(d, "B-01").update(blocked_by=["A-02"]))

@@ -21,22 +21,20 @@ Start `run.json` and `prompt.md` now, following the `run-record` template, and c
 
 ## Extraction
 
-Read the whole paper: text, captions, footnotes, methods, appendices and any supplementary material supplied. Look at the figures themselves where you can, not only their captions. Then write `00_extraction.md` with these sections.
+Read the whole paper: text, captions, footnotes, methods, appendices and any supplementary material supplied. Look at the figures themselves where you can, not only their captions. Then write `00_extraction.md`: a map of where the evidence is, for later phases to look things up in, not a retelling of the paper. Later phases read the paper itself, so do not summarise its sections or restate its text. It has these sections.
 
-1. **Bibliographic header.** Title, authors and affiliations as printed, venue or preprint server, identifier (DOI, arXiv id or URL), the version or date reviewed, and whether the paper is publicly available. Where you have web access, open the paper's own landing page and record any correction, expression of concern or retraction notice on it, with its link and its stated reason.
-2. **Abstract**, verbatim.
-3. **Structure.** Each section with its location and one line on what it contains.
-4. **Figures, tables and numbered equations.** One line each: what it shows and which part of the argument relies on it.
-5. **Methods summary.** Samples or subjects, instruments and settings, procedures, sample sizes, statistics, and every data-processing step described. Record what is stated and note what is left unstated. Do not fill gaps with assumptions.
-6. **Supplementary material.** What was supplied, and every supplementary item the main text refers to that you do not have.
-7. **Data and code availability**, as the paper states it.
-8. **Headline claims.** The five to fifteen claims that the title, abstract and conclusions depend on, each with its location and a tier from the rubric.
-9. **Open questions.** Things a careful reader would want checked: a number given without an uncertainty, a conclusion with no figure behind it, values that disagree between sections, placeholders, a control that seems to be missing, a reference that looks incomplete. Number them Q-1, Q-2, … and write them as questions, not findings.
-10. **Summary.** At most 150 words, in plain language, of what the paper says it shows.
+1. **Bibliographic header.** Title, authors as printed, venue or preprint server, identifier (DOI, arXiv id or URL), the version or date reviewed, and whether the paper is publicly available. Where you have web access, open the paper's own landing page and record any correction, expression of concern or retraction notice on it, with its link and its stated reason.
+2. **Abstract**, verbatim. Phase 2 checks its coverage sentence by sentence. If the abstract on the preprint server's listing differs from the one in the paper, quote both.
+3. **Figures and tables.** One entry per figure, table and numbered equation, with its page: what it shows, in one line, then the values that a headline claim or an open question rests on, as printed or read off the plot. Leave out values nothing depends on; a later phase can read them when it needs them. For a value read off a plot, give the reading uncertainty that the axis allows, such as "Tc ≈ 4.1 ± 0.1 K, read from Fig. 2b, p. 4". Read such values from the panel cropped and enlarged, rendered at 300 dpi or more, not from a whole page at screen resolution. Values stated in the text go here too, under the figure or table they belong to, with their page.
+4. **Methods.** A list, with pages: samples or subjects, instruments and settings, procedures, sample sizes, statistics and data-processing steps, as stated. Quote the list of samples (identifiers, compositions or conditions, and how many) each time the abstract, the methods, the results and the conclusion give one, and say which samples the figures and tables show data for. Then a list of what a reader would need that is left unstated. Do not fill gaps with assumptions.
+5. **Supplementary material.** What was supplied, and every supplementary item the main text refers to that you do not have.
+6. **Data and code availability**, as the paper states it, in one line.
+7. **Headline claims.** The five to fifteen claims that the title, abstract and conclusions depend on, each with its location and a tier from the rubric.
+8. **Open questions.** Things a careful reader would want checked: a number given without an uncertainty, a conclusion with no figure behind it, values that disagree between sections, placeholders, a control that seems to be missing, a reference that looks incomplete. Number them Q-1, Q-2, …, one line each, with the page, and write them as questions, not findings.
 
 ## Supplementary-material check
 
-If a headline claim depends on a supplementary item you do not have, tell the user before going on: name the items and ask whether they can be supplied. If they cannot, or you cannot ask, continue. Claims whose evidence is only in the missing material will receive the verdict Cannot Evaluate, and the synthesis will say what was missing.
+If the main text refers to supplementary material that was not supplied, look for it before going on: in the preprint's ancillary files, and, if the paper has a published version, on the publisher's page for it, reached through its DOI. Record what you found and where. If a headline claim depends on a supplementary item you still do not have, tell the user before going on: name the items and ask whether they can be supplied. If they cannot, or you cannot ask, continue. Claims whose evidence is only in the missing material will receive the verdict Cannot Evaluate, and the synthesis will say what was missing.
 
 ## Corrections and retractions
 
