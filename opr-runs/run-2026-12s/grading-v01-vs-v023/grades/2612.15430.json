@@ -1,0 +1,217 @@
+{
+ "paper": "arXiv:2612.15430v1 - Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The headline claim that the single flake has a higher magnetic ordering temperature (T_RMCD ~ 70 K) than the oriented-crystal ensemble (T_ord ~ 52 K) or powder (Tc ~ 25 K) compares three different criteria on three different samples, with one flake only.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper itself says (p. 4-5) the three values use chi*T maximum, dM/dT minimum and loss of local hysteresis and 'need not coincide', yet the abstract and conclusion still state a higher ordering temperature; Fig. 3c,d only show open loops up to about 66 K in one 58 nm flake, and no same-criterion comparison (e.g. ensemble hysteresis vs T) is given.",
+   "evidence": "Abstract; p. 4-5 text on T_c, T_ord, T_RMCD; Fig. 2d-f; Fig. 3c,d (page 5 rendered)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "T_RMCD = 70 K is not a measured end of magnetic order: 70 K is the highest temperature measured, Fig. 3d still plots a non-zero coercive field there, and loss of resolvable hysteresis is not loss of order.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Contradicted/Minor on the 70 K 'no hysteresis' sentence; C-07 (Major, matched to I1) also notes only hysteresis to 66 K is shown"
+   },
+   "B": {
+    "claims": [
+     "C-07",
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 3d has a 70 K point at about 0.009 T while the text says no hysteresis is resolved, and the series stops at 70 K, so the number is a detection-limit value at the edge of the range; however the weaker statement that loops stay open to about 66 K survives, and vanishing hysteresis would if anything underestimate Tc, so on its own this is a precision/wording problem (its consequence for the headline is counted in I1).",
+   "evidence": "Fig. 3c (70 K and 66 K traces), Fig. 3d (point at 70 K), p. 4 text",
+   "checked_figure": true,
+   "recomputed": "Fit: theta = 16.5 K / ln2 = 23.8 K; Hc(70) = Hc(14)*exp(-56/23.8) = 0.10 T * 0.095 = 0.0095 T, matching the plotted 70 K point (about 0.009 T), i.e. non-zero."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The SNVM iso-B fluorescence images are not shown to map local magnetization, so 'spatially inhomogeneous magnetization reversal at the nanoscale' is not established (no calibration, no line cuts, no stand-off, micron-size features, noisy single flake).",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05",
+     "D-02",
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-07",
+     "D-03",
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper states iso-B contrast traces stray-field contours and is not a quantitative field map, yet reads Fig. 4d panels directly as 'magnetization distribution'; the features are about 1-3 um on a 2 um scale bar with roughly 100 nm pixels, so 'nanoscale' is also not shown, and Fig. 4c is a noise-like PL map.",
+   "evidence": "p. 5-6 SNVM text; Fig. 4c,d (page 6 rendered)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The text says the SNVM contrast 'becomes uniform again' at +1 T (completion of reversal), but the +1 T panel of Fig. 4d is visibly non-uniform and shifted, and does not resemble the -1 T panel.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported; image shift and brightness mapping mentioned only as caveats"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "In Fig. 4d the +1 T panel has a bright band in the upper part of the flake and blue/cyan lower part, with the flake outline displaced relative to the other panels, whereas the -1 T panel is bright over the whole flake; the description is inaccurate, but its weight for the conclusions is already carried by I3/I5, so standing alone it is a Minor descriptive error.",
+   "evidence": "Fig. 4d, panels -1 T and +1 T (page 6 rendered)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The conclusion of a higher coercive field at the flake edges is not supported: there are no local hysteresis loops, and the edge stray field of a uniformly out-of-plane magnetized flake (or thickness/topography variation) produces rim contrast without any difference in coercivity.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-08",
+     "D-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "For a thin perpendicular magnet the stray field is concentrated at the edges, so iso-B rim contrast at 0.1-0.5 T in Fig. 4d is expected for a uniform flake; one flake, six field values, no edge-vs-centre loop, and the 1 T panel does not return to the -1 T pattern. The abstract hedges ('suggesting') but the conclusion states 'edges displaying higher coercive fields' flatly; this is one of three headline results and is a hypothesis rather than a result, which is Major rather than Critical because the paper's other results do not depend on it.",
+   "evidence": "p. 6 text; Conclusion; Fig. 4d (page 6 rendered)",
+   "checked_figure": true,
+   "recomputed": "RMCD Hc at 10 K is about 0.09 T (Fig. 3d), so interior change by +0.1 T is consistent; rim contrast persisting to 0.5 T would need edge Hc >= 5x interior, which no loop demonstrates."
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The title and abstract claim to 'establish/reveal ferrimagnetism', but SQUID, RMCD and SNVM all measure only a net moment and cannot distinguish ferrimagnetic from ferromagnetic order; the ferrimagnetic assignment is imported from prior work (refs. 36, 37).",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01",
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01",
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No sublattice-resolved probe (XMCD, Mossbauer, neutron) or saturation-moment analysis is presented; moments are given in emu without mass normalisation, so even the net moment per formula unit is not compared with the ferrimagnetic expectation. The assignment is chemically reasonable from the literature, but the title verb is not earned by this paper's data and needs rewording.",
+   "evidence": "Title; Abstract; Fig. 1a caption; Fig. 2 axes (emu); Conclusion",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The claim that the work 'connects ensemble magnetic properties with local magnetization reversal' is not backed by a quantitative link: samples, temperatures and criteria differ, and the ensemble coercive field is 5-8 times the single-flake RMCD value with no comment.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "SQUID Hc is about 5500 Oe at 2 K for >100 um crystals (p. 4, Fig. 2c) while RMCD Hc for the 58 nm flake is about 0.068 T at 2 K and 0.10 T at its 14 K maximum (Fig. 3d); the paper never mentions this difference, and the SNVM data are on a third sample at 10 K only.",
+   "evidence": "p. 4 text (Hc ~ 5500 Oe); Fig. 3d (page 5 rendered); Abstract",
+   "checked_figure": true,
+   "recomputed": "5500 Oe = 0.55 T; 0.55/0.068 = 8.1 (2 K vs 2 K); 0.55/0.10 = 5.5 (vs RMCD maximum at 14 K)."
+  }
+ ],
+ "compare": {
+  "A": "All six issues A rated Major or Critical are real; I judged five Major and one (the non-uniform +1 T panel, I4) a correct figure reading but only Minor on its own. It missed no Major problem that B found: the 70 K detection-limit point (I2) is covered at Minor via a 'Contradicted' verdict, which is where I put it. Calibration is slightly high in two places (edge coercivity rated Critical where Major fits, I4 rated Major).",
+  "B": "All six issues B rated Major are real; five are Major and one (T_RMCD = 70 K not a measured end of order, I2) I rate Minor standing alone. It missed no true Major problem, but it accepted as Supported the statement that the +1 T SNVM contrast is uniform, which Fig. 4d does not show. Severity calibration is good, with no Critical ratings and edge coercivity correctly at Major.",
+  "better": "tie",
+  "why": "Both reports find the same five Major problems with equally correct reasoning; A reads Fig. 4d more accurately but over-rates edge coercivity as Critical, B is better calibrated but mis-accepts the +1 T uniformity statement, and an editor would reach the same decision from either."
+ },
+ "notes": "Supporting Information (Figs. S1-S8, Table S1) was not available, so the saturation field (Fig. S8), Hc extraction (Fig. S7) and flake thickness could not be checked. Figure values (Hc from Fig. 3d, SNVM panel appearance) were read by eye from 110 dpi renders. Fig. 2 was checked from the text only, not rendered. No literature lookups were needed for the Major issues. Splitting I2 from I1 and I4 from I3 is a judgement call (match_confidence medium); merging them would leave both reviews with the same five raised issues."
+}
