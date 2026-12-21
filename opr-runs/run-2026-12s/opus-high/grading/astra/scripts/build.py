@@ -1,4 +1,5 @@
-"""Blinded bundles for an outside (Astra 6.3) grader: every review of each of the 20 Fable-high papers.
+"""Blinded bundles for an outside (Astra 6.3) grader: every review of each of the 20 Fable-high papers,
+then the 10 below-the-cut papers of fable-high/marginal/ (numbered 21-30).
 
 Usage: build.py <bundle_dir> <key_dir> [--allow-missing ARM ...] [--pdf]
 
@@ -10,8 +11,8 @@ For each paper writes <bundle_dir>/<NN>_<arxiv_id>/ with
 and <key_dir>/key.json (label -> arm). Keep key_dir out of anything sent to the grader.
 
 Arms are named from each review's own run.json (model family, effort, and method version if not 0.2.3).
-Every paper must have opus-high, fable-high and sonnet-high unless an arm is listed in --allow-missing
-(for a dry run before the Opus arm is complete).
+Every one of the 20 must have opus-high, fable-high and sonnet-high, and every marginal paper fable-high and
+sonnet-high, unless an arm is listed in --allow-missing (for a dry run before an arm is complete).
 """
 import csv, glob, json, os, random, shutil, string, subprocess, sys
 
@@ -21,6 +22,7 @@ RUN = f"{R}/opr-runs/run-2026-12s"
 KEEP = ("id", "text", "location", "tier", "headline", "verdict", "severity", "summary")
 SEED = "astra-grade-01"
 REQUIRED = ("opus-high", "fable-high", "sonnet-high")
+REQUIRED_MARGINAL = ("fable-high", "sonnet-high")
 WORDS = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}
 
 args = sys.argv[1:]
@@ -59,15 +61,21 @@ for f in glob.glob(f"{R}/opr-reviews/opr-review-*/run.json"):
         continue
     old.setdefault(p["identifier"].replace("arXiv:", ""), []).append((os.path.dirname(f), p.get("version")))
 
-rows = [x for x in csv.DictReader(open(f"{RUN}/fable-high/tracker.tsv"), delimiter="\t") if x["status"] == "done"]
+rows = [dict(x, set="worst-20") for x in csv.DictReader(open(f"{RUN}/fable-high/tracker.tsv"), delimiter="\t")
+        if x["status"] == "done"]
 assert len(rows) == 20, len(rows)
+marg = [dict(x, set="marginal") for x in csv.DictReader(open(f"{RUN}/fable-high/marginal/tracker.tsv"), delimiter="\t")
+        if x["status"] == "done"]
+assert len(marg) == 10, len(marg)
+rows += marg
 brief = open(f"{H}/../grader_brief.md").read()
 key, missing = {}, []
 for n, t in enumerate(rows, 1):
     rid = t["rid"]
     x = man[rid]
     a, v = x["arxiv_id"], x["version"]
-    cands = [f"{RUN}/opus-high/{rid}", f"{RUN}/fable-high/{rid}", f"{R}/{x['folder']}",
+    fh = f"{RUN}/fable-high/{rid}" if t["set"] == "worst-20" else f"{RUN}/fable-high/marginal/{rid}"
+    cands = [f"{RUN}/opus-high/{rid}", fh, f"{R}/{x['folder']}",
              f"{RUN}/medium-effort/{rid}", f"{RUN}/fable-medium/{rid}"]
     folders = [f for f in cands if os.path.exists(f"{f}/claims.json")]
     for f, ov in old.get(a, []):
@@ -78,7 +86,7 @@ for n, t in enumerate(rows, 1):
         name = arm_of(f)
         assert name not in arms, (a, name, f, arms.get(name))
         arms[name] = f
-    gone = [r for r in REQUIRED if r not in arms]
+    gone = [r for r in (REQUIRED if t["set"] == "worst-20" else REQUIRED_MARGINAL) if r not in arms]
     assert not set(gone) - allow, (rid, a, "missing", gone)
     missing += [(rid, g) for g in gone]
     labels = list(string.ascii_uppercase[: len(arms)])
@@ -101,7 +109,7 @@ for n, t in enumerate(rows, 1):
     shutil.copy(f"{H}/check_grade.py", f"{d}/check_grade.py")
     if want_pdf and not os.path.exists(f"{d}/paper.pdf"):
         subprocess.run(["curl", "-sSfL", "-o", f"{d}/paper.pdf", f"https://arxiv.org/pdf/{a}{v}"], check=True)
-    key[a] = {"n": n, "row": rid, "version": v, "labels": lab,
+    key[a] = {"n": n, "row": rid, "set": t["set"], "version": v, "labels": lab,
               "folders": {k: f.replace(R + "/", "") for k, f in arms.items()}}
     print(f"{n:02d} {rid} {a}{v}: {len(L)} reviews {lab}")
 os.makedirs(K, exist_ok=True)
