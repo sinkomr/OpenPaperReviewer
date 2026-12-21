@@ -1,0 +1,408 @@
+{
+ "paper": "arXiv:2609.11992v1 Crystallographic and Electronic Phase Changes in TiTe2 via Atmospheric and Electron Beam Exposure",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The statement that XRD and SAED 'confirm' the material is TiTe2 is not supported: only (00n) reflections were measured, no composition was measured, and the starting charge was Te-poor.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-05",
+     "A-03",
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-09",
+     "A-06",
+     "A-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2 shows only (001)-(004), which fix the layer period but not a, the space group or the Ti:Te ratio; the charge in Sec. II has Te/Ti = 1.47 (close to Ti2Te3), and the unexposed EDS in Fig. 5 is never quantified. Both reviews state this correctly; B adds the explicit ratio and the scatter in c.",
+   "evidence": "Sec. II masses (p. 2); Sec. IV.i (p. 3); Fig. 2 (p. 11); Fig. 5 (p. 13)",
+   "checked_figure": true,
+   "recomputed": "Te/Ti = (0.2071/127.60)/(0.0528/47.867) = 1.623 mmol / 1.103 mmol = 1.47. c from n*lambda/(2 sin theta): 14.1 deg -> 6.28 A; 27.9 -> 6.40; 42.2 -> 6.42; 57.1 -> 6.45 A (paper quotes 6.415 A)."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The 'high pressure' growth condition is never measured, and the stated route to >1 atm (nitrogen back-fill pumped to 0.5-5 Torr) gives only tens of Torr at the growth temperature, so the premise that the crystals differ because of high-pressure growth is unsupported.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "claim extracted; pressure called unquantified but rated Minor, no ideal-gas check"
+   },
+   "B": {
+    "claims": [
+     "A-01",
+     "A-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. II says pumping to 500-5000 mTorr makes the ampoule exceed 1 atm on heating; the ideal-gas law gives 2-22 Torr (0.03 atm) for the nitrogen. B's arithmetic is right; it omits that Te vapour (b.p. 988 C) can add up to about 1 atm, but that is present in any sealed-ampoule growth and is far from the GPa analogies cited, so the 'high-pressure' framing in the abstract and summary is still unfounded.",
+   "evidence": "Sec. II (p. 2); Abstract; Sec. IV.ii refs [34,35]; Sec. V",
+   "checked_figure": false,
+   "recomputed": "P(1273 K) = P0 * 1273/293: 0.5 Torr -> 2.2 Torr; 5 Torr -> 21.7 Torr = 0.029 atm."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The 'distorted monoclinic' intermediate phase (abstract headline) is not established: the SAED pattern of Fig. 3(b) is not indexed and is not distinguished from the parent trigonal lattice on another zone axis, tilt or beam damage.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-06",
+     "B-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3(b) is a regular oblique spot net with no indexing, no camera constant and no measured d-spacings or angles, so monoclinic symmetry is asserted. B goes further and shows that the net expected for the undistorted trigonal cell along <011> (ratio 1.12, angles 63.5/52.9 deg) is a concrete alternative; A states the gap correctly but more generically.",
+   "evidence": "Sec. IV.ii (p. 4); Fig. 3(a,b) (p. 12, rendered at 260 dpi); Abstract",
+   "checked_figure": true,
+   "recomputed": "For a = 3.774, c = 6.415 A: |g(100)| = 0.306 1/A, |g(01-1)| = sqrt(0.0936+0.0243) = 0.343 1/A, ratio 1.12; cos(angle) = 0.0468/(0.306*0.343) = 0.445 -> 63.6 deg; third angle 52.9 deg. B's numbers reproduce."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The 'superlattice / super-periodic structure' rests on three lobes at one diffraction spot in the Fig. 3(b) inset; the exclusion of instrumental aberration is only asserted, and misoriented sub-grains explain the splitting equally well.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "B-07",
+     "B-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01",
+     "B-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The inset of Fig. 3(b) shows one split spot; a superlattice would give satellites at a fixed fraction of g around every spot, which is not shown, and the paper's next sentence itself attributes the lobes to grain formation. The abstract nevertheless builds 'possible superlattice suggests non-stoichiometric TixTey' on it. A raises it on the lobe claim itself; B rates that claim Minor and raises the abstract sentence (E-01) at Major.",
+   "evidence": "Sec. IV.ii (p. 4); Fig. 3(b) inset (p. 12); Abstract last sentence",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The attribution of the beam-induced changes and oxygen uptake to -OH from the ethanol used for sonication has no control and does not exclude air oxide, column residual gas, beam-induced contamination or knock-on/radiolytic loss of Ti and Te.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-08",
+     "B-09",
+     "B-12"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-05",
+     "B-11",
+     "B-12"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No ethanol-free (dry-transferred) grid was examined, and Fig. 5 after exposure shows the largest growth at 0.25 keV (C/Cu-L region) and at Si rather than at O, with nothing normalised; EDS cannot see hydroxyl. The summary nonetheless lists sensitivity to solvents as an observation. Both reviews describe this correctly; B adds the Si and 0.25 keV observation.",
+   "evidence": "Sec. IV.ii-iii (p. 4-5); Fig. 5 (p. 13); Sec. V",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The STM roughness evidence for an adlayer (27.23 nm to 12.52 nm RMS) is given with no image, scan size or statistics, the value is implausible for a cleaved van der Waals terrace, and a roughness decrease does not identify an adlayer.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-01",
+     "D-02",
+     "D-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-01",
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No STM topograph appears anywhere in the paper although the abstract says 'the STM analysis shows a clear change in surface roughness'; 27 nm RMS is about 40 TiTe2 layers and can only reflect steps or folds over an unspecified area. Both reviews correctly note that the oxidised layer is shown by XPS (Fig. 8), not by STM.",
+   "evidence": "Sec. IV.v (p. 6); Abstract; figure list p. 11-15 (no STM image)",
+   "checked_figure": true,
+   "recomputed": "27.23 nm / 0.64 nm per layer = about 42 layers of RMS height."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The headline metal-to-semiconductor transition rests on one I-V curve per state over about +-22 mV at 298 K with different current scales; no dI/dV, statistics or wider bias range is shown, so a semiconducting state is not established.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-04",
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04",
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 9 shows a linear curve reaching 80 pA and a non-linear curve reaching 1 nA at about 22 mV, i.e. different set points and a higher current after exposure outside the plateau; the text speaks of LDOS but no dI/dV is shown. A change in the junction is shown, a band gap is not. Both reviews say this; B also notes the differing set points.",
+   "evidence": "Sec. IV.v (p. 6); Fig. 9(a,b) (p. 15); Sec. III (298 K)",
+   "checked_figure": true,
+   "recomputed": "Thermal broadening 3.5 kT at 298 K = 3.5 * 25.7 meV = 90 meV, larger than the full bias window (about 45 mV)."
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The quoted semiconducting band gap of 8.22 meV cannot be resolved by tunnelling spectroscopy at the stated 298 K and is given with no extraction method or uncertainty.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "At 298 K the thermal resolution of STS is about 90 meV, eleven times the quoted gap, and the zero-current plateau in Fig. 9(b) is about 15 mV wide, not 8.22 mV; a gap this small would be thermally washed out, so the plateau is not an intrinsic band gap. Both reviews give the same correct argument; B adds the plateau width.",
+   "evidence": "Sec. IV.v (p. 6); Sec. III (298 K); Fig. 9(b) (p. 15)",
+   "checked_figure": true,
+   "recomputed": "3.5 * 8.617e-5 eV/K * 298 K = 89.9 meV; 89.9/8.22 = 10.9. Plateau in Fig. 9(b) from about -8 mV to +7 mV."
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The reported recovery of metallic behaviour after re-exfoliating the air-exposed sample, and the statement that the cycle was repeated several times, are asserted without any spectrum.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim judged Unsupported, rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 9 contains only a fresh and an exposed curve; no re-exfoliated curve exists. The data should be added, but re-cleaving a layered crystal exposing fresh metallic TiTe2 is expected and no other conclusion depends on it, so Minor (B) is better calibrated than Major (A).",
+   "evidence": "Sec. IV.v (p. 6); Sec. III (p. 3); Fig. 9 (p. 15)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The inference that the reconstruction is confined to the surface and the bulk crystallinity is preserved is drawn from the unshown re-exfoliation result, which does not itself probe the bulk.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim judged Partially Supported, rated Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The stated reasoning is weak, but the conclusion is independently supported by the sharp (00n) XRD taken in air (Fig. 2) and by the telluride Te 3d doublet still dominating after exposure (Fig. 8(d)); A calls it Unsupported at Major, which overstates it, while B credits this evidence and rates it Minor.",
+   "evidence": "Sec. IV.v (p. 6); Fig. 2 (p. 11); Fig. 8(d) (p. 15)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The claim that the air-formed adlayers produce the 'super periodic' SAED spots as diffraction from Ti/Te oxide and hydroxide planes is unsupported: no reflection is indexed to any oxide, and the SAED sample (ethanol-sonicated, beam-damaged) is not the air-exposed STM/XPS sample.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The extra lobes in Fig. 3(b) sit at parent-lattice spot positions rather than at oxide d-spacings, and a thin disordered surface oxide would not give split spots in transmission; this sentence is the only link between the e-beam half and the air-exposure half of the paper. Both reviews state it the same way.",
+   "evidence": "Sec. IV.v (p. 6); Fig. 3(b) (p. 12)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I12",
+   "issue": "The conclusion that the exposed surface becomes a non-stoichiometric TixTey phase is not supported: it is inferred from the 8.22 meV gap being smaller than oxide gaps, no Ti:Te ratio is measured, and XPS shows oxidation of Ti with a persisting telluride Te signal.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-01",
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02",
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The chain 'gap << 3.2 eV, therefore not uniformly oxidised, therefore TixTey' rests on a gap that cannot be resolved (I8) and on a +-22 mV curve that could never show a 3 eV oxide gap; Fig. 8(c,d) shows Ti-O dominating Ti 2p and Te 3d still mostly telluride, i.e. an oxide overlayer, with no XPS quantification of Ti:Te. Both reviews are accurate; the abstract's superlattice route to the same conclusion is filed under I4 (B's E-01).",
+   "evidence": "Sec. IV.v last paragraph (p. 6-7); Abstract; Sec. V; Fig. 8(c,d) and Fig. 9 (p. 15)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The baseline that conventionally grown TiTe2 is inert in air has no control crystal and no source that supports it, so the claims of anomalous reactivity 'against convention' and its attribution to the growth pressure are not demonstrated.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03",
+     "E-04",
+     "E-05",
+     "A-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-16",
+     "E-08",
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No conventional TiTe2 crystal was put through the same XPS/STM exposure, and refs [22-24] cited for inertness do not cover TiTe2: the abstract of [24] studies WSe2, MoS2 and SnSe2 only. The novelty claim therefore has no comparator. B checked [24] and says so; A reached the same conclusion but with E-03 left as 'Cannot Evaluate' because it could not open the references.",
+   "evidence": "Sec. I (p. 2), Sec. IV.i (p. 3), Sec. IV.ii end (p. 4-5), Sec. V (p. 7); OpenAlex abstract of doi 10.1021/acsami.7b08244",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "Accuracy is good: all 12 issues it raises at Major are real, though two (unshown re-exfoliation data, surface-only inference) are Minor in my judgement and one of them is overstated as Unsupported. Coverage misses one real Major problem at that level: it notes the pressure is unquantified but rates it Minor and never checks that the nitrogen fill gives only about 0.03 atm. Calibration runs slightly high in the STM section, and one Major (E-03) is a 'Cannot Evaluate' with unopened references rather than a finding.",
+  "B": "Accuracy is very good: all 11 issues it raises at Major hold up, and they are backed by checkable arithmetic that I reproduced (Te/Ti = 1.47, 2-22 Torr nitrogen pressure, the <011> trigonal net as an alternative to 'monoclinic', 90 meV thermal width) and by a verified citation check on ref [24]. Coverage is the more complete of the two: it alone raises the unsupported high-pressure premise at Major, and it misses nothing Major that A found. Calibration is sound, rating the re-exfoliation and surface-only points Minor where the conclusion survives on XRD/XPS; its only slip is not mentioning Te vapour in the pressure estimate.",
+  "ranking": [
+   [
+    "B"
+   ],
+   [
+    "A"
+   ]
+  ],
+  "best": "B",
+  "why": "Both reports find the same core failures, but B additionally exposes the unsupported high-pressure premise, verifies the baseline citation, supports its objections with correct calculations and is better calibrated on the two points A over-rates."
+ },
+ "notes": "Claim ids repeat across the two reviews (e.g. A-01 exists in both), so ids are per review. No supplement was available; the SAED match to a <011> trigonal zone was checked arithmetically and against the look of Fig. 3(b), not by pixel measurement. Web use was limited to one OpenAlex abstract lookup for ref [24]. Several sharp Minor-rated findings (B: Auger lines shifted by the Al-Mg photon-energy difference, growing Si EDS peak, SAED scale bar; A: 0.35 nm fringe vs d(002) = 0.32 nm) are outside the Major issue list and were weighed only qualitatively."
+}

@@ -1,0 +1,471 @@
+{
+ "paper": "arXiv:2609.08734v1 Study on Thickness and Temperature Dependence of Thermoelectric Properties in SnS Nanofilms",
+ "issues": [
+  {
+   "issue": "The headline conclusion that low-dimensionalization boosts SnS thermoelectric performance is not supported: within the film series the thinnest film has the lowest S, PF and ZT, the best films are the thick ones the paper itself calls bulk-like, and there is no like-for-like bulk control.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01",
+     "C-08"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-05",
+     "B-16"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "Figs. 3, 5 and 8 show S, PF and ZT all falling from 813 nm to 82 nm (ZT of the 82 nm film is below the 813 nm film at every temperature), so the only internally controlled comparison runs against the headline claim; the 'bulk' reference is a different, hole-doped crystal. Both reviews state this correctly.",
+   "evidence": "Fig. 3 (p. 7), Fig. 5 (p. 10), Fig. 8 (p. 14); Sec. 3 p. 8 ('carrier transport mechanisms more closely resemble those of bulk materials'); Abstract and Sec. 4.",
+   "checked_figure": true,
+   "recomputed": "Read from Fig. 8: ZT(82 nm) = 0.33, 0.40, 0.52, 0.55, 0.62, 0.71, 0.83 vs ZT(813 nm) = 0.36, 0.49, 0.57, 0.67, 0.93, 0.90, 0.90 at 300-600 K: lower at all 7 temperatures. PF(82)/PF(813) = 23.3/34.5 = 0.68 at 300 K, 16.1/29.8 = 0.54 at 500 K.",
+   "issue_id": "I1"
+  },
+  {
+   "issue": "The attribution of the enhancement to quantum confinement, energy filtering and intensified phonon scattering (abstract, conclusion) rests on no measurement that targets any of the three (no Hall data, no grain size/XRD, no barrier height, no interface conductance).",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper reports only S, sigma, kappa, SEM thickness and one EDS map, so the three mechanisms named in the abstract are asserted, not tested; confinement is excluded on scale and the other two have ordinary alternatives. I rate it Major rather than Critical because it is an interpretive layer on top of the data and the Critical weight is already carried by I1; both reviews rate it Critical.",
+   "evidence": "Abstract; Sec. 3 pp. 6-8, 13; Sec. 4; Sec. 2 lists SEM, EDS, ZEM-3 and TDTR as the only measurements.",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I2"
+  },
+  {
+   "issue": "Quantum confinement is invoked to explain the Seebeck enhancement in films 82-813 nm thick, far above the carrier thermal de Broglie wavelength that the paper's own ref. [18] requires, and S rises with thickness, opposite to a confinement effect.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "For holes with m* of about 0.3 m_e at 300 K the thermal de Broglie wavelength is about 8 nm, so even the 82 nm film is ten times too thick for subband quantisation, and Fig. 3 shows S ordered 82 < 199 < 616 = 813 nm. Both reviews make the same two points; B's '3-60 times the carrier wavelength' and A's reference to [18] are consistent with this.",
+   "evidence": "Sec. 3 p. 6 and p. 7 (confinement paragraphs); Fig. 3 (p. 7); ref. [18] Hung et al. PRL 117 036602.",
+   "checked_figure": true,
+   "recomputed": "lambda_th = h/sqrt(2 pi m* kB T): 4.3 nm for m_e at 300 K; /sqrt(0.3) = 7.9 nm. 82/7.9 = 10; 813/7.9 = 103.",
+   "issue_id": "I3"
+  },
+  {
+   "issue": "Energy filtering at grain boundaries is asserted as the cause of the higher Seebeck coefficient and of its rise with temperature, with no carrier concentration, mobility or barrier data; a lower carrier concentration than the reference crystal explains S and sigma without it, and the reference crystal's S rises faster with temperature than the films'.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-03",
+     "B-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No Hall measurement is reported, and the paper's own Eq. (4) ties S to n, so the film-versus-crystal difference in Fig. 3 cannot be assigned to filtering. A additionally and correctly notes that the grain-boundary-free crystal curve rises by about 110 uV/K from 300 to 600 K against 37-87 uV/K for the films, which undercuts filtering as the cause of the temperature rise; B does not make that point.",
+   "evidence": "Sec. 3 p. 6, p. 8; Sec. 4 item 2; Fig. 3 (p. 7); Eq. (4).",
+   "checked_figure": true,
+   "recomputed": "Fig. 3, S(600 K) - S(300 K): He et al. 320 - 210 = 110; 82 nm 303 - 266 = 37; 199 nm 373 - 308 = 65; 616 nm 406 - 319 = 87; 813 nm 401 - 314 = 87 uV/K.",
+   "issue_id": "I4"
+  },
+  {
+   "issue": "The 'undoped bulk SnS' comparison curve of ref. [32] (He et al., Science 2019) is a hole-doped single crystal, so the film-versus-bulk comparisons of S, sigma, PF and ZT are against a mislabelled, heavily doped and direction-specific reference.",
+   "kind": "citation/prior-work",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-01",
+     "B-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "notes that the comparator's carrier concentration, form and direction are unstated, but does not identify it as hole-doped; rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The abstract of ref. [32] describes 'hole-doped tin sulfide (SnS) crystals' with PF of about 30 uW cm-1 K-2 at 300 K, which is exactly the He et al. curve in Fig. 5 (31 at 300 K) and its sigma of 6.9e4 S/m in Fig. 4; a higher S in less-doped films than in a heavily doped crystal is expected and is not an 'enhancement'. A states this correctly; B only says the comparator is under-described.",
+   "evidence": "Sec. 3 p. 6 ('undoped bulk SnS materials[32]'); Figs. 3-5 He et al. curves; abstract of ref. [32] (doi 10.1126/science.aax5123) checked via OpenAlex.",
+   "checked_figure": true,
+   "recomputed": "He et al. curve at 300 K: S = 210 uV/K, sigma = 6.9e4 S/m -> PF = (210e-6)^2 x 6.9e4 = 3.0e-3 W m-1 K-2 = 30 uW cm-1 K-2, matching the hole-doped-crystal value in the abstract of [32].",
+   "issue_id": "I5"
+  },
+  {
+   "issue": "'All four films are markedly superior to bulk SnS' is too strong: only the 616 and 813 nm films clearly exceed the reference ZT curve (and only from about 500 K), while the 82 nm film is marginally above it, within an unstated uncertainty.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 8 has no error bars; the 82 nm film is 3-6 % above the reference at 300-350 and 450-550 K and about 15 % above at 400 and 600 K, against a kappa error bar alone of 8-10 % (Fig. 7) and a propagated ZT uncertainty of roughly 15-20 %. Both reviews describe it correctly in substance; A's '2-7 %' understates the 82 nm margin at 400 and 600 K but the conclusion is unchanged.",
+   "evidence": "Fig. 8 (p. 14), Fig. 7 error bars (p. 12); Abstract; Sec. 3 p. 13; Sec. 4 item 1.",
+   "checked_figure": true,
+   "recomputed": "Fig. 8, 82 nm vs He et al.: 300 K 0.33 vs 0.31 (+6 %); 400 K 0.52 vs 0.455 interpolated (+14 %); 500 K 0.62 vs 0.60 (+3 %); 600 K 0.83 vs 0.71 (+17 %). Check: ZT(82 nm, 600 K) = 13.8e-4 x 600 / 1.0 = 0.83.",
+   "issue_id": "I6"
+  },
+  {
+   "issue": "The headline value ZT = 1.01 at 550 K (616 nm) and the '1.5-fold improvement over bulk' rest on a single point on one sample with no uncertainty, sitting on a 0.9-1.0 plateau, compared against one reference curve.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The value is reproducible from Figs. 5 and 7, but propagating the kappa error bar (about 7 %) with typical ZEM-3 uncertainties on S and sigma gives about +/-0.15, so ZT > 1 is not distinguishable from the 0.90-0.93 of the neighbouring points and the 813 nm film; the point also follows from a non-smooth PF curve (26.5, 29.3, 27.7, 19.8). A adds the explicit error estimate and the doped-comparator and direction caveats; B gives the plateau argument.",
+   "evidence": "Fig. 8 (p. 14), Fig. 5 (p. 10), Fig. 7 (p. 12); Sec. 3 p. 13.",
+   "checked_figure": true,
+   "recomputed": "ZT = PF x T / kappa = 27.7e-4 W m-1 K-2 x 550 K / 1.5 W m-1 K-1 = 1.02; reference at 550 K about 0.67, ratio 1.5. Uncertainty: sqrt(0.067^2 [kappa] + 0.10^2 [S^2 at 5 % on S] + 0.07^2 [sigma]) = 0.14 -> +/-0.14.",
+   "issue_id": "I7"
+  },
+  {
+   "issue": "The 'pronounced' thickness dependence of ZT is resolved only from about 500 K and only between the thick pair and the thin pair; below 450 K the curves are non-monotonic in thickness and overlap within the unstated uncertainty.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 8 shows a spread of only 0.33-0.37 at 300 K with the 199 nm film above the 616 nm film up to 450 K, but a clear 30-50 % gap between thick and thin films at 500-550 K, so the claim needs qualification and error bars rather than withdrawal. Both reviews describe it accurately and both over-rate it at Major.",
+   "evidence": "Fig. 8 (p. 14); Abstract; Sec. 4.",
+   "checked_figure": true,
+   "recomputed": "Fig. 8 ZT at 300 K: 0.33, 0.35, 0.37, 0.36 (82, 199, 616, 813 nm); at 400 K: 0.52, 0.61, 0.51, 0.57; at 500 K: 0.62, 0.78, 0.92, 0.93; at 550 K: 0.71, 0.69, 1.01, 0.90.",
+   "issue_id": "I8"
+  },
+  {
+   "issue": "ZT is built from in-plane S and sigma (ZEM-3) and through-plane thermal conductivity (TDTR) in a strongly anisotropic layered compound, with no texture information or isotropy check, and the kappa comparison is against an in-plane crystal curve.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "claim not extracted; measurement directions are mentioned only for the comparator in D-01"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "TDTR on a film is sensitive mainly to cross-plane transport while ZEM-3 measures in-plane, and first-principles work on SnS gives a cross-plane lattice kappa 40-60 % below in-plane, so without XRD texture data every ZT value in Fig. 8 (including 1.01) carries an uncontrolled direction mismatch. Only A raises this standard and important objection.",
+   "evidence": "Sec. 2 pp. 5-6 (ZEM-3 and TDTR descriptions); Eq. (1); Fig. 8; Guo et al., Phys. Rev. B 92, 115202 (abstract, checked via OpenAlex).",
+   "checked_figure": false,
+   "recomputed": "If the in-plane kappa of a textured film were 1.4-1.7 times the measured cross-plane value (cross-plane 40-60 % lower -> in-plane/cross-plane = 1.7-2.5 for a crystal, less for a polycrystal), ZT(616 nm, 550 K) would fall from 1.01 to about 0.6-0.7.",
+   "issue_id": "I9"
+  },
+  {
+   "issue": "The claim that the PF of the 199, 616 and 813 nm films exceeds bulk holds firmly only for the two thick films (199 nm is below the curve at three of seven temperatures), has no uncertainties, and a PF of about 30 uW cm-1 K-2 at 300 K is exceptional and unverified for nominally undoped sputtered films.",
+   "kind": "statistics/replication",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-14"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "covers only the 199 nm exception (above the curve at 350-500 K only); no uncertainty or plausibility point; rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "With a PF uncertainty of roughly 15 % the 9-20 % excess of the thick films below 500 K is marginal, and sigma of about 3.3e4 S/m with S of about 310 uV/K in an undoped polycrystalline film implies a mobility at least as high as the doped single crystal's, so the result on which the films' ZT advantage rests needs Hall data and a substrate/repeat check. The 199 nm bookkeeping alone (which is all B raises) would be Minor; A's added points make it Major, though A develops them only briefly.",
+   "evidence": "Fig. 5 (p. 10), Fig. 3 (p. 7), Fig. 4 (p. 9); Sec. 3 p. 10.",
+   "checked_figure": true,
+   "recomputed": "Fig. 5, 199 nm vs He et al.: 300 K 29.5 vs 31 (below); 350 K 28.4 vs 27.5; 400 K 27.7 vs 25.5; 450 K 26 vs 23.5; 500 K 23.5 vs 21; 550 K 16.4 vs 19 (below); 600 K 15.2 vs 16 (below). 616 nm: 34.5/31 = +11 % (300 K), 27.7/25.5 = +9 % (400 K), 27.7/19 = +46 % (550 K). Mobility: delta S = 100 uV/K -> n ratio = exp(100/86.2) = 3.2 lower in films; sigma ratio 0.48 -> mu_film/mu_crystal = 0.48 x 3.2 = 1.5.",
+   "issue_id": "I10"
+  },
+  {
+   "issue": "The statement that film mobility is 'far lower than that of the bulk material' because of grain-size and defect scattering is not measured, and S and sigma together point to a lower carrier concentration rather than a far lower mobility.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same objection with the same reasoning, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "B-11"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "No Hall data exist, and a non-degenerate estimate from Figs. 3 and 4 gives a film mobility comparable to or above the crystal's, so the sentence is unsupported; but it is a secondary explanatory sentence whose removal leaves the conclusions unchanged, and the missing Hall measurement is already counted under I4. Both reviews give the same argument; B over-rates it at Major.",
+   "evidence": "Sec. 3 pp. 8-9; Eq. (5); Fig. 3 (p. 7), Fig. 4 (p. 9).",
+   "checked_figure": true,
+   "recomputed": "At 300 K: S(films) - S(crystal) = 310 - 210 = 100 uV/K -> n_crystal/n_film = exp(100/86.2) = 3.2; sigma_film/sigma_crystal = 3.3e4/6.9e4 = 0.48; mu_film/mu_crystal = 0.48 x 3.2 = 1.5 (not 'far lower').",
+   "issue_id": "I11"
+  },
+  {
+   "issue": "The samples are not adequately characterised: no XRD or Raman phase identification, no quantitative stoichiometry, no substrate or sputtering conditions, so the identification of the films as SnS rests on thickness SEM and a qualitative EDS map of one film.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same gaps listed (phase, stoichiometry, deposition conditions), rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. 2 gives only Fig. 1 (cross-section SEM) and Fig. 2 (EDS map of the 199 nm film); sputtered Sn-S films can contain SnS2 or Sn2S3 and the S/Sn ratio sets the carrier density, and the substrate matters for both ZEM-3 (parallel conduction) and TDTR (model inputs), so this is a missing-control problem for an experimental transport paper with unusually high sigma. A's Major is the right rating; B lists the same gaps but under-rates them.",
+   "evidence": "Sec. 2 pp. 4-5, Figs. 1-2; no deposition or substrate details anywhere in the text.",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I12"
+  },
+  {
+   "issue": "The statement that film thermal conductivity is 'significantly lower than the bulk value and decreases markedly with reduced thickness' holds for the 82 and 199 nm films but the 616 and 813 nm films match the reference curve within error bars at high temperature.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same observation, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 7 shows the thick films 12-15 % below the reference at 300 K (about 1.5-2 error bars) and equal to it from 500 K, while the thin films are clearly lower, so the sentence needs qualifying but the qualitative trend survives. Both reviews describe it accurately; B over-rates it at Major.",
+   "evidence": "Fig. 7 (p. 12); Sec. 3 p. 11.",
+   "checked_figure": true,
+   "recomputed": "Fig. 7 at 300 K: 2.1, 2.5, 2.8, 2.9 (82, 199, 616, 813 nm) vs 3.3 (He et al.), error bars about +/-0.2; at 600 K: 1.0, 1.2, 1.3, 1.4 vs 1.3.",
+   "issue_id": "I13"
+  },
+  {
+   "issue": "The thickness dependence of kappa is attributed to the phonon size effect, but TDTR interface conductances and fit inputs are not reported and a thickness-independent kappa plus one constant series interface resistance reproduces all four films.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "I reproduce the reviewers' series-resistance model: kappa0 = 3.0 W m-1 K-1 with R = 1.3e-8 m2 K W-1 (G of about 77 MW m-2 K-1, a typical metal/semiconductor value) gives 2.03, 2.51, 2.82, 2.86 against the measured 2.1, 2.5, 2.8, 2.9 at 300 K, so an apparent rather than intrinsic thickness dependence cannot be excluded without the fitted interface conductances. Both reviews state this correctly and with the same numbers.",
+   "evidence": "Fig. 7 (p. 12); Sec. 2 pp. 5-6 and Sec. 3 p. 10 (no TDTR layer parameters, interface conductances or sensitivity analysis given); Fig. 6.",
+   "checked_figure": true,
+   "recomputed": "kappa_eff = d/(d/kappa0 + R), kappa0 = 3.0, R = 1.3e-8: d = 82 nm: 82e-9/(2.73e-8 + 1.3e-8) = 2.03; 199 nm: 199e-9/(6.63e-8 + 1.3e-8) = 2.51; 616 nm: 616e-9/(2.05e-7 + 1.3e-8) = 2.82; 813 nm: 813e-9/(2.71e-7 + 1.3e-8) = 2.86 W m-1 K-1.",
+   "issue_id": "I14"
+  },
+  {
+   "issue": "The explanation of the kappa drop by truncation of dominant phonons rests on an SnS mean-free-path spectrum of 10-300 nm peaking at 50-150 nm (ref. [56]) that is about ten times longer than first-principles values for bulk SnS (1-30 nm at 300 K), in which case an 82 nm film would truncate little.",
+   "kind": "citation/prior-work",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-05",
+     "D-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "MFP statement extracted but left as Cannot Evaluate (source unread); no conflict with the literature noted"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Guo et al. (PRB 92, 115202) state that dominant phonon MFPs in SnSe and SnS are 1-30 nm at 300 K and that nanostructuring would therefore hardly reduce kappa_L, which directly contradicts the premise of the two-paragraph size-effect argument on pp. 12-13; ref. [56] (a monolayer/bilayer/bulk SnS calculation) could not be read by me either, so what it actually reports is unverified. A's objection is correct; B stops at 'cannot evaluate'.",
+   "evidence": "Sec. 3 pp. 12-13; ref. [56] = Physica E 145, 115521 (title checked via Crossref); Guo et al., Phys. Rev. B 92, 115202 abstract (checked via OpenAlex).",
+   "checked_figure": false,
+   "recomputed": "Fuchs-type estimate: for MFP of 5-30 nm and d = 82 nm, d/MFP = 2.7-16, giving at most a few-to-25 % reduction for the longest modes, versus the paper's premise of MFP of 50-150 nm (d/MFP = 0.5-1.6).",
+   "issue_id": "I15"
+  },
+  {
+   "issue": "The statement that thinning reduces kappa while 'electrical performance is not compromised to the same extent' (partial decoupling) is contradicted by the paper's own Figs. 5 and 7: from 813 nm to 82 nm the PF falls more than kappa and ZT falls.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same contradiction noted ('PF falls as much as kappa'), rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Reading Figs. 5 and 7, PF drops 32-46 % from 813 to 82 nm while kappa drops 17-29 %, so PF/kappa and ZT fall with thinning; only the 199 nm film below 500 K roughly holds its PF/kappa. A's numbers are reproduced; the 'decoupling' design insight is a stated conclusion that the data reverse, which I rate Major (it overlaps with I1), and B identifies it but under-rates it.",
+   "evidence": "Sec. 3 p. 11; Fig. 5 (p. 10), Fig. 7 (p. 12), Fig. 8 (p. 14).",
+   "checked_figure": true,
+   "recomputed": "PF(82)/PF(813): 23.3/34.5 = 0.68 (300 K, -32 %), 16.1/29.8 = 0.54 (500 K, -46 %), 13.8/21.0 = 0.66 (600 K, -34 %). kappa(82)/kappa(813): 2.1/2.9 = 0.72 (-28 %), 1.9/2.3 = 0.83 (350 K, -17 %), 1.0/1.4 = 0.71 (600 K, -29 %).",
+   "issue_id": "I16"
+  }
+ ],
+ "compare": {
+  "A": "Accuracy: all 14 issues A raises at Major or Critical are real; 13 hold at Major or above on my reading and one (the ZT thickness dependence) is a Minor qualification, with one small numerical slip (the 82 nm film is not everywhere within 2-7 % of the reference ZT). Coverage: it is the only review to raise the in-plane/through-plane mixing in ZT, the hole-doped identity of the 'undoped bulk' comparator, the conflict of the quoted phonon mean free paths with first-principles values, and it rates the missing sample characterisation and the PF/kappa 'decoupling' contradiction at their proper weight; it misses nothing Major that B found. Calibration: good overall, slightly high on the triple-mechanism attribution (Critical) and the ZT thickness dependence (Major).",
+  "B": "Accuracy: all 10 issues B raises at Major or Critical are real, but three are over-rated (ZT thickness dependence, the mobility sentence and the kappa-versus-bulk wording are Minor), so 7 hold at Major or above. Coverage: it misses the measurement-direction mismatch in ZT entirely and under-rates at Minor five problems that are Major (hole-doped comparator, which it does not identify; missing phase/stoichiometry/substrate data; unverified mean-free-path premise; PF-versus-bulk robustness; the decoupling contradiction). Calibration: the two Critical headline issues and the interface-resistance alternative are well judged, but the Major/Minor boundary is less reliable than A's in both directions.",
+  "ranking": [
+   [
+    "A"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "best": "A",
+  "why": "Both reviews get the central problems right (thinner is not better, mechanisms untested, interface resistance), but A alone catches the mixed measurement directions and the hole-doped comparator and verifies the mean-free-path premise against the literature, with no invalid Major, whereas B's unique Majors are both Minor points."
+ },
+ "notes": "Figure values were read by eye from 110-dpi renders of Figs. 3, 4, 5, 7 and 8 (reading uncertainty of a few per cent). Only the one-line summaries of each review were available, not the full reasoning. Literature facts checked on the web: abstract of ref. [32] (hole-doped SnS crystals, PF about 30 uW cm-1 K-2 at 300 K), title of ref. [56], and abstract of Guo et al. PRB 92, 115202 (dominant phonon MFPs 1-30 nm; cross-plane kappa_L 40-60 % lower); the full text of ref. [56] was not accessible, so the mean-free-path issue rests on the conflict with Guo et al. Severity boundaries for I2, I10 and I16 are judgement calls (Major versus Critical or Minor); the ranking does not depend on them, since the direction-mismatch, comparator, characterisation and mean-free-path issues alone separate the reviews."
+}

@@ -1,0 +1,337 @@
+{
+ "paper": "arXiv:2610.33595v2 - Native-oxide-driven layer asymmetry, two-step switching and exchange bias in Co/Ir/Co trilayers",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The native oxide was characterised by XPS on the 10 nm stack only, and the assumption that all four stacks carry the same ~1.1 nm oxide is not tested; total magnetization cannot isolate the oxide term from the dead layers.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. 3.1.3 states XPS depth profiling was done on tCo = 10 nm only and 'we assume that they carry a similar oxide'; the promised test against MS (Sec. 3.2.1) is a single linear fit whose intercept lumps oxide and dead layers, and the per-stack deficits differ (2.4-4.0 nm). The layer picture for the 2 and 4 nm stacks, where the oxide matters most, rests on this.",
+   "evidence": "Sec. 3.1.3 p.4; Fig. 5 caption (p.6); Fig. 7c; Table 1",
+   "checked_figure": true,
+   "recomputed": "Deficit t_in = 2 tCo (1 - MS/M0), M0 = 1422: Table 1 (175 K) gives 2.43, 3.14, 3.89, 2.38 nm for 2, 4, 6, 10 nm, so the magnetization does not confirm a common inactive thickness."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The Si/Co interface is 'taken as sharp' with no measurement, although the introduction says Co-Si intermixing is expected on HF-etched Si, so the bottom layer's dead thickness is set to zero at that interface by assumption.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. 1 says 'Co-Si intermixing is expected [20]' and Sec. 3.1.3 then takes the same interface as sharp; the TEM samples were grown on carbon grids and the XPS profile (Fig. 5a, ends inside the bottom Co at ~630 s) never reaches the substrate. A silicide dead layer of ~1 nm would remove the claimed 1.1 nm top/bottom asymmetry.",
+   "evidence": "Sec. 1 p.1; Sec. 3.1.2 p.3; Sec. 3.1.3 p.4; Fig. 5a",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The headline 1.1 nm difference between top and bottom magnetic thicknesses is not measured: it is the XPS oxide estimate carried into Table 1 by assigning one equal delta to each layer, and a total-moment fit cannot apportion the deficit between the two layers.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "B-07",
+     "B-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Table 1 defines ttop = tCo - delta - tox and tbot = tCo - delta with delta = 0.75 and tox = 1.1 nm, so ttop - tbot = tox by construction; MS x tCo versus tCo (Fig. 7c) gives only the summed deficit. No layer-resolved probe (PNR, capped reference, XMCD) is used, yet the abstract states the asymmetry as a result.",
+   "evidence": "Table 1 caption; Sec. 3.2.1 p.7; Fig. 7c; Abstract",
+   "checked_figure": true,
+   "recomputed": "Linear fit of MS*tCo vs tCo with Table 1 values (558, 863, 961, 1253): slope 1434 emu/cc, residuals of the fitted MS = +38%, -3%, -12%, +3% for 2, 4, 6, 10 nm, in line with A's '10-44%' remark on fit quality."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The stated constant inactive thickness of 2.6 nm (2 x 0.75 + 1.1) is contradicted by the paper's own MS values, which give about 3.1-4.0 nm for the 4 and 6 nm stacks, and by its own Eq. (2) fit, whose delta = 0.77 nm corresponds to 4*delta = 3.1 nm in total.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Recomputation confirms both reviews: only the 2 and 10 nm stacks give ~2.4-2.7 nm; the 4 and 6 nm stacks lose 3.1-4.0 nm, so 'nearly constant' (Sec. 1, Conclusion) does not hold. B additionally and correctly notes that Eq. (2) as written (MS = M0(1 - 2 delta/tCo)) with delta = 0.77 nm implies 3.1 nm total, not 2.6 nm; A gives the same contradiction from the Table 1 values only.",
+   "evidence": "Sec. 3.2.1 p.7, Eq. (2); Fig. 7a-c; Table 1",
+   "checked_figure": true,
+   "recomputed": "t_in = 2 tCo (1 - MS/1422). Table 1 (175 K): 2.43, 3.14, 3.89, 2.38 nm. Fig. 7a at 300 K (about 500, 800, 950, 1230): 2.59, 3.50, 3.98, 2.70 nm. Fit of MS*tCo vs tCo: slope 1434, intercept -2170, so Eq. (2) delta = 2170/(2*1434) = 0.757 nm (paper 0.768) and total deficit over two layers = 4*delta = 3.03 nm."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The oxide thickness (about 2 nm, 1.1 nm of consumed Co) comes from a single overlayer estimate with no uncertainty, and the result is sensitive to the 70/30 intensity ratio and the mean free path; plausible inputs give roughly 1-2 nm of consumed Co.",
+   "kind": "statistics/replication",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "A-07"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported; ~40% uncertainty mentioned only in the summary"
+   },
+   "B": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "The arithmetic reproduces (1.96 nm, 1.11 nm), but the depth profile cannot resolve the oxide (2.5 nm per etch step) and the fit drawn in Fig. 5b shows a metallic line whose area is nearer 10% than 30% of the Co 2p3/2 signal (narrow ~1 eV peak against a ~4 eV wide Co2+ line plus satellite), which would give ~1.9 nm consumed Co. Real and correctly described by B; I rate it borderline Minor/Major because the qualitative picture survives while Table 1's ttop values do not.",
+   "evidence": "Sec. 3.1.3 p.4; Fig. 5a,b (p.6, rendered and enlarged)",
+   "checked_figure": true,
+   "recomputed": "d = 1.2 nm * ln(1 + 1.76*70/30) = 1.957 nm; /1.76 = 1.11 nm Co. With 90/10: 1.2*ln(1 + 1.76*9) = 3.39 nm oxide = 1.93 nm Co. Without the density factor: 1.2*ln(1 + 70/30) = 1.44 nm."
+  },
+  {
+   "issue_id": "I6",
+   "issue": "'Oxidation confined to the top surface' is shown only by the Co 2p profile of the 10 nm stack; the Si/Co interface was not reached and no other stack was profiled.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "A-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported with the caveat that the substrate interface was not reached"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 5a shows oxidized Co only at 0 s and zero from 45 s through both Co/Ir interfaces and the bottom Co layer down to ~630 s, so the claim holds for the one stack measured; what is missing (other stacks, substrate interface) is already covered by I1 and I2. As a separate Major objection to a headline claim it is exaggerated.",
+   "evidence": "Fig. 5a (p.6); Sec. 3.1.3 p.4",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The dismissal of grain size as the origin of the coercivity variation (and hence 'interface chemistry controls the thickness dependence') is argued from a 30% change in D against a fivefold change in HC, which a steep random-anisotropy law could in principle bridge.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02",
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03",
+     "F-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claims extracted, rated Minor: grain size excluded as sole cause, interface origin not shown"
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "A's arithmetic (1.3^2 to 1.3^6 = 1.7 to 5) is right but ignores the paper's stated second argument, non-monotonicity: D rises monotonically (4.98, 5.22, 6.19, 6.57 nm) while HC(175 K) peaks at 4 nm (445, 1134, 410, 240 Oe), and the 5% step in D from 2 to 4 nm gives at most 1.33x under D^6 against the observed 2.5x. What remains valid is that D is an Ir-dominated composite width, not a Co grain size, and that the positive attribution to interfaces is unproven, which B states at the right level (Minor).",
+   "evidence": "Sec. 3.2.2 p.7; Table 1; Fig. 2; Fig. 8",
+   "checked_figure": true,
+   "recomputed": "(6.57/4.98)^2 = 1.74, ^6 = 5.27; (5.22/4.98)^6 = 1.33 versus HC ratio 1134/445 = 2.55; from 4 to 6 nm D rises 19% while HC falls by 2.8x. L0 = sqrt(1.5e-11/4.5e5) = 5.8 nm."
+  },
+  {
+   "issue_id": "I8",
+   "issue": "Two ZFC steps in the 4 and 6 nm stacks are read as the two Co layers switching separately, but this assignment is untested, the paper itself cannot say which step is which layer, and the 175 K loops show no two-stage reversal.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 9f,g show two derivative maxima (206/236 K, 181/246 K), but Sec. 3.2.2 concedes 'which step belongs to which layer cannot be decided', and the 4 nm loop in Fig. 6a reverses in one broad stage near 1.1 kOe although the layers would carry about 40% and 60% of the moment. Lateral inhomogeneity or a two-stage domain process is not excluded; B adds the single-stage-loop point explicitly, and the 6 nm lower step is a ~50 K wide rise, not a sharp step.",
+   "evidence": "Fig. 9b,c,f,g (p.9); Fig. 6a (p.6, enlarged); Sec. 3.2.2 p.8-9; Abstract",
+   "checked_figure": true,
+   "recomputed": "Layer moment shares for 4 nm from Table 1: ttop/(ttop+tbot) = 2.2/5.5 = 40%, bottom 60%; a pinned-top/free-bottom stack would show a low-field step of ~60% of MS, which Fig. 6a does not show."
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The attribution of the 175 K loop shift (+48 Oe) and coercivity enhancement of the 4 nm stack to exchange bias from the antiferromagnetic surface oxide is not established: one zero-field-cooled loop per stack, no field-cooled, sign-reversal or training test, a shift of opposite sign and equal size in the 2 nm stack, and a field offset of up to 20 Oe.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03",
+     "E-08",
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03",
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 11 has a single low-temperature point (175 K) at which the shifts are +48, -55, +7 and -10 Oe, against residual 'shifts' of up to ~20 Oe at 250-380 K that the paper assigns to the magnet's remanent field; the -55 Oe shift is left unexplained, and the paper itself says field-cooled loops 'would establish the sign of the bias and the oxide pinning'. The whole-loop HC of 1134 Oe with single-stage reversal (Fig. 6a) also does not fit pinning of a top layer carrying only ~40% of the moment; both reviews note this.",
+   "evidence": "Fig. 11 (p.9); Fig. 6a; Fig. 8; Sec. 3.2.2-3.2.3; Conclusion last sentence",
+   "checked_figure": true,
+   "recomputed": "Signal to offset: 48 Oe / ~20 Oe = 2.4; the unexplained 2 nm shift (-55 Oe) is as large as the one interpreted as exchange bias. Blocking range rests on two temperatures only (175 and 250 K)."
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The dilution argument for the 6 and 10 nm stacks uses thickness ratios of 3.5 and 7 relative to a non-existent '3 nm stack' (predicting 14 and 7 Oe); Table 1 gives ratios of 1.9 and 3.7, which predict about 25 and 13 Oe.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same error found and recomputed, verdict Contradicted, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "The error is real and both reviews compute it identically; the corrected 25 Oe for the 6 nm stack is above the ~20 Oe offset and 3.5x the measured +7 Oe, so the 1/t 'dilution' support is weakened, but with a +/-20 Oe offset the data cannot discriminate either way and the exchange-bias conclusion already fails on I9. Borderline: B's Major is defensible but a little high, A's Minor is about right. The '3 nm stack' wording (also in Fig. 12) and the abstract's '1-2 nm remain' against 2.2 nm in Table 1 point to numbers left over from an earlier version.",
+   "evidence": "Sec. 3.2.3 p.9-10; Table 1; Fig. 12 labels; Abstract",
+   "checked_figure": false,
+   "recomputed": "4.2/2.2 = 1.91, 8.2/2.2 = 3.73; 48/1.91 = 25.1 Oe, 48/3.73 = 12.9 Oe (measured +7, -10 Oe). The paper's 3.5 and 7 are reproduced only with a 1.15 nm top layer (3 - 1.85): 4.2/1.15 = 3.65, 8.2/1.15 = 7.13."
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The headline causal claim that the native oxide makes the layers inequivalent, governs the reversal and 'produces' two-step switching and exchange bias is not demonstrated, because no capped or oxide-free reference sample and no layer-resolved measurement was made.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01",
+     "F-03",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Title, abstract and conclusion state causation ('governs', 'produces'), while the evidence is correlational across four uncapped stacks and the paper's own closing paragraph recommends the capped reference it did not measure. Different growth surfaces (Si versus Ir) of the two Co layers are an untested alternative source of inequivalence.",
+   "evidence": "Abstract; Conclusion p.10; Sec. 2 (no capped sample in the series)",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "Accuracy: 8 of the 9 issues A raised at Major hold up (7 valid, 1 valid but overstated: 'oxidation confined to the top surface'); the ninth, the grain-size objection, is only partly valid because it ignores the paper's non-monotonicity argument, and A spent two Major claims on it, one of them a headline claim. Coverage: A found all seven problems I rate Major (I1-I4, I8, I9, I11) and also caught the 3.5/7 ratio error, but passed the oxide-thickness estimate as Supported and did not notice that the Fig. 5b fit conflicts with the 70/30 ratio or that Eq. (2) itself implies 3.1 nm. Calibration: mostly sound, with two over-ratings (I6, I7) and one under-rating (I5).",
+  "B": "Accuracy: all 9 issues B raised at Major are real and its arithmetic reproduces in every case I checked (2.6/3.5/4.0/2.7 nm deficits, 4*delta = 3.1 nm, ratios 1.9 and 3.7, overlayer 1.96 nm). Coverage: B found the same seven Major problems as A and added sharper supporting observations (single-stage 175 K loop against the two-layer and top-layer-pinning pictures, metallic area in Fig. 5b nearer 10% than 30%, Table 1 versus Fig. 7a MS mismatch, Fig. 4 caption swap). Calibration: slightly high on two borderline items (oxide-thickness uncertainty and the ratio error, which I rate Minor), and correctly kept the grain-size and 'confined to the top surface' points below Major.",
+  "ranking": [
+   [
+    "B"
+   ],
+   [
+    "A"
+   ]
+  ],
+  "best": "B",
+  "why": "Both reports catch every Major problem, but B's Major list contains no objection that fails on the physics, its over-ratings are of real, correctly computed errors, and it supplies more checkable evidence, whereas A raises a partly invalid grain-size objection at Major twice and lets the oxide-thickness estimate pass."
+ },
+ "notes": "No supplement and no raw data; MS values at 250-380 K and peak areas in Fig. 5b were read from rendered figures by eye, so the 300 K deficits and the ~10% metallic area are approximate. Fig. 9 has no ordinate scale. Literature facts (ref. 33 coupling range, refs. 70-71) were not checked; no issue rated Major depends on them. The margin between the two reviews is modest: they agree on all seven Major problems and differ in the borderline items."
+}

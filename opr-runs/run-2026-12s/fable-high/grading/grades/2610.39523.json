@@ -1,0 +1,437 @@
+{
+ "paper": "arXiv:2610.39523v1 - Thermalization-Controlled Superconducting Diode-Like Transport in Disordered Molybdenum and NbN Thin Films",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The 'pronounced current-direction (polarity) asymmetry' of the Mo film in the CCR does not exist: the superconducting-to-resistive switching current is the same for both polarities and only the switching/retrapping hysteresis of each sweep leg is observed.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-02",
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "C-01",
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "In Figs. 1(b) and 4(a) the forward leg leaves V=0 at +12 mA (normal line reached at +14 mA) and the backward leg at -12 mA (-14 mA), while both return at |I| about 2-4 mA, so Ic+ = |Ic-| within the 1-2 mA step and the abstract/title observation of 'diode-like' asymmetry is a relabelled hysteresis loop. All three reviews state this correctly with consistent numbers (A 12.5/-12.5 to -13 mA, B 12.1/12.0 mA, C 12-14 mA both signs); only B rates it Critical, A and C Major (defensible but slightly low).",
+   "evidence": "Fig. 1(b) (p. 4) and Fig. 4(a) (p. 7) rendered at 300 dpi; Sec. 3.1 sentence 'the switching currents differ between the two current polarities'; definition of IC- after Eq. 1 (p. 8).",
+   "checked_figure": true,
+   "recomputed": "Fig. 4(a) pixel read: S->N switching at +12 -> +14 mA and -12 -> -14 mA; N->S return at +2.3 mA (kink at 4 mA) and about -2 mA. Polarity (standard) efficiency = (12-12)/(12+12) = 0, uncertainty about +/-1 mA/24 mA = +/-0.04."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "Eq. 1 defines eta from a switching current (S->N) and a return current (N->S) of one sweep, so it measures hysteresis width, not the diode efficiency (Ic+ - |Ic-|)/(Ic+ + |Ic-|) between same-kind critical currents of opposite polarity, which is zero here.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "C-03",
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper's own definition below Eq. 1 says IC- is the normal-to-superconducting transition and IC+ the superconducting-to-normal one; the quoted 0.71 and 0.84 only reproduce as (Isw-Iret)/(Isw+Iret), so every quantitative 'diode' number in Sec. 3.2.4 is a hysteresis index. All three reviews describe it correctly.",
+   "evidence": "Eq. 1 and the sentence following it (p. 8); Figs. 4(a)-(c) (p. 7).",
+   "checked_figure": true,
+   "recomputed": "Mo CCR: (12-2)/(12+2) = 0.714 (paper 0.71). NbN CCR: (11.6-1)/(11.6+1) = 0.84 (paper 0.84). Mo 14 T: eta = 0.16 implies Iret/Isw = (1-0.16)/(1+0.16) = 0.72, e.g. 3.6/5 mA. 77.5% = 1-0.16/0.71; 0.71/0.16 = 4.4."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The Fig. 1(c) caption claims a polarity asymmetry that persists and evolves with magnetic field ('field-dependent nonreciprocal transport'), but at every field the loop is polarity-symmetric and no B -> -B test is made.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same problem raised, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same problem raised, rated Minor"
+   },
+   "C": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 1(c) shows switching at about +/-17 mA at 0 T falling to about +/-12-13 mA at 0.5 T, mirror-symmetric at each field, so the caption is wrong; but it is a caption-level restatement of I1 and no conclusion rests on field dependence, so Minor (A and B) is the better rating and C's Major is slightly high.",
+   "evidence": "Fig. 1(c) and its caption (p. 4), rendered at 300 dpi.",
+   "checked_figure": true,
+   "recomputed": "Fig. 1(c): 0 T switching about +17/-17 mA; 0.5 T about +12.5/-12.5 mA; return about +/-3 mA at all fields."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The NbN control in the CCR is called 'nonreciprocal' with 'pronounced polarity asymmetry', but Fig. 4(c) shows equal switching currents for the two polarities and only hysteresis.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "NbN CCR claim extracted (D-06, Minor) and described as 'the same hysteresis as Mo', but the polarity symmetry of NbN is never stated; covered only by C's general point in F-02"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4(c) switches at about +11.5 mA on the forward leg and about -12.4 mA on the backward leg with returns near +/-1 mA, i.e. polarity-symmetric within the 1 mA step, so the control reproduces hysteresis, not nonreciprocity. A (+/-12 mA) and B (+11.6/-12.1 mA, parameter -0.02 +/- 0.02) both read it correctly.",
+   "evidence": "Fig. 4(c) and caption (p. 7); Sec. 3.2.4 p. 8 'hysteretic and nonreciprocal I-V characteristics in the CCR'.",
+   "checked_figure": true,
+   "recomputed": "Fig. 4(c) pixel read (11.1 px/mA): forward jump at +11.5 mA, backward jump at -12.4 mA; (11.5-12.4)/(11.5+12.4) = -0.04, within the +/-1 mA step (+/-0.04)."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The 'improved sample thermalization' of the 14 T system, and the reduced temperature excursion it is said to cause, are asserted and never measured (no sample thermometry, thermal conductance, power or sweep-rate/dwell dependence).",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": "A's Critical C-02 also states this (no thermometry or rate test); it is filed under I6"
+   },
+   "B": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. 3.2.4 and Fig. 5 give only a schematic of the two mounts; no film temperature, heat-transfer coefficient or sweep-rate test is reported, and Sec. 3.2.5 refers to 'the faster thermalization observed experimentally' that appears nowhere in the paper. Better coupling in helium vapour is plausible (B says so), but it is the paper's key independent variable and is unquantified.",
+   "evidence": "Sec. 3.2.4 pp. 7-8, Fig. 5 (p. 9), Sec. 3.2.5 p. 10; Sec. 2 (no dwell time or sweep rate stated).",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The Mo CCR-versus-14 T comparison is not like-for-like: in the 14 T data the switching current is about three times lower and the resistive branch is 2.7 ohm instead of 7.5 ohm for 'the same film and configuration', while the return current is essentially unchanged, so the smaller eta need not reflect better cooling.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "D-01",
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Figs. 4(a,b) give V(20 mA) = 0.149 V vs 0.055 V and Isw = 12-14 mA vs 4-5 mA at the same nominal 4.5 K, with return currents of 2-4 mA vs about 3.5 mA; the Joule power at switching is therefore about 20 times smaller in the 14 T run, which shrinks the loop regardless of the thermal link. C states it most completely (lower Isw, 7.4 -> 2.7 ohm, unchanged return current, and the unexplained resistance as its own claim), A gives Isw and resistance, B notes only the threefold Isw drop and misses the resistance mismatch; A's Critical is slightly high but defensible since the title's 'thermalization-controlled' rests on this one comparison.",
+   "evidence": "Figs. 4(a) and 4(b) (p. 7) rendered at 300 dpi; Sec. 2 'same electrical measurement configuration'; Fig. 1(a) normal-state R about 7.5 ohm.",
+   "checked_figure": true,
+   "recomputed": "R(CCR) = 0.149 V / 20 mA = 7.5 ohm; R(14 T) = 0.0546 V / 20 mA = 2.7 ohm (ratio 2.7). P at switching: 7.5 ohm x (13 mA)^2 = 1.27 mW vs 2.7 ohm x (4.5 mA)^2 = 0.055 mW (factor 23). If Isw had stayed 12 mA with Iret 3.5 mA, eta = (12-3.5)/(12+3.5) = 0.55, so most of the 0.71 -> 0.16 drop comes from the lower Isw."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The attribution of the cryostat dependence (and of the 'asymmetry') to Joule heating with finite thermal relaxation, sweep history and thermal boundary conditions is not tested: no sweep rate, dwell time, pulsed or power-dependent measurement isolates a thermal time scale or excludes other causes.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-01",
+     "E-04",
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-01",
+     "D-04",
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "D-03",
+     "E-01",
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Self-heating hysteresis is the textbook reading (refs. [32,33]) and all three reviews grant that, but the paper varies no time scale (Sec. 2 gives a 1 mA step and no dwell time) and its only evidence for the environment dependence is the confounded Fig. 4 comparison; the appeal to 'finite thermal relaxation' is also unnecessary because hot-spot bistability gives the same loop at arbitrarily slow sweeps. Each review spends three Major claims on this one point (the three abstract sentences), with equivalent accuracy; C states most plainly that nothing beyond sweep history remains to be explained.",
+   "evidence": "Abstract sentences 6, 9, 10; Sec. 3.2.4 p. 8; Sec. 2 sweep protocol (p. 3); Fig. 4.",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The NbN two-cryostat comparison is not like-for-like and contradicts 'identical electrical conditions': Fig. 4(d) is at 12 K (vs 10 K), over +/-4 mA (vs +/-20 mA), shows a single forward sweep and no switching, so 'no hysteresis' and eta = 0 in the 14 T system are not demonstrated.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03",
+     "D-04",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-09",
+     "C-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "D-04",
+     "D-07",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4(d)'s legend lists only 'I+ (forward)', the curve is a smooth rounded I-V reaching 0.06 V at 4 mA at 12 K, while Fig. 4(c) is a +/-20 mA two-leg loop at 10 K with a jump near 12 mA; a film 2 K warmer and never driven to a jump cannot show that the cryostat removed the hysteresis. A is the most exact (only a forward sweep shown, so absence of hysteresis is not shown); C's D-04 says Fig. 4(d) 'shows no hysteresis', which a single sweep cannot show, though its D-07 lists the differing sweep directions.",
+   "evidence": "Figs. 4(c), 4(d) and caption (p. 7); Sec. 2 last sentence (pp. 3-4); Sec. 3.2.4 p. 8 'decreases from 0.84 in the CCR to zero'.",
+   "checked_figure": true,
+   "recomputed": "Fig. 4(c): eta = (11.6-1)/(11.6+1) = 0.84. Fig. 4(d): no switching or return current can be read, so Eq. 1 is undefined rather than 0."
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The premise of the control, that the NbN film has no oxide-mediated weak links, is asserted without any growth, structural or compositional data or citation for the NbN film.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same problem raised, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "B-10",
+     "D-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same problem raised, rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Sec. 2 gives no deposition or characterization details for NbN (only that it was 'also measured'), so 'highly stable against oxidation' and weak-link-free are unsupported; but since the loops are ordinary polarity-symmetric hysteresis, the weak-link premise does not decide any conclusion and this is a should-fix item, so B's Major is over-rated and A's and C's Minor is right.",
+   "evidence": "Sec. 2 (pp. 3-4) and Sec. 3.2.4 p. 7 first paragraph; Conclusion p. 11.",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The Energy2D simulation cannot 'reproduce' or 'link' anything about the cryostats: it uses room-temperature material constants, a 0-50 degC scale, no Joule source, no helium, and minute-long equilibration, yet the Conclusion says it reproduces the two configurations' dynamics and links the transport response to the thermalization pathway.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-10",
+     "E-09"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same defects listed (room-temperature constants, no Joule source, minute time scales), rated Minor"
+   },
+   "B": {
+    "claims": [
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-06",
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. 3.2.5 itself states room-temperature values and no Joule source, and Fig. 6 shows fans, a 0-50 degC colour bar and sample temperatures evolving over 0.5-4 min; at 4 K the conductivities and heat capacities differ by orders of magnitude, so one of the paper's three stated supports is non-probative. C adds a correct order-of-magnitude check on the time scales; A lists the same defects but under-rates them as Minor.",
+   "evidence": "Sec. 3.2.5 (pp. 9-10), Fig. 6 (p. 10) viewed, Conclusion p. 11.",
+   "checked_figure": true,
+   "recomputed": "With the paper's room-temperature constants: Si diffusivity = 130/(2329x700) = 8.0e-5 m2/s, t = (5e-4 m)^2/8.0e-5 = 3 ms; tape diffusivity = 0.12/(1420x1090) = 7.8e-8 m2/s, t = (2e-4 m)^2/7.8e-8 = 0.5 s; Si heat capacity through the tape: (2329x700x5e-4)/(0.12/2e-4) = 815/600 = 1.4 s. All far below the 30 s to 4 min shown, as C says."
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The Conclusion and title overclaim: the data show heating-related hysteresis mislabelled as diode-like, not that electrothermal effects 'generate apparent diode-like transport', and they do not 'establish thermalization as a critical parameter for identifying genuine superconducting diode effects' since no genuine diode effect is tested.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02",
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "F-02",
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Because Ic+ = |Ic-| in every loop (I1) and the response is 'diode-like' only through Eq. 1's pairing of switching with return current (I2), the concluding 'demonstrate' and 'establish' statements reduce to the long-known fact that self-heating gives hysteresis; all three reviews say this, and B alone also rates the 'establish thermalization' clause Major (A and C Minor, which is closer).",
+   "evidence": "Conclusion p. 11, last five lines; title; Figs. 1(b), 4(a), 4(c).",
+   "checked_figure": true,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "Accuracy: all 8 issues it raises at Major or Critical hold up (8 of 8 valid), with correct figure readings. Coverage: it lists the simulation's defects but rates them Minor (I10), and rates the field caption and the uncharacterized NbN Minor, which is right for those two. Calibration: its single Critical sits on the unverified and confounded thermalization claim rather than on the absent polarity asymmetry, which is defensible but slightly high there and slightly low (Major) on I1.",
+  "B": "Accuracy: all 10 issues it raises at Major or Critical are real (10 of 10 valid), with the most explicit numbers for the polarity symmetry of Mo and NbN. Coverage: broadest, but on the central cryostat confound it notes only the threefold drop in switching current and misses the 7.5 vs 2.7 ohm mismatch and the unchanged return current that A and C report. Calibration: the only review to rate the missing polarity asymmetry Critical, which matches my rating; it over-rates the uncharacterized NbN film and the 'establish thermalization' clause as Major.",
+  "C": "Accuracy: all 9 issues it raises at Major are real (9 of 9 valid); one summary (D-04) says Fig. 4(d) shows no hysteresis although only one sweep is plotted. Coverage: the most complete account of the central confound (lower switching current, unexplained resistance change, unchanged return current) and of the simulation (time-scale check), but it never states explicitly that the NbN loop is polarity-symmetric (I4). Calibration: no Critical at all, so the headline flaw I1 is under-rated at Major, and the field caption (I3) is over-rated at Major.",
+  "ranking": [
+   [
+    "C"
+   ],
+   [
+    "A",
+    "B"
+   ]
+  ],
+  "best": "C",
+  "why": "All three find the core flaws with no invalid Major issue, but C gives the deepest and most checkable analysis of the paper's central inference (the confounded cryostat comparison and the non-probative simulation), while A under-rates the simulation and B misses the resistance mismatch; the margin is small."
+ },
+ "notes": "All numbers were read from rendered figures (300 dpi crops of Figs. 1 and 4, 110 dpi Fig. 6); the I-V data have a 1-2 mA current step, so switching and return currents carry about +/-1 mA. No raw data or supplement exists. The three reviews agree on almost every issue, so the ranking rests on depth and calibration and the margin is small. Several Major claims in each review are the same abstract sentences and were grouped under I7 and I11; I4 is kept separate from I1 (different sample and a different conclusion) with medium confidence, and C's absence there is partly a matter of granularity. No web lookups were needed."
+}
