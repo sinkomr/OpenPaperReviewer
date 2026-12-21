@@ -11,7 +11,7 @@ For each paper writes <bundle_dir>/<NN>_<arxiv_id>/ with
 and <key_dir>/key.json (label -> arm). Keep key_dir out of anything sent to the grader.
 
 Arms are named from each review's own run.json (model family, effort, and method version if not 0.2.3).
-Every one of the 20 must have opus-high, fable-high and sonnet-high, and every marginal paper fable-high and
+Every one of the 20 must have opus-high, fable-high, sonnet-high and sonnet56-medium, and every marginal paper fable-high and
 sonnet-high, unless an arm is listed in --allow-missing (for a dry run before an arm is complete).
 """
 import csv, glob, json, os, random, shutil, string, subprocess, sys
@@ -21,7 +21,8 @@ R = os.path.abspath(os.path.join(H, "../../../../../.."))
 RUN = f"{R}/opr-runs/run-2026-12s"
 KEEP = ("id", "text", "location", "tier", "headline", "verdict", "severity", "summary")
 SEED = "astra-grade-01"
-REQUIRED = ("opus-high", "fable-high", "sonnet-high")
+REQUIRED = ("opus-high", "fable-high", "sonnet-high", "sonnet56-medium")
+BASE = {"sonnet": "55", "opus": "55", "fable": "52"}
 REQUIRED_MARGINAL = ("fable-high", "sonnet-high")
 WORDS = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}
 
@@ -45,9 +46,11 @@ def arm_of(folder):
     r = json.load(open(f"{folder}/run.json"))
     main = [m for m in r["models"] if "0" in m["phases"]]
     assert len(main) == 1, (folder, r["models"])
-    fam = main[0]["id"].split("-")[1]
+    parts = main[0]["id"].split("-")
+    fam, mver = parts[1], "".join(parts[2:4])
     assert all(fam in m["id"] for m in r["models"]), (folder, r["models"])
-    name = f"{fam}-{main[0]['effort']}"
+    # The model generation of the earlier arms (Sonnet 5.5, Opus 5.5, Fable 5.2) is left out of the name; any other is kept.
+    name = f"{fam}{'' if mver == BASE.get(fam) else mver}-{main[0]['effort']}"
     ver = r["method"]["version"]
     return name if ver == "0.2.3" else f"{name}-v{ver}"
 
@@ -75,7 +78,7 @@ for n, t in enumerate(rows, 1):
     x = man[rid]
     a, v = x["arxiv_id"], x["version"]
     fh = f"{RUN}/fable-high/{rid}" if t["set"] == "worst-20" else f"{RUN}/fable-high/marginal/{rid}"
-    cands = [f"{RUN}/opus-high/{rid}", fh, f"{R}/{x['folder']}",
+    cands = [f"{RUN}/opus-high/{rid}", fh, f"{R}/{x['folder']}", f"{RUN}/sonnet56-medium/{rid}",
              f"{RUN}/medium-effort/{rid}", f"{RUN}/fable-medium/{rid}"]
     folders = [f for f in cands if os.path.exists(f"{f}/claims.json")]
     for f, ov in old.get(a, []):
