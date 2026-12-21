@@ -165,7 +165,7 @@ def cmd_collect(args):
             print("  -", p)
         sys.exit(1)
 
-    dest = HERE / args.rid
+    dest = (HERE / TRACKER).parent / args.rid  # reviews land beside their row list
     subprocess.run(["rm", "-rf", str(dest)], check=True)
     subprocess.run(["cp", "-r", str(out), str(dest)], check=True)
     row["critical"], row["major"], row["minor"], row["claims"] = counts(dest)
@@ -186,7 +186,7 @@ def cmd_status(args):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--tracker", default="tracker.tsv", help="row list in this folder (default tracker.tsv)")
+    p.add_argument("--tracker", default="tracker.tsv", help="row list, relative to this folder (default tracker.tsv); collected reviews go beside it")
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("rank")
     r.add_argument("--reviews", required=True, help="a checkout of the reviews branch")
