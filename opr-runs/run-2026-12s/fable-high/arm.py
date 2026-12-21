@@ -23,6 +23,7 @@ RUN_DIR = HERE.parent
 REPO = RUN_DIR.parent.parent
 RUN = RUN_DIR.name
 ARM = "fable-high"
+TRACKER = "tracker.tsv"  # main() may point this at another row list in this folder
 SKILL_PATH = "plugin/skills/open-paper-reviewer"
 FIELDS = ["rank", "rid", "arxiv", "score_sonnet_high", "critical_sonnet_high", "major_sonnet_high", "status",
           "session", "cost_fable_high", "cost_sonnet_high", "critical", "major", "minor", "claims", "note"]
@@ -33,12 +34,12 @@ def config():
 
 
 def read(path=None):
-    with open(path or HERE / "tracker.tsv", newline="", encoding="utf-8") as handle:
+    with open(path or HERE / TRACKER, newline="", encoding="utf-8") as handle:
         return list(csv.DictReader(handle, delimiter="\t"))
 
 
 def write(rows, path=None, fields=FIELDS):
-    with open(path or HERE / "tracker.tsv", "w", newline="", encoding="utf-8") as handle:
+    with open(path or HERE / TRACKER, "w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=fields, delimiter="\t", extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
@@ -185,6 +186,7 @@ def cmd_status(args):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--tracker", default="tracker.tsv", help="row list in this folder (default tracker.tsv)")
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("rank")
     r.add_argument("--reviews", required=True, help="a checkout of the reviews branch")
@@ -203,6 +205,7 @@ def main():
     c.add_argument("--cost", type=float)
     sub.add_parser("status")
     args = p.parse_args()
+    globals()["TRACKER"] = args.tracker
     {"rank": cmd_rank, "brief": cmd_brief, "mark": cmd_mark, "collect": cmd_collect, "status": cmd_status}[args.cmd](args)
 
 
