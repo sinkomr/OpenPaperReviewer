@@ -1,0 +1,531 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "we eliminate external parasitic delays and directly capture the intrinsic interfacial photoresponse in unencapsulated TMDCs under zero bias",
+      "location": "Abstract; Results p. 4; Discussion p. 11",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1a,b",
+        "paper: Fig. 2c inset, 2d",
+        "paper: Methods p. 12",
+        "C-002"
+      ],
+      "summary": "Waveforms are real, but \"intrinsic\" is not shown: no instrument response, no reference."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The thermally evaporated contacts ensure intimate metal-semiconductor interfaces with minimal interfacial defect states, thereby eliminating built-in electric fields and parasitic Schottky barrier effects.",
+      "location": "Results p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4, p. 12 (no I–V data)",
+        "C-003"
+      ],
+      "summary": "Ohmic and field-free interface asserted, no data; the cited source says deposition causes pinning."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "defect-assisted non-equilibrium carrier lifetime of <2 ps enables sub-picosecond temporal resolution",
+      "location": "Results p. 4; Methods p. 12",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The gate lifetime is stated; circuit resolution is not shown."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "limit the response times of typical TMDC photodetectors to the microsecond or even millisecond regime",
+      "location": "Introduction p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "True for typical devices; the cited [7] reports 3 ps, so the citation does not support it."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The devices achieve ultrafast relaxation lifetimes of 48.5 ps in MoS2/Au and 14.2 ps in MoSe2/Ag",
+      "location": "Abstract; Results p. 4; Fig. 1b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b",
+        "paper: Fig. 2c inset"
+      ],
+      "summary": "Decay constants are of the right order, but no uncertainty, fit or repeats; 48.5 ps is not reproducible by eye."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "translating to intrinsic 3-dB bandwidths of 4.4 GHz and 7.5 GHz, respectively",
+      "location": "Abstract; Results p. 4; Fig. 1c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-01"
+      ],
+      "depends_on": [
+        "A-01",
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 1b,c",
+        "paper: recomputation above"
+      ],
+      "summary": "Numbers match the FFT of the plotted waveforms at a 0.5 level, but are not 3-dB in the electrical sense, not tied to the lifetimes, and not intrinsic."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the Ohmic devices exhibit clean single-exponential decay profiles free of slow drift tails",
+      "location": "Results p. 6; Fig. 2b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b, 2c"
+      ],
+      "summary": "One fast exponential dominates but a ≈10% baseline remains."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The absence of a Schottky barrier directly verifies that the ultrafast transient pulse is decoupled from electric-field-driven drift",
+      "location": "Results p. 6; Fig. 2a,b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2b",
+        "paper: p. 6",
+        "C-003"
+      ],
+      "summary": "Different materials compared; the absence of a barrier is not measured."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the extracted relaxation lifetime remains virtually constant at ~44.6 ps across the entire spatial profile",
+      "location": "Results p. 6; Fig. 2c inset",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 2c inset shows a near-constant ≈44 ps across positions."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "this spatial invariance of the relaxation lifetime demonstrates that carrier extraction does not involve channel-length-dependent transit",
+      "location": "Results p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c inset, 2d"
+      ],
+      "summary": "Invariance rules out transit-limited decay but equally fits a circuit or thermal time constant; Au-side signal is unexplained."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the peak photocurrent decreases exponentially as the excitation beam moves away from the junction into the TMDC channel",
+      "location": "Results p. 6; Fig. 2d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "The signal falls with distance but is not exponential, and the Au side is omitted."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the fast component exhibits complete bias immunity: its polarity, amplitude, and relaxation lifetime remain virtually unchanged regardless of the sign or magnitude of the applied bias",
+      "location": "Results p. 6; Fig. 3c–f",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a,c,e,f and captions"
+      ],
+      "summary": "Amplitude and sign are bias independent in one device; lifetime vs bias is not shown, and panels disagree by ≈25 pA."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The slow component scales linearly with the applied bias and reverses polarity under opposite voltages, consistent with conventional electric-field-driven photoconductive (PC) drift.",
+      "location": "Results p. 6; Fig. 3f",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 3f is linear and odd in bias, as drift photoconduction is."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "identifying hot-carrier super-diffusion driven by an interfacial electron temperature gradient as the operative mechanism",
+      "location": "Abstract; Results p. 6; Discussion p. 11",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-04",
+        "C-02"
+      ],
+      "depends_on": [
+        "B-04",
+        "C-02",
+        "C-04",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 2c,d",
+        "paper: Fig. 3e",
+        "paper: Fig. 4c",
+        "paper: p. 6",
+        "C-004"
+      ],
+      "summary": "Evidence fits a thermally driven (PTE) zero-bias current; super-diffusion of non-thermal carriers is neither measured nor distinguished."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "ruling out conventional drift-limited transport",
+      "location": "Abstract; Results p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02",
+        "C-04"
+      ],
+      "depends_on": [
+        "A-02",
+        "B-04",
+        "C-02",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3e",
+        "paper: p. 4",
+        "C-003"
+      ],
+      "summary": "Bias-driven drift is excluded for one device; built-in-field drift is not."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "these hot carriers possess a diffusion coefficient order of magnitude higher than that of cold band-edge carriers (Dhot ≫ Dcold)",
+      "location": "Results p. 6",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6 (no measurement)",
+        "C-004"
+      ],
+      "summary": "No data; one cited source not found, the other misattributed to a perovskite paper."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The realization of a multi-GHz photoresponse at zero bias demonstrates that interfacial charge extraction completely circumvents band-edge drift limits",
+      "location": "Results p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Fast zero-bias response is shown; \"completely\" and the bandwidth are overstated."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "opens an acoustic-optical phonon bandgap of ~1.0 THz in the phonon dispersion spectrum (Fig. 4a)",
+      "location": "Results p. 9",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 9 (no dispersion shown",
+        "paper: Fig. 4a is ΔR/R0)"
+      ],
+      "summary": "Cited figure is wrong; the 1.0 THz gap is unchecked."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the macroscopic electrical extraction lifetime (τextraction) quantitatively tracks τph-ph point-by-point across all sample thicknesses",
+      "location": "Abstract 5; Results p. 9; Fig. 4a,c",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a vs Fig. 4c",
+        "paper: Methods p. 12",
+        "paper: p. 9"
+      ],
+      "summary": "τph-ph is undefined and the shown kinetics decay faster with thickness while Fig. 4c rises; the match is not established."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the dissipation rate of the hot-phonon bottleneck constitutes the rate-limiting step for interfacial charge extraction",
+      "location": "Results p. 9; Discussion p. 11",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-02"
+      ],
+      "depends_on": [
+        "E-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4c",
+        "paper: p. 9",
+        "paper: Methods p. 12"
+      ],
+      "summary": "One three-point correlation, itself unestablished, cannot identify the rate-limiting step."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the hot-carrier extraction lifetime in the MoSe2/Ag device is compressed to 14.2 ps",
+      "location": "Results p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-03"
+      ],
+      "depends_on": [
+        "B-01",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 1b",
+        "paper: p. 10"
+      ],
+      "summary": "A single device with a different metal; mechanism and cited source not shown."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "acting as an internal microscopic energy reservoir that sustains hot-carrier super-diffusion over picosecond timescales",
+      "location": "Results p. 9; Fig. 4b",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b",
+        "paper: p. 9"
+      ],
+      "summary": "A cartoon with no calculation; hot phonons would sustain Te, not non-thermal carriers."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Our findings establish phonon engineering as a viable paradigm to tailor non-equilibrium optoelectronic dynamics",
+      "location": "Abstract 6; Results p. 10; Discussion p. 11",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "E-03",
+        "E-04"
+      ],
+      "depends_on": [
+        "E-03",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 4c",
+        "paper: Fig. 1b",
+        "paper: p. 10"
+      ],
+      "summary": "No phonon property is varied or measured; the supporting mechanism claims fail."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "offering a blueprint for zero-bias, ultrafast, self-powered devices",
+      "location": "Abstract 6; Discussion p. 11",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 1, 2c",
+        "C-001"
+      ],
+      "summary": "No efficiency or device figure of merit; bandwidth not shown intrinsic."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "have remained elusive due to the lack of direct time-domain experimental interrogation",
+      "location": "Introduction p. 3",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Time-domain photocurrent work on vdW devices exists; only the contact-specific case is open."
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+ "paper": "2612.03451 - Interplay of Oxygen Incorporation and Crystalline Coherence in Governing the Magnetic, Electronic and Thermoelectric Properties of Epitaxial LaCoO3 Thin Films",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "Constant La/Co cation stoichiometry (the premise of the study) is supported only by near-surface XPS Co 3p/La 4d areas agreeing to about 5 %, while the bulk-sensitive ICP-MS, RBS and SEM-EDX analyses named in the contributions/acknowledgements are not reported.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The text itself limits the claim to 'within the sensitivity and probing depth of XPS' (p. 6, Fig. 5a-b), yet the abstract states it as fact; ICP-MS (author contributions), RBS and SEM-EDX (acknowledgements) were evidently done and no result is shown, and few-percent La/Co changes are known to shift lattice parameter, Ms and resistivity in cobaltite films.",
+   "evidence": "Abstract; p. 6 XPS paragraph and Fig. 5a,b; p. 10 author contributions and acknowledgements (paper.txt lines 734, 773-775)",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The rocking curves plotted in Fig. 3c do not reproduce the stated FWHM of 0.07 deg (LCO_200) versus 0.10 deg (LCO_400), i.e. the '40 % higher mosaicity' on which the coherence argument rests; the plotted curves give only a modest broadening.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported from Fig. 3c; notes only that it is a single measurement without uncertainty"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Digitising Fig. 3c gives FWHM about 0.074 deg for LCO_400 and about 0.064 deg for LCO_200 (LCO_0 about 0.06-0.07 deg), a ratio near 1.16 rather than 1.43; LCO_400 also has the highest peak intensity. The 0.10 deg value plotted in Figs. 3d, 4d, 6d, 7a, 8 is therefore not what the shown data give, which materially weakens the coherence comparison.",
+   "evidence": "p. 4, Fig. 3c rendered at 400 dpi and traced by pixel colour; axis calibration 304 px per 0.1 deg, 635 px per 2500 cps; caption and p. 5 text state 0.07/0.07/0.10 deg",
+   "checked_figure": true,
+   "recomputed": "Full width at half of (peak minus tail background), 9-px smoothing: LCO_400 peak ~2180 cps, FWHM 0.074 deg; LCO_200 peak ~1690 cps, FWHM 0.063 deg; LCO_0 peak ~800 cps, FWHM 0.058 deg (0.070 deg without background subtraction). 0.074/0.063 = 1.17 versus claimed 0.10/0.07 = 1.43."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The attribution of the lower Ms and higher resistivity of LCO_400 relative to LCO_200 to reduced crystalline coherence rests on one unreplicated pair of films in which coherence was not varied independently (it is confounded with plasma power) and oxygen content was not measured.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02",
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Only LCO_200 and LCO_400 enter the comparison (Figs. 6d, 7a); they differ in plasma power (200 vs 400 W), which can change oxygen content, point defects or plasma damage at fixed c, and the Ms drop (1.1 to 0.8 muB) and 7.6-fold rho rise are single-sample values with no error bars or repeat growths.",
+   "evidence": "Abstract; p. 7-9 pairwise-comparison paragraphs; Fig. 6d, Fig. 7a; Table S2 (rho 4.2e3 vs 3.2e4 ohm cm)",
+   "checked_figure": false,
+   "recomputed": "rho ratio LCO_400/LCO_200 = 3.2e4/4.2e3 = 7.6; Ms ratio 0.8/1.1 = 0.73"
+  },
+  {
+   "issue_id": "I4",
+   "issue": "Equal out-of-plane lattice parameter for LCO_200 and LCO_400 is taken to mean comparable oxygen incorporation, although the paper itself says XRD cannot distinguish their oxygen contents and its own O 1s analysis orders lattice oxygen LCO_200 > LCO_400.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "p. 5 states the identical cOOP 'does not allow a clear distinction of their oxygen contents based on XRD alone', yet p. 10 says the identical cOOP is 'indicating comparable oxygen incorporation'; SI p. 5 (Fig. S4d) reports lattice-oxygen ordering LCO_200 > LCO_400 > LCO_0, so the oxygen alternative for the pair is open.",
+   "evidence": "p. 5 right column; p. 10 carrier-density paragraph; SI Fig. S4d text",
+   "checked_figure": false,
+   "recomputed": "c difference 3.768-3.766 = 0.002 A, equal to the stated +/-0.002 A resolution"
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The abstract and conclusions state that the work 'identifies' coherence as a complementary degree of freedom, that the results 'demonstrate' its role and that this 'resolves the apparent discrepancy', which overstates a single confounded two-film comparison.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-08",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-06",
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The body text uses 'suggest', 'may' and 'plausible' for the same inference (p. 8-9), while the conclusions (p. 10) use 'demonstrate' and 'resolves'; with I2-I4 the evidence supports at most a hypothesis.",
+   "evidence": "Abstract last sentence; Conclusions p. 10; compare hedged wording on p. 8",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "Oxygen content was never measured, so the abstract's statements that increased oxygen incorporation contracts the lattice, strengthens ferromagnetism and lowers resistivity rest on inference from plasma condition and cOOP for one pair (LCO_0 vs LCO_200), and the trend is not monotonic in plasma power.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-01",
+     "E-02",
+     "E-04",
+     "A-10"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claims extracted, judged Supported (C-07 flags the 'without oxygen vacancies' wording as Unsupported/Minor)"
+   },
+   "B": {
+    "claims": [
+     "B-06",
+     "C-06",
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The point is real (p. 5 only 'suggests' oxygen deficiency and says stoichiometry could not be quantified), but activated oxygen giving fewer vacancies and a smaller c (0.5 % contraction, Fig. 3b,d) with a consistent O 1s trend is standard practice for MBE oxides; a wording change in the abstract suffices and the LCO_0 vs LCO_200 conclusion survives.",
+   "evidence": "Abstract; p. 5 right column; Fig. 3d; SI Fig. S4d; Fig. 6b, Fig. 7a",
+   "checked_figure": true,
+   "recomputed": "(3.786-3.766)/3.766 = 0.53 % contraction, ten times the 0.002 A resolution; rho ratio 1.05e5/4.2e3 = 25"
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The proposed mechanism for the coherence effect (domain-wall pinning and carrier scattering) is untested and partly inconsistent: coercivity does not track mosaicity across the series and pinning cannot lower a saturation moment.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same objection (pinning cannot lower a saturated moment), rated Unsupported/Minor because the paper hedges"
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The objection is physically correct: LCO_0 has the highest Hc at the lowest stated mosaicity (0.07 deg) and a 27 % drop of Ms at 5 T is not a pinning effect; but the paper words it as 'consistent with', 'may' and 'plausible', so it is a speculative interpretation to be toned down, not a failed conclusion.",
+   "evidence": "Abstract; p. 7-8 (Hc ~1960 Oe LCO_200, ~2925 Oe LCO_400, highest for LCO_0); Fig. 6c caption",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "No Seebeck coefficient or power factor was measured: S is computed from the resistivity through an assumed fixed mobility and the Heikes formula, so the reported order-of-magnitude PF increase is a restatement of the resistivity change, while the title claims thermoelectric properties and the contributions list Seebeck measurements.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-09",
+     "D-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "headline PF claim judged Supported with a note that it is an estimate; only the one-point bulk benchmark is flagged, at Minor"
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Table S2 values follow exactly from rho with mu = 0.026 cm2/Vs and S = (kB/e)ln[2(1-c)/c], giving unverified S of 1.1-1.4 mV/K at site fractions of 1e-7 to 3e-6; the 16-fold PF rise is the 25-fold rho drop reduced by (1147/1424)^2. The paper discloses that S is estimated, but the title and Fig. 8 present thermoelectric properties with no thermoelectric measurement.",
+   "evidence": "p. 10 carrier-density section; Fig. 8; SI section V, Eqs. 4-5, Table S2; author contributions ('R.D. performed the Seebeck measurements')",
+   "checked_figure": false,
+   "recomputed": "LCO_0: ln(2/1.32e-7)=16.53, x86.17 uV/K = 1424 uV/K; PF=(1.424e-3)^2/1.05e5 = 1.93e-11 W/cm/K2 = 1.93e-5 uW/cm/K2. LCO_200: ln(2/3.29e-6)=13.32 -> 1148 uV/K; PF=(1.147e-3)^2/4.2e3 = 3.13e-4 uW/cm/K2. Ratio 16.2 = 25 x (1147/1424)^2 = 25 x 0.649."
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The paper states that the subtle oxygen-stoichiometry variations are 'more sensitively captured' by the magnetic and transport differences (SI: the O ordering LCO_200 > LCO_400 > LCO_0 is 'more correctly revealed' by them), which is uncalibrated, circular, and contradicts attributing the LCO_200/LCO_400 differences to coherence rather than oxygen.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "claim not extracted (B-03 covers only the surface-weighted O 1s ordering, at Minor)"
+   },
+   "B": {
+    "claims": [
+     "F-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The end of the XPS section (p. 6-7) and SI p. 5 use Ms and rho as the oxygen probe and so imply LCO_400 is less oxidised than LCO_200, while pp. 8-10 use the same Ms and rho differences as evidence for a coherence effect at equal oxygen; both readings cannot hold, and it bears directly on the headline claim (overlaps I4).",
+   "evidence": "p. 6-7 last sentence of 'Chemical state analysis'; SI text below Fig. S4 (paper.txt line 1245); p. 10",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "All five issues A raised at Major (I1-I5) hold up, and none is overstated. It alone caught the most concrete defect, that Fig. 3c gives FWHM of about 0.074 vs 0.064 deg rather than the stated 0.10 vs 0.07 deg, which I confirmed by digitising the figure. It missed two real Major problems B found: the unmeasured Seebeck/PF (it rated the headline PF claim Supported) and the paper's own statement that Ms and rho track oxygen (I9); its calibration is otherwise good, with the hedged mechanism and oxygen-inference points sensibly kept at Minor or Supported.",
+  "B": "All eight issues B raised at Major are real, six as stated and two over-rated (the oxygen-inference wording I6 and the hedged pinning mechanism I7, both Minor). Coverage of the interpretive weaknesses is broader than A's, including the unmeasured thermopower and the SI/main-text contradiction on oxygen. It missed the rocking-curve discrepancy and affirmatively judged the 40 % mosaicity claim Supported from Fig. 3c; it also spreads one underlying confound over many Major claims, which inflates the count.",
+  "better": "A",
+  "why": "Narrowly A: both reports reach the same verdict on the confounded coherence claim, but A adds a checkable figure-versus-text discrepancy in the key quantity that B wrongly endorsed, and A's severities are better calibrated, whereas B's unique Major points (PF estimated, oxygen inferred) are largely disclosed by the paper itself."
+ },
+ "notes": "Fig. 3c FWHM values were obtained by pixel-tracing the rendered figure (line-width and occlusion of traces limit accuracy to roughly +/-0.005 deg); the authors may have used a fit or a different scan than the one plotted. I4, I5 and I9 are facets of the same central weakness as I3 and could reasonably be merged, which would lower both reviews' counts. Cited literature (e.g. ref. 1 Ms value, ref. 36 PF) was not checked because no Major issue depended on it. Figures 5-8 and the SI figures were assessed from text and table values only."
+}

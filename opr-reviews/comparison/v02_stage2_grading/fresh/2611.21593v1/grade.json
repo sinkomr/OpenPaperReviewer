@@ -1,0 +1,121 @@
+{
+ "paper": "2611.21593v1",
+ "reviews": {
+  "A": {
+   "real_found": [
+    "X2",
+    "X3",
+    "X4"
+   ],
+   "real_missed": [
+    "X6"
+   ],
+   "false_raised": [],
+   "overstated": [
+    {
+     "issue_id": "X1",
+     "note": "Major vs Minor"
+    },
+    {
+     "issue_id": "X5",
+     "note": "Major vs Minor"
+    },
+    {
+     "issue_id": "X7",
+     "note": "Major vs Minor"
+    },
+    {
+     "issue_id": "X8",
+     "note": "Major vs Minor"
+    },
+    {
+     "issue_id": "X9",
+     "note": "Major vs Minor"
+    }
+   ],
+   "understated": [
+    "X6"
+   ],
+   "severity_calibration": "harsh - eight of nine issues are at Major, so the device-2 statistics, shell-orientation inference and 'phase battery' wording sit at the same level as the real interpretive gaps, while the one missing analysis that would test the model (simulating device 2, X6) is at Minor.",
+   "other_errors": [
+    "None found that misread the paper. Spot checks held: D-03 (Fig. 2c excursion ~2.4-2.6 pi vs ~2.1 pi in Fig. 3a at the same stated gate settings) is a real inconsistency; C-01 loop area 2.07e-15 Wb / 0.46 mT = 4.5 um^2 is correct.",
+    "F-09 gives the App. C location as p. 9; it is p. 8 (trivial)."
+   ],
+   "strengths": "Catches the transverse-exchange gap at Major and adds useful independent checks: the Fig. 2c/Fig. 3 excursion mismatch, that Ref. [14] gives no effect for a field along the wire, and that a flux offset is not excluded.",
+   "weaknesses": "Flat severity scale: almost everything is Major, and the unsimulated device 2 reversal is downgraded even though the review itself notes device 2 is not simulated.",
+   "score": 7,
+   "rank": 2
+  },
+  "B": {
+   "real_found": [
+    "X2",
+    "X3"
+   ],
+   "real_missed": [
+    "X4",
+    "X6"
+   ],
+   "false_raised": [],
+   "overstated": [
+    {
+     "issue_id": "X1",
+     "note": "Major vs Minor"
+    },
+    {
+     "issue_id": "X8",
+     "note": "Major vs Minor"
+    }
+   ],
+   "understated": [
+    "X4",
+    "X6"
+   ],
+   "severity_calibration": "lenient - only the four headline sentences reach Major; the hypothesised transverse exchange component is not assessed at all (G-08 marks the requirement Supported and stops), and device-2 replication, shell orientation and the phase-battery claim carry no severity.",
+   "other_errors": [
+    "None found that misread the paper. G-01 (main text says coupled Schrodinger-Poisson, SM solves Poisson with Thomas-Fermi charge) is a correct catch; B-05 (tunnelling device may lack EuS) matches the Fig. S4 legend.",
+    "E-05 and D-04 are marked Supported although their own summaries state the weakness (two points per gate; no retention or repeatability), so verdict and text disagree."
+   ],
+   "strengths": "Headline overclaims on the alpha correspondence and 'central role' are correctly identified, with the opposite h_ex trend and missing phase calculation noted; the Thomas-Fermi vs Schrodinger-Poisson wording catch is unique.",
+   "weaknesses": "Misses the unverified transverse exchange component entirely and treats the unsimulated device-2 reversal as Minor; too many 'Supported' verdicts whose summaries describe real gaps.",
+   "score": 5,
+   "rank": 3
+  },
+  "C": {
+   "real_found": [
+    "X2",
+    "X3",
+    "X4",
+    "X6"
+   ],
+   "real_missed": [],
+   "false_raised": [],
+   "overstated": [
+    {
+     "issue_id": "X1",
+     "note": "Major vs Minor"
+    },
+    {
+     "issue_id": "X8",
+     "note": "Major vs Minor"
+    }
+   ],
+   "understated": [],
+   "severity_calibration": "about right - Major is reserved for the interpretive chain (X2, X3, X4, X6) plus two headline wording points I rate Minor; device-2 statistics and the phase-battery claim are at Minor as I have them, and the shell-orientation inference is left without severity (I have Minor).",
+   "other_errors": [
+    "None found that misread the paper. B-01 ('correction is about three times the signal') checks out: 80 mT x sin(1 deg) = 1.40 mT = 3.0 periods of 0.46 mT = 6.1 pi against a ~2 pi excursion.",
+    "E-07 says the noncollinearity hypothesis is 'supported by neither citation'; this was not verified and Ref. [43] is by title a magnetic-texture study of such shells, so 'neither' may be too strong.",
+    "C-05 says Fig. S2 points have 'no uncertainty'; small error bars are drawn, though undefined in the caption."
+   ],
+   "strengths": "Finds all four Major problems and is the only review to rate the unsimulated device-2 reversal as the missing test of the model; also quantifies the size of the cross-talk correction relative to the signal and names the junction/lead mismatch alternative.",
+   "weaknesses": "Does not notice the Fig. 2c vs Fig. 3 excursion mismatch, gives the shell-orientation inference no severity, and puts the routine 'platform' closing sentence at Major.",
+   "score": 8,
+   "rank": 1
+  }
+ },
+ "ranking": [
+  "C",
+  "A",
+  "B"
+ ],
+ "comparison": "No review raised anything wrong, so the separation is in coverage and calibration of the four real Major problems (alpha correspondence, 'central role', hypothesised transverse exchange, unsimulated device 2). C raises all four at Major and keeps the replication and wording points lower; A raises three but puts nearly everything at Major and demotes the device-2 test, which blurs what the authors must fix; B catches only the two headline overclaims, never assesses the transverse-exchange hypothesis and marks several claims Supported while describing their gaps. A and C each add a verified independent check (A the Fig. 2c/Fig. 3 excursion mismatch, C the cross-talk correction being about three times the signal), which B largely lacks."
+}

@@ -1,0 +1,247 @@
+{
+ "paper": "arXiv:2609.16577v1 - Nonlinear Photocurrent Spectroscopy and Polarization-Tunable Shift Current in the Layered Semiconductor CuScP2S6",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The non-centrosymmetric (Cc) structure that the 2PA/BPVE interpretation depends on is not shown in the paper; it is imported from a conference abstract [3] and an unpublished dissertation [4], and the abstract of [3] itself calls CuScP2S6 centrosymmetric.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-03",
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-08",
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper presents no XRD refinement or SHG data of its own (Sec. II A only says the structure 'is probed'), yet the abstract says the work 'establish[es]' a non-centrosymmetric semiconductor; the OpenAlex abstract of Ref. [3] (doi 10.1364/cleo_at.2024.jth2a.1) reads 'Notable SHG signal from centrosymmetric CuScP2S6 is seen', so the only checkable cited source contradicts the Cc wording. Both A and B describe this correctly; SHG does hint at broken inversion, so it is a missing-evidence problem rather than a refutation.",
+   "evidence": "Sec. I p.1 ('space group Cc ... [3, 4]'), Sec. III C p.4, Abstract; Ref. [3] abstract via api.openalex.org",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The sub-gap photocurrent under fs excitation is called two-photon-absorption photocurrent without any intensity (quadratic power) dependence, and the data are divided by P as if the response were linear.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No power-dependence measurement of the 'the 2PA PR' signal is given anywhere, and combining Fig. 2a with the laser power in Fig. A5 gives a current that tracks P linearly between the peaks (PR ~0.3 nA/W at 5, 7.3 and 15 mW) rather than P^2; the paper itself reports sub-gap states at 1.3 and 2.0 eV and concedes the 1.15 eV feature may be 1PA. A (current barely changes with power at the peaks) and B (baseline scales linearly) both state it correctly.",
+   "evidence": "Fig. 2a (p.5), Fig. A5 (p.11), Sec. II E, Sec. III C p.4-5",
+   "checked_figure": true,
+   "recomputed": "I = PR x P: 1.19 eV (1042 nm, ~5 mW) 0.3 nA/W -> 1.5 pA; 1.26 eV (984 nm, ~7.3 mW) 0.3 -> 2.2 pA; 1.35 eV (918 nm, ~15 mW) 0.3 -> 4.5 pA; 1.45 eV (855 nm, ~31 mW) 0.45 -> 14 pA. Roughly I proportional to P (6x power -> ~9x current), not P^2 (would be ~38x)."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The narrow 'excitonic' peaks 1-3 (and 4-5) in the 2PA PR spectrum sit exactly at the minima/notches of the Ti:sapphire power spectrum used for normalization, so they are most likely a division artifact (a ~1 pA floor divided by a small power) and not exciton resonances.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04",
+     "C-05"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "Fig. A5 has power minima at about 1073, 1010 and 938 nm (1.155, 1.228, 1.322 eV) and shoulders near 880 and 820-830 nm, matching peaks 1-5 at 1.15, 1.23, 1.31, 1.40, 1.49 eV; the implied current at the three main peaks is 1.0-1.8 pA, no larger than between them, so the headline 'sub-band gap multiphoton excitonic transitions' does not stand as shown. A genuine 2PA resonance divided by P would give dips, not peaks, at power minima. Both reviews identify this correctly.",
+   "evidence": "Fig. 2a and Table II (p.5) against Fig. A5 linear and log panels (p.11), rendered at 300 dpi",
+   "checked_figure": true,
+   "recomputed": "Peak wavelengths 1239.84/E: 1.15 eV=1078 nm, 1.23=1008 nm, 1.31=946 nm, 1.40=886 nm, 1.49=832 nm. Power minima read from Fig. A5: ~1073 nm (0.45 mW), ~1010 nm (0.85 mW), ~938 nm (2.1 mW). Implied current: 3.0 nA/W x 0.45 mW = 1.35 pA; 1.15 x 0.85 = 0.98 pA; 0.85 x 2.1 = 1.8 pA; between peaks 0.3 x 5 = 1.5 pA and 0.3 x 7.3 = 2.2 pA. Power varies ~16x, current stays 1-2 pA."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The 85.4 meV peak spacing is said to 'correspond to the energy of the involved phonon modes', but 85.4 meV (689 cm^-1) exceeds the highest Raman mode shown, and as a spacing in two-photon transition energy it is 171 meV (1378 cm^-1).",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. A1 shows the highest modes (nu-PS3) at roughly 540-620 cm^-1 (<= 77 meV), so no lattice mode of this crystal has 85 meV, let alone the 171 meV that a phonon replica series in total 2PA energy would need; the 'phonon-mediated' statement in Sec. III C and the Conclusions is contradicted by the paper's own Raman data. Both reviews have the arithmetic right (A gives both 689 and 1378 cm^-1, B gives 170 meV); it is a secondary interpretation, so A's Major is better calibrated than B's Critical.",
+   "evidence": "Sec. III C p.5, Fig. 2c, Table II, Conclusions p.7; Raman spectrum Fig. A1 (p.7)",
+   "checked_figure": true,
+   "recomputed": "85.4 meV x 8.0655 cm^-1/meV = 688.8 cm^-1; 2 x 85.4 = 170.8 meV = 1378 cm^-1; top Raman band ~615 cm^-1 = 76 meV. Table II slope: (1.49-1.15)/4 = 85 meV."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The zero-bias photocurrent in one vertical graphite/CuScP2S6/graphite device is attributed to a bulk shift current (BPVE) although the sign changes and the linear-to-square-root power law do not distinguish it from the photovoltaic response of the two asymmetric Schottky junctions the paper itself reports, and no discriminating control (second device, thickness, spatial map, crystal-axis reference, calculation) is given.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01",
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-09",
+     "D-11"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 1c shows a strongly rectifying, hysteretic I-V and the schematic itself draws opposed J_Schottky at the two contacts, the Conclusions call the contacts 'back-to-back Schottky', and Fig. 3d's saturation to I~P^1/2 is a generic bimolecular-recombination signature seen in junction devices too; 'solid evidence' for BPVE and the title's 'shift current' therefore outrun pA-level data from a single device. The paper hedges with 'consistent with', and the polarization-controlled sign reversal is real evidence for some polarization-sensitive bulk response, so the conclusion is weakened rather than refuted; both reviews describe it accurately.",
+   "evidence": "Abstract; Sec. III D p.5-6; Fig. 3a-d (p.6); Fig. 1c schematic and I-V (p.3); Conclusions p.7",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The argument that the comparable magnitudes of the positive (6.6 nA/W at 3.21 eV) and negative (-5.7 nA/W at 3.88 eV) peaks make the spectral sign change hard to explain by Schottky-contact photocurrents is a non sequitur: two opposed junctions with wavelength-dependent absorption depth give exactly such a reversal.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In a 90 nm flake between two unequal graphite Schottky contacts, weakly absorbed light near the gap reaches both junctions while strongly absorbed UV light is deposited near the top one, so a sign flip with comparable magnitudes of either polarity is the expected junction behaviour; this sentence is the paper's only argument against the contact origin of the Fig. 3a sign change, and no absorption-depth estimate or contact-resolved measurement backs it. Both reviews state this correctly.",
+   "evidence": "Sec. III D p.6 (first paragraph); Fig. 3a (p.6) values read as ~+6.5 and ~-5.7 nA/W; Fig. 1c schematic (p.3)",
+   "checked_figure": true,
+   "recomputed": "Fig. 3a read-off: maximum ~+6.5 nA/W near 3.2 eV, zero crossing ~3.4 eV, minimum ~-5.7 nA/W near 3.9 eV; ratio |6.6/5.7| = 1.16."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The polarization-dependent sign change at 405 nm is attributed to the polarization-tunable phase-gradient term of the shift vector without a symmetry/tensor analysis or crystal-axis reference, and without excluding anisotropic absorption (linear dichroism) modulating the balance of the two junction photocurrents, which gives the same A + B cos(2 theta) form.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same sentence extracted, judged Partially Supported/Minor (not specific to the grad-k phi term); junction alternative carried under D-09"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Any second-order response and any dichroism-weighted junction current both give a 180-degree period, and theta in Fig. 3b is not tied to a crystal axis, so the specific assignment to the grad_k(phi) term is untested; but the paper only says 'consistent with', and a sign reversal via dichroism would need a large in-plane absorption anisotropy that neither review shows, so calling the statement Unsupported at Major (A) overstates it, while B's Minor is closer.",
+   "evidence": "Sec. III D p.6; Fig. 3b,c (p.6): fit swings between ~+2.5 and ~-0.7 nA/W",
+   "checked_figure": true,
+   "recomputed": "For point group m (Cc) at normal incidence J_z = s_zxx cos^2(theta) + s_zyy sin^2(theta) = A + B cos(2 theta); Fig. 3b gives A ~ (2.5-0.7)/2 = 0.9 nA/W, B ~ (2.5+0.7)/2 = 1.6 nA/W, a form shared by a dichroism-modulated junction current."
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The abstract's closing claim that the findings 'establish CuScP2S6 as a multi-functional platform for polarization-sensitive non-linear optoelectronics' outruns evidence from one lateral and one vertical device in which neither the nonlinear (2PA) nor the bulk origin is demonstrated.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The overclaim is real (single devices, pA-level currents, no replication, and the 2PA and shift-current attributions of I2-I6 are unproven), but it is a derivative wording problem fixed by toning down 'establish ... platform' once the underlying issues are addressed; rating it Major in its own right, as both A and B do, double-counts those issues.",
+   "evidence": "Abstract last sentence p.1; Conclusions p.7 ('candidate platform'); Figs. 2a, 3 (single devices)",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "Accuracy: all 8 issues A raises at Major/Critical are real; 6 are valid as stated and 2 (the dichroism alternative for the polarization sign change, and the 'platform' wording) are real but over-rated. Coverage: it misses no Major problem that B found, and it backs the key points with numbers (peaks at the laser-power minima, 689 cm^-1 vs ~615 cm^-1, Ref. [3] calling the crystal centrosymmetric). Calibration: good - one Critical for the normalization artifact, Major for the phonon mismatch - with mild inflation on E-05 and F-01.",
+  "B": "Accuracy: all 7 issues B raises at Major/Critical are real; 6 are valid and 1 (the 'platform' wording) is over-rated. Coverage: it has every Major problem A found, treating the polarization-specific alternative only at Minor (which I judge the better call), and it adds correct Minor catches A lacks (the reversed n-type Schottky inference, the undefined DB5 / mismatched peak ranges). Calibration: slightly hot in the 2PA section - three Criticals, including the 85 meV phonon mismatch that is a secondary, Major-level point.",
+  "ranking": [
+   [
+    "A",
+    "B"
+   ]
+  ],
+  "best": "tie",
+  "why": "Both reports find the same decisive problems (normalization artifact behind the 'excitonic' peaks, unproven 2PA, phonon-energy mismatch, unshown non-centrosymmetry, junction alternative to shift current) with correct arithmetic, and their small calibration differences (A over-rates the dichroism point, B over-rates the phonon point) offset each other."
+ },
+ "notes": "Figure values (Fig. 2a, 3a, 3b, A1, A5) were read by eye from rendered pages, so recomputed currents are good to roughly +/-20%. Ref. [4] (dissertation) and Ref. [2] were not checked; only the abstract of Ref. [3] was verified via OpenAlex. Whether the authors subtracted a dark-current baseline before normalizing the 2PA spectrum is not stated, which limits how firmly the artifact (I3) can be called proven rather than highly probable. Grading used only the one-line claim summaries in bundle.json, not the full review texts."
+}

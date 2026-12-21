@@ -1,0 +1,299 @@
+{
+ "paper": "2611.16679 - Sign changing pairing in single layer FeSe/SrTiO3 revealed by nonmagnetic impurity bound states (Zhang, Ge, Weinert, Li)",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The null Zeeman response (Fig. 1e-f at 4.3 K, plus 400 mK data in the SI) does not show 'unambiguously' that the dumbbell defects are nonmagnetic: the 4.3 K spectra cannot resolve the expected ~0.5 meV shift, and other magnetic scenarios (screened or quenched moment, anisotropic g, a moment not behaving as a free spin-1/2) are not excluded.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-06",
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 1e-f (4.3 K, 0.5 mV rms) has a resolution of ~1.8 meV against an expected 0.52 meV shift at 9 T, so the main-text data cannot carry the claim; the 400 mK series is SI-only and a null shift excludes only a free-moment Zeeman response. Fe vacancies are magnetic in the closely related KFe2Se2 (ref. 31), so the nonmagnetic premise, on which the whole sign-change argument rests, needs more than a null.",
+   "evidence": "p. 5 text; Fig. 1e-f (p. 16); Methods p. 11 (Vrms = 0.5 mV)",
+   "checked_figure": true,
+   "recomputed": "mu_B*B = 0.05788 meV/T * 9 T = 0.521 meV; g=2, S=1/2 gives a shift of 0.52 meV per spin branch and a 1.04 meV splitting. Thermal width at 4.3 K: 3.5*kB*T = 3.5*0.08617*4.3 = 1.30 meV; lock-in 0.5 mV rms adds ~2.5*0.5 = 1.2 meV; combined ~1.8 meV, i.e. more than three times the 0.52 meV shift. At 0.4 K, 3.5*kB*T = 0.12 meV."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The decisive 400 mK field-dependent spectra (and the 0.36 meV resolution calibration) are shown only in Supplementary Figs. S5-S6, not in the main text, and the modulation used at 400 mK is not stated.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-05",
+     "B-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "covered as Cannot Evaluate, Minor"
+   },
+   "B": {
+    "claims": [
+     "B-05",
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "The paper does supply this control (Supplementary Fig. S6); its absence from the reviewer's bundle is a limit of the review, not a flaw of the paper. What is fair is that the key control should be in the main text and that a 0.36 meV resolution is incompatible with the default 0.5 mV rms modulation, so the 400 mK settings need stating.",
+   "evidence": "p. 5 paragraph on 400 mK measurements; Methods p. 11",
+   "checked_figure": false,
+   "recomputed": "0.5 mV rms modulation alone broadens by ~1.2 meV (2.5*Vrms), larger than the claimed 0.36 meV; 0.36 meV requires Vrms of roughly 0.1 mV or less at 0.4 K."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The abstract says the absence of a field-induced shift or splitting is 'consistent with a sign-changing order parameter', but the field response speaks only to the magnetism of the defect, not to the sign of the gap.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The sentence is a compressed version of the chain 'nonmagnetic defect + in-gap state implies sign change' that the body spells out, and 'consistent with' is weak wording; it is a drafting fault in the abstract, and the substantive weakness is already captured by I1 and I5.",
+   "evidence": "Abstract p. 1 versus p. 5 and p. 7",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The spatial electron-hole asymmetry of the bound state (Fig. 2b-c) and its similarity to cuprate impurity resonances is taken as indicating unconventional pairing, although particle-hole spatial asymmetry is a generic property of impurity bound states, including Yu-Shiba-Rusinov states at magnetic impurities in s-wave superconductors.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-08",
+     "F-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The u(r) and v(r) components of any Bogoliubov bound state generally have different spatial profiles, so the two-fold versus four-fold contrast in Fig. 2b-c shows the state is a superconducting bound state, not that the gap changes sign; the paper uses it as one of its two pillars ('particularly their spatial electron-hole asymmetry').",
+   "evidence": "p. 6 ('similar to those of in d-wave cuprate superconductors ... indicating an unconventional pairing symmetry'), p. 7, Fig. 2",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The in-gap bound states at the dumbbell defects are presented as 'unambiguous evidence' for (or as 'strongly suggesting') a sign-changing gap, but this follows only if the defects are nonmagnetic, which is not established, and a magnetic-defect explanation in a sign-preserving state is not excluded.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-09",
+     "C-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-11",
+     "C-10"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "A deep in-gap state (-2.7 meV in an 11 meV gap, Fig. 1e) is the expected result for a nonmagnetic scatterer in a sign-changing state, so the reading is reasonable, but it is equally the expected YSR result if the Fe-site defect carries a moment, and the only discriminator is the null field response of I1. The conclusion is weakened and 'unambiguous' is not earned, but it is not refuted, so Major rather than Critical.",
+   "evidence": "p. 3 ('provides unambiguous evidence'), p. 7 ('strongly suggest'), Fig. 1e-f, Fig. 2",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The introduction's premise that in conventional superconductors only magnetic impurities produce bound states is stated without the qualification that strong (resonant) nonmagnetic scatterers can produce states in sign-preserving multiband or anisotropic s-wave states.",
+   "kind": "citation/prior-work",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "premise not extracted as a claim; C-11 only mentions incipient-band alternatives in passing"
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "For an isotropic sign-preserving gap, Anderson's theorem holds and nonmagnetic scatterers give at most states hugging the gap edge (anisotropic or unequal-gap s++ cases), not a state at -2.7 meV deep inside an 11 meV gap as in Fig. 1e; the textbook premise is therefore adequate for the deep states observed and the objection exaggerates the loophole, though it has some force for the type B state at -8.3 meV near the inner coherence peak.",
+   "evidence": "Introduction p. 2; p. 5 (bound-state energies -2.7 and -8.3 meV)",
+   "checked_figure": true,
+   "recomputed": "-2.7 meV / 11.1 meV = 0.24 of the smaller gap (deep in gap); -8.3 / 11.1 = 0.75 (near the edge)."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The phase-referenced DBS-QPI result (negative integrated signal at -4.4 meV, Fig. 5g and 5i) is taken as showing a sign-changing gap, but the negative signal is not separated from the real-space form factor of the bound state itself, there is no simulation or sign-preserving control, the method's prediction is model- and q-dependent, and the main text shows one defect.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-05",
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-07",
+     "E-03"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 5b-c show the +4.4 meV state as a four-lobe ring with a minimum at the centre and the -4.4 meV state as a single on-site peak; Fourier transforms of a ring and of a central peak differ in sign over a band of intermediate q, so cos(theta(-E) - theta(+E)) < 0 inside the 0.24-0.64 pi/a annulus can follow from the spatial asymmetry of I4 alone. The positive peak at +4.4 meV is guaranteed by Eq. (1), so only the negative lobe carries information, and replication is SI-only (S16-S17).",
+   "evidence": "Fig. 5b, 5c, 5g, 5i (p. 20); Eqs. (1)-(3) p. 11; p. 8-9",
+   "checked_figure": true,
+   "recomputed": "Eq. (1): g_pr(q,+E) = |g(q,+E)| >= 0 identically, so the 'pair of peaks' is one informative peak. Fig. 5i: integrated signal is negative across roughly -9 to 0 meV with minimum about -15 a.u. at -4.4 meV, and positive below about -10 meV."
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The integration annulus (0.24-0.64 pi/a) is said to be chosen so that inter- and intra-band 'large q' scattering is 'well covered', but it lies around the central q1 ring only and excludes the q2 and q3 features of Fig. 4f; which scattering channel the annulus contains is not argued.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "low",
+   "A": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-10"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "E-10 flags the window being quoted in three inconsistent units; E-07 mentions missing pocket assignment in passing; the coverage mismatch itself is not raised"
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "In Fig. 5e-h the circles enclose only the central feature while q2 and q3 in Fig. 4f sit near the Bragg-scale positions, so the 'large q' wording is wrong as written; but in the folded 2-Fe zone the two crossed electron pockets at each M point (Fig. 5j-k) scatter into each other at small q, so the annulus does contain the relevant sign-changing channel and the fault is in the explanation, not a fatal choice. 'Unsupported, Major' over-rates it.",
+   "evidence": "p. 9 ('the area is selected so that ...'), Fig. 4e-f (p. 19), Fig. 5e-h and 5j-k (p. 20)",
+   "checked_figure": true,
+   "recomputed": "The window is written as 0.24pi/a with a = Fe-Fe (p. 8), 0.24/a_Se without pi (p. 9) and 0.24pi/a_Se-Se (Fig. 5 caption); a_Fe-Fe = a_Se-Se/sqrt(2), so these differ by factors of sqrt(2) or pi."
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The Discussion concludes that 'the possibility of plain s-wave can be ruled out', which the bound-state and DBS-QPI evidence does not establish given I1, I5 and I7.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "'Ruled out' needs the nonmagnetic character and the QPI sign to be secure, and neither is (Fig. 1e-f resolution; Fig. 5 form-factor ambiguity); the data favour a sign-changing gap but do not exclude plain s-wave with magnetic Fe-site defects, and the statement contradicts ref. 13 without resolving the disagreement. The conclusion is over-strong rather than shown false, so Major.",
+   "evidence": "Discussion p. 10",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The abstract's closing claim of 'unambiguous evidence for a sign-changing pairing symmetry' overstates both the body's own wording ('strongly suggest', 'further support') and what the two lines of evidence can exclude.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-09",
+     "F-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The body says 'strongly suggest' (p. 7) and 'provide further support' (p. 3) while the abstract says 'unambiguous'; with the nonmagnetic premise resting on a null and the QPI on one main-text defect without a control, the evidence is suggestive, not unambiguous. This is the roll-up of I1, I5 and I7, and rating it Critical double-counts them.",
+   "evidence": "Abstract p. 1; p. 3; p. 7; p. 10",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "Raised 9 issues at Major; 7 hold up (6 valid, 1 valid_overstated) and 2 are only partly valid (F-01's 'resonant nonmagnetic scatterers do the same in s-wave' overstates the loophole for a state this deep in the gap; E-06's window objection is a wording fault rated Unsupported/Major). It missed no real Major problem that B found. Calibration is good: every headline overclaim is Major and Partially Supported, which matches a paper whose reading is plausible but not proven; it under-uses the 4.3 K resolution arithmetic, judging the null-shift claim Supported.",
+  "B": "Raised 8 issues at Major or Critical; 7 hold up (6 valid, 1 valid_overstated) and 1 is partly valid (B-05, the 400 mK data being in a supplement it could not see, is a reviewer limit rather than a Major paper flaw). It missed no real Major problem that A found, and has the sharper physics on the field test (4.3 K resolution versus the ~0.5 meV shift, no comparison with the expected response) and on the QPI method. Calibration is too harsh: four Critical/Unsupported ratings (C-11, E-07, F-02, F-04) for what is one chain of not-excluded alternatives, while the resolution point that drives them (B-03) is rated only Minor.",
+  "better": "A",
+  "why": "Both reports find the same real Major problems, so the choice rests on calibration: A's 'plausible but overclaimed, Major' matches the paper, whereas B's four Criticals would tell an editor the conclusions fail outright, which the evidence does not show; the margin is narrow because B's Zeeman-resolution analysis is the better piece of physics."
+ },
+ "notes": "The Supplementary Information (S1-S19) was not available, so the 400 mK field series (S6), the normal-state control (S9) and the QPI replications (S15-S17) could not be checked; I1, I2 and I7 are judged on the main text. Figures 1, 4 and 5 were rendered and inspected; Fig. 2 was judged from text and caption. No web lookups were made; statements about Anderson's theorem and YSR states are standard physics, and ref. 23/ref. 1 contents were not re-read. Issues I5, I9 and I10 are closely related (same underlying weakness expressed at three places in the paper) and could be merged into one; they are kept separate because each review extracted them as separate claims. Issues both reviews rated Minor or lower (swapped C2/C4 sentences, defect identity Fe vacancy versus Se_Fe, Tc from ref. 28, the ~1 meV figure attributed to ref. 31) are not listed."
+}

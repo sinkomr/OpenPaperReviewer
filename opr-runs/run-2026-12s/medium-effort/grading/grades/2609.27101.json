@@ -1,0 +1,250 @@
+{
+ "paper": "2609.27101 - Resonantly Enhanced Phonon Transport by Magnon Pumping in a Ferromagnetic/Piezoelectric Bilayer",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The stated VNA time gate (centre 145 ns, width 45 ns) is far too early to contain an acoustic pulse crossing a 4.2 mm delay line, so the gated S21 may not be the acoustic signal at all.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "For the 4.2 mm line (p. 3, Fig. 1a label) the transit time is about 0.8-1.1 us for any plausible SAW velocity; a gate spanning 122.5-167.5 ns corresponds to only ~0.5-0.85 mm of travel, so as stated it selects electromagnetic feedthrough rather than the delayed acoustic pulse. Could be a typo, but as written the acoustic nature of every later S21 feature is unestablished.",
+   "evidence": "p. 3 text lines on gate and delay-line length; Fig. 1a (4.2 mm label), Fig. 1b",
+   "checked_figure": true,
+   "recomputed": "4.2e-3 m / 3980 m/s = 1.06 us; 4.2e-3 / 5128 m/s (velocity implied by 0.3205 GHz x 16 um) = 0.82 us; gate end 167.5 ns x 3980 m/s = 0.67 mm, x 5128 m/s = 0.86 mm << 4.2 mm"
+  },
+  {
+   "issue_id": "I2",
+   "issue": "By the paper's own Kittel fit the 7th and 9th harmonics reach FMR at about 92 and 150 Oe, inside their plotted field windows in Fig. 4, yet show no peak, so the statement that the lower harmonics 'remain outside the resonance condition' is false and the frequency-selectivity argument fails.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05",
+     "D-06",
+     "D-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03",
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "With gamma = 2.8 GHz/kOe and 4piMeff = 6900 G the resonance fields are 92, 150 and 223 Oe for the 7th, 9th and 11th harmonics; Fig. 4 plots the 7th over ~30-125 Oe and the 9th over ~120-200 Oe, and even marks arrows at ~92 and ~150 Oe. The harmonic test therefore does not show selectivity by the FMR condition; the nulls at resonance are unexplained and, taken at face value, count against the stated mechanism, so the abstract's 'only the harmonic satisfying the FMR condition' conclusion does not stand.",
+   "evidence": "Kittel equation p. 5; p. 9 text; Fig. 4 (p. 9) trace ranges and arrow positions; Fig. 1b harmonic frequencies",
+   "checked_figure": true,
+   "recomputed": "f1 = 3.5255/11 = 0.3205 GHz; f7 = 2.2435, f9 = 2.8845 GHz. H = [-6900 + sqrt(6900^2 + 4 (f/gamma)^2)]/2: f7: (801.3)^2 = 6.420e5 -> H = (7083.6-6900)/2 = 91.8 Oe; f9: (1030.2)^2 = 1.0613e6 -> H = (7201.1-6900)/2 = 150.5 Oe; f11: (1259.1)^2 = 1.5853e6 -> H = (7345.2-6900)/2 = 222.6 Oe"
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The attribution to SAW-driven magnetoelastic FMR ('exclusively', 'direct fingerprint') rests on a single coincidence of one peak with the Kittel field at one frequency in one device, with no direct signature of magnetoelastic driving (field-angle dependence, dispersion tracking, power or thickness dependence).",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-01",
+     "D-02",
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05",
+     "C-01",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Only the 11th harmonic at 3.52 GHz shows a feature (Fig. 3c, Fig. 4), and its position at ~220 Oe matching 223 Oe is the sole evidence; the standard fingerprint of magnetoelastic driving (the angular symmetry of Refs. [1,2]) is not measured although an angle theta is defined in Fig. 1a and never specified. Because Fig. 3a spans only ~3.4-3.7 GHz on one passband, the 'follows the Kittel dispersion' statement is one point, not a dispersion.",
+   "evidence": "Abstract; p. 6-8; Fig. 1a, Fig. 3a-c, Fig. 4",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The 'highly localized' peak is used as proof of resonant magnetoelastic transfer and against electromagnetic origin, but the peak is roughly ten times narrower than the film's own FMR line and an electromagnetic FMR response would be localized at the same field, so localization discriminates nothing and the width is itself anomalous.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-01",
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01",
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2a shows an FMR dip at 3.52 GHz with a full width of roughly 100-130 Oe, whereas the Fig. 4 peak is flat-topped, ~10-15 Oe wide and returns abruptly to exactly zero; a SAW-driven FMR response should have a field width set by the FMR linewidth. The p. 8 sentence that localization 'would not be expected from purely electromagnetic coupling' is contradicted by Fig. 2a, which is exactly such an electromagnetic resonance at the same field. A stresses the width mismatch, B the non-discriminating logic; both are the same defect in the localization argument.",
+   "evidence": "Fig. 2a (p. 5), Fig. 4 (p. 9), p. 8 first paragraph",
+   "checked_figure": true,
+   "recomputed": "Fig. 2a dip half-depth points at about 150 and 280 Oe -> FWHM ~ 120 Oe; Fig. 4 peak base ~212-228 Oe -> ~12-16 Oe; ratio ~ 8-10"
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The bare-LiNbO3 reference only shows that the feature needs the Co-covered device; it cannot exclude electromagnetic crosstalk or direct inductive/capacitive FMR pickup mediated by the 4 x 4 mm conducting Co film, so 'cannot be attributed to ... electromagnetic crosstalk' and 'solely' are not demonstrated.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-08",
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02",
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Removing the film removes both the magnetoelastic channel and any film-mediated electromagnetic channel, so the Fig. 3a vs 3b comparison cannot separate them; a Co film with a non-magnetostrictive spacer, a non-magnetic metal film, or a time-domain trace showing the delayed pulse is needed. This is compounded by the gate-timing problem (I1).",
+   "evidence": "p. 6-7, Fig. 3a-c",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The claim of an efficient transfer of energy from magnons to propagating phonons (transmission gain at FMR, 'magnon pumping') has no supporting measurement or model: only a positive Delta-S21 is shown, with no energy balance, efficiency, phase information or independent magnon source, and against the absorption seen in prior SAW-FMR work.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-04",
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "The device is passive: the only drive is the SAW itself, so magnons excited by the SAW cannot return more acoustic power than they took, and Refs. [1,2,12] report absorption at FMR. A ~3.8 dB rise (Fig. 4) therefore needs either an interference/crosstalk explanation or an external magnon pump, neither of which is discussed; the title and abstract conclusion of magnon-to-phonon energy transfer is not established by the data. No efficiency is ever quantified despite the word 'efficient'.",
+   "evidence": "Abstract; p. 7 ('transfers energy back'); p. 10; Fig. 3c, Fig. 4; OpenAlex abstract of Ref. [12] ('phonons can be absorbed strongly through resonant magnon-phonon coupling')",
+   "checked_figure": true,
+   "recomputed": "3.8 dB -> power ratio 10^(0.38) = 2.4 if a true log ratio; no source for this extra power in a passive delay line"
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The priority and gap claims ('first experimental observation', evidence 'remains elusive', 'unlike previous studies') misrepresent prior work: the paper's own Refs. [1], [2], [4], [12] already study how SAW-driven FMR changes SAW transmission in ferromagnet/LiNbO3 bilayers.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01",
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Ref. [12] (Zhao et al., Phys. Rev. Applied 13, 054032, 'Phonon Transport Controlled by Ferromagnetic Resonance') and Ref. [1] measure FMR-dependent SAW transmission in Ni/LiNbO3, so the statement on p. 2 that this influence 'has not yet been experimentally established' is false. The narrower point that [12] already shows transmission increases (both reviews assert this) could not be confirmed from the abstract, which speaks of absorption and line shapes; that part is plausible but unverified, and A's flat 'Contradicted' on 'first' is slightly firmer than I could check.",
+   "evidence": "p. 2 lines 63-72; reference list [1],[12]; api.openalex.org record for doi 10.1103/PhysRevApplied.13.054032",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The concluding significance claims ('new paradigm for manipulating phononic energy flow', 'directly demonstrates ... active control') are unsupported rhetoric given a single S21 feature and existing prior work.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The objection is correct but is a consequence of I6 and I7 rather than an independent flaw; inflated concluding language on p. 10 is a wording fix once the underlying issues are addressed, so Major double-counts.",
+   "evidence": "p. 10 second paragraph",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "All 8 of A's Major/Critical issues are real (7 valid, 1 valid but over-rated: the 'new paradigm' wording). Coverage is complete relative to B: it misses no Major problem that B found, and it adds useful Minor points (Kittel curve is extrapolated below the lowest measured FMR point at 3.5 GHz; Delta-S21 peak height differs between Fig. 3c and Fig. 4). Calibration is the better of the two: it rates the harmonic contradiction and the unsupported magnon-to-phonon energy-transfer claim Critical, which matches my reading, though splitting the harmonic problem into two Critical claims plus E-03 at Major is mild inflation, and its statement that Ref. [12] reports increased transmission is firmer than I could verify.",
+  "B": "All 8 of B's Major/Critical issues are real (7 valid, 1 valid but over-rated, the same 'new paradigm' item). Coverage is also complete: every Major problem A found is in B, and B states two points more sharply (E-01: the paper's own electromagnetic FMR is just as localized; E-04: the sign of the effect contradicts the absorption in Refs. [1],[12]). Calibration is slightly low: it rates the two conclusion-breaking problems (lower harmonics do satisfy the Kittel condition; no evidence for energy transfer) only Major and 'Partially Supported', leaving the report with no Critical finding, and it marks C-03 ('originates exclusively from the ferromagnetic layer') Supported while E-02 argues the opposite caveat.",
+  "better": "A",
+  "why": "Both reports find the same eight substantive problems with no false positives, but A correctly flags the failed harmonic-selectivity test and the unsupported energy-transfer headline as Critical, which gives an editor the right bottom line; the margin is small."
+ },
+ "notes": "No supplement exists; all figures (1-4) were rendered and inspected. Fig. 2a linewidth and Fig. 4 trace ranges were read by eye from 110 dpi renders, so widths are approximate (+/- 20%). The claim that Ref. [12] already reports transmission peaks/increases could not be checked beyond its abstract (which describes absorption and line shapes). I3 and I4 overlap in A's claims (D-01, D-03 carry both the single-coincidence and the width arguments); they were kept separate because B raises them in distinct claims, hence medium match confidence. Both reviews also raise, at Minor only, the geometry inconsistency (4 mm film + 2 x 1 mm gaps vs 4.2 mm line), the implied 5.1 km/s velocity (0.3205 GHz x 16 um) versus ~3.98 km/s for Rayleigh waves on 128 YX LiNbO3, and the ill-defined Delta-S21 in dB; these are real and were not listed because neither review rated them Major, though the velocity and Delta-S21 definition arguably deserve more weight than either gave."
+}

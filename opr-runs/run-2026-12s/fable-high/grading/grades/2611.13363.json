@@ -1,0 +1,397 @@
+{
+ "paper": "2611.13363",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "'Minimal electron thermalization' is not demonstrated: it rests on a fixed, by-eye BSE electron cutoff (2.0 eV at Re, 3.1 eV at Se), cannot exclude cooling within the time resolution, and the Se electron feature itself decays with a fitted 0.8 ps 'thermalization' constant.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-05",
+     "C-04",
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05",
+     "D-04",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3d shows the 59.3 eV electron bleach relaxing from about -2.5 to -1.35 x10^-4 with tau = 0.8 +/- 0.4 ps, which the caption calls electron thermalization while the text says there is 'little to no electron thermalization'; the two edges also need different electron cutoffs (2.0 vs 3.1 eV) chosen from a four-value grid. Both reviews describe this correctly; A adds the amplitude-loss number, B rates the Fig. 3d contradiction only Minor (D-04) but raises the core problem at Major.",
+   "evidence": "Main text pp. 6-9; Fig. 2b caption; Fig. 3d (p. 7); SI Note 4.B",
+   "checked_figure": true,
+   "recomputed": "Fig. 3d electron trace: (2.5-1.35)/2.5 = 0.46, i.e. ~46% amplitude loss with tau 0.8 ps. With Eg = 1.2 eV, Ee = 2.0 eV means electrons up to 0.8 eV above the CBM at Re but Ee = 3.1 eV means 1.9 eV above the CBM at Se."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "Flat conduction bands are 'inferred'/'confirmed' from the absence of resolved electron cooling, but that absence has other explanations (sub-resolution cooling, weak spectral sensitivity, high-density bottleneck) and flat CBs are an input from DFT, not a measured result.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The abstract/summary say 'we infer the existence of flat conduction bands' and the Introduction says 'confirm'; the only basis is an unchanged electron cutoff in a state-filling model that ignores carrier density, and the paper itself concedes electron redistribution 'can only be weakly distinguished at the Se edge'. Both reviews state this accurately.",
+   "evidence": "Abstract; Introduction p. 2; p. 9 first paragraph; summary p. 11",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "Electron localization and 'VBs much more dispersive/delocalized than CBs' (and the title's 'Hole Transport and Electron Localization') are asserted without any real-space, transport or dispersion measurement.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-06",
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Nothing in Figs. 2-4 measures localization, transport or band dispersion; the asymmetry between electron and hole kinetics is an energy-relaxation observation at ~4x10^21 cm^-3. B adds a correct literature point: ref. 40 (in the reference list, not used in the text) reports ARPES valence-band width collapsing to ~10-20 meV at 300 K, which is in tension with 'much more dispersive VBs'; A instead notes the Se electron feature decays like the hole features.",
+   "evidence": "Title; p. 11 'Our consensus...' paragraph; ref. 40 abstract checked via OpenAlex (bandwidth 120 +/- 30 meV at 70 K falling to ~10-20 meV at 300 K)",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "Re-to-Se hot-hole transfer is not isolated: it rests on a shared ~0.8 ps timescale and DFT orbital weights, while the Se hole signal does not actually grow.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-02",
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03",
+     "E-02",
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Fig. 3d the 56.5 eV (3d5/2->VB) hole feature falls from ~2.1 to ~1.0 while the 57.5 eV (3d3/2->VB) feature rises from ~0.25 to ~1.0 x10^-4, so the two spin-orbit partners move oppositely and their sum does not increase; the paper itself says thermalization is merely 'equivalent to' transfer via Fig. 1c orbital character. A states this with the numbers (which I reproduce); B makes the same point more generally (common time scales, coarse cutoffs, opposite replica trends in E-02).",
+   "evidence": "Fig. 3d and Fig. 3a (p. 7); p. 9 paragraphs 2-3; Fig. 2d",
+   "checked_figure": true,
+   "recomputed": "Se hole-assigned signal from Fig. 3d: early 2.1 + 0.25 = 2.35 x10^-4; late 1.0 + 1.0 = 2.0 x10^-4 (no net growth). Time constants 0.9 +/- 0.2, 0.7 +/- 0.3 (Se) vs 0.8 +/- 0.2 ps (Re) are indistinguishable but do not by themselves show transfer."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "'Hot holes occur predominantly at Re sites' rests on a 0.6 eV difference in best-match BSE hole cutoff (3.1 eV at Re vs 2.5 eV at Se), which is a single step of a four-value grid chosen by eye in a model that carries no carrier density.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same objection (one-step difference on coarse grid, by eye), rated Minor / Partially Supported"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "The modelled cutoffs are 3.1, 2.5, 2.0, 1.5 eV, so 0.6 eV is one grid step, there is no goodness-of-fit, and the Re 0.07 ps theory lineout misses the measured lower peak by ~1 eV (Fig. 2b); a cutoff depth also is not a population share. The objection is correct in both reviews; as a stand-alone item it is a supporting-argument weakness whose consequence is already carried by the hole-transfer issue, so A's Major/Unsupported is a notch high and B's Minor is closer.",
+   "evidence": "p. 9 paragraph 2; Fig. 2b/2c and Fig. 3b/3c captions; SI Note 4.B ('does not account for carrier density')",
+   "checked_figure": true,
+   "recomputed": "3.1 - 2.5 = 0.6 eV = one step of the grid {3.1, 2.5, 2.0, 1.5} eV."
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The SVD-based decomposition into hole, electron, band-gap (and phonon) contributions is asserted rather than demonstrated: a single fixed-shape SVD component cannot represent a thermalization shift, components 2 and 3 are shown only as an unspecified weighted average ten times weaker, and band-gap/phonon terms are shown only at Re.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-07",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-01",
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. S2a shows component 1 as one spectral shape scaled in time that also contains the ~47.5 eV negative (electron-assigned) bleach, so it is neither 'hole thermalization' nor hole-only; SI Note 3 assigns labels by statement and gives no weights for the component 2+3 average, and no SVD is done at the Se edge. Both reviews identify this; A rates the component labelling itself Major (B-07) while B rates it Minor (C-07) but carries the same point at Major in G-01.",
+   "evidence": "SI Note 3 and Fig. S2 (p. 17); main text p. 7; abstract sentence 5",
+   "checked_figure": true,
+   "recomputed": "Fig. S2: component 1 peaks at ~12 x10^-4; components 2+3 peak at ~5 x10^-5 and -8 x10^-5, i.e. roughly 15-25x smaller."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "Band-gap renormalization 'observed around ~46.5 eV' has no supporting calculation or measured edge shift; it is a label on a ~10x weaker derivative-like SVD residual, and the cited source does not support a BGR red shift.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The BSE model contains no BGR term and already produces a state-filling peak at ~46 eV (Fig. 2c top); the residual in Fig. S2b (positive ~44.7 eV, negative ~46.5 eV) is what two fixed peaks with different decay rates would leave, and Fig. 2a marks 'BGR' on a positive feature where the residual is negative. A's remark that ref. 35 reports blue shifts in ZnO from screening of core-exciton binding is confirmed by its abstract; B's sign/state-filling conflict is also correct.",
+   "evidence": "Main text p. 7; Fig. 2a, 2c; Fig. S2b (p. 17); ref. 35 abstract checked via OpenAlex (ZnO, blue shift, no BGR)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The stated oscillation period of 270 fs (3.6 THz) is contradicted by the paper's own fit curve in Fig. 4a, which has a ~0.55 ps period (~1.8 THz); the 3.6 THz FFT maximum is a single bin on a ~0.5 THz grid.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Reading the dashed red fit in Fig. 4a at 300 dpi, maxima fall at about 0.05, 0.60, 1.15 and 1.70 ps and minima at about 0.33, 0.88 and 1.43 ps, so the plotted fit has a 0.55 ps period, twice the stated 270 fs; the raw data maxima (0.21, 0.63, 1.18, 1.67 ps) also repeat at ~0.5 ps. Both reviews report this correctly and with the same number.",
+   "evidence": "Fig. 4a and 4b (p. 10), rendered at 300 dpi; Fig. 4 caption; p. 10 text",
+   "checked_figure": true,
+   "recomputed": "Fit maxima spacing: (1.70 - 0.05)/3 = 0.55 ps -> 1/0.55 ps = 1.8 THz. Stated: 1/270 fs = 3.70 THz (3.6 THz corresponds to 278 fs). A ~2 ps post-zero window gives FFT bin spacing ~0.5 THz, matching the vertex spacing in Fig. 4b."
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The assignment of the oscillation to the in-plane cluster-twisting mode is not specific: it relies on a quoted 1.69-5.25 THz range that contains both 1.8 and 3.6 THz and on no mode calculation.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same objection (window too wide to identify a mode), rated Minor / Partially Supported"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Ref. 18's abstract does report synchronized intralayer twisting coherent phonons, so the mode family is a reasonable candidate, but a 3.5-THz-wide range cannot pick a mode and the frequency itself is in doubt by a factor of two (previous issue). The objection is right in both reviews; because the damage comes mainly from the period inconsistency already counted, B's Minor / Partially Supported is the better-calibrated rating and A's Unsupported / Major is somewhat high.",
+   "evidence": "p. 10 text; Fig. 4b, 4c; ref. 18 abstract checked via OpenAlex (three coherent phonon types, no frequencies in abstract)",
+   "checked_figure": true,
+   "recomputed": "5.25 - 1.69 = 3.56 THz window; both 1.8 THz (fit) and 3.6 THz (text) lie inside it."
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The 'cosine character at t0' used to assign DECP over ISRS is unsupported: no phase, time-zero uncertainty or instrument response is reported, and the delay step is about a quarter of the stated period.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4a is sampled at ~70 fs steps, the caption calls the fit a 'sine function', the first data maximum is at ~0.21 ps rather than at t0, and the fitted curve has the wrong period, so cosine vs sine (a 67 fs shift for a 270 fs period) cannot be decided. Both reviews make the same, correct argument.",
+   "evidence": "Fig. 4a (p. 10) and caption; p. 10 text",
+   "checked_figure": true,
+   "recomputed": "Quarter period of 270 fs = 67.5 fs, about one sampling step (~70 fs); a +/- half-step t0 uncertainty (+/-35 fs) is +/-47 degrees of phase."
+  },
+  {
+   "issue_id": "I11",
+   "issue": "'Hole-mediated' DECP is inferred from the oscillation being 'only present in the positive absorption signal', but only one 0.4 eV window is analysed and Fig. 2a shows modulation of the bleach as well.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Only the 45.9-46.3 eV trace is shown (a window the paper itself labels BGR rather than the 44-45 eV hole feature); in the Fig. 2a map the ~47.5 eV bleach deepens at ~0.4 and ~0.9 ps and horizontal striping spans the whole 40-49 eV range, so absence elsewhere is not shown and common-mode intensity noise is not excluded. A points to the bleach modulation in Fig. 2a explicitly; B makes the single-window/no energy-resolved-analysis point; both are correct.",
+   "evidence": "Fig. 2a (p. 5); Fig. 4a (p. 10); p. 10 text",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I12",
+   "issue": "The headline observation of phonon oscillations driven by hole-mediated displacive excitation rests on a marginal modulation (about three cycles in one window, amplitude comparable to the pre-zero scatter, no error analysis), so frequency, displacive origin and hole mediation are all unestablished.",
+   "kind": "statistics/replication",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Fig. 4a the post-zero signal swings between roughly 6.5 and 10 x10^-4 over ~1.9 ps while the pre-zero points scatter between about -1.0 and +0.8 x10^-4, and no repeat scans, error bars or residuals are given; the abstract sentence is therefore a roll-up of the three preceding unsupported steps. Both reviews say so; A quantifies the signal-to-scatter ratio.",
+   "evidence": "Fig. 4a, 4b (p. 10); abstract sentence 7",
+   "checked_figure": true,
+   "recomputed": "Oscillation swing ~ +/-1.4 x10^-4 (2.8 peak-to-peak) vs pre-zero spread ~1.8 x10^-4: ratio ~1.6, as A states."
+  },
+  {
+   "issue_id": "I13",
+   "issue": "No measurement links the ~0.8 ps hole relaxation/transfer to the coherent oscillation, so 'photodynamics are dominated by charge transfer between metallic sites which drives phonon coupling' (and the closing energy-transfer statement) is unsupported; a 0.8 ps force rise is also too slow to launch a 1.8-3.6 THz mode displacively with cosine phase.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "F-01",
+     "F-07"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-02",
+     "F-06",
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper shows a 0.8 ps kinetic (Figs. 2d, 3d) and, separately, an oscillation (Fig. 4a) with no experiment connecting them, 'metallic sites' is undefined, and nothing supports phonons 'facilitating energy transfer towards adjacent interclusters'. A's driven-oscillator argument checks out (a force rising with tau = 0.8 ps gives 6-11% of the step-response amplitude and a sine-like phase, contradicting the paper's own cosine/DECP claim); B raises the same lack of support without the calculation. Critical is one notch high for an interpretive synthesis sentence, but the objection itself is fully valid.",
+   "evidence": "Abstract sentence 8; p. 10 mechanism paragraph; p. 11 first paragraph; Figs. 2d, 3d, 4a",
+   "checked_figure": true,
+   "recomputed": "Oscillator driven by F(t) ~ 1 - exp(-t/tau): oscillating amplitude / step amplitude = 1/sqrt(1 + (omega*tau)^2). tau = 0.8 ps: f = 1.8 THz -> omega*tau = 9.05 -> 0.110; f = 3.6 THz -> omega*tau = 18.10 -> 0.055. Sine coefficient / cosine coefficient = omega*tau >> 1, i.e. sine-like phase."
+  }
+ ],
+ "compare": {
+  "A": "All 13 of A's Major/Critical issues are real problems (13 valid). Coverage is complete: it raises every Major problem B found, and backs them with checks that I could reproduce (Se hole signal 2.35 -> 2.0 x10^-4, 46% decay of the Se electron feature, fit period 0.55 ps, driven-oscillator estimate, bleach modulation in Fig. 2a, ref. 35 reporting blue shifts). Calibration runs slightly hot: the single Critical (F-01) is Major in my view, and two items (hot holes predominantly at Re; mode assignment) are Minor-level corollaries of issues it already rates Major.",
+  "B": "All 11 of B's Major issues are real (11 valid), and it also covers the two remaining issues at Minor, which is where I place them, so it misses no real Major problem that A found. Severity calibration is the better of the two, and it adds one correct literature point A lacks (ref. 40: valence-band width ~10-20 meV at 300 K, undercutting 'more dispersive VBs') plus the title overreach. Its arguments are terser and less quantitative: it does not note that the Se hole signal fails to grow, that the bleach is also modulated, or the timescale mismatch between 0.8 ps transfer and a displacive launch, and it accepts the ~45 eV 'blueshift' as Supported although Fig. 2b looks like two fixed features with different decays.",
+  "ranking": [
+   [
+    "A"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "best": "A",
+  "why": "The two reports find the same set of real Major problems, but A supports them with more specific, reproducible quantitative evidence, which outweighs its mild over-rating of three items; the margin is small."
+ },
+ "notes": "Both reviews are highly concordant; the ranking margin is narrow. Figure values were read by eye from rendered pages (Fig. 2, 3d, 4a/b, S2), so numbers are approximate. Three cited references (18, 35, 40) were checked at abstract level only via OpenAlex; claims about the content of ref. 39 and the frequencies in ref. 18 could not be verified. The split between closely related issues (I1/I2/I3 on the electron side; I8-I13 on the phonon side) is a judgement call; both reviews raise almost all of them either way."
+}

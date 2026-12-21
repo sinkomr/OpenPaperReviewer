@@ -1,0 +1,472 @@
+{
+ "paper": "2611.30748 Two-dimensional Thyristor",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The headline V_BO ~183 V and dV ~175 V come from a single champion device (Fig. 1d) while the paper's own statistics at CG = 0 V (Fig. 2d) give V_BO of roughly 45-86 V and dV of roughly 19-66 V, yet abstract and conclusion state them as the device values.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "B-02/B-03 judged Supported; B-04 flags the conclusion presenting the maximum device as typical, at Minor"
+   },
+   "B": {
+    "claims": [
+     "B-01",
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Real: Fig. 2d box plot has median V_BO ~68 V (range ~45-86 V), so 183 V is an outlier ~2.7x the median. But p. 4 says '~183V (maximum)' and the statistics are shown, so this is a wording fix for abstract/conclusion (champion vs typical), not a Major flaw as B rates it; A's Minor is the better calibration.",
+   "evidence": "Fig. 1d (p. 4), Fig. 2d (p. 6), text p. 4 '(maximum)', Conclusion p. 10",
+   "checked_figure": true,
+   "recomputed": "183/68 = 2.7; 175/46 = 3.8 (medians read from Fig. 2d)"
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The 'critical electric field ~1 MV/cm' is V_BO divided by a ~1 um depletion width taken from an unshown zero-bias KPFM profile: the paper's own inputs give 1.8 MV/cm, and a zero-bias width is not the distance over which 183 V drops at breakover.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-05",
+     "A-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04",
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "183 V over 1 um is 1.83 MV/cm, not ~1; with the typical devices (45-86 V) it is 0.45-0.86 MV/cm. The 1 um width comes from a KPFM measurement (70 mV contrast, no data shown) at equilibrium and cannot be the space-charge width at 183 V reverse bias on J2, so the abstract number is a mean field with an unsupported length, not a critical field. Both A and B state this correctly (A gives 1.8, B gives the 0.45-1.8 range).",
+   "evidence": "p. 5 'ECritical=VBO/WDepletion ... ~1MV/cm', 'depletion region width at J2 ... ~1um'; Abstract",
+   "checked_figure": false,
+   "recomputed": "183 V / 1e-4 cm = 1.83e6 V/cm; 45 V/1e-4 cm = 0.45 MV/cm; 68 V/1e-4 cm = 0.68 MV/cm; 86 V -> 0.86 MV/cm"
+  },
+  {
+   "issue_id": "I3",
+   "issue": "Avalanche multiplication at J2 is said to be 'evidenced from the exponential increase of IAK with photo-illumination', but no such plot exists; the only photocurrent data (Fig. 1e) is a map up to ~4 V, far below breakover, showing collection at one junction rather than gain.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 1e's voltage axis runs only to ~3.9 V with I_AK up to 0.14 uA and no power or bias dependence that could be called exponential; a localized photocurrent shows where the field is, not multiplication. One of the three stated pillars for avalanche therefore has no data in the main text.",
+   "evidence": "Fig. 1e (p. 4); p. 5 first sentence of second paragraph",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The impact-ionization index n = 32 (abstract, Fig. 1f) is fitted over ln(V) = 2.85-3.18, i.e. ~17-24 V, which cannot be the Fig. 1d device (blocking branch ~30-183 V) that the caption attributes it to, and the multiplication factor M and its baseline are not defined.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 1f x-axis spans ln(V_AK) 2.8-3.2 with the rise between 2.85 and ~2.95 and saturation at 0 above, i.e. a 'breakdown' at ~19 V, whereas Fig. 1d breaks over at 183 V (ln = 5.2). The caption says 'n=32 for Fig. d', so the headline number is not tied to the device it is claimed for. A (17-19 V rising part) and B (17-24 V full range) both read the axis correctly.",
+   "evidence": "Fig. 1f and Fig. 1d with caption (p. 4); p. 5",
+   "checked_figure": true,
+   "recomputed": "exp(2.85) = 17.3 V; exp(2.95) = 19.1 V; exp(3.18) = 24.0 V; ln(183) = 5.21; slope ~ 3.6/0.10 ~ 36, consistent with the quoted 32"
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The conclusion that n ~ 32 demonstrates avalanche multiplication that 'outperforms that of conventional semiconductors' has no comparison data in the main text, and the Miller exponent n measures the sharpness of the onset, not multiplication efficiency.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "In M = 1/(1-(V/V_BD)^n) a large n only means M stays ~1 until V is very close to V_BD; it is not a figure of merit for gain, and no table of comparison values appears in the main text (refs 39-45 are cited only in the reference list). Correct objection in both reviews, but it is a derivative overclaim of the n = 32 issue and is fixed by deleting a sentence, so Major is somewhat high for both.",
+   "evidence": "Conclusion pp. 10-11; p. 9 'comparison of different material-based thyristor's performance metrics'",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The overall claim that gate, temperature and photocurrent data 'validate the avalanche mechanism' at J2 as the trigger is not established: the photocurrent map is at <4 V, the n = 32 fit is not tied to the device, and only the positive temperature coefficient of V_BO in one device (Fig. 1g) is consistent with impact ionization.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-10",
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-01",
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 1g does show V_BO rising from ~29 V to ~71 V between 21 and 120 C at CG = 0 V, which fits avalanche, but it is one device, measured in ambient, and the other two lines of evidence fail (Fig. 1e, Fig. 1f). 'Validated' is too strong; avalanche is plausible but not isolated from other triggers (punch-through, leakage-driven gain rise). Both reviews give the partial credit correctly.",
+   "evidence": "Fig. 1e, 1f, 1g (p. 4); p. 5; Conclusion p. 10",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "Thyristor action (regenerative p-n-p/n-p-n feedback, bistability) is inferred from the S-shaped current-sourced I-V alone: no segment gains, no two stable states at a fixed bias with triggered switching between them, so 'canonical thyristor behavior' is not separated from other snapback mechanisms.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-08",
+     "D-08",
+     "G-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-06",
+     "C-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Every I-V in Figs. 1d, 1g, 2a, 2c, 2f, 2h, 2i, 3a, 4b is a current-source sweep, which traces an S-type curve for any current-controlled negative-differential-resistance device; nothing shows the transistor gains or a voltage-biased two-state measurement. The data are consistent with a thyristor in a p-n-p-n structure, so 'Partially Supported' (both reviews for the headline claim) is the right verdict; A's separate 'Unsupported' for the regenerative sentence is slightly harsh but the same point.",
+   "evidence": "pp. 4-5 mechanism paragraphs; Figs. 1d, 2a, 2i; Methods 'current source mode'",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "No single-junction (p-n) or three-layer control device is measured under the same current-sourced, high-voltage conditions, so the statement that the multijunction architecture, 'unlike single-junction 2D diodes', is what produces the snapback is not tested.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "G-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper only states (p. 3) that the single MoSe2-WSe2 junction rectifies, with no data and no high-bias sweep; single lateral TMD junctions and FETs can themselves show avalanche snapback (ref. 36, 45 concern exactly this), so the control is needed to attribute the switching to the four-layer structure.",
+   "evidence": "Abstract; p. 3 'transfer characteristics across the MoSe2-WSe2 junction show rectification'",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The ON-state voltage is a current-independent ~17-32 V in most CG = 0 V devices (Fig. 2d median V_H ~23 V, Fig. 4b dark ~32 V), far above the ~1-3 V that two forward-biased junctions can drop, which conflicts with the stated picture that J2 collapses and conduction is sustained 'primarily through' J1 and J3.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "B-05 quotes V_H 17-28 V only to object to the word 'ultralow' (Minor); D-01 judged Supported"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The observation is real and unexplained by the paper: vertical ON branches sit at ~19 V (Fig. 2a/3a), ~32 V (Fig. 4b dark) and 17-28 V (Fig. 2d). But it does not by itself contradict thyristor action: in a lateral device with micrometre-long bases and short ambipolar diffusion length the conductivity-modulated drift drop is current-independent and can be many volts, and other panels (Fig. 1d ~5-8 V, 2c ~4 V, 2h ~1.6 V, 2i ~2 V) show low ON voltages, so 'most panels' and the implied refutation are overstated. The paper should explain the holding voltage; conclusions survive.",
+   "evidence": "Fig. 2a, 2c, 2d, 2h, 2i (p. 6); Fig. 3a (p. 8); Fig. 4b (p. 10); p. 5 ON-state paragraph",
+   "checked_figure": true,
+   "recomputed": "High-injection mid-region drop ~ (3*pi*kT/8q)*exp(d/La): for d/La = 6, 0.030 V * 403 ~ 12 V, independent of current; two junctions with ~1.5 eV gaps give <= ~3 V"
+  },
+  {
+   "issue_id": "I10",
+   "issue": "Gate-triggered latching is not demonstrated: in the pulsed-gate experiment of Fig. 2c the traces for CG = 0, 1 and 2 V coincide, so the gate pulse has no visible effect, and no time trace shows the device being turned on by a gate pulse and staying on after its removal.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2c: the three curves overlap completely (breakover ~18 V at ~0.1 nA, ON branch ~4 V), including CG = 0 V, i.e. no gate pulse at all; the 'latching' is just the current-sourced S-curve. Both reviews identify this exactly. Latching is an abstract-level claim, so A's Critical is defensible but at the upper edge (snapback and tunability survive); B's Major matches my rating, though B's credit for 'hysteretic persistence' is generous.",
+   "evidence": "Fig. 2c and inset timing diagram (p. 6); p. 7 'establishing successful latching'",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The latching and holding currents in Fig. 2h (I_L = 5 nA, I_H = 3.2 nA) are two marks on a single upward current sweep; the gate-removal and decreasing-current measurements that the text describes for defining them are not shown.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "claim extracted (D-04), judged Supported"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 2h is one S-curve from 0 to 10 nA; 3.2 nA is where the ON branch turns vertical at ~1.9 V and 5 nA a point higher on the same branch, while the minimum ON-branch current on the trace is ~2.5 nA, so I_L > I_H is not a measured result. A is right and B accepted the labels at face value; the consequence is confined to a secondary 'consistent with conventional thyristors' statement (the latching problem itself is the previous issue), so Minor rather than A's Major.",
+   "evidence": "Fig. 2h and inset (p. 6); p. 7",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I12",
+   "issue": "Fig. 2i, cited as a dual-sweep hysteresis loop showing the device held ON under CG > 0 V, shows a single S-shaped trace with no distinguishable reverse sweep, and its ~50 V breakover at CG = 8 V disagrees with Fig. 2a (~23 V) and the Fig. 2e distribution (~7-23 V) at the same gate voltage.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "claim extracted (D-05), judged Supported ('the loop ... shows the ON state held on the reverse sweep')"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The linear and log panels of Fig. 2i show one blocking branch rising to ~10 nA at 50 V and one return branch to ~2 V that then rises to 0.5 uA: the ordinary current-sourced S-curve, not a forward/reverse loop, and in current-source mode lowering I below the holding current necessarily returns to the lower branch. This is the only 'hysteresis' evidence for the abstract's bistability claim, and the 50 V breakover lies outside the paper's own CG = 8 V statistics. A reads the panel correctly; B misreads the S-curve as a loop.",
+   "evidence": "Fig. 2i with log inset, Fig. 2a, Fig. 2e (p. 6); pp. 7-8",
+   "checked_figure": true,
+   "recomputed": "Fig. 2a CG = 8 V trace ends at ~23 V; Fig. 2e CG = 8 V box spans ~7-23 V; Fig. 2i reaches 50 V"
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The ON-state (conducting) branches of the gate series (Fig. 2a), the slew-rate series (Fig. 2f) and the temperature series at CG = +2 V (Fig. 3a) sit at the same five voltages to within ~0.2 V, which is implausible for three different experiments and undermines the claimed V_H trends with gate, sweep rate and temperature (possible duplicated or mislabelled data).",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03",
+     "D-11",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "D-01 and D-06 judged Supported; E-01 notes only a 2x room-temperature V_BO mismatch between Fig. 2e and 3e"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "I measured the vertical ON branches at 0.5 uA on 400-dpi crops: Fig. 2a 19.2/15.9/10.8/7.6/5.6 V (CG 0-8 V), Fig. 2f 19.2/15.9/10.9/7.5/5.5 V (1E-3 to 1E-1 uA/s), Fig. 3a 19.1/15.8/10.8/7.5/5.5 V (RT to 100 C) plus 4.4/2.4/1.1 V. The blocking branches differ, but identical ON branches across a gate sweep, a rate sweep and a temperature sweep (and Fig. 3a is at CG = +2 V, where Fig. 2a gives 15.9 not 19 V) cannot all be right. Only A found this; it needs an explanation from the authors before any V_H trend can be accepted.",
+   "evidence": "Fig. 2a, 2f (p. 6) and Fig. 3a (p. 8), 400-dpi crops",
+   "checked_figure": true,
+   "recomputed": "Fig. 2a: 12.3 px/V, branch pixels 192/217/256/319/359 -> 5.6/7.6/10.8/15.9/19.2 V; Fig. 2f: 11.6 px/V, 468/491/530/588/626 -> 5.5/7.5/10.9/15.9/19.2 V; Fig. 3a: 17.2 px/V, 251/274/307/326/361/417/503/560 -> 1.1/2.4/4.4/5.5/7.5/10.8/15.8/19.1 V"
+  },
+  {
+   "issue_id": "I14",
+   "issue": "Claims of 'intrinsic ESD protection' and 'high current-handling capability' have no supporting measurement: no ESD/TLP pulse test is reported and the largest current shown is a 100 uA sweep limit in one device (others <= 0.5 uA).",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "G-04",
+     "G-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-01",
+     "G-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 1d tops out at 100 uA (Methods: sweeps 1 nA to 100 uA) and every other panel at <= 0.5 uA; no pulse or failure-current data exist. Both reviews are right that the statements are unsupported, but they are introduction/outlook claims, removable by rewording without touching the device conclusions, so Minor rather than Major (B spends two Major claims on it).",
+   "evidence": "p. 2 last paragraph of introduction; Methods p. 12; Fig. 1d",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I15",
+   "issue": "The statement that the opto-thyristor offers 'contactless, electrically isolated, fast switching' (and 'high-speed optoelectronic switching') has no switching-time, light-pulse or isolation measurement behind it.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim judged Unsupported at Minor"
+   },
+   "B": {
+    "claims": [
+     "G-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "All optical data (Fig. 4b-d) are quasi-static current sweeps under CW 532 nm light; no time-resolved data exist. True, but this is a one-sentence prospect in the Conclusion ('offers'), not a reported result, so B's Major is over-rated and A's Minor is appropriate.",
+   "evidence": "Conclusion p. 11; p. 10 top; Fig. 4 (p. 10)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I16",
+   "issue": "Light-triggered switching is attributed to 'avalanche photomultiplication' without any photocurrent-gain measurement, while the paper itself also describes plain photocarrier injection into the transistor bases and field screening, which would lower V_BO without any avalanche gain.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim judged Unsupported at Minor"
+   },
+   "B": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The measured effect stands (Fig. 4c median V_BO ~70 V dark to ~17.5 V at 70 uW); only the mechanism label is unsupported, and the conclusion even says light 'suppresses avalanche strength'. B's request for heating controls is weak because at open gate heating raises V_BO (Fig. 1g), the opposite sign. A secondary mechanism attribution, so Minor (A) not Major (B).",
+   "evidence": "p. 9 opto-thyristor paragraphs; Fig. 4b, 4c (p. 10); Fig. 1g",
+   "checked_figure": true,
+   "recomputed": "(70 - 17.5)/70 = 75% reduction at 70 uW"
+  }
+ ],
+ "compare": {
+  "A": "All 13 issues A raises at Major/Critical are real (12 valid, 1 valid_overstated: the ON-state-voltage argument), and 9 of them I also rate Major. It is the only review to find the two strongest figure-level problems: identical ON branches across Fig. 2a/2f/3a and the non-loop, inconsistent Fig. 2i, plus the single-trace I_L/I_H. It misses no true-Major problem that B found; calibration is good on the hero-device and optical points (Minor), mildly high on latching (Critical), I_L/I_H, 'outperforms' and ESD.",
+  "B": "All 12 issues B raises at Major are real, but only 7 are Major by my rating; 3 are overstated (champion-device 183/175 V, 'fast isolated' optical switching, avalanche photomultiplication label) and 2 more (ESD, 'outperforms') are over-rated. Its coverage of the shared core (critical field, n = 32, missing control, latching, avalanche evidence) is accurate, but it judged Fig. 2a/2f V_H trends, Fig. 2h I_L > I_H and the Fig. 2i 'loop' Supported, missing the duplicated ON branches and the Fig. 2i problem that A found. Severity tends to inflate wording-level overclaims while under-reading the figures.",
+  "ranking": [
+   [
+    "A"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "best": "A",
+  "why": "A matches B on every shared Major problem and additionally catches the figure-level inconsistencies (coinciding ON branches in Fig. 2a/2f/3a, Fig. 2i, Fig. 2h) that B accepted as Supported, with better severity calibration."
+ },
+ "notes": "Supplementary files were not available, so claims resting on SI data (KPFM, FET curves, benchmark table, n under illumination) were judged only on what the main text shows. Figure values were read from 110-500 dpi renders; the ON-branch coincidence in Fig. 2a/2f/3a was measured from pixel positions with ~0.2 V uncertainty. No web lookups were needed."
+}

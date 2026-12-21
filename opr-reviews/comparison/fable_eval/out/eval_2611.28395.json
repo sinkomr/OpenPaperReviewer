@@ -1,0 +1,276 @@
+{
+ "paper": "arXiv:2611.28395",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "(1 2 0) and (3 2 -4) are both (odd, even, 4n) magnetic Bragg reflections of the same 3D structure, and a 2D rod (1 2 L)/(3 2 L) passes through both, so l = 0 does not make (1 2 0) 'in-plane sensitive'; the paper gives only citations ([31] is a theory paper) and no L-scan or structure-factor argument, yet the whole 2D/3D framework rests on this sentence. The SM energy-scan detail quoted by one reviewer could not be checked.",
+   "evidence": "Sec. IV.A p. 3 (sentence citing [18, 31]); no L-scan anywhere in main text or Figs. 1-2",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X2",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Fig. 1(g) shows two peaks offset by ~0.08 deg in rocking angle with similar widths; Pk1 stays narrow (FWHM ~0.07 deg, xi of hundreds of nm) right up to 240 K, which is the behaviour of long-range order in a second crystallite/region with a higher TN, not of 2D critical correlations. The paper itself mentions tilted domains and that Vale et al. attributed such a component to defects, but performs no test (L-scan, second crystal, spatial mapping) before labelling the peaks 2D and 3D.",
+   "evidence": "Fig. 1(g); Fig. 2(b) (Pk1 FWHM flat to 237 K); Sec. IV.A.1 p. 4-5 ('distinct orientational textures', 'attributed to extrinsic structural defects')",
+   "checked_figure": true,
+   "recomputed": "Fig. 1(g): Pk2 centre ~6.32 deg, Pk1 ~6.40 deg -> offset ~0.08 deg; FWHM each ~0.07-0.08 deg"
+  },
+  {
+   "issue_id": "X3",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Eq. 3 has 7 free parameters (C, A, TN, beta1, B, T3D, beta2) fitted to ~19 points of the total integrated intensity over 100-250 K, although the authors have a two-peak decomposition of each rocking curve and could have fitted Pk1 and Pk2 areas separately; no residuals, covariances or range tests are shown, so 'accurately decouples' is not supported. In fairness the fitted weights (0.29/0.71) are roughly in line with the Pk1/Pk2 areas at 110 K in Fig. 1(g).",
+   "evidence": "Eq. 3 and text p. 4; Fig. 2(a) legend (weights 0.29/0.71); Table I",
+   "checked_figure": true,
+   "recomputed": "Parameters in Eq. 3: 7. Points in Fig. 2(a): ~19. Fig. 1(g) area ratio Pk1:Pk2 ~ (0.72x0.07):(0.88x0.08) = 0.050:0.070 = 42:58, vs fit 29:71"
+  },
+  {
+   "issue_id": "X4",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "beta1 = 0.25 +/- 0.06 lies 0.3 sigma from the standard 2D XY value 0.231, 1.6 sigma from 3D XY, 1.3 sigma from 3D Ising and 2.1 sigma from 2D Ising, so it cannot select d = 2 or XY anisotropy; it comes from a weak tail (I ~0.04-0.1) of ~9 scattered points with fitted TN = 244 K above the last datum, and the quoted benchmark 0.26 is not the usual 0.23. The abstract's '2D XY-like critical behavior of the antiferromagnetic order' rests on this.",
+   "evidence": "Table I; Sec. IV.A.1 p. 4; Fig. 2(a) points at 225-243 K",
+   "checked_figure": true,
+   "recomputed": "(0.25-0.231)/0.06=0.32; (0.345-0.25)/0.06=1.58; (0.326-0.25)/0.06=1.27; (0.365-0.25)/0.06=1.92; (0.25-0.125)/0.06=2.08"
+  },
+  {
+   "issue_id": "X5",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The (3 2 -4) fit spans 100-227 K (reduced temperature up to 0.56) on ~12 points with visible scatter in the Fig. 2(a) inset, so 0.334 +/- 0.007 is an effective exponent with an unrealistically small error; it is 1.6 sigma from 3D XY, 1.1 sigma from 3D Ising, and far from the published beta = 0.195(4) for the same order parameter (Vale et al. 2015, checked on arXiv), a ref. [25] result the paper never reconciles. 'Closer to 3D Ising' is a quibble; the 0.18 value was not independently checked.",
+   "evidence": "Table I; Fig. 2(a) inset; Sec. IV.A.1 p. 4; arXiv abstract of ref. [25] (beta = 0.195(4), 2D XYh4)",
+   "checked_figure": true,
+   "recomputed": "(227-100)/227=0.56; (0.345-0.334)/0.007=1.57; (0.334-0.326)/0.007=1.14; (0.365-0.334)/0.007=4.4; (0.334-0.195)/sqrt(0.007^2+0.004^2)=17.2"
+  },
+  {
+   "issue_id": "X6",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "beta2 = 0.36 +/- 0.08 is 1.6 sigma from 2D XY (0.231) and 1.75 sigma from mean field (0.5), so it cannot 'essentially confirm' 3D criticality or separate XY from Heisenberg; this is a wording overclaim on a secondary number, and ref. [32] cited for it concerns Sr3Ir2O7 (confirmed via Crossref).",
+   "evidence": "Table I; Sec. IV.A.1 p. 4",
+   "checked_figure": false,
+   "recomputed": "(0.36-0.231)/0.08=1.61; (0.5-0.36)/0.08=1.75; (0.365-0.36)/0.08=0.06; (0.36-0.345)/0.08=0.19"
+  },
+  {
+   "issue_id": "X7",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Confirmed: TN appears as 240 K (text), 244 +/- 0.8 K (Table I), 243.26 and 240.38 K (Table II); T3D as 225, 226 and 227 K, with +/-0.03 K errors on a ~5 K grid making the two T3D values differ by 47 sigma; the Fig. 3 caption calls 210 K 'T3D' while the text calls it T2D-3D. Sloppy and the errors are fit-only, but the transitions themselves are visible in the data.",
+   "evidence": "Sec. IV.A.1 p. 3-4; Table I; Table II; Fig. 3 caption",
+   "checked_figure": false,
+   "recomputed": "(227-225)/sqrt(0.03^2+0.03^2)=2/0.0424=47"
+  },
+  {
+   "issue_id": "X8",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The sentence describing the subtraction ('is subtracted from the integrated intensity at the highest measured temperature') is ambiguous in direction and reference temperature, and a constant C is fitted on top; no alternative background is tried even though beta1 rests on a tail of only ~0.04-0.1 of the low-T intensity. 'Forces zero' is slightly loose, since the plotted points at 240-243 K sit at ~0.03-0.04, not zero.",
+   "evidence": "Sec. IV.A.1 p. 4 (paragraph after Eq. 3); Fig. 2(a) tail 225-243 K",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X9",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Fig. 3(a,b) show no error bars; the plotted rotation (8.3-9.2 deg) and Ir-O1-Ir angle (162-164 deg) are ~2.5-3 deg from the well-known neutron values (~11.5-11.8 deg, ~157 deg), as expected for 75 keV X-ray powder data with weak oxygen sensitivity, and a 0.9 deg step at TN is not seen in published neutron work. The trend is systematic over ~25 temperatures (scatter ~0.05 deg), so it is real in the refinement, but its physical accuracy is not shown; the Rwp, GOF, Uiso and SM-table figures are in the supplement and could not be checked.",
+   "evidence": "Fig. 3(a) and inset, Fig. 3(b); Sec. IV.B.1 p. 5; Sec. II (75 keV powder)",
+   "checked_figure": true,
+   "recomputed": "(180-164)/2=8.0 deg and (180-162)/2=9.0 deg, consistent with Fig. 3(a) 8.3-9.2 deg; neutron rotation ~11.8 deg -> ~2.6-3.5 deg lower"
+  },
+  {
+   "issue_id": "X10",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "0.186 does fall inside the XYh4 window (0.125-0.23), so the paper's literal 'consistent with' is true, and the fit does carry an error (0.186 +/- 0.022; it is the data that lack error bars). The real point stands: the window spans Ising to XY, the fit covers 150-270 K with free TN and visibly misses the points below 200 K, and the value equals the published bulk exponent 0.195(4), so no class is identified.",
+   "evidence": "Fig. 3(a) legend and curve; Table II; Sec. IV.B.2 p. 6",
+   "checked_figure": true,
+   "recomputed": "(0.26-0.186)/0.022=3.4 sigma from the paper's own 2D XY benchmark; (0.195-0.186)/0.022=0.4; curve check: (8/93)^x=0.36/0.85 -> x=0.35, i.e. exponent 2*beta=0.37"
+  },
+  {
+   "issue_id": "X11",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The abstract says quadratic scaling is 'observed', but the fit form (TN-T)^(2 beta) assumes it; distortion is never plotted against the magnetic intensity (I ~ M^2), which the authors have. 2*beta_rot = 0.372 +/- 0.044 agrees with 2*beta1 = 0.50 +/- 0.12 only at 1 sigma and is 6.4 sigma from 2 x 0.334 for the dominant component. Quadratic coupling is what symmetry allows, so the claim is plausible, but it is assumed, not demonstrated.",
+   "evidence": "Abstract; Sec. IV.B.2 p. 6; Tables I and II; Fig. 3(a)",
+   "checked_figure": true,
+   "recomputed": "2*0.186=0.372+/-0.044; 2*0.25=0.50+/-0.12 -> (0.50-0.372)/sqrt(0.044^2+0.12^2)=1.0; 2*0.334=0.668+/-0.014 -> (0.668-0.372)/sqrt(0.044^2+0.014^2)=6.4"
+  },
+  {
+   "issue_id": "X12",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "Correct that minimising the stated Landau free energy gives beta = 1/2, so Eq. 2 with a free beta is not 'obtained' from it, and strictly the spontaneous strain near a fluctuation-dominated transition is energy-like. But epsilon ~ M^2 with an empirical beta is standard practice in the magnetostriction literature; this is a presentational flaw in Sec. III, not a hidden error.",
+   "evidence": "Sec. III p. 3, Eqs. 1-2",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X13",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The 'inheritance' claim compares beta_rot = 0.186 +/- 0.022 with the 29%-weight component (beta1 = 0.25 +/- 0.06, 1.0 sigma) while the paper's own dominant magnetic exponent (0.334 +/- 0.007) is 6.4 sigma away and its own 2D XY benchmark (0.26) is 3.4 sigma away; the c-axis exponent (0.258 +/- 0.11) discriminates nothing. Agreement of two loosely determined exponents at one sigma is co-variation, not shown inheritance, and this is an abstract-level claim.",
+   "evidence": "Abstract; Tables I and II; Fig. 2(a) legend (2D weight 0.29)",
+   "checked_figure": true,
+   "recomputed": "(0.25-0.186)/sqrt(0.06^2+0.022^2)=1.0; (0.334-0.186)/sqrt(0.007^2+0.022^2)=6.4; (0.26-0.186)/0.022=3.4"
+  },
+  {
+   "issue_id": "X14",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Fig. 3(c) is labelled 'Delta dc/dT (A/K)' with values 1.0-1.35 and legend 'dc/dT - High-T slope', whereas the text says the strain Delta c_mag follows (TN-T)^(2 beta); real slopes are ~1e-5 A/K, so the plotted quantity is neither the strain nor a slope in the stated units. The inset shows c leaving the >340 K line at ~335 K, about 95 K above TN; points above 240 K scatter between 0.83 and 1.07 against a 0.3 signal, and beta = 0.258 +/- 0.11 (43%) constrains nothing.",
+   "evidence": "Fig. 3(c) and inset; Fig. 3 caption; Table II; Sec. IV.B.2 p. 6",
+   "checked_figure": true,
+   "recomputed": "Inset high-T line: (25.8038-25.8146)/175 K = -6.2e-5 A/K; data slope 250-300 K ~ -3.2e-5 A/K, both ~1e4 times smaller than plotted values ~1; 0.11/0.258=43%; 340-200=140 K extrapolation; 335-240=95 K"
+  },
+  {
+   "issue_id": "X15",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "In the Fig. 3(b) inset the 240 K minimum is a three-point feature (-4.5, -6.5, -4.6 e-5 K^-1) but the 210 K 'dip' is one point at about -3.5e-5 in a series that swings by ~3.5e-5 between 160 and 190 K; it comes from the 205-210-215 K zigzag of the bond length in the main panel. 'Directly matches' the crossover is not supported, and the caption labels 210 K as T3D.",
+   "evidence": "Fig. 3(b) main panel and inset; Sec. IV.B.1 p. 5-6; Fig. 3 caption",
+   "checked_figure": true,
+   "recomputed": "Inset 160-190 K range: about -2.0e-5 to +1.6e-5 (swing 3.6e-5); 210 K point -3.5e-5; 240 K point -6.5e-5"
+  },
+  {
+   "issue_id": "X16",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The physics point is right (the rotation is ~8.3 deg above TN, so locking of the canting angle to it says nothing about order-parameter magnitude), but the paper's sentence says 'indicator for the magnetic configuration', not order parameter, and the analysis uses only the change Delta theta below TN. It is a loose motivating sentence, not a conclusion.",
+   "evidence": "Sec. IV.B.2 p. 6, first paragraph; Fig. 3(a) (8.3 deg plateau above 245 K)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X17",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Fig. 4(i) gives slow times of ~900, ~1500 and ~3000 s against an 1800 s series; in Fig. 4(e) the Q1 curve only falls from 0.8 to ~0.5 at the last lags, where few frame pairs contribute, so tau_slow and its gamma are extrapolations from a single run at one temperature. The two-step shape (fast decay to a plateau) is clearly visible, so a single-versus-double comparison matters less than the fact that the '~10^3 s' channel is not resolved within the window.",
+   "evidence": "Sec. II p. 3 (30 min at 1 Hz); Fig. 4(e-g), Fig. 4(i)",
+   "checked_figure": true,
+   "recomputed": "30 min = 1800 s; tau_slow(Q1) ~3000 s = 1.7 x window; tau_slow(Q2) ~1500 s = 0.8 x; tau_slow(Q3) ~900 s = 0.5 x"
+  },
+  {
+   "issue_id": "X18",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The assignment rests on three ROIs a few pixels wide inside one (1 2 0) peak at 100 K (0.42 TN, nothing is critical there), with the 2D share per ROI not quantified and the same fast time (~13 s) in all three; it also inherits the untested Pk1/Pk2 labels. The paper already says 'likely' and 'highly suggestive rather than definitive', which the issue acknowledges, so stated conclusions survive with toned-down wording.",
+   "evidence": "Sec. I p. 2; Sec. IV.C.1 p. 8; Fig. 4(c-g)",
+   "checked_figure": true,
+   "recomputed": "100/240=0.42"
+  },
+  {
+   "issue_id": "X19",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Amplitudes can only be read off the dashed curves in Fig. 4(e-g) (fast ~0.2, 0.5, 0.6; slow plateau ~0.8, 0.48, 0.37); Fig. 4(i,j) report tau and gamma but no amplitudes or their errors, and the trend rests on three adjacent ROIs at one temperature with point scatter ~0.1.",
+   "evidence": "Fig. 4(e-g), Fig. 4(i,j); Sec. IV.C.1 p. 8",
+   "checked_figure": true,
+   "recomputed": "Read from Fig. 4(e-g): a = 0.20, 0.50, 0.61; 1-a = 0.80, 0.48, 0.37"
+  },
+  {
+   "issue_id": "X20",
+   "assessment": "partly_valid",
+   "severity": "Minor",
+   "reason": "Right for the curves that do not reach a plateau: the paper fixes g_inf = 1 'for simplicity' exactly for those (100 K slow channel, 170-190 K), so their tau and gamma depend on that choice and no sensitivity test is given. Not right for (3 2 -4) at 200-220 K, where Fig. 4(h) shows full decay over well under a decade in lag, so gamma > 1 there is robust to the baseline; the SM baseline values (1.07-1.085) could not be checked and a g2 offset above 1 is commonly a normalisation effect of an intensity gradient across the ROI.",
+   "evidence": "Sec. IV.C p. 6 (g_inf text); Fig. 4(e-h)",
+   "checked_figure": true,
+   "recomputed": "Fig. 4(h) 200 K: |F|^2 = 0.9 at ~80 s and 0.1 at ~330 s, ratio ~4; a simple exponential needs ln(10)/ln(1/0.9) = 21.9, a gamma = 2 decay needs sqrt(21.9) = 4.7 -> gamma ~2"
+  },
+  {
+   "issue_id": "X21",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The paper moves from gamma > 1 to 'strongly jammed, spatially correlated' domain dynamics with no tau(q) scaling, two-time map, structural-Bragg reference or dose test; gamma ~1.7-2.1 is also what setup or sample drift gives on a Bragg speckle pattern. The static ISFs at 170-190 K in the Fig. 4(h) inset are a partial control against pure instrumental drift for (3 2 -4), but the paper does not use them as such and nothing comparable exists for (1 2 0) at 100 K.",
+   "evidence": "Sec. IV.C.1 p. 8; Sec. IV.C.2 p. 8; Fig. 4(h) inset, Fig. 4(j)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X22",
+   "assessment": "valid_overstated",
+   "severity": "Major",
+   "reason": "The core is right and is a standard XPCS requirement: equilibrium is asserted, with no two-time correlation, repeat run, attenuation series or static reference to exclude ageing, beam-driven dynamics or drift. One supporting detail is wrong: the 1 h wait (3600 s) is longer, not shorter, than the quoted slow times (900-3000 s); it is only short relative to the unresolved >window dynamics at 170-190 K. The SM stationarity sentence could not be checked.",
+   "evidence": "Sec. II p. 3 (1 h equilibration, 30 min series); Sec. IV.C p. 6 ('In thermodynamic equilibrium'); Fig. 4(i)",
+   "checked_figure": true,
+   "recomputed": "1 h = 3600 s vs tau_slow = 900-3000 s (Fig. 4(i)): 3600 > 3000"
+  },
+  {
+   "issue_id": "X23",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Fig. 4(i) has four (3 2 -4) points, ~220, 370, 400, 660 s at 200, 210, 215, 220 K: a factor ~3 rise that stops 5-7 K below T3D, with no divergence fit, no nu*z, and with the dynamics static (tau beyond the window) at 170-190 K, so the trend is non-monotonic. The text says 'consistent with', but the abstract lists 'signatures of critical slowing down', which four points cannot carry.",
+   "evidence": "Fig. 4(h,i); Sec. IV.C.2 p. 8; Abstract",
+   "checked_figure": true,
+   "recomputed": "660/220 = 3.0 over 200-220 K; T3D - 220 K = 5-7 K"
+  },
+  {
+   "issue_id": "X24",
+   "assessment": "cannot_determine",
+   "severity": "Minor",
+   "reason": "In Fig. 4(h) the normalised |F|^2 at 200-220 K falls from 1 to 0 within the window (and 190 K only to ~0.75), so the statement is true of the normalised function; whether only ~9% of g2 - 1 decays above a large static offset depends on fit values in the supplement, which is not in the PDF, and such an offset may be a normalisation artefact and not undecayed correlation.",
+   "evidence": "Fig. 4(h) and inset; Sec. IV.C.2 p. 8; SM figures not available",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X25",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Eq. 4 is a first-order spin-lattice cross-correlator in (q, omega); the paper never relates it to g2 or |F(Q,tau)|^2, never models the bare susceptibilities, never estimates g and derives no tau_F or gamma from it, so 'rigorous theoretical foundation' and 'mapping ... to characteristic timescales' are not earned. It is decorative; the data conclusions do not depend on it.",
+   "evidence": "Sec. V.1 p. 9, Eq. 4 and following paragraph",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X26",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Nothing in Eq. 4 or the fluctuation-dissipation theorem fixes the relaxation shape; an uncoupled system can relax ballistically (gamma = 2) or with a distribution of rates (gamma < 1), and the paper's own next clause gives gamma < 1 for independent pathways. The step 'gamma > 1 therefore g > 0' is therefore unsupported, though the paper phrases the consequence as 'may contribute'.",
+   "evidence": "Sec. V.1 p. 9 ('mathematically restricting the decay profile to ... gamma = 1')",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X27",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The elastic-dipole/jammed-network sentence is stated as fact with no calculation, strain estimate or measurement; it is an analogy to the soft-matter stress-dipole picture placed in the Discussion.",
+   "evidence": "Sec. V.1 p. 9",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X28",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The stress-dipole model gives 3/2 only in its ballistic regime (with tau ~ 1/q, untested here), not as something it 'mathematically forces'; the paper's own exponents average 1.8 and reach ~2.45 in Fig. 4(j). Two of the supporting references are mis-cited: [63] has the same coordinates as [49] (PRL 121, 177601 is Kukreja et al.) and [62] PRE 66, 011405 resolves to Gotze and Sperl.",
+   "evidence": "Sec. V.1 p. 9; Fig. 4(j); refs. [49], [62], [63]; Crossref lookups of 10.1103/PhysRevLett.121.177601 and 10.1103/PhysRevE.66.011405",
+   "checked_figure": true,
+   "recomputed": "Paper's <gamma> = 1.8 vs 1.5; Fig. 4(j) range ~1.27-2.45"
+  },
+  {
+   "issue_id": "X29",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Structure is measured statically on powder (Fig. 3) and dynamics only on resonant magnetic speckle from a crystal (Fig. 4); no lattice dynamics, no canting measurement and no experiment varying spin-orbit or structural parameters connects them. The abstract hedges ('suggest ... possible mechanism'), but the title ('Driving') and the Conclusions ('We demonstrate ... dynamically imprinting critical magnetic fluctuations onto the lattice framework') state a causal mechanism that the data only make plausible by co-occurrence.",
+   "evidence": "Title; Abstract last sentence; Sec. VI p. 9-10; Figs. 3 and 4",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X30",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Only time-averaged |F|^2 curves are shown (Fig. 4(e-h)); a compressed exponent does not separate intermittent wall jumps from continuous motion, which needs two-time maps or higher-order correlations. The sentence is hedged ('possibl[y] originating'), so this is a request to tone down or add analysis.",
+   "evidence": "Sec. VI p. 10; Fig. 4(e-h)",
+   "checked_figure": true,
+   "recomputed": null
+  }
+ ],
+ "overall": "The issue set is reliable: every objection checkable against the main text and figures points at a real weakness, with inflation confined to a few details (a 1 h wait called shorter than slow times it actually exceeds, a 'fit without error bars' that has them, caveats the paper already states) and to supplement-based numbers that cannot be verified from the PDF. The most important real problems are that the 2D/3D reading of the two (1 2 0) rocking-curve peaks is asserted with no L-scan or second-crystallite test and rests on a seven-parameter fit whose exponent (0.25 +/- 0.06) cannot select a universality class, and that quadratic coupling and 'inherited 2D XY criticality' are built into wide-range fits of error-bar-free powder refinements (with an uninterpretable Fig. 3(c)). On the dynamics side, the XPCS slow channel is comparable to the 1800 s window with no stationarity or drift controls, and the causal title and conclusions linking lattice criticality to the magnetic dynamics are not supported by any measurement."
+}

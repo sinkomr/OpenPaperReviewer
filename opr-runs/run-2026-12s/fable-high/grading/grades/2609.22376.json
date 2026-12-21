@@ -1,0 +1,261 @@
+{
+ "paper": "arXiv:2609.22376v1 - A Hybrid Quantum Neural Network to Analyse Big Experimental Powder X-ray Diffraction Data",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The per-pixel Rietveld maps that serve as the reference for every experimental agreement claim (Figs. 7-9, top rows) have no described refinement procedure, fit-quality map or uncertainty; only mean-pattern fits are given, with Rwp = 28.1% for the battery.",
+   "kind": "missing-data/SI",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "A-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "B-02 (Rwp of the mean-pattern fits) judged Supported; it only remarks that no further refinement detail is given and does not raise the reference maps as a problem"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. 3.1 describes only a TOPAS refinement of the mean pattern of each dataset (Rwp 13.6% and 28.1%, Fig. 4); nothing says how the 7,879 and 18,343 per-pixel refinements behind the top rows of Figs. 7-9 were run, which parameters were refined or what their uncertainties are, so the 5-30% 'relative errors' cannot be read as accuracy, least of all for the thin Al/Cu foils. Borderline Major/Minor: the qualitative conclusions survive, but a fit-quality or uncertainty analysis of the benchmark is needed.",
+   "evidence": "Sec. 3.1 p. 7 and Fig. 4 (page 7 rendered); Sec. 3.2-3.3; captions of Figs. 7-9; Sec. 2.6 (no refinement description)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The reported scale-factor validation metrics (a 'uniform' R2 = 0.943 and RMSE = 0.1% for all four battery phases) are identical across the four panels of Fig. 6 and incompatible with the visibly different, much larger scatter.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same contradiction identified (verdict Contradicted) but rated Minor"
+   },
+   "B": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "All four Fig. 6 panel titles read 'R2=0.943, RMSE=0.1%' although graphite and Al scatter far more widely than Cu and LCO (Al also plateaus near 0.8); an RMSE of 0.001 on a 0-1 axis is impossible with residuals of 0.05-0.2, so no valid per-phase metric exists for the scale-factor head and the text's 'uniform R2' misrepresents graphite and Al. Both reviews describe it correctly; A under-rates it (borderline Major, since it is probably a unit/aggregate labelling error that still leaves the only quantitative scale-factor validation wrong).",
+   "evidence": "Fig. 6 panel titles and scatter (page 8 rendered); Sec. 3.1 p. 7 text",
+   "checked_figure": true,
+   "recomputed": "R2 = 1 - RMSE^2/Var(target): with RMSE = 0.001 and R2 = 0.943 the target SD would be 0.001/sqrt(0.057) = 0.0042, but targets span 0-1 (SD ~0.29 if uniform). Conversely SD 0.29 and R2 0.943 give RMSE = 0.29*0.239 = 0.069, i.e. ~7% of full scale, not 0.1%. (Same check on Fig. 5 LSM: 9.9/sqrt(0.037) = 51.5 wt% > the 50 wt% maximum SD on a 0-100 scale; both reviews flag that at Minor.)"
+  },
+  {
+   "issue_id": "I3",
+   "issue": "Statements that the results 'confirm' the 18-dimensional quantum feature vector reliably preserves subtle signatures, that the circuit 'encodes essential/non-linear structural relationships', 'captures multi-phase structural interference' and is a 'robust feature extractor' rest on no ablation, noiseless reference or classical baseline showing what the trained 36-parameter circuit contributes beyond the classical heads.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-04",
+     "C-05",
+     "F-06",
+     "F-07",
+     "D-11",
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-06",
+     "B-04",
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The only evidence is that MLP heads fitted on the 18 hardware features regress weight fractions to 6-10 wt% RMSE (Fig. 5); no random-circuit, classical 18-feature or noiseless-simulator comparison is reported, so the attributions to the quantum circuit in Sec. 3.1, 3.2, 3.3 and 4 are untested. B adds the sharper physics point that with amplitude encoding and a fixed unitary the 18 Pauli expectations are fixed quadratic forms of the 64-bin input and are classically computable; A's point that the heads carry ~1000x more fitted weights than the circuit is also correct. A spreads this one problem over five Major claims.",
+   "evidence": "Sec. 2.1 (architecture, 36 parameters, tower sizes), Sec. 3.1 p. 7, Sec. 3.2 p. 9, Sec. 3.3 p. 10, Sec. 4 p. 11; Fig. 5",
+   "checked_figure": true,
+   "recomputed": "Weight-fraction tower: 18*64+64 = 1216; 64*64+64 = 4160; per-phase branch 4160+4160+(64*32+32 = 2080)+(32+1 = 33) = 10433. SOFC (3 phases): 1216+4160+3*10433 = 36675 weights vs 36 circuit parameters = 1019x; battery (4 phases): 47108/36 = 1309x. Features <x|U^dag P U|x> are quadratic in the L2-normalised input x for fixed U."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The abstract and conclusions claim that noise-aware simulator pre-training plus head fine-tuning 'ensures'/'maintains' stability against hardware decoherence and avoids backend error mapping, but no repeat run, noise sweep, noiseless reference or ablation of the pre-training is shown.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Each system has one hardware run with heads refitted on hardware features (Sec. 2.5), which by itself absorbs device noise; nothing isolates the contribution of the Pauli-noise pre-training (p1q = 5e-4, p2q = 5e-3) and the 'SOFC cross-backend calibration subset' of Sec. 2.7 is mentioned without any result. A also correctly notes that the hardware mapping did use calibrated error rates (Sec. 2.4), which undercuts 'avoids real-time backend error mapping'.",
+   "evidence": "Abstract; Sec. 2.3, 2.4, 2.5, 2.7; Sec. 4 p. 11",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The headline statement that the work 'demonstrates the practical utility' of the approach is supported only as feasibility of running on hardware; no speed, accuracy or capability benefit over a classical computation is shown.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-03",
+     "F-04",
+     "F-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "'Practical utility' recurs in the abstract, Sec. 3.2, 3.3 and 4, yet the paper itself states (Sec. 1 and Sec. 4) that it does not compete with Rietveld or GPU networks in speed or accuracy and is a proof-of-concept, so the fix is rewording to 'feasibility'; the missing baseline is counted under I3. Both reviews describe the gap accurately and both note the paper's disclaimer, but Major is a notch high; B's remark that the QPU returns a noisy copy of classically computable features is the stronger formulation.",
+   "evidence": "Abstract; Sec. 1 p. 2 (disclaimer); Sec. 3.3 p. 11; Sec. 4 p. 11; Table 2",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The 'practical throughput' / 'reasonable timeframes' claim leans on millisecond head-inference times, whereas the pipeline cost is ~0.1 s of QPU time per pattern plus ~6 h of classical circuit compilation, with no comparison to classical analysis.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03",
+     "E-04",
+     "F-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same point made with the 0.66 s per pattern figure, rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "The 1.3 ms and 14.0 ms figures in Sec. 3.1 time only the classical heads, but the paper discloses the rest itself: Table 2 lists QPU time separately and its caption excludes queueing, compilation and download, Sec. 2.4 states the ~6 h compilation, and Sec. 1 concedes NISQ hardware is slower. It is a wording overclaim, correctly described by both; A's Major over-rates it and B's Minor is right.",
+   "evidence": "Sec. 2.4 p. 5; Sec. 3.1 p. 8; Table 2 and caption p. 9",
+   "checked_figure": false,
+   "recomputed": "Battery: 64 min = 3840 s / 38,343 patterns = 0.100 s per pattern; compilation 6 h = 21,600 s / 38,343 = 0.563 s; total 0.66 s per pattern. SOFC: 47 min 13 s = 2833 s / (20,000 + 7,879) = 0.102 s per pattern."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The headline 'strong agreement with classical Rietveld refinement' for the quantitative phase maps is given without any agreement statistic and holds only for the majority phases; the Al and Cu weight-fraction maps of the battery differ from Rietveld by tens of percent, contrary to 'close quantitative alignment across the entire cell cross-section'.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05",
+     "D-09",
+     "D-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-04",
+     "E-02",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "My own digitisation of Figs. 7 and 8 gives median |Rietveld-HQNN|/Rietveld of about 0.04-0.06 for YSZ, NiO, LCO and graphite but 0.16 for Cu and 0.29 for Al (and 0.11 for the LSM ring), with ~40% of LCO/graphite pixels above 5% despite the text's 'well below 5%'; the paper reports only maps and verbal ranges. Both reviews give essentially the same numbers (A: 3.6%, 4.1%, 16%, 29%; B: 28% Al, 16.5% Cu) and both are correct.",
+   "evidence": "Fig. 7 and Fig. 8 (page 10 rendered; embedded images digitised against their own colour bars); Sec. 3.2 p. 9, Sec. 3.3 pp. 9-10; Abstract",
+   "checked_figure": true,
+   "recomputed": "Colour-bar digitisation, pixels with Rietveld value > 8% of scale, insets excluded. Fig. 8 median relative difference: LCO 0.035, graphite 0.037, Al 0.29, Cu 0.16; fraction of pixels with error > 0.05: LCO 0.41, graphite 0.44. Fig. 7: LSM 0.11, YSZ 0.06, NiO 0.05."
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The battery scale-factor maps do not 'closely track' Rietveld with 'good agreement in the bulk' and 'slight edge deviations': the HQNN scale factors are systematically low for LCO, graphite and especially Al, where the error is ~0.6-0.7 along the whole foil; only Cu agrees.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07",
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05",
+     "E-06",
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 9's own error row is orange (0.6-0.8) along the entire Al foil and purple (0.15-0.2) throughout LCO and graphite; my digitisation gives HQNN/Rietveld sums of 0.85 (LCO), 0.73 (graphite), 0.53 (Al), 0.95 (Cu) and median errors 0.15, 0.19, 0.68, 0.07. B's per-phase biases (15%, 27%, 47%) match exactly; A's figures (Al median 0.67, 38% of graphite pixels above 0.3, r = 0.98/0.80/0.74) also match, but A calls LCO 'closely tracking' on correlation alone and so misses its 15% systematic bias.",
+   "evidence": "Fig. 9 (page 11 rendered; embedded image digitised against its colour bars); Sec. 3.3 pp. 10-11",
+   "checked_figure": true,
+   "recomputed": "Fig. 9, pixels with Rietveld > 0.08: sum(HQNN)/sum(Rietveld) = 0.85 LCO, 0.73 graphite, 0.53 Al, 0.95 Cu; median error-panel value 0.15, 0.19, 0.68, 0.07; fraction > 0.3: 0.05, 0.37, 0.76, 0.01; pixel correlation 0.98, 0.81, 0.75, 0.99."
+  }
+ ],
+ "compare": {
+  "A": "All 7 issues A raises at Major are real (14 Major claims, five of them restating the single missing-baseline problem); 5 of the 7 merit Major and 2 (practical utility, throughput) are over-rated because the paper states those caveats itself. It alone raises the undocumented Rietveld reference, but it rates the impossible, identical Fig. 6 metrics only Minor although it marks them Contradicted, and its scale-factor claim calls LCO 'closely tracking' despite a 15% systematic bias.",
+  "B": "All 6 issues B raises at Major are real, 5 of them merit Major and only the practical-utility wording is over-rated; its 8 Major claims are distinct and its numbers (scale-factor biases of 15/27/47%, 0.66 s per pattern) reproduce. It supplies the sharpest physics point (the 18 features are classically computable quadratic forms) and rates Fig. 6 and throughput correctly, but it does not raise the undocumented Rietveld reference at all and keeps the Al/Cu weight-fraction discrepancy at Minor outside the headline claim.",
+  "ranking": [
+   [
+    "A",
+    "B"
+   ]
+  ],
+  "best": "tie",
+  "why": "Both reports deliver the same five well-founded Major criticisms with matching, reproducible numbers; B is better calibrated and sharper on the physics while A covers one more real problem (the uncharacterised Rietveld benchmark), and the difference rests on two borderline severity calls (I1, I2), so I cannot separate them."
+ },
+ "notes": "No supplement and no raw data were available; figure-based numbers come from my own approximate digitisation of the embedded Fig. 7-9 images against their colour bars (insets and annotation pixels excluded), which reproduces both reviews' figures to within a few percent. The true severities of I1 and I2 are borderline Major/Minor and those two calls decide whether A or B comes out ahead, hence the tie. D-11 and F-06 of review A mix the missing-baseline problem with map-agreement points and were placed under I3; C-04 of A and B-04 of B straddle I3 and I4 and were placed under I3. No web lookups were needed. Minor-only items (Fig. 5 LSM R2/RMSE inconsistency and the mislabelled 'LCO' panel, Fig. 2 '2,048' shots, miscited refs [9]-[11], pattern counts) were not graded because neither review rated them Major."
+}

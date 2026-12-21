@@ -1,0 +1,348 @@
+{
+ "paper": "arXiv:2609.30047v1 - From Processing to Functionality: Engineering Accessible Material States in Cu-Embedded SiOx Memristive Devices",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The 'reconstructed' oxygen-vacancy density is not identified by an inversion: each of the seven regimes is given one hand-chosen, 'physically plausible' parameter set from the companion device model, co-varied with barrier heights, permittivity, conductivity and Poole-Frenkel terms, so n_VO is an ordering label rather than an inferred latent defect state and its coupling to the electrical response holds by construction.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-01",
+     "C-02",
+     "C-05",
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. II B says the defect states are 'retrieved from device-level simulations by reconstructing' I-V curves, and the abstract says inverse modelling 'identifies' the descriptor, but the cited companion preprint [32] states that each class is 'one representative simulation obtained using a physically plausible parameter set' and that the vacancy values 'were chosen to represent' the 1e25, 1e26 and 1e27 m^-3 ranges, with reference to this paper's own centre-to-edge trend. Both reviews describe this correctly; the paper's Methods caveat (effective descriptors, not concentrations) softens but does not remove it.",
+   "evidence": "Paper Sec. II B p. 9, Sec. V B pp. 25-26; companion arXiv:2609.10799v2 Sec. 8 (Table 2 discussion, 'values ... were chosen to represent ...', other parameters 'also varied').",
+   "checked_figure": true,
+   "recomputed": "Fig. 6a class values span about 0.03 to 6 nm^-3 = 3e25 to 6e27 m^-3, matching the companion's chosen 1e25 / 1e26 / approaching 1e27 m^-3 bands."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The Cu-vacancy relation of Fig. 6a and Eq. 1, and every statement about Cu redistribution built on it, is a pattern in assigned model inputs whose plateau is an explicit assumption of the companion model; no Cu quantity is measured here and the forward (MD) simulations contain no Cu.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-03",
+     "C-07",
+     "E-03",
+     "E-04"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02",
+     "C-04",
+     "C-09"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "The abstract's 'strongly coupled to ... Cu redistribution' and the Discussion's 'observed saturated exponential coupling' rest on Fig. 6a, but the companion preprint says N_dCu 'increases from 8e25 m^-3 in the capacitive regime to 5e26 m^-3 in the gradual switching regime and is then kept constant ... This represents the assumption' that the Cu landscape is established from the onset of memristive switching. The saturation is therefore an input, not a finding, and the headline Cu coupling does not stand; both reviews state this accurately (A adds that the MD has no Cu, B that the 'self-limiting' reading fails).",
+   "evidence": "Paper abstract p. 2, Fig. 6a and Eq. 1 p. 9-10, Sec. III p. 17, Sec. V C p. 28 (Cu not in forward simulations); companion arXiv:2609.10799v2 Sec. 8 'Cu-PCs <-> Schottky barrier heights'.",
+   "checked_figure": true,
+   "recomputed": "8e25 m^-3 = 0.08 nm^-3 (capacitive point in Fig. 6a); 5e26 m^-3 = 0.50 nm^-3 = n_Cu^max of Eq. 1, the plateau shared by the four highest classes. Eq. 1 with printed coefficients at n_VO = 0.03: 0.5(1-exp(-32.7*0.01)) = 0.14 vs plotted 0.08."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The claim of a continuous functional state space is read off a self-organizing map, which produces a smooth ordered map for any data, with no node-occupancy or other test of continuity versus discrete classes.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "A-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-05",
+     "A-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "A-05 judged Supported; A-06 notes node occupancy is not reported, rated Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "A SOM interpolates prototypes between neighbouring nodes, so transition zones in Fig. 4a do not by themselves show that devices populate them, and hit counts are not given; that is a fair request. But the wide grey spreads in Fig. 4c and the failure of k-means, spectral and HDBSCAN clustering make a continuum of curve shapes plausible, and nothing downstream depends on it, so A's Major is too high and B's Minor is right.",
+   "evidence": "Sec. II A pp. 7-8, Fig. 4 (text and caption), Sec. V B clustering paragraph p. 21.",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The 'defect-state landscape' of Fig. 6b is a yield-weighted mean of seven fixed class values, so its agreement with the distribution of switching types and its 'radial defect amplification' are restatements of Fig. 5, not independent evidence, and the two supporting citations concern other oxides.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-11",
+     "C-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same circularity stated, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper itself says the map is obtained 'by weighting the regime-specific defect states (densities) with the experimentally observed cluster yield distributions', so 'consistent with the observed distribution of switching types' is true by construction, and the class values were in turn chosen in the companion paper with this radial trend in view. A whole Results subsection (low-defect window, onset radii, power dependence) is therefore Fig. 5 relabelled, which weakens its conclusions as statements about defects; B's Major is the better calibration, A sees the same point but calls it Minor.",
+   "evidence": "Sec. II B pp. 9-11, Fig. 5, Fig. 6b; companion arXiv:2609.10799v2 Sec. 8 (vacancy values chosen with reference to the centre-to-edge trend of this paper).",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "Deposition time changes SiOx film thickness, which by itself changes the field and the I-V response, yet the paper reads the time dependence of the class yields as suppression of defect accumulation without separating thickness from defect density.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "same sentence extracted (C-10) and judged Supported; thickness confound not raised"
+   },
+   "B": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Methods state deposition times of 32-145 s were used 'to explore the influence of different SiOx thicknesses', and the companion model shows that reducing oxide thickness from 12.2 to 6.2 nm raises the oxide field and shifts the response; a thicker film at fixed sweep voltage is expected to look more capacitive and less resistive with no change in defect density. The conclusion that time 'predominantly mitigates edge localized defect accumulation' therefore needs a thickness control. Only B raises it.",
+   "evidence": "Sec. II B p. 11, Sec. V A p. 20, Fig. 5 (resistive share at the 125 W edge falls from about 25 % at 50 s to about 17 % at 100 s); companion arXiv:2609.10799v2 Sec. 6 (thickness scaling).",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The simulated film stoichiometry profile (x = 1.7 at the centre to 1.25 at the edge) is unvalidated: no composition is measured, the same simulation underestimates the deposition rate about tenfold, and the assertion that stoichiometry and ion flux are insensitive to that error is unjustified because x is set by the O-to-Si arrival balance.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03",
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-01",
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. II C attributes the tenfold rate deficit to an underestimated sputter yield, i.e. to the Si flux, and then calls x a 'relative' quantity; but in the paper's own site-balance model x depends on the ratio of O to Si arrival, so a tenfold Si-flux error moves x far from 1.7 unless the O flux scales with it. The Ar+/Si ratio of about one is then built from a simulated ion flux and a measured growth rate. Both reviews state this correctly; B additionally puts the unmeasured composition itself at Major.",
+   "evidence": "Sec. II C pp. 12-13, Fig. 7a-b; Fig. 9 and Sec. V B p. 25 (no yield sensitivity to 5-25 % O2 although only 5 % O2 was simulated).",
+   "checked_figure": true,
+   "recomputed": "Two-step site balance with a = oxidation/reduction rate ratio: x = (a + 2a^2)/(1 + a + a^2). x = 1.7 gives 0.3a^2 - 0.7a - 1.7 = 0, a = 3.82. With Si flux ten times larger, a = 0.382 and x = (0.382 + 0.292)/(1 + 0.382 + 0.146) = 0.44."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The dominant radial variation of the yields is attributed to plasma-induced gradients in stoichiometry and ion-to-Si ratio, but the attribution rests on one unvalidated simulation; radial gradients in film thickness or Cu dose are not excluded and the null dependence on O2 fraction is in tension with a stoichiometry mechanism.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 9 shows r_wafer is the most influential recorded variable (about 15 % against about 6 % for time and power, about 0 for gas ratio), which is an empirical fact; that it acts 'through' stoichiometry and ion-ratio gradients is inferred only from the qualitative coincidence with Fig. 7 at a single simulated condition. Deposition rate, and so thickness, must also fall radially given the falling fluxes, and a fivefold change in O2 fraction leaves the yields unchanged. Both reviews make the point accurately.",
+   "evidence": "Sec. III p. 16, Sec. IV p. 18, Fig. 7, Fig. 9 p. 24.",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The MD defect results do not reproduce or explain the reconstructed vacancy landscape: the claimed 'cross-scale consistency' is only an overlap of two wide ranges of differently defined quantities, and along the simulated radial path (x from 1.7 to 1.25, falling ion flux) the MD vacancy density is nearly flat while the reconstructed map rises several-fold; power and time were not simulated.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-03",
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03",
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Fig. 8a the n_VO contours are close to horizontal for x below about 1.6, so going from x = 1.7 to 1.25 at fixed flux ratio changes n_VO by less than about a factor of two (and the Ar+ flux in Fig. 7b falls about eightfold toward the edge, which would lower it), whereas Fig. 6b rises from about 0.1 to about 1 nm^-3 at 125 W and to about 0.5 at 200 W. B makes this quantitative check and it holds; A reaches the same conclusion more loosely (qualitative line-up, different quantities, unmeasured composition) without the path comparison.",
+   "evidence": "Fig. 8a (n_VO panel) p. 14, Fig. 7a-b p. 12, Fig. 6b p. 10, Sec. II C p. 14-15, Sec. IV p. 18.",
+   "checked_figure": true,
+   "recomputed": "Fig. 6b: 125 W, 50 s: about 0.1 (centre) to about 1 (edge), about 10x; 200 W: about 0.08 to about 0.5, about 6x. Fig. 8a at flux ratio 0.1-1: n_VO about 0.7-1 at x = 1.7 and about 1-1.5 at x = 1.25, under 2x; MD centre value is also 5-10x above the reconstructed centre value."
+  },
+  {
+   "issue_id": "I9",
+   "issue": "Ensemble integration over many heterogeneous subdomains is offered as the explanation of the large device-to-device variability, but averaging over many independent subdomains reduces variability, a rare-region alternative predicts area scaling, and the paper reports essentially no area dependence over 100-2500 um^2.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-06",
+     "E-05",
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-05",
+     "B-09",
+     "F-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "If lateral dimensions exceed defect-correlation lengths 'by several orders of magnitude' (Sec. III), each device averages over N >> 1 subdomains and the spread should shrink as 1/sqrt(N), which is the opposite of the observed variability between neighbouring devices; Fig. 9 gives a yield change of about 1 % over a 25-fold area range. The paper hedges with 'is argued', but the argument as written is not self-consistent; both reviews state it correctly, B more sharply, and B also notes that per-curve normalization hides current scaling.",
+   "evidence": "Abstract p. 2, Sec. III pp. 17-18, Fig. 9 (A_device point) p. 24.",
+   "checked_figure": true,
+   "recomputed": "Area range 2500/100 = 25x; number of subdomains scales 25x, expected spread ratio 1/sqrt(25) = 0.2 under independent averaging, against a reported yield change of about 1 %."
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The paper says it 'establishes' a physically grounded multiscale framework linking plasma conditions to device function and enabling control, but no link between scales is quantified, validated at its interface or tested by a prediction, and no control is demonstrated.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01",
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01",
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The four components (yield statistics, assigned device-model parameters, one plasma simulation at 5 % O2, MD maps) are joined only qualitatively: the reverse step uses chosen parameters (I1, I2), the plasma step is off tenfold in rate (I6), the MD does not reproduce the reconstructed gradient (I8), and power and time are not simulated. A proposed framework is a fair description; 'establish' and 'controlling' are not. Both reviews say this; B rates the control clause Minor, A Major.",
+   "evidence": "Abstract p. 2, Sec. IV pp. 18-19, Sec. II C p. 13, Figs. 6-8.",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The data show only that the recorded process variables do not fix the response class; intrinsic stochasticity is not separated from unrecorded device differences, and the 'probabilistic cascade' through defect formation and defect-state evolution is interpretation, since those stages are modelled deterministically at a single condition.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02",
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02",
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 5 and Fig. S2 show mixed classes at fixed nominal power, time and radius, which supports a statistical process-to-class map; but the abstract's 'we show' covers a three-stage probabilistic cascade whose first two stages have no statistical evidence here, and off-centre processing, unrecorded local thickness or Cu dose and protocol differences could carry the spread. Both reviews give the same, correctly limited verdict (Partially Supported).",
+   "evidence": "Abstract p. 2, Sec. II B p. 8-9, Fig. 5, SI Fig. S2, Sec. III p. 16.",
+   "checked_figure": true,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "All nine issues A raised at Major or Critical are real (eight valid, one valid but overstated: the SOM continuum point is Minor), and its Critical on the assumed Cu-vacancy relation is correct. It missed the thickness confound in the deposition-time trend, having judged that sentence Supported, and rated the circularity of the Fig. 6b map only Minor. Its MD-versus-reconstruction objection is correct but looser than B's, without the check along the simulated radial path.",
+  "B": "All ten issues B raised at Major or Critical hold up as valid, including the same correct Critical on the Cu coupling. It covers every real Major problem A found and adds two A did not rate Major (thickness versus deposition time, circularity of the defect map), and its quantitative point that the MD vacancy density is flat along the simulated radial path while the reconstructed map rises several-fold checks out against Figs. 6b and 8a. Calibration is good: it keeps the continuum claim at Minor; rating the unmeasured composition and the insensitivity assertion as two Majors is slight double counting.",
+  "ranking": [
+   [
+    "B"
+   ],
+   [
+    "A"
+   ]
+  ],
+  "best": "B",
+  "why": "Both reports are accurate and agree on the central flaws, but B covers a strict superset of the real Major problems, with one more missing control and a figure-based quantitative check, and has no over-rated item."
+ },
+ "notes": "Figures 5, 6, 7, 8 and 9 were rendered and read by eye, so values taken from colour maps are good to roughly a factor of 1.5. The paper's supplement is included in the PDF and was read. Issues I1, I2, I4 and I5 depend on what the cited companion preprint (arXiv:2609.10799v2, ref. [32]) says about how its parameter sets were chosen; that preprint's text was fetched from arxiv.org and the relevant statements were confirmed (parameter sets chosen, Cu density held constant by assumption, thickness dependence). Its supplementary tables were not checked. Refs. [33], [34] (other oxides) were not checked."
+}
