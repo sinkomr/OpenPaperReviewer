@@ -1,6 +1,6 @@
 # Blind grading by an outside model (Astra 6.3)
 
-Every review of each of the 20 Fable-high papers, graded blind by a model that wrote none of them. The other gradings in this run used Fable or Opus graders, and each of those shares a model with one of the arms.
+Every review of each of the 20 Fable-high papers, and of the 10 below-the-cut papers in `fable-high/marginal/`, graded blind by a model that wrote none of them. The other gradings in this run used Fable or Opus graders, and each of those shares a model with one of the arms.
 
 ## Arms per paper
 
@@ -11,7 +11,9 @@ Every review of each of the 20 Fable-high papers, graded blind by a model that w
 | Opus 5.5 high, 0.2.3 | 20 (when collected) |
 | Sonnet 5.5 medium, 0.2.3 | 5 (S0083, S0145, S0048, S0052, S0102) |
 | Fable 5.2 medium, 0.2.3 | up to 5, the same rows, as collected |
-| Opus 5.5 medium, 0.1.0 | 1 (S0110) |
+| Opus 5.5 medium, 0.1.0 | 1 of the 20 (S0110); 3 of the 10 marginal (S0068, S0062, S0007) |
+
+The 10 marginal papers (ranks 21–60 of the Sonnet high ranking, drawn at random by the other study; see `fable-high/marginal/README.md`) are bundles 21–30. They have Fable high and Sonnet high reviews, and the old Opus medium 0.1.0 review where one exists. They have no Opus high review.
 
 ## Bundles
 
@@ -23,7 +25,7 @@ Every review of each of the 20 Fable-high papers, graded blind by a model that w
 
 The label key goes to `<key_dir>/key.json`, outside the bundles. The bundles carry no model names, run records or links to this repository. The labels use a new seed (`astra-grade-01`), so they don't match the earlier gradings' labels.
 
-The arm's name is taken from each review's own `run.json`. The script refuses to build unless every paper has the Opus high, Fable high and Sonnet high reviews. `--allow-missing opus-high` gives a dry run.
+The arm's name is taken from each review's own `run.json`. The script refuses to build unless each of the 20 has the Opus high, Fable high and Sonnet high reviews and each marginal paper has the Fable high and Sonnet high reviews. `key.json` records which set (`worst-20` or `marginal`) each paper is in. `--allow-missing opus-high` gives a dry run.
 
 ## Running the grader
 
