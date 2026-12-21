@@ -1,5 +1,7 @@
 # Fable 5.2 high vs Sonnet 5.5 high on OPR 0.2.3: the 20 worst-scoring papers
 
+> **Update, 2026-12-21.** A blind grading of these 20 reviews against every earlier review of the same papers is in `grading/REPORT.md`. Its grader preferred the Fable high review on 17 of 20 papers, with a same-model-grader caveat that is not yet resolved. Read it alongside the count comparison below.
+
 ## Answer
 
 On the 20 papers that the posted Sonnet high-effort reviews scored worst, Fable 5.2 at high effort raised about the same number of Critical and Major issues, per paper and per claim, at 3.5 times the cost. The counts do not separate the two models. Which issues are real has not been checked.
