@@ -66,7 +66,7 @@ Fable's cost per paper ranged from $20.94 to $36.37 (standard deviation $3.68). 
 
 - The mean score difference is +1.25 with a standard error of 4.68 / √20 = 1.05, so it is within about one standard error of zero.
 - Critical plus Major per claim is 275 / 848 = 0.324 for Sonnet and 296 / 907 = 0.326 for Fable. Fable's higher Major count goes with its longer claim lists.
-- The difference is not uniform down the ranking. On ranks 1–14 Fable's score is higher on 9 papers, lower on 4 and tied on 1. On ranks 15–19 it is lower on all 5.
+- The difference is not uniform down the ranking. On ranks 1–14 Fable's score is higher on 8 papers, lower on 5 and tied on 1. On ranks 15–19 it is lower on all 5, and on rank 20 it is higher.
 
 ### The five worst papers across arms [data]
 
