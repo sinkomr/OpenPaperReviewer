@@ -1,0 +1,333 @@
+{
+ "paper": "arXiv:2609.37516v1",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The claim that leakage is transient and the film reverts to insulating once roughening is complete rests on one c-AFM frame (Fig. 2K); loss of electrical path under delaminated blisters is not excluded and the capacitors on leaky films stay leaky.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2K shows 30-50 nA streaks only inside the freshly scanned strip, but Fig. 5C shows the roughened film is blistered with cavities at the YHO/LSMO interface, so loss of current there is equally explained by the film detaching from the bottom electrode; Fig. S2A capacitors on leaky films remain leaky, so 'transient leakage' is not shown at device level. Both reviews describe this correctly.",
+   "evidence": "p. 5 Fig. 2I-K; p. 9 Fig. 5C; Fig. S2A; text p. 6 and Discussion p. 11",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The leakage current is attributed to electrons released by oxygen evolution, but no charge balance is given and the measured 30-50 nA far exceeds what oxidising the film's lattice oxygen could supply.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Using 55 O/nm^3 for HfO2, the oxygen under a ~20 nm tip contact through the 10 nm film can supply only ~4e5 electrons, exhausted in ~2 us at 40 nA, versus ~ms pixel dwell; over the whole strip the deficit is ~10^3, so OER electrons can at most be a minor part of the current. B makes this quantitative argument correctly; A only says the causal link is not shown.",
+   "evidence": "p. 6 text (30-50 nA, Fig. 2K); Discussion p. 11 equation and 'contributes directly'",
+   "checked_figure": true,
+   "recomputed": "HfO2: 9.68 g/cm3 /210.5 g/mol x 6.02e23 = 2.77e22 f.u./cm3 -> 55 O/nm3. Contact volume 20x20x10 nm3 = 4000 nm3 -> 2.2e5 O -> 4.4e5 e-. 40 nA = 2.5e11 e-/s -> depleted in 1.8 us. Strip ~4 um x 1.3 um x 10 nm = 5.2e7 nm3 -> 2.9e9 O -> 5.7e9 e- = 0.9 nC, vs 40 nA x ~85 s ~ 3.4 uC: ratio ~4e3."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "Oxygen gas evolution (OER) as the origin of the blisters is inferred from their shape; dielectric breakdown/electroforming and Joule heating at ~9 MV/cm fit equally and no gas or reaction product is detected.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05",
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Roughening starts at scan 5 (-9 V, Fig. 2H) across a 7-10 nm film, i.e. ~9-13 MV/cm, well above the 3.5 MV/cm coercive field and typical HfO2 breakdown fields; the paper itself attributes Mn/Sr in the blisters to Joule heating (Fig. S7), which points to thermal/breakdown damage. Both reviews state this correctly; B adds the field estimate.",
+   "evidence": "p. 5 Fig. 2A,H; p. 9 Fig. 5C; Fig. S7; Discussion p. 11",
+   "checked_figure": true,
+   "recomputed": "9 V / 10 nm = 9 MV/cm; 9 V / 7 nm = 12.9 MV/cm; vs Ec = 3.5 MV/cm (Fig. S3)."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The height rise produced by tip scanning of a bare film is identified with capacitor wake-up, but no woken-up capacitor is examined for height or in cross-section; the link rests on co-occurrence with a PFM loop.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4A-B and Fig. S6 are tip-scanned regions next to electrodes at 9-10 V tip bias, a field and geometry different from W-electrode cycling (Fig. S5); the abstract's 'devices exhibiting wake-up show a uniform increase in surface height' is therefore not measured on devices. Both reviews describe it correctly.",
+   "evidence": "p. 8 Fig. 4A-D; Fig. S5; Fig. S6; abstract",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The PFM loop on the biased region (Fig. 4D) is taken as confirming ferroelectric switching, but the amplitude loop is strongly asymmetric rather than butterfly-shaped and electrostatic/charge-injection contributions are not excluded.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "raised as Minor (loops also occur in non-ferroelectric HfO2)"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 4D amplitude rises from ~250 pm at -12 V to ~580 pm at +12 V, one-sided, while the phase switches ~180 deg (28 to 208 deg); 'clear butterfly' is inaccurate and 'confirming' too strong, but ferroelectricity of the film is independently shown by capacitor PUND (Fig. S3) and 180-deg phase loops are standard practice, so this is a Minor point that mainly feeds I4. A rates it Major (slightly high); B's Minor is closer.",
+   "evidence": "p. 8 Fig. 4C-D; Fig. S3",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The uniform height rise is attributed to homogeneous oxidation of LSMO and oxygen migration into YHO, but oxidation contracts LSMO, the ~2.8 nm rise sits in an uncharacterised ~2 nm interfacial layer, and the stated oxygen direction is internally inconsistent.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. S6 gives 33.65 to 36.45 nm (+2.80 nm) with a new ~2 nm dark interfacial layer; filling LSMO vacancies reduces chemical expansion, so the rise cannot come from LSMO oxidation itself, and LSMO oxidation implies oxygen leaving YHO, opposite to the abstract's 'oxygen migration into the ferroelectric layer'. B gives the contraction argument correctly; A states the same gap less specifically (cause not shown).",
+   "evidence": "p. 10 text; Fig. 5B, 5D; Fig. S6; abstract; Discussion p. 11",
+   "checked_figure": true,
+   "recomputed": "36.45 - 33.65 = 2.80 nm, matching the ~2-2.9 nm AFM step (Fig. 4B)."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "Inhomogeneous Mn oxidation in pristine LSMO is declared the origin of leakage on the basis of one lamella per film type, a two-sample association with no causal test.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-12"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 5G pristine-leaky L3/L2 (6 regions) has SD ~0.27 vs ~0.09 for pristine-ferroelectric (9 regions, Fig. 5D), from one lamella each, and the leaky mean (~2.42) is also lower (more oxidised) than the ferroelectric one (~2.78), a confound neither the text nor the mechanism addresses; 'fundamentally related' is not established. Both reviews correct; B notes the mean difference.",
+   "evidence": "p. 9 Fig. 5D, 5G, 5H-I; p. 10 text",
+   "checked_figure": true,
+   "recomputed": "Pristine leaky ~2.88,2.26,2.35,2.33,2.13,2.56: mean 2.42, SD 0.27. Pristine FE ~2.62,2.92,2.83,2.83,2.75,2.79,2.86,2.70,2.75: mean 2.78, SD 0.09."
+  },
+  {
+   "issue_id": "I8",
+   "issue": "A nanoscale spread of LSMO oxygen content is said to explain device-to-device variability, but no device-scale measurement links it, and 30-150 um electrodes would average over many such regions.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The EELS regions are within a ~100 nm-scale lamella while electrodes are 30-150 um in diameter (Methods), so each capacitor samples many regions of both kinds; the explanation for 4/9 vs 5/9 devices within one film (Fig. 1G) is not tested. Both reviews correct; B states the averaging argument explicitly.",
+   "evidence": "Discussion p. 11; Methods (electrode diameters); Fig. 1G",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The optimised film's improved oxygen stoichiometry and more homogeneous Mn state are asserted with no EELS, lattice, XRD or SPM data on that film.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Discussion p. 12 asserts the homogenised Mn state but no figure or SI panel shows any measurement on the optimised film; this is the key link between mechanism and the processing fix. Both reviews correct.",
+   "evidence": "Discussion p. 12; Fig. 6F; SI list S1-S7",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "'Reproducibly yield 100% ferroelectric devices' without altering the phase rests on 10/10 capacitors on a single film, with no loops, no phase data for that film, and no record of the prior processing conditions.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "One film, 10 devices; versus the best earlier film (6/8) the difference is not statistically significant, and 'reproducibly' and 'without altering the phase' have no supporting data (no XRD of the optimised film). Both reviews correct.",
+   "evidence": "Abstract; Discussion p. 12; Fig. 6F; Fig. 1G; Methods (cooling 6 C/min, 10 mbar)",
+   "checked_figure": false,
+   "recomputed": "Fisher exact, 10/10 vs 6/8: P(both failures in the 8-device group) = C(8,2)/C(18,2) = 28/153 = 0.18 (one-sided)."
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The headline claims that operando surface evolution is a sensitive probe / powerful diagnostic of reliability and a practical route for hafnia devices generalise from one region per film in one epitaxial stack with no predictive test.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "G-01",
+     "G-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-06",
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The contrast in Fig. 3I is between one leaky and one ferroelectric region; no blind or predictive use of the probe on new samples, and no non-epitaxial or non-oxide-electrode stack, is shown, so 'establishes' and 'powerful diagnostic' overreach. Both reviews correct; the weakness compounds I7-I10.",
+   "evidence": "Abstract; Conclusion p. 12; Fig. 3I; Fig. 6F",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "All 11 of A's Major issues hold up (10 valid at Major, the PFM loop point I5 valid but in my view Minor, so slightly over-rated). It covers every Major problem B found, including the charge-balance issue only qualitatively (I2), and its arguments are correct but less quantitative than B's.",
+  "B": "All 10 of B's Major issues hold up, and B gives the sharpest specific arguments: the 30-50 nA versus OER charge balance (I2), LSMO contraction on oxidation placing the height rise in the interfacial layer (I6), electrode-size averaging (I8) and the mean shift between lamellae (I7). It rates the PFM-loop issue Minor, which I judge correct; it misses no real Major problem.",
+  "ranking": [
+   [
+    "B"
+   ],
+   [
+    "A"
+   ]
+  ],
+  "best": "B",
+  "why": "Both reviews find the same core problems with equal accuracy, but B backs them with correct quantitative and physical arguments and calibrates the PFM point better, so it is the more useful report for an editor; the margin is small."
+ },
+ "notes": "Supplementary figures S2-S7 were only available as captions plus low-resolution renders; scan sizes and pixel dwell times for the c-AFM charge-balance estimate are not stated, so the estimate uses a typical contact radius and scan time and is order-of-magnitude only."
+}

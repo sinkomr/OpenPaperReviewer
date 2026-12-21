@@ -1,0 +1,419 @@
+{
+ "paper": "arXiv:2611.13363v1 - Ultrafast Hole Transport and Electron Localization in Superatomic Re6Se8Cl2",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "At the Re O2 edge, 'significant hole thermalization but minimal electron thermalization' rests on a fixed electron cutoff chosen by eye on a four-point grid, and the Re and Se edges need different 'unthermalized' electron cutoffs (2.0 vs 3.1 eV).",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Hole cooling is reasonably supported by the decaying 44-45 eV feature (Fig. 2d), but electron cutoff is held at 2.0 eV at Re while 3.1 eV is needed at Se (SI Note 4.B), which a single electron distribution cannot satisfy; unresolved electron cooling is not the same as minimal. A states the cutoff incompatibility explicitly; B states the fixed, untested cutoff.",
+   "evidence": "pp. 6-7; Fig. 2b/2c caption; SI Note 4.B and Figs. S4c, S5c",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The Se-edge electron (CB, ~59.3 eV) feature loses roughly half its amplitude with a 0.8 ps fit the caption calls 'thermalization', contradicting the text's 'little to no electron thermalization'.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-04",
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "raised as text/figure inconsistency, rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3d blue trace goes from about -2.4e-4 to about -1.3e-4 with tau = 0.8 +/- 0.4 ps labelled electron thermalization, while p. 8 says little to no electron thermalization; cooling and population loss are not separated, so the flat-band argument loses its Se-edge support.",
+   "evidence": "Fig. 3d and caption (p. 7-8); text p. 8-9",
+   "checked_figure": true,
+   "recomputed": "Fig. 3d read-off: -2.4e-4 -> -1.3e-4, i.e. ~45% loss within ~1 ps"
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The headline inference of flat conduction bands from 'minimal electron thermalization' does not follow from the data.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Flat CBs are a DFT result (Fig. 1c/2e) that the data do not contradict, but the experimental inference rests on I1 and I2: electron cooling within the response time is not excluded and the Se electron feature does evolve (Fig. 3d). Both reviews describe this correctly.",
+   "evidence": "Abstract; p. 2 ('confirm the existence of flat CBs'); p. 9, 11; Figs. 2b, 3d",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "'Electron localization' (title) and 'VBs much more dispersive with more delocalized states than CBs' are not measured; they are inferred from the electron/hole thermalization asymmetry.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-06",
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No measurement of localization, mobility or dispersion is made; the asymmetry in cutoffs (I1/I2) is the only input and has other explanations (sub-resolution cooling, edge-specific PDOS sensitivity). B additionally flags the title's 'hole transport'.",
+   "evidence": "Title; p. 11 conclusions paragraph",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "'Hot hole transfer from Re to Se atoms' is asserted from similar ~0.8 ps timescales and DFT orbital weights, not from a measured population shift between sites.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper itself says 'the net effect of hot hole thermalization is equivalent to hot hole transfer' (p. 9), i.e. a reinterpretation of band-edge cooling toward Gamma where Se weight rises; similar time constants (0.8, 0.9, 0.7 ps) do not isolate a transfer, and Fig. 3d shows the 3d5/2 hole feature decaying while only the 3d3/2 one grows.",
+   "evidence": "Abstract; p. 9; Figs. 2d, 3d",
+   "checked_figure": true,
+   "recomputed": "Fig. 3d: Se 3d5/2 hole ~2.3e-4 -> ~1.2e-4 while 3d3/2 hole 0 -> ~0.8e-4; summed Se hole signal does not increase"
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The claim that hot holes are predominantly on Re relies on a 0.6 eV cutoff difference (3.1 vs 2.5 eV) that is one step of a coarse, by-eye four-point grid in a model that ignores carrier density.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same coarse-grid point rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Cutoffs tried are 3.1/2.5/2.0/1.5 eV (Fig. 2c, 3c), so 3.1 - 2.5 = 0.6 eV is a single grid step chosen visually; a cutoff parameterises spectral sensitivity at each edge, not where holes sit, so it cannot give the Re share. Supporting evidence for I5 rather than a standalone conclusion.",
+   "evidence": "p. 9; Fig. 2b/2c, 3b/3c captions",
+   "checked_figure": false,
+   "recomputed": "3.1 eV (Re, 0.07 ps) - 2.5 eV (Se, 0.07 ps) = 0.6 eV = one grid step"
+  },
+  {
+   "issue_id": "I7",
+   "issue": "SVD component labels ('component 1 is hole thermalization', components 2/3 BGR and electrons) are not demonstrated: a single SVD component has a fixed spectral shape and components 2 and 3 are shown only as an unspecified weighted average.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "first-component point raised at Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "A fixed-shape singular vector cannot represent a blueshifting thermalization line shape, and SVD vectors are not physical spectra without rotation or global fitting; SI Note 3 combines components 2 and 3 'in a weighted average' without giving weights. The main hole-cooling result does not depend on SVD, so Minor.",
+   "evidence": "p. 7; SI Note 3; Fig. S2",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The band-gap-renormalization assignment at ~46.5 eV rests on an order-of-magnitude weaker SVD residual with no BGR calculation, and conflicts with the observed blueshift of that feature.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Text (p. 7) says BGR causes a red shift, yet p. 5 says the ~46.5 eV feature blueshifts and SI Note 3 calls the BGR shift 'minimal'; components 2+3 are 10x weaker than component 1 and no BSE run with a renormalised gap is shown, yet BGR is labelled in Fig. 2a and in the abstract.",
+   "evidence": "p. 5, p. 7; SI Note 3; Figs. 2a, S2b",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The abstract/summary claim that electron, hole, band-gap and phonon dynamics are decomposed and 'separated at both Re and Se sites' overstates: BGR and phonons are shown only at Re and the Re decomposition rests on unverified SVD labels.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No BGR or phonon analysis is presented for the Se edge (Fig. 3 has only hole/electron features; Fig. 4 uses a Re-edge window), so 'separated at both Re and Se sites' (p. 11) is not shown; only the hole component is robust (see I7, I8).",
+   "evidence": "Abstract; p. 11 summary; Figs. 3, 4, S2",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The red fit curve in Fig. 4a has a period of about 0.56 ps (~1.8 THz), twice the stated 270 fs (3.6 THz).",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Reading the dashed sine fit in Fig. 4a, maxima sit near 0.05, 0.60, 1.17, 1.73 ps and minima near 0.33, 0.88, 1.45 ps, giving ~0.56 ps; the FFT peak at 3.6 THz in Fig. 4b is a single point of a coarse spectrum (~0.5 THz resolution for a ~1.9 ps window). Both reviews give the same correct numbers.",
+   "evidence": "Fig. 4a, 4b (p. 10), zoomed at 300 dpi",
+   "checked_figure": true,
+   "recomputed": "period = (1.73-0.05)/3 = 0.56 ps -> 1/0.56 ps = 1.79 THz; stated 270 fs -> 3.7 THz; FFT resolution ~1/1.9 ps = 0.53 THz"
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The assignment to the cluster-twisting mode is not specific: the quoted 1.69-5.25 THz range accommodates either 1.8 or 3.6 THz and the frequency itself is inconsistent.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "window-too-wide point rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "With a three-fold-wide reference range and the I10 frequency discrepancy, the mode identification is not established, but this is a consequence of I10 rather than an independent flaw; Minor once the frequency is fixed.",
+   "evidence": "p. 10; Fig. 4a-c",
+   "checked_figure": true,
+   "recomputed": "5.25/1.69 = 3.1-fold range; contains both 1.8 and 3.6 THz"
+  },
+  {
+   "issue_id": "I12",
+   "issue": "The 'cosine character at t0' used to choose DECP over ISRS is asserted without a fitted phase, t0 uncertainty or response function, with ~70 fs sampling.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The plotted fit does start near a maximum, so the claim is weakly supported rather than unsupported; but with ~70 fs steps (one step = a quarter period of 270 fs) and no stated t0 error, cosine vs sine is not cleanly separable. Both reviews rate this Major and Unsupported, which overstates a missing-uncertainty problem.",
+   "evidence": "p. 10; Fig. 4a point spacing",
+   "checked_figure": true,
+   "recomputed": "sampling ~0.07 ps; quarter period of 0.27 ps = 0.068 ps (1 step); of 0.56 ps = 0.14 ps (2 steps)"
+  },
+  {
+   "issue_id": "I13",
+   "issue": "'Hole-mediated' displacive phonons (abstract) rest on the statement that the oscillation is only in the positive signal, but only one 45.9-46.3 eV window is shown and no energy-resolved oscillation analysis is given.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04",
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-05",
+     "F-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4a averages only 45.9-46.3 eV (at the labelled BGR/upper-hole region, not the 44-45 eV hole feature); the Fig. 2a map shows horizontal modulation stripes that also cross the ~48 eV bleach, so 'only present in the positive signal' is not demonstrated, and the sign argument is not a standard test for which carrier drives DECP.",
+   "evidence": "Fig. 4a caption; Fig. 2a map (p. 5); p. 10",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I14",
+   "issue": "No measurement links hole transfer/thermalization to the coherent phonon launch; the abstract's 'dominated by charge transfer between metallic sites which drives phonon coupling' and the p. 10-11 mechanism (holes 'displacively excite' twisting phonons that 'facilitate energy transfer') are unsupported.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01",
+     "F-07"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-02",
+     "F-06",
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The oscillation starts at t0 while hole cooling takes 0.8 ps, so a displacive force following hole relaxation would weakly drive a 1.8-3.6 THz mode; nothing quantifies 'dominated' and no energy-transfer measurement exists. A's physics check is right; its Critical rating is slightly high because the core element-resolved hole-cooling result survives. B's F-07 rates the energy-transfer clause only Minor.",
+   "evidence": "Abstract; p. 10 mechanism paragraph; p. 11; Fig. 4a",
+   "checked_figure": true,
+   "recomputed": "DECP amplitude for force rise time tau: ~1/sqrt(1+(w*tau)^2); w=2pi*1.8 THz=11.3/ps, tau=0.8 ps -> w*tau=9 -> ~11%; at 3.6 THz -> ~5.5% (A's 6-11% checks)"
+  }
+ ],
+ "compare": {
+  "A": "All 14 of A's Major/Critical issues hold up (one, the cos/sin phase, is overstated); its arguments are quantitative and correct (Fig. 4a period, Se electron decay in Fig. 3d, incompatible electron cutoffs, the rise-time argument against a hole-driven displacive launch). It covers every issue B raises and adds the Se-edge electron-decay contradiction, the coarse 0.6 eV grid and the SVD-label problem at Major. Calibration is mostly right, slightly high on mode assignment, SVD labels and phase, and Critical on the causal claim where Major is more apt.",
+  "B": "B's 10 Major-raised issues all hold up (phase overstated as with A), and it catches the main headline overclaims and the Fig. 4a period error. It rates several real problems only Minor: the Se electron feature decaying despite 'little to no electron thermalization' (a central plank of the flat-band argument), the one-grid-step Re/Se hole cutoff, the SVD labels, and the energy-transfer clause; it also accepts the 45 eV blueshift as Supported. Its summaries are terser and less quantitative.",
+  "ranking": [
+   [
+    "A"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "best": "A",
+  "why": "A finds the same headline problems as B plus the Se-edge electron-decay contradiction at Major, with correct quantitative support throughout, so an editor relying on one report would be better served by A."
+ },
+ "notes": "Fig. S2/S4/S5 not rendered at full resolution; Fig. 4a and 3d values read off the rendered figures by eye. Neither review flagged at Major the caption/text inconsistency for the 1.7 ps Re hole cutoff (caption 1.5 eV, text 2.0 eV), which also changes the 0.6 eV Re-Se comparison at late times. Cited sources (refs 18, 36, 39) were not checked online."
+}

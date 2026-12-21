@@ -1,0 +1,305 @@
+{
+ "paper": "arXiv:2610.34292v1",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The Fig. 3 amplitudes do not scale with the modelled Cu current fraction, so the claimed agreement of the thickness trend with the current-distribution hypothesis is qualitative only.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same mismatch quantified, rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Between 3/4 nm and 6 nm the modelled Cu share changes only from 82-89% to 94%, yet in Fig. 3 the hysteretic amplitude grows ~2.6-2.9x and the sinusoidal one ~24x; the current-redistribution argument the paper uses to separate SMR and OMR therefore does not account for the data. A and B both give correct numbers; B rates it Minor.",
+   "evidence": "Fig. 3 (p. 9); SI-3 eq. and current-share formula (pp. 18-19)",
+   "checked_figure": true,
+   "recomputed": "FS: rho_Cu(4)=1.68e-8*(1+117/32)=7.82e-8 -> Rs=19.6 ohm; rho_Pt(2)=1.06e-7*2.875=3.05e-7 -> Rs=152 ohm; share(4nm)=152/171.6=0.89; share(3)=152/185=0.82; share(6)=152/161.6=0.94. Fig.3 read: hyst 0.9 (3nm), 1.0 (4nm), 2.6 (6nm) -> 2.6/0.9=2.9 vs 0.94/0.82=1.15; sin -0.3 (4nm) -> -7.2 (6nm), ratio ~24."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The claimed 'saturation' at 6 nm rests on two points (6 and 25 nm) and the 25 nm amplitudes are ~27% lower, so it neither shows saturation nor 'supports the quantitative estimates'.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Unsupported but Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 3 has no point between 6 and 25 nm and both components fall from 6 to 25 nm, so 'saturation' and its use as confirmation of the current model are unsupported; but this is a side argument and the main conclusion does not rest on it. A's Major rating partly reflects that its summary folds in the I1 mismatch.",
+   "evidence": "Fig. 3 (p. 9); SI-2 text (p. 17)",
+   "checked_figure": true,
+   "recomputed": "hyst 1.9/2.6=0.73; sin 5.3/7.2=0.74 -> ~26-27% decrease from 6 to 25 nm"
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The abstract claims the spin and orbital contributions are 'disentangled', but no quantitative decomposition of the intermediate-thickness signals is made.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper shows the CoO/Pt and Cu-dominated end members and a sign change, but never fits the trilayer signals as weighted SMR+OMR; combined with I1 the separation is qualitative only.",
+   "evidence": "Abstract; pp. 7-9; Figs. 2, 3, S1",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The Cu-O chemical bonding at the CoO/Cu interface, presented as the cause of the orbital current, is never measured; the only chemical data (EELS) are presented as showing no oxidation.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-06",
+     "D-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-04",
+     "F-08"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No XPS/XAS/EELS fine structure probes interfacial bonding; Fig. S2 only shows elemental profiles at ~nm resolution, so 'Cu-O bonds' is an inference by elimination. The objection is right, but B's Critical overrates it: the experimental result (capped Cu still gives the CoO/Cu*-like signal) stands; only the mechanistic label is speculative.",
+   "evidence": "pp. 9-10; Conclusion p. 10; SI-4 Fig. S2",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "Attribution of the orbital current 'solely' to the interfacial OREE at CoO/Cu is by incomplete elimination: Cu bulk, the Cu/Pt interface and orbital currents from Pt are not excluded by any control.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-08",
+     "D-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-07",
+     "F-09",
+     "F-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Capping with Pt rules out the oxidised Cu surface as source, which is the paper's genuine advance, but 'alone'/'solely' at CoO/Cu would need e.g. a non-oxide/Cu control or varying the cap; Pt (large orbital Hall) and the Cu/Pt interface are present in every trilayer. Both reviews describe this correctly.",
+   "evidence": "Abstract; title; pp. 9-10; Conclusion p. 10",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "That the Cu-related signal at 6 nm is orbital (OMR) rests on its resemblance to the CoO/Cu* signal of Ref. [21] rather than on an independent test here.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Partially Supported at Minor"
+   },
+   "B": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Relying on the authors' earlier assignment in Ref. [21] plus matching amplitude is reasonable practice for a follow-up; the caveat is real but B's Major overstates it, while A's Minor is appropriate.",
+   "evidence": "p. 7 and p. 9; Fig. 2(d)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "Ref. [22] is cited as predicting a colossal OREE for an oxygen layer 'at the CoO/Cu interface', but it treats a surface-oxidized Cu film.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same mis-citation, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Ref. [22] is titled 'Orbital Rashba effect in a surface-oxidized Cu film', so the paper misdescribes it; the physics is analogous, so this is a wording/citation fix rather than a broken conclusion. B overrates it at Major.",
+   "evidence": "p. 10; reference list [22] (p. 13)",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The abstract's 'reproducible and stable orbital-current generation at ambient conditions' has no supporting data: one series, one temperature (200 K), no replicates or ageing tests.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "All transport data are at 200 K and 11 T on a single sample per thickness, with no time-dependent or room-temperature measurements, so the stability/reproducibility claim that motivates the work is asserted, not shown.",
+   "evidence": "Abstract; SI-1, SI-2 (pp. 16-17)",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The abstract claims the work identifies Cu-oxide interfaces as 'efficient' OAM sources and 'clarifies the microscopic mechanism', but efficiency is not quantified and the mechanism is inferred.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No orbital-current efficiency or conversion figure is extracted, and the mechanism rests on I4/I5 elimination arguments; the abstract wording exceeds the evidence. This overlaps heavily with I4/I5.",
+   "evidence": "Abstract; pp. 9-10",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The claim of a platform that 'does not require relativistic SOC' is not tested: every trilayer contains Pt and no heavy-metal-free cap is measured.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "The objection is correct (Pt is in every stack), but the Pt-free CoO/Cu* result exists in Ref. [21] and the claim is an outlook that the editor would ask to soften; the paper's results survive, so Major overstates the consequence.",
+   "evidence": "Abstract; p. 10",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "All 8 of A's Major issues are real; it is the only review to rate the Fig. 3 versus current-fraction mismatch (I1) as Major, with correct numbers, and it also catches the SI-3 'lower estimate' contradiction. Its calibration is mostly good: it keeps the Ref. [22] mis-citation and the analogy-based OMR assignment at Minor, and over-rates only the saturation point (I2) and the SOC-free outlook (I10).",
+  "B": "All 8 of B's Major/Critical issues are real, and it covers the same headline overclaims as A (I3-I5, I8-I10). It finds the Fig. 3 mismatch but rates it Minor, so the main quantitative weakness is underplayed. Calibration leans high elsewhere: Critical for the Cu-O bonding (I4), and Major for the Ref. [22] wording and the analogy-based OMR assignment.",
+  "ranking": [
+   [
+    "A"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "best": "A",
+  "why": "The two cover nearly the same ground, but A flags the paper's main quantitative inconsistency (Fig. 3 vs current share) at the right severity and is better calibrated on the citation and analogy issues, where B inflates."
+ },
+ "notes": "The Fig. 3 values were read by eye from the 110 dpi render (about +/-0.2e-3). Rxx values are not given, so B's point that the 6 nm sinusoidal amplitude is inconsistent with the raw Fig. S1 swing could not be checked exactly. Ref. [21] was not read; it was judged only through how the paper describes it."
+}
