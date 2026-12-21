@@ -14,7 +14,7 @@ Each statement is tagged **[data]** (counted from files in this folder), **[calc
 |---|---|
 | 1. The papers the cheap model flags really are problem papers | **Supported.** All 20 flagged papers had at least 5 real Major problems, by a blind grader. |
 | 2. The expensive model adds something on the flagged papers | **Supported.** Two blind graders of different models each preferred the expensive model's review on 17 or 18 of 20 papers, and neither ever preferred the cheap one. The second grader's model wrote neither review. Both graders are Claude models; no human or outside-family grader has checked them. |
-| 3. The cheap model does not pass a bad paper as clean | **Not tested.** Every paper in the test was chosen because the cheap model scored it badly. No paper the cheap model scored well was re-reviewed. |
+| 3. The cheap model does not pass a bad paper as clean | **Not yet tested.** Every paper graded so far was chosen because the cheap model scored it badly. Ten papers drawn at random from just below the cut have since been reviewed by the expensive model; they have not been graded. Raw counts are in `marginal/RESULTS.md`. |
 
 Until the third is measured, the scheme can be defended as a way to spend extra effort where it is most likely to matter. It cannot be defended as a way to find all the weak papers.
 
@@ -153,7 +153,7 @@ The scheme is cheaper than the expensive model on every paper while f is below 1
 |---|---|---|
 | Regrade the same 20 blinded bundles with a grader of a third model | Is the 17-to-0 same-model preference? | **Done.** Opus 5.5 preferred the Fable review on 18, tied on 2 and never preferred Sonnet. The conclusion stands. |
 | Have a human referee, or a grader from another model family, rank the two reviews on a subset | Do Claude models share a severity scale that favours the larger model? | Preference for the Sonnet review, or an even split |
-| Review about 20 randomly chosen papers from below the cut with the expensive model, then grade blind | Does the cheap model pass bad papers? | Several papers where the expensive review finds a Critical problem the cheap review rated Minor or missed. With none in 20, the miss rate is below 14% at 95% confidence. A five-paper version, on the five lowest-scoring papers, was started and stopped before any review was written; five clean papers would only have bounded the miss rate below 45%. |
+| Review about 20 randomly chosen papers from below the cut with the expensive model, then grade blind | Does the cheap model pass bad papers? | Several papers where the expensive review finds a Critical problem the cheap review rated Minor or missed. With none in 20, the miss rate is below 14% at 95% confidence. **Reviews done, grading pending:** ten papers drawn at random from ranks 21 to 60 (`marginal/`), with the outcome definitions fixed before the reviews started. Zero misses in 10 bounds the miss rate in that band below 26%. |
 | Repeat the cheap review on the same papers | How wide should the threshold band be? | Rank changes large enough that the top 20 is mostly different papers |
 
 ## The papers
@@ -190,3 +190,4 @@ Scores are 3 × Critical + Major from each review. The last two columns are each
 - `grading/REPORT.md`: the full grading report, including the smaller arms.
 - `grading/grades/`, `grading/key.json`, `grading/scripts/`: the 20 grades, the label key and the scripts that built, checked, audited and scored them.
 - `grading/opus-regrade/`: the 20 Opus 5.5 grades of the same bundles and their scores.
+- `marginal/`: ten Fable 5.2 high-effort reviews of papers drawn at random from below the cut, the frozen draw, the outcomes fixed in advance and the count comparison. Not yet graded.
