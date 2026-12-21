@@ -96,6 +96,8 @@ So on these papers the cheap model saw nearly everything the expensive model saw
 
 ### Cost [calculation]
 
+Costs throughout are each session's reported usage at API list prices. The runs were made on a subscription, so the figures measure usage, not money spent.
+
 Cost per paper for the two-pass scheme is c_scan + f × c_deep, where f is the fraction of papers sent to the second pass. With c_deep = $26.71 (Fable high, 20 papers) and c_scan = $7.65 (Sonnet high, 131 papers):
 
 | Fraction re-reviewed, f | Cost per paper | Against the expensive model on every paper | Against the cheap model alone |
