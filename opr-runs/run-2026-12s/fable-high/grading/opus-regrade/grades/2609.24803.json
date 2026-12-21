@@ -1,0 +1,412 @@
+{
+ "paper": "arXiv:2609.24803v2",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The headline claim that the 2 K hysteretic resistance step is a spin valve formed by a triplet-induced spin moment in Pt is not established; ordinary effects of the Ni magnetisation on partially resistive Nb electrodes are not excluded.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "The rough devices sit on a broad resistive transition at 2 K (R about 0.3-0.4 ohm, Fig. S2a,b) and the step (about 0.42 ohm, Fig. 4d) is about six times the whole Pt/Ni/Pt barrier resistance seen in smooth devices (about 0.07 ohm, Fig. S1) and nearly 1000 times the normal-state MR, so it must come from the electrodes' superconducting state, e.g. stray-field or domain effects, not from spin-dependent scattering in the barrier; no Pt spin moment is measured. A states the barrier-resistance comparison explicitly; B makes the same point more generally (device on a broad transition).",
+   "evidence": "Fig. 4(a),(b),(d) p. 4; Fig. S1(a),(c) p. 8; Fig. S2(a)-(d) p. 9",
+   "checked_figure": true,
+   "recomputed": "Barrier estimate: R = rho t / A with A = 300x200 nm^2 = 6e-14 m^2; Pt 30 nm at ~10 uOhm cm gives 0.05 ohm, Ni 20 nm at ~5 uOhm cm gives 0.017 ohm, total ~0.07 ohm, matching Fig. S1; step 0.42 ohm / 0.07 ohm = 6; normal-state MR at 10 K ~0.5-2 mOhm, so 420/0.5 ~ 800x."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "Opposite switching direction on forward and reverse sweeps is called a 'clear signature' of spin-valve behaviour, but it only shows a hysteretic term odd in the Ni magnetisation history.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor, Partially Supported"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Any magnetisation-dependent resistance with hysteresis gives opposite steps on the two sweeps; the sign pattern in Fig. 4(a) is not specific to a P/AP spin valve. The point is correct but largely a sub-part of I1, so A's Major rating is high and B's Minor is better calibrated.",
+   "evidence": "Fig. 4(a),(b) p. 4; text p. 4",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The closing significance claims (a novel route/approach to use triplet pairs in spintronics) rest entirely on the unestablished triplet origin of the effect.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-07"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "The abstract's last sentence and the conclusion follow directly from I1; if the triplet attribution fails, the novelty claim fails with it.",
+   "evidence": "Abstract; conclusion p. 5",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The Tc suppression of Nb/Pt/Ni trilayers relative to a Nb/Ni bilayer is said to 'confirm' triplet formation in Pt, without a Nb/Pt control or any magnetic-configuration dependence.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "A 0.17-0.39 K Tc difference between separately grown films can come from ordinary Pt proximity/interface pair breaking; the cited works [35,36] tie Tc suppression to changes in magnetic non-collinearity, which is not varied here. This is the paper's only direct evidence of triplets in Pt.",
+   "evidence": "Fig. 1 and text p. 2",
+   "checked_figure": true,
+   "recomputed": "Tc differences read from Fig. 1: 0.17-0.39 K below the Nb/Ni point."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The statement that the Rashba Hamiltonian vanishes at an ideally flat Nb/Pt interface for perpendicular current is incorrect, because H_R acts on every electron's (mostly in-plane) momentum, not on the drift direction.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "For E along the interface normal, (E x p) is nonzero for any in-plane momentum component on the Fermi surface, so interfacial Rashba SOC exists at flat interfaces (as in the Bergeret-Tokatly theory [27]); only the net current-induced polarisation for current along z vanishes. Both reviews describe this correctly; it undermines the stated rationale for roughness engineering.",
+   "evidence": "p. 2-3, Fig. 2(a),(b) and caption",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "An out-of-plane Ni moment (needed for the canted-magnetisation condition) is inferred from a slightly higher in-plane saturation field, which cannot show an out-of-plane component.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-02",
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2(c) shows only in-plane, first-quadrant loops that differ modestly in approach to saturation; roughness-induced in-plane demagnetisation or pinning gives the same; no out-of-plane or angle-dependent measurement is shown, yet the Discussion uses it to claim the Satchell condition is satisfied.",
+   "evidence": "Fig. 2(c) p. 3; Discussion p. 5",
+   "checked_figure": true,
+   "recomputed": "From Fig. 2(c) the two curves reach 0.95-1.0 within roughly 10-30 mT of each other; the quoted 130 vs 90 mT depends on an unstated criterion."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The abstract asserts that the introduced roughness created finite Rashba SOC at Nb/Pt and an out-of-plane Ni moment; neither is measured.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Roughness is shown (AFM, SEM), but Rashba SOC and the out-of-plane moment are inferred only from the schematic of Fig. 2(a,b) and the in-plane loop (I5, I6).",
+   "evidence": "Abstract; Figs. 2, 3; conclusion p. 5",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "Rough and smooth devices differ in more than interface roughness (most visibly the electrodes' superconducting state), so the smooth-device null does not isolate roughness-enhanced triplet generation.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Smooth devices are fully superconducting below ~7.8 K with flat R of ~0.07 ohm, while rough devices have transitions spread from ~8.3 K to below 2 K; growth pressure changes Nb quality as well as roughness, and interface roughness itself is not quantified.",
+   "evidence": "Fig. S1(a),(c) p. 8 vs Fig. S2(a),(b) p. 9",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The abstract's claim that the effect's magnitude depends on singlet-triplet conversion efficiency is untested: efficiency is never measured or varied, only two growth conditions are compared.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "A presence/absence contrast between two confounded device sets (I8) cannot establish a dependence on a conversion efficiency that is not quantified.",
+   "evidence": "Abstract; p. 4-5",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The 'order of magnitude' enhancement over the earlier smoother Nb/Pt/Ni/Nb junctions compares different stacks and conditions, and the paper's own numbers give a factor of about 400.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor, Partially Supported"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "1 mOhm (ref. [34]) vs ~400 mOhm here is ~400x, not 10x, and the comparison is to a different stack (no top Pt) from another paper; the misstatement understates the effect and the confound is covered by I8, so Minor.",
+   "evidence": "Introduction p. 2; Discussion p. 5; Fig. 4(d)",
+   "checked_figure": true,
+   "recomputed": "400 mOhm / 1 mOhm = 400, i.e. ~2.6 orders of magnitude."
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The mechanism invokes the supercurrent spin-Hall effect of ref. [18], predicted for a zero-voltage Josephson supercurrent, while the devices are resistive and show no Josephson coupling; the claim that Josephson coupling is not required is unsupported.",
+   "kind": "citation/prior-work",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-04",
+     "C-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "At 2 K the rough devices are resistive (0.3-0.4 ohm, Fig. S2) with no Josephson coupling per the authors, so the current through Pt is not a stationary supercurrent as in [18]; no argument or calculation extends the prediction to this regime.",
+   "evidence": "Introduction p. 2; Discussion p. 5; Fig. S2(a),(b)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I12",
+   "issue": "The claim that the Pt spin moment's direction is set by the bias current (in-plane, collinear with Ni) is asserted without a mechanism: a current perpendicular to the interface gives no net in-plane polarisation in the flat case, and random roughness tilts average out.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "claim not extracted"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The Fig. 4(c) model needs an in-plane MS parallel or antiparallel to M_Ni; the only support is the bias-sign reversal itself and the same inference in [34].",
+   "evidence": "Introduction p. 2; p. 4; Fig. 4(c)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I13",
+   "issue": "'Independently switchable' by field and by bias current is not demonstrated: no switching at fixed field by current reversal is shown, only the sign of the branch difference changing with bias.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor, Partially Supported"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 4(d) and S2(c) do show ΔR reversing with bias sign, so current control is partly shown; the gap (no fixed-field current toggling) is real but secondary to I1, so A's Major is high.",
+   "evidence": "Abstract; conclusion p. 5; Fig. 4(d); Fig. S2(c)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I14",
+   "issue": "The two arguments used to exclude a normal spin-Hall contribution (rapid decay with temperature, absence in smooth devices) do not single out a triplet origin.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-09"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported"
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "The collapse of ΔR from ~0.42 to ~0.08 ohm between 2 and 4 K (Fig. 4d) does argue against a normal-state Pt spin-Hall effect, so B overstates in saying it does not separate normal from superconducting origins; what it does not exclude are other superconductivity-related non-triplet mechanisms, which is I1, and the smooth-device argument is weakened by I8.",
+   "evidence": "Discussion p. 5; Fig. 4(d)",
+   "checked_figure": true,
+   "recomputed": "ΔR(4 K)/ΔR(2 K) ~ 0.08/0.42 ~ 0.2."
+  }
+ ],
+ "compare": {
+  "A": "Accuracy: all 13 issues A raises at Major/Critical are real (one, I13, overstated), and its headline objection (I1) is the sharpest of the two, quantifying the step as six times the smooth-barrier resistance. Coverage: it alone raises the in-plane spin-moment mechanism gap (I12) at Major and misses nothing B raised validly except the partly valid spin-Hall-exclusion point (I14), which it judged Supported. Calibration: somewhat high on sub-points (I2, I10, I13 at Major where Minor fits).",
+  "B": "Accuracy: 9 of its 10 Major/Critical issues are valid and one (I14) is only partly valid, since the temperature dependence does argue against a normal-state spin-Hall origin. Coverage: it catches the same core problems as A (triplet origin, Tc control, Rashba argument, out-of-plane inference, confounded comparison, Josephson regime) but misses the spin-moment mechanism gap (I12). Calibration: generally well calibrated, rating I2, I10 and I13 Minor, with I14 overrated.",
+  "ranking": [
+   [
+    "A"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "best": "A",
+  "why": "Both find the central problems, but A states the decisive barrier-resistance argument explicitly and covers one more real Major issue with no invalid items, at the cost of mild over-rating of sub-points."
+ },
+ "notes": "Figure values read by eye from 110 dpi renders; the barrier-resistance estimate uses typical low-temperature resistivities for sputtered Pt and Ni. Refs. [18], [27], [28] were not opened; physics of I5/I11 judged from standard theory."
+}

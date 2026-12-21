@@ -10,7 +10,7 @@ import json, re, sys
 G = sys.argv[1].rstrip("/")
 BAD = re.compile(r"grade01-key|key\.json|OpenPaperReviewer|opr-runs|opr-reviews|\bgit\b|run\.json|claims\.json|/root/\.claude|tasks/")
 PATH = re.compile(r"(/(?:tmp|home|root|usr|etc|var|opt)[^\s\"'`;|&)<>]*)")
-OKPATH = re.compile(r"^/(usr|etc|opt|var/lib)/|^/tmp/claude-0/s/\d+/scratchpad/grade01$")
+OKPATH = re.compile(r"^/(usr|etc|opt|var/lib)/|^/tmp/claude-0/s/\d+/scratchpad/grade0\d$")
 
 
 def calls(path):

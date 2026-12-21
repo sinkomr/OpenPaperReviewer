@@ -1,0 +1,493 @@
+{
+ "paper": "2609.31545",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The headline inverted Ms(strain) trend in Fig. 4(a) is a single unreplicated series without error bars (each point apparently a separately prepared film), so attributing the Ms differences to strain is not established; the magnitudes are also implausibly large.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4(a) shows one series, no error bars, with Ms changing -22% (10.2->8.0e5 A/m) at +0.25% and +14% (->11.6e5) at -0.25%, far beyond magnetovolume expectations and comparable to typical thin-film Ms normalization uncertainty; B adds correctly that an Al-rich (48% Co+Fe) amorphous film with Ms ~1.0e6 A/m, equal to stoichiometric Co2FeAl, is itself suspicious. A and C's 'separate films' point relies on the SM, consistent with the main text's pre-bent-deposition method.",
+   "evidence": "p.3-4 text; Fig. 4(a) p.5; p.2 pre-bent substrate method",
+   "checked_figure": true,
+   "recomputed": "dMs/Ms = (8.0-10.2)/10.2 = -22% and (11.6-10.2)/10.2 = +14% for |eps| = 0.25%; volume strain ~ eps(1-2nu) ~ 0.1%. Co2FeAl 5 muB/f.u., a=5.73 A: 4*5*9.274e-24/1.88e-28 = 9.9e5 A/m, same as film Ms."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The claim that the inverted Ms trend is 'opposite to the behavior commonly reported in Heusler alloys' is weakly supported by refs [24-26], two of which are not Heusler Ms-vs-strain studies.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "judged Partially Supported, Minor"
+   },
+   "C": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Ref [25] is an anomalous-Nernst study of Co/Pt on flexible substrates (crossref) and [26] concerns flexible sensors, so only [24] (Co2FeAl calculation) supports the stated trend; but the conventional expectation is standard and the paper's own Co2FeAl DFT (Fig. 5a) agrees, so this is a citation fix, not a Major flaw (B's Minor is right).",
+   "evidence": "p.1 refs [24-26]; reference list; Fig. 5(a)",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "Ku in Fig. 4(b) (~0.5-0.96e6 J/m^3) is essentially the out-of-plane shape anisotropy mu0Ms^2/2 tracking Ms^2, not the in-plane strain-induced uniaxial anisotropy, which the MOKE loops (saturation ~10-30 mT) show is 1-2 orders of magnitude smaller.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Ku/(mu0Ms^2/2) is 1.33 at 0%, 1.24 at +0.25%, 1.14 at -0.25%, so Ku follows Ms^2; the implied anisotropy field 2Ku/(mu0Ms) ~1.4 T is incompatible with in-plane hard-axis saturation near 20-30 mT in Fig. 2. All three reviews describe it correctly.",
+   "evidence": "Fig. 4(b) and 4(a) p.5; Fig. 2 p.3",
+   "checked_figure": true,
+   "recomputed": "mu0Ms^2/2 = 4pi e-7*(1.02e6)^2/2 = 0.654e6 vs Ku 0.87e6; (8.0e5): 0.402e6 vs 0.50e6; (11.6e5): 0.845e6 vs 0.96e6. H_K = 2*0.87e6/(4pi e-7*1.02e6) = 1.36 T. In-plane: mu0Ms*H_K/2 with 20 mT -> ~1e4 J/m^3."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The magnetostriction value lambda = 4.8e-6 cannot be obtained from Fig. 4(c): the Ku-vs-stress slope is negative and its magnitude is inconsistent with the stated value under any sensible stress unit.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4(c) Ku drops from 0.71e6 to 0.50e6 J/m^3 as stress rises from ~7 to ~53 (unitless axis): slope is negative, giving |lambda| ~3e-3 for MPa (B's figure) or ~3e-6 for GPa with an impossible ~21 TPa modulus; A and C's 2.5e-4 uses the SM formula I cannot see, but all agree the number and sign are not reproduced. The positive sign from easy-axis rotation (Fig. 2-3) still stands.",
+   "evidence": "Fig. 4(c) p.5; p.3 text",
+   "checked_figure": true,
+   "recomputed": "slope = (0.50-0.71)e6/(53-7) = -4.6e3 J/m^3 per stress unit; lambda = (2/3)*slope/unit: MPa -> -3.0e-3; GPa -> -3.0e-6. Stress 53 at eps=0.25% implies E = 53/0.0025 = 21 GPa (MPa) or 21 TPa (GPa)."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "'Reversible' tuning of anisotropy, coercivity and Ms is claimed but no release/cycling data are shown, and Ms was measured on fixed-strain films.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "judged Unsupported, Minor"
+   },
+   "C": {
+    "claims": [
+     "B-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The main text shows no return-to-zero or cycling loops, and Fig. 4(a) Ms is not shown under reversible bending; but this is a summary-level wording overclaim and the anisotropy switching itself is well shown, so Minor (B's rating).",
+   "evidence": "p.1 'reversible strain-controlled rotation'; p.6 summary",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "Only one composition was measured, with no stoichiometric or lower-Al control film, so the claim that Al enrichment 'fundamentally' modifies or that compositional tuning alters the magnetoelastic response is not demonstrated experimentally.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "C-02",
+     "F-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The comparison with stoichiometric Co2FeAl is only via literature and DFT (Fig. 5a); no control film grown the same way is shown, so the Al-content attribution is an untested inference. Headline wording, but the experimental observations themselves are not invalidated, so Major rather than Critical.",
+   "evidence": "Abstract; p.1; p.3-4; only Al~52% films",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "Strain-controlled sublattice compensation / Co-Fe moment reconfiguration exists only in the DFT model; no element-resolved measurement is made and no programmable switching of a compensated state is shown, yet the abstract 'establishes' it as a route.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-07",
+     "F-03"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No XMCD or other sublattice-resolved data appear; compensation is inferred from Table I alone. The abstract says 'consistent with' for reconfiguration but 'establishing ... as a route' is an overclaim. A's F-01 bundles this with I6.",
+   "evidence": "Abstract; Table I p.4; p.6",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The title/abstract assert inverse-Heusler-like local order in films the paper itself calls amorphous, with no local-structure measurement; the ordered 1:1 Al2CoFe cell differs from the film in order and Co:Fe ratio.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "p.2 states films are amorphous and p.4 concedes the models 'do not represent the exact amorphous structure', yet the title states the local order as a property of the films; no EXAFS/PDF data support it. The caveat is stated, so A and C's Critical is somewhat high.",
+   "evidence": "Title; abstract; p.2 'amorphous'; p.4 model caveat",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The claimed mechanism (strain-induced competition between exchange splitting and crystal-field effects) is not quantified: no splittings are computed, the DOS argument is qualitative and the Landau model is unfitted.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper gives only a qualitative PDOS reading (SM Fig. S9) and states the Landau coefficients 'are not fitted to the DFT data' (p.5); no exchange or crystal-field energies vs strain are reported, so 'reveal that this ... originates from' is stronger than the evidence. Major, not Critical as A rates it.",
+   "evidence": "Abstract; p.4 PDOS paragraph; p.5 below Eq. 2; p.6",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The DFT-experiment agreement is in sign only: DFT strains (1-5%) are 4-20x the experimental ones (<=0.25%), the DFT response is a jump, and the model's magnetization (~4e5 A/m) is ~2.6x below the film's measured Ms.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 5(b) total 1.98 muB/f.u. at 0% in a 5.69 A cell gives ~4.0e5 A/m vs 10.2e5 A/m in Fig. 4(a); the experimental Ms is instead close to stoichiometric Co2FeAl, undermining the model as representative. All three state this correctly (A gives the numbers).",
+   "evidence": "Fig. 5(b), Table I p.4-5; Fig. 4(a); lattice parameter 5.69 A p.2",
+   "checked_figure": true,
+   "recomputed": "V = 5.69^3 = 184.2 A^3 for 4 f.u.; M = 4*1.98*9.274e-24/1.842e-28 = 3.99e5 A/m; 10.2e5/3.99e5 = 2.56. Strain ratio 1%/0.25% = 4 to 5%/0.25% = 20."
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The DFT 'inverted strain response' of Al2CoFe is a discontinuous jump between a ferromagnetic compressive branch and a ferrimagnetic 0%/tensile branch, and Table I and Fig. 5(b) totals disagree (Table I Co+Fe sums imply tension raises the moment relative to 0%).",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05",
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03",
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-03",
+     "E-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "inversion judged Supported; table/figure mismatch rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Table I Co+Fe sums: 0% 1.18, +1% 1.59, +2% 1.89, +5% 1.41 muB, all above the 0% value, while Fig. 5(b) shows 1.98 at 0% falling to ~1.45 under tension; compressive sums fall from 3.64 (-1%) to 3.53 (-5%), conventional within the branch (B's point). No energies show which magnetic state is the ground state at each strain.",
+   "evidence": "Table I p.4; Fig. 5(b) p.5",
+   "checked_figure": true,
+   "recomputed": "Co+Fe: 0%: -0.708+1.887=1.179; +1%: -0.900+2.492=1.592; +2%: 1.885; +3%: 1.746; +4%: 1.654; +5%: 1.408; -1%: 0.908+2.729=3.637; -5%: 0.861+2.665=3.526. Fig 5b: 0% ~1.98, tensile ~1.40-1.45, compressive ~3.1."
+  },
+  {
+   "issue_id": "I12",
+   "issue": "The statement that tensile strain sharpens the near-EF DOS is not borne out by (or is contradicted by) the supplementary PDOS Fig. S9.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "claim not extracted"
+   },
+   "C": {
+    "claims": [
+     "E-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "cannot_determine",
+   "true_severity": "Minor",
+   "reason": "Fig. S9 is in the SM, which is not available to me, so A's 'contradicted' and C's 'not shown' cannot be checked; even if right, this is one strand of the already qualitative mechanism (I9), so at most Minor-to-Major.",
+   "evidence": "p.4 PDOS paragraph; SM Fig. S9 not available",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I13",
+   "issue": "Insensitivity of the results to the Hubbard U is asserted without data, although the Co moment sign flip is a magnetic-state transition likely sensitive to U.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "judged Unsupported, Minor"
+   },
+   "B": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "judged Unsupported, Minor"
+   },
+   "C": {
+    "claims": [
+     "E-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "p.2 says U changes 'do not impact the results significantly' with no table or figure; a U scan should be shown, but it is a standard-practice omission rather than a demonstrated flaw.",
+   "evidence": "p.2 DFT methods",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "A raises 12 issues at Major/Critical; 11 are valid or valid_overstated and one (DOS sharpening) cannot be checked. It covers every substantive problem, including the Table I vs Fig. 5(b) inconsistency with correct numbers, and is the only one besides C to flag the DOS point; it over-rates the inverse-Heusler and mechanism issues as Critical and the citation and reversibility points as Major.",
+  "B": "B raises 9 issues at Major, all valid, and gives the best physics checks (Ms magnitude implausibility, Ku implying ~1.4 T, lambda in MPa), with the best calibration (citation, reversibility and U as Minor). It misses the DOS-sharpening point and rates nothing Critical; it lost some coverage because it lacked the SM (several Cannot Evaluate).",
+  "C": "C raises 12 issues at Major/Critical, 11 valid or valid_overstated, but rates the DFT inverted response as Supported and misses the Table I vs Fig. 5(b) contradiction at Major, and overrates U-robustness, citations and reversibility as Major and several interpretation issues as Critical.",
+  "ranking": [
+   [
+    "A",
+    "B"
+   ],
+   [
+    "C"
+   ]
+  ],
+  "best": "tie",
+  "why": "A has the widest correct coverage and B the most accurate calibration and physics checks with no invalid objections; C misses the DFT table/figure inconsistency and inflates several minor points."
+ },
+ "notes": "Supplementary material (Figs. S1-S9, SM formulas for lambda) was not available, so SM-based statements (separate films for Ms, Fig. S9 DOS, SM lambda formula) were checked only for consistency with the main text. Reference [25]/[26] topics checked via crossref."
+}

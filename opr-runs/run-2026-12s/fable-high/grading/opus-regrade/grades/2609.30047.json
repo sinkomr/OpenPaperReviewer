@@ -1,0 +1,497 @@
+{
+ "paper": "arXiv:2609.30047v1",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The 'continuous stochastic functional landscape / manifold' reading rests on SOM smoothness and transition zones, which a topology-preserving SOM produces by construction, so continuity is not independently tested.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-06",
+     "A-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "A-05 judged Supported, A-06 Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "A Gaussian-neighbourhood SOM (sigma=10 on a 34x34 grid, Table I) smooths neighbouring prototypes, so contiguous transition zones in Fig. 4a are expected whether or not the data are continuous; the failure of k-means/HDBSCAN is weak support. It is a framing claim, so Major (A) overrates it.",
+   "evidence": "Sec. II A p. 8; Fig. 4a; Table I; Methods p. 21-22",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "Inferring from the existence of seven classes that variability is governed by a low-dimensional latent defect-state structure presupposes what the inverse step is meant to show.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "low",
+   "A": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "not extracted as a separate claim"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The sentence is hedged ('suggest') and serves as motivation for Sec. II B; the substantive problem is the identification itself (I3), so Unsupported/Major is too strong.",
+   "evidence": "Sec. II B p. 8",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The oxygen-vacancy density is not 'identified' by inverse modelling: one hand-set parameter set per class from the companion CIC model, with no uniqueness test, and the model explicitly excludes topology, so it cannot be shown to capture structural disorder and defect topology.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-02",
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Methods (p. 25-26) say 'physically plausible parameter sets that reproduce' each response were derived and that the model omits composition, network topology and structure; seven points (Fig. 6a) are assigned, not inverted, so the 'latent descriptor of disorder and topology' label is interpretation. The claim that nine parameters co-vary relies on the companion paper, which I could not check.",
+   "evidence": "Abstract; Sec. II B p. 9; Sec. III p. 17; Methods p. 25-26; Fig. 6a",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The headline coupling of the descriptor to Cu redistribution and to electrical response is built in: n_VO and n_Cu are both model inputs assigned per I-V class, no Cu quantity is measured, and the Fig. 6a 'shared trajectory' is a relation among assigned parameters.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-03",
+     "C-06",
+     "C-07"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02",
+     "C-04"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "Fig. 6a has seven points, four pinned exactly at n_Cu = 0.50 nm^-3 (the fitted n_Cu^max), so the plateau reflects the assigned inputs rather than an observation, and correlation with I-V class holds because the values were chosen per class; no Cu density or redistribution is measured in this paper. The abstract sentence therefore does not stand as an empirical finding.",
+   "evidence": "Abstract p. 2; Eq. 1 and Fig. 6a p. 9-10; Methods p. 25",
+   "checked_figure": true,
+   "recomputed": "Eq.1 check: 0.5(1-exp(-32.7(0.03-0.02)))=0.14 vs plotted capacitive ~0.08; at n_VO=0.05: 0.31 vs ~0.30; at 0.08: 0.43 vs ~0.40; four classes sit at the 0.50 cap."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "Reading the saturated exponential as evidence of a defect-enabled, self-limiting Cu redistribution process is unsupported because the saturation is in the assigned model inputs.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "judged Unsupported, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "C-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Correct that the plateau in Fig. 6a cannot evidence a physical process, but the paper words it as 'suggests' and states the transport mechanisms 'remain to be resolved' (p. 17); the root problem is I4, so B's Major overrates it.",
+   "evidence": "Sec. III p. 17; Fig. 6a",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The claim that growth-induced atomistic regimes define the defect landscape governing Cu redistribution has no Cu in the MD and no Cu measurement behind it.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "claim not extracted"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The MD explicitly omits Cu islands (Methods p. 28) and the text concedes the transport mechanisms are unresolved; it is discussion-level interpretation leaning on cited work [31,45], so real but Minor.",
+   "evidence": "Sec. III p. 16-17; Methods p. 28",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The simulated SiOx stoichiometry is asserted to be insensitive to the ~10x underestimate of Si deposition, although in the surface model x is set by the balance of O and Si arrival, so a tenfold Si-flux error directly shifts it.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Sec. II C (p. 12) says x is 'locally balanced' between Si deposition and oxidation; raising Gamma_Si tenfold at fixed O flux lowers the O/Si arrival ratio tenfold, so x (1.7 centre, 1.25 edge) is not a 'relative' quantity protected from the error; Gamma_Si was replaced by experiment only for the Ar+/Si ratio. Both reviews state this correctly.",
+   "evidence": "Sec. II C p. 12-13; Fig. 7a",
+   "checked_figure": true,
+   "recomputed": "O/Si arrival ratio scales as Gamma_O/Gamma_Si; correcting Gamma_Si by x10 reduces it by x10, which would push x below the simulated 1.25-1.7 range unless O uptake also changes."
+  },
+  {
+   "issue_id": "I8",
+   "issue": "Attributing the dominant radial effect to plasma-induced stoichiometry and ion-to-particle gradients rests on one unvalidated plasma simulation (one condition, not the 125/200 W powers) with no measured film composition, and radial thickness or Cu-dose gradients are not excluded.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 7 is a single 5 % O2, Vrf=250 V run; no XPS/ellipsometry of x or thickness versus radius is given, and thickness (which t_SiOx is varied to change) is an obvious radial confound. A's remark that the null O2 dependence is in tension is partly answered by the paper's poisoned-mode caveat (p. 25).",
+   "evidence": "Sec. III p. 16; Sec. IV p. 18; Fig. 7 p. 12; Fig. 9 p. 24",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The simulated radial stoichiometry profile (1.7 to 1.25) is not validated by any film-composition measurement.",
+   "kind": "missing-data/SI",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported"
+   },
+   "B": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The sentence only reports simulation output, which matches Fig. 7a; the lack of validation is real but its consequence is captured in I7 and I8, and the null-O2 argument is partly addressed by the poisoned-mode caveat.",
+   "evidence": "Sec. II C p. 12; Fig. 7a",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The radial defect-density trend 'consistent with the observed distribution of switching types' is circular because the map is computed by weighting class values with those yields.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-11"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "p. 10 states the landscape is obtained by weighting regime-specific densities with the cluster yields, so agreement with the yields is by construction; it is a 'consistent with' remark carrying no separate conclusion.",
+   "evidence": "Sec. II B p. 10-11; Fig. 6b",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The 'deposition time suppresses edge defect accumulation' reading ignores that t_SiOx changes film thickness, which itself changes the I-V class for a given defect density.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-10"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported (text matches figure)"
+   },
+   "B": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Methods p. 20 say t_SiOx was varied 'to explore the influence of different SiOx thicknesses', and n_VO is assigned per class, so a thickness-driven class shift in Fig. 5 appears as lower <n_VO> in Fig. 6b; the paper's time conclusion (Secs. II B, III, IV) needs this separated.",
+   "evidence": "Sec. II B p. 11; Methods p. 20; Fig. 6b",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I12",
+   "issue": "The claimed cross-scale consistency of MD and reconstructed vacancy densities is only range overlap; along the simulated radial path the MD vacancy density is roughly flat while the reconstructed map rises several-fold.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor (ranges overlap, not a test)"
+   },
+   "B": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Reading Fig. 8a along (x=1.7, ratio~1) to (x=1.25, ratio~0.1) gives n_VO of roughly 0.5-1 nm^-3 throughout, while Fig. 6b at 125 W rises from ~0.07 to ~0.5-0.8 nm^-3; B's observation is right, but the paper claims only 'qualitative' consistency and the consequence is I13.",
+   "evidence": "Fig. 8a p. 14; Fig. 6b p. 10; Fig. 7 p. 12",
+   "checked_figure": true,
+   "recomputed": "Fig. 6b 125 W: edge/centre ~0.6/0.07 ~ 8x; MD along path ~0.7/0.7 ~ 1x; MD centre value ~0.5-1 vs reconstructed ~0.07, about 10x apart."
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The MD stoichiometry transition is said to provide the physical origin of the reconstructed defect landscape, but MD was run at 35 eV (plasma gives 17-28 eV), without Cu, without power or time variation, and does not reproduce the radial rise.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Coincidence of the MD onset at x~1.7 with the simulated centre stoichiometry 1.7 is qualitative and itself depends on I7; Fig. 8a defect densities change little along the simulated radial path, and the power dependence in Fig. 6b has no counterpart in a single-condition simulation. B states the radial-path mismatch quantitatively; A only notes qualitative alignment.",
+   "evidence": "Sec. II C p. 14-15; Sec. IV p. 18; Fig. 7c; Fig. 8a",
+   "checked_figure": true,
+   "recomputed": "Fig. 7c mean energy 17-28 eV vs MD input 35 eV."
+  },
+  {
+   "issue_id": "I14",
+   "issue": "Ensemble integration over many subdomains is offered as the explanation of large-area variability, yet averaging should reduce device-to-device spread with area, and yields are flat over a 25x area range.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "If a device averages N independent subdomains, spread scales as N^-1/2, so a 25x area increase should cut it ~5x; Fig. 9 shows A_device changes yields by only ~1 %, and pronounced variability among large neighbouring devices argues against simple averaging. The explanation is untested and in tension with the data, though the abstract flags it as 'argued'.",
+   "evidence": "Abstract; Sec. III p. 17-18; Fig. 9 p. 24",
+   "checked_figure": true,
+   "recomputed": "Area 100-2500 um^2 = 25x; sqrt(25)=5x expected reduction in spread; observed (dY)max for A_device ~1 %."
+  },
+  {
+   "issue_id": "I15",
+   "issue": "The headline claim of an 'established' multiscale framework linking plasma conditions to device functionality is not supported: the plasma, MD and device-reconstruction pieces are connected qualitatively, with no quantitative or predictive test across interfaces.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No step propagates a prediction from Fig. 7 through Fig. 8 to Fig. 5/6b yields; links rest on I4, I7, I8 and I13. Both reviews describe this accurately.",
+   "evidence": "Abstract; Sec. IV p. 18; Figs. 5-8",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I16",
+   "issue": "'We show' a probabilistic cascade through defect formation and evolution: non-determinism with respect to recorded parameters is shown, but intrinsic randomness versus unrecorded variables, and the cascade itself, are not.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 5 and Fig. S2 do show mixed classes at fixed recorded conditions, which supports the 'not deterministic' half; the cascade half duplicates I15. Both reviews rate it Major, which overrates the distinct part.",
+   "evidence": "Abstract; Fig. 5; Fig. S2; Sec. III p. 16",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I17",
+   "issue": "The claim of a physically grounded framework for 'controlling' functional variability is not demonstrated by any designed or held-out test.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "No control experiment or prediction is presented; this is perspective-level rhetoric in the abstract and conclusion, so Minor (B) is better calibrated than Major (A).",
+   "evidence": "Abstract p. 2; Sec. IV p. 19",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "All 12 issues A raises at Major or Critical are real; 7 of them are genuinely Major or Critical (I3, I4, I7, I8, I13, I14, I15), and 5 are real but overrated (continuum, latent-structure premise, Cu-governing MD, probabilistic cascade, control). Coverage is good, but A misses the thickness confound in the deposition-time reading (it marks C-10 Supported) and treats the MD-versus-reconstruction mismatch as Minor.",
+  "B": "All 13 issues B raises at Major or Critical are real; 8 are genuinely Major or Critical (I3, I4, I7, I8, I11, I13, I14, I15), covering every real Major problem in this set, including the thickness confound A missed. It overrates 5 (self-limiting Cu, unvalidated stoichiometry, circular radial consistency, MD range overlap, probabilistic cascade), and its quantitative checks (radial path through Fig. 8a, Eq. 1 error, density trend) are more specific than A's.",
+  "ranking": [
+   [
+    "B"
+   ],
+   [
+    "A"
+   ]
+  ],
+  "best": "B",
+  "why": "Both are accurate with similar over-rating, but B covers all real Major issues, including the deposition-time/thickness confound A missed, and anchors its objections in more specific figure checks."
+ },
+ "notes": "The companion papers [31,32] (which the reviews cite for hand-chosen CIC parameters and the assumed Cu plateau) were not read, so those details were judged only from what this paper and Fig. 6a show. Figure values were read by eye from 110 dpi renders."
+}

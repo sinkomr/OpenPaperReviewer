@@ -1,0 +1,554 @@
+{
+ "paper": "arXiv:2609.12351v1",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The 3x ratio of measured to calculated gamma is presented as evidence of strong correlations, but the paper's own lambda_e-p = 0.57 accounts for a factor 1.57 and published band values give a smaller ratio.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-03",
+     "B-02",
+     "G-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same point (half is electron-phonon) rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "113/35.2 = 3.2 is correct, but dividing by 1+lambda = 1.57 (Fig. 2i, McMillan) leaves about 2, a moderate correlation enhancement; the enhancement survives, only 'strong' is overstated. A and B describe it equally correctly; A overrates it as Major.",
+   "evidence": "p. 5 (gamma_band = 35.2), p. 8 (gamma = 113), Fig. 2i lambda(x=0)",
+   "checked_figure": true,
+   "recomputed": "113/35.2 = 3.21; /1.57 = 2.04; McMillan with Theta_D=472 K, Tc=5.3 K, mu*=0.13 gives lambda = 0.574"
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The abstract attributes the enhanced gamma to 'the flat topological band and many-body correlations', but no measurement or calculation links the band topology to the mass enhancement.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "G-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Topology of the bands (Z2 indices, surface states, Fig. 1d) has no bearing on gamma; only the DOS peaks near EF are relevant and the DFT gamma already includes them. The wording should be toned down; the experimental enhancement itself stands.",
+   "evidence": "Abstract; Fig. 1b-d; p. 5",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The reported Z2 indices (1;011) give different weak indices for the kx=pi, ky=pi and kz=pi planes, which are related by the threefold axis of cubic Pm-3m and must be equal; Z2 is also ill-defined for a stated semimetal with bands crossing EF.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "Z2 claim not extracted; B-01 critiques 'conclusively' for a different reason"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Pm-3m the C3 rotation about [111] maps kx=pi onto ky=pi and kz=pi, so the 2D invariants must coincide; weak indices can only be (000) or (111). The stated (1;011) is impossible for the stated structure, so the topological classification as reported is in error.",
+   "evidence": "p. 5, Z2 paragraph; space group Pm-3m p. 4",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The DFT+U calculation tunes U to ~6 eV to reproduce the measured moment, so it cannot 'strongly support' a correlation origin of the local moments.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Choosing U to match the moment is circular, and U ~6 eV is far above typical values for 4d Rh; the 0.1 muB target also differs from the ~1e-4 muB/f.u. ferromagnetic moment in Fig. 3e (B's 'moment of a different kind' point is correct). The discussion's local-moment origin claim does not stand on this.",
+   "evidence": "Discussion p. 12; Fig. 3e",
+   "checked_figure": true,
+   "recomputed": "Fig. 3e: 2.5e-4 emu/g x 2230 g/mol / 5585 = 1.0e-4 muB per f.u."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "n_e = 1/(eR_H) from a single-band fit is treated as the carrier density in a multiband semimetal whose Hall coefficient changes sign, and its jump at x=0.27 implies several added electrons per Fe.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2b slopes give n = 4.7e26 m^-3 (x=0) and 2.6e27 m^-3 (x>=0.27); the step is ~2 electrons per cubic cell, ~3.8 per Fe, whereas Fe (one fewer electron than Rh) should add holes, so n_e is not a carrier count; m* and T_F inherit this. B's '+1.9 electrons per cell' reproduces; A's 'six electrons per Fe' is higher than the ~3.8 I obtain, though its conclusion is right.",
+   "evidence": "Fig. 2b,c; p. 6; Intro p. 3 (Hall sign reversal)",
+   "checked_figure": true,
+   "recomputed": "RH(x=0) = 12e-8 Ohm m / 9 T = 1.33e-8 m^3/C -> n = 4.7e26; RH(x>=0.27) = 2.2e-8/9 -> n = 2.56e27; V_cell = (9.911 A)^3 = 9.74e-28 m^3, Z=2; delta = 2.03 e/cell = 1.02 e/f.u.; /0.27 = 3.8 e per Fe"
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The effective masses (28 m0 rising to 45 m0) are single-band free-electron conversions of gamma and the Hall number, not independently measured band masses.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-04",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "I reproduce m* = 31 m0 (x=0) and 48 m0 (x=0.67) from the paper's gamma and n_e, so the numbers are the formula output, but with n_e unreliable (I5) they have no physical weight; the meaningful mass enhancement is gamma_exp/gamma_band ~2-3. The m* trend adds nothing beyond the gamma trend, so the conclusions reduce to I5/I7.",
+   "evidence": "p. 8; Fig. 2h",
+   "checked_figure": true,
+   "recomputed": "gamma_V = 0.113/(2.93e-4 m^3/mol) = 386 J/m^3K^2; kF = (3pi^2 n)^(1/3); EF = pi^2 kB^2 n/(2 gamma_V) -> m* = 30.8 m0 (x=0), 48.3 m0 (x=0.67, gamma 0.312, n 2.56e27)"
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The rise of the fitted gamma to 312 mJ/mol K^2 with Fe may be magnetic (spin-glass) specific heat rather than an electronic mass enhancement; the fit window overlaps the freezing at Tf = 7 K.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Canonical spin glasses give a roughly T-linear magnetic C below and around Tf, and the x=0.67 fit (Fig. 2g, 2-15 K) spans Tf = 7 K (Fig. 3a); the excess gamma scales with Fe and its entropy fits within the Fe spin entropy, so the 312 headline value is not shown to be electronic. No magnetic-field or nonmagnetic-substitution control is given.",
+   "evidence": "Fig. 2g,h; Fig. 3a,b (Tf = 7.0 K for x=0.67)",
+   "checked_figure": true,
+   "recomputed": "excess (0.312-0.113) J/molK^2 x 15 K = 3.0 J/molK vs R ln3 x 0.67 Fe = 6.1 J/molK available"
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The resistivity minimum is assigned to Kondo scattering while exclusion of electron-electron interaction and weak-localisation corrections is deferred to the SI, and the upturn disappears at the highest Fe contents.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-07",
+     "C-09",
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same alternative noted, rated Minor"
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 2e shows only a 1.7% rise following -lnT over ~12-33 K and the disorder discussion is in the unavailable SI; but Fe in a metal is a textbook Kondo impurity and negative MR (Fig. 2d) is consistent, so single-impurity Kondo scattering is a reasonable reading. The weakness matters mainly for the lattice-coherence step (I9).",
+   "evidence": "Fig. 2d,e; p. 6-7",
+   "checked_figure": true,
+   "recomputed": "(227.0-223.3)/223.3 = 1.7%"
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The Kondo-lattice coherence temperature T* = 7 K for x = 0.27 rests on a 0.13% resistivity maximum in a sample with 1.6% Fe on TM sites that freezes at 2.7 K and becomes superconducting at ~1.95 K.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2e: rho goes from ~227.0 to ~226.7 uOhm cm below 7 K, a ~0.13% drop; a coherent Kondo lattice is implausible at 0.27/17 = 1.6% dilution, and resistivity maxima above Tf are standard in dilute spin glasses (RKKY correlations). B adds correctly that the x=0.67 sample with the largest gamma shows no upturn at all.",
+   "evidence": "Fig. 2e; Fig. 3a,d (Tf = 2.7 K for x=0.27); p. 7",
+   "checked_figure": true,
+   "recomputed": "0.3/227 = 0.13%; 0.27/17 = 1.6%"
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The abstract's 'possible heavy-fermion features' rest on a resistivity minimum, a tiny resistivity maximum and a per-Fe specific-heat excess, all of which a dilute magnetic alloy also shows.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "G-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "abstract synthesis not extracted as an issue; components raised under I7 and I9"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Taken with I7 and I9, none of the heavy-fermion indicators discriminates a Kondo lattice from a dilute Fe spin glass; 'possible' hedges it, but the title's 'heavy electrons' is not established.",
+   "evidence": "Abstract; Fig. 2e,g; Fig. 3a",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I11",
+   "issue": "'Second only to LiV2O4' compares gamma per mole of formula unit, but Rh17S15 has 17 transition-metal atoms per formula unit versus 2 V in LiV2O4.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Per TM atom the x=0.67 value is ~18 mJ/mol-TM K^2 against 210 for LiV2O4, an order of magnitude below; the headline ranking is a normalisation artefact. A gives the per-atom numbers; B states the unit dependence correctly without numbers.",
+   "evidence": "Abstract; p. 8",
+   "checked_figure": false,
+   "recomputed": "312/17 = 18.4; 420/2 = 210 mJ/mol-TM K^2"
+  },
+  {
+   "issue_id": "I12",
+   "issue": "The Uemura-plot argument uses T_F built from the single-band Hall number and gamma-derived m*, not superfluid density, and the text includes x = 0.67 which is not superconducting.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same objection rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "T_F from Eq. 4 with the paper's n and m* gives ~80-260 K, consistent with Fig. 2j, but these inputs are unreliable (I5) and the plot is only suggestive; the paper hedges with 'may be'. B's Minor is better calibrated than A's Major.",
+   "evidence": "Fig. 2j; Eq. 4; p. 9",
+   "checked_figure": true,
+   "recomputed": "T_F = 83 K (x=0), 256 K (x=0.27 with gamma 0.200, n 2.56e27)"
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The spin-glass state is attributed to competing FM and AFM exchange evolving from the host ferromagnetism, and Fe is said to sit on Rh sites, without supporting data.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Freezing is shown (Fig. 3a,b); competing exchange is the generic textbook mechanism and the paper itself says the Fe site cannot be determined (p. 5), so the abstract wording is loose rather than a material flaw. Both reviews overrate it as Major.",
+   "evidence": "Fig. 3a,b; p. 5; Abstract",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I14",
+   "issue": "The claim that the room-temperature weak ferromagnetism is intrinsic is not established: the 300 K moment is ~1e-4 muB/f.u. (equivalent to ~1 ppm Fe metal) and fading of normalised loops with Fe doping does not discriminate intrinsic from impurity origin.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-09",
+     "E-10",
+     "E-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3e saturates near 2.5e-4 emu/g = 1.0e-4 muB/f.u., ~1 ppm of Fe by mass, far below EDX/XRD sensitivity; Fig. 3f shows only normalised curves, where a growing Fe paramagnetic background would mask a constant small FM. The 'confirms intrinsic' statement and the abstract's 'novel ferromagnetism' do not stand, but the rest of the paper does not depend on it, so B's Critical is an overrating.",
+   "evidence": "Fig. 3e,f,g; p. 9",
+   "checked_figure": true,
+   "recomputed": "2.5e-4 emu/g x 2230 g/mol / 5585 = 1.0e-4 muB/f.u.; 2.5e-4/218 emu/g (Fe) = 1.1e-6 = ~1 ppm"
+  },
+  {
+   "issue_id": "I15",
+   "issue": "A structural transition as the origin of the high-pressure superconducting phase is excluded only by XRD on the parent compound in an unavailable SI figure, while R(300 K) drops about two-fold at the onset pressure in the doped crystals.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "The text explicitly applies the XRD (Fig. S17) to the parent only; Fig. 4c shows R(300 K) falling from ~0.38 to ~0.2 Ohm at ~80 GPa coincident with SC II for x=0.27, so a phase change in the doped samples is open. But the paper makes no strong mechanism claim for SC II in the doped samples, and the parent XRD itself cannot be checked.",
+   "evidence": "p. 10; Fig. 4c,k",
+   "checked_figure": true,
+   "recomputed": "R(300K) ~0.38 -> ~0.20 Ohm across ~80-90 GPa (Fig. 4c)"
+  },
+  {
+   "issue_id": "I16",
+   "issue": "'Bulk nature' of the high-pressure superconductivity for x = 0.67 is claimed from resistive Hc2 and I-V curves, which show only a percolating zero-resistance path.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Resistive Hc2(T) (Fig. 4g) and critical-current I-V (Fig. 4h) cannot give a volume fraction; ac susceptibility in the DAC would be needed. The observation of zero-resistance SC stands, so this is a wording fix.",
+   "evidence": "Fig. 4g,h; p. 10-11",
+   "checked_figure": true,
+   "recomputed": "1.84 x 4.5 K = 8.3 T; 9.9/8.3 = 1.19"
+  },
+  {
+   "issue_id": "I17",
+   "issue": "The abstract's 'superconductivity is first suppressed ... reentrant superconductivity in both pristine and Fe-doped samples' is not shown: initial suppression cannot be seen with a 2 K floor and an ambient Tc ~1.9 K for x = 0.27, x = 0.67 has no ambient superconductivity, and no pristine pressure data are shown.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-10",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4c has a single ambient Tc point near 1.9 K and all pressure curves (Fig. 4b) start at 2 K, so 'rapid suppression' is not measured; x=0.67 is pressure-induced, not reentrant; the pristine result is from ref. 19. A states all three points correctly; B says it is reentrant for x=0.27, missing the 2 K floor.",
+   "evidence": "Fig. 4b,c,f; p. 6 and 10; Abstract",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I18",
+   "issue": "The headline suggestion that superconductivity is likely mediated by intrinsic spin fluctuations and unconventional rests on no measurement of pairing symmetry or spin fluctuations, and Tc suppression by magnetic Fe is ordinary pair breaking.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "G-03"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The supporting points (Uemura plot I12, Hc2 only ~19% above the Pauli limit, proximity to spin-glass freezing, reentrance I17) are each weak or generic; no NMR, neutron or gap-symmetry data. The claim is hedged ('suggest', 'likely', 'may'), so Major rather than A's Critical.",
+   "evidence": "Abstract; p. 9-11",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I19",
+   "issue": "'Frustration-free' rests on Rh17S15 being cubic, but cubic symmetry does not preclude geometric frustration and the paper's own comparison compounds (spinel LiV2O4, Laves CaNi2) are cubic.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "frustration statement not critiqued; G-02 quotes it but addresses heavy-fermion features"
+   },
+   "B": {
+    "claims": [
+     "G-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "LiV2O4 (Fd-3m) and CaNi2 (Fd-3m) are both cubic with frustrated pyrochlore sublattices, so the argument in the Discussion is invalid; it affects the novelty framing in the abstract, not the measurements.",
+   "evidence": "Discussion p. 12; Abstract",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "Of A's 18 issues raised at Major or Critical, 16 hold up (valid or valid_overstated) and 2 are only partly valid (Kondo vs disorder, structural transition). It covers every major problem B found except the 'frustration-free' argument, and alone catches the impossible Z2 indices, the 2 K floor that leaves 'first suppressed' untested, and the heavy-fermion synthesis. It overrates several wording-level items (gamma ratio, Uemura plot, m*, bulk SC, spin-glass mechanism) as Major and the pairing claim as Critical, and its 'six electrons per Fe' figure is higher than the ~3.8 I recompute.",
+  "B": "Of B's 14 issues raised at Major or Critical, 13 hold up and 1 is partly valid (structural transition). It misses the Z2-index inconsistency and the untested initial suppression of superconductivity, which it treats as shown for x = 0.27, but alone flags the invalid 'frustration-free' argument. Its calibration is somewhat better on the gamma ratio, Kondo upturn and Uemura plot (rated Minor), but it rates intrinsic ferromagnetism Critical and several wording issues Major.",
+  "ranking": [
+   [
+    "A"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "best": "A",
+  "why": "A finds more of the real Major problems (the Z2 error and the 2 K floor, as well as everything B finds except one Minor point), with comparable accuracy, at the cost of some severity inflation."
+ },
+ "notes": "Supplementary figures (S5, S7, S14, S17, S18) were not available, so the disorder exclusion, the parent high-pressure XRD and the DFT+U results could not be checked. The lattice constant a = 9.911 A with Z = 2 used in the carrier and moment arithmetic is from Geller (ref. 28), not stated in the paper. Figure values were read off rendered pages."
+}

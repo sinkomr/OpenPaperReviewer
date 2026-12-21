@@ -1,0 +1,391 @@
+{
+ "paper": "arXiv:2609.12626v1 - Direct observation of reversible ionic polarization at a buried solid-state battery interface",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The NDP total Li areal density (2.21e16 cm^-2) is about 20-25 times smaller than the integral of the paper's own ToF-ERDA Li profiles (~5e17 cm^-2), and the discrepancy is not acknowledged.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3 Li profiles (~20 at.% peak over ~2000e15 at/cm^2 plus a ~2 at.% tail) integrate to ~5e17 Li/cm^2, consistent with Li/Co~1 in Fig. 2, versus 2.21e16 from NDP (p. 4); the two quantification methods the paper rests on disagree by >20x. Both A (~23x) and B (14-23x) state it correctly.",
+   "evidence": "p. 4 NDP value; Fig. 3 (p. 6) and Fig. 2 (p. 5), digitized",
+   "checked_figure": true,
+   "recomputed": "Digitized Fig. 3: integral of c/100 over depth = 499 (-1 V), 508 (0 V 2nd), 525 (+1 V) x1e15 Li/cm^2; 508e15/22.1e15 = 23"
+  },
+  {
+   "issue_id": "I2",
+   "issue": "NDP was measured only once before biasing, so the claimed NDP/ERDA combination cannot verify Li conservation under bias; the bias results rest on ERDA alone.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "p. 4 states NDP was done 'prior to the application of an electric voltage', so p. 7-8 claims that the combination 'links' local changes to the total inventory are not borne out; but conservation itself is shown by ERDA alone, so the conclusions do not depend on it (the 23x discrepancy is scored under I1).",
+   "evidence": "p. 4 lines on NDP; p. 7-8 'complementary NDP/ToF-ERDA approach'",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The absolute displaced Li (2.06e15 cm^-2, ~1e14 atoms, 1.7e-5 C) is derived from the NDP total and is ~25 times smaller than the displacement visible in Fig. 3; no charge was measured.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-04",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The arithmetic from the NDP total is internally correct, but Fig. 3 itself shows ~5e16 Li/cm^2 displaced at +1 V, so the quoted absolute quantity and 'reversible ionic charge' are off by a factor ~25 and are not measured electrochemically. A and B both describe this correctly (B notes the arithmetic is right).",
+   "evidence": "p. 5 quantitative paragraph; Fig. 3",
+   "checked_figure": true,
+   "recomputed": "0.093*2.21e16=2.06e15; *0.05 cm^2=1.03e14 atoms; *1.602e-19 C=1.65e-5 C. Digitized +1 V vs 0 V 2nd: loss above 3400e15 depth ~52e15, gain beyond ~61-68e15 Li/cm^2 -> ~5-6e16; /2.06e15 ~ 25-30"
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The Li gained at +1 V lies mostly beyond the LAGP layer (at Fe2O3/lower-Cu/substrate depths), not at the LCO/LAGP interface on the electrolyte side as claimed.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-01",
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Fig. 2 Co (LCO) spans ~1500-2500, P/Ge (LAGP) ~2500-3500, Fe ~3600 and the lower Cu peak ~4000 (1e15 at/cm^2); in Fig. 3 the +1 V excess over 0 V is mostly at 4000-6400, beyond the electrolyte. Depth-resolution broadening at depth adds some uncertainty, but the excess is not at the stated interface.",
+   "evidence": "Fig. 2 (p. 5) layer positions; Fig. 3 (p. 6) red vs green/blue curves",
+   "checked_figure": true,
+   "recomputed": "(+1 V) - (0 V ref) by depth bin (1e15 Li/cm^2): 3500-4000 +9, 4000-5000 +33, 5000-6400 +17; i.e. ~50 of ~59 gain lies beyond 4000"
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The redistribution spans a few hundred nm (loss over ~200 nm, gain over ~280 nm), not a 'nanometer-scale region' or a 'localized' interfacial change.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Using ~1e23 at/cm^3 (450 nm stack = ~4500e15 at/cm^2 in Fig. 2), the loss at 1500-3500 and gain at 3500-6400 x1e15 at/cm^2 correspond to ~200 nm and ~290 nm, far wider than a space-charge layer and wider than the ERDA edge width, which bears directly on the interfacial-polarization interpretation. A gets the physics right but under-rates it.",
+   "evidence": "Fig. 3; p. 6 'nanometer-scale region'; Fig. 2 depth scale vs 450 nm",
+   "checked_figure": true,
+   "recomputed": "4500e15 at/cm^2 / 450 nm => 1e15 at/cm^2 ~ 0.1 nm; 2000e15 -> 200 nm; 2900e15 -> 290 nm"
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The claims that Li is conserved 'across the LCO and LAGP layers' and that no Li is lost into the current collector or substrate are contradicted: the total is conserved only over the full profile, with the excess at collector/substrate depths.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-02",
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05",
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Full-profile Li integrals agree within ~5% (B's C-04 is right on that), but over a window ending at the LAGP the +1 V profile loses ~10-15% (A's D-02), and the gain sits at Cu/Al2O3 depths, contrary to the p. 5 statement; this weakens the 'internal interfacial redistribution' reading. Both A and B describe it correctly.",
+   "evidence": "p. 5 conservation sentences; Fig. 3 vs Fig. 2",
+   "checked_figure": true,
+   "recomputed": "Digitized integral below 3400e15: +1 V 329 vs 0 V 2nd 381 and -1 V 383 (-14%); full range 525 vs 508/499 (+3 to +5%)"
+  },
+  {
+   "issue_id": "I7",
+   "issue": "No opposite response is seen at -1 V: the redistribution has already relaxed at the intervening 0 V, so 'polarity reversal completely reverses' the effect and the polarity dependence are not demonstrated.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-05",
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Fig. 3 the 0 V 2nd (green) profile already matches 0 V 1st, and the -1 V (blue) profile is indistinguishable from it within ~1-2 at.%; the measurement sequence (0, +1, 0, -1 V) shows relaxation on bias removal, not reversal by opposite polarity, and a polarization picture would predict an opposite redistribution at -1 V.",
+   "evidence": "Fig. 3; abstract; p. 6",
+   "checked_figure": true,
+   "recomputed": "Digitized -1 V vs 0 V 2nd: total 499 vs 508e15 (2%); difference much smaller than the ~10% +1 V change"
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The headline '~9.3% of Li reversibly redistributed at +/-1 V in the interface region' attributes the change to both polarities and to an interface region, and gives no uncertainty against the 0 V repeat scatter.",
+   "kind": "statistics/replication",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-07",
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "The ~9-10% magnitude is reproduced from Fig. 3 (B's C-06 bracket of 8.5-10.5% is right), so the number stands; the '+/-1 V' and 'interface region' qualifiers fail but are covered by I7 and I4, and the missing uncertainty is a fixable point. A's claim of 4-8% scatter between 0 V repeats could not be confirmed (I find ~2-3% between 0 V 2nd and -1 V).",
+   "evidence": "Abstract; p. 5-6; Fig. 3 digitized",
+   "checked_figure": true,
+   "recomputed": "+1 V vs 0 V 2nd: loss 52/381 below 3400 ~ 14%, gain ~61-68 over full total 508 ~ 12-13%; loss/total ~10%"
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The data do not identify the response as interfacial ionic polarization (title/headline) rather than ordinary faradaic Li transfer between electrodes or bulk migration; no electrochemical data (current, charge, impedance) or interface-localized measurement is given.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02",
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "Fig. 3 shows a single-polarity, hundreds-of-nm redistribution reaching the anode/collector depths, with no current or charge measured to distinguish non-faradaic polarization from partial cell charging; the title conclusion of 'reversible ionic polarization at a buried interface' does not stand on this evidence. B's remark that the direction 'fits ordinary cell charging' is plausible but sits awkwardly with the stated '+1 V to the anode' polarity, which neither review checks.",
+   "evidence": "Title; abstract; p. 6-8; Fig. 3",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I10",
+   "issue": "Recovery of the profile is said to exclude beam-induced migration or loss and other irreversible changes, but beam fluence, measurement spot and repeat-at-fixed-bias controls are not given.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Four successive 45 MeV I ToF-ERDA measurements returning to the same profile (Fig. 3) do argue against cumulative beam loss above ~5%, so 'excludes' is too strong but the conclusion largely survives; B's Minor rating with a ~5% bound is better calibrated than A's Major (A's faradaic-transfer point belongs to I9).",
+   "evidence": "p. 6 sentence on exclusion; Fig. 3; p. 4 beam description",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I11",
+   "issue": "Generalization from one stack and one bias cycle to 'buried interfaces in solid-electrolyte systems' with an 'intrinsic reversible freedom for ion motion'.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "One sample and one cycle cannot establish an intrinsic or general property, but the abstract sentence is hedged ('can behave'), so as an existence claim its real weakness is the interfacial interpretation already scored under I9.",
+   "evidence": "Abstract last sentence; p. 8 conclusion",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I12",
+   "issue": "ToF-ERDA 'nanometer-scale resolution' is asserted but not stated or shown; the buried edges in Fig. 2 are ~60-110 nm wide.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The top-Cu edge in Fig. 2 falls from ~95% to ~10% between ~700 and ~1600e15 at/cm^2 (~90 nm at ~0.1 nm per 1e15 at/cm^2), worse than the 'few tens of nm' NDP resolution the paper calls insufficient; without a stated resolution the interfacial localization (I4, I5) cannot be judged. A and B give consistent widths and literature values.",
+   "evidence": "p. 3 method claim; Fig. 2 Cu edge",
+   "checked_figure": true,
+   "recomputed": "(1600-700)e15 at/cm^2 = 900e15; x0.1 nm per 1e15 = ~90 nm"
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The claim that no direct experimental evidence exists for reversible, field-driven Li redistribution at buried solid-state interfaces ignores prior operando studies, including cited ref. [9] and electron-holography/EELS observations of an interfacial Li space-charge layer.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fuller et al. (ref. [9], ACS Energy Lett. 2021) resolved Li distributions in operating solid-state cells, and Nomura et al., Angew. Chem. Int. Ed. 2019 (doi 10.1002/anie.201814669) directly observed an interfacial Li-ionic space-charge layer; the novelty framing must be revised, but no result depends on it, so A's Minor is better calibrated than B's Major.",
+   "evidence": "p. 3 novelty sentence; reference list; Crossref check of Nomura et al. 2019",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "A raises 10 of the 13 issues at Major; all 10 hold up (7 valid, 2 valid_overstated, 1 partly valid), including the NDP/ERDA 23x discrepancy, the misplaced Li excess, the absent -1 V response and the missing faradaic alternative. It covers the core problems but under-rates the non-nanometer extent of the redistribution and the NDP-only-before-bias point, and over-rates beam effects and the generalization sentence.",
+  "B": "B raises 12 of the 13 issues at Major; all hold up (8 valid, 3 valid_overstated, 1 partly valid), with the same core findings as A plus the hundreds-of-nm extent and the NDP-before-bias point. Its calibration is slightly better on beam effects (Minor with a ~5% bound) but worse on the novelty claim (Major) and generalization; its digitized numbers (8.5-10.5%, 499-525e15) match my own.",
+  "ranking": [
+   [
+    "B"
+   ],
+   [
+    "A"
+   ]
+  ],
+  "best": "B",
+  "why": "Both find the same central defects with correct numbers, but B also rates the hundreds-of-nm extent of the redistribution (a real Major problem against the interfacial-polarization reading) at Major where A rates it Minor, with otherwise comparable calibration."
+ },
+ "notes": "No supplement; all checks rest on digitizing the raster Fig. 2 and Fig. 3 (the black 0 V 1st trace was contaminated by axis/legend pixels, so the green 0 V 2nd and blue -1 V traces were used as references). Depth-to-nm conversion assumes ~1e23 at/cm^3 inferred from the 450 nm thickness. Prior-work check limited to one Crossref lookup."
+}

@@ -1,0 +1,958 @@
+{
+ "paper": "arXiv:2609.10500v1",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The 'intrinsic' response and 'elimination of parasitic delays' (and the stated sub-picosecond resolution) are not demonstrated: no instrument response, reference trace or RC estimate is shown, and the traces rise over several picoseconds.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-05",
+     "A-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-01",
+     "A-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "A-04",
+     "A-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "A-01",
+     "A-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 1b traces rise over roughly 5-10 ps although the LT-GaAs switch is quoted at <2 ps, and no system response or substrate/electrode reference transient is given, so the 48.5/14.2 ps decays cannot be called intrinsic device times.",
+   "evidence": "p. 4 text; Fig. 1b (p. 5); Methods p. 11",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The contacts are asserted to be Ohmic and free of built-in fields/Schottky barriers purely from the deposition method, with no I-V, temperature-dependent or barrier measurement.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "A-01",
+     "A-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "A-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The whole drift-exclusion argument (Fig. 2a,b) rests on 'thermally evaporated Ohmic' Ni/Au and Ag contacts, yet no transport characterization is shown; evaporated metals on MoS2 typically show Fermi-level pinning, as the paper's own ref. [20] discusses.",
+   "evidence": "p. 4 lines on contacts; Methods 'Device fabrication'; no I-V anywhere in paper",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The headline lifetimes (48.5 ps, 14.2 ps) are given without fit function, uncertainty or device-to-device replication, and the MoSe2 trace has a residual tail.",
+   "kind": "statistics/replication",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "B-02",
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported"
+   },
+   "C": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "judged Supported; notes missing uncertainties"
+   },
+   "D": {
+    "claims": [
+     "B-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 1b traces are visually consistent with decays of order 45-50 ps and ~14 ps; missing uncertainties and single-device data are a reporting weakness rather than a flaw that changes any conclusion. A's claim that the paper gives 38 ps for the same trace could not be located in the main text.",
+   "evidence": "Fig. 1b (p. 5); p. 4 text",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The quoted '3-dB bandwidths' are the half-amplitude (-6 dB electrical) points of the current spectrum and do not follow from the stated lifetimes (the lifetime ratio is 3.4 but the bandwidth ratio 1.7).",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-04",
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Fig. 1c the 4.4 and 7.5 GHz markers sit on the 0.5 amplitude line, i.e. -6 dB in power; a 14.2 ps exponential would give 11.2 GHz (-3 dB) or 19.4 GHz (half amplitude), so the 7.5 GHz figure is set by the rise/tail of the waveform, not by the lifetime the abstract says it 'translates' from. All four reviews describe this correctly.",
+   "evidence": "Fig. 1c (p. 5); Abstract; p. 4",
+   "checked_figure": true,
+   "recomputed": "single-exponential |H|=1/sqrt(1+(2*pi*f*tau)^2): tau=48.5 ps -> f(1/sqrt2)=1/(2*pi*48.5e-12)=3.28 GHz, f(0.5)=sqrt3/(2*pi*tau)=5.68 GHz; tau=14.2 ps -> 11.2 GHz and 19.4 GHz; lifetime ratio 48.5/14.2=3.42 vs bandwidth ratio 7.5/4.4=1.70"
+  },
+  {
+   "issue_id": "I5",
+   "issue": "A fast (tens of ps) zero-bias decay excludes channel transit but does not show that hot (non-equilibrium) carriers carry the current; cold carriers generated within ~0.1 um of the contact, or a short-lived driving population, would give the same speed.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "B-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor ('completely' overstated)"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The p. 4 inference 'multi-GHz response demonstrates ... governed by non-equilibrium hot-carrier transport' is a non sequitur: with D = mu*kT/q, cold carriers within 0.1 um of the edge are extracted in tens of ps, and the decay time can reflect population lifetime rather than transport.",
+   "evidence": "p. 4, last paragraph before Fig. 1",
+   "checked_figure": false,
+   "recomputed": "D = 100 cm2/Vs x 0.0259 V = 2.6 cm2/s; L=1 um: L^2/D = 1e-8/2.6 = 3.9 ns (39 ns at 10 cm2/Vs); L=0.1 um: 39 ps"
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The Ohmic-vs-Schottky comparison changes semiconductor (MoS2 vs WSe2) as well as contact, and neither barrier is measured, so it cannot show the fast pulse is decoupled from field-driven drift.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2b compares one MoS2/Au and one WSe2/Au device; material, band alignment and contact are confounded and no I-V is shown for either.",
+   "evidence": "Fig. 2a,b (p. 7); p. 6 text",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The 'position-independent' lifetime is shown without error bars and with a 38-50 ps spread, while the amplitude is strongly position-dependent.",
+   "kind": "statistics/replication",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported"
+   },
+   "C": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "judged Supported; notes no error bars"
+   },
+   "D": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The Fig. 2c inset shows lifetimes scattered around the 44.6 ps line with no trend; the abstract's 'position-independent' refers to lifetime, so the missing error bars are a Minor reporting issue, not a Major one.",
+   "evidence": "Fig. 2c inset (p. 7)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The spatial scan does not localize the response to the MoS2 side: Fig. 2d shows large signal with the pump on the opaque Au electrode (~180 pA at -2 um, ~100 pA at -4 um) with the same lifetime, so the invariance fits any junction-local, thermal or circuit time constant and the text omits the Au side.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-03",
+     "C-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "C": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "C-06 judged Supported; Au-side point used inside D-02 (I11)"
+   },
+   "D": {
+    "claims": [
+     "C-02",
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "With a 50x/0.5 NA objective (~1 um spot) the profile in Fig. 2d is ~5 um wide and roughly symmetric about the edge, with half on 210-nm-thick Au; identical decay on the metal side suggests electrode heating or another non-channel origin that the mechanism argument does not address.",
+   "evidence": "Fig. 2c inset, Fig. 2d (p. 7); p. 6 text",
+   "checked_figure": true,
+   "recomputed": "diffraction spot ~1.22*0.68 um/0.5 = 1.7 um diameter (Airy), much narrower than the ~5 um signal profile"
+  },
+  {
+   "issue_id": "I9",
+   "issue": "'Bias immunity' of the fast-component lifetime is not shown: Fig. 3e, captioned as response time, plots current, and the fast components drawn at +0.3 and -0.3 V decay at visibly different rates and have amplitudes (~160 vs ~125 pA) that differ from Fig. 3e.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "C": {
+    "claims": [
+     "C-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3e's y-axis is 'PTE current (pA)', so no lifetime-vs-bias data exist despite the text; the yellow fast components in Fig. 3a and 3c peak at ~160 and ~125 pA and decay at different rates, while Fig. 3e shows ~155-165 pA at +/-0.3 V.",
+   "evidence": "Fig. 3a,c,e and caption (p. 8); p. 6 text",
+   "checked_figure": true,
+   "recomputed": "read from Fig. 3: fast amplitude +0.3 V ~160 pA, -0.3 V ~125 pA (~35 pA, ~25%) vs Fig. 3e ~157-165 pA at both biases"
+  },
+  {
+   "issue_id": "I10",
+   "issue": "Bias immunity of the fast component excludes bias-driven channel photoconduction but not drift in a built-in contact field (photovoltaic), which is also bias-insensitive at small bias and junction-local.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "A built-in junction field of a pinned contact would give a fixed-polarity fast current largely unaffected by +/-1 V across a channel, so Fig. 3 does not discriminate PV drift from the proposed mechanism unless the contacts are shown barrier-free (I2).",
+   "evidence": "Fig. 3e,f (p. 8); Abstract; p. 6",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I11",
+   "issue": "Hot-carrier super-diffusion (title mechanism) is inferred by elimination with no measurement of carrier spreading, diffusivity or electron temperature; a thermoelectric (PTE) current, which the paper's own figures label the fast component, fits the same observations.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-02",
+     "D-04"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-01",
+     "D-03"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "No spatiotemporal transport or Te data appear; Fig. 3e and Fig. 4 caption call the fast signal 'PTE', a thermalized-carrier Seebeck mechanism distinct from non-thermal super-diffusion. D rates it only Major; B's sub-point that 680 nm excitation leaves little excess energy is weaker for 5-30 nm flakes with a ~1.3 eV indirect gap.",
+   "evidence": "Title; Abstract; p. 6; Fig. 3e axis label; Fig. 4 caption (p. 10)",
+   "checked_figure": true,
+   "recomputed": "photon energy 1240/680 = 1.82 eV vs multilayer MoS2 indirect gap ~1.3 eV -> ~0.5 eV excess"
+  },
+  {
+   "issue_id": "I12",
+   "issue": "The statement that hot carriers have a diffusion coefficient an order of magnitude above cold carriers rests on refs. [14] and [21], which cannot be found as cited (the Sung et al. paper is a perovskite study in Nature Physics), and nothing is measured in these devices.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Crossref finds no 'Observation of giant hot-carrier superdiffusion' in Nat. Nanotechnol. 16, 631, and 'Sung, 19, 171-176' resolves to Nature Physics 16, 171 (perovskite ballistic transport); the citation defect is real, but the generic fact is available in other literature, so on its own this is Minor (the missing in-device measurement is I11).",
+   "evidence": "p. 6 and refs [14], [21]; Crossref queries",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The claim that a ~1 THz acoustic-optical gap blocks Klemens decay is physically wrong for MoS2: zone-centre optical phonons (~380-410 cm-1) can decay into two acoustic phonons from branches reaching ~230-240 cm-1.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "only the gap value checked (E-01, Cannot Evaluate)"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Klemens two-phonon decay is blocked only if the optical frequency exceeds twice the maximum acoustic frequency; in MoS2 it does not, so the gap does not by itself create a bottleneck and the mechanism needs a computed rate.",
+   "evidence": "p. 9 paragraph on phonon gap; refs [5],[23]",
+   "checked_figure": false,
+   "recomputed": "A1g ~408 cm-1 = 12.2 THz; LA max ~235 cm-1 = 7.0 THz; 2 x 7.0 = 14 THz > 12.2 THz, so two-LA decay is energetically allowed"
+  },
+  {
+   "issue_id": "I14",
+   "issue": "The hot-phonon 'reservoir' that sustains non-thermal super-diffusion for tens of ps is asserted from a schematic with no phonon, density or temperature data; reabsorbed hot phonons would keep a thermalized Te elevated rather than sustain non-thermal carriers.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "claim not extracted"
+   },
+   "D": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4b is a cartoon; the paper cites few-layer MoS2 cooling within hundreds of fs and offers no measurement that a bottleneck persists for ~50 ps at its fluence. D's point that a bottleneck sustains Te, not a non-thermal distribution, is correct and sharpens the inconsistency with the PTE labelling.",
+   "evidence": "Fig. 4b (p. 10); p. 9",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I15",
+   "issue": "The Fig. 4c 'optical-to-acoustic phonon scattering lifetime' is undefined and not traceable to Fig. 4a: the dR/R decays get faster with thickness (5 nm slowest, 30 nm fastest) while Fig. 4c's tau_ph-ph rises 32->45->65 ps, and nothing links an A-exciton reflectance decay to phonon-phonon scattering.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-06",
+     "E-07"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01",
+     "E-02",
+     "E-03"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-04",
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "Zoomed Fig. 4a: 5 nm (blue) is still ~0.3 at 150 ps, 30 nm (green) reaches 1/e by ~20 ps, the opposite of Fig. 4c; so the 'point-by-point synchronization' cannot be reproduced and no photocurrent traces for the three thicknesses are shown. B, C and D state the inverted trend directly; A describes it as a component switch between flakes, which is also consistent with the figure; C rates it only Major.",
+   "evidence": "Fig. 4a and 4c (p. 10), legend colors checked at 400 dpi",
+   "checked_figure": true,
+   "recomputed": "approx. 1/e times from Fig. 4a: 5 nm ~95-100 ps, 13 nm ~45-50 ps, 30 nm ~20 ps (decreasing) vs Fig. 4c tau_ph-ph ~32, 45, 65 ps (increasing)"
+  },
+  {
+   "issue_id": "I16",
+   "issue": "Even granted, a three-point agreement of time constants does not establish the phonon bottleneck as the rate-limiting step for extraction; a shared carrier/exciton lifetime or thermal origin is not excluded and no phonon quantity is varied.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-08"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-06"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "The title-level causal claim rests on three thickness points (Fig. 4c) with thickness changing many properties (absorption, thermal conductance, carrier lifetime) at once; correlation is not shown to be causal.",
+   "evidence": "Fig. 4c; p. 9 'rate-limiting step'; Title",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I17",
+   "issue": "The MoSe2/Ag comparison uses one device with a different contact metal, unstated thickness and no pump-probe data, so it cannot corroborate a phonon-governed mechanism.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "E-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Only Fig. 1b's single MoSe2/Ag trace is offered; since MoS2 lifetimes alone vary 2x with thickness (Fig. 4c: ~30 to ~70 ps), material, metal and thickness are confounded.",
+   "evidence": "Fig. 1b (p. 5); p. 9 MoSe2 paragraph; Fig. 4c",
+   "checked_figure": true,
+   "recomputed": "Fig. 4c tau_PTE 5 nm ~29 ps vs 30 nm ~70 ps: ratio ~2.4"
+  },
+  {
+   "issue_id": "I18",
+   "issue": "The MoSe2 phonon-gap and faster-cooling statements are unsourced: refs. [5,6] treat MoS2/silicene, and ref. [28] cannot be found as cited.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "reference point folded into E-08 (I17)"
+   },
+   "C": {
+    "claims": [
+     "E-07",
+     "E-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "D": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "folded into E-04 (I17)"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The citation defects are real (refs [5],[6] are MoS2/silicene calculations; no ACS Photonics 5, 3105 'hot-carrier cooling in single-layer MoSe2 and WSe2' found), but the physical statement about mass ratio is plausible, so this is a Minor sourcing issue.",
+   "evidence": "p. 9; refs [5],[6],[28]; Crossref query",
+   "checked_figure": false,
+   "recomputed": "mass ratios: Mo/S = 95.95/32.06 = 2.99; Mo/Se = 95.95/78.97 = 1.22"
+  },
+  {
+   "issue_id": "I19",
+   "issue": "The 'phonon engineering' design paradigm is claimed although no phonon property is measured or deliberately varied and the supporting correlation and MoSe2 comparison are not established.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-09"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "C": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The abstract/Discussion paradigm claim is an extrapolation of I15-I17; it does not stand, but it adds no independent flaw beyond those issues.",
+   "evidence": "Abstract; p. 10; Discussion p. 11",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I20",
+   "issue": "The Introduction's 'experimental blind spot' framing ignores prior picosecond time-resolved electrical photocurrent measurements on TMDC devices, including the paper's own refs. [7] and [15].",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "C": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "D": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Ref. [7] (Wang et al., Nat. Commun. 6, 8831, 2015; confirmed via Crossref) reports picosecond intrinsic response of metal-MoS2 photodetectors, and ref. [15] picosecond photoresponse in vdW heterostructures; the novelty claim is overstated but the results stand.",
+   "evidence": "Introduction pp. 2-3; refs [7],[15]",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I21",
+   "issue": "The 'self-powered, ultrafast device' claims have no responsivity, efficiency, dark-current or noise data.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "C": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "D": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "No device figure of merit appears anywhere, but the paper is a mechanism study and the outlook sentence is a framing overreach, not a Major flaw.",
+   "evidence": "Discussion p. 11; whole paper",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "All 18 of A's Major/Critical issues are real, with Critical correctly placed on super-diffusion and the Fig. 4 correlation/causation; three (lifetime uncertainties, position-invariance error bars, MoSe2 sourcing) are overstated. It covers every true Major problem, including the Au-side spatial signal, the missing lifetime-vs-bias data and the Klemens energetics, so its calibration errs only slightly toward over-rating.",
+  "B": "All 14 of B's raised issues hold up and its Critical ratings match the central problems (super-diffusion, Fig. 4 trend inversion, causal step). It under-rates two real Major problems as Minor (the Au-side/localization flaw of the spatial scan and the absent lifetime-vs-bias data in Fig. 3e) and over-rates the [14]/[21] citation point.",
+  "C": "All 15 of C's raised issues are valid, with careful figure checks (Fig. 3e axis, \u00b10.3 V decay rates, Fig. 4a vs 4c inversion, Klemens energetics). It misses the hot-phonon reservoir issue, judges the spatial invariance Supported (folding the Au-side point into its super-diffusion claim), rates the Fig. 4 traceability issue only Major and over-rates the prior-work and citation points.",
+  "D": "All 15 of D's raised issues are valid, and it uniquely notes that a hot-phonon bottleneck sustains Te rather than non-thermal carriers. It misses the Klemens energetics entirely, rates the fast-response-implies-hot-carriers inference Minor, under-rates the title super-diffusion claim as Major, and over-rates the citation and device figure-of-merit points.",
+  "ranking": [
+   [
+    "A"
+   ],
+   [
+    "B",
+    "C"
+   ],
+   [
+    "D"
+   ]
+  ],
+  "best": "A",
+  "why": "A is the only review that raises every real Major/Critical problem at Major or above, and its few over-ratings concern Minor reporting issues rather than misjudged physics."
+ },
+ "notes": "No supplement available; figure values read by eye from rendered pages (Fig. 4a legend checked at 400 dpi). Reference existence checked only by Crossref bibliographic search, which cannot prove non-existence. Could not locate the '38 ps' value review A attributes to the paper. All reviews were largely accurate, so the ranking turns on coverage and calibration rather than on invalid objections."
+}

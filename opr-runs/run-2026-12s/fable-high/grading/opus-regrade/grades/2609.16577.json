@@ -1,0 +1,221 @@
+{
+ "paper": "arXiv:2609.16577v1",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The non-centrosymmetric (Cc) structure on which the BPVE/shift-current interpretation and the abstract's 'non-centrosymmetric semiconductor' rest is not demonstrated in the paper, and the cited SHG source describes CuScP2S6 as centrosymmetric.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-03",
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-08",
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper shows no SHG or XRD of its own and cites a conference abstract [3] and a dissertation [4] for space group Cc; the abstract of [3] (checked via OpenAlex) says 'Notable SHG signal from centrosymmetric CuScP2S6', so the cited source does not support Cc and the load-bearing symmetry premise needs direct evidence on these flakes.",
+   "evidence": "p.1 Sec. I and p.4 Sec. III C ('out of plane breaking of inversion symmetry ... [3,4]'); abstract of Ref. [3] (doi 10.1364/cleo_at.2024.jth2a.1)",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The sub-gap photocurrent is attributed to two-photon absorption without any power-dependence (I vs P^2) test, although the paper's own PL/\u0394R/R show defect states near 1.3 and 2.0 eV that allow one-photon sub-gap absorption.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No intensity dependence of the Ti:sapphire-excited current is shown, and the PR is computed as I/P, which is not the right normalization for a P^2 process; with SG1 (1.30 eV in \u0394R/R) and the authors' own suggestion that the 1.15 eV feature may be 1PA, a two-photon origin is not established.",
+   "evidence": "Sec. III C p.4-5; Fig. 2a; Table I (SG1, SG4); Sec. II E",
+   "checked_figure": true,
+   "recomputed": "Implied I = PR x P: at 1.15 eV ~3 nA/W x ~0.5 mW ~1.5 pA; at ~1.20 eV ~0.3 nA/W x ~5 mW ~1.5 pA; a 2PA current would change by ~100x for a 10x power change."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The narrow 2PA PR peaks 1-3 (1.15, 1.23, 1.31 eV) presented as multiphoton excitonic transitions coincide with minima of the Ti:sapphire power spectrum, so they are likely normalization artifacts, and no test supports the excitonic assignment.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04",
+     "C-05"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "Peaks at 1078, 1008 and 946 nm sit on the power dips in Fig. A5 at ~1070-1075, ~1005 and ~930-940 nm; for a true 2PA current I/P scales as P and would dip, not peak, at power minima, so peaks in I/P there indicate a nearly power-independent current, and the abstract's 'sub-band gap multiphoton excitonic transitions' does not stand (the paper itself admits it cannot determine their origin).",
+   "evidence": "Fig. 2a (p.5), Table II, Fig. A5 (p.11)",
+   "checked_figure": true,
+   "recomputed": "1239.8/1.15 = 1078 nm; 1239.8/1.23 = 1008 nm; 1239.8/1.31 = 946 nm, each matching a dip in Fig. A5."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The 85 meV peak spacing interpreted as a phonon-sideband progression is larger than any Raman mode of the material, especially in total (two-photon) transition energy where the spacing is ~170 meV.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-07"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Table II total energies step by 0.16-0.18 eV (~1380 cm^-1) and even the photon-energy step (85.4 meV = 689 cm^-1) exceeds the highest Raman mode in Fig. A1 (~610 cm^-1, ~76 meV), so the 'phonon-mediated' interpretation in the Conclusions is inconsistent; A gives both figures, B the total-energy figure, both correctly. B's Critical overstates since the claim is hedged and secondary.",
+   "evidence": "Sec. III C p.5; Fig. 2c; Table II; Fig. A1 (p.7)",
+   "checked_figure": true,
+   "recomputed": "Photon-energy diffs 0.08,0.08,0.09,0.09 eV (mean 85 meV = 85.4/0.12398 = 689 cm^-1); total-energy diffs 0.16,0.16,0.18,0.18 eV (~170 meV = 1378 cm^-1); highest Raman nu-PS3 ~600-620 cm^-1 = 74-77 meV."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The zero-bias photocurrent is attributed to a bulk shift current (title, abstract, 'solid evidence for BPVE') without excluding the photovoltaic response of the two asymmetric graphite/CuScP2S6 Schottky junctions; the magnitude argument offered does not exclude them.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01",
+     "E-02",
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04",
+     "D-09",
+     "D-11"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The authors themselves describe asymmetric back-to-back Schottky contacts (Fig. 1c); comparable positive (6.6 nA/W) and negative (-5.7 nA/W) peaks are what two opposed junctions with different spectral responses would give, and no spatial mapping, thickness/contact dependence or centrosymmetric reference is shown, while the P to P^1/2 crossover is not specific to shift current.",
+   "evidence": "Sec. III C-D p.4-6; Fig. 1c; Fig. 3a,d",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The polarization-induced sign reversal is attributed specifically to the polarization-tunable \u2207k\u03c6 term of the shift vector without symmetry or calculation, while anisotropic absorption acting on two junctions could produce a similar 180\u00b0 pattern.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor: allowed by symmetry, not specific to \u2207k\u03c6"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 3b shows a 180\u00b0-periodic response that crosses zero (+2.5 to about -0.7 nA/W), which is suggestive of a second-order bulk response and stated only as 'consistent with'; assigning it to the \u2207k\u03c6 term is untested but the conclusions do not hinge on it beyond I5.",
+   "evidence": "Sec. III D p.6; Fig. 3b,c",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The abstract's claim to 'establish CuScP2S6 as a multi-functional platform for polarization-sensitive non-linear optoelectronics' outruns single-device data whose non-linear (2PA) and bulk (shift-current) origins are not established.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The overreach is real but derivative of I2 and I5; as a promotional summary sentence it needs toning down rather than being a separate Major flaw.",
+   "evidence": "Abstract p.1; Conclusions p.7",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "All 7 of A's Major/Critical issues hold up, including the decisive observation that the 2PA peaks coincide with laser-power minima and the phonon-energy inconsistency stated both per photon and in total energy. It misses no Major problem that B found; calibration is slightly high on the \u2207k\u03c6 attribution (I6) and the platform sentence (I7).",
+  "B": "All 6 of B's Major/Critical issues hold up, with the same core findings (unsupported symmetry, no 2PA power test, peaks at power minima, phonon spacing too large, junction alternative to shift current). It misses nothing Major that A found, rating the \u2207k\u03c6 point Minor, which is closer to right; it slightly over-rates the phonon-spacing issue as Critical and the platform sentence as Major.",
+  "ranking": [
+   [
+    "A",
+    "B"
+   ]
+  ],
+  "best": "tie",
+  "why": "Both reports identify the same real core problems with correct physics and comparable, mildly inflated severities, so an editor would be equally well served by either."
+ },
+ "notes": "Ref. [4] (dissertation) and Ref. [2] could not be read; the centrosymmetry point was checked only against the OpenAlex abstract of Ref. [3]. Laser-power minima were read by eye from Fig. A5 at 110 dpi."
+}

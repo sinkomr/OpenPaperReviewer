@@ -1,0 +1,505 @@
+{
+ "paper": "arXiv:2611.04649v1",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "No measurement in the paper confirms that the measured crystals were actually hydrogenated (no H detection, Hall, magnetization or other characterization of the HCl-immersed samples); hydrogenation rests only on the immersion protocol of refs. [18,26].",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "A-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-01"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "protocol claim extracted, judged Supported"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Methods (p.2) give only immersion times (46 h, 93 h) and cite [18,26]; no data in the paper show H uptake, a carrier-density change or the FM-to-AFM change for these specific crystals, so every spectral difference is attributed to hydrogen without verifying the treatment worked.",
+   "evidence": "Sec. II p.2; whole paper (no H-specific or transport/magnetic data)",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The Fig. 1g 'transfer of spectral weight' from 8.5 eV toward EF rests on one as-grown/hydrogenated spectrum pair with unstated intensity normalization and no reproducibility estimate.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 1g overlays two k-averaged EDCs from different crystals/cleaves (and the caption gives 77 K vs 15-20 K in Methods); the differences (~0.2-0.3 on a ~2.5 a.u. scale) are of the size that matrix-element and cleave-quality variations produce, and no normalization or repeat is given.",
+   "evidence": "Fig. 1e-g p.3 and text p.2",
+   "checked_figure": true,
+   "recomputed": "Difference A1 peak ~0.3 a.u. vs Mn 3d peak ~2.6 a.u. => ~10% change, comparable to typical cleave-to-cleave variation"
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The statement that A1+A2+A3 = 0 demonstrates conservation of spectral weight is circular, because a zero-sum difference follows from equal-area normalization, which is not stated.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "If the two EDCs in Fig. 1g were scaled to equal integrated area (the only way to compare spectra from different samples in arb. units), the difference integrates to zero by construction; the point is correct but the redistribution conclusion does not depend much on it, so Minor (A overrates). It also sits oddly with the later claim of an 'addition of states' (p.4).",
+   "evidence": "Fig. 1g; p.2 lines on A1+A2+A3=0; p.4 'addition of states'",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The conclusion that 'it is now clear that the bands affected by hydrogen are the ones related to the Mn 3d states' is not established: only as-grown resPES exists, the main Mn 3d peak is said to be unaffected, and the changed energies also carry Te/Sb p weight.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2 (as-grown only) shows Mn resonances at ~0.5, 3.2 and 6-9 eV, while the Fig. 1g arrows sit at ~-1, ~-2 and ~-8.5 eV in a valence band the paper itself says is dominated by Te 5p; energy overlap does not single out Mn 3d, and no resonant data after hydrogenation exist.",
+   "evidence": "Fig. 1g, Fig. 2, p.3",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The explanation that bulk-distributed H+ builds no surface field and so 'keeps the chemical potential pinned' is physically wrong: a bulk donor that reduces the hole density should shift EF, so the absence of a shift undercuts the claimed electron doping rather than being consistent with it.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper (p.2) conflates surface band bending from adsorbed alkali dipoles with bulk doping; uniform bulk donors move the bulk chemical potential, which is exactly the rigid shift the paper says it expected from [18,32]; the null result therefore questions the doping claim and the stated reason is incorrect.",
+   "evidence": "p.2 second column; Fig. 1e,f; Fig. 4a,b",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The 'increase of spectral weight' at V1 and V2 in Fig. 4a,b depends on an unstated normalization of k-integrated yields from different samples; in the AFM panel the hydrogenated curve is lower below -1.9 eV.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-11"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4a curves coincide near -3.2 eV and diverge above it; Fig. 4b curves cross (hydrogenated lower from ~-2.8 to -1.9 eV, higher at V1 and V2), so whether weight is 'added' is fixed by the normalization point, which is not stated; one pair per stoichiometry.",
+   "evidence": "Fig. 4a,b p.6; text p.4",
+   "checked_figure": true,
+   "recomputed": "AFM V1: ~1.2 vs ~1.0 (+20%); FM V1: ~2.0 vs ~1.8 (+10%); AFM at -2.5 eV: ~0.8 vs ~1.0 (-20%)"
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The conduction-band (E2) changes on hydrogenation (FM halved, AFM tripled) compare runs taken under different, partly unstated pump fluences (hydrogenated at the lowest of 20 and 400 uJ/cm2) with one run per condition, so the changes are confounded with excitation conditions and normalization.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-01",
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-03",
+     "E-02",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Methods (p.2) state the hydrogenated samples used the lowest fluence without giving the as-grown fluence; Delta I/I0 scales with fluence, so a factor 0.5 (FM) or ~3 (AFM) between runs cannot be attributed to hydrogen. Both reviews read the numbers correctly (B gives 0.7/0.5 and 2.2/3.2 depending on extraction).",
+   "evidence": "Sec. II p.2; Fig. 3c,d,g,h p.5; Fig. 4c,d p.6",
+   "checked_figure": true,
+   "recomputed": "Fig. 3 E2 peak: FM ~40% -> ~20% (x0.5); AFM ~45% -> ~130% (x2.9). Fig. 4c,d: FM ~45 -> ~30 (x0.67); AFM ~65 -> ~150 (x2.3)"
+  },
+  {
+   "issue_id": "I8",
+   "issue": "A change in the normalized transient population at E2 is taken to indicate a change in the number of states at the conduction band minimum, although population also depends on excitation, relaxation and normalization (and the paper itself offers a defect-scattering population explanation).",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Delta I/I0 at the delay of maximum CBM intensity (Fig. 4c,d) is a transient occupation, not a DOS; the text on p.4 attributes the AFM increase to fewer defects intensifying hot electrons, which is a population argument contradicting the DOS reading.",
+   "evidence": "Fig. 4c,d; p.4 both columns",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The 'stoichiometry-dependent' opposite conduction-band response is attributed to Mn content/antisite concentration, but the two crystal pairs also differ in immersion time (46 h vs 93 h), possibly fluence, and are single measurements; the paper itself says its mechanism cannot explain the opposite signs.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-04",
+     "G-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper (p.5) says 'the only distinction between the two as-grown samples is their stoichiometry', but the hydrogenated pair also differs by a factor 2 in HCl dose; with n=1 per condition the abstract's 'striking stoichiometry-dependent response' is not separable from dose or run conditions.",
+   "evidence": "Sec. II p.2; p.5 first column; abstract; conclusions p.6",
+   "checked_figure": false,
+   "recomputed": "Immersion 93 h / 46 h = 2.0x dose difference"
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The XPS data are called 'direct evidence' that hydrogen modifies the environment around specific lattice sites, although XPS does not detect hydrogen and only one as-grown vs hydrogenated FM pair is compared without contamination or cleave-variation controls.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 5 shows line-shape differences between two samples but carries no H signature and no site-resolved fit; 'direct evidence' of site-specific hydrogen effects is not what core-level XPS of one pair can provide.",
+   "evidence": "Fig. 5 p.6; p.5 'Core level characterization'",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The Mn 2p main-line shift to lower binding energy is read as increased electron density on Mn, but no fits are shown and the change could reflect altered proportions of the two stated Mn components or normalization.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 5a (Mn 2p, noisy) shows the hydrogenated 2p3/2 maximum ~0.5-0.8 eV lower and reduced in intensity; reading this as a chemical shift is standard but weakly supported without fits; it is one supporting element, not a conclusion-breaking flaw, so both reviews' Major is somewhat high.",
+   "evidence": "Fig. 5a (labelled Mn 2p; caption mislabels panels) p.6",
+   "checked_figure": true,
+   "recomputed": "2p3/2 maximum ~641 eV -> ~640.3 eV, shift ~0.5-0.8 eV"
+  },
+  {
+   "issue_id": "I12",
+   "issue": "The two-component Te 3d decomposition into Te(1)/Te(2) sites and its site-dependent change are asserted but not shown, and no Te-H signature (as in ref. [26]) is seen.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-05",
+     "E-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 5b shows single Te 3d5/2 and 3d3/2 lines with no fitted components, and the Te 4d lines in the other panel show no comparable doublet structure; the site-dependent claim that feeds the 'Mn and Te sites' conclusion has no displayed analysis.",
+   "evidence": "Fig. 5b and Te 4d panel p.6; text p.5",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The high-binding-energy Sb 3d component is assigned to SbMn antisites (and its loss to passivation), but its intensity exceeds what the stated antisite limit allows, it is absent in Sb 4d, and its near-disappearance after hydrogenation is not explained by passivation; oxidation is dismissed without measurement.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-08",
+     "E-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor as tentative by paper's wording"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "With at most 40% Sb on the Mn site (Intro) and 2.07 Sb per formula unit, antisite Sb is <=19% of Sb, while component 2 in Fig. 5c is roughly a third of the Sb 3d intensity (A's estimate 38% is plausible); this assignment is the only spectral support for the defect mechanism. A gets the arithmetic right; B accepts the 'tentative' label.",
+   "evidence": "Fig. 5c p.6; Intro p.1 (40% SbMn); Methods (Mn0.93Sb2.07Te4)",
+   "checked_figure": true,
+   "recomputed": "0.40/2.07 = 0.19; Fig. 5c peak heights 2:1 ~0.45:1 and 2':1' ~0.27:0.62 => component ~30-38% of Sb 3d, i.e. ~2x the limit"
+  },
+  {
+   "issue_id": "I14",
+   "issue": "The headline/title claim that hydrogen binds near specific lattice sites (preferably Mn- and Te-related defects) and locally redistributes charge density is not measured; it is inferred from single as-grown vs treated comparisons via the unsupported Mn 3d, Te-site and antisite assignments.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-05",
+     "F-01"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-01",
+     "G-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "No technique in the paper locates hydrogen; the site claim chains through issues on Fig. 1g (momentum-averaged EDCs cannot locate charge at sites), the Mn 3d attribution, the unshown Te 3d fit and the doubtful Sb antisite assignment, so the abstract's 'we reveal that hydrogen binds near specific lattice sites' does not stand as demonstrated. A's Critical is right; B's Major under-rates it.",
+   "evidence": "Abstract; title; p.2 Fig. 1g discussion; conclusions p.6",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I15",
+   "issue": "The conclusion that hydrogen interacts with acceptor-like defects, compensating their negative charge, and acts as a 'selective dopant' is argued from ref. [18] and a premise, not measured, and sits against the absence of any EF shift.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-02",
+     "G-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No defect-sensitive or carrier measurement is presented; the paper itself states (p.5) the defect mechanism is insufficient for the opposite trends, and no doping signature (EF shift) is seen. The mechanism has literature support in [18], so 'we showed' is an overclaim rather than a refuted conclusion; Major (A's Critical is high).",
+   "evidence": "Abstract; conclusions p.6; p.4-5 mechanism discussion",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I16",
+   "issue": "The premise that bond formation is possible only at negatively charged (acceptor-like) sites is asserted, contradicted by the paper's own note on hydrogen's amphoteric behaviour and by H binding at regular Te sites in related compounds [26].",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "On p.4 the 'only' claim is immediately followed by the statement that H can donate or accept charge depending on environment, which undermines the exclusivity; it is a reasoning step feeding the defect mechanism already judged separately, so Minor.",
+   "evidence": "p.4 first column",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I17",
+   "issue": "The abstract's claim of a 'spectroscopic basis' for using hydrogen to control electronic and magnetic properties exceeds the data: no magnetic or carrier measurements are made and only bulk crystals of one compound are studied.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "F-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor"
+   },
+   "B": {
+    "claims": [
+     "G-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The sentence is an outlook; the paper does supply photoemission data on hydrogenated MST, but nothing magnetic, so the wording should be toned down; Major (B) overrates an outlook sentence.",
+   "evidence": "Abstract; conclusions p.6",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "Accurate: all 15 issues it raises at Major/Critical are real (one, the Mn 2p shift, overstated), and it alone gives the decisive arithmetic against the SbMn antisite assignment (component ~2x the 19% limit) and flags the missing verification of hydrogenation. Coverage is broad; its main gap is rating the wrong chemical-potential-pinning physics only Minor. Calibration runs somewhat high (Major for the zero-sum tautology, the 'only negative sites' premise and the Mn 2p shift; Critical for the defect-compensation conclusion).",
+  "B": "Accurate: all 13 issues it raises at Major are real (Mn 2p and the outlook sentence overstated), and it correctly elevates the pinning-physics error and states the fluence confound explicitly. It misses or underrates the Sb antisite assignment (accepts 'tentative'), the unverified hydrogenation (judged Supported) and treats the zero-sum point as Minor (correctly). It under-rates the headline site-binding claim as Major and over-rates the outlook sentence.",
+  "ranking": [
+   [
+    "A"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "best": "A",
+  "why": "Both reviews are accurate, but A covers two real Major problems B misses or downgrades (the numerically impossible SbMn assignment and unverified hydrogenation) and rates the headline claim correctly as Critical, outweighing B's better handling of the pinning error."
+ },
+ "notes": "Refs [18], [26], [35] not consulted; claims about their content (Te-H upshift, reversibility) taken as unverified. Figure readings (peak heights, intensity ratios) are by eye from 110 dpi renders. Fig. 3 legend colours (E1 blue, E2 black) contradict the text ('E1 in black'); Fig. 5 caption panel labels do not match the panels; neither review flags these, both minor."
+}
