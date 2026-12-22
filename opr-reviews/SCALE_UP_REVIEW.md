@@ -1,6 +1,6 @@
 # Scale-up review: OpenPaperReviewer before a 100–1000 paper run
 
-2026-12-17. Fable 5.2 sub-agent, read-only pass over the repository at commit b51148e. AI-generated; no person has checked it.
+2026-12-17. Fable 5.2 sub-agent at xhigh effort, read-only pass over the repository at commit b51148e. AI-generated; no person has checked it.
 
 **Labels.** [data] comes from a named file. [calc] is my arithmetic, shown. [spec] is judgement, with its assumption. Short names: BS = `BATCH_SUMMARY.md`; PR = `PROCESS_REVIEW.md`; MC = `comparison/MODEL_COMPARISON_SUMMARY.md`; S1, S2, S2R = `comparison/V02_STAGE1_BASELINE.md`, `V02_STAGE2_COMPARISON.md`, `V02_STAGE2_REPEAT_AND_SEVERITY.md`. "claims.json" means counted from those files in the folders named.
 
@@ -11,7 +11,7 @@
 - [spec] **Freeze the method and stop tuning severity.** Use Stage 2 (90b5089) plus the Phase 7 passage rule, without the "at least Major" floor, tagged 0.2.0, on Sonnet 5.5 at high effort with a separate Phase 7: about $7.30–8 a run. (Assumption: for production, a tested configuration beats a better untested one.)
 - [spec] **Run a designed 100 plus 10 repeats:** a 20-run pilot with gates, then the rest. Decide on 1000 after you have hand-checked 30 findings.
 - [calc] **Stop counting Critical and Major.** In the 131 reviews, 133 of 141 Critical and 663 of 1,092 Major ratings sit on headline claims, where the validator fixes severity from the verdict; 74 of the Criticals are blocked-by another claim (claims.json). The counts measure how a paper was cut into claims.
-- [calc] **Paper-level results repeat; claim-level labels don't.** Between two identical Sonnet-high runs on ten papers, the share of claims Supported correlates at r = 0.95, mean difference 6 points (claims.json, `sonnet-nocards-high` and `-repeat`; the ten span bad to clean, which flatters r). [data] Only about half of Critical ratings recur (MC), and identical Stage 2 runs agree on 69% of issues at Major or above (S2R). [calc] One paper went from 5 of 8 headline claims Supported to 0 of 5 between them (claims.json, `v02-stage2-sonnet-high` and `-repeat`, p2611348121).
+- [calc] **Paper-level results repeat; claim-level labels don't.** Between two identical Sonnet 5.5 high runs on ten papers, the share of claims Supported correlates at r = 0.95, mean difference 6 points (claims.json, `sonnet-nocards-high` and `-repeat`; the ten span bad to clean, which flatters r). [data] Only about half of Critical ratings recur (MC), and identical Stage 2 runs agree on 69% of issues at Major or above (S2R). [calc] One paper went from 5 of 8 headline claims Supported to 0 of 5 between them (claims.json, `v02-stage2-sonnet-high` and `-repeat`, p2611348121).
 
 ## 2. What the large run is for
 
@@ -50,12 +50,12 @@
 | 2 | Fix the form of issue headings in synthesis §3 (id, title, claim ids); the validator checks each Critical or Major claim sits under one | [data] The top-ranked paper's 9 Criticals are 3 issues (`opr-review-srtao3-srtio3-rashba/06_synthesis.md`). [data] Every comparison needed an LLM matcher to rebuild issues (MC, S2) | 1–2 h |
 | 3 | Phases 0–6 crop and enlarge a panel before reading a value from it | [data] Briefs render pages at 100 dpi. One separate Phase 7, at 500 dpi, corrected a reading of 0.3–0.4π to 0.8π and three other figure readings (same log, §2) | 15 min |
 | 4 | Shared record cache and one global pause for `verify_citations.py` | [data] Its 3 s arXiv pause is per process; one review reports rate-limited lookups (same folder, synthesis Appendix C) | 1–2 h |
-| 5 | Controls in the pilot: the 9 papers Fable has graded, and 5–6 recent papers you consider sound | [data] README: "not yet calibrated on sound papers". [calc] 1 of 131 reviews has every headline claim Supported (claims.json) | 30 min, you |
+| 5 | Controls in the pilot: the 9 papers Fable 5.2 has graded, and 5–6 recent papers you consider sound | [data] README: "not yet calibrated on sound papers". [calc] 1 of 131 reviews has every headline claim Supported (claims.json) | 30 min, you |
 
 ### Don't bother
 
 - [spec] **More severity experiments,** including the `headline_dependency` test S2R proposes.
-- [calc] **Medium effort, Opus or xhigh before the 100.** Medium would save about $2 × 110 = $220 (MC: $3.10 against $5.07), and v0.2 has never run at medium.
+- [calc] **Medium effort, Opus 5.5 or xhigh before the 100.** Medium would save about $2 × 110 = $220 (MC: $3.10 against $5.07), and v0.2 has never run at medium.
 - [data] **Technique cards and the integrity screen.** Cards cost 20% more and scored lowest (MC); the screen flagged 25% of papers, none confirmed (`INTEGRITY_SCREEN_TRIAL.md`).
 - [data] **Cost cuts inside Phases 0–6** (Stage 1 saved nothing, S1) **and real top-level sessions per paper** (2.3× the cost for the same result, S2).
 - [spec] **The strict sandbox audit.** A production run is not a blind comparison; one rule is enough: read no other review folder.
@@ -65,7 +65,7 @@
 
 | Item | Choice | Evidence |
 |---|---|---|
-| Model and effort | Sonnet 5.5, high, both agents | [data] The only setting v0.2 was tested at (S1, S2, S2R); Sonnet matched Opus at half the price (MC) |
+| Model and effort | Sonnet 5.5, high, both agents | [data] The only setting v0.2 was tested at (S1, S2, S2R); Sonnet 5.5 matched Opus 5.5 at half the price (MC) |
 | Keep | Core cards only; Stage 1 bookkeeping; Stage 2 severity scale, strongest reading, cross-figure and first-principles checks, SI fetch; the Phase 7 passage rule | [data] Headline-rule validator failures 5 → 0 (S1); severity offset from the grader +0.55 → +0.15 on fresh papers (S2); each downgrade now cites its evidence (S2R) |
 | Revert | The "at least Major" floor from 4100d67: rubric rule 5, its Phase 3 bullet, its clause in Phase 7 step 7 | [data] Share of its Major findings the grader also rates Major: 41%, against 48–56% (S2R). [calc] On the same four papers it also changed verdicts: headline claims Supported fell from 18 of 41 to 9 of 44, and Majors per paper rose from 31/4 = 7.8 to 61/4 = 15.3 (claims.json, `v02-stage2-repeat` and `-new-severity`) |
 | Phase 7 | Separate agent, on all of the 100 | [data] $2.90–3.47 a paper (S2, S2R). [calc] It logs 10.7 corrections a review (17 logs) against 7.6 in the same context (9 Stage 1 logs), by my rough count of rows in §6 of each `07_verification.md` |
@@ -73,7 +73,7 @@
 Cost and time:
 
 - [data] Cost per run: $6.84–7.75 on the four fresh papers, $9.40 on the five worst (S2, S2R). [spec] Use $7.30–8, assuming a random sample resembles the fresh papers.
-- [calc] One usage window: 16–20 Opus-medium reviews × $7.40 = $118–148 of API-equivalent work per 5 hours, so 15–20 runs at $7.30–8. [spec] This assumes the limit charges Sonnet in proportion to its API price; the pilot's first window will measure it.
+- [calc] One usage window: 16–20 Opus 5.5 medium reviews × $7.40 = $118–148 of API-equivalent work per 5 hours, so 15–20 runs at $7.30–8. [spec] This assumes the limit charges Sonnet 5.5 in proportion to its API price; the pilot's first window will measure it.
 - [calc] **100 papers + 10 repeats = 110 runs:** $800–880; 110 ÷ 15–20 = 6–8 windows, so 30–40 hours at best and [spec] 2–4 days in practice.
 - [calc] **1000 papers + 100 repeats = 1,100 runs:** $8,000–8,800; 55–73 windows, so 11–15 days with no window missed and [spec] 3–4 weeks in practice. A scheduled task that resumes the manifest at each reset would close most of that gap.
 - [calc] By API key: the same dollars; at 10–20 runs in parallel and 40 minutes a paper, 1,100 × 40 ÷ 10–20 = 37–73 hours. [spec] The 40 minutes is a guess: v0.1 took a median 23 (PR) and Stage 2 times were not recorded.
@@ -91,7 +91,7 @@ Cost and time:
 **Sample:**
 
 - [spec] **30 findings, by you.** Take 15 random papers and the top two issues in each synthesis §3. For each: is the factual basis right, is the physics right, would you raise it as a main point? About 10 minutes each. [calc] 24 right of 30 gives a 95% Wilson interval of 63–91%: enough to decide on posting, not to publish a precision figure.
-- [spec] **Run the Fable grader on the same 30.** That calibrates the grader behind MC, S2 and S2R against a person for the first time (MC's first open question).
+- [spec] **Run the Fable 5.2 grader on the same 30.** That calibrates the grader behind MC, S2 and S2R against a person for the first time (MC's first open question).
 - [spec] **10 papers twice.** [calc] Baseline: share of claims Supported differs by 6 points (ten v0.1 papers) and 9 (four Stage 2 papers) between identical runs (claims.json).
 
 **Stop conditions** [spec; the thresholds are my choices]:
@@ -104,13 +104,13 @@ Cost and time:
 
 **Worth it:**
 
-- [data] the cost accounting (PR), and the cards and Sonnet-against-Opus tests, which together cut cost by more than half (MC);
+- [data] the cost accounting (PR), and the cards and Sonnet 5.5-against-Opus 5.5 tests, which together cut cost by more than half (MC);
 - [data] the identical-run repeat, which showed most differences between settings are noise (MC), and should have come first;
 - [data] the Stage 1 bookkeeping (S1) and the separate Phase 7, which catches misread figures (log cited above).
 
 **Rabbit holes:**
 
-- [calc] xhigh, max, Opus high and real sessions: about 10 × $10.81 + 5 × $26 + 5 × $13 + 4 × $18 = $375 on settings no large run would use (MC, S2; $26 and $13 are MC's ratios applied to xhigh).
+- [calc] xhigh, max, Opus 5.5 high and real sessions: about 10 × $10.81 + 5 × $26 + 5 × $13 + 4 × $18 = $375 on settings no large run would use (MC, S2; $26 and $13 are MC's ratios applied to xhigh).
 - [data] Four generations of issue tables, and the merge-two-runs analysis MC itself reversed.
 - [data] The integrity screen: a different product, added and hibernated the same day (commits 56a9a23 to 31048fd).
 - **The severity loop.** [data] Stage 1 found 19 of 20 grader-Major issues at 40% precision, Stage 2 found 15 at 56%, the new rules 18 at 41% (S2, S2R). [spec] That is one trade-off curve with a threshold sliding along it. [calc] What gets noticed barely moved: Stage 2 raised 18 of the 20 at some severity, since 3 of its 5 misses were rated Minor (S2). [data] The target was also mismatched: the grader's Major means "materially weakened", the rule's means "a headline depends on it" (S2R). [calc] And the validator sets most Majors anyway: 23 of 31 in the repeat arm are headline claims judged Partially Supported (claims.json).

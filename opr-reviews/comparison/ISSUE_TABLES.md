@@ -4,7 +4,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2609.13568 — Disorder-driven transport in ZrN thin films grown by ion-beam-assisted sputtering
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | 3D Mott VRH is claimed for the 15-50 K window, but the fitted T0 (about 5e-5 to 0.7 K) lies far below the fit temperatures and R changes only a few per cent, so VRH is not identified. | overclaim/interpretation | **Crit** D-04 | **Crit** B-04 (T) | **Crit** C-04 |
 | 2 | Fig. 5: the choice of ln R vs T^-1/4 over T^-1/2 (ES) and 1/T is made by eye for one film over a factor of about 3 in T, with no quantitative test separating Mott from ES. ‡ | method/measurement-practice | — | **Crit** B-04,B-05 (T) | Maj C-05 |
@@ -29,7 +29,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2610.36482 — Nano-Nb Superconducting 3D Josephson Junctions Arrays in Cu-Normal Matrix: Superconducting Phase Coherence and Quantum Fluctuations Properties
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | Title/abstract call the Nb precipitates 'nanometric', but the paper's own grain sizes (<1, ~1.05, >2.2 um) are micrometric. | overclaim/interpretation | lower: min F-03 (T) | Maj A-02 (T) | — |
 | 2 | SEM statistics are internally inconsistent: a density of 1.785 grains/um^2 is incompatible with a mean diameter >2.2 um, and the Conclusion's 1.0475 um grain size is a model-derived junction diameter. | numerical-inconsistency | Maj A-03,F-04 (T) | Maj A-07 (T) | Maj A-03 |
@@ -52,7 +52,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2610.38966 — Coexistence of superconductivity and magnetic order in BaFe$_2$S$_3$: evidence for orbital-sele
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | The stated pressure uncertainty (<0.3 GPa) does not hold across probes: XRD and neutron unit-cell volumes imply a ~1.5 GPa offset between the pressure scales of the separate cells (nominal 5.5/7.7 GPa neutron points correspond to ~3.9/6.2 GPa on the XRD scale), and 9.9 GPa lies beyond the Pb calibration. | method/measurement-practice | Maj A-04 (T) | Maj A-02 | Maj A-03 |
 | 2 | Same-batch sample provenance is only asserted: no ambient characterization (purity, composition, properties) of the actual crystals used in each pressure experiment is shown, with purity/composition delegated to ref. 23, for a sample-dependent compound. ‡ | missing-data/SI | lower: min A-01,A-02 (T) | Maj A-01 | lower: min A-01,A-02 |
@@ -69,7 +69,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2611.04815 — Intra-unit-cell Josephson scanning tunneling spectroscopy of the cuprate Bi$_{1.2}$Pb$_{0.8}$Sr
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | g0(r) is the total zero-bias dI/dV recorded at a fixed setpoint and includes an unsubtracted quasiparticle background (about 2-3 nS, the finite diagonal/Cu-site floor), yet it is called 'the local Josephson response'; the background is neither measured nor separated. | method/measurement-practice | lower: min A-03,C-05 (T) | Maj A-04,C-04 | lower: min B-04 |
 | 2 | The 1/R_J^2 scaling of g0 in Fig. 1(d), from one R_J series at a single position, is taken to establish phase-diffusive Josephson tunnelling, with no temperature dependence, I-V, environment-impedance or tip-quench test. ‡ | missing-control/alternative | lower: min B-04,B-05 | Maj B-04,B-02 (T) | lower: none A-08 |
@@ -82,7 +82,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2611.17882 — Quantum Fluctuations drive Emerging Bosonic Quantum Phases in a Moiré Flatband Superconductor
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | The ~6 K resistive crossover T* is read as a pairing temperature distinct from condensation (~1 K), and the T*-Tc separation is said to 'establish' that phase coherence rather than pairing amplitude is fragile, with no gap, Nernst, diamagnetic or other pairing probe. | overclaim/interpretation | **Crit** B-04 | **Crit** B-03,B-04 | **Crit** B-01,B-02 |
 | 2 | The resistance peak near v = 2.5 at high temperature is attributed to a density wave although only a resistance maximum is shown, with no probe of modulation or order. | overclaim/interpretation | lower: min B-02 | Maj B-02,B-08 | lower: min A-04,A-02 |
@@ -108,7 +108,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2611.28395 — Intertwined Magneto-Structural Criticality Driving Heterogeneous Collective-Pseudospin Dynamics
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | The seven-parameter two-power-law fit (Eq. 3) of the (1 2 0) integrated intensity in Fig. 2(a) is claimed to 'accurately decouple' quasi-2D and 3D correlations (TN ~240 K, T3D ~225 K), but the decomposition is not shown to be unique (no residuals, few points, components not tied to the two peaks). | statistics/replication | Maj B-05 (T) | Maj B-02 (T) | Maj B-03 |
 | 2 | beta1 = 0.25 +/- 0.06 for the (1 2 0) component persisting above T3D is presented as 2D XY, but its uncertainty does not exclude 3D classes and the component is not fitted independently. | overclaim/interpretation | Maj B-08 | Maj B-05 | Maj B-04 |
@@ -137,7 +137,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2612.06949 — Non-monotonic Superconducting Transition in YBCO Thin Films under Laser Irradiation
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | Optimal doping is inferred from linear R(T) at 130-300 K although Tc (onset 86.6 K, zero 81.3 K) is below the 92 K optimum and oxygen content is not measured; the Dome I oxygen story also needs non-optimal films. | overclaim/interpretation | lower: min B-01 (T) | Maj A-06 (T) | lower: min A-01 |
 | 2 | Dark-state Tc of the same-labelled films differs between Fig. 1g and the dark curves of Figs. 2 and 3 (onset ~0.5-1 K, zero 3-5 K), so the baseline is not reproducible. | numerical-inconsistency | Maj D-02 (T) | Maj A-08 (T) | Maj A-06,C-01,C-04 |
@@ -164,7 +164,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2612.07675 — Anisotropic magnetotransport and optical response of the multiband low-carrier antiferromagnet 
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | The upturn of MR above ~4 T at 2 K is read as a Fermi-surface change in the AFM state. Orbital MR from the fitted high-mobility carriers, and the same upturn at 4 K above T_N, are not considered. | missing-control/alternative | Maj B-07 | Maj B-09 (T) | Maj B-06 |
 | 2 | The nonlinear low-T Hall resistivity is attributed to multiband (hole+electron) transport. An anomalous Hall term from the nonlinear Dy magnetization near the 0.8-1 T metamagnetic field is not separated out. | missing-control/alternative | **Crit** B-09,F-01 (T) | Maj B-11 (T) | Maj B-08 |
@@ -185,7 +185,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2612.13087 — Octupole-driven anomalous Nernst terahertz emission from antiferromagnetic Mn$_3$Ga films
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | The bulk anomalous-Nernst assignment rests on dismissing magnetic-dipole emission from ultrafast demagnetization of the weak net moment without any magnetometry or magnitude estimate, and the polarization/field-reversal/flip symmetries cannot separate ANE from demagnetization. | missing-control/alternative | Maj B-11,B-12 (T) | Maj B-11,B-12 (T) | Maj B-07,B-09 |
 | 2 | The bulk longitudinal thermal-gradient regime is assumed because 30 nm 'exceeds' the cited 800 nm penetration depth, but that depth is 22 nm for Mn3Sn, so the film is only about 1.4 penetration depths thick and no thickness series is shown. | method/measurement-practice | Maj B-09 | lower: min B-10 | lower: min B-05 |
@@ -199,7 +199,7 @@ Every distinct Major or Critical issue that at least one arm raised, matched acr
 
 ## arXiv:2612.16445 — Rashba spin-orbit splitting at the SrTaO3/SrTiO3 interface
 
-| # | Issue | Kind | Opus 5.5 | Sonnet full | Sonnet no-cards |
+| # | Issue | Kind | Opus 5.5 | Sonnet 5.5 full | Sonnet 5.5 no-cards |
 |---|---|---|---|---|---|
 | 1 | WAL attribution: the low-field MR cusp (Fig. 4/5a) is claimed as weak antilocalization, but the fitted correction is ~1e6 times the quantum WAL scale (~45% of conductance) and classical/substrate MR is not excluded. | overclaim/interpretation | **Crit** C-06 (T) | **Crit** D-01 (T) | **Crit** C-05 |
 | 2 | The HLN prefactor alpha ~1e6 is justified as 'multi-channel 3D conduction', which is unphysical (order-one expected; 1e6 coherent channels impossible in an 11-41 nm film) and uncited. | method/measurement-practice | **Crit** C-07 (T) | **Crit** D-02 (T) | **Crit** D-01 |

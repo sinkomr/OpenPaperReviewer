@@ -1,6 +1,6 @@
 # OPR 0.2.3: where the cost goes and how to cut it
 
-2026-12-19. Fable 5.2 sub-agent, read-only pass. AI-generated; no person has checked it.
+2026-12-19. Fable 5.2 sub-agent at medium effort, read-only pass. AI-generated; no person has checked it.
 
 **Labels.** [data] = read from the named file. [calc] = my arithmetic, shown. [spec] = judgement, with its assumption and how sensitive the conclusion is to it.
 
@@ -153,7 +153,7 @@ Pass rule, fixed in advance [spec]: net loss of real Major issues raised at Majo
 
 ### E. Medium effort — test only
 
-- [data] On v0.1, Sonnet medium cost $3.10 against $5.07 at high (−39%, ten papers). Recall of the grader's Major issues was 82% against 87% and 78% for two identical high runs. Grader scores were 5.8–6.8 for both (MC).
+- [data] On v0.1, Sonnet 5.5 medium cost $3.10 against $5.07 at high (−39%, ten papers). Recall of the grader's Major issues was 82% against 87% and 78% for two identical high runs. Grader scores were 5.8–6.8 for both (MC).
 - [spec] So the only evidence shows no detectable loss. But it is on v0.1, whose severity rules differ, and MC also found that effort "buys judgement more than coverage" between high and xhigh. 0.2.3's gain over v0.1 is judgement of severity. I would not assume it survives.
 - **Test:** the same 24 papers at medium with A–D, about 24 × $4 = $96 [calc], graded with A's arm in one three-way blind bundle. Same pass rule. [calc] If it passes, the 650 queued papers cost $900–1,400 less (650 × $1.4–2.2).
 
@@ -164,7 +164,7 @@ Pass rule, fixed in advance [spec]: net loss of real Major issues raised at Majo
 | Idea | Why not |
 |---|---|
 | **Drop Phase 7, or run it in the same context** | [calc] Saves about $2 (separate $2.67–2.75; same-context was 25% of a v0.1 review, PR). [data] But across the 131 logs Phase 7 found 88 source errors (46 "unsupported") and 108 wrong numbers. The grader saw only `claims.json`, so it cannot see this loss. The 24-paper test would pass a method that had become worse at what the method calls its most damaging error. |
-| **Different model** | [data] Opus costs twice as much per token and matched Sonnet at equal effort (MC). Nothing smaller has been tested, and no test used a different model for Phase 7 alone. |
+| **Different model** | [data] Opus 5.5 costs twice as much per token and matched Sonnet 5.5 at equal effort (MC). Nothing smaller has been tested, and no test used a different model for Phase 7 alone. |
 | **Sub-agents for Phases 3–4, or splitting the main agent to shrink its context** | [data] 0.2.1 did this and cost $19.43 and $21.37 (CT). Real sessions with sub-agents cost 2.3× (S2). Each fresh agent pays the 89k base, the rules and the paper again. |
 | **Orchestrated sub-agents instead of sessions** | [data] The 0.2.0 pilot cost $4.86 + $2.67 = $7.53 that way (LEDGER, n = 17). Same as now. |
 | **Shorter method text** | [calc] All of it is about 19k tokens and costs about $0.19 a paper. Halving it saves $0.10. |

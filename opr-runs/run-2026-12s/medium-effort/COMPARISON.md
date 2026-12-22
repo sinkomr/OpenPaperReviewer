@@ -1,6 +1,6 @@
-# Sonnet medium vs Sonnet high on OPR 0.2.3: the five worst papers
+# Sonnet 5.5 medium vs Sonnet 5.5 high on OPR 0.2.3: the five worst papers
 
-> A blind Fable grading of these same reviews against the papers is in [`grading/REPORT.md`](grading/REPORT.md). It supersedes the hand matching below on which issues are real. High effort was better on 4 of 5 papers (1 tie); medium effort's losses are severity ratings, not missed problems.
+> A blind Fable 5.2 grading of these same reviews against the papers is in [`grading/REPORT.md`](grading/REPORT.md). It supersedes the hand matching below on which issues are real. High effort was better on 4 of 5 papers (1 tie); medium effort's losses are severity ratings, not missed problems.
 
 Both arms used OPR 0.2.3 at commit 1fbbf50, unmodified, with one cloud session per paper and Phase 7 in a separate sub-agent. The high-effort reviews come from the main run, `opr-runs/run-2026-12s/reviews/`. The medium-effort reviews are in this folder. Each medium session saw only the skill folder and the paper, never the high-effort review.
 

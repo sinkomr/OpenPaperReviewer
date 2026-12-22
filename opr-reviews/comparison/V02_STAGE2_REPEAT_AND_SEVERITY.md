@@ -7,7 +7,7 @@ Two tests on the four fresh papers (arXiv 2612.07065, 2611.34812, 2611.21593, 26
   - a finding a headline claim or substantial conclusion depends on is at least Major, even when the paper states the limitation;
   - a Phase 7 downgrade must name the passage that answers the objection.
 
-Both were scored against the Fable grader's verdicts from the Stage 2 comparison (`V02_STAGE2_COMPARISON.md`), with the first Stage 2 run and Stage 1 alongside. No person has checked any of this.
+Both were scored against the Fable 5.2 grader's verdicts from the Stage 2 comparison (`V02_STAGE2_COMPARISON.md`), with the first Stage 2 run and Stage 1 alongside. No person has checked any of this.
 
 ## Result
 
@@ -51,7 +51,7 @@ These totals include the unlisted issues the grader rated Major.
 
 ## Issues not on the grader's list
 
-The mapper found 13 Major issues that none of the earlier reviews raised. Fable judged each, with the same brief as before:
+The mapper found 13 Major issues that none of the earlier reviews raised. Fable 5.2 judged each, with the same brief as before:
 
 | Paper | Raised by | All real? | Grader's severity |
 |---|---|---|---|
@@ -75,7 +75,7 @@ The mapper found 13 Major issues that none of the earlier reviews raised. Fable 
 ## Caveats
 
 - **Priming in the repeat run.** The harness copies the user's recent chat messages into each new sub-agent as context. All eight repeat agents received the message describing the new rules. Their verdicts follow the old rules: they lowered findings on stated limitations, which the new rules forbid. But two Phase 7 agents named the answering passages anyway, as only the new rules require. Details are in `v02_stage2_grading/repeat_and_severity/priming_notes.txt`. [spec] If anything, this pushes the repeat towards the new rules, so the real gap between them may be slightly larger.
-- **One grader.** Fable ran once per paper and sets the reference. Its idea of Major ("a conclusion is materially weakened") is not the new rule's ("a headline conclusion depends on it"), so "over-rated" here partly means "rated by a different definition".
+- **One grader.** Fable 5.2 ran once per paper and sets the reference. Its idea of Major ("a conclusion is materially weakened") is not the new rule's ("a headline conclusion depends on it"), so "over-rated" here partly means "rated by a different definition".
 - **Small sample.** Four papers, 24 Major issues, one run per setting. The bootstrap resamples issues, not papers, so it understates the uncertainty.
 - **Recall is an upper bound.** It only counts issues some review raised.
 - **Fresh papers only.** The new rules weren't run on the five worst papers, where Stage 2's main gain was fewer Critical ratings (11 against 17). None of the 12 runs here rated anything Critical.
@@ -92,4 +92,4 @@ The new floor works as a recall fix and fails as a calibration rule, because it 
 Files:
 - Reviews: `v02-stage2-repeat/`, `v02-stage2-new-severity/`.
 - Briefs: `brief_v02_stage2_repeat_p06.md`, `brief_v02_stage2_repeat_p7.md`, `brief_v02_stage2_new_severity_p06.md`, `brief_v02_stage2_new_severity_p7.md`. The two arms' briefs are identical apart from the sandbox path.
-- Grading: `v02_stage2_grading/repeat_and_severity/` holds the blinded maps, Fable's judgements of the unlisted issues, `rscore.py` and `scores.json`. The labels are in `key.json`.
+- Grading: `v02_stage2_grading/repeat_and_severity/` holds the blinded maps, Fable 5.2's judgements of the unlisted issues, `rscore.py` and `scores.json`. The labels are in `key.json`.
