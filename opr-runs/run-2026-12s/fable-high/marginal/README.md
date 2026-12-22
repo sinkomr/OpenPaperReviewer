@@ -18,11 +18,11 @@ Identical to the first 20: Fable 5.2 at high effort, OPR 0.2.3 at commit `1fbbf5
 
 ## Outcomes, fixed in advance
 
-Each paper will be graded blind with its Sonnet high review and its Fable high review, by a grader whose model wrote neither. From that grading, per paper:
+Each paper will be graded blind with its Sonnet 5.5 high review and its Fable 5.2 high review, by a grader whose model wrote neither. From that grading, per paper:
 
-1. **Primary: missed-problem paper.** The grader finds at least one real Critical problem (holds up, grader's severity Critical) that the Sonnet high review did not raise at Major or above.
-2. **Secondary: should have been flagged.** Grader-implied score = 3 × real Critical + real Major, over all real problems. The paper should have been flagged if this is 13 or more while Sonnet high's own score was below 13. The same score counting only problems Sonnet high covered at any severity is reported beside it.
-3. **Secondary: missed Major problems.** The number of real Major-or-above problems Sonnet high did not raise at Major or above, compared with the same count on the first 20 under the same grader.
+1. **Primary: missed-problem paper.** The grader finds at least one real Critical problem (holds up, grader's severity Critical) that the Sonnet 5.5 high review did not raise at Major or above.
+2. **Secondary: should have been flagged.** Grader-implied score = 3 × real Critical + real Major, over all real problems. The paper should have been flagged if this is 13 or more while Sonnet 5.5 high's own score was below 13. The same score counting only problems Sonnet 5.5 high covered at any severity is reported beside it.
+3. **Secondary: missed Major problems.** The number of real Major-or-above problems Sonnet 5.5 high did not raise at Major or above, compared with the same count on the first 20 under the same grader.
 
 ## What the sample size can show [calculation]
 
