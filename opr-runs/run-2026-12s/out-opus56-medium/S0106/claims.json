@@ -1,0 +1,653 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The pure-phase libraries were randomly divided 80:20 before mixture construction so that patterns used to generate held-out mixtures were not reused in the training pool.",
+      "location": "Sec. 2.2, p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2, p. 5",
+        "paper: Fig. 2 caption, p. 3",
+        "C-001"
+      ],
+      "summary": "The released code samples every mixture from the whole library and draws the calibration patterns from the pre-training split."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "yielding baseline fits shown in Figure 4 (Rwp = 13.6% and 28.1% for the SOFC and Li-ion battery, respectively)",
+      "location": "Sec. 3.1, p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fits are shown and peak positions check out; Rwp itself cannot be recomputed from the figure."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The experimental XRD-CT patterns were subsequently used only for inference and were not included as labelled samples during model training or hardware calibration.",
+      "location": "Sec. 2.2, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent throughout the text and with the released retraining script."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Weight-fraction labels were calculated from the effective scale factor rather than directly from the mixture coefficient",
+      "location": "Sec. 2.2, Eq. 2, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 2, p. 5",
+        "C-001"
+      ],
+      "summary": "Eq. 2 is standard, but the graphite cell mass in the released configuration implies twice the real density."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "a hybrid quantum neural network framework designed to extract quantitative parameters, such as phase weight fractions and scale factors, directly from one-dimensional powder diffraction patterns without iterative refinement",
+      "location": "Abstract, p. 1; Sec. 2.1",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The described and released model is a single-pass regression from pattern to parameters."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "This configuration yields a total of 36 trainable quantum parameters",
+      "location": "Sec. 2.1, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "6 x 3 x 2 = 36, as drawn."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "deploying the trained network onto an IBM quantum computer to analyse experimental X-ray diffraction computed tomography datasets",
+      "location": "Abstract, p. 1; Secs. 2.4, 2.7",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2, p. 9",
+        "paper: Secs. 2.4 and 2.7, pp. 5-7",
+        "C-001"
+      ],
+      "summary": "Shot counts and run times for both datasets agree at about 300 microseconds per execution."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The 38,343 compiled patterns were executed on an IBM quantum computer in 64 minutes using 2016 cumulative effective shots per pattern.",
+      "location": "Sec. 2.4, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "The arithmetic and the implied time per shot are consistent."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "a three-phase solid oxide fuel cell containing ca. 10,000 patterns and a four-phase lithium-ion battery containing ca. 20,000 patterns",
+      "location": "Abstract, p. 1; Sec. 3.2, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2, p. 9"
+      ],
+      "summary": "Table 2 gives 7,879 SOFC patterns, not about 10,000."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The model combines noise-aware classical simulator pre-training with fast downstream fine-tuning on quantum processing unit features, ensuring stability against hardware decoherence.",
+      "location": "Abstract, p. 1; Sec. 4, p. 11",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Secs. 2.3-2.7, pp. 5-7",
+        "paper: Sec. 3, pp. 7-11"
+      ],
+      "summary": "The training scheme was carried out, but no ablation, repeat or simulator comparison tests whether it gives stability."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The saved statistics allow the model to adapt quickly after transfer to another quantum computer or hardware recalibration, reducing the need for full retraining.",
+      "location": "Sec. 2.5, p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. 2.5 and 2.7, pp. 5-7"
+      ],
+      "summary": "No transfer result is shown, although two backends were used."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "(1.3 ms for 7,879 patterns in the SOFC dataset and 14.0 ms for 18,343 patterns in the battery dataset), underscoring the practical throughput of the hybrid approach for large-scale XRD-CT data evaluation",
+      "location": "Sec. 3.1, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. 2.4, p. 5",
+        "paper: Table 2, p. 9"
+      ],
+      "summary": "The quoted milliseconds leave out compilation and hardware time, which come to about 0.66 s per pattern."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The model recorded coefficients of determination (R2 ) of 0.963 for LSM, 0.968 for YSZ, and 0.895 for NiO, with corresponding root-mean-square errors (RMSE) of 9.9%, 6.2%, and 7.4%, respectively.",
+      "location": "Sec. 3.1, p. 7; Fig. 5, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 5, p. 8"
+      ],
+      "summary": "The LSM pair of R2 and RMSE would need a spread of 51.5 wt%, impossible on a 0-100 scale."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the hardware-calibrated model achieved a uniform R2 value of 0.943 and an RMSE of 0.1%",
+      "location": "Sec. 3.1, p. 7; Fig. 6, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 6, p. 8",
+        "C-001"
+      ],
+      "summary": "Panels with visibly different scatter carry identical scores, and an RMSE of 0.1% is incompatible with every panel."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "These results confirm that the 18-dimensional QNN feature vector reliably preserves subtle compositional diffraction signatures despite physical backend decoherence, shot noise, and gate infidelities during hardware execution on the IBM quantum processor.",
+      "location": "Sec. 3.1, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5, p. 8"
+      ],
+      "summary": "Composition survives to about 6-10 wt%; \"subtle\" signatures and the cost of noise are not tested."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The network successfully reconstructs quantitative spatial phase maps in strong agreement with classical Rietveld refinement",
+      "location": "Abstract, p. 1; Secs. 3.2, 3.3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 7, p. 10",
+        "paper: Fig. 8, p. 10",
+        "paper: Fig. 9, p. 11",
+        "paper: Eq. 2 and Sec. 2.1, pp. 3-5"
+      ],
+      "summary": "Both sets of maps have identical zero pixels for every phase, which the network's output layers would not give by themselves; within them agreement ranges from good to poor."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Across the vast majority of the bulk active ceramic matrix, relative errors remain minimal, typically below 5–10%",
+      "location": "Sec. 3.2, p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 7, p. 10"
+      ],
+      "summary": "Median bulk errors are 4-6%, as stated, though a constant value would do better in this uniform region."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The predicted weight fraction maps successfully resolved the distinct spatial domains of the various SOFC regions, clearly differentiating the NiO-YSZ anode support matrix, the dense YSZ electrolyte region, and the thin LSM-containing cathode layer.",
+      "location": "Sec. 3.2, pp. 8-9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 7, YSZ column and insets, p. 10"
+      ],
+      "summary": "The YSZ-rich electrolyte ring in the Rietveld map is mostly missing from the HQNN map."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the fine, high-concentration LSM cathode layer deposited along the outer perimeter (highlighted by the enlarged circular insets) is clearly captured by the HQNN",
+      "location": "Sec. 3.2, p. 9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 7, LSM column, p. 10"
+      ],
+      "summary": "LSM content within the layer is recovered well, but the layer outline is the same as in the Rietveld map."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "showing distinct boundary isolation between the LCO-coated cathode layers and adjacent graphite anode sheets without spatial overlap",
+      "location": "Sec. 3.3, p. 9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 8, LCO and graphite columns, p. 10"
+      ],
+      "summary": "Both maps show LCO and graphite together in about 10% of pixels, and the boundaries are not independent of Rietveld."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "For the primary active phases (LCO and graphite), relative errors remain well below 5% across the bulk electrode layers.",
+      "location": "Sec. 3.3, p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 8, bottom row, p. 10"
+      ],
+      "summary": "Below 5% holds only in one-phase pixels fixed at 100 wt%; mixed pixels have median errors of 9% and 21%."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "exhibiting good agreement in the bulk active materials and slight edge deviations along the thin metallic current collector boundaries",
+      "location": "Sec. 3.3, p. 11",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9, bottom row, p. 11",
+        "C-001"
+      ],
+      "summary": "Al scale factors average about half the Rietveld values along the foil, and graphite beside Cu is off by about 50%."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "the normalised scale factor maps predicted by the HQNN closely track the spatial distributions obtained via Rietveld refinement",
+      "location": "Sec. 3.3, pp. 10-11",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 9, p. 11"
+      ],
+      "summary": "LCO and Cu are tracked closely (r at least 0.98), graphite and Al are not (R2 of 0.23 and -2.6)."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The parametrised quantum circuit effectively encodes non-linear structural relationships, allowing a lightweight downstream multi-layer perceptron to recover critical phase weight fractions and scale factors across extensive imaging datasets.",
+      "location": "Sec. 4, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.1, pp. 2-3",
+        "paper: Secs. 3 and 4, pp. 7-11",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "No baseline replaces or removes the circuit, so its contribution over any other 18-number compression is unknown."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "these spatial reconstructions confirm that parametrised quantum circuits deployed on noisy physical hardware can serve as robust feature extractors for complex multiphase chemical imaging data",
+      "location": "Sec. 3.2, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 7, p. 10",
+        "paper: Secs. 3.2 and 3.3, pp. 8-11"
+      ],
+      "summary": "Feature extraction works at a basic level; robustness was not tested by any repeat or perturbation."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We demonstrate the practical utility of this approach by deploying the trained network onto an IBM quantum computer to analyse experimental X-ray diffraction computed tomography datasets",
+      "location": "Abstract, p. 1; Sec. 3.3, p. 11",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "D-01",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. 1, p. 2",
+        "paper: Sec. 4, p. 11",
+        "paper: Table 2, p. 9",
+        "C-006"
+      ],
+      "summary": "Feasibility is shown; usefulness over existing methods is neither shown nor, elsewhere in the paper, claimed."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "it represents the first direct application of physical quantum computing hardware to large-scale, real-world experimental materials characterisation data",
+      "location": "Sec. 1, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. 1, p. 2",
+        "C-002"
+      ],
+      "summary": "Holds only through \"large-scale\": an uncited January 2026 preprint already ran measured XRD patterns on quantum hardware."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "we have shown that contemporary gate-based quantum devices can execute quantitative parameter extraction on complex, multiphase physical systems",
+      "location": "Sec. 4, p. 11",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "D-01",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.1, pp. 2-3",
+        "paper: Figs. 7-9, pp. 10-11"
+      ],
+      "summary": "The devices compute 18 features; classical networks extract the parameters, with accuracy that varies strongly by phase."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "paving the way for using quantum computing hardware to analyse real-world materials characterisation data",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Abstract, p. 1",
+        "paper: Sec. 4, p. 12"
+      ],
+      "summary": "A forward-looking remark too general to test."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "recent studies show that classical pre-training with simulated noise models combined with fast downstream fine-tuning on QPU-derived observables can stabilize QNN inference against gate infidelities and shot noise [10, 11]",
+      "location": "Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1, p. 2",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "Neither reference concerns noise-aware pre-training or fine-tuning of quantum neural networks."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "our previous work on PQ-Net [15], which demonstrated that deep learning neural networks can be used as alternative tools to traditional iterative refinement to perform full-profile powder X-ray diffraction analysis",
+      "location": "Sec. 2.1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited paper reports exactly this."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "parametrised quantum circuits can serve as effective feature extractors when coupled with classical multi-layer perceptrons in hybrid quantum-classical pipelines [9]",
+      "location": "Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1, p. 2",
+        "C-007"
+      ],
+      "summary": "The cited work studies effective dimension and trainability, not circuits feeding classical perceptrons."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Quantitative analysis of experimental powder X-ray diffraction data remains challenging when evaluating complex multiphase materials and noisy measurements.",
+      "location": "Abstract, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Accepted background, in line with the cited literature."
+    }
+  ]
+}
