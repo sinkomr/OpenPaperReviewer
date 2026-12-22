@@ -1,6 +1,6 @@
 # Blind grading bundles
 
-30 papers, each with two to six automated reviews under shuffled letters. Each paper is graded by its own fresh grader session. This branch holds only what the graders need, and it is where their grades are returned.
+30 papers, each with two to seven automated reviews under shuffled letters. Each paper is graded by its own fresh grader session. This branch holds only what the graders need, and it is where their grades are returned.
 
 ## Layout
 
