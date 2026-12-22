@@ -27,3 +27,14 @@ This arm adds the newer Opus at the cheaper effort. Against Opus 5.5 high it cha
 - `tracker.tsv`: rank, row, arXiv id, session, status and cost per paper, beside the costs of the other arms on the same paper.
 - `<rid>/`: the review folders, as each session pushed them.
 - `brief_template.md`: the brief.
+
+## Status
+
+All 20 reviews are done (2026-12-22, last one finished 02:40 UTC). Every one passes the validator, has the brief in `prompt.md`, is based on 1fbbf50 and changes only its own output folder. Every session's last served model was `claude-opus-5-6`.
+
+- **Cost:** $134.82 in total; mean $6.74 per paper (SD $1.29, range $5.34–$10.72).
+- **Against the other arms on the same 20 papers (means):** Sonnet 5.6 medium $3.49, Sonnet 5.5 high $7.61, Opus 5.5 high $13.94, Fable 5.2 high $26.71. So Opus 5.6 medium costs 1.93×, 0.89×, 0.48× and 0.25× those arms.
+- **Against Sonnet 5.5 medium on the first five papers:** $6.78 against $4.48, 1.51×.
+- **Context:** sessions had a 400k-token window. S0048, S0078 and S0087 were compacted once; they were also three of the four most expensive. The other 17 used 252k–359k tokens.
+- **Headings in `prompt.md`:** S0102 and S0048 wrote the brief's `##` headings as `###`, and said so in a note. The text is otherwise verbatim. The other 18 are verbatim.
+- **Claims:** 779 in all (mean 39.0 per paper), with 48 Critical and 290 Major findings as the reviews rated them. For comparison, Sonnet 5.6 medium had 788 claims with 68 Critical and 265 Major, and Opus 5.5 high 990 claims with 34 Critical and 306 Major. Whether those findings hold up is for the blinded grading to decide.
