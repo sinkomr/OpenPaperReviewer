@@ -15,6 +15,19 @@ All arms below reviewed the same 20 papers with OPR 0.2.3.
 
 Those 20 were chosen for scoring worst under claude-sonnet-5-5 (high), so that row is biased upwards. The other three rows are not biased by the selection in the same direct way.
 
+## Effort or model?
+
+In the table above effort and model generation move together: every 5.6 model ran at medium and every 5.5 model at high. Five papers (S0048, S0052, S0083, S0102, S0145) were reviewed by two models at both efforts:
+
+| Model | Critical, medium | Critical, high | Critical + Major as share of claims, medium / high |
+|---|---|---|---|
+| claude-sonnet-5-5 | 5 | 13 | 44% / 41% |
+| claude-fable-5-2 | 12 | 16 | 39% / 41% |
+
+Less effort gave fewer Critical findings, not more, in both. The claude-sonnet-5-5 high count is biased upwards, because those papers were chosen for it; the claude-fable-5-2 pair is not. Five papers is a small sample.
+
+At the same effort (medium) on those five papers the models differ widely: claude-sonnet-5-5 5, claude-fable-5-2 12, claude-opus-5-6 19, claude-sonnet-5-6 23. Neither 5.6 model has been run at high effort, so an effort effect specific to them is not excluded.
+
 ## Selection
 
 `select_papers.py`, fixed seed. Worst = highest 3 x Critical + Major, ties by run_id. S0281, S0288, S0428 and S0440 (not experimental) and S0328 (supplement only) were left out before ranking. The 10 papers have 55 Critical and 110 Major findings from claude-sonnet-5-6 (medium).
