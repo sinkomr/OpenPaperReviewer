@@ -27,3 +27,15 @@ The other arms on these 20 papers are Sonnet 5.5 high, Fable 5.2 high and Opus 5
 - `tracker.tsv`: rank, row, arXiv id, session, status and cost per paper, beside the costs of the other arms on the same paper.
 - `<rid>/`: the review folders, as each session pushed them.
 - `brief_template.md`: the brief.
+
+## Status
+
+All 20 reviews are done (2026-12-21 22:54 to 2026-12-22 00:28 UTC). Every one passes the validator, has the brief verbatim in `prompt.md`, is based on 1fbbf50 and changes only its own output folder. Every turn of every session was served by `claude-sonnet-5-6`; no fallback to another model was seen.
+
+- **Cost:** $69.75 in total; mean $3.49 per paper (SD $0.58, range $2.32–$4.63).
+- **Against the other arms on the same 20 papers (means):** Sonnet 5.5 high $7.61, Opus 5.5 high $13.94, Fable 5.2 high $26.71. So Sonnet 5.6 medium costs 0.46×, 0.25× and 0.13× those arms.
+- **Against Sonnet 5.5 medium on the first five papers:** $3.62 against $4.48, 0.81×.
+- **Time:** 11–42 minutes per paper, most 12–20.
+- **Context:** sessions had a 400k-token window. S0087 was compacted once; the other 19 used 229k–331k tokens.
+- **Done messages:** those from S0083, S0145 and S0052 failed to arrive and were collected from the session list instead.
+- **Claims:** 788 in all (mean 39.4 per paper), with 68 Critical and 265 Major findings as the reviews rated them. Whether those findings hold up is for the blinded grading to decide.
