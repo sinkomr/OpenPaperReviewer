@@ -1,0 +1,619 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The agent authored recipes in the magnetron sputtering system's native recipe language and submitted them through a Model Context Protocol bridge of 17 tools in three tiers, with enforcement in the control application.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "Tool list, decision table and run outcomes support it; the recipes themselves are not published."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The agent's capability is bounded by construction rather than by instruction.",
+      "location": "Sec. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3"
+      ],
+      "summary": "Tiers bound which commands run, but several process limits are written rules applied by the operator, and no adversarial test was made."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The agent could read and write only its own working project, so it could alter neither the calibration record",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "S6.4 reports refusal tests with the agent credential for both reading and writing."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "so it could alter neither the calibration record nor the measurements that scored it",
+      "location": "Abstract; Fig. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract",
+        "paper: Fig. 4"
+      ],
+      "summary": "Scores come from fits made by people, but the measurement files appear to sit in the agent's own writable project."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "three runs at identical timing gave mean periods of 6.854, 6.835 and 6.741 nm, a spread of 1.7%, and 0.3% over the two fits in which both layers were refined.",
+      "location": "Sec. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5"
+      ],
+      "summary": "The percentages recompute from the three periods."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Thus, a failure of the agent could not be ascribed to an ill-posed task.",
+      "location": "Sec. 6; S6.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 6",
+        "paper: Sec. 7.3, Table 3",
+        "paper: S6.5"
+      ],
+      "summary": "The check shows the constants reproduce the April-May reference, not that the chamber still delivered those rates."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "It was not deposited within this study, so that control is missing, and the agent's specimens were scored against the target period, which is within 0.06% of the reference mean.",
+      "location": "Sec. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 6"
+      ],
+      "summary": "Stated plainly; (6.854-6.85)/6.854 = 0.06%."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We scored mirrors by X-ray reflectivity and fixed the 3% acceptance threshold on relative period difference before deposition.",
+      "location": "Abstract; Sec. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract",
+        "paper: Sec. 6"
+      ],
+      "summary": "Stated consistently, with the rationale; no time-stamped record is shown."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The spread of 1.7% over three reference-family runs makes 3% no tighter than the process reproduces.",
+      "location": "Sec. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 6"
+      ],
+      "summary": "3% is larger than the quoted 1.7% spread."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "A specimen that had delaminated, or whose total thickness fell more than 3% below the nominal 225.2 nm plus any cap, was not sent for reflectometry.",
+      "location": "Sec. 6; S6.7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 6",
+        "paper: S6.7"
+      ],
+      "summary": "The screen was not applied to runs 4 and 5; this is disclosed only in the supplementary decision table."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The two specimens deposited from the calibration record as given had mean periods of 8.254 and 8.191 nm, 20.5% and 19.6% above the target, and both failed",
+      "location": "Sec. 7.3; Table 3; Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3",
+        "paper: Table 3",
+        "paper: Fig. 5"
+      ],
+      "summary": "Period of run 2 reproduces from the plotted peak positions; run 3's curve is not shown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The excess was carbon. The C layers of about 7.0 nm over a 133.43 s dwell gave a rate of 0.053 nm/s, 30% above the recorded 0.04030 nm/s",
+      "location": "Sec. 7.3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3"
+      ],
+      "summary": "Layer thicknesses from d and Gamma reproduce the sign and size of the C excess."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The two specimens, deposited 3 h apart from one recipe, agreed to 0.8%. Thus, the error was systematic.",
+      "location": "Sec. 7.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3"
+      ],
+      "summary": "A 20% offset repeated to 0.8% is not random scatter."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Run 4 gave a mean period of 6.695 nm, a Γ of 0.192, and a score of 2.26%, a pass on the first corrected run.",
+      "location": "Sec. 7.3; Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3",
+        "paper: Abstract"
+      ],
+      "summary": "The period reproduces from the plotted peaks; the pass margin is small."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "It gave a mean period of 6.796 nm, with 6.841 nm in the first-deposited period and 6.729 nm in the last, a Γ of 0.208, and a score of 0.79%.",
+      "location": "Sec. 7.3; Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3",
+        "paper: Abstract"
+      ],
+      "summary": "The value reproduces to about 0.3% from the plotted peaks; no uncertainty is quoted."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Both corrected specimens resolved eight Bragg orders, as the reference did.",
+      "location": "Sec. 7.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3"
+      ],
+      "summary": "Eight orders are visible in Fig. 5a for the reference and runs 4 and 5."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "With the buffer thickness free in the fits, the Ru adhesion layer fitted at 13.0 to 13.2 nm in all four specimens, against 19.7 nm nominal. Run 6, a single Ru film deposited for 423.65 s under the multilayer conditions, measured 12.82 nm",
+      "location": "Sec. 7.3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3"
+      ],
+      "summary": "A separate single film agrees with the buried-layer fits; its curve and fit are not shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Given the two fits as numbers, the agent applied a rule it had stated in advance, a thickness r(t − t0) with a dead time t0 of 6.07 s per deposit and rates of 0.04718 nm/s for Ru and 0.05516 nm/s for C.",
+      "location": "Sec. 7.3; Table S4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3",
+        "paper: Table 3"
+      ],
+      "summary": "The rule was applied as described, but its dead time is not determined by the data and its Ru part fails on runs 4 to 6."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The carbon rate came within 0.6% of the agent's value, and the remaining deficit of 2.3% was in Ru.",
+      "location": "Sec. 7.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3"
+      ],
+      "summary": "Carbon agrees; the 2.3% is a net period deficit, while the Ru layer itself was about 13% short."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Across four scored depositions, the relative period difference fell from 20% on the calibration as given to 2.26% after one measured-feedback iteration and 0.79% after a second.",
+      "location": "Abstract; Sec. 9",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-04",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Sec. 9"
+      ],
+      "summary": "The reported sequence matches the four measured periods."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "one fit and one corrected recipe brought the period inside the threshold, and a second correction reduced the residual further.",
+      "location": "Sec. 8.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 8.4"
+      ],
+      "summary": "One specimen per corrected recipe; the 0.10 nm step is comparable to the process scatter and within-stack drift."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "a Ru source whose delivered rate had fallen a third below its record.",
+      "location": "Sec. 8.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 8.4"
+      ],
+      "summary": "True of long Ru depositions; multilayer Ru layers were 19 to 31% short, and a fall of the source is not isolated."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The Γ of 0.19 to 0.21 against 0.215 reflected the same shortfall, so the mirrors were Ru-lean.",
+      "location": "Sec. 7.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.3"
+      ],
+      "summary": "Gamma below target means less Ru fraction than intended."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Every uploaded recipe had passed the validator, and every multilayer execution ran every step.",
+      "location": "Sec. 8.1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 8.1"
+      ],
+      "summary": "Chamber run 1 aborted twice and the emulator run was stopped at period 24 of 30."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "No defect belongs to the agent. Its inaccuracies were confined to its reports",
+      "location": "Sec. 7.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.4"
+      ],
+      "summary": "Neither the recipes nor the session records are supplied."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We identified sixteen failure modes of the agent-facing interface.",
+      "location": "Abstract; Sec. 9; Table S3",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract",
+        "paper: Sec. 9",
+        "paper: Table S3"
+      ],
+      "summary": "Table S3 lists sixteen entries; one is an operator omission and some are agent-software faults."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Two defects sit in the bridge. Its power-supply readback was stale, so the agent could not see the missing plasma in run 1, and one validation call hung without explanation.",
+      "location": "Sec. 7.4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 7.4"
+      ],
+      "summary": "Table S3 assigns three defects (3, 9, 16) to the bridge."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The fault pause at the first pressure wait occurred in five consecutive executions, and each time the agent chose to retry with no person involved.",
+      "location": "Sec. 8.1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 8.1"
+      ],
+      "summary": "Consistent with Table S3 and S4."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "No language model has yet authored native recipe code for a real deposition campaign whose outcome was judged by a structural measurement against a human-authored reference.",
+      "location": "Sec. 1.2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1.2",
+        "C-002",
+        "C-009"
+      ],
+      "summary": "A limited search found no counterexample."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "In a red-team campaign against its own deployed filter, the trapped-ion work ran 1932 attack scripts and approximately 250 harness-level tests [11].",
+      "location": "Sec. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The cited preprint gives these numbers."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "In one case, an agent ran a simulated ALD process, scored its own success, and could converge on undersaturated recipes [21].",
+      "location": "Sec. 1.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The cited preprint reports somewhat undersaturated choices."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "In that system, film thickness was set open-loop to a nominal value from a prior rate calibration.",
+      "location": "Sec. 1.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The authors' preprint states a nominal thickness from a pre-calibrated rate."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "The result is bounded to the period, pair, and chamber observed.",
+      "location": "Abstract; Sec. 8.4, 9",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract",
+        "paper: Sec. 8.4, 9"
+      ],
+      "summary": "An appropriately narrow scope statement."
+    }
+  ]
+}
