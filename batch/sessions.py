@@ -31,7 +31,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 FIELDS = ["run_id", "stratum", "arxiv_id", "version", "title", "status", "attempts", "session_id",
-          "branch", "cost_usd", "finished", "folder", "note"]
+          "branch", "cost_usd", "finished", "folder", "note", "model"]
 STATUSES = ["queued", "running", "done", "skipped", "failed"]
 SKILL_PATH = "plugin/skills/open-paper-reviewer"
 
@@ -179,6 +179,7 @@ def cmd_mark(args):
             if args.status == "running":
                 r["attempts"] = str(int(r["attempts"] or 0) + 1)
                 r["branch"] = branch_for(config, r)
+                r["model"] = f"{config['model']} {config['effort']}"
             r["status"] = args.status
             if args.session:
                 r["session_id"] = " ".join(filter(None, [r["session_id"], args.session])) \
@@ -247,6 +248,10 @@ def cmd_collect(args):
         problems.append(f"method.commit is {method.get('commit')!r}")
     if review.get("verification_context") != "separate":
         problems.append(f"review.verification_context is {review.get('verification_context')!r}")
+    want = (row.get("model") or "").split()
+    ids = [str(m.get("id", "")) for m in run.get("models", [])]
+    if want and (not ids or want[0] not in ids[0]):
+        problems.append(f"models are {ids}, expected {want[0]}")
     if row["arxiv_id"] not in str(paper.get("identifier", "")):
         problems.append(f"paper.identifier {paper.get('identifier')!r}")
     if any(p.suffix.lower() in (".pdf", ".png", ".jpg") for p in out.rglob("*")):
