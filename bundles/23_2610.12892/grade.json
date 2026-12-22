@@ -1,0 +1,97 @@
+{
+  "paper": "2610.12892v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The abstract's contrast with earlier magnets obscures the precedent for an incommensurate p-wave spiral without an exact time-reversal–translation symmetry in NiI₂.",
+      "kind": "citation/prior-work",
+      "match_confidence": "high",
+      "A": {"claims": ["A-01", "F-01"], "severity": "Major", "status": "raised", "note": null},
+      "B": {"claims": ["B-03", "F-02"], "severity": "Minor", "status": "raised_lower", "note": "Identifies the NiI₂ precedent and distinguishes the room-temperature advance."},
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "The abstract places ref. 8 after the Tt claim even though the low-temperature NiI₂ helix is incommensurate and is a poor example of an exact lattice half-period translation. A overreads the priority claim, since p. 2 qualifies Tt by referring to archetypal commensurate magnets and emphasizes room temperature, a distinction B preserves.",
+      "evidence": "Abstract p. 1, opening paragraphs and ‘previously overlooked mechanism’ p. 2, refs. 8–10 p. 9.",
+      "checked_figure": false,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I2",
+      "issue": "The paper attributes a roughly 100 meV band separation to the long-period cycloid without tracking the same bands to a collinear reference.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {"claims": ["B-06"], "severity": "Major", "status": "raised", "note": null},
+      "B": {"claims": [], "severity": "none", "status": "absent", "note": "A-04 judges the magnitude supported and flags band labelling, without questioning the cycloid attribution."},
+      "assessment": "partly_valid",
+      "true_severity": "Major",
+      "reason": "Fig. 1e does contain a roughly 100 meV separation in the lower pair, but switching SOC on in 1f or reversing the spin colours in 1c,d does not establish how much of that separation disappears at q = 0. A correctly asks for the reference, but its 20 meV ceiling assumes a dispersion slope and a simple momentum shift that need not describe these multiband eigenvalues.",
+      "evidence": "Abstract p. 1, lattice and q p. 2, Eq. (1) and band assignment p. 3, Fig. 1c–f p. 6, DFT methods p. 11.",
+      "checked_figure": true,
+      "recomputed": "In a 600 dpi crop of Fig. 1e, 0 to −0.8 eV spans about 571 pixels. Maximum vertical gaps at fixed k along Γ–B are about 31.5 × 800/571 = 44 meV (upper pair) and 74 × 800/571 = 104 meV (lower pair), consistent with A's B-05 and B's A-04. In the pseudocubic approximation a ≈ 5.63195/√2 = 3.982 Å, |q| ≈ √2 × 0.0045 × 2π/a = 0.0100 Å⁻¹ and 2π/|q| ≈ 62.6 nm. For rigid shifts ±q/2, ΔE ≈ |q| |∂E/∂k∥|, giving 20 meV for 2 eV Å and 100 meV for 10 eV Å. The period alone sets no such energy bound."
+    },
+    {
+      "issue_id": "I3",
+      "issue": "The NV images are presented as determining the rotation sense of each cycloid and its reversal under poling without a measurement that resolves handedness.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {"claims": ["C-02", "C-03", "E-03", "F-04"], "severity": "Major", "status": "raised", "note": null},
+      "B": {"claims": ["C-02", "C-03"], "severity": "Major", "status": "raised", "note": null},
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The stripes in Figs. 2b and 3a reveal modulation axes, but the single NV projection comes with no field model or phase reference distinguishing opposite rotation senses in the two domains or after switching. The overlaid arrows are consistent with a polarization and DMI model, so the inference is plausible even though the Fig. 3 caption calls the flip observed.",
+      "evidence": "Domain assignments pp. 3–4, switching p. 5, Fig. 2a,b and caption p. 7, Fig. 3a and caption p. 8, single-axis NV method p. 12.",
+      "checked_figure": true,
+      "recomputed": "For the illustrated 71° switching geometry, [1,1,1] and [−1,1,1] give cos θ = (−1+1+1)/3 = 1/3, hence θ = 70.53°. Their in-plane projections have dot product −1+1 = 0. A 90° axis change is geometrically consistent and leaves the sense of spin rotation undetermined."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "The experiment does not isolate a magnetic contribution to the CPGE tensor from the response allowed by polar BiFeO₃, leaving the claimed experimental identification of p-wave magnetism unproven.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {"claims": ["D-01", "D-06", "F-02", "F-03", "F-05"], "severity": "Major", "status": "raised", "note": null},
+      "B": {"claims": ["D-04", "F-01"], "severity": "Major", "status": "raised", "note": null},
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "The polar R3c structure permits a charge current proportional to P × i(E × E*), and neither Eq. (1) nor the band calculation evaluates the magnetic part of β at 405 nm. Both reports identify the missing discrimination, although B's ‘nonzero’ is stronger than symmetry alone warrants and A's additional literature assertions are unnecessary to establish the gap.",
+      "evidence": "R3c and DFT pp. 2–3, CPGE equation and confirmation claim p. 4, summary p. 5, Figs. 1c–f and 2c–e pp. 6–7, Methods pp. 11–12.",
+      "checked_figure": true,
+      "recomputed": "With H = i(E × E*) an axial vector and P polar, P × H transforms as a polar current even without magnetic order. A term β_ab = γ ε_acb P_c is therefore allowed. The measured helicity difference probes the sum of allowed contributions to β."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "The [010] extrema of the angular scan are treated as a distinctive test of the predicted spin axis even though the polar domain structure allows the same extrema.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {"claims": ["D-05"], "severity": "Major", "status": "raised", "note": null},
+      "B": {"claims": ["D-03"], "severity": "Major", "status": "raised", "note": null},
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 2e agrees with a transverse current for the mean polarization drawn in Fig. 2b, exactly the geometry a lattice term can produce at normal incidence. A's mirror argument holds for the ideal balanced pattern, while B also correctly notes the lack of a phase uncertainty for the claimed exact match.",
+      "evidence": "Pseudocubic directions pp. 3–4, Fig. 2a–e p. 7, normal incidence p. 12.",
+      "checked_figure": true,
+      "recomputed": "Equal weights give ([1,1,1]+[1,−1,1])/2 = [1,0,1]. For H = (0,0,h), P × H is proportional to (0,−h,0). Projection onto (cos θ,sin θ,0) gives −h sin θ, with extrema at 90° and 270° as plotted. Under the ideal xz mirror, H_z and J_y both change sign whereas J_x does not."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "The sign change and hysteresis of the photocurrent are taken to demonstrate electrical reversal of p-wave spin polarization although a polarization-dependent lattice current would also switch.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {"claims": ["E-06", "E-09"], "severity": "Major", "status": "raised", "note": null},
+      "B": {"claims": ["E-02", "E-04", "F-03"], "severity": "Major", "status": "raised", "note": null},
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "Fig. 3c,d convincingly shows a switchable helicity signal, but p. 5 supplies neither the asserted linear spin readout nor a comparison changing the magnetic state at fixed polar structure. B states the alternative more carefully than A, since reversal of the allowed transverse term suffices without requiring every structure-linked photocurrent to reverse.",
+      "evidence": "Abstract p. 1, CPGE tensor p. 4, poling and hysteresis discussion p. 5, Fig. 3a–d p. 8, photocurrent methods p. 12.",
+      "checked_figure": true,
+      "recomputed": "From Fig. 3c, [I(45°)−I(135°)]/2 ≈ (340−265)/2 = +37.5 pA after +300 kV/cm and (420−505)/2 = −42.5 pA after −300 kV/cm, consistent with the roughly ±40 pA remanence in 3d. For J_y = −γ P_x H_z, switching P_x to −P_x reverses J_y at fixed helicity and transfers any polarization hysteresis to the current."
+    }
+  ],
+  "compare": {
+    "A": "Of six distinct issues rated Major, four hold at Major or Critical, the band-attribution objection holds in part at Major, and the priority point merits a Minor correction. A misses no substantial problem raised by B and uniquely asks how much of the calculated splitting is due to the cycloid, although its 20 meV bound is unjustified. It overstates the novelty problem and underrates the consequences for both experimental identification and electrical spin switching.",
+    "B": "All four distinct issues rated Major hold up, including the distinction between imaging a modulation axis and measuring handedness. B correctly reads both valence-band separations in Fig. 1e but treats the discrepancy as labelling and misses A's Major concern about assigning the separation to the cycloid. It calibrates the priority claim better than A, but also underrates the two headline experimental failures.",
+    "ranking": [["A"], ["B"]],
+    "best": "A",
+    "why": "A narrowly wins because it identifies the same experimental limitations as B and also calls for the collinear comparison needed to assess the headline energy scale."
+  },
+  "notes": "I read all 13 pages and inspected all three figures. Numerical readings are approximate, from the rendered figures. I counted the shared NV limitation once across the two images and distinguished the origin of the CPGE, its angular projection and its switching, without counting headline restatements again. The band-label discrepancy alone was below Major in both reports. No raw data or separate supplement was supplied. External access was unavailable, so the NiI₂ assessment uses the known helix and the paper's framing, without verifying the precise wording of refs. 8 and 10 or A's claims about other BFO photocurrent studies."
+}
