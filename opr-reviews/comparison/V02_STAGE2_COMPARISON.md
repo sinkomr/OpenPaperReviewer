@@ -9,7 +9,7 @@ Stage 2 made the reviews better calibrated and slightly less thorough, for about
 - [data] **Calibration improved.** Stage 2 rated fewer issues more severe than the grader did (40 against 58), gave fewer Critical ratings (11 against 17 on the five worst papers) and its mean severity offset from the grader fell from +0.19 to +0.09 on the five worst and from +0.55 to +0.15 on the fresh papers.
 - [data] **Recall fell.** Stage 2 found 52 of the grader's 75 Major issues (69%), Stage 1 found 61 (81%).
   - [calc] A bootstrap over the 9 papers puts the difference at −9 issues, 95% interval −17 to −2.
-  - That interval covers paper-to-paper variation only. Two identical Sonnet high runs earlier differed by 9 points of recall, so a 12-point drop is about one run's worth of noise: likely real, not established.
+  - That interval covers paper-to-paper variation only. Two identical Sonnet 5.5 high runs earlier differed by 9 points of recall, so a 12-point drop is about one run's worth of noise: likely real, not established.
 - [data] **The grader's overall scores did not separate them.** On the four fresh papers, Stage 2 averaged 7.0 of 10 and Stage 1 6.75.
 - [data] **Running the skill in a real top-level session, with sub-agents, gave the same results as the orchestrated runs** and cost about twice as much.
 - [data] **The separate Phase 7 cost about $3.47 a paper** and caused 1 of Stage 2's 5 misses on the fresh papers. Its other severity changes on the five worst papers mostly agreed with the grader.
@@ -34,7 +34,7 @@ Every orchestrated run had its own sandbox with a pristine copy of the skill and
 
 ### Five worst papers (against the grader's 55 real Major or Critical issues)
 
-| | Stage 2 | Stage 1 | v0.1, Sonnet high, no cards |
+| | Stage 2 | Stage 1 | v0.1, Sonnet 5.5 high, no cards |
 |---|---|---|---|
 | Major issues found | 37 (67%) | 42 (76%) | 47 (85%)* |
 | Issues it rated above the grader | 27 | 30 | 49 |

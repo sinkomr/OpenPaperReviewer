@@ -9,7 +9,7 @@ The other arms on these 20 papers are Sonnet 5.5 high, Fable 5.2 high and Opus 5
 ## How it was run
 
 - One cloud session per paper: model `claude-sonnet-5-6`, effort medium. Each session's checkout was sparse and held only the skill at 1fbbf50.
-- The brief is `brief_template.md`, filled in per paper and recorded verbatim in each review's `prompt.md`. It differs from the Opus high brief only in the arm name and paths.
+- The brief is `brief_template.md`, filled in per paper and recorded verbatim in each review's `prompt.md`. It differs from the Opus 5.5 high brief only in the arm name and paths.
 - Phase 7 ran in a separate sub-agent.
 - Up to five sessions ran at a time, in rank order.
 - Costs are each session's own `cost_usd`.

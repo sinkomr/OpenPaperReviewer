@@ -2,7 +2,7 @@
 
 Sonnet 5.5 at high effort, on the five worst papers of the comparison set, using the method at commit 4498b87. That commit holds the Stage 1 changes: core cards only, dates taken from the clock, the `build_claims.py` bookkeeping script, the headline-severity rule applied in Phase 3, and a shorter `00_extraction.md`. The runs used the same sandbox and the same isolation rules as the earlier comparison arms (`brief_v02_stage1.md`). The reviews are in `v02-stage1-sonnet-high/`.
 
-The comparison is against the two earlier Sonnet high-effort runs without cards on the same papers (`sonnet-nocards-high/` and `sonnet-nocards-high-repeat/`). Those runs used v0.1.0 with its technique cards removed, which makes them the closest earlier setting. No person has checked any of these findings. Every review is an AI-assisted draft.
+The comparison is against the two earlier Sonnet 5.5 high-effort runs without cards on the same papers (`sonnet-nocards-high/` and `sonnet-nocards-high-repeat/`). Those runs used v0.1.0 with its technique cards removed, which makes them the closest earlier setting. No person has checked any of these findings. Every review is an AI-assisted draft.
 
 ## Result in short
 
@@ -46,7 +46,7 @@ The baseline exposed one bug in `build_claims.py`. A Basis line such as `paper: 
 
 ## Recall of the grader's issues
 
-The grader (Fable 5.2 at high effort, `fable_eval/`) confirmed 55 Major or Critical issues across these five papers. For each paper, one Sonnet judge was given that list and two unlabelled reviews: the v0.2 review and the first earlier high-effort review, in random order (`v02_recall/key.json`). The judge decided for each issue whether each review raised it (`v02_recall/brief.md`). Using the same judge for both reviews keeps the comparison fair even though this judge's bar differs from the grader's.
+The grader (Fable 5.2 at high effort, `fable_eval/`) confirmed 55 Major or Critical issues across these five papers. For each paper, one Sonnet 5.5 judge was given that list and two unlabelled reviews: the v0.2 review and the first earlier high-effort review, in random order (`v02_recall/key.json`). The judge decided for each issue whether each review raised it (`v02_recall/brief.md`). Using the same judge for both reviews keeps the comparison fair even though this judge's bar differs from the grader's.
 
 | | v0.2 Stage 1 | Earlier high, run 1 |
 |---|---|---|

@@ -1,4 +1,4 @@
-# OPR v0.1 vs v0.2.3: blind Fable grading on 24 papers
+# OPR v0.1 vs v0.2.3: blind Fable 5.2 grading on 24 papers
 
 Date: 2026-12-19. Papers: the 24 v0.1 papers that run-2026-12s reviewed again at v0.2.3 (rows S0007 to S0147, stratum `redo`).
 
@@ -17,7 +17,7 @@ Date: 2026-12-19. Papers: the 24 v0.1 papers that run-2026-12s reviewed again at
 | Real Major/Critical problems raised at Major or above | **105 of 111 (95%)** | 98 of 111 (88%) |
 | Real problems covered at any severity | 109 of 111 (98%) | 108 of 111 (97%) |
 | True-Critical problems caught at Major or above | 4 of 4 | 4 of 4 |
-| Mean cost per review | about $7.40 [calc, batch mean, Opus medium] | $8.26 [data, these 24, Sonnet high] |
+| Mean cost per review | about $7.40 [calc, batch mean, Opus 5.5 medium] | $8.26 [data, these 24, Sonnet 5.5 high] |
 
 Labels: [data] = counted from the grades. [calc] = derived. [spec] = interpretation.
 
@@ -29,7 +29,7 @@ Labels: [data] = counted from the grades. [calc] = derived. [spec] = interpretat
 ## Confounds, read first
 
 1. **Model and setup differ as well as method [data].** v0.1 ran as Opus 5.5 at medium effort, as one sub-agent per paper inside one orchestrating session. v0.2.3 ran as Sonnet 5.5 at high effort, one separate cloud session per paper, with a separate Phase 7 sub-agent. The comparison is "v0.1 as run" against "v0.2.3 as run", not method alone.
-2. **One grader, no human check.** Each paper was graded once by one Fable agent, at default effort. Earlier repeat runs showed that a review's issue list moves by a few issues from run to run. The grader's own run-to-run noise was not measured.
+2. **One grader, no human check.** Each paper was graded once by one Fable 5.2 agent (`claude-fable-5-2`), at medium effort. Earlier repeat runs showed that a review's issue list moves by a few issues from run to run. The grader's own run-to-run noise was not measured.
 3. **Recall is relative.** The only problems counted are ones at least one of the two reviews raised at Major or above. Problems both versions missed are invisible here.
 4. **The grader saw claim summaries, not full reasoning.** It got each review's `claims.json` (quote, location, verdict, severity, one-line summary) plus the full paper. It did not see the scrutiny files. A review with a correct objection and a muddled summary may be under-credited.
 5. **Supplements were often missing.** Many graders note that the SI was not in the PDF; 9 raised issues were marked cannot_determine.
@@ -62,7 +62,7 @@ Labels: [data] = counted from the grades. [calc] = derived. [spec] = interpretat
 - **Detection is not the problem.** Both versions see about 97–98% of the real problems. The question is where the Major/Minor line sits.
 - **v0.2.3's line is better on average but slightly too high.** It halves over-rating and nearly removes false Criticals. However, about one real Major in eleven ends up as Minor.
 - **Don't fix this with a blanket floor.** A rule making every headline-dependent finding at least Major (commit 4100d67) was tested and reverted: it recovered recall but rated about twice as many findings Major as the grader did (`CHANGELOG.md`, `opr-reviews/SCALE_UP_REVIEW.md`). A narrower fix would be a short Phase 7 re-check, a second look only at Minor ratings attached to headline or tier-3 claims. It should be tested on these 24 papers before any adoption, by re-grading the same way and checking that recall rises without over-rating rising.
-- **Cost is not a reason to prefer either version here.** Both are about $7–8 per paper, measured on different bases (Opus pricing for v0.1, Sonnet for v0.2.3).
+- **Cost is not a reason to prefer either version here.** Both are about $7–8 per paper, measured on different bases (Opus 5.5 pricing for v0.1, Sonnet 5.5 for v0.2.3).
 
 ## Files
 

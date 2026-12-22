@@ -1,4 +1,4 @@
-# Blind grading: Sonnet high vs Sonnet medium on OPR 0.2.3, five worst papers
+# Blind grading: Sonnet 5.5 high vs Sonnet 5.5 medium on OPR 0.2.3, five worst papers
 
 ## Answer
 
@@ -9,7 +9,7 @@ Medium did not lose by missing problems: it flagged every real Major or Critical
 ## Design
 
 - **Reviews compared.** For each of the five papers: the Sonnet 5.5 high-effort review from run-2026-12s and the Sonnet 5.5 medium-effort rerun (`../`). Both used OPR 0.2.3 at commit 1fbbf50.
-- **Grader.** One Fable sub-agent per paper, given the paper (PDF and text, with figures rendered on request) and both reviews' claim lists as A and B. It was told only that they were "two runs of the same method with different settings". The brief is `grader_brief.md`, unchanged from the v0.1 vs v0.2.3 grading apart from that sentence.
+- **Grader.** One Fable 5.2 sub-agent (`claude-fable-5-2`, medium effort) per paper, given the paper (PDF and text, with figures rendered on request) and both reviews' claim lists as A and B. It was told only that they were "two runs of the same method with different settings". The brief is `grader_brief.md`, unchanged from the v0.1 vs v0.2.3 grading apart from that sentence.
 - **Blinding.** The label each effort got was random for each paper; high was A for two papers and B for three. A was always listed first in the bundle, which removes the order cue the earlier grading had. The key is `key.json`.
 - **What the grader did.** It matched Major and Critical issues across the two reviews. It judged each issue against the paper (valid, valid but overstated, partly valid, not valid, cannot determine) and gave its own severity. Then it chose the report an editor should rely on. The grades are in `grades/`, and `scripts/score.py` scores them.
 
@@ -73,7 +73,7 @@ Every miss but one was a problem the review raised and rated Minor ("raised lowe
 
 - **Five papers, chosen as the worst.** They were picked because their high-effort reviews scored worst, so these are papers with many real problems. On papers with fewer real problems, the severity gap may matter less, or it may matter more, since a single wrong Minor rating could hide the only Major problem. Five papers are too few to say which.
 - **Not significant.** A two-sided sign test gives p ≈ 0.13 for 4 wins and 0 losses. The direction is consistent, and the gap is modest on every paper.
-- **One grader, no person.** One Fable grader per paper, with no check by a person. The graders didn't have the supplements, and one issue (S0145, Fig. S9) couldn't be judged.
+- **One grader, no person.** One Fable 5.2 grader per paper, with no check by a person. The graders didn't have the supplements, and one issue (S0145, Fig. S9) couldn't be judged.
 - **No repeat runs.** An earlier repeat test at one setting showed shifts of a few issues per paper between runs. The recall gap here is 3 issues over 5 papers, which is within that noise. The Critical gap (8 of 8 against 4 of 8) is the clearer difference.
 
 ## What it means for cost [spec]
