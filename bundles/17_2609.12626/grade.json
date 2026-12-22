@@ -1,0 +1,1012 @@
+{
+  "paper": "2609.12626v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The ERDA profiles imply far more Li than the NDP inventory used to convert 9.3% to atoms and equivalent charge.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "A-04",
+          "B-05",
+          "D-04",
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "A-03",
+          "D-01",
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "B-03",
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-04",
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "B-01",
+          "B-02",
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The plotted abscissa already counts atoms per area, so integrating the Li atomic fraction gives about 15 times the NDP total in Fig. 2 and 23 times in Fig. 3, as B, C and E distinguish and A and D find for Fig. 3. The conversion on p. 5 is sound conditional on NDP and one elementary charge per Li, but the scale is unresolved and the equivalent charge is not an electrical measurement.",
+      "evidence": "pp. 4–5, NDP result and charge conversion, Fig. 2 purple Li and Fig. 3 black and red traces",
+      "checked_figure": true,
+      "recomputed": "∫(at.% Li/100) dx ≈ 335 and 512 in units of 10¹⁵ cm⁻² for Fig. 2 and first 0 V in Fig. 3. Ratios to 22.1 ± 0.8 are 15.2 and 23.2. NDP gives 0.093 × 2.21 × 10¹⁶ = 2.055 × 10¹⁵ cm⁻², times 0.050 cm² = 1.028 × 10¹⁴ Li, times 1.602 × 10⁻¹⁹ C ≈ 1.65 × 10⁻⁵ C. Fig. 3 loss and gain separately give ≈(4.4–6.0) × 10¹⁶ cm⁻² or (3.5–4.8) × 10⁻⁴ C, about 21–29 times as much."
+    },
+    {
+      "issue_id": "I2",
+      "issue": "A whole-area NDP measurement made only before bias does not independently verify the local ERDA inventory or its conservation during bias.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-08",
+          "E-09"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags pre-bias timing and the limited inference of internal transfer."
+      },
+      "B": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "B-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Pages 4 and 7–8 describe one initial NDP measurement over the battery and ERDA on about 5 mm², without a test of lateral uniformity or a second NDP inventory. B goes too far in saying this links nothing, since an initial reference could set an absolute scale if reconciled with the local profiles.",
+      "evidence": "pp. 3–4, order of measurements, pp. 7–8, comparison of sampling areas and claim of internal redistribution",
+      "checked_figure": false,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I3",
+      "issue": "The achieved ToF-ERDA depth resolution at the buried junction is not demonstrated for this specimen.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-01",
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "A-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-03",
+          "B-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "A-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Page 4 specifies beam energy and geometry but gives no depth response at the junction, and the overlapping Co, P, Ge, Fe and Cu edges in Fig. 2 permit substantial blurring. The widths estimated by A, B, C and E depend on the edge definition and density and can include physical grading and roughness, so they cannot by themselves establish an instrumental limit.",
+      "evidence": "pp. 2–4, resolution claim and 45 MeV iodine geometry, Fig. 2 on p. 5",
+      "checked_figure": true,
+      "recomputed": "Using an illustrative 10²³ atoms cm⁻³, 1 depth unit = 10¹⁵/10²³ cm = 0.1 nm. The rising Co edge goes from ≈2 to 17–18 at.% over x ≈ 900–1550 (≈65 nm), and the falling edge from ≈17 to 3 at.% over ≈2200–3300 (≈110 nm)."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "Pristine Li is described as concentrated primarily at the interface although its maximum tracks the LCO cathode.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Recognizes the Li–Co overlap and off-interface maximum."
+      },
+      "B": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Recognizes the Li–Co overlap and off-interface maximum."
+      },
+      "C": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Recognizes the Li–Co overlap and off-interface maximum."
+      },
+      "D": {
+        "claims": [
+          "B-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "A-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Recognizes the Li–Co overlap and off-interface maximum."
+      },
+      "assessment": "valid",
+      "true_severity": "Minor",
+      "reason": "In Fig. 2 the Li maximum is near x = 1900 with Co, whereas P and Ge become comparable to Co around 2900–3000. D correctly challenges the description, but the starting maximum need not be interfacial for a subsequent interfacial change to occur.",
+      "evidence": "p. 4, pristine-state description, Fig. 1 and Fig. 2",
+      "checked_figure": true,
+      "recomputed": "At x ≈ 1900, Li/Co ≈ 20/19 ≈ 1.05. The offset to the Co–P crossover is ≈1000 depth units, roughly 100 nm at 10²³ atoms cm⁻³."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "The +1 V Li gain cannot be assigned specifically to the electrolyte side of the LCO/LAGP junction.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-01",
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-02",
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "Fig. 3 lacks simultaneous layer markers and much of its red excess lies well past the nominal Co–P crossover, so the central claim of directly locating the accumulation fails. E’s deep-tail fraction is reproducible and A identifies the corresponding nominal depth range, but B’s percentage below LAGP depends on registering two dissimilar pristine profiles, as B itself notes.",
+      "evidence": "pp. 4–6, Figs. 2 and 3, p. 8 conclusion",
+      "checked_figure": true,
+      "recomputed": "First 0 V as baseline gives ∫max(f₊ − f₀,0)dx ≈ 60, of which ≈48 is beyond x = 4000 and ≈32 (54%) beyond 4500. Li centroids ∫xf dx/∫f dx ≈ 2170 and 2950 in Figs. 2 and 3 differ by ≈780 units, and 512/335 ≈ 1.53."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "The measured change spans much of the stack and does not establish a narrow nanometre-scale redistribution zone.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "low",
+      "A": {
+        "claims": [
+          "E-05",
+          "C-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes the several-hundred-nanometre extent."
+      },
+      "B": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Questions the gain location in C-01 without a separate extent test."
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Breadth is part of C-02, assigned to I5."
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "The red deficit and excess in Fig. 3 are broad even without registering layers to Fig. 2, as B and C quantify. They are apparent widths of concentration changes, so they neither measure an individual ion’s travel distance nor exclude a narrower interfacial contribution.",
+      "evidence": "p. 6, nanometre-scale region, Fig. 3, p. 3 stack thickness",
+      "checked_figure": true,
+      "recomputed": "Deficit roughly x = 1500–3300 and excess ≈3400–6000 give widths ≈1800 and 2600 units, or ≈180 and 260 nm for 10²³ atoms cm⁻³, compared with ≈450 nm overall."
+    },
+    {
+      "issue_id": "I7",
+      "issue": "Near equality of whole-profile integrals does not demonstrate conservation within the specified LCO plus LAGP window to a known uncertainty.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-02",
+          "E-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "C-04 accepts full-profile agreement as support for the layer integral."
+      },
+      "D": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "B-05 judges the claim supported from whole-profile totals."
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "A and B correctly find a deficit for plausible layer cutoffs, while D correctly notes the missing limits and uncertainty. C and E integrate more broadly than the p. 5 claim specifies, and the uncertain registration prevents inferring a definite loss from the two layers.",
+      "evidence": "p. 5 integration statement and Fig. 2 markers, Fig. 3 on p. 6",
+      "checked_figure": true,
+      "recomputed": "Full traces in legend order give ≈512, 527, 511, 501 × 10¹⁵ Li cm⁻², a range of (527−501)/512 ≈ 5% and a +1 V change of +3%. For x = 1300–4000, (403−438)/438 ≈ −8%, and extending to 4500 gives (443−463)/463 ≈ −4%."
+    },
+    {
+      "issue_id": "I8",
+      "issue": "Conservation in the probed depth range cannot rule out transfer to the lower current collector or substrate.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Identifies the same possible transfer at lower severity."
+      },
+      "C": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "C-02 notes a deep gain without addressing the no-transfer claim."
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Li entering another layer can leave the full integral unchanged, and the red tail overlaps nominal lower Cu and substrate depths. A, C and D identify a real missing exclusion, although overlap of separate profiles cannot establish entry into Cu or alumina.",
+      "evidence": "p. 5, assertion about collectors and substrate, Figs. 1–3",
+      "checked_figure": true,
+      "recomputed": "Near x = 4500 the +1 V trace is ≈6.7 at.% versus ≈3.3 at.% initially, a gain of ≈3.4 percentage points, where Fig. 2 has strong Cu and rising Al."
+    },
+    {
+      "issue_id": "I9",
+      "issue": "The quoted 9.3% lacks a defined estimator and uncertainty relative to the variation between nominal reference profiles.",
+      "kind": "statistics/replication",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "C-06 accepts the approximate fraction from loss and gain."
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "C-04 estimates the effect but does not question its precision."
+      },
+      "E": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "An order-ten-percent redistribution is credible, but the paper gives no subtraction, integration or repeatability analysis for Fig. 3. A, B and E correctly flag reference sensitivity, though a difference between two zero-bias traces is not a statistical error bar.",
+      "evidence": "Fig. 3 and pp. 5–7, definition of redistributed fraction",
+      "checked_figure": true,
+      "recomputed": "Against first 0 V the positive and negative areas are ≈59.8 and 44.3, giving 11.7% and 8.7% of 512, or half the absolute difference ≈10.2%. Against second 0 V the loss is 54.9/511 ≈ 10.7%. The two zero traces differ by (23.2+22.1)/(2×512) ≈ 4.4% by the same half-area metric."
+    },
+    {
+      "issue_id": "I10",
+      "issue": "Reporting the fraction for ±1 V obscures that only the positive bias produces a comparable redistribution and that the quantified reference is total Li.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "low",
+      "A": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "C-04 flags the missing opposite response, also explicit in D-01 under I9."
+      },
+      "B": {
+        "claims": [
+          "C-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "In Fig. 3 the blue −1 V trace clusters with the zero traces, whereas the red +1 V trace drops across the cathode and rises at depth. A and B also flag the abstract’s ambiguous “in the interface region”, which could describe location rather than a different denominator, while pp. 5–8 expressly use total Li.",
+      "evidence": "Abstract p. 2, Fig. 3, pp. 5–8",
+      "checked_figure": true,
+      "recomputed": "At x ≈ 2500, black, red, green and blue are roughly 22, 18.5, 22 and 21.5 at.%. Normalizing each trace to unit area, half the integrated absolute difference from initial is ≈10.4% for +1 V, 4.4% for second 0 V and 5.8% for −1 V."
+    },
+    {
+      "issue_id": "I11",
+      "issue": "One near-return already visible at zero bias does not demonstrate complete reversal caused by switching polarity.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-04",
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-08",
+          "C-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "All five distinguish approximate recovery from proof that negative bias causes it. The legend and p. 6 account put recovery at the second 0 V reading, with no timed comparison of direct polarity reversal against relaxation or repeated cycles to establish completeness.",
+      "evidence": "Abstract p. 2, Fig. 3 legend and p. 6 recovery sequence, p. 8 release claim",
+      "checked_figure": true,
+      "recomputed": "The two normalized zero traces differ by ≈4.4% in half-integrated absolute distance, versus ≈10.4% for first 0 V to +1 V. Second 0 V to −1 V gives ≈4.3%."
+    },
+    {
+      "issue_id": "I12",
+      "issue": "Recovery alone does not control for ion-beam effects on Li transport during the bias sequence.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags possible bias-coupled beam effects."
+      },
+      "C": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes missing fluence and residual beam effects."
+      },
+      "D": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes the absence of a beam control."
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The near-return disfavors cumulative loss, but p. 4 gives no fluence, dose series, fresh-spot comparison or matched unbiased exposure for the 45 MeV iodine probe. B identifies the most relevant alternative, a beam response coupled to bias, whereas D’s bias-independent effect would less readily explain the selective +1 V change and C cannot bound a reversible artifact from the residual alone.",
+      "evidence": "pp. 4 and 6, beam geometry and discussion of beam-induced migration, Fig. 3",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I13",
+      "issue": "Recovery of the elemental Li profile cannot exclude a chemically distinct persistent interphase or a small irreversible component.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "E-06 accepts the narrower claim, without challenging phase exclusion."
+      },
+      "B": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Mentions sub-resolution interphases."
+      },
+      "C": {
+        "claims": [
+          "D-03",
+          "D-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes that growth is untested and acknowledges the authors’ caveat."
+      },
+      "D": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Mentions an untested thin interphase."
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "D correctly notes that Fig. 3 cannot identify chemical phases, and p. 6 is too categorical about excluding trapping. Recovery does weigh against extensive permanent delithiation, and p. 7 expressly says an interphase is unnecessary to explain the data and calls for structural and spectroscopic work.",
+      "evidence": "Abstract p. 2, Fig. 3, pp. 6–7 discussion of trapping and interphase formation",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I14",
+      "issue": "The depth profiles do not distinguish an intrinsic interfacial polarization mechanism from reversible electrochemical Li transfer within the cell.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Li profiles cannot distinguish interfacial polarization from reversible electrode redox in the Fig. 1 cell without information such as current transients, electrode potentials or valence changes. A and E rightly leave partial cycling open, but C overstates the directional match to ordinary charging since a simple field from the positive anode would drive Li⁺ toward the cathode and the internal electrochemical gradients are unknown.",
+      "evidence": "Title, abstract, Fig. 1, pp. 4–6 and Fig. 3, pp. 7–8 interpretation",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I15",
+      "issue": "The inferred Li displacement would require implausibly large voltages if interpreted as uncompensated separated charge over nanometres.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Raises Faradaic transfer without a charge-separation test."
+      },
+      "B": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Discusses charging without an electrostatic estimate."
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No voltage-scale test."
+      },
+      "E": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "E properly conditions the argument on uncompensated charge, whereas B’s categorical voltage objection omits that condition. Neither a net sheet charge nor a screening length follows from Fig. 3, and the authors leave the mechanism open on p. 7, so the estimate demands a compensation model for a purely electrostatic reading without disproving all ionic polarization.",
+      "evidence": "p. 5 equivalent charge, Fig. 3, pp. 6–7 polarization and unresolved origin",
+      "checked_figure": true,
+      "recomputed": "Even using the smaller NDP result, σ = 2.06 × 10¹⁵ × 10⁴ × 1.602 × 10⁻¹⁹ ≈ 3.30 C m⁻². For opposite sheets, ΔV = σd/(ε₀εᵣ) ≈ 373(d/1 nm)/εᵣ V. Illustratively εᵣ = 30 gives 12.4 V at 1 nm, or d ≈ 0.081 nm at 1 V."
+    },
+    {
+      "issue_id": "I16",
+      "issue": "A single device sequence offers limited evidence that the response is an intrinsic property transferable to other buried interfaces.",
+      "kind": "statistics/replication",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-01 mentions one observation without addressing generality."
+      },
+      "E": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "A, B, C and E reasonably question the word “intrinsic” in the abstract given the single illustrated stack and excursion. The authors say interfaces “can” respond, so a convincing example could establish possibility without a survey of other materials.",
+      "evidence": "Abstract p. 2, Fig. 1 stack, Fig. 3 sequence and p. 8 conclusion",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I17",
+      "issue": "The profiles alone do not establish space-charge formation or identify its microscopic origin.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "low",
+      "A": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes the absence of a measured or modelled space charge."
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Space charge included in F-01 under I16."
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Space charge included in E-02 under I16."
+      },
+      "D": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "D and E correctly distinguish the Li concentration in Fig. 3 from net charge density, which depends also on electronic and other ionic compensation. The abstract promises direct microscopic insight, but p. 7 explicitly lists space charge among several possible explanations and p. 8 proposes a connection, so attributing a definite space-charge mechanism to the authors overreads the discussion.",
+      "evidence": "Abstract p. 2, Figs. 2–3, p. 7 unresolved origin and p. 8 closing sentence",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I18",
+      "issue": "No electrical measurements establish the proposed connection to impedance, capacitance or low-voltage response.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "F-03",
+          "F-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes the absence of electrical data at lower severity."
+      },
+      "C": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes the absence of electrical data at lower severity."
+      },
+      "D": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes the absence of electrical data at lower severity."
+      },
+      "E": {
+        "claims": [
+          "E-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes the absence of electrical data at lower severity."
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "Page 8 reports no impedance spectrum, current or capacitance, so there is no experimental correlation to evaluate. A’s F-04 also repeats the mechanism objection, but the added electrical point is modest because the text says “may contribute” and proposes a way to make the connection.",
+      "evidence": "p. 8, final paragraph and closing sentence",
+      "checked_figure": false,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I19",
+      "issue": "Earlier operando studies may contradict the blanket assertion that reversible field-driven Li redistribution at buried solid-state interfaces had never been observed.",
+      "kind": "citation/prior-work",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-01"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes relevant observations but no reversal in the abstracts checked."
+      },
+      "B": {
+        "claims": [
+          "F-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags inadequate comparison with prior work."
+      },
+      "C": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "cannot_determine",
+      "true_severity": "Major",
+      "reason": "The paper does not distinguish its broad priority claim from the Li mapping in [9] or the thin-film profiling in [11] and [13], but their titles alone do not establish reversible interfacial redistribution. D’s cycling argument requires checking what [9] resolved on reversal, and I could not verify C’s wider set of precedents or E’s specific 2025 LPO/LCO report.",
+      "evidence": "pp. 2–3, novelty statements, pp. 9–10, especially refs. [8], [9], [11] and [13]",
+      "checked_figure": false,
+      "recomputed": null
+    }
+  ],
+  "compare": {
+    "A": "Nine of A’s 11 high-severity issues warrant Major or Critical ratings, particularly the calibration conflict, window-dependent conservation and missing beam control. It also recognizes the polarity asymmetry but gives too little weight to the sampling mismatch and spatial extent, and misses the electrostatic scale test. It overstates the generality and impedance objections and rates the failure to locate the gain only Major.",
+    "B": "Eleven of B’s 12 high-severity issues warrant Major or Critical ratings. B identifies the mismatch between the two nominally pristine profiles, tests the integration window and reference scatter, and catches the difference between bias removal and polarity reversal. It underweights beam effects, possible collector transfer and the central localization failure, and overstates generality and the unconditional force of its voltage argument.",
+    "C": "Nine of C’s 11 high-severity issues warrant Major or Critical ratings, one is Minor and its priority challenge remains unverified. Its estimates of displaced Li and the broad spatial response are useful, but it accepts whole-profile agreement for a layer-specific claim and misses the uncertainty in 9.3% and the electrostatic scale test. It underrates the beam control and localization problem and is too confident about the direction expected for ordinary charging.",
+    "D": "Eleven of D’s 14 high-severity issues warrant Major or Critical ratings, two are Minor and the priority objection remains unverified. It catches the missing integration limits, possible collector transfer and lack of beam controls, but misses reference sensitivity of the percentage and the quantitative electrostatic test and gives little analysis of the spatial extent. It overrates the pristine maximum and interphase caveat while underrating the failure to locate the bias-induced gain.",
+    "E": "Ten of E’s 12 high-severity issues warrant Major or Critical ratings, one is Minor and the 2025 priority claim remains unverified. E quantifies the deep gain and reference dependence but accepts full-profile conservation for the layer window, misses the separate collector inference and underweights beam effects. Its uncompensated-charge calculation is a useful conditional test, but Critical fits the failure to localize the response better than that model-dependent objection.",
+    "ranking": [
+      [
+        "B"
+      ],
+      [
+        "A"
+      ],
+      [
+        "D"
+      ],
+      [
+        "E"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "best": "B",
+    "why": "B combines the strongest check on registration between Figs. 2 and 3 with quantitative tests of the absolute scale, integration limits, repeatability and polarity sequence."
+  },
+  "notes": "I read all 11 pages and inspected all three figures. Here x denotes areal depth in 10¹⁵ atoms cm⁻². I traced the colored and black curves from the embedded rasters, interpolated obscured segments and used trapezoidal integration of atomic fractions. Pixel overlap, the tail baseline and unknown layer registration limit precision. The chosen cutoffs, number density and dielectric constant illustrate sensitivity and are not reported sample parameters. No raw profiles, dose history or supplemental measurements accompanied the PDF. Network access to literature databases failed, so I could not independently check the resolution attributed to [13] or the priority claims. I19 is conditionally Major if a precedent is confirmed and is excluded from confirmed counts. I counted each high-severity claim once, assigning compound objections to their main issue and noting overlaps. An absent entry can thus mean no separate claim, and a Supported verdict without the objection is also absent. I1 includes propagation of the same calibration discrepancy through the Li count and charge. Comparisons count distinct issues at the assigned severity, including those with an overstated argument but a substantive Major problem."
+}
