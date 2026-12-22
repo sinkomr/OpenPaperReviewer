@@ -11,7 +11,7 @@ For each paper writes <bundle_dir>/<NN>_<arxiv_id>/ with
 and <key_dir>/key.json (label -> arm). Keep key_dir out of anything sent to the grader.
 
 Arms are named from each review's own run.json (model family, effort, and method version if not 0.2.3).
-Every one of the 20 must have opus-high, fable-high, sonnet-high and sonnet56-medium, and every marginal paper fable-high and
+Every one of the 20 must have opus-high, fable-high, sonnet-high, sonnet56-medium and opus56-medium, and every marginal paper fable-high and
 sonnet-high, unless an arm is listed in --allow-missing (for a dry run before an arm is complete).
 """
 import csv, glob, json, os, random, shutil, string, subprocess, sys
@@ -21,10 +21,10 @@ R = os.path.abspath(os.path.join(H, "../../../../../.."))
 RUN = f"{R}/opr-runs/run-2026-12s"
 KEEP = ("id", "text", "location", "tier", "headline", "verdict", "severity", "summary")
 SEED = "astra-grade-01"
-REQUIRED = ("opus-high", "fable-high", "sonnet-high", "sonnet56-medium")
+REQUIRED = ("opus-high", "fable-high", "sonnet-high", "sonnet56-medium", "opus56-medium")
 BASE = {"sonnet": "55", "opus": "55", "fable": "52"}
 REQUIRED_MARGINAL = ("fable-high", "sonnet-high")
-WORDS = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}
+WORDS = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven"}
 
 args = sys.argv[1:]
 G, K = args[0], args[1]
@@ -78,7 +78,7 @@ for n, t in enumerate(rows, 1):
     x = man[rid]
     a, v = x["arxiv_id"], x["version"]
     fh = f"{RUN}/fable-high/{rid}" if t["set"] == "worst-20" else f"{RUN}/fable-high/marginal/{rid}"
-    cands = [f"{RUN}/opus-high/{rid}", fh, f"{R}/{x['folder']}", f"{RUN}/sonnet56-medium/{rid}",
+    cands = [f"{RUN}/opus-high/{rid}", fh, f"{R}/{x['folder']}", f"{RUN}/sonnet56-medium/{rid}", f"{RUN}/opus56-medium/{rid}",
              f"{RUN}/medium-effort/{rid}", f"{RUN}/fable-medium/{rid}"]
     folders = [f for f in cands if os.path.exists(f"{f}/claims.json")]
     for f, ov in old.get(a, []):
