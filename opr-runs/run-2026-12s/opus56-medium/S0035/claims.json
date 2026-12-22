@@ -1,0 +1,851 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The bilayer multijunction LHSs were directly grown by chemical vapor deposition (CVD) strategy on CMOS-compatible Si/SiO2 substrates, exhibiting alternative MoSe2 and WSe2 lateral domains (Fig. 1a).",
+      "location": "p. 3, Fig. 1a; Methods, p. 11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1a",
+        "C-005"
+      ],
+      "summary": "Optical images show the alternating lateral domains and the growth route is an established one."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "confirms the formation of a sharp 1D lateral interface between MoSe2 and WSe2 domains, with clear Z-contrast",
+      "location": "p. 3, Fig. 1b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "The HAADF image shows a continuous lattice with a narrow contrast step at the interface."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The transfer characteristics (Ids-Vgs) for the MoSe2 domain with Ni/Au contact in FET configuration exhibited n-type characteristics, while WSe2 with Pd/Au contacts demonstrated p-type behavior.",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3, no data shown"
+      ],
+      "summary": "The transfer data that define p and n regions are not in the material available."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "a surface potential difference of ~ 70mV between MoSe2 and WSe2",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3, no data shown"
+      ],
+      "summary": "The KPFM data behind the 70 mV step are not in the material available."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "From the KPFM measurement, the depletion region width at J2 is estimated to be ~ 1µm.",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: p. 5, no data shown",
+        "C-004"
+      ],
+      "summary": "No KPFM profile or bias condition is given, yet the critical field rests on this one number."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Layer number-dependent thyristor characteristics reveal that bilayer devices perform better than their monolayer and trilayer counterparts.",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3, no data shown"
+      ],
+      "summary": "No layer-dependent data are in the material available."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "DC I-V characteristics were measured with current source sweeps ranging from 1nA to 100 µA in steps of ~99 nA.",
+      "location": "Methods, p. 12",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods p. 12",
+        "paper: Figs 1g, 2h, 3c"
+      ],
+      "summary": "A 99 nA step cannot produce curves that resolve breakover at 0.1-25 nA; the real settings are unreported."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "a high forward breakover voltage (VBO) of ~183V and a sharp voltage drop of ~175V, indicating the OFF-to-ON transition",
+      "location": "Abstract; Fig. 1 caption, p. 4; Fig. 1d; Conclusion",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d"
+      ],
+      "summary": "Fig. 1d shows breakover at 183 V and a fall of about 175-178 V in one device."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The critical electric field (ECritical=VBO/WDepletion) is estimated to be ~ 1MV/cm (WDepletion: space charge region J2)",
+      "location": "Abstract; p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "paper: Fig. 1d",
+        "paper: Fig. 2d",
+        "C-004"
+      ],
+      "summary": "183 V over 1 µm is 1.8 MV/cm, and the width used carries no bias condition; only an order of magnitude stands."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "a pronounced current surge and ultralow holding voltage",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Fig. 2d",
+        "paper: Fig. 4b"
+      ],
+      "summary": "True of one device (about 5 V); the device statistics give 17-28 V, a third of the breakover voltage."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "A representative I–V characteristic curve of the 2D thyristor is shown in Fig. 1d in the open gate condition.",
+      "location": "p. 3; Fig. 1d",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Fig. 2d",
+        "paper: Fig. 4c",
+        "paper: p. 4"
+      ],
+      "summary": "The 183 V device lies at twice the maximum of the paper's own statistics and at about a thousand times the usual current."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "showing the high impact ionization value n=32 for Fig. d",
+      "location": "Abstract; Fig. 1 caption, p. 4; Fig. 1f; p. 5; Conclusion",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 1f",
+        "paper: Fig. 1d",
+        "C-001"
+      ],
+      "summary": "The fit covers 17-24 V, but the curve it is attributed to starts near 30 V and breaks over at 183 V."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "demonstrating efficient avalanche multiplication which outperforms that of conventional semiconductors",
+      "location": "Conclusion, p. 11",
+      "type": "comparison",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Conclusion p. 11, no comparison shown",
+        "C-001",
+        "C-008"
+      ],
+      "summary": "No comparison is shown, and a larger exponent means a sharper onset, not more multiplication at a given voltage."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "An increase in breakdown voltage with rising temperature indicates avalanche-dominated carrier multiplication.",
+      "location": "Abstract; Fig. 1 caption, p. 4; Fig. 1g; p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1g",
+        "paper: Fig. 3e",
+        "C-001"
+      ],
+      "summary": "The sign agrees with avalanche, but on-state voltage rises too and other causes are not excluded."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The avalanche multiplication of carriers across the junction J2 is evidenced from the exponential increase of IAK with photo-illumination.",
+      "location": "p. 5, Fig. 1e",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 1e",
+        "paper: p. 5"
+      ],
+      "summary": "The map stops at 4 V, far below breakover, and shows no gain or exponential fit."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The maximum photocurrent is localized at the reverse-biased junction J2.",
+      "location": "Fig. 1 caption, p. 4; Fig. 1e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1e"
+      ],
+      "summary": "The map shows the peak at the middle junction."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The switching from the high- to low-impedance (“OFF” to “ON” state) is driven by a regenerative process.",
+      "location": "Abstract; pp. 4-5",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "B-01"
+      ],
+      "basis": [
+        "paper: pp. 4-5",
+        "paper: Fig. 3c",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Gate-shifted switching with feedback is shown; that it is coupled-transistor regeneration is not, for lack of gains or a control device."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "After snapback, the conduction is solely sustained primarily through the forward-biased junctions J1 and J3.",
+      "location": "p. 7; also p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 2a",
+        "paper: Fig. 2d",
+        "paper: Fig. 4b",
+        "C-005"
+      ],
+      "summary": "Typical on-state voltages of 17-33 V are far above two forward junctions; where the rest drops is not measured."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Increasing CG (i) lowers the snapback voltage (VBO)",
+      "location": "p. 6, Figs 2a and 2e",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a",
+        "paper: Fig. 2e"
+      ],
+      "summary": "One device and statistics over about 15 devices both show breakover voltage falling with gate voltage."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "A positive CG voltage also reduces the band-bending and the potential barrier across J3, leading to a decrease in VH with increasing CG.",
+      "location": "pp. 6-7, Fig. 2a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a",
+        "paper: Fig. 2f",
+        "paper: Fig. 3a"
+      ],
+      "summary": "The on-state branches shown as gate dependence coincide with those shown as slew-rate and temperature dependence."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "reveals that both VBO and VH decrease with increasing dIAK/dt (Fig. 2f)",
+      "location": "p. 7, Figs 2f and 2g",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2f",
+        "paper: Fig. 2g",
+        "paper: Fig. 2a",
+        "paper: Fig. 3a"
+      ],
+      "summary": "The breakover trend has statistics; the holding-voltage trend rests on traces that also appear under other labels."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the depletion region width at junction J2 fails to maintain its steady state value with time, causing transient narrowing",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 7, asserted"
+      ],
+      "summary": "No evidence is offered, and the ramps are far slower than depletion-edge motion without traps."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "A lower dI/dt minimizes voltage drop, thereby reducing device heating and improving long-term stability (Fig. 2f).",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 2f inset",
+        "paper: Fig. 2 caption"
+      ],
+      "summary": "The inset of Fig. 2f shows the voltage drop growing, not shrinking, as the ramp slows."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The device remains ON even after removing the CG, establishing successful latching.",
+      "location": "Abstract; p. 7, Fig. 2c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c",
+        "paper: p. 7"
+      ],
+      "summary": "The trace with no gate pulse switches like the pulsed ones, so gate-set latching is not shown; hysteresis is (D-07)."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "a reduction in the IAK below the holding current prevents the device from returning to its non-conducting or blocking state",
+      "location": "Abstract; pp. 7-8, Fig. 2i",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2i"
+      ],
+      "summary": "The dual sweep shows two voltages at the same current, which is bistability, in one device at gate 8 V."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "the latching current exceeds the holding current, consistent with conventional thyristors",
+      "location": "p. 7, Fig. 2h",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2h and inset",
+        "paper: p. 7"
+      ],
+      "summary": "The holding-current inset repeats the points of the main curve, so no separate downward sweep is shown."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "confirms the space-charge-modulation-induced snapback, wherein a threshold current density is required to collapse the J2 space-charge region",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2a",
+        "paper: Fig. 3a",
+        "paper: p. 7"
+      ],
+      "summary": "A constant current is compatible with the mechanism but does not confirm it; it varies over five decades between figures."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "with CG> 0V, VBO decreases as the thermally induced anode leakage current increases",
+      "location": "p. 8, Figs 3a, 3b, 3e",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: Fig. 3e"
+      ],
+      "summary": "Statistics over about ten devices show the fall, and blocking current rises with temperature."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "exhibiting a linear behavior up to 40 °C, followed by nonlinear deviation at higher temperatures",
+      "location": "Fig. 3 caption, p. 8; Fig. 3c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: Fig. 3c"
+      ],
+      "summary": "The shape holds, but the current scale differs tenfold from panels a and b, said to be the same data."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "At lower temperatures, VBO shows a linear relationship with anode current due to space charge-limited conduction",
+      "location": "p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 3c, no length scaling",
+        "C-007"
+      ],
+      "summary": "Linearity alone does not identify space-charge-limited conduction, and no test is shown."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "forward ON state voltage (Fig. 3d) and VBO (Fig. 3e) decrease with an increase in temperature",
+      "location": "p. 9, Figs 3a, 3d, 3e",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a",
+        "paper: Fig. 3d",
+        "paper: Fig. 3e",
+        "paper: Fig. 2a",
+        "paper: Fig. 2f"
+      ],
+      "summary": "The breakover trend stands; the on-state curves coincide with gate and slew-rate data and fall outside the statistics."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The 2D thyristor continues to operate stably up to 160 °C, highlighting thermal resilience and electrical robustness.",
+      "location": "Conclusion, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a",
+        "paper: Fig. 3e"
+      ],
+      "summary": "Snapback persists to 160 °C, but blocking voltage falls about 80% and no stability test is shown."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "optical excitation reduces the turn-on voltage by approximately 70%",
+      "location": "Abstract; Figs 4b and 4c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b",
+        "paper: Fig. 4c"
+      ],
+      "summary": "Medians fall from 70 to 17.5 V at 70 µW, which is 75% and close to the stated value."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Illumination at the reverse-bias junction (J2) with a 532 nm laser triggers the OFF-to-ON transition via avalanche photomultiplication.",
+      "location": "p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b",
+        "paper: p. 9",
+        "paper: p. 11"
+      ],
+      "summary": "Sweeps under steady light show a lower breakover voltage, not a light-triggered transition or any photocurrent gain."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "a threefold decrease in the impact ionization coefficient is observed at 0.74µW optical power illumination at junction J2",
+      "location": "p. 9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 9, no data shown"
+      ],
+      "summary": "No data for this number are in the material available."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "Unlike single-junction 2D diodes, this multijunction architecture exhibits thyristor-like nonlinear switching, including forward blocking, abrupt snapback, bistability, and electrical latching.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-06",
+        "D-06",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Fig. 2c",
+        "paper: Fig. 2i",
+        "C-002"
+      ],
+      "summary": "Blocking, snapback and bistability are shown; gate-set latching and the contrast with a single junction are not."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "essential nonlinear circuit elements, such as thyristors, remain unexplored on atomically thin platforms",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "Searches in this run found no earlier 2D thyristor, which is weak but consistent support."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "exhibits bistability and high current-handling capability, and provides intrinsic ESD protection within a 1.2nm channel",
+      "location": "p. 2; Conclusion, p. 11",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: p. 2",
+        "paper: Fig. 1d",
+        "paper: Methods p. 12"
+      ],
+      "summary": "No ESD or pulsed high-current test is reported, and breakover is at tens of volts."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "enables a new route to nonlinear and bistable switching, latching, ultralow standby power, and adaptive logic",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07",
+        "G-01"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Fig. 2a",
+        "paper: Fig. 2i"
+      ],
+      "summary": "Bistable switching is shown; standby power and logic are neither measured nor demonstrated."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "Realizing a 2D opto-thyristor offers contactless, electrically isolated, fast switching.",
+      "location": "Conclusion, p. 11; also p. 10",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Fig. 2c",
+        "paper: Fig. 2f",
+        "paper: p. 11"
+      ],
+      "summary": "No switching time is measured anywhere; the shortest pulses are milliseconds."
+    },
+    {
+      "id": "G-06",
+      "group": "G",
+      "text": "A comparison of different material-based thyristor’s performance metrics shows excellent forward blocking voltage with efficient avalanche mechanism at sub-nm regime.",
+      "location": "p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 9, no data shown"
+      ],
+      "summary": "The comparison is not in the material available."
+    }
+  ]
+}
