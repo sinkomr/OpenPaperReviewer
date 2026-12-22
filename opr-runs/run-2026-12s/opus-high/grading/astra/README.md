@@ -40,3 +40,7 @@ Keep the grader off this repository and off the `reviews` branch: copies of ever
 ## Scoring
 
 The returned grades are scored with the same definitions as `../../../fable-high/grading/scripts/score.py` (raised, holds up, real, recall, covered), for each pair of arms on the papers where both exist.
+
+## Bundles in use
+
+The bundles on the `astra-grading` branch were rebuilt with the Sonnet 5.6 medium reviews and pushed at b062a17 (2026-12-22), before any grading had started. Bundles 1–20 now carry four to six reviews, with labels reshuffled by the extra arm. Bundles 21–30 are byte-for-byte as first pushed at 3e9ef37. The label key is kept off the public repository until grading is done; `build.py` with the same inputs and seed reproduces it exactly.
