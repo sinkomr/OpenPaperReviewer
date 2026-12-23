@@ -26,7 +26,7 @@ In the table above effort and model generation move together: every 5.6 model ra
 
 Less effort gave fewer Critical findings, not more, in both. The claude-sonnet-5-5 high count is biased upwards, because those papers were chosen for it; the claude-fable-5-2 pair is not. Five papers is a small sample.
 
-At the same effort (medium) on those five papers the models differ widely: claude-sonnet-5-5 5, claude-fable-5-2 12, claude-opus-5-6 19, claude-sonnet-5-6 23. Neither 5.6 model has been run at high effort, so an effort effect specific to them is not excluded.
+At the same effort (medium) on those five papers the models differ widely: claude-sonnet-5-5 5, claude-fable-5-2 12, claude-opus-5-6 19, claude-sonnet-5-6 23. claude-sonnet-5-6 has since been run at high effort on 10 papers: Critical did not fall (33 at medium, 41 at high; see `../sonnet56-high/`). claude-opus-5-6 has not been run at high effort.
 
 ## Selection
 
