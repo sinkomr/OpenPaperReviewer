@@ -45,3 +45,39 @@ As `../opus-high/`: one cloud session per paper, model `claude-opus-5-5`, effort
 ## Limit of this design
 
 The papers were picked because claude-sonnet-5-6 (medium) scored them badly, so part of its count is luck that a second review would not repeat, whichever model does it. A lower Opus count alone is therefore not evidence that Sonnet is too harsh. The finding-by-finding match in step 2 is less exposed to this. A second claude-sonnet-5-6 (medium) review of the same 10 papers would measure it.
+
+## Result (2026-12-23)
+
+All 10 reviews are done, $142.78 in total. Critical / Major:
+
+| Paper | claude-sonnet-5-6 (medium), first | claude-sonnet-5-6 (medium), repeat | claude-opus-5-5 (high) |
+|---|---|---|---|
+| S0370 | 5 / 9 | 1 / 18 | 1 / 22 |
+| S0199 | 2 / 10 | 1 / 11 | 0 / 17 |
+| S0232 | 8 / 7 | 0 / 15 | 0 / 10 |
+| S0552 | 4 / 12 | 2 / 15 | 0 / 9 |
+| S0207 | 8 / 11 | 12 / 5 | 11 / 7 |
+| S0584 | 5 / 15 | 5 / 14 | 5 / 10 |
+| S0321 | 6 / 13 | 4 / 16 | 0 / 22 |
+| S0179 | 4 / 11 | 4 / 9 | 2 / 12 |
+| S0286 | 7 / 12 | 8 / 11 | 7 / 14 |
+| S0374 | 6 / 10 | 7 / 5 | 5 / 8 |
+| Total | 55 / 110 | 44 / 119 | 31 / 131 |
+| Claims | 403 | 441 | 490 |
+| Papers with a Critical | 10 | 9 | 6 |
+
+1. Counts. Opus/Sonnet ratio of Critical counts: 31/55 = 0.56 against the first review, 31/44 = 0.70 against the repeat, which is the fair baseline; 34/68 = 0.50 on the shared 20 papers. Opus against repeat, paired sign-flip test, two-sided: Critical p = 0.016, Major p = 0.45, Critical + Major p = 1.0 (162 against 163). Opus is never above the repeat on any paper.
+2. The 55 Critical findings of the first review, matched by problem (`critical_matches.tsv`):
+
+| Severity in the other review | claude-sonnet-5-6 (medium), repeat | claude-opus-5-5 (high) |
+|---|---|---|
+| Critical | 34 | 21 |
+| Major | 20 | 28 |
+| Minor | 1 | 5 |
+| Claim rated supported | 0 | 1 |
+
+3. The 31 Critical findings of claude-opus-5-5 (high): all 31 were raised by the first Sonnet review at Major (9) or Critical (22). None is new.
+
+So the reviewers raise largely the same problems and differ in where they draw the line between Major and Critical. Of the 24 fewer Critical findings from the first review to Opus, 11 also disappear when Sonnet repeats itself (selection and run-to-run noise) and 13 separate the two reviewers. That remainder is model and effort together, but more effort did not lower claude-sonnet-5-6's severity (`../sonnet56-high/`).
+
+Limits: ten papers, one Opus review each. The matching was done by one AI reader who knew which review was which. No finding was checked against its paper, so this does not show whose severity is right.
