@@ -78,6 +78,6 @@ All 10 reviews are done, $142.78 in total. Critical / Major:
 
 3. The 31 Critical findings of claude-opus-5-5 (high): all 31 were raised by the first Sonnet review at Major (9) or Critical (22). None is new.
 
-So the reviewers raise largely the same problems and differ in where they draw the line between Major and Critical. Of the 24 fewer Critical findings from the first review to Opus, 11 also disappear when Sonnet repeats itself (selection and run-to-run noise) and 13 separate the two reviewers. That remainder is model and effort together, but more effort did not lower claude-sonnet-5-6's severity (`../sonnet56-high/`).
+So the reviewers raise largely the same problems and differ in where they draw the line between Major and Critical. Of the 24 fewer Critical findings from the first review to Opus, 11 also disappear when Sonnet repeats itself (selection and run-to-run noise) and 13 separate the two reviewers. That remainder is model and effort together, but more effort did not lower claude-sonnet-5-6's severity, on other papers (`../sonnet56-high/`) or on these (`../sonnet56-high-sample10/`: 50 Critical findings at high effort).
 
 Limits: ten papers, one Opus review each. The matching was done by one AI reader who knew which review was which. No finding was checked against its paper, so this does not show whose severity is right.
