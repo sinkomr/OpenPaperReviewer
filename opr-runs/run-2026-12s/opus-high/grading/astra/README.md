@@ -43,4 +43,6 @@ The returned grades are scored with the same definitions as `../../../fable-high
 
 ## Bundles in use
 
-The bundles on the `astra-grading` branch were rebuilt with the Sonnet 5.6 medium reviews and pushed at b062a17 (2026-12-22), then rebuilt again with the Opus 5.6 medium reviews and pushed at 5cf1f3f (2026-12-22), both before any grading had started. Bundles 1–20 now carry five to seven reviews, with labels reshuffled by each extra arm. Bundles 21–30 are byte-for-byte as first pushed at 3e9ef37. The label key is kept off the public repository until grading is done; `build.py` with the same inputs and seed reproduces it exactly.
+The bundles on the `astra-grading` branch were rebuilt with the Sonnet 5.6 medium reviews and pushed at b062a17 (2026-12-22), then rebuilt again with the Opus 5.6 medium reviews and pushed at 5cf1f3f (2026-12-22), both before any grading had started. Bundles 1–20 now carry five to seven reviews, with labels reshuffled by each extra arm. Bundles 21–30 are byte-for-byte as first pushed at 3e9ef37. The label key was kept off the public repository until grading was done and is now in `key.json`.
+
+**Grading finished 2026-12-22; results are in [RESULTS.md](RESULTS.md).**

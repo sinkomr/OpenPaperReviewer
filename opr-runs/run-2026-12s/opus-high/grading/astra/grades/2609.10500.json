@@ -1,0 +1,1842 @@
+{
+  "paper": "2609.10500v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The on-chip measurement does not establish that the observed response is intrinsic to the interface.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "A-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "A-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "A-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "A-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "A-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The optical gate bypasses conventional readout delays, but Fig. 1a gives neither the loaded device RC nor a measured transfer function or reference pulse for the claimed deconvolution. The several-ps rises in Fig. 1b include the source dynamics, so their spread across reviews (D about 5–7 ps, B and C about 10 ps) does not measure the instrument resolution.",
+      "evidence": "pp. 4–5, Fig. 1a–b and pp. 11–12, on-chip methods",
+      "checked_figure": true,
+      "recomputed": "For illustration, a 2 ps single pole gives 1/(2π·2 ps) = 79.6 GHz, much faster than the reported roll-off, but the switch lifetime alone bounds neither the line nor the device RC."
+    },
+    {
+      "issue_id": "I2",
+      "issue": "The evaporated contacts are assumed to be Ohmic and free of local fields without characterizing the junctions.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "A-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "A-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "A-01",
+          "A-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "A-01",
+          "A-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "A-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "A-02",
+          "A-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The recipe specifies Ni/Au on MoS₂ and Ag on MoSe₂, but no contact resistance, I–V curve, barrier measurement or band profile supports the flat bands drawn in Fig. 2a. Even linear transport could coexist with band bending, and F goes too far in treating literature on pinning as a contradiction for these specific contacts.",
+      "evidence": "pp. 4, 7 and 11, Fig. 2a and Device fabrication",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I3",
+      "issue": "The precision and reproducibility of the two deconvolved lifetimes are unsupported without the fit window, baseline, kernel or uncertainties.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-01"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions precision and repeats"
+      },
+      "B": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Accepts the two decay scales"
+      },
+      "C": {
+        "claims": [
+          "B-01"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Accepts approximate values despite missing kernel"
+      },
+      "D": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Notes missing errors and device counts"
+      },
+      "E": {
+        "claims": [
+          "B-01"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Notes missing errors and device count"
+      },
+      "F": {
+        "claims": [
+          "B-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "B-02",
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 1b supports tens of ps and a faster MoSe₂ pulse, but its pedestal and MoSe₂ tail make the constants sensitive to processing. G's same-trace concern is credible because even small fluctuations align after shifting Fig. 2c by about 12 ps, though the inset's roughly 38 ps at zero is a graphical reading and the paper does not specify the fit protocols or actual device count.",
+      "evidence": "pp. 4–7, Figs. 1b and 2b–c, pp. 11–12 Methods",
+      "checked_figure": true,
+      "recomputed": "At 50 ps MoS₂ is about 0.44 of peak, giving −50/ln(0.44) ≈ 61 ps or −50/ln[(0.44−0.12)/(1−0.12)] ≈ 49 ps. At 15 ps MoSe₂ is about 0.32, giving −15/ln(0.32) ≈ 13 ps before the slower tail. These are scale checks, not deconvolutions. The red Fig. 1b and zero-position Fig. 2c traces give r ≈ 0.91 after aligning the latter 12 ps earlier and subtracting a 13 ps moving average on a 1 ps grid (interior of 5–135 ps)."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "The reported 3-dB frequencies are marked at half normalized current with no explanation of the spectral convention or processing.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 1c marks about 0.5 on a log current scale, so C's corrected crossings are credible for electrical FFT magnitude, while 0.5 would be appropriate for a power spectrum or under a stated 10 log optical convention. G appropriately questions the window, but its 12 GHz resolution for MoSe₂ cannot be inferred from the common displayed time axis.",
+      "evidence": "pp. 4–5, Fig. 1b–c, axes, markers and caption",
+      "checked_figure": true,
+      "recomputed": "20 log₁₀(0.5) = −6.02 dB. At 10^(−3/20) = 0.708 I read ≈3.1 and ≈5.1 GHz instead of 4.4 and 7.5. A 165 ps record gives 1/T ≈ 6.1 GHz bin spacing for either curve if unpadded, not a bound on interpolated crossings."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "The abstract implies a direct lifetime-to-bandwidth conversion that the two reported pairs do not obey.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Also flagged in the combined FFT objection in I4"
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Also flagged in the combined FFT objection in I4"
+      },
+      "C": {
+        "claims": [
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Also flagged in the combined FFT objection in I4"
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Also flagged in the combined FFT objection in I4"
+      },
+      "F": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Also flagged in the combined FFT objection in I4"
+      },
+      "G": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The single-pole check supports G's ratio objection and C's comparison to the corrected MoS₂ crossing, although C cannot uniquely assign the MoSe₂ discrepancy to the tail. A, B, D, E and F also note this problem in I4, but an FFT of a finite, nonexponential pulse need not obey that conversion, so the mismatch calls for reconciliation and does not disprove the spectra.",
+      "evidence": "p. 1 abstract, pp. 4–5 Fig. 1b–c",
+      "checked_figure": true,
+      "recomputed": "For exp(−t/τ), f₋₃dB = 1/(2πτ) = 3.28 and 11.21 GHz for 48.5 and 14.2 ps. Half magnitude gives √3 times these, 5.68 and 19.41 GHz. 48.5/14.2 = 3.42 versus 7.5/4.4 = 1.70."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "The short zero-bias pulse alone does not establish unusually fast transport or extraction over a micron.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions the absolute mobility claim only mildly"
+      },
+      "B": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "B-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Excitation is at the edge in Fig. 1, leaving the collection length unknown, and recombination or decay of a driving voltage can set the duration. B's exclusion of cold transit holds for micron distances, while C and G correctly retain short-distance collection.",
+      "evidence": "pp. 4–5, Fig. 1a–b and excitation geometry",
+      "checked_figure": true,
+      "recomputed": "At 300 K and μ = 100 cm²/(V s), D = μkBT/e ≈ 2.59 cm²/s. L²/(2D) at 1 µm is 1.93 ns, but √(2Dt) is 0.158 µm at 48.5 ps and 0.086 µm at 14.2 ps."
+    },
+    {
+      "issue_id": "I7",
+      "issue": "The Schottky comparison changes semiconductor as well as contact conditions and cannot isolate barrier-induced drift.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "A-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 2b clearly distinguishes a long-lived WSe₂/Au response from the MoS₂ transient, but neither barrier is measured and the materials can have different trapping and recombination. Persistence to about 350 ps does not identify a nanosecond trap process, and the Methods omit the WSe₂ preparation.",
+      "evidence": "pp. 5–7, Fig. 2a–b and p. 11 Device fabrication",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I8",
+      "issue": "The spatial peak-current profile used to infer an exponential falloff is inconsistent between the traces and summary plot.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Disputes exponential shape"
+      },
+      "B": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions shape and omitted Au side"
+      },
+      "C": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes the +4 µm mismatch"
+      },
+      "D": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Quantifies the mismatch"
+      },
+      "E": {
+        "claims": [
+          "C-02",
+          "C-01"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags shape and panel disagreement separately"
+      },
+      "F": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags shape and sixfold discrepancy"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "There is a real falloff, but Fig. 2d has a shoulder and then a steep drop, and the +4 µm trace in Fig. 2c is much larger than its summary point. D and G capture the scale of this discrepancy, which compromises the spatial control beyond the unsupported exponential wording.",
+      "evidence": "pp. 6–7, Fig. 2c–d, green +4 µm trace and positive positions",
+      "checked_figure": true,
+      "recomputed": "At 0, 1, 2, 3, 4 µm I read about 235, 225, 160, 34, 12 pA, with ratios 0.96, 0.71, 0.21, 0.35 instead of a common factor. The +4 µm peak in c is ≈80/12 ≈ 6.7 times that in d."
+    },
+    {
+      "issue_id": "I9",
+      "issue": "The position scan gives no uncertainties with which to test the reported constancy of the lifetime.",
+      "kind": "statistics/replication",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Accepts near constancy"
+      },
+      "B": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Accepts approximate constancy"
+      },
+      "C": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Accepts the 38–50 ps range"
+      },
+      "D": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Accepts trend despite missing errors"
+      },
+      "E": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Accepts absence of a strong trend"
+      },
+      "F": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "The Fig. 2c inset supports the authors' qualified claim of a virtually constant decay with no convincing monotonic trend, though the precision of 44.6 ps is unclear. F and G put too much weight on scatter alone, and G's point about amplitude does not refute constancy of the decay.",
+      "evidence": "pp. 6–7, Fig. 2c inset and 2d",
+      "checked_figure": true,
+      "recomputed": "About 38–50 ps for 11 points gives a full span of 12/44.6 ≈ 27%, roughly ±14% about the stated level."
+    },
+    {
+      "issue_id": "I10",
+      "issue": "The spot scan does not establish an independent carrier travel distance, so a flat decay cannot exclude transit in general.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes other possible timescales"
+      },
+      "C": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Judges exclusion of transit supported"
+      },
+      "E": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Limits the result to the decay constant"
+      },
+      "G": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The nearly coincident peaks and similar decays in Fig. 2c disfavor slow transit from each nominal spot center, as D argues, but local illumination of the edge or a common relaxation time can give that result. G is right to question localization on the Au side, while C's attribution of the whole profile to the spot is unverified.",
+      "evidence": "pp. 6–7, Fig. 2c–d, pp. 11–12, electrode thickness and focusing optics",
+      "checked_figure": true,
+      "recomputed": "Half the peak is ≈118 pA, crossed near −2.5 and +2.3 µm for a width ≈4.8 µm. For a filled NA 0.5 objective the diffraction-limited intensity FWHM ≈0.51×0.68/0.5 = 0.69 µm, but no actual spot profile is given."
+    },
+    {
+      "issue_id": "I11",
+      "issue": "The fitted fast peak at negative bias conflicts with the summary of bias-independent amplitude.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Panel mismatch bundled with lifetime in I12"
+      },
+      "B": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes differences at opposite biases"
+      },
+      "C": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags disagreement with panel e"
+      },
+      "D": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Accepts amplitude with fit caveat"
+      },
+      "E": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Amplitude accepted in combined I12 claim"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 3e supports stable polarity and modest variation, but the negative-bias fast curve in c peaks substantially below e and the fit misses several early points. E reads the peaks accurately and F's 25% depends on the denominator, while D acknowledges uncertainty and G describes e accurately in isolation.",
+      "evidence": "pp. 6 and 8, Fig. 3a, c, e",
+      "checked_figure": true,
+      "recomputed": "At −0.3 V, ≈127 versus ≈160 pA gives (160−127)/160 ≈ 21%. The +0.3 V peak ≈160 pA is 26% above 127 pA, while e spans only about 150–168 pA."
+    },
+    {
+      "issue_id": "I12",
+      "issue": "There is no lifetime-versus-bias plot and the displayed fast decays differ substantially at opposite biases.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes missing plot and differing examples"
+      },
+      "C": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes missing lifetime plot"
+      },
+      "D": {
+        "claims": [
+          "C-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-12"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "C-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 3e is labeled PTE current in pA despite its caption, and the colored curves in a and c support D's and E's roughly twofold difference. These model components challenge complete immunity but do not establish an intrinsic bias dependence without fit uncertainties.",
+      "evidence": "pp. 6 and 8, Fig. 3a–e and caption",
+      "checked_figure": true,
+      "recomputed": "For the falling portions, τ ≈ 40 ps/ln[I(40 ps)/I(80 ps)]. Reading ≈115 to 42 pA at +0.3 V gives 39.7 ps, and ≈58 to 10 pA at −0.3 V gives 22.8 ps."
+    },
+    {
+      "issue_id": "I13",
+      "issue": "The bias and position tests do not exclude a photovoltaic current driven by a residual built-in field.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 3f's odd slow component and the fast pulse retaining its sign disfavor simple applied-field photoconduction for the fast response. A local junction field may persist through bias reversal, although G overgeneralizes by calling such drift inherently bias-immune.",
+      "evidence": "pp. 1 and 6–8, Figs. 2a and 3a–f",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I14",
+      "issue": "The measurements do not identify superdiffusive carrier motion as the mechanism of the fast current.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-01",
+          "D-04",
+          "F-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-10"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "Fig. 2c scans excitation rather than measuring the evolving carrier distribution, and neither Fig. 3 nor optical decay in Fig. 4 measures spreading or distinguishes enhanced diffusion from a local photothermoelectric signal. The figures explicitly use PTE terminology, and even a hot PTE current would leave the spreading law undetermined, though C and D overreach if they require a particular distance trend without knowing the excitation profile.",
+      "evidence": "pp. 1, 6–10, Fig. 2a,c, Fig. 3e and Fig. 4a,c",
+      "checked_figure": true,
+      "recomputed": "A spreading test could compare ⟨Δr²⟩ = 4Dt in two dimensions with ⟨Δr²⟩ ∝ t^α for α > 1. Neither D(t) nor α follows from peak current versus spot position."
+    },
+    {
+      "issue_id": "I15",
+      "issue": "The order-of-magnitude diffusivity enhancement invoked for these devices has no quantitative support in the paper.",
+      "kind": "citation/prior-work",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Accepts short-lived enhancement elsewhere"
+      },
+      "D": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-11"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Distinguishes general result from these devices"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Page 6 imports the enhancement from [14,21] without a measured diffusivity or evidence that it persists for these pulses. C and G reasonably allow a generic early enhancement, but that does not establish the device-specific premise, and I could not independently confirm the bibliographic failures reported by the reviews.",
+      "evidence": "p. 6, Dhot ≫ Dcold and p. 14 refs. [14,21]",
+      "checked_figure": false,
+      "recomputed": "Even taking Dhot = 10Dcold with Dcold = 2.59 cm²/s would give √(2Dhot·48.5 ps) ≈ 0.50 µm along one axis, not evidence of several-µm motion."
+    },
+    {
+      "issue_id": "I16",
+      "issue": "The proposed temperature gradient and transfer into the metal before energy relaxation are never resolved.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Gradient included in broader I14 claim"
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Temperature evidence discussed within I14"
+      },
+      "C": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate gradient or transfer test"
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate gradient or transfer test"
+      },
+      "F": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate gradient or transfer test"
+      },
+      "G": {
+        "claims": [
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "A focused spot makes a thermal gradient plausible, but Fig. 2a is a cartoon and Fig. 4a supplies neither spatial electron thermometry nor the time of interfacial transfer. G's comparison of the several-ps electrical rise with prompt transfer is suggestive only because of the unknown system response.",
+      "evidence": "pp. 6–7, Fig. 2a, pp. 9–10, Fig. 4a–b and p. 12 methods",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I17",
+      "issue": "The electrical pump does not by itself establish the energetic nonthermal carrier population required by the proposed interpretation.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No corresponding objection"
+      },
+      "B": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No corresponding objection"
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No corresponding objection"
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Resonant pump noted within I14"
+      },
+      "F": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No corresponding objection"
+      },
+      "G": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No corresponding objection"
+      },
+      "assessment": "partly_valid",
+      "true_severity": "Minor",
+      "reason": "B correctly notes that 680 nm is called resonant with the MoS₂ A exciton, whereas the optical relaxation experiment pumps at 400 nm. Near-resonance limits a simple excess-energy argument but does not preclude an initially nonthermal population, especially in indirect-gap multilayers, and the serious question of persistence is separate.",
+      "evidence": "pp. 4, 6, 10 and 12, Fig. 1 caption, Fig. 4 caption and spectroscopy methods",
+      "checked_figure": true,
+      "recomputed": "hc/λ ≈ 1240/680 = 1.82 eV versus 1240/400 = 3.10 eV, a 1.28 eV difference. This is not the excess energy relative to the actual band edges."
+    },
+    {
+      "issue_id": "I18",
+      "issue": "An acoustic–optical gap alone does not establish strong suppression of the Klemens decay channel.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Questions the gap citation only, not the decay argument"
+      },
+      "B": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "For a zone-center mode, opposite wavevectors can conserve momentum and the relevant energy test is at half the optical frequency, while Fig. 4a contains no dispersion or rate calculation. B, D, F and G correctly question the inference, but C and E's Contradicted verdicts confuse an allowed channel with proof that its rate is not reduced.",
+      "evidence": "p. 9 Klemens paragraph, p. 10 Fig. 4a–b, refs. [5,6,23]",
+      "checked_figure": true,
+      "recomputed": "A 1 THz gap is 4.14 meV. For representative MoS₂ energies quoted by the reviews, 400 cm⁻¹/2 = 200 cm⁻¹ ≈ 24.8 meV, below an LA maximum near 240 cm⁻¹. Rates still require matrix elements and phase space."
+    },
+    {
+      "issue_id": "I19",
+      "issue": "No evidence demonstrates a hot optical phonon reservoir that sustains energetic carriers for tens of picoseconds.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-03",
+          "E-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Challenges decay pathway and causality, not reservoir evidence separately"
+      },
+      "E": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 4b sketches energy loss but neither phonon accumulation and reabsorption nor prolonged electron heating is measured, and no density dependence tests the proposed bottleneck. A correctly distinguishes hot thermalized carriers from a persistently nonthermal distribution, while the short initial cooling time cited by E would not alone preclude later reheating.",
+      "evidence": "pp. 8–10, Fig. 4a–b, p. 12 excitation conditions",
+      "checked_figure": true,
+      "recomputed": "1 mW/(80 MHz) = 12.5 pJ per pulse, or ≈4.3×10⁷ incident photons at 680 nm. Absorbed carrier density depends on spot area and absorption, and the separate optical experiment gives only a 10:1 fluence ratio."
+    },
+    {
+      "issue_id": "I20",
+      "issue": "The assignment of an exciton-resonant reflectance decay to an optical-to-acoustic phonon lifetime lacks a selective measurement or physical model.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Undefined phonon lifetime folded into I21"
+      },
+      "B": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Tests fit consistency in I21 only"
+      },
+      "F": {
+        "claims": [
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "The Methods describe only a biexponential fit at a 680 nm probe, for which carrier or exciton population changes, spectral shifts and cooling can all alter reflectance. B isolates this particularly clearly, and C, D, F and G also question the assignment since even perfect reproduction of the crosses in Fig. 4c would leave their microscopic interpretation undetermined.",
+      "evidence": "pp. 9–10, Fig. 4a–c and p. 12 Ultrafast Pump-Probe Spectroscopy Measurements",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I21",
+      "issue": "The reported point-by-point optical and electrical lifetime match cannot be traced to a consistent extraction from the thickness series.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-01",
+          "E-02"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-04",
+          "D-05"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "E-07"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "Fig. 4c really does show close pairs as B, C and D say, but the normalized transients in a decay faster as thickness increases, with no component-selection rule, optical uncertainties or corresponding electrical traces. C and G's component-switch concern is borne out by simple fits, while E and F's categorical contradiction goes beyond what a multiexponential envelope can prove, and F should specify that the electrical traces are missing even though the points are shown.",
+      "evidence": "pp. 3 and 9–10, Fig. 4a,c (no panel d despite text), p. 12 biexponential method",
+      "checked_figure": true,
+      "recomputed": "For 5/13/30 nm, τPTE ≈ 29/45/70 ps and plotted τph-ph ≈ 32/45/65 ps differ by ≈3/0/5 ps, within the electrical bars. At 50 ps normalized ΔR/R is ≈0.54/0.37/0.12. Digitized positive two-exponential fits A exp(−t/τ1)+B exp(−t/τ2) over ≈5–150 ps with zero offset give illustrative (22,169), (20,95), (14,60) ps. Fixing 32 and 45 as fast and 65 as slow gives similarly small RMS residuals ≈0.008, 0.010, 0.006. The fits are nonunique."
+    },
+    {
+      "issue_id": "I22",
+      "issue": "Agreement of three thickness-dependent times cannot establish phonon decay as the rate-limiting step in interfacial extraction.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-07"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "D-04",
+          "D-07"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "E-08"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "Even taking Fig. 4c at face value, changing thickness can change recombination, dielectric environment and heat dissipation in both experiments. E's surface recombination and G's shared carrier lifetime are plausible common causes, and no independent phonon perturbation or kinetic analysis separates them.",
+      "evidence": "pp. 3, 9–11, Fig. 4c and Discussion",
+      "checked_figure": true,
+      "recomputed": "The comparison has three thicknesses and one common control variable. Even a two-parameter linear correlation fit would leave 3−2 = 1 residual degree of freedom."
+    },
+    {
+      "issue_id": "I23",
+      "issue": "The proposed progression from a smaller mass contrast in MoSe₂ to faster phonon decay and carrier cooling lacks material-specific substantiation.",
+      "kind": "citation/prior-work",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Source issue included in I24"
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Source and cooling bundled with I24"
+      },
+      "C": {
+        "claims": [
+          "E-08",
+          "E-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-07",
+          "E-08"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions both the citations and cooling evidence"
+      },
+      "E": {
+        "claims": [
+          "D-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags the mass-to-gap citation only"
+      },
+      "F": {
+        "claims": [
+          "D-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "E-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The mass trend is sound, but the listed subjects of [5,6] are MoS₂ and silicene, and mass alone does not determine force constants or anharmonic decay rates. C, F and G flag a real evidentiary gap because no MoSe₂ cooling kinetics are shown, although I cannot verify the alleged bibliographic failure of [28].",
+      "evidence": "p. 9 final paragraph, p. 10 Fig. 4a,c and pp. 13–14 refs. [5,6,28]",
+      "checked_figure": true,
+      "recomputed": "Mo/S ≈ 95.95/32.06 = 2.99 and Mo/Se ≈ 95.95/78.97 = 1.22. Neither ratio specifies a lifetime."
+    },
+    {
+      "issue_id": "I24",
+      "issue": "The faster MoSe₂/Ag pulse cannot isolate a phonon effect because the comparison changes contacts and lacks matched thickness and optical controls.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "D-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "E-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The faster transient in Fig. 1b is real, but the experiment changes Ni/Au to Ag and gives neither the two flake thicknesses nor parallel MoSe₂ pump-probe measurements. G correctly notes the size of the within-MoS₂ variation, though the paper establishes only how many examples are shown, not how many devices were measured.",
+      "evidence": "pp. 4–5, Fig. 1b, pp. 9–11, Fig. 4c and Device fabrication",
+      "checked_figure": true,
+      "recomputed": "48.5/14.2 ≈ 3.42 between devices versus ≈70/29 = 2.41 across the MoS₂ thickness series. This is a substantial potential confound, not a correction factor."
+    },
+    {
+      "issue_id": "I25",
+      "issue": "The claim of deterministic device-speed control through phonon engineering exceeds the experiments.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-01"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-09"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "F-01",
+          "F-02"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "E-05"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "G": {
+        "claims": [
+          "F-05"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Pages 10–11 promote a plausible design hypothesis to an established ability to tailor response times without isolating any change in phonon spectrum from electronic and contact changes. D's Major rating is proportionate for this extrapolation, as the failure of the central causal evidence is already consequential in its own right.",
+      "evidence": "pp. 1, 3 and 10–11, Fig. 4 and Discussion",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I26",
+      "issue": "The zero-bias transient is used to imply broader self-powered detector performance without measuring the relevant device figures of merit.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes missing detector metrics"
+      },
+      "C": {
+        "claims": [
+          "F-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions broader device performance"
+      },
+      "D": {
+        "claims": [
+          "F-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Separates zero bias from efficiency"
+      },
+      "E": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes missing dark current and responsivity"
+      },
+      "F": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes missing dark-current data"
+      },
+      "G": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes missing performance metrics"
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "Fig. 1b establishes a zero-applied-bias signal in the usual self-powered photodetection sense, but the paper provides no dark-current, responsivity or noise characterization for these devices. A overstates the need for efficiency to justify a prospective blueprint, while the stronger simultaneous-performance language on p. 11 warrants qualification.",
+      "evidence": "pp. 1, 5 and 11, Fig. 1b–c and Discussion",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I27",
+      "issue": "The introductory claim of a lack of direct time-domain interrogation understates earlier picosecond TMDC photocurrent work.",
+      "kind": "citation/prior-work",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Preserves contact-specific novelty"
+      },
+      "B": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Distinguishes edge sampling"
+      },
+      "C": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Allows narrower novelty"
+      },
+      "D": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Separates open physics from prior timing studies"
+      },
+      "F": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes earlier time-domain work"
+      },
+      "G": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Cites earlier picosecond measurements"
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "The authors' own [7] and [15] concern ultrafast MoS₂ photodetection and picosecond heterostructure response, so the broad experimental blind spot on p. 3 needs narrowing. D's Contradicted verdict overstates the overlap because time-resolved photocurrent or two-pulse correlation alone does not settle hot extraction before cooling in this zero-bias geometry.",
+      "evidence": "pp. 2–3 Introduction, pp. 13–14 refs. [7,15]",
+      "checked_figure": false,
+      "recomputed": null
+    }
+  ],
+  "compare": {
+    "A": "Of 15 distinct high-rated issues, 14 warrant at least Major and the detector-performance objection is Minor. A sees the optical trend reversal and causal gap but does not test the Klemens argument, separates neither phonon specificity nor the pump conditions, and gives little weight to the spatial profile and lifetime precision. It underrates the lack of a superdiffusion measurement while elevating the proposed design application to Critical.",
+    "B": "Of 16 high-rated issues, 15 warrant at least Major and the initial nonthermal-population objection is only partly persuasive. B isolates the exciton-probe ambiguity especially well, but accepts the nominal decay constants too readily and rates the spatial control and the missing bias-lifetime plot Minor. Its Critical judgments on superdiffusion, synchronization and causation hold up better than the one on device design.",
+    "C": "All 18 distinct high-rated issues warrant at least Major, with especially good checks of the electrical FFT convention and the changing optical fit components. C gives too little weight to the Fig. 3 lifetime and amplitude discrepancies, the precision of the zero-bias lifetimes and the unsupported magnitude of the diffusivity enhancement. It treats allowed Klemens decay as a stronger rebuttal than it is and rates the design extrapolation above the much more consequential phonon assignment.",
+    "D": "Of 16 high-rated issues, 15 warrant at least Major, with a particularly accurate reading of the two bias-dependent decays. D overstates the prior-work objection, accepts the spot scan as a transit test too readily and misses a separate test of the long-lived phonon reservoir. It correctly prioritizes superdiffusion and rate limitation but underweights the optical lifetime assignment and the panel discrepancies in the spatial and amplitude controls.",
+    "E": "All 17 high-rated issues have a substantive basis at Major or above, especially the two distinct Fig. 3 discrepancies and the recombination alternative. E underweights the zero-bias fit uncertainty and spatial amplitude mismatch and does not separately address why an exciton-probe decay should measure phonons. Its Contradicted verdicts on Klemens suppression and the optical match are too categorical, and Critical fits the causal inference better than the engineering proposal.",
+    "F": "Of 21 high-rated issues, 20 warrant at least Major, including the +4 µm mismatch, both bias checks and the missing electrical traces for the thickness series. F underweights the uncertain excitation distance, misses a separate check of transfer before cooling and overstates the significance of scatter in the position inset. The pinning and synchronization objections are sound as evidentiary gaps, but F's Contradicted verdicts are stronger than the data allow.",
+    "G": "Of 21 high-rated issues, 20 warrant at least Major, with unusually informative checks of waveform reuse, spatial localization, bandwidth ratios and optical component selection. G underweights the +4 µm mismatch and diffusivity premise, misses the fast-amplitude discrepancy and overstates the evidence for a specific MoSe₂ record length. The spatial lifetime scatter and design extrapolation are overrated, but G correctly prioritizes the lack of direct transport evidence and the unsupported causal link.",
+    "ranking": [
+      [
+        "G"
+      ],
+      [
+        "F"
+      ],
+      [
+        "C"
+      ],
+      [
+        "E"
+      ],
+      [
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "best": "G",
+    "why": "G combines broad coverage with the most useful quantitative checks linking the electrical traces, excitation geometry and optical fits to the central mechanistic claims."
+  },
+  "notes": "I read all 15 PDF pages and inspected all four figures, including the insets. Raster readouts and fits are approximate. I used the plotted curves, not raw samples, and the paper supplies neither the raw data nor full deconvolution and fitting details. The Fig. 4 check used color-selected column medians, a grid of positive decay times and least-squares amplitudes. External literature lookup was unavailable, so I did not treat alleged nonexistent or misattributed references, detailed cited dispersions or prior bandwidth records as independently verified. I judged the physics from the paper, standard relations and explicitly conditional scale checks. Claim IDs are local to each review. A combined Major or Critical claim is listed only once under its primary objection. Where an absent entry refers to another issue, the review touched the point there but has no separately assignable claim here. Comparison counts are distinct issues rated Major or Critical by the review, with substantive hits counted at my Major or Critical level even if a detail or verdict was overstated."
+}

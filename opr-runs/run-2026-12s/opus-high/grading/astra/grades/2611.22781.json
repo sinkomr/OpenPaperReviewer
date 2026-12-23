@@ -1,0 +1,306 @@
+{
+  "paper": "2611.22781v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The power-law parameters printed in Fig. 3(b) do not reproduce the plotted fit, and the zero-frequency freezing temperature used to construct the horizontal axis is missing.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-05",
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Both reports correctly identify a large intercept discrepancy under the paper’s explicit τ = 1/f convention. A usefully distinguishes the red line from a regression on the markers, while B’s description of zν as unconstrained goes too far for the displayed coordinates, which give a slope magnitude near 9.",
+      "evidence": "Abstract, p. 1 and Sec. III C, p. 4, Fig. 3(a–c) and Eq. (2).",
+      "checked_figure": true,
+      "recomputed": "With x = log₁₀t and y = log₁₀(τ/s), digitizing the red line gives y ≈ −8.55x − 14.33, hence τ₀ ≈ 10^(−14.33) s ≈ 4.7×10⁻¹⁵ s. The seven squares give slope ≈ −9.2. At 1 Hz, x ≈ −1.686 and y ≈ 0, whereas the printed pair gives −12.699 + 8.1×1.686 ≈ 0.96 (9 s). Even TSG = Tf/(1+10ˣ) gives about 45.48 K at 1 Hz and 45.24 K at 30 Hz using panel (c). Illustratively, refitting log₁₀τ against log₁₀(Tf/TSG−1) from (c) for TSG = 45.8 and 46.0 K gives (zν, τ₀/s) ≈ (7.91, 1.6×10⁻¹⁵) and (6.28, 1.9×10⁻¹³)."
+    },
+    {
+      "issue_id": "I2",
+      "issue": "The Vogel–Fulcher barrier and interaction ratio depend strongly on an unstated choice of attempt frequency, and the plotted intercept differs from 43 K.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Recovered f₀ and flagged the intercept, without testing sensitivity."
+      },
+      "B": {
+        "claims": [
+          "C-08",
+          "C-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "A correctly recovers the implicit f₀ and the intercept, while B shows why the choice matters for the barrier. The seven peaks span only about 1 K, and B’s 39–132 K illustrates sensitivity to trial frequencies whose range is unspecified in the review summary.",
+      "evidence": "Sec. III C, p. 4, Fig. 3(a,c), Eqs. (3)–(4) and the paragraph on Ea/(kBT₀).",
+      "checked_figure": true,
+      "recomputed": "The 1 Hz and 999 Hz abscissae ≈ 0.0787 and 0.1031 match 1/log₁₀(f₀/f) for f₀ = 1/(2×10⁻¹³ s) = 5×10¹² Hz. Fitting Tf against 1/ln(f₀/f) gives Ea/kB ≈ 80.7 K, T₀ ≈ 43.65 K and ratio 1.85 (the red line itself gives Ea/kB ≈ 31.9×ln 10 ≈ 73.4 K and intercept ≈ 43.9 K). At trial f₀ = 10⁹, 10¹² and 10¹⁶ Hz the corresponding (barrier in K, T₀ in K, ratio) are (35.7, 44.69, 0.80), (70.8, 43.84, 1.62) and (135.5, 42.72, 3.17), with RMS temperature residuals of 0.078, 0.086 and 0.091 K."
+    },
+    {
+      "issue_id": "I3",
+      "issue": "The abstract overstates how consistently the ac parameters fall within ranges specific to canonical glasses.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-07",
+          "C-10",
+          "C-11"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-07",
+          "C-09"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flagged the range wording and the ratio as Minor."
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "A correctly identifies the generic 4–12 range for zν and the discrepancy in the plotted τ₀, though even a generic exponent can be compatible with canonical freezing. B more precisely distinguishes ‘well within’ in the abstract from the defensible ‘around’ on p. 4 for 1.88, a minor wording issue once the fit problems are accounted for.",
+      "evidence": "Abstract, p. 1 and Sec. III C, p. 4, Fig. 3, Eqs. (1)–(4) and the quoted comparison ranges.",
+      "checked_figure": true,
+      "recomputed": "δTf ≈ (47.40−46.42)/(46.42 log₁₀(999)) = 0.00704, within 0.0045–0.010. The printed 8.1 lies in 4–12 and 2×10⁻¹³ s lies in 10⁻¹³–10⁻¹² s, although the plotted line gives about 4.7×10⁻¹⁵ s. 81/43 = 1.884, only 5.8% below 2."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "The single relaxation-rate peak near the chosen waiting time does not establish systematic aging or tracking of the waiting time.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-04",
+          "D-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Identified the single-peak limitation and the derivative at Minor."
+      },
+      "B": {
+        "claims": [
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 5(a) shows some waiting-time dependence, but only Fig. 5(b) tests the peak directly and only at tw = 3000 s, near the characteristic time for both other waits. Both reviews correctly identify the peak implied by Eq. (5), though the paper does not say whether the authors differentiated a fit, and the equation itself never enforces τ = tw.",
+      "evidence": "Sec. III D 2, pp. 5–6, Fig. 5(a,b), Eq. (5) and Sec. IV, p. 9.",
+      "checked_figure": true,
+      "recomputed": "With u = (t/τ)^β, S = t dM/dt = Mg βu exp(−u), maximal at u = 1, or t = τ. The displayed maximum is near 0.03×10⁵ = 3000 s. For tw increasing by 5000/100 = 50, τ increases by 3411/2797 = 1.22, with τ/tw changing from 28.0 to 0.68. No exact proportionality is required, but several S(t) curves with uncertainties would test tracking."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "Nearly constant thermoremanent relaxation exponents deep below freezing do not distinguish a canonical glass from interacting clusters.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-07",
+          "D-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 6 supports near constancy over the narrow temperature range highlighted by B, but Eq. (6) itself describes interacting particles and allows a nearly unchanged exponent if their effective density and interactions vary little. This supports A’s fixed-cluster alternative without requiring a universal n ≥ 1 threshold or a particular crossover temperature from Ref. [56].",
+      "evidence": "Sec. III D 3, p. 6, Eq. (6), Fig. 6(a,b) including insets and the inference citing [56].",
+      "checked_figure": true,
+      "recomputed": "5/45.5 to 15/45.5 = 0.11 to 0.33 of Tf. At 50 Oe, n = 0.860, 0.865, 0.853. The field comparison is only at 10 K, with 0.869−0.865 = 0.004 for 25 versus 50 Oe. Total spread (0.869−0.853)/0.86 ≈ 1.9%."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "The abstract’s categorical exclusion of superparamagnetism from zero-field-cooled memory needs a qualification about which magnetic entities can freeze collectively.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Judged the claim Supported for independent moments."
+      },
+      "B": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "partly_valid",
+      "true_severity": "Minor",
+      "reason": "Fig. 8 shows two stop-specific dips, strong evidence against simple independent blocking because an unbiased ensemble of independent two-state moments retains equal populations during a zero-field wait. A captures this test and B rightly allows interacting clusters, but a collective superspin glass also satisfies the paper’s cooperative interpretation, so B reads an atomic-spin claim into this particular sentence.",
+      "evidence": "Abstract, p. 1, Sec. I, p. 2, Sec. III D 4, p. 7, Figs. 7–8 and Sec. IV, p. 9.",
+      "checked_figure": true,
+      "recomputed": "On warming through 10 and 25 K after the 2.5 h stops, ΔM is about −0.002 and −0.015 emu/g. Relative to the upper panel these are roughly 0.002/0.12 ≈ 2% and 0.015/0.32 ≈ 5%."
+    },
+    {
+      "issue_id": "I7",
+      "issue": "The change in magnetization after the 30 K excursion does not demonstrate rejuvenation of relaxation at 20 K.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-08"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Made the same distinction at Minor."
+      },
+      "B": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Both reviews correctly distinguish loss of continuity from a restart of aging, a key step in the mechanism proposed on pp. 7–9. In Fig. 11 both return traces are nearly flat on the plotted scale, with no fresh 20 K relaxation resembling t₁ or independent comparison establishing a younger effective age.",
+      "evidence": "Sec. III D 4, pp. 7–9, Fig. 11, compared with Fig. 9(a,b).",
+      "checked_figure": true,
+      "recomputed": "Over roughly 6000 s at 20 K, ZFC rises from about 0.29 to 0.35 emu/g in t₁ and FC falls from about 0.28 to 0.23 emu/g. In t₃ they stay near 0.54 and 0.04 emu/g, respectively."
+    },
+    {
+      "issue_id": "I8",
+      "issue": "The asserted droplet-model prediction of automatic restoration after heating neglects finite-time domain evolution and temperature chaos.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Challenged the experimental inference only, without examining this theoretical premise."
+      },
+      "B": {
+        "claims": [
+          "F-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "B correctly questions the unconditional prediction on p. 7, although even without chaos, continued domain growth during heating can advance the effective age. With temperature chaos a large excursion can leave only a residual bias toward the old domain pattern, so recovery depends on the time spent at each temperature.",
+      "evidence": "Sec. III D 4, p. 7, paragraph after Fig. 8 citing the droplet framework [59,60], and pp. 8–9 on restoration.",
+      "checked_figure": false,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I9",
+      "issue": "The observed asymmetry under heating and cooling does not select hierarchical dynamics over droplet dynamics.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-09"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "Figs. 9–11 show asymmetry at a single base temperature and excursion size, but even fixed barriers can pause relaxation on cooling and accelerate it on heating, including in a collective system. Both reviews correctly reject the headline model preference in the absence of distinct predictions tested across excursion sizes or durations.",
+      "evidence": "Abstract, p. 1, Sec. III D 4, pp. 7–9, Figs. 9–11 and Sec. IV, p. 9.",
+      "checked_figure": true,
+      "recomputed": "For illustration take τ(T) = 10⁻¹⁰ s × exp[(E/kB)/T] with τ(20 K) = 6000 s, comparable to t₂. Then E/kB = 20 ln(6×10¹³) ≈ 635 K, giving τ(10 K) ≈ 3.6×10¹⁷ s and τ(30 K) ≈ 0.15 s. The retained fraction exp(−t₂/τ) is essentially 1 and 0, respectively, without a hierarchy. This example addresses the cycle asymmetry alone."
+    },
+    {
+      "issue_id": "I10",
+      "issue": "The combined magnetometry does not establish the title’s canonical spin-glass classification because correlated clusters remain viable freezing units.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-02",
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "The small Mydosh shift and apparently fast dynamics favor the authors’ interpretation, but the fit uncertainties and nonspecific Fig. 6 criterion leave a cluster glass viable under the paper’s own distinction on p. 1. Both reports correctly separate the secure evidence for glassy memory from the title’s stronger identification, and A’s susceptibility enhancement is evidence for correlations without measuring a cluster size.",
+      "evidence": "Title and Sec. I, pp. 1–2, Fig. 2 and Curie–Weiss fit, pp. 3–4, Figs. 3, 6 and 8, and Sec. IV, p. 9.",
+      "checked_figure": true,
+      "recomputed": "From Fig. 2, χmol ≈ (0.55–0.56 emu/g)×496.3 g/mol ÷ 50 Oe ≈ 5.46–5.56 emu mol⁻¹ Oe⁻¹. C/Tf = 3.402/45.5 ≈ 0.0748 in the same units, giving a ratio of 73–74 as in A. θCW/Tf = 78.60/45.5 ≈ 1.73. C/Tf gives a free-moment scale only, since extrapolating the 1 T Curie–Weiss fit through its pole would be invalid."
+    }
+  ],
+  "compare": {
+    "A": "Four of A’s five distinct high-severity objections hold up at Major or Critical, including a particularly careful reading of the power-law graph. A gives the range wording too much weight and rates the failure to establish canonical freezing only Major. It misses the separate flaw in the droplet prediction and leaves the Vogel–Fulcher assumption, aging test and claimed rejuvenation at Minor.",
+    "B": "Eight of B’s nine high-severity objections hold up at Major or Critical, covering every substantive problem A raised at that level. B correctly prioritizes the sensitivity to f₀, the limited waiting-time test and the flat return traces, and separately examines the droplet premise. It overstates the objection to the cooperative interpretation of ZFC memory and, like A, underrates the unresolved central distinction between atomic and cluster freezing.",
+    "ranking": [
+      [
+        "B"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "best": "B",
+    "why": "B retains A’s strongest findings and gives the editor a clearer account of which missing analyses undermine the dynamics and model claims."
+  },
+  "notes": "I read all 11 pages and inspected Figs. 1–11, including the insets. No panel was unreadable. The fit checks use the embedded Fig. 3 image, with approximate Tf values of 46.42, 46.60, 46.65, 46.70, 46.80, 47.00 and 47.40 K at 1, 3, 10, 30, 100, 300 and 999 Hz. The refits are unweighted sensitivity checks. Raw measurements, peak uncertainties and the numerical differentiation or smoothing details for S(t) were unavailable. External literature access failed, so I assessed the physical arguments independently without verifying exact statements attributed to [56], [58], [59–60] or the comments on [63]. I count the ac range comparison separately from the fit discrepancies and the final classification, and distinguish the droplet premise from the experimental model comparison."
+}
