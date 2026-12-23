@@ -11,12 +11,13 @@
 | Tool | Claude Code 2.1.353 |
 | Citation verification | partial |
 | Human check | none |
+| Status | corrected 2026-12-23: ON-state curves in Figs. 2a, 2f and 3a coincide (I-7; D-01, D-06). See `07_verification.md`, section 8 |
 
 This is an AI-assisted review. It assesses the paper's claims and evidence, not its authors.
 
 ## 1. Summary
 
-The paper reports lateral WSe2–MoSe2–WSe2–MoSe2 bilayer devices that show S-shaped, hysteretic current–voltage curves in current-source mode, and claims that this is an avalanche-triggered "thyristor" with a forward-blocking voltage of ~183 V, a 175 V voltage drop, an impact-ionization index n = 32, a critical field of ~1 MV/cm, and optical, thermal and gate triggering. What holds: S-type switching recurs across about 20–25 devices, its breakover voltage falls with a contact "gate" bias, with light (up to about 76 % at 70 µW) and, at CG = 2 V, with temperature, and the photocurrent is largest at the junction taken as J2. What does not: the abstract's headline numbers describe one device whose breakover is about 2 times the largest and 2.7 times the median of the paper's own distribution (45–86 V; median 68 V); n = 32 and the 1 MV/cm field are not derived in a way a reader can reproduce; no control shows that the multijunction architecture or regenerative p-n-p-n action, rather than another S-type mechanism, is responsible; and the application claims stated as achieved (ESD protection, high current handling, fast switching) have no data. The single most important reason is that the mechanism and the headline numbers are inferred from a best device and from fits whose inputs do not match the curve they are attributed to.
+The paper reports lateral WSe2–MoSe2–WSe2–MoSe2 bilayer devices that show S-shaped, hysteretic current–voltage curves in current-source mode, and claims that this is an avalanche-triggered "thyristor" with a forward-blocking voltage of ~183 V, a 175 V voltage drop, an impact-ionization index n = 32, a critical field of ~1 MV/cm, and optical, thermal and gate triggering. What holds: S-type switching recurs across about 20–25 devices, its breakover voltage falls with a contact "gate" bias, with light (up to about 76 % at 70 µW) and, at CG = 2 V, with temperature, and the photocurrent is largest at the junction taken as J2. What does not: the ON-state curves shown as gate-voltage, sweep-rate and temperature series coincide, so the holding-voltage trends are not established; the abstract's headline numbers describe one device whose breakover is about 2 times the largest and 2.7 times the median of the paper's own distribution (45–86 V; median 68 V); n = 32 and the 1 MV/cm field are not derived in a way a reader can reproduce; no control shows that the multijunction architecture or regenerative p-n-p-n action, rather than another S-type mechanism, is responsible; and the application claims stated as achieved (ESD protection, high current handling, fast switching) have no data. The single most important reason is that the mechanism and the headline numbers are inferred from a best device and from fits whose inputs do not match the curve they are attributed to.
 
 **In plain language.** The authors built a chain of four alternating semiconductor stripes, one atom-thin bilayer thick, and measured a switch-like behaviour: current stays small until a voltage is reached, then the voltage collapses and the current stays high. This switching is real in many of their devices, and it can be shifted by a gate contact, by heat and by laser light. But the abstract quotes the best device (183 V), which is far beyond the typical devices in their own statistics (about 68 V), and the paper does not show that the switching is the textbook thyristor mechanism or that it is an avalanche, as claimed. The claims about protecting circuits and building integrated circuits are not tested.
 
@@ -24,10 +25,10 @@ The paper reports lateral WSe2–MoSe2–WSe2–MoSe2 bilayer devices that show 
 
 - Lateral MoSe2/WSe2 domains were grown on Si/SiO2, and one imaged interface is coherent (A-01, A-04 in part).
 - The devices show forward blocking, a voltage drop at rising current and hysteresis (B-02, D-05); the latching current exceeds the holding current in the device of Fig. 2h (D-04). The device spread is shown openly in box plots (Fig. 2d–g).
-- The contact gate lowers V_BO and V_H without changing the snapback current in the devices shown (D-01), and V_BO and V_H fall with the sweep rate (D-06).
+- The contact gate lowers V_BO across devices, without changing the snapback current in the device shown (D-01 in part), and V_BO falls with the sweep rate across devices (D-06 in part). The corresponding trends in V_H are not established (I-7).
 - At CG = 0 V the breakover voltage of one device rises with temperature from about 29 to 72 V (C-06), which argues against tunnelling or thermal-carrier triggering at that bias, and the largest photocurrent at low bias is at the junction taken as J2 (C-08). With CG = 2 V, V_BO falls with temperature (E-01 in part).
 - Laser illumination at 532 nm lowers V_BO monotonically with power, by about 76 % at 70 µW, and the ON-state voltage falls too (F-01, F-03, F-04).
-- Methods done well: current-source drive suits an S-type device; temperature, gate and light are varied independently; device statistics are shown as distributions and not as single curves (apart from the abstract's numbers).
+- Methods done well: current-source drive suits an S-type device; temperature, gate and light are each used as a control (but see I-7 on the curves shown for gate, sweep rate and temperature); device statistics are shown as distributions and not as single curves (apart from the abstract's numbers).
 
 ## 3. Main problems
 
@@ -60,6 +61,10 @@ In Fig. 2c the I–V curves for CG = 0, 1 and 2 V coincide (breakover near 18 V,
 #### I-6: Application claims stated as achieved have no data (G-01, G-02, G-04)
 
 "Intrinsic ESD protection" (no ESD pulse; the largest current is a 100 µA sweep limit), "high current-handling capability" (same limit) and "fast, high-speed" optical switching (only quasi-static sweeps) are stated on p. 2 and in the Conclusion as properties of this device. They are prospects. Resolved by TLP or HBM stress to failure, switching-time measurements and a circuit demonstration; or by rewording as outlook. The abstract's prospective wording ("ultralow standby power", "opening the way for reconfigurable 2D ICs") is a Minor point (B-06, G-03; see section 4).
+
+#### I-7: ON-state curves coincide across the gate, sweep-rate and temperature panels (D-01, D-06)
+
+Added 2026-12-23. The five ON branches of Fig. 2a (CG = 0 to 8 V), the five of Fig. 2f (1e-3 to 1e-1 µA/s) and five of the eight in Fig. 3a (RT to 100 °C at CG = +2 V) lie at the same voltages, about 19.3, 16.0, 11.0, 7.8 and 5.8 V at 0.20 µA, and agree within 0.18 V from 0.05 to 0.48 µA. Their breakover points differ. The labels conflict: the 19 V branch is CG = 0 V in Fig. 2a and CG = +2 V in Fig. 3a. Within Fig. 3a, six of the seven differences between neighbouring temperatures are constant (3.30, 3.30, 2.00, 1.10, 1.90 and 1.30 V, standard deviation at most 7 mV), and the points of Fig. 3d agree within 0.4 V with the Fig. 3a curves (E-01). The paper does not say that a curve is replotted or offset. The fall of V_H or of the ON-state voltage with gate voltage, sweep rate or temperature is therefore not established by these figures. The V_BO trends have their own device statistics (Figs. 2e, 2g, 3e) and stand. The review reports what the figures show and draws no conclusion about how it arose. Resolved by the raw sweeps behind Figs. 2a, 2f and 3a with device, date and conditions, and V_H statistics for each variable.
 
 ## 4. Minor and cosmetic points
 
@@ -97,6 +102,7 @@ Most decisive first; the smallest set for the Major findings I-1 to I-3 is items
 4. The M extraction from the Fig. 1d data with several fit windows; the KPFM data and a junction model for the field (I-4).
 5. Gate-pulse versus no-pulse comparison at identical I_AK and retention time (I-5).
 6. ESD stress, switching times and a circuit demonstration, or rewording as outlook (I-6).
+7. The raw sweeps behind Figs. 2a, 2f and 3a, with device, date, CG, sweep rate and temperature (I-7). This needs no new measurement.
 
 ## 9. Assessment of the headline claims
 
@@ -143,12 +149,12 @@ Most decisive first; the smallest set for the Major findings I-1 to I-3 is items
 | C-09 | Exponential photo-response evidences avalanche | 2 | Unsupported | Major | Medium |
 | C-10 | Two-transistor regenerative picture | 2 | Partially Supported | Minor | Medium |
 | C-11 | Linear V_BO–current relation from space-charge-limited conduction | 1 | Unsupported | Minor | Medium |
-| D-01 | Effect of CG on V_BO, snapback current and V_H | 1 | Supported | none | Medium |
+| D-01 | Effect of CG on V_BO, snapback current and V_H | 1 | Partially Supported | Major | High |
 | D-02 | Independence of snapback current confirms space-charge modulation | 2 | Unsupported | Minor | Medium |
 | D-03 | Latching after gate removal | 2 | Partially Supported | Major | Medium |
 | D-04 | I_L above I_H | 1 | Supported | none | Medium |
 | D-05 | Hysteresis with CG applied | 1 | Supported | none | Medium |
-| D-06 | V_BO and V_H fall with dI/dt | 1 | Supported | none | Medium |
+| D-06 | V_BO and V_H fall with dI/dt | 1 | Partially Supported | Major | High |
 | D-07 | Transient narrowing of J2 explains the dI/dt dependence | 2 | Unsupported | Minor | Medium |
 | D-08 | Lower dI/dt minimizes the voltage drop | 1 | Contradicted | Minor | Medium |
 | D-09 | Negative CG raises V_BO and V_H | 1 | Unsupported | Minor | High |
@@ -194,4 +200,5 @@ The unverified sources (C-002, C-005 to C-010) are benchmarks for standard pract
 - Values read off plots (300–400 dpi crops) carry reading uncertainties of about ±2 V or ±5 % as stated; the device behind each panel is not identified in the paper.
 - The novelty search (G-05) was limited to Crossref and arXiv queries and is not exhaustive.
 - Phase 7 re-opened the full texts of C-001, C-003 and C-004 and re-checked the Crossref or arXiv records of all ten sources; the other seven (C-002, C-005 to C-010) are still metadata only, so the citation verification is partial.
+- The coincidence in I-7 was measured on the published figures (embedded image for Figs. 2a and 2f, vector paths for Fig. 3a), not on data. The other panels were not compared in this way.
 - Phases 0–6 were run in one context; Phase 7 was done by a separate agent.

@@ -2,14 +2,19 @@
 
 ### D-01: Effect of CG on V_BO, snapback current and V_H
 
-**Check.** Fig. 2a shows on-branch voltages of about 19, 14, 10, 8 and 5 V for CG = 0, 2, 4, 6 and 8 V and an unchanged low-current plateau (about 0.02 µA); Fig. 2e shows V_BO medians of about 27, 22, 17 and 12 V for CG = 2–8 V (about 15 devices per box). The direction (V_BO and V_H fall with CG, snapback current unchanged) is shown. Two caveats: the same CG = 2 V gives a V_BO median of about 27 V in Fig. 2e and about 57 V at 21 °C in Fig. 3e (see E-01), and the gate current I_G is not reported, so "gate voltage" may be base-current injection through a metal contact on WSe2 rather than field control. Both are caveats on size and mechanism, not on the stated trend.
+**Check (corrected 2026-12-23).** V_BO: Fig. 2e shows medians of about 27, 22, 17 and 12 V for CG = 2–8 V (about 15 devices per box), so the fall of V_BO with CG is shown. Snapback current: Fig. 2a shows an unchanged low-current plateau (about 0.02 µA) in the device shown. V_H: the only evidence is the ON branches of Fig. 2a. Read from the figure at 0.20 µA they are at 19.4, 15.9, 11.0, 7.8 and 5.8 V for CG = 0, 2, 4, 6 and 8 V. The five ON branches of Fig. 2f, labelled as five sweep rates, are at 19.3, 16.0, 11.1, 7.8 and 5.9 V, and those of Fig. 3a, labelled RT, 40, 60, 80 and 100 °C at CG = +2 V, are at 19.3, 16.0, 11.1, 7.8 and 5.8 V. From 0.05 to 0.48 µA the three sets agree within 0.18 V (one pixel is 0.10 V in Fig. 2a and 0.14 V in Fig. 2f). The breakover points differ between the panels (first curve about 54, 58 and 61 V). The labels also conflict: the 19 V branch is CG = 0 V in Fig. 2a and CG = +2 V at room temperature in Fig. 3a. The paper does not say that a curve is shown more than once. These branches therefore do not establish a dependence of V_H on CG. How the coincidence arose cannot be told from the figures, and this review draws no conclusion about it.
+
+Two further caveats: the same CG = 2 V gives a V_BO median of about 27 V in Fig. 2e and about 57 V at 21 °C in Fig. 3e (see E-01), and the gate current I_G is not reported, so "gate voltage" may be base-current injection through a metal contact on WSe2 rather than field control.
+
+**Strongest reading.** V_BO falls with CG across devices, and the snapback current is unchanged in the device shown. The fall of V_H with CG is not established.
 
 - **Headline:** no
-- **Verdict:** Supported
-- **Severity:** none
-- **Confidence:** Medium
-- **Basis:** paper: Fig. 2a, 2e
-- **Summary:** V_BO and V_H fall with CG and the snapback current does not, in the devices shown.
+- **Verdict:** Partially Supported
+- **Severity:** Major
+- **Confidence:** High
+- **Basis:** paper: Fig. 2a, 2e; Fig. 2f and 3a (coinciding ON branches)
+- **Would settle it:** The raw sweeps behind Figs. 2a, 2f and 3a with device, date, CG, sweep rate and temperature, and V_H against CG for several devices.
+- **Summary:** V_BO falls with CG across devices; the V_H trend rests on Fig. 2a, whose ON branches coincide with those of Figs. 2f and 3a.
 
 ### D-02: Independence of snapback current confirms space-charge modulation
 
@@ -71,14 +76,17 @@
 
 ### D-06: V_BO and V_H fall with dI/dt
 
-**Check.** Fig. 2g shows V_BO medians of about 55, 41, 32, 25 and 18 V for 1e-3 to 1e-1 µA/s (about 10 devices per box); the on-branches in Fig. 2f move from about 19 V to about 2 V. The trend is shown. The caption says "dt sec varying from 0.01s to 1s in steps of 0.5s" and the axis spans two decades: with the Methods current step (about 99 nA) dt = 0.01 s gives about 10 µA/s and 1e-3 µA/s needs about 99 s (calculation), so the stated settings and the axis do not match. The direction is not affected.
+**Check (corrected 2026-12-23).** V_BO: Fig. 2g shows medians of about 55, 41, 32, 25 and 18 V for 1e-3 to 1e-1 µA/s (about 10 devices per box), so the fall of V_BO is shown. V_H: the evidence is the ON branches of Fig. 2f, which run from about 19 V to about 5.6 V. They coincide within 0.18 V, from 0.05 to 0.48 µA, with the five ON branches of Fig. 2a (labelled as gate voltages) and with five of the eight in Fig. 3a (labelled as temperatures); the values are in D-01. They therefore do not establish a dependence of V_H on the sweep rate. The ΔV inset follows V_BO as well as V_H and does not separate them. The caption says "dt sec varying from 0.01s to 1s in steps of 0.5s" and the axis spans two decades: with the Methods current step (about 99 nA) dt = 0.01 s gives about 10 µA/s and 1e-3 µA/s needs about 99 s (calculation), so the stated settings and the axis do not match.
+
+**Strongest reading.** V_BO falls with dI/dt across devices. The fall of V_H is not established.
 
 - **Headline:** no
-- **Verdict:** Supported
-- **Severity:** none
-- **Confidence:** Medium
-- **Basis:** paper: Fig. 2f, 2g
-- **Summary:** V_BO and V_H fall with dI/dt over two decades; the stated dt range does not match the axis.
+- **Verdict:** Partially Supported
+- **Severity:** Major
+- **Confidence:** High
+- **Basis:** paper: Fig. 2f, 2g; Fig. 2a and 3a (coinciding ON branches)
+- **Would settle it:** The raw sweeps behind Figs. 2a, 2f and 3a, and V_H against dI/dt for several devices.
+- **Summary:** V_BO falls with dI/dt across devices; the V_H trend rests on Fig. 2f, whose ON branches coincide with those of Figs. 2a and 3a.
 
 ### D-07: Transient narrowing of J2 explains the dI/dt dependence
 
@@ -117,6 +125,6 @@
 
 ## Group D summary
 
-- Verdicts: 4 Supported, 1 Partially Supported, 3 Unsupported, 1 Contradicted, 0 Cannot Evaluate
+- Verdicts: 2 Supported, 3 Partially Supported, 3 Unsupported, 1 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: D-01 (G-06), D-03 (G-03)
 - Registry changes made in this phase: none

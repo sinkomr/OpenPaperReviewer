@@ -129,3 +129,36 @@ Sources still unverified and the statements that rest on them:
 No Contradicted verdict and no Critical severity rests on an unverified source.
 
 Not fixable, left as recorded: the paper's supplementary files (named at p. 12, not supplied) could contain the data for A-02, A-03, A-05, A-06, A-07, C-05, D-09, F-05; the review states this in Appendix C. The review's figure reads rely on one reviewer's readings; I reproduced them independently from the same crops.
+
+## 8. Correction of 2026-12-23
+
+**What was wrong.** The review recorded that separate panels show separate data ("no duplication found", checklist item P-18) and judged D-01 and D-06 Supported. The ON-state curves of Figs. 2a, 2f and 3a in fact coincide. The review had also misread some ON-branch voltages: D-01 gave 14 and 10 V for the second and third branches of Fig. 2a (they are at 15.9 and 11.0 V at 0.20 µA), and D-06 gave about 2 V for the last branch of Fig. 2f (5.6 to 5.9 V).
+
+**How it was found.** Three other reviews of this paper made with the same method (claude-opus-5-5 at high effort, claude-fable-5-2 at high effort and claude-opus-5-6 at medium effort) each reported the coincidence, and a blind grader (Astra 6.3 at high effort) that checked it against the paper confirmed it. It was then measured again for this correction, in an AI session separate from the one recorded in `run.json`. The `human_check` entry is unchanged.
+
+**How it was measured.** Fig. 2a and 2f: colour-selected line centres in the image embedded in the PDF, each panel calibrated on its own axis ticks. Fig. 3a: the vector paths in the PDF, calibrated on the vector ticks. V in volts:
+
+| Branch (2a; 2f; 3a) | 0.05 µA: 2a / 2f / 3a | 0.10 µA | 0.20 µA | 0.40 µA |
+|---|---|---|---|---|
+| 0 V; 1e-3 µA/s; RT | 21.19 / 21.25 / 21.22 | 19.82 / 19.81 / 19.82 | 19.35 / 19.29 / 19.28 | 19.11 / 19.15 / 19.12 |
+| 2 V; 2e-3; 40 °C | 17.98 / 18.05 / 17.93 | 16.56 / 16.50 / 16.53 | 15.90 / 16.03 / 15.99 | 15.74 / 15.75 / 15.82 |
+| 4 V; 1e-2; 60 °C | 13.44 / 13.44 / 13.41 | 11.70 / 11.75 / 11.67 | 11.01 / 11.08 / 11.06 | 10.85 / 10.86 / 10.83 |
+| 6 V; 2e-2; 80 °C | 10.14 / 10.17 / 10.13 | 8.44 / 8.42 / 8.37 | 7.75 / 7.81 / 7.77 | 7.49 / 7.54 / 7.55 |
+| 8 V; 1e-1; 100 °C | 8.19 / 8.11 / 8.13 | 6.37 / 6.36 / 6.38 | 5.76 / 5.89 / 5.77 | 5.50 / 5.63 / 5.54 |
+
+Largest difference among the three at 13 currents from 0.05 to 0.48 µA: 0.18 V. At 0.04 µA, on the steep part of the knee, it is up to 0.44 V. The constant differences within Fig. 3a and the comparison with Fig. 3d are in E-01.
+
+**What changed.**
+
+| Item | Before | After |
+|---|---|---|
+| D-01 | Supported, no severity, Medium | Partially Supported, Major, High |
+| D-06 | Supported, no severity, Medium | Partially Supported, Major, High |
+| E-01 | Partially Supported, Minor | verdict unchanged; paragraph added |
+| P-18, P-22 | complies | departs |
+| Synthesis | six Major findings | I-7 added; summary, sections 2, 3, 8 and Appendices A and C edited |
+| `run.json` | status active | status corrected |
+
+Files changed: `03_scrutiny/group_D.md`, `03_scrutiny/group_E.md`, `05_methods.md`, `06_synthesis.md`, `07_verification.md`, `claims.json`, `run.json`. Counts are now 51 claims: 21 Unsupported, 18 Partially Supported, 10 Supported, 2 Contradicted; 17 Major, 24 Minor, 10 none. Sections 1 to 7 above describe the original review and are left as they were.
+
+**What did not change.** The trends in V_BO, which have their own device statistics, and every other verdict. The correction makes no statement about how the coincidence arose.

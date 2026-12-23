@@ -92,9 +92,11 @@
 
 **Assessment.** Departs: the same nominal CG = 2 V and 21 °C give V_BO of about 27 V (Fig. 2e) and 57 V (Fig. 3e); V_BO of about 183 V (Fig. 1d) against about 29 V (Fig. 1g) at CG = 0; the Fig. 1g peak current of about 5.5 nA against the inset axis "log I_AK (nA)" with values 4–8; a text saying a lower dI/dt gives a smaller ΔV where Fig. 2f shows the opposite; and an uncited reference block (39–45) with a comparison that is not in the PDF.
 
-**Claims affected.** B-01, D-08, E-01, C-03.
+Added 2026-12-23: the ON branches of Fig. 2a (five gate voltages), Fig. 2f (five sweep rates) and Fig. 3a (five of eight temperatures) coincide within 0.18 V from 0.05 to 0.48 µA, while their breakover points differ. Within Fig. 3a, six of the seven differences between neighbouring curves are constant to within 7 mV (standard deviation). Curves measured under different conditions are expected to differ in detail; a curve shown more than once, or offset, should be stated. The values are in D-01 and E-01. Only the ON branches of these three panels, and the points of Fig. 3d, were compared.
 
-**What would close it.** Device identification per panel, and corrected labels.
+**Claims affected.** B-01, C-03, D-01, D-06, D-08, E-01.
+
+**What would close it.** Device identification per panel, corrected labels, and the raw sweeps behind Figs. 2a, 2f and 3a.
 
 ## Topic 9: Availability of data, code and supplementary material
 
@@ -129,11 +131,11 @@
 | P-15 | Same values everywhere | departs | B-01, E-01, F-06, abstract vs listing |
 | P-16 | Numbers recomputable | departs | C-04, D-06 |
 | P-17 | Figures show what text says | departs | D-03, D-08, C-09 |
-| P-18 | Separate panels are separate data | complies | Figs. 1–4 panels show different curves; no duplication found |
+| P-18 | Separate panels are separate data | departs | Topic 8; D-01, D-06: ON branches of Figs. 2a, 2f and 3a coincide (corrected 2026-12-23; first recorded as "complies") |
 | P-19 | Independent device counts stated | departs | Topic 5 |
 | P-20 | Effect sizes with uncertainty | departs | F-01, E-04 |
 | P-21 | Choice of shown device disclosed | departs | B-01 |
-| P-22 | Scatter fits the measurement | complies | Fig. 2d, 2e show wide scatter, consistent with device variation; no sign of over-smooth data |
+| P-22 | Scatter fits the measurement | departs | Fig. 2d, 2e show wide scatter, consistent with device variation; the ON branches of Fig. 3a differ by constant voltages with no independent scatter (E-01; corrected 2026-12-23) |
 | P-23 | Avalanche fit well-posed | departs | C-02 |
 | P-24 | Thyristor identification with controls | departs | B-03, C-10, D-03 |
 | P-25 | Avalanche signature beyond tempco | departs | C-01, C-07, C-09 |
@@ -143,4 +145,4 @@
 
 ## Effect on verdicts
 
-No verdict changed.
+No verdict changed in the original review. The correction of 2026-12-23 changed D-01 and D-06 from Supported to Partially Supported (`07_verification.md`, section 8).
