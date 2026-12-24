@@ -356,7 +356,12 @@ class Posting(ReviewCase):
 
     def test_the_paper_itself_is_never_posted(self):
         (self.folder / "paper.pdf").write_bytes(b"%PDF-1.7")
-        self.assert_fails("only .md, .json and .txt files can be posted", posting=True)
+        self.assert_fails("only .md, .json, .txt, .png and .jpg files can be posted", posting=True)
+
+    def test_figures_can_be_posted(self):
+        (self.folder / "figures").mkdir()
+        (self.folder / "figures" / "overlay.png").write_bytes(b"\x89PNG\r\n")
+        self.assertEqual(self.errors(posting=True), [])
 
     def test_human_check_is_required(self):
         self.edit_json("run.json", lambda d: d.update(human_check=""))

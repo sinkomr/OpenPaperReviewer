@@ -2,6 +2,11 @@
 
 Reviews record the method version they were made with in `run.json`. A change to the rubric, the phases or the rules raises the version.
 
+## Unreleased
+
+**Posting**
+- Reviews on the `reviews` branch may include figures (`.png`, `.jpg`), both redrawn plots and panels from the paper. The rule against posting a paper's figures is removed. The paper itself still cannot be posted.
+
 ## 0.2.3 (2026-12-18)
 
 Cost, second step. Ten papers under 0.2.2 cost $10.96 on average ($6.51 to $16.98). In the most expensive, the Phase 7 agent made 158 calls with its context growing to 526k tokens, about half the bill; the main agent read the paper text twice and polled with `sleep` while Phase 7 ran. Under 0.2.2 the share of sources confirmed or corrected fell to 40%, from about 75%. The test is written up in [`opr-runs/run-2026-12s/cost_test/README.md`](https://github.com/sinkomr/OpenPaperReviewer/tree/e296968b7c969b0da1e3dafba1783efd2e4cf755/opr-runs/run-2026-12s/cost_test/README.md) on the development branch.
