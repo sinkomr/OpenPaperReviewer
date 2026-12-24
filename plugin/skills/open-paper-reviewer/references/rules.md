@@ -12,3 +12,4 @@ The method is neutral. It does not presume that a paper is right or that it is w
 8. **Do not guess at what you cannot see.** Missing supplementary material, an unreachable reference or data you do not have lead to Cannot Evaluate or to an unverified source, and are listed in the limits of the review.
 9. **Record how the review was made.** The model, reasoning effort, tool and prompt go in the run record. Take them from the tool or from the user. Never infer them.
 10. **Finish verification before delivering.** The synthesis is a draft until Phase 7 is complete.
+11. **Show the figure when the finding is about the figure.** A review may include a figure, or part of one, from the paper or a source: reproducing it to comment on it is generally fair use, and an open licence may allow more. Use the part the point needs, credit the source in the caption, and say what was changed, such as cropping, an overlay or a redrawn plot.

@@ -12,6 +12,7 @@ Posted reviews live on the `reviews` branch, one folder per review.
 - **Reviews made with this method**, with the run record complete: model, reasoning effort, tool, prompt, and whether the review was standard or focused.
 - **Reviews a person has looked at.** `run.json` says what you checked. "none" is an acceptable answer; an invented one is not.
 - **Claims and evidence, not people.** A review makes no statement about anyone's competence, motives or conduct.
+- **Figures, or parts of figures, that a finding is about**, under fair use (or its equivalent where you are) or the paper's own licence. Credit the source in the caption.
 - **Your conflicts of interest**, declared in `run.json`: a relationship with the authors, a competing result, a financial interest. "none" if there are none.
 
 ### What is never posted

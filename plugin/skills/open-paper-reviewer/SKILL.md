@@ -4,7 +4,7 @@ description: Review a scientific paper claim by claim. Use when the user asks to
 license: MIT
 metadata:
   short-description: Claim-by-claim review of a scientific paper
-  version: "0.2.3"
+  version: "0.2.4"
 ---
 
 # OpenPaperReviewer
@@ -32,7 +32,7 @@ Run the phases in order. Read each phase file when you reach it, and read a temp
 | 3 Per-claim scrutiny | `references/phases/03-per-claim-scrutiny.md` | `03_scrutiny/group_<letter>.md` |
 | 4 Reference deep-dives | `references/phases/04-reference-deep-dives.md` | `04_references/ref_<number>.md` |
 | 5 Methods deep-dive | `references/phases/05-methods-deep-dive.md` | `05_methods.md` |
-| 6 Synthesis | `references/phases/06-synthesis.md` | `06_synthesis.md` |
+| 6 Synthesis | `references/phases/06-synthesis.md` | `06_synthesis.md`, images in `figures/` if any |
 | 7 Verification | `references/phases/07-verification.md` | `07_verification.md`, `claims.json`, `citations.json` |
 
 The core checklist cards for Phase 1 are listed in `references/checklists/INDEX.md`.

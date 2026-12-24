@@ -2,10 +2,18 @@
 
 Reviews record the method version they were made with in `run.json`. A change to the rubric, the phases or the rules raises the version.
 
-## Unreleased
+## 0.2.4 (2026-12-24)
+
+Figures. Some findings, such as two panels that show the same data, are quicker to see than to describe, and the method gave no way to show them.
+
+**Method**
+- New rule 11: a review may include a figure, or part of one, from the paper or a source, under fair use or the work's own licence. It uses the part the point needs, credits the source and says what was changed.
+- Phase 6 and the synthesis template say where a figure goes. Images are PNG or JPG files in `figures/`. Including one is optional.
 
 **Posting**
-- Reviews on the `reviews` branch may include figures (`.png`, `.jpg`), both redrawn plots and panels from the paper. The rule against posting a paper's figures is removed. The paper itself still cannot be posted.
+- The rule against posting a paper's figures is removed, and the posting checks accept `.png` and `.jpg`. The paper itself still cannot be posted.
+
+The rubric, the verdicts and the severity tests are unchanged.
 
 ## 0.2.3 (2026-12-18)
 

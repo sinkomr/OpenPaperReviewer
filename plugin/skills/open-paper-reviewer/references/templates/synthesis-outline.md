@@ -37,6 +37,12 @@ The claims that stand, by id, and what they amount to. Include methods that were
 
 One subsection per issue, not per claim: claims that fail for the same reason go under one issue. Number the issues I-1, I-2, … across the whole section, and put the ids of every claim involved in the heading in parentheses. Each Critical or Major claim appears in exactly one issue heading; the validator checks this. An issue sits under the most severe of its claims. The body says what is wrong, the evidence (locations in the paper and verified sources), and what would resolve it.
 
+A figure may go here when it shows the problem:
+
+![What the image shows](figures/<name>.png)
+
+*What to look at. From Fig. <number> of <first author> et al., <identifier>; <licence, if open>; <what was changed>.*
+
 ### 3.2 Major
 
 #### I-2: Short title (C-04)
