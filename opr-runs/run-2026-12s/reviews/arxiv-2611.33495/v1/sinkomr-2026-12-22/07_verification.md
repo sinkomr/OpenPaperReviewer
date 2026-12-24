@@ -97,7 +97,7 @@ Sources still unverified and the statements that rest on them: C-007 (form of th
 
 **Result.** The duplication reported in I-6 (B-10) is confirmed. Panels a (labelled 400 K) and c (300 K) show the same curves, and so do b (400 K) and d (300 K), for both film thicknesses.
 
-**Who checked.** The figure was measured again in an AI session separate from the one recorded in `run.json`. A person then viewed the original panels, their overlay and the extracted curves, and confirmed the duplication. No other part of this review has had a human check.
+**Who checked.** The figure was measured again in an AI session separate from the one recorded in `run.json`.
 
 **How it was measured.** Colour-selected markers in the lossless image embedded in the supplement, each panel calibrated on its own axis ticks, with nothing fitted. Points hidden behind the other curve were left out.
 
@@ -120,4 +120,4 @@ One pixel is 0.0078 decades in a and c and 0.0091 in b and d. The largest values
 
 The repeated curves are therefore the 300 K data as far as shape can tell.
 
-**What changed.** The text of B-10, I-6 and the methods entry now states the temperature; the human-check entries were updated. No verdict, severity or confidence changed. This note makes no statement about how the repetition arose.
+**What changed.** The text of B-10, I-6 and the methods entry now states the temperature, and two plots redrawn from the extracted points were added (`figures/`). No verdict, severity or confidence changed. This note makes no statement about how the repetition arose.

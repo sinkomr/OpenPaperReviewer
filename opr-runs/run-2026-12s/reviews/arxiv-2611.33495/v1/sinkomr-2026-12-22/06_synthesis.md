@@ -10,7 +10,7 @@
 | Model | Claude Sonnet 5.6 (claude-sonnet-5-6); effort: medium |
 | Tool | Claude Code 2.1.355 |
 | Citation verification | partial |
-| Human check | Fig. S7 only: a person viewed panels a over c and b over d and confirmed that the curves repeat (2026-12-24) |
+| Human check | none |
 
 This is an AI-assisted review. It assesses the paper's claims and evidence, not its authors.
 
@@ -57,7 +57,15 @@ The 7e19 cm^-3 vacancy density was measured in a 10 nm HZO/AlOx sample [C-002], 
 
 #### I-6: Scaling plots rest on arbitrary units, and two pairs of panels repeat (B-09, B-10)
 
-Figs. S8 and S7 overlay curves with arbitrary vertical positions. In A/cm2 the two thicknesses differ about tenfold against field at 2 K and about fiftyfold against voltage at 400 K. The curves of the 400 K and 300 K panels of Fig. S7 coincide, noise included. This duplication is confirmed: it was measured a second time and checked by a person (2026-12-24). The repeated curves match the 300 K data of Fig. 2 in shape and not the 400 K data, so the panels labelled 400 K appear to be the wrong ones, and Fig. S7 shows no 400 K data for the overlap it is cited for. The 400 K data in the main text are different curves and are not affected.
+Figs. S8 and S7 overlay curves with arbitrary vertical positions. In A/cm2 the two thicknesses differ about tenfold against field at 2 K and about fiftyfold against voltage at 400 K. The curves of the 400 K and 300 K panels of Fig. S7 coincide, noise included. This duplication is confirmed by a second measurement (2026-12-24). The repeated curves match the 300 K data of Fig. 2 in shape and not the 400 K data, so the panels labelled 400 K appear to be the wrong ones, and Fig. S7 shows no 400 K data for the overlap it is cited for. The 400 K data in the main text are different curves and are not affected.
+
+![Points read from Fig. S7 at both labelled temperatures, and their difference](figures/fig_s7_repeated_curves.png)
+
+*Points read from Fig. S7. Top: the curves labelled 400 K (orange) and 300 K (blue) lie on each other. Bottom: their difference; the grey band is one image pixel.*
+
+![Shape of the Fig. S7 curves against the 300 K and 400 K data of Fig. 2](figures/fig_s7_against_fig2.png)
+
+*Both sets of Fig. S7 curves follow the 300 K data of Fig. 2 (black), not the 400 K data (green). The curve labelled 400 K (orange) is almost entirely hidden under the one labelled 300 K (blue). Curves are shifted vertically, because Fig. S7 has no current scale.*
 
 #### I-7: The trap account of the hysteresis is untested (C-06)
 
