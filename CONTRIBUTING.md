@@ -16,7 +16,7 @@ Posted reviews live on the `reviews` branch, one folder per review.
 
 ### What is never posted
 
-- The paper itself, its figures, or long passages from it. Claims are quoted in a sentence or two; the validator enforces a limit.
+- The paper itself, or long passages from it. Claims are quoted in a sentence or two; the validator enforces a limit.
 - `00_extraction.md`, which reproduces the paper's abstract.
 
 ### Steps

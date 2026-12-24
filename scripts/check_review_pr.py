@@ -21,7 +21,7 @@ import subprocess
 import sys
 
 COMPONENT = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$")
-FILE_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,99}\.(md|json|txt)$")
+FILE_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,99}\.(md|json|txt|png|jpe?g)$")
 
 
 def review_folder(paths):
@@ -36,7 +36,7 @@ def review_folder(paths):
         if any(not COMPONENT.match(part) or part.startswith(".") for part in parts[:-1]):
             raise ValueError(f"{path!r} has a folder name with characters that are not allowed")
         if not FILE_NAME.match(parts[-1]):
-            raise ValueError(f"{path!r} is not a .md, .json or .txt file with a plain name")
+            raise ValueError(f"{path!r} is not a .md, .json, .txt, .png or .jpg file with a plain name")
         folders.add("/".join(parts[:3]))
     if len(folders) > 1:
         raise ValueError("the pull request touches more than one review folder: " + ", ".join(sorted(folders)))

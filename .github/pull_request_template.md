@@ -7,7 +7,7 @@
 - [ ] `validate_review.py <folder> --posting --check-path` passes.
 - [ ] `run.json` states the model, reasoning effort and prompt, what a person checked, and my conflicts of interest.
 - [ ] The review criticizes claims and evidence, and says nothing about the authors as people.
-- [ ] The folder contains no copy of the paper, its figures or `00_extraction.md`.
+- [ ] The folder contains no copy of the paper or `00_extraction.md`.
 - [ ] This pull request changes files only inside my review folder.
 
 ## Changing the method, a card or the tooling (target branch: `main`)

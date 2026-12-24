@@ -48,7 +48,7 @@ PHASE_STEMS = [
 USED_FOR_LABELS = {"checklist", "references", "methods", "synthesis"}
 VERIFIED = {"confirmed", "corrected"}
 OPENED = {"full_text", "abstract"}
-POSTING_SUFFIXES = {".md", ".json", ".txt"}
+POSTING_SUFFIXES = {".md", ".json", ".txt", ".png", ".jpg", ".jpeg"}
 POSTING_MAX_FILE = 512 * 1024
 POSTING_MAX_TOTAL = 3 * 1024 * 1024
 
@@ -544,7 +544,7 @@ def check_posting_files(folder, report):
             report.error(relative, "hidden files cannot be posted")
             continue
         if path.suffix.lower() not in POSTING_SUFFIXES:
-            report.error(relative, "only .md, .json and .txt files can be posted (never the paper itself)")
+            report.error(relative, "only .md, .json, .txt, .png and .jpg files can be posted (never the paper itself)")
         size = path.stat().st_size
         total += size
         if size > POSTING_MAX_FILE:
