@@ -120,4 +120,4 @@ One pixel is 0.0078 decades in a and c and 0.0091 in b and d. The largest values
 
 The repeated curves are therefore the 300 K data as far as shape can tell.
 
-**What changed.** The text of B-10, I-6 and the methods entry now states the temperature, and two plots redrawn from the extracted points were added (`figures/`). No verdict, severity or confidence changed. This note makes no statement about how the repetition arose.
+**What changed.** The text of B-10, I-6 and the methods entry now states the temperature, and three figures were added (`figures/`): an overlay of the original panels and two plots redrawn from the extracted points. No verdict, severity or confidence changed. This note makes no statement about how the repetition arose.

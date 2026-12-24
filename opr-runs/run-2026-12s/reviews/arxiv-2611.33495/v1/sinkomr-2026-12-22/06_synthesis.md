@@ -59,6 +59,10 @@ The 7e19 cm^-3 vacancy density was measured in a 10 nm HZO/AlOx sample [C-002], 
 
 Figs. S8 and S7 overlay curves with arbitrary vertical positions. In A/cm2 the two thicknesses differ about tenfold against field at 2 K and about fiftyfold against voltage at 400 K. The curves of the 400 K and 300 K panels of Fig. S7 coincide, noise included. This duplication is confirmed by a second measurement (2026-12-24). The repeated curves match the 300 K data of Fig. 2 in shape and not the 400 K data, so the panels labelled 400 K appear to be the wrong ones, and Fig. S7 shows no 400 K data for the overlap it is cited for. The 400 K data in the main text are different curves and are not affected.
 
+![Panels of Fig. S7 side by side and overlaid](figures/fig_s7_overlay.png)
+
+*Left and middle: the panels labelled 400 K and 300 K. Right: one laid over the other, aligned by the axis ticks only. Ink in one panel alone would be cyan or red; only the text labels are. Adapted from supplementary Fig. S7 of Shaoqing Ding et al., arXiv:2611.33495v1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); cropped, with the overlay added.*
+
 ![Points read from Fig. S7 at both labelled temperatures, and their difference](figures/fig_s7_repeated_curves.png)
 
 *Points read from Fig. S7. Top: the curves labelled 400 K (orange) and 300 K (blue) lie on each other. Bottom: their difference; the grey band is one image pixel.*
