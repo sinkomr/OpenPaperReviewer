@@ -13,6 +13,7 @@ Large files (PDFs, rendered pages, work folders) live outside the repository, un
 
 Subcommands, in the order a run uses them:
     sample   draw the sample from the arXiv API and write run.json, candidates.tsv, manifest.tsv
+    load     build the manifest from a ranked candidate list, in its order, instead of a random sample
     prepare  pin the skill, download the papers and write the briefs under --root
     next     list the rows to start now, keeping at most --max agents running
     mark     record a row's new status and agent id
@@ -213,6 +214,25 @@ def cmd_sample(args):
 
 # ---------------------------------------------------------------- prepare
 
+def cmd_load(args):
+    """Rows are run in the list's order; reserve rows follow the main ones and start only while target is unmet."""
+    folder = run_dir(args)
+    if (folder / "manifest.tsv").exists() and not args.force:
+        sys.exit(f"{folder / 'manifest.tsv'} exists; pass --force to replace it")
+    source = read_tsv(Path(args.list))
+    shutil.copyfile(args.list, folder / "candidates.tsv")
+    rows = [{"run_id": f"{args.prefix}{n:04d}", "arxiv_id": r["arxiv_id"], "version": r["version"], "title": r["title"],
+             "stratum": r["list"], "pilot": "yes" if n <= args.pilot else "", "status": "queued", "attempts": "0",
+             "note": r["topic"]} for n, r in enumerate(source, 1)]
+    write_tsv(folder / "manifest.tsv", rows, FIELDS)
+    config = {"run": args.run, "method_version": args.method_version, "commit": args.commit, "reviewer": args.reviewer,
+              "model": args.model, "effort": args.effort, "phase7": "separate agent", "target": args.target,
+              "sample": {"list": "candidates.tsv", "order": "newest first by first submission date", "pilot": args.pilot,
+                         "loaded_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}}
+    (folder / "run.json").write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
+    print(f"{len(rows)} rows, target {args.target} finished reviews")
+
+
 def cmd_prepare(args):
     config, folder, root = settings(args), run_dir(args), Path(args.root)
     rows = read_tsv(folder / "manifest.tsv")
@@ -227,7 +247,8 @@ def cmd_prepare(args):
         (root / sub).mkdir(parents=True, exist_ok=True)
     templates = {k: (REPO / "batch" / f"brief_{k}.md").read_text(encoding="utf-8") for k in ("p06", "p7")}
     tool_version = args.tool_version
-    for row in rows:
+    failed = []
+    for row in rows[args.first - 1:args.last]:
         paper = root / "papers" / f"{row['arxiv_id']}{row['version']}"
         pdf = paper / "paper.pdf"
         if not pdf.exists():
@@ -235,7 +256,7 @@ def cmd_prepare(args):
             pdf.write_bytes(fetch(f"https://arxiv.org/pdf/{row['arxiv_id']}{row['version']}"))
             if not pdf.read_bytes().startswith(b"%PDF"):
                 pdf.unlink()
-                row["note"] = (row["note"] + "; no PDF").strip("; ")
+                failed.append(row["run_id"])
                 continue
             subprocess.run(["pdftotext", str(pdf), str(paper / "paper.txt")], check=False)
         if not row["title"]:
@@ -250,7 +271,9 @@ def cmd_prepare(args):
         for kind, text in templates.items():
             brief = root / "briefs" / f"{row['run_id']}_{kind}.md"
             brief.write_text(text.format(**values), encoding="utf-8")
-    write_tsv(folder / "manifest.tsv", rows, FIELDS)
+    # The manifest is not written here, so that papers can be fetched while a run is marking rows.
+    if failed:
+        print("no PDF:", " ".join(failed))
     ready = sum((root / "papers" / f"{r['arxiv_id']}{r['version']}" / "paper.pdf").exists() for r in rows)
     print(f"{ready} of {len(rows)} papers ready; briefs in {root / 'briefs'}")
 
@@ -261,11 +284,18 @@ def cmd_next(args):
     rows = read_tsv(run_dir(args) / "manifest.tsv")
     running = sum(r["status"] in ("p06_running", "p7_running") for r in rows)
     slots = max(args.max - running, 0)
+    root = Path(args.root)
     pending = [r for r in rows if r["status"] in ("p06_done", "queued")
-               and (not args.pilot or r["pilot"] == "yes")]
+               and (not args.pilot or r["pilot"] == "yes")
+               and (root / "briefs" / f"{r['run_id']}_p06.md").exists()]
+    target = settings(args).get("target")
+    if target:
+        # Every row in progress may still finish, so new papers start only for the places left.
+        committed = sum(r["status"] in ("done", "p06_running", "p06_done", "p7_running", "interrupted") for r in rows)
+        fresh = [r for r in pending if r["status"] == "queued"][:max(target - committed, 0)]
+        pending = [r for r in pending if r["status"] == "p06_done"] + fresh
     # Finish what is half done before starting new papers.
     pending.sort(key=lambda r: (r["status"] != "p06_done", r["pilot"] != "yes"))
-    root = Path(args.root)
     for row in pending[:slots]:
         kind = "p7" if row["status"] == "p06_done" else "p06"
         print("\t".join([row["run_id"], kind, str(root / "briefs" / f"{row['run_id']}_{kind}.md")]))
@@ -326,6 +356,10 @@ def cmd_check(args):
         problems.append(f"review.verification_context is {review.get('verification_context')!r}")
     if row["arxiv_id"] not in str(paper.get("identifier", "")):
         problems.append(f"paper.identifier {paper.get('identifier')!r} does not name {row['arxiv_id']}")
+    if config.get("target"):  # runs made by `load` record an exact model id and effort
+        used = {(str(m.get("id")), str(m.get("effort"))) for m in run.get("models", [])}
+        if used != {(config["model"], config["effort"])}:
+            problems.append(f"models are {sorted(used)}, not {config['model']} {config['effort']}")
     today = dt.datetime.now(dt.timezone.utc).date()
     finished = str(review.get("finished", ""))
     try:
@@ -344,7 +378,7 @@ def cmd_check(args):
     dest = base / slug(str(paper.get("identifier", ""))) / slug(str(paper.get("version", ""))) / f"{run.get('reviewer')}-{finished}"
     if dest.exists():
         shutil.rmtree(dest)
-    shutil.copytree(out, dest, ignore=shutil.ignore_patterns("*.pdf", "*.png", "work", ".*"))
+    shutil.copytree(out, dest, ignore=shutil.ignore_patterns("*.pdf", "work", ".*"))
     check_path = subprocess.run([sys.executable, "-I", str(root / "skill" / "scripts" / "validate_review.py"),
                                  str(dest), "--check-path"], capture_output=True, text=True)
     row["status"], row["folder"] = "done", str(dest.relative_to(REPO))
@@ -470,11 +504,24 @@ def main():
     p.add_argument("--method-version", default="0.2.1")
     p.add_argument("--reviewer", required=True)
     p.add_argument("--force", action="store_true")
+    o = sub.add_parser("load")
+    o.add_argument("--list", required=True, help="ranked TSV with arxiv_id, version, title, topic and list (main or reserve)")
+    o.add_argument("--prefix", default="R")
+    o.add_argument("--target", type=int, required=True, help="finished reviews wanted")
+    o.add_argument("--pilot", type=int, default=20)
+    o.add_argument("--commit", required=True)
+    o.add_argument("--method-version", required=True)
+    o.add_argument("--model", required=True, help="exact model id")
+    o.add_argument("--effort", required=True)
+    o.add_argument("--reviewer", required=True)
+    o.add_argument("--force", action="store_true")
     for name in ("prepare", "next", "check", "stats"):
         q = sub.add_parser(name)
         q.add_argument("--root", required=name != "stats", help="folder for PDFs, work and output, outside the repository")
         if name == "prepare":
             q.add_argument("--tool-version", default="unknown")
+            q.add_argument("--first", type=int, default=1, help="first manifest row to prepare, counted from 1")
+            q.add_argument("--last", type=int, help="last manifest row to prepare")
         if name == "next":
             q.add_argument("--max", type=int, default=5)
             q.add_argument("--pilot", action="store_true", help="only pilot rows")
@@ -488,7 +535,7 @@ def main():
     m.add_argument("--note")
     sub.add_parser("ledger")
     args = parser.parse_args()
-    {"sample": cmd_sample, "prepare": cmd_prepare, "next": cmd_next, "mark": cmd_mark, "check": cmd_check,
+    {"sample": cmd_sample, "load": cmd_load, "prepare": cmd_prepare, "next": cmd_next, "mark": cmd_mark, "check": cmd_check,
      "ledger": cmd_ledger, "stats": cmd_stats}[args.cmd](args)
 
 
