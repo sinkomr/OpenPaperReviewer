@@ -159,8 +159,32 @@ A review that lacks the model, the effort or the prompt cannot be posted. Withou
 
 Treat a review made with this method as a draft for a qualified person to check.
 
-- The method has been run end to end on short test papers.
-- It is not yet calibrated on sound papers. How often it downgrades a claim that deserves to stand has not been measured.
+- It has been run on several hundred recent arXiv preprints in experimental condensed-matter physics. Version 0.2.3 alone reviewed 531 papers in its main run. Results may differ in other fields.
+- It is not yet calibrated on sound papers. How often it downgrades a claim that deserves to stand has not been measured, and no review has been compared with referee reports.
+- The tests below were run and graded by models. Apart from one duplicated-figure finding, no record shows a person checking a finding against its paper.
+
+### What the tests found
+
+These results are from December 2026 and version 0.2.3. The links go to fixed copies of the reports, which also state each test's limits.
+
+A model from outside the Claude family (GPT-6.3 Astra, high effort) graded five setups on the same 20 papers without knowing which setup wrote which review. The papers were chosen because Sonnet 5.5 (high) had given them its highest problem scores, so they are not typical. "Real problems" are those the grader itself rated Major or Critical, out of 373 that at least one review raised. Cost is usage at API list prices ([report](https://github.com/sinkomr/OpenPaperReviewer/blob/211259e95a8987fafd7dc877c10dbcce95adfdf0/opr-runs/run-2026-12s/opus-high/grading/astra/RESULTS.md)).
+
+| Model and effort | Mean rank (1 is best) | Real problems raised as Major or Critical | Critical ratings the grader shared | Cost per paper |
+|---|---|---|---|---|
+| Opus 5.6, medium | 2.00 | 75% | 34 of 46 | $6.74 |
+| Opus 5.5, high | 2.50 | 71% | 20 of 27 | $13.94 |
+| Fable 5.2, high | 2.90 | 66% | 21 of 26 | $26.71 |
+| Sonnet 5.6, medium | 3.15 | 72% | 42 of 64 | $3.49 |
+| Sonnet 5.5, high | 4.45 | 59% | 17 of 20 | $7.61 |
+
+- **Choice of model.** Sonnet 5.5 (high) ranked last. The order of the other four is not statistically settled.
+- **False objections.** Across all 30 papers it graded, the grader called none of 594 issues invalid. Either false objections are rare or a model grader does not find them; the test cannot tell which.
+- **Severity.** Models largely find the same problems and differ on whether to call them Major or Critical. On ten papers, all 31 Critical findings of Opus 5.5 (high) had also been raised by Sonnet 5.6 (medium), 22 as Critical and 9 as Major ([report](https://github.com/sinkomr/OpenPaperReviewer/blob/211259e95a8987fafd7dc877c10dbcce95adfdf0/opr-runs/run-2026-12s/opus55-high-sample10/README.md)). Do not compare counts of Critical findings between models.
+- **Repeatability.** Two reviews of the same ten papers by Sonnet 5.6 (medium) gave 55 and 44 Critical findings. The papers were chosen for high counts in the first review, so part of the fall is expected. The run-to-run standard deviation of one review was 2.3 Critical findings, against a mean of 5.0 ([report](https://github.com/sinkomr/OpenPaperReviewer/blob/211259e95a8987fafd7dc877c10dbcce95adfdf0/opr-runs/run-2026-12s/sonnet56-medium-repeat10/README.md)).
+- **Versions.** On 24 papers, 80% of the Major and Critical issues raised under 0.2.3 were judged valid and not overstated, against 66% under 0.1.0. The two versions were also run on different models, so the method is not the only difference ([report](https://github.com/sinkomr/OpenPaperReviewer/blob/211259e95a8987fafd7dc877c10dbcce95adfdf0/opr-runs/run-2026-12s/grading-v01-vs-v023/REPORT.md)).
+
+### Other limits
+
 - A model reviewing a well-known paper may be recalling what has been written about it, not assessing its evidence. Results on famous papers say little about results on new ones.
 - A review covers what was read. Missing supplementary material, unreachable references and unavailable data are listed in each review's limits.
 
