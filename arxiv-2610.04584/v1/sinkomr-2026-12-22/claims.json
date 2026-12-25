@@ -1,0 +1,695 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "When performing electron spin resonance (ESR) driving, the resonant frequency of the electron spin is conditioned on the nuclear spin state",
+      "location": "p.2–3, Eq. (1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard secular spin Hamiltonian; Eq. (1) follows."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The HF value of a 1-phosphorus (1P) in bulk is well-established at 117.5 MHz, [19] and the measured values range from 96.9 MHz to 116.6 MHz for ion-implanted 1P donors",
+      "location": "p.3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited work states the same values."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "∆fd ≥ 10 MHz is necessary to achieve a crosstalk error rate below 1%",
+      "location": "p.3–4, Eq. (2)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed: 0.99 %."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Based on the range of A3P derived from the tight-binding method, [17] we adopt a HF coupling difference of ∆A = 300 MHz",
+      "location": "p.4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.4",
+        "C-003"
+      ],
+      "summary": "The source's supplement, where a 3P range would be, was not reachable; its main text treats 1P and 2P."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The estimated maximum of 30 qubits represents an upper bound for addressability solely provided via the randomness of HF.",
+      "location": "p.4, Eq. (3)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Eq. (1), Eq. (3), p.4"
+      ],
+      "summary": "Eq. (3) gives each cluster three frequency slots though Eq. (1) gives eight ESR lines, and it is not a bound."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the probability of forming a 3P cluster can be tuned to above 70% by optimizing the STM lithographic window, while clusters with fewer than two or more than three phosphorus atoms occur extremely rarely",
+      "location": "p.4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The source's simulated 3 × 3 window at 150 °C gives 0.73."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "this number is readily achievable in practice for two reasons. Firstly, Eq. (2) is derived for rectangular pulses; employing a Gaussian pulse allows crosstalk to be suppressed … Secondly, the HF Stark coefficient can be varied from 1.0 MHz/(MV m−1) to 11.2 MHz/(MV m−1)",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: p.4",
+        "C-001",
+        "C-008"
+      ],
+      "summary": "The tools exist, but the Stark range is for engineered 2P molecules and no array-level estimate is given."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the micromagnets (especially their corners) can be largely ensured to have no spatial overlap with these structures, thereby preventing the induction of surface irregularities in the micromagnets",
+      "location": "p.5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The stated geometry makes overlap unlikely; it is a design argument."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the data qubits are nuclear spin qubits, while the electron spins are used only as ancilla qubits. Consequently, the impact of electron spin dephasing on the nuclear spin data qubits is indirect and mitigated.",
+      "location": "p.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.2, p.5",
+        "C-011"
+      ],
+      "summary": "Holds for idle nuclear memory; electron-mediated gates are not evaluated."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "we can mitigate the negative impact of introducing magnetic field gradients on spin qubits by combining with dynamical decoupling techniques",
+      "location": "p.6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-014"
+      ],
+      "summary": "The technique is real for idle qubits, but one of its two citations is unrelated."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We may use AΣ = 654 MHz as the median for estimation, which corresponds to a magnetic field shift of ∆B0 = AΣ /γe ≈ 23.4 mT.",
+      "location": "p.6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.6"
+      ],
+      "summary": "The conversion is right; 654 MHz is the midrange, not a median."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "a magnetic field gradient of approximately 0.45 mT/nm is required to achieve a 654 MHz Larmor frequency shift between adjacent units",
+      "location": "p.6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [],
+      "summary": "Arithmetic and spacing check."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "this magnetic field gradient can shift the Larmor frequency between different columns within the same cluster group by approximately 163.5 MHz",
+      "location": "p.6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [],
+      "summary": "Recomputed: 163.6 MHz for electrons."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "To overcome this problem, we propose introducing on-chip micromagnets that generate a magnetic field gradient … shifting the resonant frequency of each electron or nucleus confined to the cluster according to its position.",
+      "location": "p.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.2, p.3, p.5–7",
+        "C-007"
+      ],
+      "summary": "Position shifts act mainly on electrons between columns; nuclear shifts are about 0.1 MHz per column and little differs within a column."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "significant magnetic field gradients are predominantly generated at the corners of the micromagnets",
+      "location": "p.7, Fig. 2c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reproduced by independent calculation."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the gradient of By along the y-direction is negligible in our proposed architecture (see Supplementary information for details)",
+      "location": "p.7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Confirmed by symmetry and recalculation, without the missing supplement."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the effective magnetic field gradient range increases monotonically with L, W , and T , albeit with diminishing growth rates",
+      "location": "p.7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a–c"
+      ],
+      "summary": "L and W saturate rather than grow monotonically; the trend in T holds."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The dependence of this lateral range on the micromagnet length (L), width (W ), thickness (T ), and gap (G) is examined for panels (a), (b), (c), and (d), respectively.",
+      "location": "Fig. 3 caption (the plotted ranges)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c, Fig. 3, p.7–8, p.10"
+      ],
+      "summary": "Fig. 3 shows about 430 nm at the default geometry, nearly twice the 222 nm in the text, Fig. 2c and a recalculation."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the dependence on G is non-monotonic: the range first increases and then decreases, reaching a maximum at G = 0.2 µm",
+      "location": "p.7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d, p.7",
+        "C-005"
+      ],
+      "summary": "A recalculation gives the 0.2 µm optimum, but the paper's own Fig. 3d peaks near 0.32 µm."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "These parameters yield an effective gradient range of approximately 222 nm along the x-axis",
+      "location": "p.7–8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c, p.7"
+      ],
+      "summary": "Reproduced independently for the idealized, uniformly magnetized model."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "simulations demonstrate that a lateral range of 231 nm is attained on the qubit plane, within which the magnetic field gradient reaches a minimum of 0.45 mT/nm",
+      "location": "p.10, Conclusion",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: p.7–8, p.10"
+      ],
+      "summary": "The conclusion's 231 nm conflicts with 222 nm in the body."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the number of addressable spin qubits can be further enhanced by increasing the thickness of the micromagnets",
+      "location": "p.8",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "The trend is reproduced for the ideal model."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Through micromagnetic simulations to optimize micromagnet geometry",
+      "location": "abstract; p.6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.6, p.9",
+        "C-005",
+        "C-009"
+      ],
+      "summary": "The calculations are analytic uniform-magnetization magnetostatics, not micromagnetics."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "a cobalt micromagnet with measured dimensions: L = 1.216(1) µm, W = 0.811(13) µm, G = 0.280(7) µm, and a deposited thickness of 100 nm",
+      "location": "Fig. 4 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The SEM image is consistent with the quoted dimensions."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "held at 8000 mT for 5 minutes at room temperature to ensure that the Co micromagnet magnetization is fully saturated",
+      "location": "p.8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The field is far above the shape anisotropy; remanence is a separate question."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "NV centers were located approximately 350 nm above the Co micromagnet to avoid fluorescence quenching induced by large stray fields",
+      "location": "p.8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.8, Fig. 4"
+      ],
+      "summary": "The height is uncalibrated and the stated range and simulated fields do not fit together."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "We obtained all three magnetic field components (Bx , By , and Bz ) using the method reported in Ref. [40]",
+      "location": "p.9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.9, Fig. 4"
+      ],
+      "summary": "Raw data and reconstruction inputs are not given."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "these results using bilinear interpolation are in general agreement with micromagnetic simulations, as shown in Fig. 4(b)",
+      "location": "p.9; also conclusion \"Measurements of the micromagnets are in general agreement with simulation results\"",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b–d"
+      ],
+      "summary": "Measured fields are about 30 to 40 times smaller than simulated, and the Bz panels have opposite signs."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "we can indirectly infer that the magnetic field distribution at the qubit location is also generally consistent with the simulation results",
+      "location": "p.9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 4, p.9"
+      ],
+      "summary": "Taken at face value, the measured fields imply a qubit-plane gradient far below the design threshold."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the experimental results exhibit a non-ideal local distribution and a smaller strength of the stray magnetic field, which may be attributed to the following factors",
+      "location": "p.9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.9",
+        "C-005",
+        "C-009",
+        "C-017"
+      ],
+      "summary": "No cause is tested, and the named ones are not shown able to give a thirtyfold shortfall."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "These inhomogeneity-inducing factors affect the addressability to a certain extent, since the strength of the magnetic field gradient at certain positions may fail to meet the design specifications.",
+      "location": "p.9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 4, p.9"
+      ],
+      "summary": "The stated limitation greatly understates what the measured amplitudes imply."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the micromagnets enable a broader addressable frequency range compared to the addressing scheme based solely on variations in hyperfine (HF) interactions",
+      "location": "abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 2, p.6"
+      ],
+      "summary": "An ideal micromagnet would add gigahertz of ESR spread; this is a design result, not a measurement."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "facilitating the integration of over 120 atomic spin qubits",
+      "location": "abstract; p.8 \"independent addressability of over 120 phosphorus atoms\"; conclusion \"addressability of over 120 qubits\"",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "A-05"
+      ],
+      "basis": [
+        "paper: p.6–8",
+        "C-018"
+      ],
+      "summary": "About 120 atoms fit geometrically in the simulated region; no frequency analysis shows they can be addressed independently."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "enabling frequency multiplexing with a single microwave antenna, which greatly reduces the overhead of fan-out addressing lines",
+      "location": "abstract; p.8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-02"
+      ],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: p.8",
+        "C-007"
+      ],
+      "summary": "Single-antenna driving is established at small scale; its use across this multi-GHz array is not analysed."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This design is further validated via magnetic measurements, which generally align with our micromagnetic simulations.",
+      "location": "abstract; p.10",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "The paper's own data do not validate the design; they fall short of it by more than an order of magnitude."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "These results establish a critical foundation for the development of scalable silicon quantum computing with atomic qubits.",
+      "location": "abstract; p.10",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.10"
+      ],
+      "summary": "Too vague to test, and the validation it leans on fails."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "it would be feasible to realize a scalable, fault-tolerant quantum computer integrating millions of qubits",
+      "location": "p.8",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.8"
+      ],
+      "summary": "An outlook statement with no analysis behind it."
+    }
+  ]
+}

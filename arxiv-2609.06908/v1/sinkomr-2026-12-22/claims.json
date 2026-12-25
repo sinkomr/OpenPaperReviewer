@@ -1,0 +1,784 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "This architecture allows the reference library to expand without retraining existing models.",
+      "location": "Introduction, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1",
+        "paper: Methods 3.3"
+      ],
+      "summary": "True by construction."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "because the phase-specific models are independent, GALAXI can expand to large reference libraries without retraining existing models",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1",
+        "paper: Methods 3.3"
+      ],
+      "summary": "True by construction of independent classifiers."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "a shared classifier must learn features that distinguish many classes simultaneously, which can limit specialization and lead to suboptimal representations for individual classes",
+      "location": "Introduction, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3",
+        "C-011",
+        "C-012"
+      ],
+      "summary": "Motivation rests on unread image-domain citations; no XRD ablation."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "This demonstrates that mask-modulated attention helps the CNN focus on informative diffraction peaks rather than treating the entire angular range equally",
+      "location": "Note S3.5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Note S3.5",
+        "paper: Table S1.3"
+      ],
+      "summary": "The ablation changes training range and attention together."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Each phase-specific model is relatively lightweight, containing approximately 0.46 million trainable parameters and occupying 1.83 MB of disk space.",
+      "location": "Public models, p. 17",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods 3.2",
+        "paper: Fig. S17",
+        "paper: Fig. S1"
+      ],
+      "summary": "Stated architecture gives about 0.11 M parameters, not 0.46 M."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The uniform peak-shift range (±0.30°) sits at a clear F1 peak (micro-F1 = 0.770), degrading on either side",
+      "location": "Note S3.2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S1.1"
+      ],
+      "summary": "Matches Table S1.1."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Under- or over-tuning any of these stages sharply degraded validation performance even when simulated-pattern accuracy remained high",
+      "location": "Note S3.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S1.2"
+      ],
+      "summary": "Several off-baseline settings match or beat the frozen values."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we use a held-out set of 130 experimental patterns spanning 15 phases",
+      "location": "Test Cases, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods 8.3",
+        "paper: Fig. 2a"
+      ],
+      "summary": "24 of 130 patterns are numerically derived."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the CNN screening stage achieves a micro-F1 score of 0.304 on the pristine test set, with high recall (0.975) but low precision (0.180)",
+      "location": "Pristine samples, p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 6a, S11"
+      ],
+      "summary": "Consistent with Figs. 6a and S11."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "On a curated set of experimental patterns, GALAXI identifies the correct phases with a micro-F1 score of 0.935",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7",
+        "paper: Fig. S2",
+        "paper: Fig. 6a",
+        "paper: Fig. S11",
+        "paper: Methods 6"
+      ],
+      "summary": "Holds approximately; Fig. S2 per-class precisions cap the pooled value near 0.930, and no uncertainty is given."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "GALAXI pipeline achieving micro-F1 scores of 0.963, 0.941, 0.941, and 0.875 for patterns containing one, two, three, and four phases",
+      "location": "Pristine samples, p. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S2"
+      ],
+      "summary": "Matches Fig. S2."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "reaching 67.2% top-k accuracy at k ≈ 10, compared with 39.3% for XCA, the strongest baseline, and 24.6–32.8% for the remaining methods",
+      "location": "Pristine samples, p. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Matches Fig. 3a."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "achieving 82.0% top-15 accuracy compared with 32.8–47.5% for the other methods",
+      "location": "Introduction, p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Two baselines lie below the stated lower bound in Fig. 3a."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "outperforming classical search-match and prior deep-learning models",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: p. 28",
+        "paper: Fig. 3",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Comparison is against truncated or single-label baselines without matched training or tuning."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "For GALAXI, these top-15 scores are slightly below its native threshold-based performance",
+      "location": "Pristine samples, p. 9",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: Fig. S2"
+      ],
+      "summary": "Two-phase top-15 score exceeds the native one."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "Their diagnostic peaks were heavily obscured by other phases",
+      "location": "Pristine samples, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8"
+      ],
+      "summary": "The missing phases are not hidden by overlap; they are absent, and unlisted MnO lines appear."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "the CNN identifies Fe3O4 with high confidence (probability 0.999), but DARA removes it because its reflections overlap with those of Fe2O3",
+      "location": "Pristine samples, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S9"
+      ],
+      "summary": "Overlap is visible in Fig. S9."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "DARA retains both because including LiTiO2 gives a better profile fit than just Li2TiO3 alone",
+      "location": "Pristine samples, p. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S10",
+        "C-010"
+      ],
+      "summary": "Consistent with Fig. S10 and known refinement behaviour."
+    },
+    {
+      "id": "B-12",
+      "group": "B",
+      "text": "This behavior is a consequence of the modification used here to keep the combinatorial search tractable.",
+      "location": "Discussion, p. 18",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 18",
+        "paper: Methods 4",
+        "C-003"
+      ],
+      "summary": "No ablation of the modification."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The method remains robust to common experimental artifacts, including low impurity phase fractions, small crystallite size, peak shifts, sample displacement",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: p. 11",
+        "paper: p. 18"
+      ],
+      "summary": "Shown only as CNN sensitivity within about the training range on a few compounds."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The method remains robust to common experimental artifacts, including … texture",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: abstract",
+        "paper: p. 11",
+        "paper: p. 18",
+        "paper: Fig. S5"
+      ],
+      "summary": "Fails for strong texture, as the paper's own body states."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "TiO2 (anatase) and Fe3O4 remain confidently detected by GALAXI across the entire 20-to-1 wt% range, while Mn3O4 is the only phase whose probability degrades",
+      "location": "Impurities, p. 10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Matches Fig. 4a."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Raw CNN probability for the correct phase remains above 0.999 through a 0.3° shift for all three phases tested",
+      "location": "Impurities, p. 10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "Matches Fig. 4b."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the raw CNN probability for both phases remains > 0.99 up to a displacement of 0.75 mm",
+      "location": "Impurities, p. 11",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "Matches Fig. 4c."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "On a small set of single-phase samples that were subjected to ball milling … GALAXI achieves a micro-F1 score of 0.889",
+      "location": "Impurities, p. 11",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 11",
+        "paper: Fig. 2a"
+      ],
+      "summary": "Very small set, pipeline unstated, broadening unquantified."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "These results show that GALAXI can become unreliable when strong preferred orientation produces intensity distributions that differ substantially from the randomly oriented powder patterns",
+      "location": "Impurities, p. 11",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S5"
+      ],
+      "summary": "Shown by Fig. S5."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "performs well when applied to time-resolved in-situ XRD data from solid-state reactions",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b",
+        "paper: Fig. S6",
+        "paper: Fig. S7",
+        "C-004"
+      ],
+      "summary": "Plausible qualitative sequences, not validated, with unflagged failures."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "evaluates combinations of these phases against the full diffraction pattern to determine the final phase assignments and quantitative weight fractions",
+      "location": "Workflow, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b",
+        "paper: Fig. S6",
+        "paper: Methods 8.3"
+      ],
+      "summary": "Fractions unvalidated; element balance fails at some temperatures."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Our models indicate that Bi2O3 and Fe2O3 persist up to ~475 °C, after which a Bi-rich intermediate phase forms.",
+      "location": "In-situ, p. 12",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "Intermediate onset is right; precursors persist well beyond 475 C."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "These results are in good agreement with the reaction pathway independently reported in the literature for BiFeO3",
+      "location": "In-situ, p. 12",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "Sequence matches the cited route; isostructural gamma-Bi2O3 not excluded."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "with a weight fraction rising from 11.8% at 625 °C to 47.8% by 800 °C",
+      "location": "In-situ, p. 12",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "Figure shows about 54 %, not 47.8 %."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "This is a transient artifact of severe peak overlap between Fe2O3 and the emerging Bi25FeO39 phase at that temperature",
+      "location": "In-situ, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b",
+        "paper: p. 12"
+      ],
+      "summary": "Artifact yes; cause untested and a second bad point unmentioned."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The general pathways in both reactions are correctly resolved",
+      "location": "In-situ, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. S6, S7"
+      ],
+      "summary": "General trend plausible; correctness not independently checked."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "small amounts of the CaTiO3/Ca4Ti3O10 intermediates formed during the latter reaction, consistent with pathways reported in the literature",
+      "location": "In-situ, p. 12",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 12",
+        "C-006"
+      ],
+      "summary": "The cited support could not be read."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "decreasing only slightly from 0.947 at 21 phases to 0.935 at 365 phases",
+      "location": "Scaling, p. 14",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6a"
+      ],
+      "summary": "Matches Fig. 6a."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the total computational cost increases only modestly, from 5.1 to 24.5 s per pattern. In contrast … from 15.4 to 862.4 s per pattern",
+      "location": "Scaling, p. 14",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b"
+      ],
+      "summary": "Matches Fig. 6b."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "CNNs + DARA maintain high precision (0.941–0.966) and recall (0.928–0.929)",
+      "location": "Scaling, p. 14",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S11"
+      ],
+      "summary": "Plotted values fall outside the stated ranges."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Having established that GALAXI can scale to large reference catalogs without retraining existing models",
+      "location": "Public models, p. 16",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: Fig. S11",
+        "paper: Fig. S12",
+        "paper: p. 16"
+      ],
+      "summary": "Scaling is shown to 365 phases only."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "This modular architecture enables us to train classifiers for 64,594 structures from the Crystallography Open Database",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 7, S13"
+      ],
+      "summary": "Statistics of the trained library are shown."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "deploy them through a public web interface at https://galaxi-xrd.com",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: abstract"
+      ],
+      "summary": "The site could not be reached in this review."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "All code used in this manuscript is available at https://github.com/Szymanski-Group/galaxi. This repository also includes the experimental XRD patterns used for testing.",
+      "location": "Code and Data Availability, p. 19",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 19"
+      ],
+      "summary": "Repositories not accessible in this review."
+    }
+  ]
+}

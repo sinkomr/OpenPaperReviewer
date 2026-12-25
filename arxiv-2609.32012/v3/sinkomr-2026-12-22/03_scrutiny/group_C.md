@@ -1,0 +1,241 @@
+### C-01: Spontaneous Hall signal
+
+**Check.** The 1.8 K loop has nonzero ρyx at H = 0 (about ±0.18 µΩ cm); the 6 K trace passes through zero.
+
+- **Headline:** no
+- **Verdict:** Supported
+- **Severity:** none
+- **Confidence:** Medium
+- **Summary:** The 1.8 K loop has nonzero ρyx at H = 0 (about ±0.18 µΩ cm); the 6 K trace passes through zero.
+
+### C-02: Hall loop decoupled from magnetisation
+
+**Check.** Fig. 2e at 1.8 K passes through the origin while Fig. 3c shows a remanent Hall signal; different crystals or field histories are not excluded.
+
+- **Headline:** no
+- **Verdict:** Supported
+- **Severity:** none
+- **Confidence:** Medium
+- **Summary:** Fig. 2e at 1.8 K passes through the origin while Fig. 3c shows a remanent Hall signal; different crystals or field histories are not excluded.
+
+### C-03: Multiband origin excluded
+
+**Claim (verbatim).** "the linear ρyx at T = 100 K (shown in Fig. S3b of Supplementary Material Sec. 3) rules out a multi-band origin" (Results, p.5)
+
+**Internal evidence.** Multiband Hall nonlinearity scales with µB; mobilities at 100 K differ from those at 1.8 K (ρ falls from about 80 to 57 µΩ cm), and magnetic order and any Kondo reconstruction intervene. A linear trace also follows for two bands when µB ≪ 1.
+
+**Literature.** Standard two-band Drude result; no source opened.
+
+**Alternatives.** Temperature-dependent two-band Hall response.
+
+**Standard practice.** Two-band analysis of ρxx(H) and ρyx(H) at the temperatures used.
+
+**Strongest reading.** The 100 K response is linear to 14 T.
+
+- **Headline:** no
+- **Verdict:** Unsupported
+- **Severity:** Major
+- **Confidence:** High
+- **Basis:** paper: Fig. S3b, Fig. 1d
+- **Would settle it:** Joint two-band fit, or Hall data on LaGaGe at 1.8 K.
+- **Summary:** Linearity at 100 K says nothing about carrier mobilities and reconstruction at 1.8–30 K.
+
+### C-04: Value of the AHC
+
+**Claim (verbatim).** "This yields σxy A ≃ 500 Ω−1 cm−1 at T = 1.8 K, placing it firmly within the intrinsic regime of AHC." (Results, p.6)
+
+**Internal evidence.** Recomputed: ρyx ≈ 1.35 µΩ cm and ρxx ≈ 57 µΩ cm at saturation give σxy ≈ 415–430 Ω⁻¹cm⁻¹; the inset shows the data bending below the fit line between 0.3 and 8 T. The magnitude alone does not identify a mechanism.
+
+**Literature.** C-003 reports 446 Ω⁻¹cm⁻¹ for CeGaGe at 2 K.
+
+**Alternatives.** Field-dependent ρxx or multiband terms bend σxy(H).
+
+**Standard practice.** P-8 and P-4: fit-window range and geometric-factor error.
+
+**Strongest reading.** σA is 400–500 Ω⁻¹cm⁻¹ at 1.8 K, with geometry uncertainty not stated.
+
+- **Headline:** no
+- **Verdict:** Partially Supported
+- **Severity:** Minor
+- **Confidence:** Medium
+- **Basis:** paper: Fig. 3c
+- **Would settle it:** Fit using ρyx = R0H + Rs M with measured M.
+- **Summary:** About 500 follows from the 9–14 T fit; the saturation-field value is about 430 and no uncertainty is given.
+
+### C-05: Plateau of the extracted intercept
+
+**Check.** As an extracted intercept, the plateau to 7 K and fall above it are what Fig. 4a shows.
+
+- **Headline:** no
+- **Verdict:** Supported
+- **Severity:** none
+- **Confidence:** Medium
+- **Summary:** As an extracted intercept, the plateau to 7 K and fall above it are what Fig. 4a shows.
+
+### C-06: Crossover tracks Kondo coherence
+
+**Claim (verbatim).** "This crossover tracks the onset of Kondo coherence rather than the magnetic ordering, which occurs at TN = 4.7 K." (Abstract)
+
+**Internal evidence.** The intercept of a 9–14 T line equals the anomalous term only if M is saturated there. M was measured only to 7 T; Fig. 2e shows M at 7 T falling from about 1.71 µB (≤3 K) to 1.45 (10 K), 0.9 (20 K) and 0.6 (30 K). Where M is linear in H, the intercept vanishes for any coefficient. Review estimate (methods, Topic 2): a fixed coefficient times a mean-field model M gives apparent intercepts of 0.99 at 5 K, 0.91 at 8 K, 0.80 at 10 K, 0.27 at 20 K and 0.09 at 30 K of the low-T value. Fig. 4a gives about 1.0 below 7 K and about 0.1 at 30 K.
+
+**Literature.** C-007 warns that extrapolated anomalous Hall signals become hard to interpret with strong magnetic fluctuations. C-003 extracts the AHE using M.
+
+**Alternatives.** Zeeman polarisation alone, set by T relative to the exchange-enhanced polarising field. Not excluded; no σA/M analysis is shown. TK is not measured independently (B-07).
+
+**Standard practice.** P-14: ρyx = R0H + Rs M(H,T).
+
+**Strongest reading.** The 9–14 T intercept drops above about 7 K.
+
+- **Headline:** yes
+- **Verdict:** Unsupported
+- **Severity:** Critical
+- **Confidence:** High
+- **Basis:** paper: Figs. 2e, 4a; C-007
+- **Would settle it:** Refit every isotherm with measured M(H,T) and plot Rs, or σA/M, against T.
+- **Summary:** The fall above 7 K is what the extrapolation gives when magnetisation is no longer saturated, with no change in AHC mechanism.
+
+### C-07: Not extrinsic scattering
+
+**Claim (verbatim).** "this identifies the AHC as an intrinsic, Berry-curvature-driven contribution generated by Kondo hybridization, rather than a consequence of extrinsic scattering" (Abstract; Results p.6)
+
+**Internal evidence.** σxx spans 1.62–1.77×10⁴ Ω⁻¹cm⁻¹ on the plateau (about 9%). A σA ∝ σxx term would change 500 by about 45, against scatter near 10, so dominant skew scattering is disfavoured if scattering type is unchanged. σxx is varied by temperature, which also changes scatterer type.
+
+**Literature.** C-006: in the good-metal regime σxy is insensitive to σxx, suggesting that the scattering-independent mechanisms, intrinsic and side jump, dominate.
+
+**Alternatives.** Side jump.
+
+**Standard practice.** P-15: disorder series, or an estimate of the side-jump size.
+
+**Strongest reading.** The low-temperature AHC is mainly scattering-rate independent (intrinsic or side jump).
+
+- **Headline:** yes
+- **Verdict:** Partially Supported
+- **Severity:** Major
+- **Confidence:** High
+- **Basis:** paper: Fig. 4a; C-006
+- **Would settle it:** Samples with different residual resistivity.
+- **Summary:** σxx independence disfavours skew scattering but cannot separate intrinsic from side jump, over under 10% change in σxx.
+
+### C-08: Not dynamic scalar spin chirality
+
+**Claim (verbatim).** "rather than a consequence of extrinsic scattering or dynamic scalar spin chirality." (Abstract)
+
+**Internal evidence.** Results p.6–7: "its contribution in CeGaGe remains experimentally unverified" and "this mechanism can not be excluded".
+
+**Literature.** Not needed.
+
+**Alternatives.** Scalar-chirality fluctuations in the paramagnetic state.
+
+**Standard practice.** P-10.
+
+**Strongest reading.** The authors favour a Kondo interpretation; no test separates the two. The favouring rests on C-06, which is not established.
+
+- **Headline:** yes
+- **Verdict:** Unsupported
+- **Severity:** Critical
+- **Confidence:** High
+- **Basis:** paper: Results p.6–7
+- **Would settle it:** Neutron measurement of spin chirality fluctuations, or field-angle tests.
+- **Summary:** No test excludes it, and the body itself says it cannot be excluded and remains experimentally unverified.
+
+### C-09: Calculation identifies Kondo-generated Berry curvature
+
+**Claim (verbatim).** "Together with first-principles calculations for the P 43 structure, this identifies the AHC as an intrinsic, Berry-curvature-driven contribution generated by Kondo hybridization" (Abstract)
+
+**Internal evidence.** Fig. S5: σxy ≈ 0 at EF, with a peak near 165 Ω⁻¹cm⁻¹ about 2.3 eV above EF. SM Sec. V: "it occurs away from the Fermi level". The calculation is paramagnetic with 4f as core states, so it cannot show Kondo hybridization.
+
+**Literature.** C-003 obtains 467 Ω⁻¹cm⁻¹ for ferromagnetically ordered CeGaGe (I41md) by conventional DFT, so a first-principles value near experiment needs no Kondo term.
+
+**Alternatives.** Zeeman-split conduction bands give an intrinsic AHC without Kondo hybridization.
+
+**Standard practice.** P-16.
+
+**Strongest reading.** An intrinsic contribution is plausible; its origin is open.
+
+- **Headline:** yes
+- **Verdict:** Unsupported
+- **Severity:** Critical
+- **Confidence:** High
+- **Basis:** paper: Fig. S5, SM Sec. V; C-003
+- **Would settle it:** Spin-polarised DFT AHC for P43 at the measured moment.
+- **Summary:** The first-principles AHC has 4f in the core, no Kondo physics, and is near zero at EF, so it identifies nothing.
+
+### C-10: 4f bands required by DFT shortfall
+
+**Claim (verbatim).** "The maximum absolute value of AHC obtained from these calculations was close to 160 Ω−1 cm−1 , much smaller than the experimental values at low temperatures" (Results, p.7)
+
+**Internal evidence.** For a paramagnetic calculation with time-reversal symmetry, the antisymmetric linear Hall conductivity is zero by Onsager symmetry at every energy (SM Sec. VII itself says only a second-order effect exists). Fig. S5 nevertheless shows peaks of ±30 to −165 Ω⁻¹cm⁻¹. Either a field or moment was applied and is not stated, or the peaks are numerical. Either way the comparison with experiment does not test 4f involvement.
+
+**Literature.** C-003: ferromagnetic CeGaGe DFT gives 467 Ω⁻¹cm⁻¹.
+
+**Alternatives.** Missing exchange splitting explains the shortfall.
+
+**Standard practice.** P-16.
+
+**Strongest reading.** The paper's calculation does not reproduce the measured AHC.
+
+- **Headline:** no
+- **Verdict:** Unsupported
+- **Severity:** Major
+- **Confidence:** High
+- **Basis:** paper: Fig. S5, SM Secs. V and VII; C-003
+- **Would settle it:** State the TRS-breaking term used, or recompute with spin polarisation.
+- **Summary:** The 160 value is at 2.3 eV from EF, from a nominally time-reversal-symmetric calculation where σxy should vanish.
+
+### C-11: Hall angle and conductivity regime
+
+**Check.** Recomputed atan(500/17700) = 1.62°.
+
+- **Headline:** no
+- **Verdict:** Supported
+- **Severity:** none
+- **Confidence:** High
+- **Summary:** Recomputed atan(500/17700) = 1.62°.
+
+### C-12: Comparison supports large Berry curvature
+
+**Claim (verbatim).** "A comparison of the anomalous Hall conductivity for CeGaGe with other correlated topologically non-trivial (Fig. 4b) reinforces the origin of large Berry curvature" (Results, p.6)
+
+**Internal evidence.** CeGaGe sits at the low end of the plotted range in σxx and mid-range in σA.
+
+**Literature.** Not opened.
+
+**Alternatives.** Any mechanism gives a value somewhere on the plot.
+
+**Standard practice.** A stated scaling test.
+
+**Strongest reading.** CeGaGe's AHC is comparable with other Ce compounds.
+
+- **Headline:** no
+- **Verdict:** Unsupported
+- **Severity:** Minor
+- **Confidence:** Medium
+- **Basis:** paper: Fig. 4b
+- **Would settle it:** Drop, or compare with stated criteria.
+- **Summary:** A scatter of values from other compounds does not test the origin of this one.
+
+### C-13: Magnetoresistance features
+
+**Check.** Fig. 3b shows hysteresis at 1.8 and 3 K and none at 6 K.
+
+- **Headline:** no
+- **Verdict:** Supported
+- **Severity:** none
+- **Confidence:** High
+- **Summary:** Fig. 3b shows hysteresis at 1.8 and 3 K and none at 6 K.
+
+### C-14: Spontaneous Hall mechanism left open
+
+**Check.** The statement of what remains undetermined follows from the data shown.
+
+- **Headline:** no
+- **Verdict:** Supported
+- **Severity:** none
+- **Confidence:** Medium
+- **Summary:** The statement of what remains undetermined follows from the data shown.
+
+## Group C summary
+
+- Verdicts: 6 Supported, 2 Partially Supported, 6 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Claims that other groups depend on: C-06, C-09
+- Registry changes made in this phase: none
