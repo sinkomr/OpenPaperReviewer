@@ -1,0 +1,958 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The SiC membrane is 120 nm thick, suspended between doped Si contacts, and enables uniform Joule heating of the central region up to ∼1200 K when a dc current is applied.",
+      "location": "Methods, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods"
+      ],
+      "summary": "Instrument description; uniformity is the maker's specification, not shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The temperature of the membrane was calibrated against the applied electrical current by the manufacturer [7].",
+      "location": "Methods, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Ref. [7] uses a pre-calibrated membrane with a blackbody cross-check; accuracy is not quoted here."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "High-power illumination induces photodoping in the absence of hBN encapsulation, precluding PL measurements on this sample.",
+      "location": "Fig. 1 caption, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1 caption",
+        "C-003"
+      ],
+      "summary": "No bare-WS2 PL or before/after spectra are shown; [14] studied Mo-based monolayers."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Encapsulation of the TMD monolayer between hexagonal boron nitride (hBN) layers suppresses this photodoping effect [14]",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "[14] shows suppression for MoSe2 on an hBN substrate, not for hBN encapsulation of WS2."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The hBN-encapsulated sample allows simultaneous Raman and PL measurements under identical laser conditions, since hBN encapsulation suppresses the photodoping",
+      "location": "Results, p. 4; Fig. 2 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods, p. 2"
+      ],
+      "summary": "Methods give ~1 mW for Raman and ≲10 µW for PL, a hundredfold difference."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the out-of-plane A1g Raman mode shifts linearly with temperature above 100 K",
+      "location": "Abstract; Conclusion",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Bare data start at 298 K; encapsulated has no points from 373 to 923 K; residuals are structured."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "a slope of −0.0138 cm−1 /K in non-encapsulated WS2 (fitted over 298–1223 K)",
+      "location": "Abstract; p. 3, Eq. (1)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Refit of the digitized points gives −0.01382 ± 0.00022 cm−1/K."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "a measurably smaller slope of −0.0121 cm−1 /K in an hBN-encapsulated sample (fitted over 100–1273 K)",
+      "location": "Abstract; p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Refit (T ≥ 150 K) gives −0.01214 ± 0.00016 cm−1/K."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the same dataset analysed with the anti-Stokes A1g line included gives −0.0134 cm−1 /K [7]",
+      "location": "Results, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "[7] quotes −0.0134 cm−1/K, but its text does not show the anti-Stokes analysis or identify the dataset."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the two configurations measured here were acquired on the same platform with identical excitation and fitting procedures, making the difference between them, quantified below, a controlled comparison.",
+      "location": "Results, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods, p. 2",
+        "paper: Fig. 2c"
+      ],
+      "summary": "Two different membrane chips, one sample each, different temperature sampling."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "restricting the encapsulated fit to T ≥ 298 K, so that it too rests on the micro-heater calibration only, gives −0.0121 cm−1 /K, unchanged within the fit uncertainty.",
+      "location": "Results, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Refit gives −0.01213 ± 0.00022 cm−1/K."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "using one sample’s slope to read the other’s temperature leaves a systematic error of 12%, or ∼120 K at 1000 K.",
+      "location": "Discussion, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2c, Eq. (1)"
+      ],
+      "summary": "The ~120 K figure assumes a 0 K anchor; a room-temperature anchor gives about 85–100 K, a whole-calibration transfer about 240 K."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "A Raman calibration obtained on a bare monolayer therefore cannot be carried over to an encapsulated heterostructure without re-calibration.",
+      "location": "Discussion, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "These two samples differ in offset (~1.6 cm−1) and slope, so one calibration does not serve both."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "including a quadratic term changes the fitted frequency by at most 0.4 cm−1 out of a total excursion of 12.5 cm−1 , so a single linear calibration is retained",
+      "location": "Discussion, p. 9",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Reproduced (0.44 cm−1 for bare), but that is about 30 K, more than the quoted thermometer uncertainties."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "Reported first-order coefficients for the A1g mode span −0.006 to −0.0149 cm−1 /K across studies [12]",
+      "location": "Results, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "[12] states that minimum and maximum."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "those authors restricted their quantitative analysis of this mode to below 380 K, above which strain from wrinkling of the monolayer on the substrate distorted the response [12].",
+      "location": "Results, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "[12] offers wrinkling as a possible explanation, not an established cause."
+    },
+    {
+      "id": "B-12",
+      "group": "B",
+      "text": "indicating that the underlying phonon-softening mechanism is intrinsic to the WS2 lattice regardless of encapsulation",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2c",
+        "C-002"
+      ],
+      "summary": "Both samples soften with temperature, as anharmonicity and expansion predict."
+    },
+    {
+      "id": "B-13",
+      "group": "B",
+      "text": "This difference is in the direction expected if the hBN layers mechanically constrain the monolayer",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "No strain measurement; the paper says the test is left for future work."
+    },
+    {
+      "id": "B-14",
+      "group": "B",
+      "text": "The overall Raman signal is weaker than for the non-encapsulated sample.",
+      "location": "Results, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a,b"
+      ],
+      "summary": "Fig. 2b shows larger counts (scale to 3000) than Fig. 2a (~340); no normalization or integration time is given."
+    },
+    {
+      "id": "B-15",
+      "group": "B",
+      "text": "This redistribution is consistent with a change in resonance condition.",
+      "location": "Results, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "paper: SI S7 not available"
+      ],
+      "summary": "The analysis and the B-exciton position are in the missing supplement."
+    },
+    {
+      "id": "B-16",
+      "group": "B",
+      "text": "its position can be determined unambiguously at every temperature.",
+      "location": "Results, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "paper: Fig. 2c"
+      ],
+      "summary": "The paper itself reports gaps in the encapsulated A1g positions at intermediate temperatures."
+    },
+    {
+      "id": "B-17",
+      "group": "B",
+      "text": "the Raman shift is too weakly temperature-dependent to resolve below ∼100 K.",
+      "location": "Discussion, p. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Encapsulated points are flat or non-monotonic below about 100 K."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the neutral-exciton XA0 emission redshifts continuously with temperature",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Fitted E0 falls monotonically from 2.052 eV to 1.648 eV."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The data are excellently described by the Pässler model [26, 27]",
+      "location": "Results, p. 7; Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b, Eq. (2)"
+      ],
+      "summary": "Residuals are systematic, from −14 to +13 meV over long runs and +22 meV at 1273 K."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "E0 (0) = 2.0491 ± 0.0036 eV, α = (3.741 ± 0.069) × 10−4 eV/K, Θ = 280.1 ± 28.8 K, p = 4.04 ± 2.23",
+      "location": "Results, p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The printed parameters reproduce the plotted curve."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "These are consistent with previously reported values for encapsulated WS2 [7]",
+      "location": "Results, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "C-001",
+        "paper: p. 7"
+      ],
+      "summary": "[7] used literature parameters (α 3.47e-4, Θ 200.89 K, p 2.35) that differ by up to about 4σ, though the curves lie within ~14 meV."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "both the Pässler and O’Donnell–Chen models reproduce the data equivalently well, while the Varshni model underestimates the curvature at low temperature.",
+      "location": "Results, p. 7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7",
+        "paper: SI S3 not available"
+      ],
+      "summary": "Evidence is only in the missing supplement."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The inversion of Eq. (2) allows the temperature to be read directly from the measured E0 , providing a model-based, contact-free thermometer",
+      "location": "Results, p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "C-001"
+      ],
+      "summary": "Calibrated on one sample and one thermal history, not validated, and without sensitivity below about 40 K."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The practical lower limit of this PL thermometer is set by the spectral resolution of the detection system.",
+      "location": "Results, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7"
+      ],
+      "summary": "No resolution is given and no limit is derived."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "The root-mean-square deviation of the Pässler fit residuals is 7.9 meV, corresponding to a temperature uncertainty of ∼ 21 K in the high-temperature (linear) regime",
+      "location": "Results, p. 7; Conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3b, Eq. (2)"
+      ],
+      "summary": "It is an in-sample rms; local errors reach ~35 K over hundreds of kelvin and ~60 K at 1273 K."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "emission broadens monotonically with temperature, the total Voigt FWHM increasing from ∼5.3 meV at 5 K to ∼140 meV at 1273 K",
+      "location": "Results, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c",
+        "paper: p. 7"
+      ],
+      "summary": "Width is flat at about 143 meV from 1173 to 1273 K, as the paper says two sentences later."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "the rms residual of 1.7 meV corresponds to a temperature uncertainty of ∼13 K, comparable to that obtained from the peak energy.",
+      "location": "Results, p. 7; Conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "Per-point error bars near 1000 K are about ±15 meV, over ±100 K; the 13 K is an in-sample residual."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "Above ∼250 K the FWHM increases linearly with temperature, with a slope of 0.129±0.002 meV/K (R2 = 0.997 over 250–1000 K; Fig. 3(c)).",
+      "location": "Results, p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "The plotted line and points agree."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "Above ∼1100 K the width levels off as the low-energy tail of the peak extends beyond the fitting window",
+      "location": "Results, p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09"
+      ],
+      "basis": [
+        "paper: p. 7",
+        "paper: SI S4 not available"
+      ],
+      "summary": "The fit windows are not given."
+    },
+    {
+      "id": "C-13",
+      "group": "C",
+      "text": "consistent with an increasing phonon-scattering-limited dephasing rate [28, 29]; a fit of the full 5–1000 K dependence with a phonon-scattering model is given in Supporting Information",
+      "location": "Results, p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7",
+        "paper: SI S5 not available"
+      ],
+      "summary": "The fit is in the missing supplement."
+    },
+    {
+      "id": "C-14",
+      "group": "C",
+      "text": "whose integrated intensity rises by two orders of magnitude up to ∼175 K (Supporting Information, Fig. S5)",
+      "location": "Results, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7",
+        "paper: Fig. S5 not available"
+      ],
+      "summary": "Only in the missing supplement."
+    },
+    {
+      "id": "C-15",
+      "group": "C",
+      "text": "in the linear regime it shifts by α ≈ 0.37 meV/K, compared with |dω/dT | = 0.0121 cm−1 /K (≈ 1.5 µeV/K) for the A1g mode",
+      "location": "Discussion, p. 9",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "C-03"
+      ],
+      "basis": [
+        "paper: p. 9"
+      ],
+      "summary": "Unit conversion and relative sensitivities recompute."
+    },
+    {
+      "id": "C-16",
+      "group": "C",
+      "text": "Between ∼80 K and room temperature, where the XA0 line is narrow, this yields a statistical temperature uncertainty below 1 K",
+      "location": "Discussion, p. 9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: p. 9",
+        "paper: Fig. 3b"
+      ],
+      "summary": "No per-spectrum uncertainties or repeats are given, and the calibration misses the data by 35–50 K at places in this range."
+    },
+    {
+      "id": "C-17",
+      "group": "C",
+      "text": "gives, averaged over all points above 900 K, ∼12 K for PL and ∼13 K for Raman.",
+      "location": "Discussion, p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c, Fig. 3b"
+      ],
+      "summary": "Actual scatter and model error are larger: encapsulated Raman rms ≈ 0.30 cm−1 (~25 K) above 900 K; PL residual up to 60 K."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The non-encapsulated monolayer dissociates through sulfur sublimation [19]: its Raman signal is lost above ∼1223 K and the flake is no longer visible afterwards",
+      "location": "Discussion, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 9",
+        "paper: SI S6 not available"
+      ],
+      "summary": "Images are in the missing supplement and [19] could not be opened; no analysis identifies sulfur loss."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The encapsulated monolayer survives 1273 K intact, with both Raman and PL still measurable",
+      "location": "Discussion, p. 9; Conclusion",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2b, 3a",
+        "C-001"
+      ],
+      "summary": "Signals exist at 1273 K, but nothing shows the layer unchanged; [7] reports annealing-induced defects in such stacks near 1100 K."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "hBN encapsulation therefore extends the thermal stability of the monolayer as well as its spectral quality.",
+      "location": "Discussion, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: p. 9, Methods p. 2"
+      ],
+      "summary": "One flake of each type on different chips, separated by one 50 K step."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the suspended SiC membrane allows the monolayer to be heated locally without defocusing or producing a spatial shift of the flake under the laser spot",
+      "location": "Discussion, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 9"
+      ],
+      "summary": "No image or measurement is shown here."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "optical thermometry of 2D materials has so far been demonstrated only over narrow temperature windows spanning a few hundred kelvin.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Ref. [7] already reports a Raman calibration and PL temperature readout of monolayer WS2 up to about 1223 K."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "with linear peak shifts reported over limited temperature windows, typically spanning a few hundred kelvin below ∼550 K [12, 13].",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-004"
+      ],
+      "summary": "[13] covers 303–448 K, but [12] itself reviews WS2 studies to 623 K and 773 K."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "together provide contact-free thermometry for monolayer WS2 from 5 K to 1273 K",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-02",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 2c, Fig. 3b, Eq. (2), Methods p. 2"
+      ],
+      "summary": "Neither indicator gives a temperature below about 40 K; accuracy and self-heating are unverified."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "a range that, to our knowledge, has not been covered by a single 2D material system in a single study.",
+      "location": "Introduction, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "No counterexample for the full 5–1273 K span turned up in a brief search."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "an approach applicable to 2D semiconductors more broadly.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "Only WS2 was measured."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The two indicators probe distinct physical mechanisms, lattice anharmonicity and bandgap renormalization",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Phonon softening and gap renormalization are distinct, though both involve lattice expansion."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The data that support the findings of this study is available at https://doi.org/10.5281/zenodo.23396397.",
+      "location": "Data Availability, p. 10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 10"
+      ],
+      "summary": "zenodo.org could not be reached from this session."
+    }
+  ]
+}

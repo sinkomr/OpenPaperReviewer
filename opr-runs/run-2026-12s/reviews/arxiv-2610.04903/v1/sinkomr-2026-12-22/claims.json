@@ -1,0 +1,601 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The Laue and X-ray diffraction data confirm the single-crystalline character and crystallographic orientation.",
+      "location": "Sec. 3, p. 3; Fig. 1a,b",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1a,b"
+      ],
+      "summary": "Sharp Laue spots and (00l) reflections support a single crystal of known face orientation."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The temperature-dependent magnetization identifies a spin-reorientation transition near 308 K",
+      "location": "Sec. 3, p. 3; Fig. 1c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c",
+        "C-006"
+      ],
+      "summary": "The M(T) step sits at the marked 308 K, consistent with 310 K in neutron work."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Above the transition the magnetization approaches the high-field regime at substantially lower fields than at 290 K",
+      "location": "Sec. 3, p. 3; Fig. 1d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d"
+      ],
+      "summary": "Fig. 1d shows saturation near 7 kOe at 290 K and below 2 kOe above TSR."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the integrated intensity I used in the main figures was obtained by summing the background-subtracted detector intensity over the corresponding two-dimensional region",
+      "location": "Sec. 2, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2",
+        "paper: Figs. 3b, 4b, 5b, SM2b, SM3b, SM4a,b"
+      ],
+      "summary": "The plotted integrals are not signed sums: the supplement breaks linearity and the pixels reproduce them only with negative values dropped."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "In zero field, a broad and horizontally elongated low-Q signal develops above TSR and weakens as the system approaches the paramagnetic state.",
+      "location": "Abstract; Fig. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2a,b"
+      ],
+      "summary": "Horizontal lobes are plain in the maps at 330-390 K, weak at 290-310 K and absent at 410-430 K."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The integrated intensity in Figure 2(b) follows the development and loss of this magnetic contrast.",
+      "location": "Sec. 3, p. 6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "The shape of I(T) is right, but its off-signal levels are an artefact of the summing rule."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The inverse-q descriptor d in Figure 2(c) varies much less over the same interval.",
+      "location": "Sec. 3, p. 6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Between 320 and 400 K d stays within about 2350-2440 Å while I falls by about 40 %."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Its magnitude remains comparable to the mesoscale texture lengths reported in L-TEM studies",
+      "location": "Sec. 3, p. 7; also p. 6 and Sec. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2 (about 100 nm at 310 K)",
+        "paper: Figs. 2c, 4c",
+        "paper: Table S1"
+      ],
+      "summary": "d is 200-440 nm against the roughly 100 nm the paper itself quotes, and the ROIs stop short of the Q of a 100 nm period."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "At 345 K with H ∥ b, the signal is diffuse and is suppressed rapidly below about 700 Oe.",
+      "location": "Abstract; Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a,b",
+        "paper: Figs. SM1, SM2"
+      ],
+      "summary": "The maps and integrals fall steeply up to about 700 Oe under every processing choice shown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "it is interpreted as being consistent with a redistribution of diffuse spectral weight as the larger-scale low-q component is preferentially suppressed",
+      "location": "Sec. 3, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 3c",
+        "paper: A-04"
+      ],
+      "summary": "The fall of d is confounded with a growing noise share, so a preferential loss of large scales is not shown."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "An in-plane field can therefore align the magnetization comparatively efficiently, providing a natural explanation for the rapid loss of the anisotropic low-Q contrast.",
+      "location": "Sec. 3, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Figs. 1d, 3b"
+      ],
+      "summary": "An in-plane field near 0.5-1 kOe saturates M above TSR, matching the loss of contrast."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The crossover field is comparable to the scale on which the H ∥ b magnetization in Figure 1(d) approaches its high-field regime.",
+      "location": "Sec. 3, pp. 6-7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Figs. 1d, 3b"
+      ],
+      "summary": "Both scales are a few hundred Oe to 1 kOe."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The integrated-intensity field dependence remains qualitatively unchanged under these reasonable ROI variations.",
+      "location": "Supplement, p. 13",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. SM1"
+      ],
+      "summary": "Rotated, narrowed and widened sectors give the same I(H) shape."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This agreement supports the conclusion that the field evolution in main-text Fig. 3 is not generated by the choice of high-temperature background.",
+      "location": "Supplement, p. 14",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. SM2a,b"
+      ],
+      "summary": "The difference maps show the horizontal lobes fading with field."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "at 310 K with H ∥ c, close to TSR , the response is more concentrated and line-shaped",
+      "location": "Abstract; Fig. 4a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4a, SM3a",
+        "paper: Table S1"
+      ],
+      "summary": "Narrow low-Q bars are shown, but within about a pixel of the blanked beamstop square, so beamstop shadowing of their shape is not excluded."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The signal also decays more gradually with increasing magnetic field and remains visible up to the highest measured field.",
+      "location": "Sec. 3, p. 7; Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3b, 4b"
+      ],
+      "summary": "Relative to its zero-field value the 310 K signal keeps about two thirds at 700 Oe against about one third at 345 K."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The response is weaker, more diffuse and much less systematic in its field dependence than that at 310 K",
+      "location": "Sec. 3, pp. 7-8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4a,b and 5a,b"
+      ],
+      "summary": "The 400 K intensities (15.0-17.7 ×10^3) and lobes are larger than at 310 K (at most 9.3 ×10^3)."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "with the dominant anisotropy returning toward the horizontal direction",
+      "location": "Sec. 3, p. 8; Fig. 5a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Fig. 5a lobes lie along Qx."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "the line-shaped response observed for H ∥ c at 310 K is not a generic consequence of the scattering geometry, but is more pronounced in the vicinity of the spin-reorientation regime.",
+      "location": "Sec. 3, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 4a, 5a, SM2a, SM3a"
+      ],
+      "summary": "The 400 K data exclude a sample-independent origin of the vertical bars, but show equally straight strips at the mask, so an intrinsic line shape is not established."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "After subtraction, the remaining intensity is weak and background-like.",
+      "location": "Supplement, p. 16",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. SM4a"
+      ],
+      "summary": "The difference maps hold mixed-sign pixels and no stable lobe."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "supporting the main-text conclusion that the 310 K response is magnetic and field dependent.",
+      "location": "Supplement, p. 15",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4a,b, SM3a"
+      ],
+      "summary": "Difference maps show the bars fading with field."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The contrasts between these scans likely reflect the combined effects of rapidly evolving magnetic anisotropy near TSR and the field geometry.",
+      "location": "Abstract; Secs. 3, 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. 2 (dimensions)",
+        "paper: Figs. 1b,d, 3, 4"
+      ],
+      "summary": "Anisotropy and SANS selection rules are plausible factors, but demagnetization of the thin plate, a large direction-dependent effect, is left out."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The angular intensity distribution for H ∥ c is additionally influenced by the magnetic SANS orientation factor.",
+      "location": "Abstract; Sec. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2"
+      ],
+      "summary": "Magnetic SANS sees only magnetization components perpendicular to q."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Our results therefore establish a bulk anisotropic mesoscale magnetic response across the spin-reorientation regime",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Figs. 2-4, SM2, SM3"
+      ],
+      "summary": "Low-Q anisotropic scattering with magnetic field and temperature dependence is shown in a transmission measurement."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "consistent with stripe- or domain-related textures reported by real-space imaging, while not uniquely identifying their real-space morphology.",
+      "location": "Abstract; Sec. 3, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03",
+        "B-04"
+      ],
+      "basis": [
+        "paper: p. 2",
+        "paper: Figs. 2a, 4a",
+        "paper: Table S1"
+      ],
+      "summary": "Anisotropic magnetic correlations fit \"domain-related\" in a generic sense, but no scale or wave-vector agreement with imaged stripes is shown."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "This is the same broad temperature interval in which L-TEM and MOKE studies reported helical or stripe-like domain textures",
+      "location": "Sec. 3, p. 6",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6"
+      ],
+      "summary": "The imaging papers could not be opened."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "No sixfold magnetic diffraction peaks are observed in any measured configuration.",
+      "location": "Sec. 3, p. 8; Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2a, 3a, 4a, 5a"
+      ],
+      "summary": "No sixfold arrangement appears in any map shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "TbMn6 Sn6 shows no evidence for a coherent three-dimensional skyrmion lattice",
+      "location": "Sec. 4, p. 9; also p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: pp. 2-3 (geometry)",
+        "paper: F-01",
+        "paper: Sec. 2"
+      ],
+      "summary": "With the beam in the kagome plane a lattice in that plane cannot give a sixfold pattern, and no rocking scans are reported."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "The centrosymmetric P 6/mmm structure forbids the uniform bulk DMI that provides the conventional route to long-wavelength chiral helimagnetism.",
+      "location": "Sec. 3, p. 8",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 8"
+      ],
+      "summary": "P6/mmm has inversion symmetry, which excludes a net uniform DMI."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "In those works, the helix periodicity was reported to be about 100 nm at 310 K",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "Refs. [2] and [3] could not be opened."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "an ordered hexagonal skyrmion lattice produces sixfold Bragg peaks when the lattice plane is oriented perpendicular to the neutron beam",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "A hexagonal lattice seen along its tube axis gives six first-order spots."
+    }
+  ]
+}

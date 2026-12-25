@@ -1,0 +1,532 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "High-order harmonic generation (HHG) in gases provides a compact and coherent source of extremeultraviolet (XUV) and soft-X-ray radiation [1–8] and has enabled a broad range of applications",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established background."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "High-order harmonics were observed up to a photon energy of 70.6 eV, corresponding to the 59th harmonic order.",
+      "location": "Abstract; p. 3; Fig. 2; conclusion",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Peaks visible to about 70 eV; order anchored by absorption edges."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Because the filter transmittance decreases sharply near the Al L absorption edge, the 61st and higher harmonics were not observed in the detected HHG spectrum.",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2b",
+        "C-001"
+      ],
+      "summary": "Filter blocks H61, but the source already rolls off below the edge."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Among the observed harmonics, the 29th-order harmonic exhibited the highest intensity.",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Fig. 2b's highest peak sits at the 27th order, not the 29th."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "These features, appearing at positions corresponding to the apparent 29.5th, 28.5th, and lower orders, originated from second-order diffraction by the grating.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Positions fit second-order diffraction."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "A knife-edge measurement of the 31st harmonic yielded a transverse full width at half maximum of approximately 340 µm at the sample position",
+      "location": "p. 2; Fig. S1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Knife-edge data agree with the quoted width."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The CCD positions of the harmonic peaks in the corresponding reference spectrum were fitted to their assigned photon energies using a second-order polynomial.",
+      "location": "p. 3; supp. II",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2b, 3a, 5a",
+        "paper: supp. II"
+      ],
+      "summary": "Plotted peaks miss their assigned energies by up to 1 eV in all three figures."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Upon insertion of the membrane, the intensity of each harmonic peak decreased, indicating the attenuation of the XUV radiation by the membrane.",
+      "location": "p. 4; Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in Fig. 3a."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Fitting the transmittance spectrum yielded an effective film thickness of deff = 41.1 ± 0.9 nm, where the uncertainty represents one standard deviation estimated from the fitting residuals.",
+      "location": "p. 4; conclusion; Fig. 3b; Table S1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: Table S1",
+        "C-001"
+      ],
+      "summary": "Fit reproducible, but residuals are structured and an offset at nominal thickness fits better."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The measured transmittance of the Si3 N4 membrane was well reproduced by a model based on the CXRO optical constants.",
+      "location": "Conclusion; also p. 4 (\"successfully reproduces the overall photon-energy dependence\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Trend agrees; shape differs systematically, by up to a factor 1.8."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The difference between the nominal and calculated thicknesses may arise from uncertainties in the nominal membrane thickness, material density, membrane composition, or experimental uncertainties in the transmission measurement.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "Hedged list that the evidence does not exclude."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "This agreement supports the robustness of the fitted effective thickness against the choice of fitting range.",
+      "location": "supp. IV",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Table S1",
+        "paper: Fig. 3b"
+      ],
+      "summary": "Only the high end of the range was varied."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the Mg 2p spectrum retains a distinct Mg0 contribution, indicating that metallic Mg remains beneath the reacted surface region.",
+      "location": "p. 4; Fig. 4a",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Distinct metallic component."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the air-exposed Mg film is covered by a surface reaction region containing MgO, Mg(OH)2 , and carbonate-related species, along with adsorbed carbonaceous species.",
+      "location": "p. 4; conclusion",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Species consistent with data and literature."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "This behavior is consistent with differential charging between the conducting Mg layer and the insulating surface products.",
+      "location": "p. 2; supp. V",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: supp. V",
+        "C-002"
+      ],
+      "summary": "The cited source points to a different explanation: unusual C 1s energy on Mg oxides."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The observed reacted-Mg/metallic-Mg Mg 2p area ratio, together with a practical effective attenuation length of 2–3 nm, gives an effective reacted-layer thickness of approximately 4–8 nm",
+      "location": "p. 5; supp. V.A; conclusion",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: supp. V.A"
+      ],
+      "summary": "Arithmetic reproduces; limits are stated."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This procedure gives nominal relative volume fractions of approximately 0.06, 0.66, and 0.28, respectively.",
+      "location": "p. 5; Table S3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [],
+      "summary": "Recomputes."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the thicknesses of the individual oxide, hydroxide, and carbonate regions cannot be determined uniquely from the present XPS spectra.",
+      "location": "p. 4-5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Correct stated limitation."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The experimental transmittance was determined by taking the intensity ratio of the spectra measured with and without the film.",
+      "location": "p. 5; Fig. 5; Eq. S5; abstract (\"we measured the transmission of a Mg thin film\")",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a, 5b"
+      ],
+      "summary": "Plotted transmittances are 1.3-1.6 times below what the plotted spectra give."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "At the experimental peak energy of 49.2 eV, the measured transmittance was 0.0389",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 5a, 5b"
+      ],
+      "summary": "Value matches Fig. 5b but not the spectra of Fig. 5a."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the calculated values were approximately 0.267, 0.232, and 0.202 for the ideal Mg film and the 4- and 8-nm reacted-layer models, respectively.",
+      "location": "p. 5; Fig. 5b",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Eq. S15",
+        "C-001"
+      ],
+      "summary": "Reproduced independently."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The reacted-layer models therefore reduce the calculated transmittance by approximately 13–24% relative to the ideal-film calculation",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [],
+      "summary": "Recomputes."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the calculated transmittance remained substantially higher than the experimental values and did not fully reproduce their photon-energy dependence. The reacted surface region therefore cannot alone account for the discrepancy.",
+      "location": "Conclusion; p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 5b",
+        "C-001"
+      ],
+      "summary": "Gap is far larger than the modelled layer can give."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Additional factors, including the effective optical thickness of the sample, the finite spectral bandwidth and energy calibration of the individual harmonics, and the experimental normalization, may also contribute to the discrepancy.",
+      "location": "p. 5; conclusion",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05"
+      ],
+      "basis": [],
+      "summary": "Reasonable hedged list."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "the XPS results demonstrate that the optical response cannot be described solely in terms of an ideal metallic Mg film",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 5b"
+      ],
+      "summary": "XPS shows chemistry; the optical effect is calculated, not measured."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "No parameters were adjusted to reproduce the measured HHG transmittance.",
+      "location": "p. 5; supp. VI",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Confirmed by recomputation."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "These results demonstrate the applicability of the developed Ar-based HHG source to the characterization of thin-film transmission in the XUV spectral region.",
+      "location": "Abstract; conclusion",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Figs. 3, 5"
+      ],
+      "summary": "Feasibility shown; quantitative accuracy is not."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The present work demonstrates a laboratory-scale procedure for validating XUV thin-film transmission measurements and for identifying deviations from ideal-film calculations arising from the actual chemical condition of the sample.",
+      "location": "Introduction, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "E-05"
+      ],
+      "basis": [
+        "paper: Sec. conclusion",
+        "paper: Fig. 5b"
+      ],
+      "summary": "Bounds the chemical contribution by calculation; validates no measurement and attributes no measured deviation to chemistry."
+    }
+  ]
+}

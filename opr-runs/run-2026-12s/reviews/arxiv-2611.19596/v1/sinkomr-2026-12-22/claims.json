@@ -1,0 +1,706 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "enabling the preparation and optical evaluation of paints and coatings at a throughput of up to 1,000 samples per day",
+      "location": "Introduction, p. 2; Sec. 2.1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1"
+      ],
+      "summary": "Cycle time gives about 950 per 24 h."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "we develop an automated platform that produced and optically characterized 11,520 radiative-cooling coatings spanning nine material and processing parameters",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a",
+        "paper: Sec. 4.5"
+      ],
+      "summary": "The counts agree everywhere and the photograph shows the 30 substrates."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "including poorly formed coatings—and we retain this variability in training rather than curating it away",
+      "location": "Introduction, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2b caption"
+      ],
+      "summary": "Whether the 27 excluded failed cases were trained on is not stated."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "SHAP analysis showed that their contributions to the measured spectra were limited",
+      "location": "Sec. 4.5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.5",
+        "paper: Sec. 2.4"
+      ],
+      "summary": "No SHAP result is shown anywhere."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Whether machine learning models trained on such non-ideal experimental data retain the systematic, predictable improvement with dataset size that scaling laws describe remains an open question.",
+      "location": "Introduction, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "Power-law learning curves on experimental materials data had been reported; not on robot-made coatings of this kind."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "All pigments used in this study had nominal particle sizes below 1 μm",
+      "location": "Sec. 2.3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.2"
+      ],
+      "summary": "Listed diameters are 0.5 to 0.8 um."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Employing a 15° incidence angle ensures that only reflection from the coating is detected by capturing diffuse reflection returning in the incident direction.",
+      "location": "Sec. 4.4 (iii)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.4",
+        "paper: Fig. 2b"
+      ],
+      "summary": "The geometry rejects direct specular return, not light scattered back after reflecting off the Al film; the data go unphysical."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Black open circles indicate DMAc peaks, whereas the purple asterisk at 5.75 μm (≈1740 cm⁻¹) indicates a background peak.",
+      "location": "Fig. 2b caption",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b",
+        "paper: Sec. 4.2"
+      ],
+      "summary": "No DMAc reference is shown, and the marked bands are not shown to be solvent rather than polymer."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "it is likely associated with acrylic-based species leached from the adhesive tape used in substrate assembly",
+      "location": "Fig. 2b caption",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b caption"
+      ],
+      "summary": "Offered as likely, with no tape or blank measurement."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the corrected spectrum was converted to absorptance and used for emissivity analysis",
+      "location": "Sec. 4.6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.6",
+        "paper: Sec. 2.3",
+        "C-007"
+      ],
+      "summary": "The quantity is a processed specular transflection over Al, not the emissivity of the coating."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "For most parameters, the predicted values became increasingly aligned with the corresponding experimental values as the training dataset size increased",
+      "location": "Sec. 2.4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a,b"
+      ],
+      "summary": "The parity plots tighten with D, with DS as the stated exception."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "All models exhibited power-law scaling, with prediction errors decreasing with dataset size.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 4c,d",
+        "paper: Sec. 4.7",
+        "C-005"
+      ],
+      "summary": "Errors fall steadily over four sizes, but no repeats or test set are reported; the DM curve bends."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "In each case, MAE exhibited an approximately linear relationship with dataset size, indicating power-law scaling",
+      "location": "Sec. 2.4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "MAE against D is not linear; only the log-log plot is."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The scaling exponents were nearly identical across model architectures and prediction directions",
+      "location": "Introduction, p. 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "Fitted values agree (0.19 to 0.21) but are too loosely set to show equality."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "model performance is governed primarily by the quantity of experimental data",
+      "location": "Introduction, p. 2; also Sec. 2.4, 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 4c,d",
+        "C-002"
+      ],
+      "summary": "Data quantity matters strongly here; three untuned models cannot show architecture does not."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "demonstrating that scaling laws established for computational data persist in noisy, process-dependent experimental datasets",
+      "location": "Introduction, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4d",
+        "C-001",
+        "C-006"
+      ],
+      "summary": "A decreasing, roughly power-law curve is shown for this dataset; the noise level is never measured."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "Mean absolute errors (MAEs) of the Forward NN, Inverse NN, and DM as functions of training dataset size.",
+      "location": "Fig. 4c caption",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c,d"
+      ],
+      "summary": "Axis says absorptivity MAE for parameter errors, and one bar label disagrees with its bar."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "These results establish scaling laws as a quantitative framework for forecasting the return on experimental data generation",
+      "location": "Introduction, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4d",
+        "paper: Fig. 5c,e",
+        "C-005"
+      ],
+      "summary": "The fits allow extrapolation of MAE, but no forecast is tested, and design performance does not follow them."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Although the DM exhibited larger prediction errors than the Inverse NN",
+      "location": "Sec. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "DM bars are higher at every size."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The threshold wavelength of 6 μm was selected because the baseline-corrected spectra exhibit most of their variation above this wavelength",
+      "location": "Sec. 2.5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "The band in Fig. 2b is wide above 6.5 um and narrow below."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Experimental inverse-design validation showed that larger datasets produced spectra closer to a broadband-emitter target.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 5c,e"
+      ],
+      "summary": "Small-to-large improves, driven by the IR; beyond 1,000 the DM total is worse and VIS does not improve."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "These results demonstrate that the scaling behavior observed in Fig. 4 directly translates into improved inverse-design performance.",
+      "location": "Sec. 2.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 5c,e"
+      ],
+      "summary": "A coarse improvement, not the scaling behavior: design error saturates or worsens above 1,000."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "successfully identified experimental parameter sets that reproduced the target spectrum with high fidelity within the current experimental parameter space",
+      "location": "Sec. 2.5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 5a,c,e"
+      ],
+      "summary": "\"High fidelity\" is not defined, and the best designs miss by twice the margin of the best existing sample."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "the inverse-designed coatings did not surpass the best sample already present in the original dataset of 11,520 samples",
+      "location": "Sec. 2.5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5c,e"
+      ],
+      "summary": "All plotted design values lie above 0.15."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The largest remaining mismatch was in the VIS range, where improvement with increasing dataset size was limited.",
+      "location": "Sec. 2.5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5c,e"
+      ],
+      "summary": "At D = 10,000 VIS is 0.22 against IR 0.08."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the solid contents and dispensed volumes used in this study correspond to an estimated thickness of 8–37 µm for the inverse-designed coatings",
+      "location": "Sec. 2.5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.5",
+        "paper: Sec. 4.2"
+      ],
+      "summary": "My estimate for the DM recipes falls inside the range."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Scaling laws in machine learning on non-ideal experimental data enable inverse design of radiative-cooling coatings",
+      "location": "Title",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "C-02",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Sec. 2.5",
+        "C-007"
+      ],
+      "summary": "Spectral matching over 0.5-0.9 and 2.5-20 um is shown; radiative-cooling performance is not."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "This suggests that the generative formulation can mitigate mode collapse in inverse prediction and provide multiple feasible parameter sets",
+      "location": "Sec. 2.6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a(i), b(i), c"
+      ],
+      "summary": "Broader scatter at small D comes with higher error, so it is not shown to be useful coverage."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The diffusion model generated multiple candidate parameter sets, allowing selection among alternative solutions based on ease of fabrication, cost, and scalability.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b",
+        "paper: Sec. 2.6"
+      ],
+      "summary": "Multiple candidates exist, but they are near-identical and no cost or fabrication selection is made."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Narrow distributions indicate parameters that are more strongly constrained for achieving the target spectrum, whereas broad distributions indicate greater flexibility.",
+      "location": "Fig. 6a caption",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6a",
+        "paper: Fig. 4a,b",
+        "paper: Sec. 2.4"
+      ],
+      "summary": "Widths have no units or ranges, and DS looks narrow although the paper finds it has little effect."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the generated parameter sets consistently converged toward more concentrated paint compositions with relatively low DMAc contents and high PVDF contents",
+      "location": "Sec. 2.6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6a,b"
+      ],
+      "summary": "All ten DM sets have little or no DMAc and about 130 uL PVDF solution."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "suggesting that only a limited number of effective design directions exist within the current parameter space",
+      "location": "Sec. 2.6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 6b"
+      ],
+      "summary": "Similar generated sets can follow from the model or the ranking."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Violin plots showing the distributions of parameter values suggested by the DM for achieving the target spectrum.",
+      "location": "Fig. 6a caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6a,b",
+        "paper: Sec. 4.5"
+      ],
+      "summary": "Dm and BaSO4 near 5 uL fall below the 6.5 uL minimum and do not appear in Fig. 6b."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "has recently been observed in computational materials science, including studies of interatomic potentials,[7, 11, 12] crystal stability",
+      "location": "Sec. 2.4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The three cited works report learning-curve scaling on computed data."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Many reported high-performance radiative-cooling paints without a back reflector have coating thicknesses of around 100–500 µm or more.",
+      "location": "Sec. 2.5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "The opened source gives about 100 um and says polymer coatings usually exceed 300 um."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "even assuming a porosity of approximately 50%, a value reported for a PVDF-based cast film with deliberately introduced pores",
+      "location": "Sec. 2.5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: Sec. 2.5"
+      ],
+      "summary": "The cited source could not be opened."
+    }
+  ]
+}

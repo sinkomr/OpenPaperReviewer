@@ -1,0 +1,614 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "These results identify the microscopic origin of the sensitivity gap in graphene calorimeters and establish a self-consistent calibration framework for ultrafast nanoscale thermal detectors.",
+      "location": "Abstract, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-01",
+        "C-03",
+        "C-06"
+      ],
+      "basis": [
+        "paper: p. 7, Eq. (1), Fig. 2(b)",
+        "C-003"
+      ],
+      "summary": "A working pulse-calibration procedure is shown; internal consistency is partial and shares the input-power scale, so it cannot verify absolute energy; no calibration uncertainty is given in the main text."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The resonator exhibits a broad 3-dB bandwidth (Δf ∼ 0.9 GHz; Fig. 2(b)), resulting in a spectrum-averaged absorption of ~ 90 % for the tp = 2 ns pulses.",
+      "location": "p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b), p. 7"
+      ],
+      "summary": "The absorption estimate depends on SI Fig. S1, which was not supplied; off-resonance S11 ripple of several dB is visible."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "From the Δf, we estimate τr = 1/(2πΔf) ~ 0.18 ns, which is well below tp.",
+      "location": "p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 9"
+      ],
+      "summary": "1/(2π×0.9 GHz) = 0.18 ns, well below the pulse widths."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "For tp = 2 ns, the required Ep differs by only ~20 % from the extrapolated tp → 0 limit, indicating that the deviation from the ideal case is modest.",
+      "location": "p. 10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "Fig. 3(c) gives about 22.6 meV at 2 ns against an extrapolation near 19 meV."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "At shorter pulse widths (tp < 2 ns), a saturation-like behaviour is observed, likely originating from distortions in the microwave delivery chain rather than the intrinsic detector response.",
+      "location": "p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(c), p. 10"
+      ],
+      "summary": "The delivery-chain explanation is offered without any measurement that tests it."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "This leads to an approximately linear increase of Ep with tp with a slope governed by Σ.",
+      "location": "p. 10",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(c), Eq. (1)"
+      ],
+      "summary": "The measured slope of about 2.0 meV/ns matches the cooling power near the peak temperature."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "At 110 mK, calibrated pulse measurements yield a characteristic switching-energy scale of 18.1 meV (2.90 zJ)",
+      "location": "Abstract; p. 7; conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2(c),(d), p. 7"
+      ],
+      "summary": "A median-switching absorbed energy near 17–18 meV is shown; the absolute value carries no uncertainty and its calibration is in unsupplied material."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We define the Ethres as Emid at Ib = 2.67 µA, the largest measured Ib for which Pdark remains below 5 %, yielding Ethres = 18.1 meV.",
+      "location": "p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(d), p. 7"
+      ],
+      "summary": "Fig. 2(d) gives 17.4 meV at 2.67 µA; 18.1 meV is the point at 2.66 µA."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "As Ib approaches Ic0~3.10 μA, Emid decreases, while the baseline of η increases due to an elevated dark-count probability (Pdark).",
+      "location": "p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(c), Fig. 2(d)"
+      ],
+      "summary": "The trade-off is shown; the quoted Ic0 of about 3.10 µA appears in no figure, where dark counts reach 1 at 2.75 µA."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Each data point is obtained from 10,000 pulse trials. The η–Ep curves are well described by empirical cumulative distribution functions (CDFs)",
+      "location": "p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(c)"
+      ],
+      "summary": "10,000 trials give a binomial 95% interval of about ±1%, smaller than the symbols."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Using these values, the model quantitatively reproduces the measured Emid (solid line in Fig. 2(d); see SI Fig. S4 for simulation details).",
+      "location": "p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 2(d), p. 8"
+      ],
+      "summary": "The simulated line exceeds the measured Emid by up to about 33% and has a slope about 1.6 times larger."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "time-resolved two-pulse thermometry gives an intrinsic relaxation time of 19.5 ns.",
+      "location": "Abstract; p. 12",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(b), p. 12"
+      ],
+      "summary": "The data give an effective decay time of about 20 ns (±30%); the fit window is not in the linear regime, so it is not shown to be the intrinsic small-signal τ."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "We restrict the fit to Δt ≥ 12 ns, where the simulated temperature rise is about 150 mK, comparable to T0 = 110 mK, so that the electron–phonon cooling dynamics can be approximately linearized",
+      "location": "p. 12",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 12, Eq. (1)"
+      ],
+      "summary": "A 150 mK rise on a 110 mK base is not a small signal: under Eq. (1) the relaxation rate there is about 2.4 times its base value."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Independent bolometric measurements show that a cubic temperature dependence provides a significantly better description of the cooling power than a quartic dependence with Σ = 1.03 (±0.02) W m-2 K-3",
+      "location": "p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 8, Fig. 4(c)"
+      ],
+      "summary": "The bolometric data and the cubic-versus-quartic comparison are in SI Fig. S3, which was not supplied."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Applying the same analysis at 280 mK and 460 mK yields progressively shorter τth, consistent with enhanced electron–phonon cooling at higher Te.",
+      "location": "p. 12",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(c)"
+      ],
+      "summary": "τ falls from 19.5 to 9.4 ns between 110 and 460 mK, though the individual error bars overlap."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Ce increases linearly with Te, following the theoretically expected form for graphene",
+      "location": "p. 13",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(d)"
+      ],
+      "summary": "Ce rises with Te, but a proportional law fits poorly against the paper's own 95% bars (χ² ≈ 24, 4 d.o.f.); the points give an exponent near 1.5."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Pulse-width-dependent calorimetry and bolometric thermometry show that the electronic heat capacity is 12.4 times and the electron–phonon coupling is approximately 50 times larger than ideal estimates.",
+      "location": "Abstract (heat-capacity half); p. 13",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(d), p. 13"
+      ],
+      "summary": "Ce appears roughly an order of magnitude above the free-Dirac value; 12.4 ± 1.8 omits area, density, calibration and fit-window errors, and the points span about 9–18."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "This enhancement is corroborated by the Ep–tp fitting in Fig. 3(c), which independently yields α = 8.9 and Σ=1.03 W m−2 K−3",
+      "location": "p. 13",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: pp. 10, 13"
+      ],
+      "summary": "The pulse-width data give α = 8.9 against 12.4 and use the same Σ, so they are a partial, not independent, check."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Pulse-width-dependent calorimetry and bolometric thermometry show that the electronic heat capacity is 12.4 times",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract, pp. 10, 13"
+      ],
+      "summary": "The 12.4 comes from two-pulse τth times bolometric Gth; the pulse-width data gave 8.9."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "we extract an electron–phonon coupling constant Σ = 1.03 (±0.02) W m-2 K-3, roughly 50 times the theoretically predicted value20 of 0.021 W m-2 K-3.",
+      "location": "pp. 12–13",
+      "type": "comparison",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: pp. 8, 12–13",
+        "C-001"
+      ],
+      "summary": "The 0.021 is the coefficient of a T⁴ law (W m⁻² K⁻⁴); it cannot be divided into a T³ coefficient, and the true power ratio is temperature dependent."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "the electron–phonon coupling is approximately 50 times larger than ideal estimates.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "C-09"
+      ],
+      "basis": [
+        "paper: p. 13",
+        "C-001"
+      ],
+      "summary": "Cooling does far exceed the ideal estimate, but the factor of 50 is not a valid ratio; over the measured range it is a conductance ratio of roughly 330 to 80 from 110 to 460 mK."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Thermal simulation using theoretical parameters predicts an ideal Ethres of 1.28 meV (yellow star in Fig. 4e).",
+      "location": "p. 13",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(e), p. 13"
+      ],
+      "summary": "At Ep of order 1 meV cooling during the pulse is small, so the value is set by Ce and barely depends on the cooling law used."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "A thermal model using these measured parameters predicts 21.2 meV, quantitatively reproducing the observed switching response.",
+      "location": "Abstract; p. 13",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-03",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 2(d), Fig. 4(e), p. 13"
+      ],
+      "summary": "21.2 meV is 17% above the quoted 18.1 and 22% above the plotted 17.4 meV, and the simulation departs by up to about 33% at other biases."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "These results identify the microscopic origin of the sensitivity gap in graphene calorimeters",
+      "location": "Abstract; conclusion",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "C-10",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4(e), p. 13"
+      ],
+      "summary": "The gap is accounted for at the level of effective thermal parameters, mainly Ce; no microscopic mechanism is identified."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The origin of the enhanced Ce and Σ may be associated with disorder-related effects, such as edge disorder or impurities, as suggested by previous studies in graphene30-32 and metallic nanostructures33.",
+      "location": "p. 13",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-015",
+        "C-016",
+        "C-017",
+        "C-018"
+      ],
+      "summary": "Halbertal supports defect cooling; the edge-current and edge-transport papers concern transport, not heat capacity or cooling."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "We also note that the experimentally extracted Ce, Σ, and Ethres likely represent upper bounds of the intrinsic parameters because our analysis assumes that the absorbed pulse energy is fully deposited into the graphene electron system.",
+      "location": "p. 13",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 13"
+      ],
+      "summary": "The absorbed-fraction argument is one-sided for Σ, but attenuation error and fit-window bias in τth can act in either direction."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "yields a peak electron temperature (Tpeak) of ~500 mK for Ep = 18.1 meV, which is about 5 % of the superconducting critical temperature of the MoRe contacts",
+      "location": "p. 8",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: p. 8"
+      ],
+      "summary": "Energy balance gives about 0.55 K, far below the MoRe gap scale."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Similar anomalous thermal dissipation has been reported for multiple graphene-based bolometric platforms in the literature 14, 16, 31, 37, 38",
+      "location": "p. 15",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-004",
+        "C-006",
+        "C-015",
+        "C-022"
+      ],
+      "summary": "The opened sources report enhanced or unexpected cooling in graphene devices."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "combining meV-scale sensitivity with nanosecond-scale recovery, which places our device at the forefront of state-of-the-art calorimetric detectors",
+      "location": "Conclusions, p. 14; title",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 1(e), Fig. 4(b),(e)",
+        "C-009",
+        "C-010"
+      ],
+      "summary": "Sub-threshold thermal recovery of tens of ns is shown; detector reset after a count is not, and lower thresholds than 2.9 zJ exist in slower schemes."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "calorimetric single-photon detection with GJJs has so far been demonstrated only for near-infrared photons at 1550 nm (~0.8 eV) 18, 19.",
+      "location": "p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-012",
+        "C-013"
+      ],
+      "summary": "Both cited demonstrations use near-infrared light; no exhaustive search was made."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "graphene Josephson junctions provide a compact microwave calorimeter architecture that combines broadband microwave absorption, superconducting threshold readout, and nanosecond thermal recovery.",
+      "location": "p. 15",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "The measured band is about 0.9 GHz at 7.64 GHz, a resonant and moderately broad absorber, not broadband in general."
+    }
+  ]
+}
