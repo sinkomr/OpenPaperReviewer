@@ -1,0 +1,747 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "This architecture introduces a unique vortex dynamics regime circumventing strong vortex pinning by relying on an auxiliary superconducting layer with both a higher transition temperature and enhanced vortex mobility",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 1, 3, 4",
+        "paper: p. 4",
+        "paper: Table S2"
+      ],
+      "summary": "Vortices in NbN move under pulses in bounded windows; enhanced mobility and a regime free of strong pinning are not measured."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Applying 1 mA to I1-I4 in sequence translates the region of largest Gibbs-energy gradient across the active region (Figure 2e), producing a moving potential slope that directs the vortex towards one moat.",
+      "location": "Results, p. 8; Fig. 2e-g",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2e-g",
+        "C-003"
+      ],
+      "summary": "The calculated profiles show the force following the driven line; inputs are stated."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The smallest calculated retention barriers during the later pulse stages are approximately 1.6 × 10² kBTc, well above the conservative 25-30 kBTc stability scale used here.",
+      "location": "Results, p. 7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2c, 2d"
+      ],
+      "summary": "Consistent with the profiles of Fig. 2c,d, within an ideal London model."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the largest sampled current density was approximately 1.4 × 10⁹ 𝐴𝐴 m⁻², or 0.12 of the ideal Ginzburg-Landau depairing current density.",
+      "location": "Results, p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: pp. 6-7"
+      ],
+      "summary": "Recomputed: J_GL = Phi0/(3√3 π μ0 λ² ξ) ≈ 1.15e10 A/m² for λ = 868 nm, ξ = 11.6 nm, giving 0.12."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The resulting intersections reproduce the diagonal current-temperature trend of the experimental operating map and lie near, but generally below, the lower boundary of the low-vortex-count band in Figure 5.",
+      "location": "Results, pp. 10-11; Figs. 2h, 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-05"
+      ],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Figs. 2h, 5, S2, S5-S9",
+        "C-008"
+      ],
+      "summary": "The trend follows, but the pinning strength is assumed and the temperature axis of the data is uncertain by about 1.3 K."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "After pulsing, this region is largely depleted of flux, while an enhanced, elongated magnetic signal appears along the destination moat, indicating that the displaced flux has accumulated there.",
+      "location": "Results, p. 5; Fig. 1b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1b, 3a, 6a, S11-S13"
+      ],
+      "summary": "Before/after images on two samples show depletion between the lines and strong signal in the moats."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Reversing both the driveline order and current polarity reverses the direction of transport for both vortices and antivortices.",
+      "location": "Results, p. 5; Fig. 1b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "Fig. 1b shows accumulation on opposite moats for the two pulse senses, for both signs."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Reversing the driveline order and current polarity reverses the direction of transport, supporting a controlled Lorentz-force mechanism rather than a stochastic thermodynamic effect.",
+      "location": "Discussion, p. 15",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "The directional reversal is what a Lorentz force predicts and heating does not."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "After pulsing, the vortices are displaced from the region containing the SQUID detection circuit and accumulate in the engineered moat regions, while the total vortex population remains conserved.",
+      "location": "Results, p. 12; Fig. 7b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Displacement is visible in one before/after pair; conservation is stated without a count including moat flux."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Here, we demonstrate deterministic control of Abrikosov vortices enabled by a dual-transition-temperature architecture.",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Figs. 1b, 6b, S2c, S13"
+      ],
+      "summary": "Direction follows the pulse sense, and one drive setting clears every configuration within a field range on two samples."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Increasing the pulse temperature produces a rapid reduction in the residual vortex count, followed by complete clearing over an approximately 12.40–12.48 K interval. At still higher temperatures, vortices persist in the region of interest.",
+      "location": "Results, pp. 8-9; Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Fig. 3b shows zero at four consecutive temperatures and nonzero counts on both sides."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Measurements were performed in the device region with 15-μm-wide drivelines separated by 10 μm with a total clearing approaching ~55 microns.",
+      "location": "Fig. 3 caption, p. 20",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 caption",
+        "paper: Fig. S1 caption",
+        "paper: Fig. S13"
+      ],
+      "summary": "Fig. S1 and S13 give Sample A as 10 µm lines with 5 µm spacing, which gives the stated 55 µm."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Within these windows, the residual vortex count falls to zero or nearly zero, whereas temperatures outside the window leave a substantial fraction of the initial vortices in the protected region.",
+      "location": "Results, p. 9; Figs. 4b, S2c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4 caption",
+        "paper: Figs. S2c, S8, S9"
+      ],
+      "summary": "Each current has a minimum; the image series show the high-current windows empty apart from one fixed site."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This inverse relationship indicates that pulse amplitude and temperature are coupled operating parameters: reduced vortex mobility at lower temperature must be compensated by a larger Lorentz driving force",
+      "location": "Results, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 4b, 5, S2c"
+      ],
+      "summary": "The window moves monotonically to higher temperature as current falls, in both plotted and image-labelled temperatures."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "successful clearing occurs below approximately 10 K for the 6.32 mA series but shifts toward approximately 12 K for the 2.71 mA series",
+      "location": "Results, p. 9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4b, S2c, S5, S6, S7, S8, S9"
+      ],
+      "summary": "The labelled image series behind these plots show clearing about 1.3 K lower at every current."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Figure 4 shows representative measurements obtained at an applied field of 0.011 G. See also Figures S2-S10 for extended data. The before-pulsing data contain approximately 7–15 vortices within the region of interest",
+      "location": "Results, p. 9; Figs. 4, 5, S2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4a, 6b, S2b"
+      ],
+      "summary": "At 1.1 µT the counted area holds about 2 flux quanta; 7-15 vortices need about 4-8 µT."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "indicating that the variations primarily reflect the stochastic vortex configuration following repeated thermal resets rather than a systematic dependence on the subsequently selected pulse temperature.",
+      "location": "Results, p. 9",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S2b"
+      ],
+      "summary": "Pre-pulse counts in Fig. S2b show no trend with the later pulse temperature."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "The resulting phase-space map displays a diagonal band of low residual vortex count extending from the high-current, low-temperature region toward the low-current, high-temperature region.",
+      "location": "Results, p. 10; Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 5, S2c"
+      ],
+      "summary": "The band is present in the individual sweeps; its absolute temperatures are judged under C-05."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Together, these measurements demonstrate that a single calibrated operating point can actively clear vortex matter over a broad range of magnetic fields",
+      "location": "Results, p. 12; Fig. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b, S14-S16"
+      ],
+      "summary": "On Sample B Area 2, one setting gives zero counts from about -10 to +8 µT and large reductions beyond."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Complete clearing is observed over approximately −0.12 to +0.10 G.",
+      "location": "Results, p. 11; p. 16; Fig. 6 caption",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b"
+      ],
+      "summary": "Fig. 6b has nonzero counts at about -12.4, -11.3, +9.0, +10.1 µT; zero holds from about -10 to +8 µT."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "reducing initial populations approaching 25 vortices to fewer than approximately eight.",
+      "location": "Results, p. 12; Fig. 6 caption",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b"
+      ],
+      "summary": "Fig. 6b shows initial counts up to about 36 and residuals up to about 11."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The nearly symmetric response for positive and negative applied fields confirms that the transport mechanism is insensitive to vortex polarity.",
+      "location": "Results, p. 12",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 6b (pulse sense reversed with field, inset)"
+      ],
+      "summary": "Both polarities clear similarly, with the pulse sense reversed along with the field as the inset shows."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The method works with a 100% efficiency for up to about a fifth of the Earth magnetic field and for flux-clearing areas of a ~80 micron between moats.",
+      "location": "Discussion, p. 16",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Figs. 6b, S13"
+      ],
+      "summary": "Holds at most to about a sixth of Earth field on one region; Sample A clears completely only to about ±2 µT."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Importantly, we extend this demonstration to a fully integrated five-superconducting-layer superconducting circuit, showing that flux can be actively relocated despite the complex pinning landscape of an operating device.",
+      "location": "Summary, p. 17; Fig. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "One before/after pair on Sample C shows vortices moved away from the SQUID region."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "A representative application of the paired-sweep protocol demonstrates substantial recovery of the circuit operating margins, Figure 8(c), consistent with redistribution of trapped flux away from sensitive circuit regions.",
+      "location": "Results, p. 14; Fig. 8c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 8c, S18, S19"
+      ],
+      "summary": "The run shown is series 1 of Fig. S18; in series 2 the same full sweep left I_main in a narrow low window."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We are able to perform a repeatable and deterministic restoration of circuit operation bias margins starting from the initial heavily suppressed by trapped flux state.",
+      "location": "Introduction, p. 5; restated p. 17",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. S18, series 1, 2, 4"
+      ],
+      "summary": "Identical drive sequences gave I_main windows of 1.6-2.7 and 0.65-0.92 mA; only I_out and amplitude recover consistently."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "We demonstrate this approach in complex multilayer circuits, restoring the operating margins of superconducting digital electronics even without magnetic shielding.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Figs. 8c, S18, S19"
+      ],
+      "summary": "Restoration is shown in some runs of one small test circuit, not reliably."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "This controlled flux poisoning and flux clearing of the circuit confirms the sweeping mechanism, which can either suppress or restore the full margins depending on where the magnetic flux is swept.",
+      "location": "Supplement S5.1, p. 50",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. S18"
+      ],
+      "summary": "No flux was imaged in the circuit and the same sequences gave different outcomes."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The test circuit is small enough to achieve a repeatable flux-free state (Figure S19).",
+      "location": "Supplement S5.2, p. 50",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S19",
+        "paper: Fig. 8c"
+      ],
+      "summary": "Twelve shielded resets split 8 to 4 between two I_main windows."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The application of the pulse sequence is designed to bring the circuit over the Tc of Nb but to keep it below the Tc of the bottom NbN layer.",
+      "location": "Results, p. 13",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 13",
+        "paper: Table S2",
+        "paper: Figs. 2h, 5"
+      ],
+      "summary": "The stated pulse temperature, 8.8 K, is below Nb Tc and below the 11 K of the second NbN layer; no heating is shown."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "The fact that the clearing protocol remains effective in this environment indicates that separating flux management into a higher-Tc NbN layer can largely decouple vortex transport from the complexity of an active circuit.",
+      "location": "Discussion, p. 16",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-07"
+      ],
+      "depends_on": [
+        "E-01",
+        "E-07"
+      ],
+      "basis": [
+        "paper: Figs. 7, 8, S18",
+        "paper: p. 13",
+        "paper: Table S2"
+      ],
+      "summary": "One multilayer device shows relocation above Nb Tc; the SFQ test was run below Nb and MN1 transitions and shows no decoupling."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Magnetic flux trapped as quantized vortices can severely compromise reliability and scalability of superconducting circuits.",
+      "location": "Abstract, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-010",
+        "C-011",
+        "C-013"
+      ],
+      "summary": "Established; abstracts of the cited works report margin loss and malfunction from trapped flux."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Thermal annealing methods can improve circuit operation reproducibility, but they rely on vortices spontaneously and stochastically reaching the intended trapping structures 33,34. These methods can be challenging and hardly extendible to work in high integration density multi-layer integrated circuits",
+      "location": "Introduction, p. 3",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Ref. 33 drives vortices into moats with on-chip heater gradients and demonstrates it on a multilayer process."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Recently, chip-integrated conductors were used to perform local push-and-pull operations and shuttle an individual vortex between designated sites with submicrometer precision 30.",
+      "location": "Introduction, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "The cited paper reports push, pull and shuttle with better than 100 nm precision."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The condition ∆𝐺𝐺 = 0 for adding a vortex, previously used to identify the onset of vortex trapping in superconducting strips and moat-protected films,37,40",
+      "location": "Results, p. 7",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The abstracts report an expulsion-field criterion for strips and a Gibbs-potential comparison for moats."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "As a result, flux trapping remains a problem even in heavily shielded environment with shielding factors of exceeding ~104 to 105 in double magnetic shields of appropriate geometries or employing active magnetic shielding22.",
+      "location": "Introduction, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The abstract of ref. 22 describes an active demagnetization setup and does not state this; full text not accessed."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "This problem long considered unsolvable before the present work.",
+      "location": "Introduction, p. 4",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "C-001"
+      ],
+      "summary": "No source says it was considered unsolvable, and ref. 33 reports a working defluxing method."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "our results establish a pathway toward reliable, scalable superconducting technologies for quantum information processing and energy-efficient computing.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: Figs. 7, 8, S18",
+        "paper: p. 17"
+      ],
+      "summary": "A candidate approach is shown; reliability is not, and no quantum device is tested."
+    }
+  ]
+}

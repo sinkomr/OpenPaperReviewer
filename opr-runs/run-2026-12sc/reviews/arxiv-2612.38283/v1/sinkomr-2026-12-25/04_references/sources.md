@@ -1,0 +1,19 @@
+# Citations table (sources opened in Phases 1-5)
+
+| Id | Source | Identifier | Access | Read at | Supporting quotation | Used for |
+|---|---|---|---|---|---|---|
+| C-001 | Kapur et al., Elimination of Flux Trapping in Superconducting Circuits in Ambient Magnetic Fields (2026) | arXiv:2606.27415 | full_text | https://arxiv.org/pdf/2606.27415 | "Thermal gradients created by integrated on-chip resistive heaters move vortices towards the moats" | F-02, F-06 |
+| C-002 | Stan, Field, Martinis, Phys. Rev. Lett. 92, 097003 (2004) | doi:10.1103/physrevlett.92.097003 | abstract | https://api.openalex.org/works/doi:10.1103/physrevlett.92.097003 | "vortices were observed with a density increasing approximately linearly with field" | F-04, C-06, checklist |
+| C-003 | Semenov, Khapaev, IEEE Trans. Appl. Supercond. 26, 1300710 (2016) | doi:10.1109/tasc.2016.2547218 | abstract | https://api.openalex.org/works/doi:10.1109/tasc.2016.2547218 | "calculation of Gibbs potentials of arbitrary shaped films in a magnetic field" | F-04, A-02 |
+| C-004 | Jeffery et al., Appl. Phys. Lett. 67, 1769 (1995) | doi:10.1063/1.114377 | abstract | https://api.openalex.org/works/doi:10.1063/1.114377 | "continuous moats trap flux more effectively to protect the circuits than small holes" | B-01 |
+| C-005 | Polyakov, Semenov, Tolpygo, IEEE Trans. Appl. Supercond. 21, 724 (2011) | doi:10.1109/tasc.2010.2091384 | abstract | https://api.openalex.org/works/doi:10.1109/tasc.2010.2091384 | "we actively demagnetize a set of original mu-metal magnetic shields" | F-05 |
+| C-006 | Petrelli et al., IEEE Trans. Appl. Supercond. 36, 1 (2026) | doi:10.1109/tasc.2026.3677318 | abstract | https://api.openalex.org/works/doi:10.1109/tasc.2026.3677318 | "flux manipulation on the single vortex level using a network of pulsed electric lines" | B-05, E-08, F-06 |
+| C-007 | Keren et al., Nano Lett. 23, 4669 (2023) | doi:10.1021/acs.nanolett.3c00324 | full_text | https://arxiv.org/pdf/2212.06171 | "the loops can position vortices in sites designated to a precision better than 100 nm" | F-03, B-05 |
+| C-008 | Thuneberg, Kurkijärvi, Rainer, Phys. Rev. Lett. 48, 1853 (1982) | doi:10.1103/physrevlett.48.1853 | abstract | https://api.openalex.org/works/doi:10.1103/physrevlett.48.1853 | "the new mechanism outweighs the traditional volume effect by the factor" | A-05 |
+| C-009 | Shapoval et al., Phys. Rev. B 83, 214517 (2011) | doi:10.1103/physrevb.83.214517 | abstract | https://api.openalex.org/works/doi:10.1103/PhysRevB.83.214517 | "The pinning force has been independently estimated from the local depinning of individual vortices" | A-01, checklist |
+| C-010 | Narayana, Polyakov, Semenov, IEEE Trans. Appl. Supercond. 19, 640 (2009) | doi:10.1109/tasc.2009.2018248 | abstract | https://api.openalex.org/works/doi:10.1109/tasc.2009.2018248 | "well designed circuits would be able to operate in Earth field (0.3 G to 0.6 G) without any shielding" | E-04, F-01, checklist |
+| C-011 | Robertazzi, Siddiqi, Mukhanov, IEEE Trans. Appl. Supercond. 7, 3164 (1997) | doi:10.1109/77.622002 | abstract | https://api.openalex.org/works/doi:10.1109/77.622002 | "flux trapping within the gates, which can reduce bias margins and cause malfunctions" | E-02, F-01, checklist |
+| C-012 | Yohannes et al., Appl. Phys. Lett. 122, 212601 (2023) | doi:10.1063/5.0152552 | full_text | https://arxiv.org/pdf/2305.07607 | "has five superconducting layers – four Nb layers and an additional NbN layer" | E-07 |
+| C-013 | Yamanashi, Imai, Yoshikawa, IEEE Trans. Appl. Supercond. 28, 1 (2018) | doi:10.1109/tasc.2018.2836971 | abstract | https://api.openalex.org/works/doi:10.1109/tasc.2018.2836971 | "This flux linkage induces approximately 4% deterioration of the device margin" | F-01 |
+
+The core checklist cards' own benchmark sources are named in the cards and were not opened in this run.

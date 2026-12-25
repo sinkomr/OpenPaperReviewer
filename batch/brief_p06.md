@@ -36,4 +36,4 @@ run.json values:
 
 Finish: run `python3 {skill}/scripts/build_claims.py {out} --paper {paper_dir}/paper.txt` once more and fix the problems it reports (ignore that claims.json does not exist yet).
 
-Final report (under 120 words): "DONE" or "SKIP: <reason>"; number of claims and verdict counts; anything Phase 7 needs to know that is not in the files; any rule above you broke.
+Final report, one line only: "DONE" or "SKIP: <reason>", then any rule above you broke. Anything Phase 7 needs to know must be in the review files, since its agent does not see your report.

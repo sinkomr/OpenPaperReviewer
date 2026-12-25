@@ -310,7 +310,7 @@ def cmd_mark(args):
         sys.exit(f"status must be one of {STATUSES}")
     for row in rows:
         if row["run_id"] == args.run_id:
-            if args.status in ("p06_running", "p7_running"):
+            if args.status in ("p06_running", "p7_running") and args.status != row["status"]:
                 row["attempts"] = str(int(row["attempts"] or 0) + 1)
             if args.agent:
                 phase = args.phase or ("p06" if args.status.startswith("p06") else "p7" if args.status.startswith("p7") else None)

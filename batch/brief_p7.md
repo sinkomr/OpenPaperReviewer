@@ -20,4 +20,4 @@ Never change a claim's tier, verdict or severity just to satisfy the validator; 
 
 Finish: run the skill's scripts/build_claims.py (with `--paper {paper_dir}/paper.txt --write`) and scripts/validate_review.py on {out}, as SKILL.md says, and fix what they report.
 
-Final report (under 120 words): "DONE"; verdict and severity counts after your pass; each change of verdict or severity, one line each; citation-verification status; validator result; any rule above you broke.
+Final report, one line only: "DONE", the validator result, then any rule above you broke. Changes of verdict or severity are logged in 07_verification.md.
