@@ -142,6 +142,14 @@ def cmd_brief(args):
               "title": row["title"], "commit": config["commit"], "method_version": config["method_version"],
               "reviewer": config["reviewer"], "branch": branch_for(config, row), "parent": args.parent,
               "skill": SKILL_PATH}
+    # From 0.2.6 the skill has its own downloader, which spares arXiv.
+    script = f"{SKILL_PATH}/scripts/open_copies.py"
+    paper = row["arxiv_id"] + row["version"]
+    if git("ls-tree", "--name-only", config["commit_full"], script, text=True).stdout.strip():
+        values["download"] = (f"Download the paper into it with `python3 -I {script} pdf {paper} "
+                              f"$HOME/opr-work/{row['run_id']}/`, and run `pdftotext` on it")
+    else:
+        values["download"] = f"Download the paper from https://arxiv.org/pdf/{paper} into it, with `pdftotext` beside it"
     values["scope"] = scope.format(**values)
     print(text.format(**values))
 
