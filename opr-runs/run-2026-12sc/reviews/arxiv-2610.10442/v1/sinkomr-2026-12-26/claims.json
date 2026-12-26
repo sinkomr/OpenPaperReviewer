@@ -1,0 +1,676 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Each SQUID has a designed zero-field critical current Ic = 522 µA and a loop inductance L = 9.1 pH at 4.2 K.",
+      "location": "Sec. II, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d"
+      ],
+      "summary": "Design values; Device 1 measures 522 µA."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The SQUIDs were designed as flux sensors, with a modulation depth of 27 % (from 522 µA to 379 µA).",
+      "location": "Sec. II, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Recomputed two-junction model gives 379.0 µA."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The cryostat that the measurements were taken in is magnetically shielded and has a residual background flux density of less than 1 µT, or less than one fluxon per 45 µm × 45 µm area",
+      "location": "Sec. II, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Unit conversion checks; zero-field image is flux-free."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the susceptometry scan resolves the multilayer superconducting geometry of the device and is in good agreement with the optical image, allowing us to precisely correlate coordinates from the magnetometry data with the actual on-chip location.",
+      "location": "Sec. III, pp. 2-3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1"
+      ],
+      "summary": "Agreement is visible; registration accuracy is not given."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "During the same cooldown, and without disturbing the circuit, we measure the circuit performance to directly correlate this with the vortex location.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III",
+        "paper: Fig. 2"
+      ],
+      "summary": "IV then imaging in one cooldown; values are paired per image."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We can verify the absence of any trapped flux through electrical measurements of Ic, shown in Fig. 2(a) where there is no measurable change in the critical current of the SQUID",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "Unchanged Ic cannot alone exclude flux; Fig. 4d shows two fluxons with nearly unchanged Ic."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "As the field coil current is increased above 300 µA, the applied flux is sufficient to trap one fluxon within the scanned region",
+      "location": "Sec. III, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Cluster d begins near 0.3 mA."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "When one fluxon is trapped in a moat, the critical current is consistently reduced by approximately 6% from its maximum value (Fig. 2(a) box d).",
+      "location": "Sec. III, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a, 2d"
+      ],
+      "summary": "The data give 5.4%, range about 5.0-5.6%."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The degradation of the critical current arises because magnetic flux from a fluxon trapped in the moat couples into the SQUID loop, changing the relative phase across the two Josephson junctions",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Standard SQUID physics, reproduced by the flux-offset model."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "This configuration represents the lowest energy configuration for two trapped fluxons due to the repulsive force between them.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2e"
+      ],
+      "summary": "No energy calculation or occupancy statistics is shown."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "At field-coil currents above 1.5 mA, two distinct flux configurations corresponding to two different measured values of Ic are observed.",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Clusters f and g are well separated."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "but because the Pearl vortex is on the other side of the SQUID, the flux threading the SQUID opposes the flux from the fluxons trapped in the moats, resulting in less external flux in the SQUID and larger measured Ic.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 2a, 2e-2h"
+      ],
+      "summary": "Sign and size of the Ic shift match an opposing coupling."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Additionally, a similar vortex location indicates a reproducible local pinning site near the device.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2, Fig. 6"
+      ],
+      "summary": "Location repeats under local-coil cooling; a pinning defect is not shown."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "In Fig. 2(i), a fifth fluxon is trapped, with two fluxons consistently occupying the rightmost moat.",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2i",
+        "paper: Sec. III couplings"
+      ],
+      "summary": "One image is shown and Ic cannot tell which outer moat is doubled."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "From simulation, the flux coupled to the SQUID loop inductor is 0.14Φ0 per fluxon in the left and right moats, 0.147Φ0 for the center moat, and -0.043Φ0 for the Pearl vortex",
+      "location": "Sec. III, p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Couplings agree with values inverted from measured Ic; solver inputs are unstated."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The simulated and measured results agree very well, which confirms that pinned vortex does indeed have a significant influence on the SQUID.",
+      "location": "Sec. III, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2, Fig. 3b"
+      ],
+      "summary": "Six states agree to within 7.4 µA (1.9%) with no fitted flux."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "to validate the three-dimensional field-solver calculation of the coupling of fluxons trapped in moats and as Pearl vortices to superconducting circuits.",
+      "location": "Sec. IV, p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Supported for Device 1 and one vortex position, to about 2% of Ic."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "For the one-fluxon configuration shown in Fig. 4(c), the fluxon is localized on the right side of the moat, and the critical current is reduced by 19 percent.",
+      "location": "Sec. III, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a, 4c"
+      ],
+      "summary": "Reduction reads 18.8%; side assignment is supported by the state sequence."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The line cut also shows a clear, single peak in the flux, confirming the localization on the right side of the SQUID in Fig. 4(c).",
+      "location": "Sec. III, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "A single peak is shown; the cut has no position scale or bias-line marker."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "At higher fields, when a second fluxon is trapped, as shown in Fig. 4(d), the critical current almost completely recovers to within 2 percent of the zero field case.",
+      "location": "Sec. III, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Reads 2.2 ± 0.3% against Device 2 zero field, 1.7% against design."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "This is further confirmed by examining the line cut where two distinct peaks are observed. Here the orange curve (left fluxon) was obtained by subtracting the curve from Fig. 4(c) from the total flux response",
+      "location": "Sec. III, p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "The measured cut is one broad dip; the two peaks come from subtracting an assumed component."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "These results confirm that the SQUID bias line acts as a bridge for the screening current and practically separates the single rectangular moat into two regions that can trap fluxons independently.",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 4, Fig. 5",
+        "C-001"
+      ],
+      "summary": "Ic sequence at design inductance and the image shapes support two separately filled regions; no Device 2 simulation is given."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The screening current associated with the trapped fluxon follows a path around the right section of the moat in the superconducting ground plane, transfers to the upper superconducting layer through the Josephson junction, and then crosses the SQUID bias line",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "The path is drawn, not measured or simulated."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "In this configuration Ic is once again suppressed, but slightly less than the one fluxon configuration, due to asymmetries in the coupling between the left and right current paths.",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Unequal couplings in a two-region model account for the smaller suppression."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Despite the different moat geometries, the first off-moat vortex in all three devices appears at nearly the same location in the upper via-array region, when the applied field is generated by the on-chip field coil.",
+      "location": "Sec. III, pp. 5-6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 positions agree within about 6 µm."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "at fields where moats do not prevent off-moat trapping, the preferred trapping location is governed primarily by the physical device layout rather than by randomly distributed defects in the niobium ground plane.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, 5, 6",
+        "paper: Sec. III"
+      ],
+      "summary": "Repetition across separate devices argues against random defects; the field source also matters, as the paper says."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The preferred vortex locations shift away from the upper via-array region and instead occur near the lower via-array region or other edges of the multilayer on-chip field coil.",
+      "location": "Sec. III, p. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Fig. 6 dots are all in the lower region."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The first off-moat vortex is consistently trapped near a field-coil via array or edge, indicating preferred pinning associated with the multilayer device structure.",
+      "location": "Fig. 6 caption, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Three devices agree, but the near-array criterion is broad and the via arrays are not separated from other layout features."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "We show that there are preferential pinning sites for fluxons regardless of moat configuration",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Figs. 2, 5, 6",
+        "C-004"
+      ],
+      "summary": "Sites recur across moat geometries under each field source, from few images per device."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "One possible interpretation is that current crowding and changes in the current direction near the interlayer connections distort the local magnetic-field distribution and lower the vortex-entry barrier in selected regions.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "Offered as a possibility, with no field calculation."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "the continued localization of vortices near via arrays and layer boundaries under global field cooling demonstrates that the multilayer structure itself produces a nonuniform pinning landscape.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Suggestive; four single images do not demonstrate it."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Previous studies have utilized scanning SQUID microscopy (SSM) to image the effectiveness of various moat geometries and the maximum magnetic fields where they no longer prevent vortices in the ground plane but have not directly correlated the location of flux with circuit performance measurements.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "C-003"
+      ],
+      "summary": "No earlier image-plus-electrical correlation was found in a limited search."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Recent studies have shown that perhaps an even more effective approach is to place high aspect ratio (>30) rectangular moats near sensitive parts of a layout or in between repeated structures.",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-007"
+      ],
+      "summary": "Slit effectiveness is supported; placement near sensitive parts is only partly covered."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "effectively divides a single rectangular moat into two independently occupied trapping regions, consistent with the behavior predicted in Ref. 25.",
+      "location": "Sec. III, p. 5",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Ref. 25 could not be read beyond its abstract."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "SSM provides a powerful tool for validating flux-trapping models, identifying unintended pinning sites, and providing feedback for the design and failure analysis of superconducting circuits.",
+      "location": "Sec. IV, pp. 6-7",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 2-6"
+      ],
+      "summary": "The paper demonstrates each use at least once."
+    }
+  ]
+}

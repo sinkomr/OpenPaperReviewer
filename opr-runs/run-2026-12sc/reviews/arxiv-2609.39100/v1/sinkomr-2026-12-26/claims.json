@@ -1,0 +1,650 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The readout systems for these telescopes use microwave frequency multiplexing to simultaneously read out 860 optically-coupled bolometers per transmission line.",
+      "location": "Abstract; §3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3",
+        "paper: Fig. 9"
+      ],
+      "summary": "860 is the designed capacity per line; the measured working fraction is about 81%."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "A single URH carries signals for up to 24 individual RF and DC chains, so four URHs are used to read out the 13 OTs discussed in this work.",
+      "location": "§3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-009"
+      ],
+      "summary": "Counts are consistent with the cited harness design (73 RF chains, 96 available)."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "one fully-loaded seven-slot ATCA crate can therefore read out six such UFMs, or two OTs.",
+      "location": "§3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from one SMuRF system per MF/UHF UFM and one slot for the network switch."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "4 x ATCA crates",
+      "location": "Fig. 2, label",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: §3",
+        "paper: §4",
+        "C-004"
+      ],
+      "summary": "Fig. 2's unit counts (6 tubes, 4 crates, 4 servers, 18 cryostat cards) disagree with the 13-tube system in the text."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "While we have been able to mitigate temperature-related failures of some of these components by procuring “industrial” versions, which are rated to significantly lower temperatures, we have had to actively monitor for failures of other components and replace as necessary",
+      "location": "§4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A plain report of operating experience that no conclusion depends on beyond itself."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "previous work has established that these diurnal temperature changes do not introduce a systematic signal contamination via changes to the physical lengths and dielectric permittivities of the SMuRF systems’ warm coaxial cables",
+      "location": "§4",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "The cited field study says the drift contribution is within the readout noise budget, not that there is none."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Solving these engagement issues and sourcing components which are robust to the ambient environment are key factors which have enabled us to sustain operation of the readout system with minimal physical intervention.",
+      "location": "§4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4"
+      ],
+      "summary": "No uptime, failure or intervention record is given."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "As resonator locations, in the absence of a flux ramp or incident TES signal, do not appreciably shift during operation, we run this tuning step once per cool-down of the LATR.",
+      "location": "§5.1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard procedure; the tracking loop absorbs small shifts."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "We target a flux ramp amplitude equivalent to five flux quanta in the SQUIDs as a flux ramp modulation frequency of 20 kHz has been shown empirically to minimize RF phase noise (M. Silva-Feaver 2023).",
+      "location": "§5.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §5.2"
+      ],
+      "summary": "The sole support is a thesis that was not opened."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "This tracking initialization process typically takes about 5 minutes and it is run after every tune of the system",
+      "location": "§5.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Routine procedural statement."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Note that we observe instability in the UHF detectors around low bias points due to their fast time constants. However, this does not appreciably affect our measurement of the transition",
+      "location": "§5.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8b",
+        "C-005"
+      ],
+      "summary": "Fig. 8b shows smooth UHF transitions well above the unstable region."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "We find this to be an effective balance between maintaining optimal detector bias points and observing efficiency.",
+      "location": "§5.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §5.3"
+      ],
+      "summary": "No bias drift against time or PWV is shown to support the four-hour cadence."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We find that 93.1% of microwave resonators and 86.3% of SQUIDs are identified, with strong consistency across passbands.",
+      "location": "§6.1; Fig. 9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "paper: §6.1"
+      ],
+      "summary": "Recomputed from Fig. 9's drawn levels; passband values lie within a few percent."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "successful readout of 81.4% of its optically-coupled bolometers",
+      "location": "Abstract; §6.1; §7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "paper: §3",
+        "paper: §6.1"
+      ],
+      "summary": "Fig. 9's denominator includes dark channels and omits one module; counting it gives 79.2%."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "which is in excess of the 70% and 80% criteria used for the baseline and goal projections, respectively, presented in Simons Observatory Collaboration (2019).",
+      "location": "§6.1; Abstract (\"exceeds projections\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: §6.1",
+        "paper: Fig. 9",
+        "C-006"
+      ],
+      "summary": "Exceeding 70% is secure; exceeding 80% depends on leaving out a module and on a looser yield definition than operating detectors."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The relatively lower fraction of LF TES detectors which exhibit a measured transition may be improved as we continue to optimize their parameters for I−V curve acquisition",
+      "location": "§6.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §6.1"
+      ],
+      "summary": "The heating explanation is plausible but no test of it is shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Despite the five-fold increase in bias line voltage between the two measurements, we observe a 2.5x increase in the low-frequency noise at 0.01 Hz for 90 GHz detectors, and 3.8x for 150 GHz detectors.",
+      "location": "§6.2; Fig. 10",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 10",
+        "paper: §6.2"
+      ],
+      "summary": "The fit ratios recompute, but at the low bias they are set partly by a subtraction floor, so the true scaling may be steeper."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Assuming a two-fold increase in low-frequency bias line noise from doubling the bias line voltage from 0.5V0.5Rfrac —which would be an over-estimate given this measurement—this would predict a five-fold overall decrease",
+      "location": "§6.2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: §6.2",
+        "C-008"
+      ],
+      "summary": "Divider attenuation of about ten and at most linear scaling give the five-fold figure."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "this reduced low-frequency bias line noise would predict a knee frequency of O (100 µHz) at 90 GHz and O (1 mHz) at 150 GHz",
+      "location": "§6.2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 10"
+      ],
+      "summary": "Recomputes to 0.11 mHz and 3.4 mHz, an extrapolation below the fitted band."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "which is several orders of magnitude below the knee frequency needed to enable the LAT’s multipole coverage",
+      "location": "§6.2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: §6.2",
+        "C-002"
+      ],
+      "summary": "Against a 0.1 Hz requirement the margin is about three orders at 90 GHz and only a factor of 30 at 150 GHz."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This therefore shows strong performance of the DC signals output by the SMuRF systems’ RTMs, whose stability is not significantly contributing to low-frequency noise.",
+      "location": "§6.2; §7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 10"
+      ],
+      "summary": "Per detector the scaled bias noise is far below the measured in-transition noise; common-mode behaviour is not examined."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We observe white noise performance of roughly 34 pA Hz−1/2 for the dark stare scan, and roughly 35 pA Hz−1/2 for the on-sky CMB scan.",
+      "location": "§6.3.1; Fig. 11",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11",
+        "C-005"
+      ],
+      "summary": "Fig. 11's labels and spectra agree with the text."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "these changes do not appreciably impact the computed knee frequency.",
+      "location": "§6.3.1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11"
+      ],
+      "summary": "Knees of 0.18 and 0.13 Hz; the fit labels recompute to these."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "While we observe a large number of spikes, we find that they are narrow in frequency space and therefore make a small contribution to the signal’s variance.",
+      "location": "Fig. 11 caption",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11"
+      ],
+      "summary": "No integrated variance with and without the spikes is given."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "We measure a median readout white noise of 68.1 pA Hz−1/2 .",
+      "location": "§6.3.2; Fig. 13",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 13"
+      ],
+      "summary": "The histogram is consistent with the median; no uncertainty is given."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "readout noise-equivalent current consistent with pre-deployment specifications.",
+      "location": "Abstract; §6.3.2 (\"performing as expected\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: §6.3.2",
+        "paper: Fig. 13",
+        "C-002"
+      ],
+      "summary": "68.1 is 5% above the nominal 65 pA/√Hz but meets the noise budget behind it; the text should say so."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "this may be due in part to the fact that resonator quality factor has been shown to decrease upon coupling to detectors (D. Dutcher et al. 2026).",
+      "location": "§6.3.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "C-005",
+        "C-002"
+      ],
+      "summary": "The cited work reports a 9% Q drop with a negligible effect on noise."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "We performed this optimization once following the installation of the detector modules and readout system to the LATR, and we use the attenuations which produce the minimum measured white noise for all subsequent data acquisition.",
+      "location": "§6.3.2; Fig. 12",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12"
+      ],
+      "summary": "Fig. 12 shows a smooth minimum for one band."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "Figure 13 shows that that readout is on the order of a percent-level contribution to overall on-sky in-transition noise.",
+      "location": "§6.3.2; §7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 13"
+      ],
+      "summary": "(68/400 to 500)² is 2 to 3% of the variance, about 1% of the amplitude."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Nearly 100,000 optically-coupled transition-edge sensor bolometers have been deployed across the observatory’s four telescopes",
+      "location": "Abstract; §1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §1"
+      ],
+      "summary": "63,000 plus three times 12,000 is 99,000."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "This has enabled the largest deployment of superconducting sensors for astronomical observations to date.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §1"
+      ],
+      "summary": "The count is far above other TES cameras known to the reviewer; no survey is given."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "This system achieves a multiplexing factor of 860 for optically-coupled detectors, which is more than 12x that of telescopes which use other paradigms such as time-division or frequency-division multiplexing",
+      "location": "§1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "860/68 = 12.6 against the fielded maximum in the cited work."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "We show that the readout system’s performance enables the instrument to meet key benchmarks",
+      "location": "Abstract; §7",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03",
+        "E-05"
+      ],
+      "basis": [
+        "paper: §6.1",
+        "paper: §7",
+        "paper: Fig. 13",
+        "C-002"
+      ],
+      "summary": "Baseline yield and noise benchmarks are met; the knee of detector-coupled readout is not reported."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "We have presented the successful deployment and commissioning of the detector readout system for the Simons Observatory LAT’s 63,000 detectors.",
+      "location": "§7",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "paper: Fig. 13"
+      ],
+      "summary": "Tuning, tracking, I–V and noise data from the installed receiver show a working system."
+    }
+  ]
+}
