@@ -1,0 +1,558 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Based on these results, we adopted δd = 20 µm for all films (Table 1), which is an order of magnitude larger than the micrometer resolution.",
+      "location": "Sec. 2.1, p.4, Table 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1, Table 1",
+        "C-001"
+      ],
+      "summary": "The 20 µm covers variation between thickness readings, not whether the reading equals the thickness the beam crossed; the films' optical paths differ far more than their equal solid mass suggests."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "multiple internal reflections were neglected owing to the relatively low refractive indices of polymers in the THz range [15, 37]",
+      "location": "Sec. 2.2, p.6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2, Sec. 3.1",
+        "C-010"
+      ],
+      "summary": "Adequate for n; for κ the neglected echo can matter at the percent-to-tens-of-percent level at 0.5 THz and is not in the error bars."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the thickness uncertainty was propagated as δn = (n − 1) δd/d and δκ = κ δd/d, and from these to derived quantities.",
+      "location": "Sec. 2.2, p.6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2, Table 2"
+      ],
+      "summary": "δn and δκ are right to first order, but derived errors (tan δ) ignore correlation and no amplitude-noise or repeatability term is included."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "all films exhibited sufficient signal-to-noise ratios for reliable extraction of their optical coefficients.",
+      "location": "Sec. 2.2, p.5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2"
+      ],
+      "summary": "No amplitude spectra, noise floor or repeat traces are shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The pristine film has a refractive index of about 1.53 and an absorption coefficient of about 13 cm−1 at 1 THz",
+      "location": "Abstract; Sec. 3; Sec. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Table 2, Fig. 3"
+      ],
+      "summary": "Figures, table and transmittance are mutually consistent and close to reported values for PMMA."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Incorporating the complex lowers the refractive index to about 1.34 and 1.28 at 1 and 10 wt%, with most of the reduction already at 1 wt%.",
+      "location": "Abstract; Sec. 3.1; Sec. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Table 1, Table 2, Fig. 3(c)",
+        "paper: Sec. 2.1"
+      ],
+      "summary": "Holds as apparent indices of three particular films given micrometer thicknesses; one film each, and porosity or thickness bias are not excluded as causes."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Incorporating the Eu(III) complex changes this response well beyond the measurement uncertainty, even at the lowest concentration.",
+      "location": "Sec. 4, p.12",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "A-01",
+        "A-03",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. 2.1–2.2, Figs. 3–4"
+      ],
+      "summary": "The differences exceed the thickness-reading band, which is the only uncertainty evaluated; reproducibility between films is unknown."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "At 1 THz, α of the pristine film is about 13 cm−1 , at the lower end of the range reported for PMMA, from about 13 to 23 cm−1 [14, 15, 27] (Table 2).",
+      "location": "Sec. 3.2, p.8; Sec. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table 2, p.10"
+      ],
+      "summary": "The paper's own Table 2 data for Ref. [16] imply about 7.5 cm−1 at 1 THz, below the pristine film."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "and weakens its dispersion to less than 0.05 over the measured range.",
+      "location": "Sec. 3.1, p.8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "The 1 wt% curve spans 0.052; the pristine span is 0.064."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "in the 10 wt% film it stays above 0.55, with the minimum shifted slightly to about 3.3 THz.",
+      "location": "Sec. 3.1, p.6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "The plotted curve reaches 0.53 at 3.3 THz and 0.44 at 5 THz."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Above 1.5 THz, in contrast, the transmittance increases with the complex concentration",
+      "location": "Sec. 3.1, p.6–7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "The 1 wt% and pristine curves cross at 1.89 THz, not 1.5 THz."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The complex also increases the absorption below about 1.5 THz",
+      "location": "Abstract; Sec. 3.1; Sec. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a), Fig. 3(d)"
+      ],
+      "summary": "True for 1 wt%; the 10 wt% film absorbs less than pristine from 1.10 to 1.70 THz."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the loss tangent at 0.5 THz rises from about 0.05 to 0.12 and 0.16.",
+      "location": "Abstract; Sec. 3.2; Sec. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table 2, Fig. 3(d), Fig. 4(b)"
+      ],
+      "summary": "The rise is established; for 1 wt% Table 2 gives 0.12(2) and Fig. 4(b) reads 0.10, a mismatch to correct."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Above about 2 THz, in contrast, the three films have similar losses within the uncertainty",
+      "location": "Sec. 3.2, p.10",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)"
+      ],
+      "summary": "The tan δ curves lie within about 0.017 of each other from 2 to 4.5 THz, inside the uncertainties of Table 2."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "For the pristine film this frequency is about 0.8 THz, whereas the doped films exceed this threshold over the whole measured range",
+      "location": "Sec. 3.2, p.8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "The curves show this."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "while leaving the absorption above about 3.5 THz essentially unchanged.",
+      "location": "Sec. 4, p.12",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "Holds from about 4 to 4.7 THz and roughly for 1 wt%; the 10 wt% film differs by −23% at 3.8 THz and +44% at 5 THz."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "while the band near 3 THz becomes weaker.",
+      "location": "Abstract; Sec. 3.1; Sec. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(c),(d), Fig. 4(a)"
+      ],
+      "summary": "Absorption per geometric thickness is lower, but per unit optical path, which does not depend on d, it is higher in the doped films."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "This additional absorption lowers the effective exponent of the disorder-induced absorption from 1.33 to 0.79 at 1 wt%",
+      "location": "Abstract; Sec. 3.2; Sec. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(c), p.11"
+      ],
+      "summary": "Reproduces for 0.5–2.5 THz and the drop persists in other windows, though its size (0.2 to 1.0) depends on the window."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "a single power law no longer describes the data (β = 0.56(1), A = 27.9 cm−1 , R2 = 0.39)",
+      "location": "Sec. 3.2, p.11",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(c)"
+      ],
+      "summary": "Refit gives β = 0.55, R² = 0.39."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the thickness uncertainty mainly affects A and has little effect on β",
+      "location": "Sec. 3.2, p.11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eq. (1), Eq. (2)"
+      ],
+      "summary": "α and n−1 both scale as 1/d, which changes the frequency dependence of nα very little."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "within the range of 1.17 to 1.9 reported for PMMA [14, 16, 17, 27]",
+      "location": "Sec. 3.2, p.11",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2"
+      ],
+      "summary": "The cited full texts were not reached."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The band therefore reflects the low-frequency vibrational dynamics of the glassy matrix.",
+      "location": "Sec. 3.2, p.11; Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(d)",
+        "C-004"
+      ],
+      "summary": "The band is in the dopant-free film and matches the reported bulk PMMA peak near 2.3 THz."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Its weakening in the doped films, together with the additional absorption at low frequencies and the lower refractive index, suggests that the complex modifies the vibrational response of the PMMA matrix itself",
+      "location": "Sec. 3.2, p.11–12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-06",
+        "B-02"
+      ],
+      "depends_on": [
+        "C-06",
+        "C-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. 3.2",
+        "paper: Fig. 3",
+        "paper: Fig. 4"
+      ],
+      "summary": "Of the three observations offered, the weakening disappears under a thickness-free normalisation and the lower index is confounded with porosity or thickness."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "These findings suggest that the complex modifies the PMMA matrix during film formation",
+      "location": "Abstract; Sec. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02",
+        "C-06"
+      ],
+      "depends_on": [
+        "B-02",
+        "C-01",
+        "C-06",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. 3",
+        "C-002"
+      ],
+      "summary": "The doped films differ from the pristine one in ways thickness does not explain; that the complex altered the matrix is not isolated from other causes."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "they quantify the THz losses that accompany the luminescent functionality of these doped films.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Table 2, Fig. 4"
+      ],
+      "summary": "Effective losses of these three films were measured and are reported; the one table-figure mismatch is charged to C-02."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "To our knowledge, the effect of a luminescent molecular complex on the THz response of a polymer host has not been reported.",
+      "location": "Sec. 1, p.3",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1"
+      ],
+      "summary": "A brief web search in this run found no earlier report."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "coordination between the carbonyl groups of PMMA and Eu(III) complexes has been proposed [13]",
+      "location": "Sec. 1, p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "[13] proposes it, for other Eu complexes in electrospun PMMA fibres."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Large changes in the THz optical constants of PMMA at low dopant contents have also been reported for boron nitride nanotubes at 0.2 and 0.5 wt%",
+      "location": "Sec. 3.1, p.8",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The abstract of [27] reports a significant effect and both explanations."
+    }
+  ]
+}
