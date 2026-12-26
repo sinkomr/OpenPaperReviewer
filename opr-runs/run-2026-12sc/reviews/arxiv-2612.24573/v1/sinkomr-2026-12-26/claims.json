@@ -1,0 +1,675 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The 32-channel detector is implemented using two 16-channel interleaved SNSPD arrays, each with a circular photosensitive area of 23 μm in diameter. The nanowire width and pitch are 80 and 140 nm, respectively.",
+      "location": "Sec. 2.1, Fig. 1b",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1, Fig. 1b"
+      ],
+      "summary": "Routine fabrication statement consistent with the figures."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the electrical memory of the readout is matched to the intrinsic recovery time of the nanowire, so that the charge deposited on the coupling capacitor by a detection event is cleared within the detector's own recovery.",
+      "location": "Sec. 2.1 (also Abstract, Sec. 3)",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1, Fig. 2a, Fig. 2e",
+        "C-001"
+      ],
+      "summary": "Designed by the rule of [39], but the recovery constant is never given and the matching is not measured; the pulse tail outlasts the 10 ns efficiency recovery."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "this architecture suppresses readout-induced timing degradation, preserves stable operation, and mitigates the trade-off between count rate and timing jitter.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Figs. 2–4 (no control)",
+        "C-001"
+      ],
+      "summary": "Shown with a control only for single detectors in the cited preprint, not for this array."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the detector operating point remains stable under dynamically varying photon flux, without requiring bias-current readjustment as the count rate increases.",
+      "location": "Sec. 2.1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. 2.1, Fig. 2g"
+      ],
+      "summary": "No bias scan at different rates and no time-varying flux measurement for this array."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the additional damping branch provides an anti-latching current path, enhancing the robustness of the SNSPD array against transient electromagnetic disturbances.",
+      "location": "Sec. 2.1",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1"
+      ],
+      "summary": "No latching or disturbance test is reported."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "indicating a detector dead time of 6-7 ns and a complete recovery time of approximately 10 ns.",
+      "location": "Sec. 2.2, Fig. 2a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "The autocorrelation rises between about 7 and 10 ns as stated."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "yielding mean values of 7.1 ns, 17.1 ps, 20.9 μA, and 2.4%, respectively.",
+      "location": "Sec. 2.2, Fig. 2d",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "Bar heights read from the figure reproduce the means."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The fabricated detector system with 32 nanowires achieves an average timing jitter of 17.1 ps at low count rates",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b, 2d, 3b, 3c"
+      ],
+      "summary": "Mean of one-channel-at-a-time measurements; the operating system measured 28 ps at 5 Mcps."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "reaches a maximum SDE of 75.1%",
+      "location": "Abstract; Fig. 2f",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract, Sec. 2.2, Fig. 2d, 2f",
+        "C-002"
+      ],
+      "summary": "TE plateau of Fig. 2f reaches 75.1%, consistent with the per-channel sum; calibration method and uncertainty are not given."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "This relatively weak polarization dependence is attributed to the incorporation of the SiO dielectric layer, which mitigates polarization sensitivity in the multilayer detector structure",
+      "location": "Sec. 2.2, Fig. 2f",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 2f, Sec. 2.2"
+      ],
+      "summary": "Ratio 75.1/62.6 = 1.20 stands; the role of the SiO layer has no control."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "the total DCR accounts for only approximately 0.03% of the intended operating count rate of 1 Gcps",
+      "location": "Sec. 2.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2"
+      ],
+      "summary": "300 kcps / 1 Gcps = 0.03%."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "This background is primarily associated with blackbody radiation entering through the room-temperature end of the MMF.",
+      "location": "Sec. 2.2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2"
+      ],
+      "summary": "No blocked-fibre or filtered measurement is shown."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The system achieves a 3-dB count rate of 2.2 Gcps",
+      "location": "Sec. 2.2, Fig. 2g",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2g, App. C"
+      ],
+      "summary": "The curve crosses 0.5 near 2.2 Gcps."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "reaches a maximum SDE of 75.1% and aggregate count rate of 4.5 Gcps.",
+      "location": "Abstract (count-rate part); Fig. 2g",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2g, App. C"
+      ],
+      "summary": "A recorded point near 4.5 Gcps exists, at about 7% relative efficiency."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The latter is in close agreement with the estimated maximum count rate of 4.36 Gcps calculated from the mean channel dead time and the 31 simultaneously operating channels.",
+      "location": "Sec. 2.2",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. 2.2"
+      ],
+      "summary": "31/7.1 ns = 4.37 Gcps; the 3% gap is explained by the dead-time definition."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The count-rate dependence of the array efficiency up to the 3-dB point is thus described by the intrinsic recovery of the nanowire alone, leaving no observable count-rate-dependent loss from the readout network.",
+      "location": "Sec. 2.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.2, Fig. 2g"
+      ],
+      "summary": "The 3-dB point matches, but loss at 1 Gcps is 27% against 23% predicted."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "an absolute system detection efficiency (SDE) of 54.8%",
+      "location": "Abstract; Sec. 2.2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. 2.2, Fig. 2f, 2g, A1c, A2"
+      ],
+      "summary": "A product of a normalized value and the plateau SDE, not a measurement at the operating point."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The resulting intrinsic SNSPD-system timing jitter, expressed in FW50%M, is 28, 40, and 79 ps, respectively.",
+      "location": "Sec. 2.3, Fig. 3b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.3, Fig. 3b"
+      ],
+      "summary": "Arithmetic reproduces, but quadrature subtraction of approximate widths is an estimate."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The predicted timing jitter is substantially lower than that measured during parallel operation, indicating additional timing degradation associated with multichannel operation. Several factors contribute to this discrepancy.",
+      "location": "Sec. 2.3, Fig. 3c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.3, Fig. 3c, Fig. 4c"
+      ],
+      "summary": "The excess is shown; the share of each cause is not measured."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "no significant electrical crosstalk was observed in the present measurements.",
+      "location": "Sec. 2.3; App. A",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.3, App. A"
+      ],
+      "summary": "No electrical-crosstalk measurement or bound is shown."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "All channels exhibit an improvement in timing jitter, although the degree of improvement varies among channels.",
+      "location": "Sec. 2.3, Fig. 4b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b",
+        "C-009"
+      ],
+      "summary": "Every plotted channel narrows, to near its pile-up-free reference."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "maintains 47 ps timing jitter at an aggregate count rate of 1 Gcps",
+      "location": "Abstract; Fig. 4c",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Sec. 2.3, Fig. 4c, App. C"
+      ],
+      "summary": "Measured width is 62 ps; 47 ps is an offline, instrument-subtracted estimate from channels recorded in turn."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "control measurements indicate that this residual asymmetry originates from the pulsed laser source rather than the SNSPD system.",
+      "location": "Sec. 2.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.3"
+      ],
+      "summary": "The control measurements are not in the paper."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the thermal crosstalk probability falls below 1% when the normalized bias current is set to 0.77",
+      "location": "App. A, Fig. A1b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. A1b"
+      ],
+      "summary": "Fig. A1 shows the delayed peak vanishing at 0.77 Isw."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "delayed by approximately 2-5 ns, arises from false detection events triggered by thermal crosstalk",
+      "location": "App. A, Fig. A1a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. A1a"
+      ],
+      "summary": "Plotted peaks sit about 0.9–1.7 ns after the photon peak; only tails reach further."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "This resolves the trade-off between count rate and timing jitter imposed by nanowire recovery dynamics and their interplay with readout circuitry.",
+      "location": "Sec. 3",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 3b, 3c, 4c"
+      ],
+      "summary": "Jitter still rises severalfold with count rate; it is reduced by correction, not resolved."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "so that the detector, not its electronics, sets the operating point, without the noise penalty of DC coupling.",
+      "location": "Sec. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. 3",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "No DC-coupled comparison is made, and the cited works do not quantify such a penalty."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "we demonstrate a 32-channel SNSPD system that combines Gcps throughput with sub-50-ps timing jitter under simultaneous multichannel operation.",
+      "location": "Sec. 1 (and title)",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Sec. 2.2, 2.3, App. C"
+      ],
+      "summary": "31 channels operated; sub-50 ps is a derived value at 1 Gcps, not at higher rates."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the data plotted here correspond to measurements performed using a single 4 K amplifier, with the system-level performance extrapolated from individual-channel results",
+      "location": "Sec. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The source states the 46 ps value is estimated from one nanowire."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "which has achieved a maximum count rate of 10 Gcps[23]",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008"
+      ],
+      "summary": "Abstract gives 11.7 Gcps obtained by per-pixel characterization."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "a 14-pixel superconducting nanowire single-photon detector (SNSPD) operating at 320 Mcps with a system detection efficiency of 64% and a timing jitter of 58 ps enabled a time-bin quantum key distribution system to achieve a secret key rate of 64 Mbps",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The published source states these values."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "Its 64-pixel SNSPD receiver exhibited a timing jitter of approximately 157 ps at a detection rate of 500 Mcps",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "118 ps rising by about 35% gives about 160 ps."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "This work demonstrates an advanced SNSPD system in terms of the combined performance of count rate, timing resolution, and experimentally demonstrated parallel-channel operation.",
+      "location": "Sec. 3, Fig. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "C-002",
+        "C-003",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "Even at 62 ps no measured system plotted is both faster and lower in jitter; Fig. 5 mixes derived and measured widths."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "These results open a new route to high-throughput, high-time-resolution single-photon detection for photonic sensing, communication, and quantum optical systems.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-03"
+      ],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Figs. 2–4",
+        "C-001"
+      ],
+      "summary": "A working fast array is shown; the contribution of the readout route to it is not isolated."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "the use of MMF coupling offers a practical approach to interfacing the detector with optical systems requiring flexible multimode optical connections.",
+      "location": "Sec. 3",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1"
+      ],
+      "summary": "Coupling was through an MMF fed by a single-mode fibre, so filled-mode operation was not tested."
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "the QARC dissipates approximately three orders of magnitude less power than readout chains containing semiconductor amplifiers",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. I p. 2",
+        "paper: Fig. 5",
+        "C-003"
+      ],
+      "summary": "Holds on-chip; the drawn pump and bias lines put about 3 mW on 4.45 K."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Requiring -40 dBm of pump power at the KTWPA input places pump dissipation at the 3 K stage at 10 µW.",
+      "location": "Sec. I, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I p. 2",
+        "paper: Fig. 5",
+        "C-003"
+      ],
+      "summary": "The paper's own attenuation values give about 1 mW per pump, not 10 µW."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "our KTWPAs dissipate approximately 120 nW of dc power and 90 nW of rf power at their mounting stage.",
+      "location": "Sec. I, p. 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Arithmetic on the stated assumptions is correct."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "This yields βKTWPA ∼ 0.3, which is more than an order of magnitude higher than HEMTs [26].",
+      "location": "Sec. I, p. 3 (Abstract: \"higher output-power-to-total-power ratio\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. I p. 3",
+        "paper: Fig. 2(c)",
+        "paper: Fig. 5",
+        "C-001"
+      ],
+      "summary": "Rests on another tuning's OP1 and excludes warmer-stage heat; this chain's own data give beta near or below HEMT."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "This amount of gain takes the QL of 0.5 quanta (0.24 K at 5 GHz) and amplifies it above 300 K.",
+      "location": "Sec. I, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I p. 2"
+      ],
+      "summary": "0.24 K is one quantum, not half."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the QARC maintains an input compression point of -93 dBm",
+      "location": "Abstract; Fig. 2(c)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Read directly from Fig. 2(c), for 6.5 GHz and the QARC tuning."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "which exceeds that of many contemporary Josephson-junction-based parametric amplifiers.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [],
+      "summary": "Consistent with published typical values."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "This is the minimum IP1 achievable by the QARC and will increase should the QARC be operated at a GBP-optimized tuning",
+      "location": "Fig. 2 caption",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b,c)"
+      ],
+      "summary": "One frequency cannot establish a minimum."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "resulting in η = 0.8 (see Appendix B).",
+      "location": "Sec. III.A, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.A p. 5",
+        "paper: App. B pp. 9-10"
+      ],
+      "summary": "0.8, 0.7 and -0.7 dB (0.85) are all given."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the y-intercept of the resulting fit to Eq. (12) yields the excess noise.",
+      "location": "Sec. III.A, p. 5; App. B",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (12), (B1)-(B3)",
+        "paper: Fig. 4(b)",
+        "C-002"
+      ],
+      "summary": "Printed model lacks a noise term, idler input and plane conversion."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Of the free parameters not directly addressed by the statistical treatment, η plays the biggest role in determining uncertainty and is propagated separately.",
+      "location": "Sec. III.B, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.B",
+        "paper: App. B, Eqs. (B6)-(B7)"
+      ],
+      "summary": "The calibration budget omits the larger eta ambiguity."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "thus we conclude the HAC method is a robust statistical uncertainty estimator.",
+      "location": "App. B, p. 10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Bootstrap cross-check reported and adequate for statistical errors."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "adding noise of less than 2 quanta over a 1 GHz bandwidth.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 3(a)",
+        "paper: Eqs. (B1)-(B3)",
+        "C-002"
+      ],
+      "summary": "Plotted values comply, but the margin below 2 is within the unresolved analysis factors."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "provides sufficient gain that a cryogenic semiconductor follow-on amplifier can be eliminated without degradation of the system noise.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)",
+        "paper: Sec. III.C"
+      ],
+      "summary": "True only over about 1.2 GHz; elsewhere the QARC is mostly 2-8 times noisier."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "With the QARC we obtain nearly 2 GHz of bandwidth where the mean excess noise is also 5 quanta or less.",
+      "location": "Sec. III.C, p. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The stated bandwidth is met with margin, subject to B-02."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The semi-QARC tuning demonstrates nearly 5 GHz of bandwidth where the system excess noise is below 5 quanta.",
+      "location": "Sec. III.C, p. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches Fig. 3(a)."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "we demonstrate nearly 5 GHz of bandwidth where the readout chain system excess noise is below 2 quanta.",
+      "location": "Sec. V, p. 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)",
+        "paper: Fig. 4(c)",
+        "paper: Sec. III.C"
+      ],
+      "summary": "The plotted trace exceeds 2 quanta across the middle of the band."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This is the first time an amplifier chain omitting a cryogenic semiconductor amplifier has operated this near to the QL over these bandwidths.",
+      "location": "Sec. III.C, p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "No counter-example found in a limited search."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "the amplifier chain operates at the KTWPA added noise intrinsic limit of Nult sys,ex = 0.8 ± 0.7 quanta.",
+      "location": "Sec. III.C, p. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.C p. 6",
+        "paper: Sec. V p. 8",
+        "paper: Fig. 3(a,b)"
+      ],
+      "summary": "Two values (0.8 ± 0.7 and about 1.3) for one limit."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the flattening of the QARC excess noise between approximately 6 GHz and 7.5 GHz to the same ultimate noise level as the semi-QARC",
+      "location": "Sec. III.C, p. 6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)"
+      ],
+      "summary": "At equal frequencies the two differ by about a factor of two."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "With this tuning the QARC achieves a competitive system excess noise with the semi-QARC over the QARC’s ∼2 GHz 3 dB bandwidth",
+      "location": "Sec. V, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2(b)",
+        "paper: Fig. 3(a)"
+      ],
+      "summary": "Holds for the central 1.2 GHz, not the edges of the 2 GHz."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "we observe that the total KTWPA gain is only barely sufficient to overwhelm the WAMP added noise over much of its bandwidth.",
+      "location": "Sec. III.C, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with Figs. 2(b) and 3."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "we can conclude that the ripple in Nsys,ex for the semi-QARC is due to intermodulation distortion or spurious frequency conversion.",
+      "location": "Sec. III.C, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)",
+        "paper: Fig. 3(a)"
+      ],
+      "summary": "The premise of sufficient first-stage gain is doubtful where noise peaks."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "just as in the SNTJ case, the high bias limit is independent of this factor – making the MR noise source an effective SNTJ-alternative.",
+      "location": "Sec. IV, p. 8",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (18)-(20), Fig. 4(a,b), Fig. 5"
+      ],
+      "summary": "The plotted curve needs T0 near 4 K, where the data are not in the high-bias limit."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The y-intercept yields the semi-QARC excess noise of 1.0 quanta at 7 GHz with this tuning.",
+      "location": "Fig. 4 caption",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02",
+        "D-01"
+      ],
+      "depends_on": [
+        "B-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(a,b)",
+        "paper: App. B"
+      ],
+      "summary": "Depends on the unestablished estimator and source temperature."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "our preliminary analysis shows that the two noise sources provide consistent results over the semi-QARC bandwidth.",
+      "location": "Sec. V, p. 9 (Sec. IV: \"excellent agreement in the ultimate system noise\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(c,d)",
+        "paper: Sec. IV"
+      ],
+      "summary": "Differences reach about 3 sigma and tunings differ, so the comparison does not validate the source."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "in the shot-noise regime, where the length is below the electron mean free path.",
+      "location": "Sec. IV, p. 8",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV p. 8"
+      ],
+      "summary": "The stated regime boundary conflicts with standard mesoscopic usage (recalled)."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "omission of semiconductor amplifiers reduces the burden on the cryogenic cooling system by orders of magnitude and improves the scalability and orbital-feasibility of nQL readout chains.",
+      "location": "Sec. V, p. 9",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. I",
+        "paper: Fig. 5",
+        "C-003"
+      ],
+      "summary": "Orders of magnitude apply to the chips, not to the built chain."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "These results show nQL performance is accessible in readout chains without semi-conductor follow-on amplifiers inside the cryostat.",
+      "location": "Sec. V, p. 8",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The qualitative demonstration survives the analysis questions."
+    }
+  ]
+}

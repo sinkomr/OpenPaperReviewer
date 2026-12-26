@@ -1,0 +1,830 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The design and physical properties of these tiles indicate they should maintain adequate absorption properties for the 350 GHz band",
+      "location": "Sec. 2.1, p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1",
+        "C-003"
+      ],
+      "summary": "The cited work measures 90-170 GHz and designs for 90-270 GHz; 350 GHz is an extrapolation."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The input chains also feature 10 dB attenuators mounted at 4 K, 6 dB attenuators at 1 K, and 6 dB attenuators at 100 mK.",
+      "location": "Sec. 2.2, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3, p. 4"
+      ],
+      "summary": "Fig. 3 shows 10 dB at 100 mK and 6 dB at 4 K, the reverse of the text."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Each array contains 3448 detectors made of 30 nm thick aluminum fabricated on a hexagonal 550 µm-thick, 15 cm diameter silicon-on-insulator (SOI) wafer.",
+      "location": "Sec. 2.4, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.4",
+        "paper: Table 2"
+      ],
+      "summary": "Consistent with Table 2 and the stated design; the 63 µm device layer matches a quarter wave in Si."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "a broadband camera that will field more than 10,000 microwave kinetic inductance detectors (KIDs) across three detector arrays",
+      "location": "Abstract; Sec. 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Table 2, p. 5"
+      ],
+      "summary": "10,344 are designed, but Table 2 gives 9907 physically present after trimming, below 10,000."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Forecasts show this module will be capable of making the most sensitive to-date measurements of polarized dust emission over a large fraction of the sky at this frequency",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The cited forecast says Prime-Cam will improve on the Planck 353 GHz map by more than 2 over more than half the sky."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the 350 GHz module discussed here is forecasted to improve on the signal-to-noise ratio of current state-of-the-art Planck 353 GHz polarized dust foreground measurements by a factor of > 2",
+      "location": "Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "Matches the cited forecast for the Prime-Cam wide-field survey."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "may enable experiments such as Simons Observatory (SO) to detect r as low as 0.002",
+      "location": "Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The cited forecast gives r = (0.2 ± 2.7)×10⁻³ for zero input signal and no detection threshold of 0.002."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the noise measured on a witness chip fabricated alongside the array shows no significant 1/f noise down to 0.1 Hz even under dark conditions",
+      "location": "Sec. 2.4, p. 7; Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "For the one resonator shown, the spectrum is nearly flat down to 0.1 Hz."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "increasing the capacitor geometries appears to have reduced the 1/f noise",
+      "location": "Sec. 2.4, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.4, Fig. 5"
+      ],
+      "summary": "One witness-chip resonator against a literature knee, with no matched control."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "up to 40% of KIDs in an array can end up within several linewidths of each other at typical multiplexing numbers",
+      "location": "Sec. 2.4, p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Fig. 7 shows about 39-42% collided at 5 linewidths before trimming for the expected Qi."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Large radial deviation likely results from inductor linewidth variation across each wafer.",
+      "location": "Fig. 6 caption, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "The radial pattern indicates a wafer-scale process gradient; inductor width is not isolated from other causes."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The right shows that the frequency targeting is greatly increased by this secondary editing",
+      "location": "Fig. 6 caption, p. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6, Fig. 7"
+      ],
+      "summary": "The strong radial pattern disappears after editing and collisions fall."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "with less than a 1 percent deviation from the newly designed values",
+      "location": "Fig. 6 caption, p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 6, right panel, p. 7"
+      ],
+      "summary": "The figure shows isolated resonators at the ends of the ±0.2 scale, and the scale cannot resolve 1% for the rest."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "the collided fraction is reduced from 39% to 15% for a 5 linewidth separation and from 23% to 8% for a 2.5 linewidth separation",
+      "location": "Fig. 7 caption, p. 8",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Table 2"
+      ],
+      "summary": "The curves give these values at Qi = 50,000, and the quoted yields recompute from Table 2."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "a substantial increase in the number of usable low cross talk detectors that is comparable to the gain that would be obtained by adding a fourth array",
+      "location": "Sec. 2.4, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 7 caption"
+      ],
+      "summary": "True for the 5-linewidth criterion (×1.40 against ×1.33), not for 2.5 linewidths (×1.19)."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "All three 350 GHz arrays were successfully edited without issues with only a handful of resonators lost in the process",
+      "location": "Sec. 2.4, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2"
+      ],
+      "summary": "Table 2 shows 35 of 9942 resonators lost (0.35%)."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "This result supports that resonator frequency editing is a robust process that can scale to large focal planes of KIDs.",
+      "location": "Sec. 2.4, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09"
+      ],
+      "basis": [
+        "paper: Table 2",
+        "paper: Fig. 7"
+      ],
+      "summary": "Three arrays edited with sub-percent losses support it."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Results demonstrate a low edge 3 dB point of approximately 326 GHz for this array",
+      "location": "Sec. 2.4, pp. 7-8; Fig. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "The zoomed panel of Fig. 8 crosses half maximum near 326 GHz."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "which confirms direct room-temperature measurements of the feedhorn waveguide cutoff taken with a millimeter-wave vector network analyzer",
+      "location": "Sec. 2.4, p. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 8",
+        "C-001"
+      ],
+      "summary": "No VNA value is given here, and the text of the cited paper reports about 320 GHz after first plating, not 326 GHz."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Subsequent arrays had feedhorns receive an additional round of gold plating in order to reduce the diameter of the waveguide aperture",
+      "location": "Sec. 2.4, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 8",
+        "C-001",
+        "C-007"
+      ],
+      "summary": "Later arrays were replated, but the cited work says all 350 GHz arrays received a second plating, Array 1 not excepted."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "took approximately 3.5 days after turning on the Mod-Cam pulse tubes to cool to 4 K base temperatures",
+      "location": "Sec. 3.1, p. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "Fig. 9 shows the focal plane reaching about 4.5 K roughly 3.5 days after the pulse tubes start."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The time required to cool the 350 GHz module in Mod-Cam is consistent with prior published results for the 280 GHz module",
+      "location": "Sec. 3.1, p. 10",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The cited paper reports 3 days to 4 K and about 1 h condensing."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the module achieved stable 80 mK focal plane base temperatures in Mod-Cam with only moderate levels of DR still power optimization",
+      "location": "Sec. 3.1, p. 10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9, p. 9"
+      ],
+      "summary": "The only record shown holds about 88 mK before the servo is set to 100 mK."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "achieving stable cryogenic performance with a 100 mK focal plane",
+      "location": "Abstract; Sec. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "Cooldown to about 100 mK and a flat 8 h record are shown."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The 350 GHz module demonstrated stable cryogenic temperatures during testing for timescales >1 week",
+      "location": "Sec. 3.1, p. 10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "Records from 05-16 and 05-18 are consistent with it; the full week is not plotted."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "We then calculate the root mean square focal plane temperature variation, ∆TRM S , finding ∆TRM S = 3.9×10−5 K.",
+      "location": "Sec. 3.1, p. 10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "The scatter in Fig. 9 matches about 4×10⁻⁵ K."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "This result is within 20% of the variations seen in the 280 GHz module focal plane over similar timescales",
+      "location": "Sec. 3.1, p. 10",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-06"
+      ],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The cited 280 GHz value is 3.2×10⁻⁵ K, so 3.9×10⁻⁵ K is 22% higher."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "focal plane temperature variations are expected to generate only trivial fractional frequency shifts in our detectors compared to shifts induced by on-sky loading",
+      "location": "Sec. 3.1, p. 10",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-06"
+      ],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The cited analysis finds thermal fluctuations of this size equivalent to 0.0040% of the 280 GHz loading-equivalent power."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "additional cooling power in Prime-Cam has been shown sufficient to fully cool these stages to their expected base temperatures",
+      "location": "Sec. 3.1, p. 9",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: ref. [25]"
+      ],
+      "summary": "The only support is a manuscript in preparation."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Across the 11 networks we successfully found >82% of designed resonators with the default parameter settings assigned to our peakfinding algorithm, yielding a total of more than 5200 found resonators.",
+      "location": "Sec. 3.1.1, p. 10",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 10"
+      ],
+      "summary": "The two numbers agree: 11 networks of about 575 designed give 6321, and 5200 is 82.3%."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "This yield estimate is roughly consistent with the percentage of resonators separated by >5 linewidths after trimming under expected on-sky loading conditions",
+      "location": "Sec. 3.1.1, p. 10",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Sec. 3.1.1"
+      ],
+      "summary": "82% and 81% agree numerically, but they count different things under different loading."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "We then report on the results of in-lab testing of the fully-integrated module",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1.1, p. 10",
+        "paper: Fig. 10"
+      ],
+      "summary": "Only two of the three detector arrays were installed, with 11 networks read out."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The module demonstrates stable cryogenic operation over long timescales with high yield in the detector arrays under realistic loading conditions.",
+      "location": "Sec. 4, p. 14; Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01",
+        "F-03"
+      ],
+      "basis": [
+        "paper: Sec. 3, p. 9",
+        "paper: Sec. 3.1.1, p. 10"
+      ],
+      "summary": "Stable operation and an 82% resonance count are shown; that the loading was realistic is not measured."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "We have also shown the ability to physically locate detectors using a translating source",
+      "location": "Sec. 4, p. 14",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11",
+        "paper: Sec. 3.1.2"
+      ],
+      "summary": "Coarse, network-level positions are shown; no accuracy is measured and many fits sit on the scan boundary."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "Both arrays demonstrate a band center of approximately 350 GHz as expected",
+      "location": "Sec. 3.1.3, p. 13",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12"
+      ],
+      "summary": "Midpoints of the half-maximum edges are about 351 and 353 GHz."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "for Array 1 the low cutoff 3 dB point occurs at 327 GHz while for Array 2 the low cutoff 3 dB point occurs at 330 GHz",
+      "location": "Sec. 3.1.3, p. 13",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12"
+      ],
+      "summary": "The curves cross half maximum at these frequencies; no uncertainty is given."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "For both arrays, the high edge of the band, defined by the shared 100 mK lowpass edge filter, has a 3 dB point of 375 GHz.",
+      "location": "Sec. 3.1.3, p. 13",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12"
+      ],
+      "summary": "Both curves cross half maximum at 375-376 GHz."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "a passband comparable to designed specifications",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "G-02",
+        "G-03"
+      ],
+      "basis": [
+        "paper: Fig. 12",
+        "C-001"
+      ],
+      "summary": "Measured edges of 327-330 and 375 GHz are within a few GHz of the 330-370 GHz design given in the cited feedhorn work."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "The full module passband measurements have confirmed that re-plating the feedhorns with additional gold is a viable option for increasing the waveguide cutoff",
+      "location": "Sec. 4, p. 14",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "G-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 12",
+        "paper: Sec. 3.1.3",
+        "C-001"
+      ],
+      "summary": "The replated array's edge is at 330 GHz, above the roughly 320 GHz first-plating cutoff in the cited feedhorn work."
+    },
+    {
+      "id": "G-06",
+      "group": "G",
+      "text": "The difference between the low-edge cutoff for Array 1 and the corresponding cutoff measured at NIST and shown in Fig. 8 is also within the expected uncertainty for our FTS.",
+      "location": "Sec. 3.1.3, p. 13",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "G-02"
+      ],
+      "basis": [
+        "paper: Sec. 3.1.3, p. 13"
+      ],
+      "summary": "The expected uncertainty is never stated."
+    },
+    {
+      "id": "G-07",
+      "group": "G",
+      "text": "we find the cutoff at 375 GHz extends in to the water line where little atmospheric transmission occurs",
+      "location": "Sec. 4, p. 14",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "G-03"
+      ],
+      "basis": [
+        "paper: Fig. 12"
+      ],
+      "summary": "The band's upper tail overlaps the deep absorption around 380 GHz."
+    },
+    {
+      "id": "G-08",
+      "group": "G",
+      "text": "This allowed us to iterate on and fine tune the FTS positioning until good alignment was demonstrated.",
+      "location": "Sec. 3.1.3, p. 13",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1.3"
+      ],
+      "summary": "No illumination map or alignment criterion is shown."
+    },
+    {
+      "id": "H-01",
+      "group": "H",
+      "text": "this is the first work to report on the status of the 350 GHz module and detector arrays",
+      "location": "Sec. 1, p. 2",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1"
+      ],
+      "summary": "Priority was not searched exhaustively; earlier feedhorn work exists but is about feedhorns."
+    }
+  ]
+}

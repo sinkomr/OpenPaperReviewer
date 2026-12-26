@@ -1,0 +1,598 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "the Rabi chevrons that signal coherent exchange have been observed only for the most strongly coupled defects",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Reference [12], cited by the paper, reports coherent swaps of weakly coupled surface TLSs at 150–520 kHz."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "coherent detection of TLSs, i.e., resolving Rabi exchange, has been limited to interaction times below 1 µs and swap rates 2g/(2π) above several MHz",
+      "location": "Introduction, p. 1; Fig. 1(b)",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The sub-MHz oscillations of ref. [12], with few-µs coherence, lie outside both stated limits."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "we introduce a sequence with fast flux pulses only at state preparation and readout, switched off during the energy-relaxation delay for finer frequency resolution and longer interaction times",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Fig. S1"
+      ],
+      "summary": "The sequence is described and yields 0.1 MHz-stepped chevrons over delays up to 1 ms."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "By switching the FF completely off during the T1 delay, we eliminate the need to calibrate long flux pulses and reduce flux noise to the level set by the DC source alone.",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "The calibration part follows from the design; the noise level is not measured."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Our higher detection sensitivity comes from the FFASWAP pulse sequence shown in Fig. 2(a).",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "No comparison isolates the sequence from the dense time sampling and low qubit loss."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "State-of-the-art methods calibrate these distortions on timescales up to ∼ 10 µs, achieving residual frequency errors down to ∼ 1 MHz [22].",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "The preprint of [22] reports sub-permille errors out to tens of µs, down to about 0.5 MHz."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We detect Rabi chevrons at swap rates as low as 0.1 MHz",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(a)",
+        "paper: Fig. S1(b)"
+      ],
+      "summary": "A 0.15 MHz chevron is shown in raw data and fitted points reach about 0.11 MHz."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We extend coherent detection to swap rates of ∼ 0.1 MHz, an order of magnitude lower than previously reported",
+      "location": "Conclusion (also Abstract)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "C-001",
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "Ref. [12] plots a swap oscillation near 0.22 MHz and quotes values from 150 kHz, so the gain in lowest rate is about two, not ten."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "we characterized 118 coherent TLSs whose relaxation dynamics are described by the dressed-state picture",
+      "location": "Introduction, p. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-05"
+      ],
+      "basis": [
+        "paper: S1",
+        "paper: Fig. S1",
+        "paper: Fig. S3"
+      ],
+      "summary": "118 two-component fits pass a 1σ-level filter; the dressed-state detuning dependence is shown for two, with deviations."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "an oscillation frequency ωosc /2π = 0.32 ± 0.01 MHz, a swap coherence time Tosc = 9 ± 3 µs, and a relaxation time Trelax = 30 ± 3 µs",
+      "location": "p. 3, Fig. 3(a)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)"
+      ],
+      "summary": "Fit, residuals and degrees of freedom are consistent (51 − 7 = 44)."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The oscillation frequency obeys the dispersion relation",
+      "location": "S1, eq. S2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1"
+      ],
+      "summary": "Several off-resonance points lie well below or above the curve, by up to about seven error bars."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Γrelax is maximal at resonance and falls on either side (third row), while we expect Γosc to reach its minimum there",
+      "location": "S1; Fig. S1 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1(a)"
+      ],
+      "summary": "Γrelax peaks at the selected slice; in panel (a) Γosc is lower at −0.1 and −0.2 MHz."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "at the TLS resonances, the P1 decay is nonexponential, and the exponential fit captures only the initial decay",
+      "location": "p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)",
+        "paper: Fig. 1(c)"
+      ],
+      "summary": "The on-resonance trace is clearly not a single exponential."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "A resolvable oscillation requires 2g to exceed ΓTLS 1 , so this regime selects longer-lived defects",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "Consistent with the data: the smallest 2g·T1TLS digitised is about 1.8."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "In the dressed-state picture, we fit the coherent swap oscillations to extract the TLS energy-relaxation time.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: S1, S2",
+        "paper: Fig. S2",
+        "C-008"
+      ],
+      "summary": "The resonance relation Γrelax = Γ1/2 is right and two regimes are shown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "T1TLS = 16 ± 3 µs",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "C-01"
+      ],
+      "basis": [
+        "paper: pp. 3–4",
+        "paper: S1"
+      ],
+      "summary": "The value recomputes (15.6 µs); the quoted inputs give ± 1.6 µs, not ± 3."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "with 2g and T1TLS each spanning more than two orders of magnitude",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "2g/2π spans about 0.11–21 MHz; T1TLS about 1–210 µs."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "These Rabi chevrons reveal coherent TLSs with a median energy-relaxation time of 10 µs, at coupling strengths previously associated with incoherent TLSs.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(a)",
+        "C-005",
+        "C-001"
+      ],
+      "summary": "The digitised median is 9.5 µs, and sub-MHz surface defects were mostly reported as incoherent."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "our defects couple an order of magnitude more weakly than the JJ-barrier TLSs of previous work",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "True of the typical defect; about one in ten lies inside the shaded junction-TLS ranges."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This illustrates a qubit-TLS Rabi exchange with a coherent swap an order of magnitude slower and an order of magnitude longer lived than in previous experiments with strongly coupled TLSs",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Shalibo's TLS coherence is at most 150 ns and Chen's quoted T2* 0.9 µs; swaps there are MHz."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The 118 Rabi chevrons of Fig. 4 were detected on 16 qubits across 5 chips",
+      "location": "S1, Table S1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S1"
+      ],
+      "summary": "Table S1 sums to 16 qubits, 118 TLSs and 88 resolved."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The swap coherence times exceed the qubit T2∗ limited by flux noise",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)",
+        "paper: S3",
+        "paper: Fig. S3"
+      ],
+      "summary": "T2* is predicted from one anchor, not measured, and the plotted rate is the excess Γv, not 1/Tosc."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "indicating that the dressed gap protects them from low-frequency 1/f noise",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)",
+        "paper: Figs. S1, S4",
+        "C-008",
+        "C-009"
+      ],
+      "summary": "The mechanism is sound theory, but the quantitative test depends on an unshown T2* calibration."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We anchored the noise amplitude to the T2∗ ≈ 1 µs measured in independent Ramsey experiments at ∂f01 /∂Φ ≈ 5 GHz/Φ0",
+      "location": "p. 4; S3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "paper: S3"
+      ],
+      "summary": "The Ramsey data, qubits and spread are not given anywhere in the paper."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Their medians are 0.2 and 0.8 µs−1 , and Γv < 1/T2∗ for 77 of the 88 TLSs (dashed line).",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)"
+      ],
+      "summary": "Digitised medians and count agree within overlap."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "simulations of the residual quadratic coupling account for the measured Γv on about half of the cases, with the amplitude anchored instead to T2∗ = 0.5 µs",
+      "location": "p. 4; S3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: S3",
+        "paper: Fig. S4(b)"
+      ],
+      "summary": "'About half' holds only for an estimate S3 calls an upper bound, at twice the nominal amplitude."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "so the residual dephasing scales as 1/2g: a larger gap protects the swap oscillation more strongly",
+      "location": "S2, after eq. S6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: eq. S6",
+        "C-009"
+      ],
+      "summary": "Direct integration of the quadratic 1/f term reproduces eq. S6."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The implied amplitudes from Fig. S3(b) have a median AΦ = 33 µΦ0 , high compared with reported values",
+      "location": "S2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3"
+      ],
+      "summary": "Digitisation gives a median of 32 µΦ0."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "the measured Γosc (δω) rises toward the pure-dephasing rate Γϕ of qubit and TLS",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1"
+      ],
+      "summary": "A rise is seen in two chevrons with large errors; Γϕ is not measured."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "This interpretation provides an alternative to reports that attribute long-lived coherent qubit-TLS oscillations to TLSs near their energy minima [12, 36].",
+      "location": "Conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "C-001",
+        "C-007"
+      ],
+      "summary": "The cited reports say this, and the text offers an alternative without claiming to exclude it."
+    }
+  ]
+}

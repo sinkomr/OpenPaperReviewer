@@ -2,9 +2,9 @@ Review arXiv:{arxiv_id}{version}, "{title}", with OpenPaperReviewer. This is row
 
 ## Setup
 
-- This checkout is sparse: it holds only the skill, at `{skill}/`. Read only files inside that folder and the folders you create below. Do not read other files of this repository, its git history or other branches, or this repository on GitHub, and do not look anywhere for earlier reviews of this paper. The review must be independent.
+- This checkout should be sparse and hold only the skill, at `{skill}/`. If it holds more, run `git sparse-checkout set {skill}` first. Read only files inside that folder and the folders you create below. Do not read other files of this repository, its git history or other branches, or this repository on GitHub, and do not look anywhere for earlier reviews of this paper. The review must be independent.
 - Read `{skill}/SKILL.md` and follow it. The skill is OpenPaperReviewer {method_version} at commit {commit}, unmodified; do not change it.
-- Work folder, for the paper and anything scratch: `$HOME/opr-work/{run_id}/`, outside the repository. Download the paper from https://arxiv.org/pdf/{arxiv_id}{version} into it, with `pdftotext` beside it, and fetch the arXiv abstract page for notices and ancillary files as Phase 0 says. To read values off a plot, crop the panel with `pdftoppm` at 300 dpi or more, into the work folder.
+- Work folder, for the paper and anything scratch: `$HOME/opr-work/{run_id}/`, outside the repository. {download}, and fetch the arXiv abstract page for notices and ancillary files as Phase 0 says. To read values off a plot, crop the panel with `pdftoppm` at 300 dpi or more, into the work folder.
 - Output folder: `opr-runs/{run}/out/{run_id}/` in the repository. Create it with `git sparse-checkout add opr-runs/{run}/out/{run_id}` and then `mkdir -p opr-runs/{run}/out/{run_id}`.
 {scope}
 ## Review
@@ -16,6 +16,6 @@ Review arXiv:{arxiv_id}{version}, "{title}", with OpenPaperReviewer. This is row
 
 ## Finish
 
-- Commit only the output folder: no PDFs, images or work files. `git add --sparse opr-runs/{run}/out/{run_id}`, commit with the message "OPR {run} {run_id}: arXiv:{arxiv_id}{version}", and push to `{branch}`.
+- Commit only the output folder: no PDFs or work files, and no images except figures the method has you include. `git add --sparse opr-runs/{run}/out/{run_id}`, commit with the message "OPR {run} {run_id}: arXiv:{arxiv_id}{version}", and push to `{branch}`.
 - Do not open a pull request, and post nothing anywhere else.
 - Last, send one message with `send_message` to session `{parent}`: "OPR {run_id} done", or "OPR {run_id} skipped: <reason>", or "OPR {run_id} failed: <what went wrong>". If the review cannot be finished, push whatever is in the output folder first, with a file `FAILED.txt` that says why.

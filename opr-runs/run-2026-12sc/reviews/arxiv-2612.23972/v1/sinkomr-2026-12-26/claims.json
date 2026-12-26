@@ -1,0 +1,659 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The step profile in these plots denote the PNR capability of the SNSPD.",
+      "location": "§2, p. 3, Fig. 1b,c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b,c"
+      ],
+      "summary": "Both channels show clear plateaus and steps against threshold."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Strong positive correlation is observed between the detected photon number and the corresponding operational outcomes",
+      "location": "§2, p. 3, Fig. 1d,e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 1d,e"
+      ],
+      "summary": "Diagonal entries of both matrices are 0.878 or higher."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "In the numerical reconstruction, photon numbers 𝑘 ≥ 3 are grouped into a single multi-photon detection class.",
+      "location": "§2, p. 3; matrix values in Fig. 1d,e",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 1d,e",
+        "C-015"
+      ],
+      "summary": "Reconstruction is only in S1; the D1 values for three or more photons look unphysical for 8 pixels."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "For the HOM interference measurements, two independent WCP sources, denoted as WCP A and B, are generated using the laser source, intensity modulator, and variable optical attenuator",
+      "location": "§3, p. 3; title",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2 p. 3, §3 p. 3, Fig. 2a",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "Two pulse trains are interfered, but one laser is described and no phase randomization or independence test is given."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "These mean photon numbers are set at the input to each 50 km fiber, before transmission.",
+      "location": "§3, p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3 p. 5, Fig. 3c, Fig. 4b, §4 p. 11 (0.2 dB/km)"
+      ],
+      "summary": "The measured HIGH fraction and Y11 near 0.45 need far less loss than 50 km of fibre gives."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The measured HOM interference dip shows a clear increase in temporal width and visibility for the case of PNR-selected single-photon coincidence detection",
+      "location": "Abstract, p. 1; Fig. 2b,c — visibility and width of the normalized curves",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b,c, Fig. 3a,b"
+      ],
+      "summary": "The far-normalized PNR curve is deeper and wider in all three runs and at all five intensities."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Across the three acquisition runs, the mean ± standard deviation of the temporal widths are: (357.6 ± 2.8) ps for simple threshold detection and (460.8 ± 19.8) ps for PNR-selected coincidence detection.",
+      "location": "§3, p. 5, Fig. 2c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c, Fig. 3a"
+      ],
+      "summary": "The numbers recompute, but the quoted scatter does not cover the difference from Fig. 3 at almost the same intensity."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Visibility values slightly above 50% has been reported previously obtained in previous reports of WCP-based HOM interference experiments",
+      "location": "§3, p. 5",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-004"
+      ],
+      "summary": "Such values appear in both sources, but both give 50 % as the limit, and one has them within error bars."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The maximum value of 𝑓HIGH (Δ𝜏) is obtained at zero time delay, which gradually decreases along the shoulders of the HOM interference plot, reaching a minimum value for far time delay values.",
+      "location": "§3, p. 5, Fig. 2d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d, Fig. 3c"
+      ],
+      "summary": "Fig. 2d shows about 0.23 at zero delay, 0.18–0.19 at ±550 ps and 0.13 at ±3000 ps."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "A clear increase in the fraction of HIGH response events observed with increasing mean photon number, with a larger value at zero time delay when compared to far time delay.",
+      "location": "§3, p. 7, Fig. 3c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "Monotonic at both delays, with the zero-delay value larger at every intensity."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "For the simple threshold detection scheme, minimal variation to the temporal width and visibility are observed for the range of mean photon numbers considered.",
+      "location": "§3, p. 7, Fig. 3a,b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a,b"
+      ],
+      "summary": "Threshold width stays within 362–395 ps and visibility within 46.5–50.2 %, without a trend."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "Both temporal width and visibility are found to increase with the WCP mean photon number.",
+      "location": "Abstract, p. 1; Fig. 3a,b (PNR-selected)",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a,b"
+      ],
+      "summary": "PNR width rises from 380 to 510 ps and visibility from about 50 to 56 %."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "The percentage increase in temporal width and visibility are calculated as 3.9% and 2.5%, respectively for the lowest mean photon number setting (𝜇 = 0.110), which increases significantly to 32% and 16.5%",
+      "location": "§3, p. 7, Fig. 3a,b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 3a,b"
+      ],
+      "summary": "The four percentages recompute from the plotted points as relative increases."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "This leads to an increase in HIGH response events, which get effectively rejected when performing single-photon PNR selection. This results in an increase in temporal width and HOM visibility as a function of mean photon number.",
+      "location": "§3, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 3b,c"
+      ],
+      "summary": "The PNR visibilities follow arithmetically from the threshold values and the measured HIGH fractions."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "These observations are attributed to the improved capability to resolve single-photon coincidence events at the expense of multi-photon ones, especially for small time delays between the input WCPs.",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 2b,d, Fig. 3c, §3 p. 5",
+        "C-001",
+        "C-011"
+      ],
+      "summary": "The HIGH veto does remove more events near zero delay, but it does so through pulse pile-up that needs no interference."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "These observations reveal the benefits of rejecting multi-photon coincidence events in improving the HOM interference profile.",
+      "location": "Conclusion, p. 13",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b,d, Fig. 3b,c, Fig. 4, §3 p. 5",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The decoy bound tightens, but the deeper, wider measured dip arises from the reference delay; improved interference is not shown."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The temporal broadening of the HOM dip can be seen as an apparent increase in the coherence of the WCP inputs by selecting single-photon coincidence events without changing the spectral linewidth",
+      "location": "Conclusion, p. 13",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 2b,d, §2 p. 3 (400 ps pulses)"
+      ],
+      "summary": "The extra width lies where the threshold dip has ended and follows the HIGH-veto rate, not optical coherence."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The increase in temporal width of the HOM interference plot points to an apparent increase in coherence without changing the laser source and an increased tolerance to temporal mismatch between the input WCPs.",
+      "location": "§3, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 2b,d",
+        "paper: Fig. 5a"
+      ],
+      "summary": "A wider normalized dip from a veto baseline does not show that interference survives larger delays."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The upper-bound on the single-photon coincidence yields at zero time delay and the lower-bound on the single-photon coincidence yield for far time delay give a conservative lower-bound on the single-photon pair interference visibility",
+      "location": "§3, p. 8, Eqs. 4, 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 4, 5",
+        "C-001",
+        "C-007"
+      ],
+      "summary": "The inequality follows, and the decoy construction is established."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "also shows a significant improvement in the estimated visibility from 77.7% for simple threshold to 90.9% for PNR selected detections.",
+      "location": "Abstract, p. 1; Fig. 4b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 4b, §3 pp. 8–9",
+        "C-001",
+        "C-009"
+      ],
+      "summary": "The table arithmetic is right, but these are lower bounds without uncertainties from unreported intensities and gains."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The solid curves in Figure 4(a) represent the results of the theoretical model showing good agreement with the experimentally extracted data.",
+      "location": "§3, p. 8, Fig. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a,b"
+      ],
+      "summary": "The curves follow the data in shape, but the PNR dip value differs by about a quarter."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "These results clearly point to PNR selection providing a tighter lower bound on the single-photon coincidence yield and hence on the visibility metric when combined with decoy-state transmission.",
+      "location": "§3, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "What tightens is the upper bound on the dip yield, not a lower bound on the yield."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The experimental findings are validated using detailed theoretical models.",
+      "location": "Abstract, p. 1",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d, Fig. 4a, §3 pp. 5–8"
+      ],
+      "summary": "Curves are shown, but the model and its parameters are in the missing supplement."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "An overall increase in secret key rate and transmission distance are observed along with an improved tolerance to timing misalignment between incoming WCPs are observed using a three-decoy state MDI-QKD model.",
+      "location": "Abstract, p. 1; Fig. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4 pp. 9–12, Fig. 5",
+        "C-008",
+        "C-009"
+      ],
+      "summary": "Fig. 5 shows the gains in the authors' model, whose key inputs and detector model are not available."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "For zero optical time delay, the estimated secret key rate increases by 10.81% (from 3.14 × 10−5 bpp for simple threshold detection to 3.48 × 10−5 bpp for PNR-selected detection).",
+      "location": "§4, p. 11, Fig. 5a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "The numbers agree with the plotted model curves."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "achieves positive secret key rate across a wider range of optical time delays (approximately 216.2 𝑝𝑠 for simple threshold and 232.5 𝑝𝑠 for PNR selection).",
+      "location": "§4, p. 11, Fig. 5a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "The zero crossings in Fig. 5a give these full widths."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "an optical time delay of 120 ps between the input WCPs results in approximately 29.7% increase in total (Alice-to-Bob)transmission length from 35.69 to 46.31 km.",
+      "location": "§4, p. 11, Fig. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Matches the distance panel and recomputes to 29.8 %."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "The total length of useful secret key increases from 17.53 Mbits for simple threshold detection to 23 Mbits with PNR-selection, representing a 31.2% increase",
+      "location": "§4, p. 11; key-length panel of Fig. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 5, key-length panel (printed as panel b)"
+      ],
+      "summary": "The plotted PNR curve ends near 20.9 Mbit, a gain of about 19 %, not 23 Mbit and 31 %."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "results in increased tolerance to timing mismatch during the course of the MDI-QKD run without the need for elaborate timing synchronization between QKD runs.",
+      "location": "§4, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01",
+        "F-03"
+      ],
+      "basis": [
+        "paper: Fig. 5a, §4 p. 11, Conclusion p. 13"
+      ],
+      "summary": "A window wider by 16 ps does not show that synchronization can be dropped."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "The use of nearly indistinguishable weak coherent states is known to limit the visibility of the HOM interference dip to a maximum of 50%",
+      "location": "§1, p. 1–2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-005"
+      ],
+      "summary": "Both cited works give 50 % as the maximum."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "Superconducting nanowire single-photon detectors (SNSPDs) have the ability to resolve photon number through their pixelated architecture generating electrical pulses of varying amplitude levels",
+      "location": "§1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-011"
+      ],
+      "summary": "True of pixelated devices, but the cited work studies number resolution without multiplexing."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "HOM interference using weak coherent states combined with PNR detection capability has been proposed as a scheme to bound the photon coincidence probability",
+      "location": "§1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "The cited abstract describes such a proposal."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "To the best of our knowledge, there are no experimental studies on PNR detection applied to HOM interferometry by leveraging the recent advances in pixelated SNSPDs",
+      "location": "§1, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-012",
+        "C-013"
+      ],
+      "summary": "Searches in this run found PNR HOM experiments with other detectors, none matching the stated combination."
+    }
+  ]
+}

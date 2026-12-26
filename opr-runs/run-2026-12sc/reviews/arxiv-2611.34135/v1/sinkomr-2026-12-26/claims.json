@@ -1,0 +1,712 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We show a cryogenic electronic circuit operating close to the SNSPD in the cryostat, which can isolate single-photon detection events directly from the SNSPD signal.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b,c"
+      ],
+      "summary": "Delay scan shows a flat plateau that passes single-photon events; released data agree with the TDC fraction."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The circuit thereby acts as a low-pass filter for photon-numbers and thereby enables photon-number selectivity.",
+      "location": "Sec. I",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Rejecting early edges removes the higher photon numbers, as the delay scan shows."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This SR-latch has the additional function of blocking signal generation in the absence of an SNSPD detection signal",
+      "location": "Sec. I",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Follows from the described set/reset logic; no dedicated test is shown."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "We additionally add an inductive shunt for the SNSPD to prevent latching of the SNSPD[30].",
+      "location": "Sec. I",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "C-012"
+      ],
+      "summary": "A passive parallel reset path is the standard anti-latching measure used in the cited work."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "This increases the rise time of the SNSPD thereby making the temporal separation between the photon numbers larger [31].",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008",
+        "C-010"
+      ],
+      "summary": "Consistent with the rise-time scaling of the hotspot model and the cited large-inductance work."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "This additionally has the benefit of providing a high detection efficiency of (86 ± 5) % due to the large area of the detector.",
+      "location": "Sec. I",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b, App. C"
+      ],
+      "summary": "86 % is shown; the ± 5 has no stated origin and the large-area explanation is not tested."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "By gradually shifting the delay of the laser clock relative to the SNSPD signal, we observe the gradual rejection of faster rising edges",
+      "location": "Sec. II, Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b",
+        "C-001"
+      ],
+      "summary": "The released scan shows the monotonic fall with two steps and a plateau."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "it can be seen that the structure and distance of the individual photon-number peaks is well preserved by the selection circuit",
+      "location": "Sec. II, Fig. 3c",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c",
+        "C-001"
+      ],
+      "summary": "Peak spacing is preserved; peak widths for two and three photons are clearly broadened."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the single- and two-photon peaks remain well separated.",
+      "location": "Sec. II, Fig. 3c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c",
+        "C-001"
+      ],
+      "summary": "The minimum between the peaks is about 1 % of the peak height."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "This is likely caused by the gray zone of the NAND gate.",
+      "location": "Sec. II",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "The cause is offered as likely and no measurement separates it from other jitter sources."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The delays can however also be tuned in the cryostat by varying the supply voltage of selective logic elements [32], as shown in appendix A.",
+      "location": "Sec. II",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 shows a delay scan driven by a supply voltage."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The derivative of the count rate exhibits the same shape as when using the external delay generator.",
+      "location": "Appendix A",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Figs. 3c, 5b"
+      ],
+      "summary": "Both show photon-number peaks, but Fig. 5b has four peaks and different relative depths, under different illumination."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "This yields a total power dissipation of 12.8 mW, with 3.1 mW for the amplifier, 4.8 mW for the trigger and logic circuits and 4.9 mW for the signal transmission outside the cryostat.",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. D, Table I"
+      ],
+      "summary": "The 12.8 mW total and amplifier share are reproduced; the 4.8 + 4.9 mW split cannot be derived from the appendix."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "This is compatible with the 200 mW cooling power of the 4 K cooling stage to which the circuit is mounted.",
+      "location": "Sec. II",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "Even the full supplied power, about 15 mW, is far below 200 mW."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "We measure a latency of (13.9 ± 0.3) ns",
+      "location": "Sec. II; Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II",
+        "C-001"
+      ],
+      "summary": "13.84 ns is reproduced from the released traces; the origin of ± 0.3 ns is not given."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "which is comparable to similar cryogenic feedforward circuits, which report electrical delays of (20 ± 2) ns [28].",
+      "location": "Sec. II",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-09"
+      ],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The cited preprint reports 20 ± 2 ns for trigger and logic (23 ± 3 ns in total), so 13.9 ns is at least comparable."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "the timing of the SNSPD pulses can shift up to hundreds of picoseconds with increased detection rate.",
+      "location": "Sec. III",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III",
+        "C-009"
+      ],
+      "summary": "No data for the heralding detector is shown for a shift of this size; the cited work reports the mechanism, not this magnitude."
+    },
+    {
+      "id": "B-12",
+      "group": "B",
+      "text": "which enables feedforward operations based on intrinsic photon-number measurements with low latency.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "B-09"
+      ],
+      "basis": [
+        "paper: Sec. II, III"
+      ],
+      "summary": "A real-time digital herald with about 14 ns latency is what feedforward needs; no feedforward operation is performed here."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the timing filter can also be configured to herald every detection event by shifting the timing cutoff to earlier times",
+      "location": "Sec. III",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "At 0 ps delay the full count rate passes; this serves as the control for heralding."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "operating the circuit to selectively pass only single-photon events reduces the multi-photon to single-photon ratio by up to 34%",
+      "location": "Sec. III, Fig. 4b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b",
+        "C-001"
+      ],
+      "summary": "34.0 % is reproduced from the released distributions at the highest pump power."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "while having an almost identical single-photon heralding probability.",
+      "location": "Sec. III, Fig. 4b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4b",
+        "C-001"
+      ],
+      "summary": "The single-photon probability per herald is unchanged as stated; the unreported 27 % fall in herald rate at this power is noted as a caveat."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "heralding on single photons reduces g (2) by a factor of (24 ± 5) % for the same optical power pumping the PDC process.",
+      "location": "Sec. III, Fig. 4c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4c",
+        "C-001"
+      ],
+      "summary": "24 % holds only at the lowest pump power; it is 12.6 % at the highest, and the ± 5 comes from a faulty error propagation."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The observed improvement is not primarily limited by the photon-number resolution of the detector but instead by the losses prior to detection of about 64%.",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: App. B",
+        "C-001"
+      ],
+      "summary": "A simulation with perfect one/two discrimination and the measured efficiency gives a similar reduction."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Our improvement in g (2) is favorably comparable to that reported for other systems utilizing intrinsic photon-number resolution with postprocessing at (13.0 ± 0.4) % [34], 20 % [35] and the improvement shown with multi-pixel detectors at (26.9 ± 0.1) % [20].",
+      "location": "Sec. III",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "C-004",
+        "C-005",
+        "C-003"
+      ],
+      "summary": "The source cited for 20 % reports 0.430 to 0.312, a 27 % reduction, so the present 24 % is below two of the three comparison values."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "This demonstrates the capability of the real-time readout system to achieve state-of-the-art photon-number selection",
+      "location": "Sec. III",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Sec. III, Fig. 3c",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The g(2) comparison does not measure selection fidelity across systems, and the values do not place this work at the top."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "assume a perfect identity matrix for the detector POVM, as there is negligible overlap between the two-photon and single-photon timing peaks.",
+      "location": "Appendix B",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3c",
+        "C-001"
+      ],
+      "summary": "The measured overlap between the one- and two-photon peaks is about 1 %."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "we also correct the photon-number distribution P(n) by the POVM matrix of the detector.",
+      "location": "Appendix B",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B",
+        "C-001"
+      ],
+      "summary": "The correction is applied as a pseudo-inverse of a 5 × 20 matrix, which is not unique and shifts g(2) at high power."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "The statistics of the SPDC source are modeled as three equal strength Schmidt modes, to match the observed unheralded g (2) of 1.3.",
+      "location": "Appendix B",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B"
+      ],
+      "summary": "Three equal thermal modes give g(2) = 1 + 1/3 = 1.33."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "The high dark count rate of the detector is not detrimental in this experiment, as the short timing window around the laser clock eliminates nearly all dark counts.",
+      "location": "Appendix C",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3b, 6a",
+        "C-001"
+      ],
+      "summary": "Counts fall to about 0.1 to 0.3 kcps outside the signal window."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "The data shown here is for the highest pump power setting with a mean detected photon number of 0.45.",
+      "location": "Fig. 4 caption",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Fig. 4"
+      ],
+      "summary": "The released mean for that setting is 0.432."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We investigate the photon-number resolution of the readout system and found good agreement with a separate analysis performed with a TDC.",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3c",
+        "C-001"
+      ],
+      "summary": "Agreement is good for one against two or more photons, weaker for higher numbers, and the TDC trace uses the circuit front end."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "we demonstrate the possibility to utilize this readout to herald single photons from an SPDC source.",
+      "location": "Sec. IV",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "C-001"
+      ],
+      "summary": "Filtered heralding lowers multi-photon content against the all-click control at every power."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the system can only discriminate between the presence of n=0,1 and 2+ photons and cannot distinguish between n=2 and n=3+ photons",
+      "location": "Sec. IV",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Figs. 1b, 2b"
+      ],
+      "summary": "The built circuit has one output, so in one setting it cannot tell n = 0 from n ≥ 2."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Extending the system, however, is straightforward, as adding an identical copy of the discrimination circuit with a delay set to discriminate between the 2-photon and 3-photon peaks would readily provide this capability.",
+      "location": "Sec. IV; App. E",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. II, Figs. 3c, 5b, 8"
+      ],
+      "summary": "A second threshold can be added; how well it would separate two from three photons is not shown and varies between the paper's two scans."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Other studies have already demonstrated cryo-CMOS systems for SNSPD readout with a power dissipation as low as 33 µW in an integrated platform [36].",
+      "location": "Sec. IV",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "The abstract of the cited paper gives 20 µW; the point that integrated readout uses microwatts stands."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "enabling a very low power dissipation of 10−17 J/bit [37].",
+      "location": "Sec. IV",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "The figure was not found in the preprint of the cited work and the published text was not opened."
+    }
+  ]
+}

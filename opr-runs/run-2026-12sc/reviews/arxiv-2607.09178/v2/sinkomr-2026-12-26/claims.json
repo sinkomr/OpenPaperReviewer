@@ -1,0 +1,603 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "When the driven resonant frequency is above the tone, an increase in optical power drives it toward the tone, lowering the impedance at the readout frequency and increasing the current through the resonator.",
+      "location": "Sec. I, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 3-6",
+        "C-001"
+      ],
+      "summary": "Follows from the model and matches the established treatment."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "for the resonators studied for this work, we observed the response to be primarily reactive.",
+      "location": "Sec. II B, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B and II D, no data shown"
+      ],
+      "summary": "Asserted observation with no data or bound."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Results were consistent across the devices tested.",
+      "location": "Sec. II A, p. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A",
+        "paper: Fig. 1 caption"
+      ],
+      "summary": "No data from other devices are shown."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "For larger values of x0 (the generator located further below the undriven resonant frequency, at or beyond the critical point, indicated by a grey shaded region), the response bifurcates and shows a hysteresis",
+      "location": "Fig. 3 caption, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "C-001"
+      ],
+      "summary": "Data show hysteresis where the model puts it."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The critical frequency offset between the generator and the relaxed resonant frequency is:",
+      "location": "Sec. II C, Eqs. 8-11, pp. 4-5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 6-11",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "Recomputed and consistent with standard results."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The numerators of the two responsivity quantities reflect the different physical properties between them, but they share a common denominator, 1 − ∂Ẽ/∂x. This denominator is the reactive readout current feedback factor.",
+      "location": "Sec. II D, p. 5, Eqs. 14-18",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Eqs. 13-16",
+        "C-001"
+      ],
+      "summary": "Correct linearisation, same as the cited work."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the peak responsivity occurs where the feedback factor 1 − ∂Ẽ/∂x approaches zero, and that this does not generally coincide with zero detuning.",
+      "location": "Sec. II D, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Follows from Eqs. 15 and 18."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Where β is large, the ratio of the driven versus undriven responsivity at zero detuning remains close to unity.",
+      "location": "Sec. II D, p. 6, Eq. 19",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Recomputed from Eq. 19."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Resonators with a larger dissipative response (smaller β), however, will receive enhanced responsivity at this point.",
+      "location": "Sec. II D, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Eq. 19 with the definitions of x0 and β",
+        "C-001"
+      ],
+      "summary": "The paper's own Eq. 19 gives suppression, not enhancement, for smaller positive β."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "At the critical point, the slow eigenvector V⃗+ is tangent to the resonance circle in the complex S21 plane",
+      "location": "Sec. II E, p. 7, Eqs. 21-22",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Eqs. B16-B28"
+      ],
+      "summary": "Rederived."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "A full derivation from the current-dependent inductance is given in Appendix B.",
+      "location": "Sec. II E, p. 6; Appendix B, pp. 11-13",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. B4, B7, B9"
+      ],
+      "summary": "Results are right; B9 does not follow from B4 and B7 by a factor of 2."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The increase in τr and the increase in low-frequency responsivity are not independent effects. Both arise because the same feedback denominator approaches zero near the cusp.",
+      "location": "Sec. II E, p. 7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-05"
+      ],
+      "basis": [
+        "paper: Eqs. 14, 21",
+        "C-005"
+      ],
+      "summary": "Standard critical slowing."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "there is a region in which the resonator responsivity and time constant are significantly increased from their undriven values.",
+      "location": "Sec. II F, p. 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Figs. 7, 8",
+        "C-001"
+      ],
+      "summary": "Seen in calculation and in two kinds of data."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The largest measured mean responsivity increase for which at least 80% of the detectors in the sub-array were operably stable was Rx/Rx,0 = 16 ± 4, associated with a time constant increase of τr/τr,0 = 17 ± 4.",
+      "location": "Fig. 7 caption, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7 and caption",
+        "paper: Sec. III"
+      ],
+      "summary": "Measurement method, uncertainty meaning and selection rule are not given."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Typical detector biasing aims to operate near the point (x = 0, a = ac). At this point, the responsivity and time constant are unchanged from the undriven value.",
+      "location": "Fig. 7 caption, p. 8",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Eq. 19, Eq. 21, Fig. 7"
+      ],
+      "summary": "True in the reactive limit the paper assumes."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "As xr increases, the resonator responsivity and time constant both increase, raising the white level of the measured spectrum and reducing the roll-off frequency, respectively.",
+      "location": "Fig. 8 caption, p. 9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 8",
+        "paper: Eqs. 14-15"
+      ],
+      "summary": "Visible in the data and consistent with the model."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The spectra in Fig. 8 are fitted with a single-pole Lorentzian to extract the dominant time constant, which dictates the roll-off frequency.",
+      "location": "Sec. III, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "The high-power trace is not well described by the single pole, and no uncertainties are given."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Under linear conditions, the rate of decay of perturbation modes in the system is fast, and so the time constant is dominated by the average lifetime of the quasiparticles.",
+      "location": "Sec. III, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III",
+        "paper: Fig. 8",
+        "paper: no Qr or f0 stated"
+      ],
+      "summary": "Resonator parameters needed to compare the two time scales are not given."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Our assertion that the increased readout current is not increasing the quasiparticle noise itself is supported by the ratio of an extrinsic signal (small peak at 37 Hz from a cryogenic LED) to the noise level.",
+      "location": "Sec. III, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Signal-to-floor ratio shows no trend with drive within reading error."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "we observe that the increase in responsivity applies equally to the intrinsic quasiparticle noise spectrum as to an extrinsic signal.",
+      "location": "Fig. 8 caption, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 8",
+        "C-002"
+      ],
+      "summary": "The equal scaling is shown; the quasiparticle origin of the floor is not."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "increasing the readout tone increases their amplitude above additive system noise sources such as from the LNA. In units of resonant frequency fluctuations, this corresponds to a suppression of system noise sources proportional to the generator power.",
+      "location": "Sec. III, p. 9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8",
+        "paper: Eq. 12"
+      ],
+      "summary": "Standard, and visible in the high-frequency floor."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "In the high power measurement, the spectrum visibly deviates from the single-pole approximation, consistent with τr becoming comparable to and larger than τqp.",
+      "location": "Sec. III, p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "The deviation is real; the attribution is untested."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "With the tone placed below the resonance frequency, the nonlinear frequency shift results in a positive feedback effect that can significantly enhance the responsivity of the detector, to both optical and microwave power.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 3, 8",
+        "paper: Eqs. 14-18",
+        "C-001"
+      ],
+      "summary": "Shown by model and data, and established earlier."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "We report an order of magnitude enhancement in optical response by tuning the readout power and frequency to close to the resonator's bifurcation point.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Fig. 8"
+      ],
+      "summary": "Two data sets show a gain above ten, though the calibration is not described."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "A corresponding decrease in the bandwidth of the resonator is observed under these conditions.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 7, 8"
+      ],
+      "summary": "Roll-off moves down by more than an order of magnitude in the spectra."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "We show that the strength of the feedback effect can be easily selected by adjusting the excitation, and provide a map of possible operational states.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Figs. 6-8",
+        "paper: Fig. 7 caption",
+        "paper: Sec. IV",
+        "C-005"
+      ],
+      "summary": "States are selected by tone settings and mapped; robustness at high gain is untested, and the paper states the stability cost."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Operation of MKIDs in this mode could be used to improve sensitivity when non-intrinsic noise sources are significant.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. III, Fig. 8",
+        "C-001"
+      ],
+      "summary": "A hedged statement that follows from the physics shown."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The resonator's frequency noise spectrum provides a steady-state manifestation of this trade-off, which we use for laboratory verification of our calculation.",
+      "location": "Sec. IV, p. 10",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 7, 8",
+        "paper: Sec. IV"
+      ],
+      "summary": "Agreement is qualitative; no prediction is compared numerically."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "improvements in detector performance have been reported when operating in this regime.",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "True; the citation belongs at the sentence."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "Increased generator power also saturates the dielectric-related frequency noise in a way that is consistent with the two-level-systems theory of amorphous dielectrics.",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The source says what it is cited for."
+    }
+  ]
+}

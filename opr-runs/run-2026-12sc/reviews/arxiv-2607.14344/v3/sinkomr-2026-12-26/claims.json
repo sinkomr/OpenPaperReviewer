@@ -1,0 +1,784 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "In this work, we engineer a transmonresonator system free of any detrimental unwanted transitions.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b",
+        "paper: Fig. 19",
+        "paper: App. G",
+        "C-003"
+      ],
+      "summary": "Fig. 19 shows losses of tens of percent; only 'does not prevent the observation' is shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Those infamous multiexcitation resonances are scarce in the computed spectrum, and the remaining ones are either canceled by the coupling symmetry, or heavily suppressed in our parameter regime",
+      "location": "Implementation, p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b, Fig. 11, Fig. 12",
+        "C-002",
+        "C-004"
+      ],
+      "summary": "Computed spectrum supports the statement within the single-mode model."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Populating n photons in the resonator effectively flux-drives the transmon with θac = pφzpf",
+      "location": "Implementation, p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II, Eq. (C9), Eq. (C19)",
+        "C-011"
+      ],
+      "summary": "The value used follows from χz; Appendix C simulated circuit values give a coupling 1.3 times larger."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "it translates into a non-perturbative cross-Kerr interaction with amplitude χz /2π = −122 kHz in the small n limit.",
+      "location": "Implementation, p. 3; Table I",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I",
+        "C-011"
+      ],
+      "summary": "A parameter that fixes the photon scale is given without measurement or uncertainty."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Around 12.3 × 103 photons, a unique feature appears.",
+      "location": "Implementation, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [],
+      "summary": "Computed feature follows from the stated parameters."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "a high-frequency flux drive can lower the height of the average Josephson potential, until it collapses, and revives in an inverted fashion.",
+      "location": "Concept, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), App. B",
+        "C-001",
+        "C-006"
+      ],
+      "summary": "Standard averaging result."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Remarkably, this spectrum is almost entirely captured by the averaged model, if not for small deviations around the collapse point arising from a higher-order cos 2φ̂ correction",
+      "location": "Implementation, p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 13, Eq. (C12)",
+        "C-007"
+      ],
+      "summary": "Independent Floquet calculation agrees."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "In our system, we estimate at the collapse EJ2 /h = 17 MHz which is much less than the charging energy",
+      "location": "App. C 4, Eq. C12",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (C12), Fig. 13 parameters",
+        "C-001"
+      ],
+      "summary": "The paper's equation and parameters give about 8 MHz."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the collapse and inversion of the Josephson potential is a far more general feature of Josephson circuits under strong drives",
+      "location": "Implementation, p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: App. B",
+        "C-006"
+      ],
+      "summary": "Follows from the averaging under stated conditions."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "This needs to be distinguished from the Stephenson-Kapitza regime",
+      "location": "Concept, p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Distinction follows from the two expansions."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "First, the frequency decreases with increasing power, while simultaneously its linewidth broadens. Next, around 12.3×103 photons, the signal vanishes completely. Finally, we observe its revival",
+      "location": "Results, p. 4; Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "C-011"
+      ],
+      "summary": "Reproduced from raw data, with a further fall past the plotted range."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The fit excellently captures the evolution of the qubit frequency",
+      "location": "Results, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3, App. E 2",
+        "C-011"
+      ],
+      "summary": "Agreement holds at the few-per-cent level in an independent refit."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The model contains a single fit parameter used for converting the resonator input power to photon number.",
+      "location": "Results, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. E 2",
+        "C-011"
+      ],
+      "summary": "One scale factor is free; upstream corrections are disclosed."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The resonator occupation is calibrated from the fit.",
+      "location": "Fig. 3 caption",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3 caption, App. E 2",
+        "C-010",
+        "C-011"
+      ],
+      "summary": "The fit alone gives drive amplitude, not photon number."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Coinciding with the separation of the fitted lines, we attribute it to a reduction of the system coherence as charge sensitivity is restored.",
+      "location": "Results, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "C-009"
+      ],
+      "summary": "Plausible, but drive-noise dephasing is not excluded."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "allowing us to interpret the three regimes in power as the flattening, collapse and inversion of the Josephson potential.",
+      "location": "Results, p. 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3 and accompanying text",
+        "C-006"
+      ],
+      "summary": "Stated as an interpretation, with its limit acknowledged."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "While in the inverted regime we measure α/2π ≈ −EC /h, near the collapse |α| goes down, as expected when going from the transmon to the Cooper-pair box limit",
+      "location": "Results, p. 4; App. F",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3, App. F",
+        "C-009",
+        "C-011"
+      ],
+      "summary": "No extracted values or uncertainties support the measured statement."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the ability to resolve the transition over such a wide range of powers demonstrates the robustness of our circuit to multiexcitation resonances.",
+      "location": "Results, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3, Fig. 19"
+      ],
+      "summary": "Resolving the line shows no destructive resonance, a modest statement."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Through spectroscopy and readout experiments, we confirm that the driven potential goes to zero and inverts as the power increases.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4",
+        "paper: App. D",
+        "C-001",
+        "C-006",
+        "C-011"
+      ],
+      "summary": "Two independent observables agree with the J0 sign change."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "spectroscopy experiment, which shows the qubit frequency going down to zero and recovering for increasing drive power.",
+      "location": "Introduction, p. 1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3 and p. 4",
+        "C-011"
+      ],
+      "summary": "Zero frequency is not observed; it is inferred."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "around 12.3 × 103 photons, the readout signal for all observed states suddenly crosses zero and subsequently recovers with opposite sign.",
+      "location": "Results, p. 5; Fig. 4b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b, Fig. 14"
+      ],
+      "summary": "Visible sign reversal in the data."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "there is a clear agreement between simulation and data.",
+      "location": "Results, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4, App. D",
+        "C-011"
+      ],
+      "summary": "Agreement in shape and crossing, with scale and sign free."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "integration is only performed at the end to ensure probing the dressed states with the resonator in steady state.",
+      "location": "Results, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Timing is adequate for the stated linewidth."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The complete inversion of the readout signal, proportional to cos φ̂ according to Eq. (2), is a key signature of the localization of the transmon in the π-phase state, providing unequivocal evidence of the dynamical stabilization of the circuit in the inverted pendulum position.",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4, Eq. (2)",
+        "C-001"
+      ],
+      "summary": "Sign reversal at the predicted drive; 'unequivocal' is stronger than a model-based reading."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The inversion corresponds to the stabilization of the transmon at its unstable equilibrium point, directly analogous to an inverted pendulum.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 1, Fig. 4",
+        "C-001"
+      ],
+      "summary": "Follows from D-04 and the averaged model."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "population is transferred to other states, as a consequence of drive-induced transitions involving spurious extrinsic degrees of freedom",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 19, App. G",
+        "C-003"
+      ],
+      "summary": "Argued from the Floquet spectrum and excitation counting."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "we observe an increase in the population of higher excited states, which can be well understood through the dynamical collapse of the potential",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 5, App. D 3, App. G",
+        "C-001"
+      ],
+      "summary": "No quantitative account; the paper's own appendix is tentative."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We find an optimal fidelity of 98.9% for a pulse duration of 332 ns.",
+      "location": "App. E 1; Fig. 16",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Error budget adds up."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "This points towards a significant measurement-induced relaxation",
+      "location": "App. E 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: App. E 1"
+      ],
+      "summary": "Inferred from an assumed value, not measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "to minimize leakage to non-computational states by diabatically traversing activated multi-excitation resonances",
+      "location": "App. E 1",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-07"
+      ],
+      "basis": [
+        "paper: App. E 1, Fig. 16"
+      ],
+      "summary": "No leakage comparison is shown."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "does not impact the analysis, since the distributions for |0⟩ and |1⟩ are affected in the same way.",
+      "location": "App. D 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Common rotation cancels in the relative signal."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the majority of the drive-induced state transitions observed in our system are of extrinsic origin.",
+      "location": "App. G",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 19, App. G",
+        "C-003"
+      ],
+      "summary": "Holds for the labelled dips the statement refers to."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Indeed, in ref. [32] they show theoretically that the parity lifetime can become on the order of 100 ns after crossing the collapse point in a flux-driven transmon.",
+      "location": "App. G",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. G",
+        "C-001"
+      ],
+      "summary": "Ref. 32 gives this order of magnitude, for a circuit with very different parameters."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "gaps smaller than 1 MHz are traversed diabatically.",
+      "location": "Fig. 12 caption",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Landau-Zener estimate checks."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "This result reveals a new limitation of strongly driven superconducting circuits beyond drive-induced transitions.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09"
+      ],
+      "basis": [
+        "paper: abstract, p. 2, Fig. 3, Fig. 19, outlook",
+        "C-001",
+        "C-006"
+      ],
+      "summary": "The mechanism is older, but no opened source states it as this limitation."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "we present an experiment which, to the best of our knowledge, gives the first evidence of this phenomenon.",
+      "location": "Concept, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09"
+      ],
+      "basis": [
+        "paper: p. 2, p. 4, Fig. 4",
+        "C-006"
+      ],
+      "summary": "Holds for the inverted state; the earlier magnitude-only collapse should be cited."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "opens up novel avenues for the control of superconducting circuits, and the autonomous stabilization of noise-resilient quantum states.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09"
+      ],
+      "basis": [
+        "paper: abstract, outlook",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "Prospect without a demonstration or estimate."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "our circuit uniquely produces an effective cos 2φ̂ contribution at higher order of the potential averaging",
+      "location": "Conclusion and outlook",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: conclusion",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "Uniqueness is asserted, not shown."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Fortunately, standard control techniques can alleviate these limitations.",
+      "location": "Conclusion and outlook",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: outlook"
+      ],
+      "summary": "Forward-looking statement without test."
+    }
+  ]
+}

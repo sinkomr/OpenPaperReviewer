@@ -1,0 +1,588 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Two nominally identical unirradiated devices were characterized over the same time interval and used as controls to provide a reference for measurement variability.",
+      "location": "Sec. I, p. 2; Sec. II-B",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II-B"
+      ],
+      "summary": "Controls exist but are only two, apparently from the other chip half; assignment is not described."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Using the experimental parameters gives an estimated local alpha-particle fluence of Φα = 1.27 × 10^12 alpha/cm^2 at the sample.",
+      "location": "Sec. II-B, p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II-B, Eq. (1)"
+      ],
+      "summary": "Forward-hemisphere normalization doubles the fluence of an isotropic source; area is a visual estimate and t_elapsed is unstated."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This approximation is not expected to materially affect the TID or DPA in the upstream NbN layer.",
+      "location": "Sec. II-C, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Sec. II-C"
+      ],
+      "summary": "Replacing the air gap by the mean surface energy changes little for a thin entrance layer."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "For the estimated fluence corresponding to the 200-hour 210Po exposure, the air-inclusive Geant4 calculation predicts an average ionizing dose of 8.49 Mrad in the active NbN layer",
+      "location": "Abstract; Sec. III-A; Sec. IV",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. II-B, Eq. (1)",
+        "paper: Sec. III-A"
+      ],
+      "summary": "Per-particle dose checks out; the fluence scaling it is likely too high by at least two."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "a displacement-damage estimate of 5.67 × 10^-7 displacements per atom.",
+      "location": "Abstract; Sec. III-A",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. II-B",
+        "paper: Sec. II-C",
+        "paper: Fig. 3b"
+      ],
+      "summary": "Order of magnitude holds; the value inherits the fluence problem."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Of this energy, the primary alpha-particle track contributes approximately 52.3%, while secondary electrons contribute the remaining 47.7%",
+      "location": "Sec. III-A, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III-A"
+      ],
+      "summary": "Plausible simulation output; physics list and cuts are not given."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "we adopted an effective baseline displacement threshold energy of Ed = 30 eV and evaluated the sensitivity of the result over the range 20-35 eV.",
+      "location": "Sec. II-C, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. II-C, III-A"
+      ],
+      "summary": "The stated sensitivity evaluation is never reported."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Both SRIM and Geant4 place the active NbN layer in the entrance region of the alpha-particle trajectory and predict that the displacement-damage maximum occurs deeper in the sapphire substrate near the alpha-particle end of range.",
+      "location": "Sec. III-A, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Both profiles peak near 11.5 µm."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "This result provides a microscopic explanation for the measured stability of the superconducting and photon-counting properties after irradiation.",
+      "location": "Sec. III-A, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "C-01",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "C-003"
+      ],
+      "summary": "Consistent with stability, not demonstrated as its cause."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Measurements before and after irradiation show no systematic degradation of the superconducting transition, switching current, retrapping current",
+      "location": "Abstract; Sec. III-B; Sec. IV",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4c,d"
+      ],
+      "summary": "Isw and Ir show no loss; Tc fell only in the irradiated pair."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Although the irradiated devices show a small decrease in Tc after exposure, the change is comparable to the variability observed between devices and between repeated measurements.",
+      "location": "Sec. III-B, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "No repeatability is shown; irradiated changes exceed control changes."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Fig. 4(d) shows that the switching and retrapping currents remain within the range defined by the control devices.",
+      "location": "Sec. III-B, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "Irradiated currents lie outside the control range in Fig. 4d; no decrease, so the conclusion stands."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Representative current-voltage and normalized resistance-versus-temperature curves for an irradiated device are shown in Fig. 4(a,b), with no large change in the pre- and post-exposure characteristics.",
+      "location": "Sec. III-B, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a,b"
+      ],
+      "summary": "Curves nearly overlap."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Fig. 5(a) shows nearly overlapping normalized photon-count curves before and after exposure, indicating preserved bias-dependent response.",
+      "location": "Sec. III-C, p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Normalized shapes agree to about the control scatter."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Fig. 5(b) shows no systematic post-irradiation increase in DCR.",
+      "location": "Sec. III-C, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "DCR did rise at fixed current in all devices; no excess in irradiated ones."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the slope of log10(DCR) versus bias current does not systematically increase",
+      "location": "Sec. III-C, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b,c"
+      ],
+      "summary": "Both irradiated slopes fell; one control bar does not follow from the points under the stated fit window."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the bias-current shifts ∆(Ib/Ic) at 20%, 50%, and 70% of the maximum photon-count response remain small",
+      "location": "Sec. III-C, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a",
+        "paper: Fig. 5d"
+      ],
+      "summary": "Shifts recomputed from Fig. 5a are at most 0.027 in size."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Irradiated-device changes remain within the range observed for controls.",
+      "location": "Fig. 5 caption, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 5a,c"
+      ],
+      "summary": "Same size as controls; one recomputed shift is marginally outside."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Measurements before and after irradiation show no systematic degradation of ... dark-count behavior",
+      "location": "Abstract; Sec. IV",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 5b,c"
+      ],
+      "summary": "Irradiated high-bias dark-count shifts match the controls; a low-bias background in one irradiated device is unexplained."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Measurements before and after irradiation show no systematic degradation of ... photon-count response.",
+      "location": "Abstract; Sec. III-C; Sec. IV",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 5a",
+        "paper: Sec. II-A"
+      ],
+      "summary": "Only normalized shape is shown; absolute efficiency is untested."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "ranging from approximately −0.055 to 0.025.",
+      "location": "Sec. III-C, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a",
+        "paper: Fig. 5d"
+      ],
+      "summary": "Fig. 5d and the quoted range disagree with Fig. 5a, in sign for one irradiated device."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "These results indicate radiation resilience of thin-film NbN SNSPDs under a multi-Mrad alpha-particle exposure",
+      "location": "Abstract; Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-01",
+        "D-06",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Secs. II-B, III"
+      ],
+      "summary": "Survival is shown; the dose delivered is not established."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "and support their use in photon-counting systems for radiation environments.",
+      "location": "Abstract; Sec. IV",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Secs. I, II-B, IV"
+      ],
+      "summary": "Supports further testing, not yet use in radiation environments."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the corresponding silicon reference calculation gives a dose on the order of tens of Mrad(Si)",
+      "location": "Sec. III-D, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. III-D"
+      ],
+      "summary": "About 12-14 Mrad(Si) by estimate, not tens."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "those fluences are estimated to correspond to NbN ionizing doses of several hundred megarad, substantially exceeding the dose reached in the present study.",
+      "location": "Sec. III-D, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III-D",
+        "C-004"
+      ],
+      "summary": "No inputs given; the estimate for [28] fluences is far above several hundred Mrad."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "prior 30-keV He+ irradiation studies of related NbN SNSPDs, where selected irradiation conditions preserved or improved detector performance [28], [29].",
+      "location": "Sec. III-D, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The abstract of [28] reports count-rate improvement."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "neutron irradiation to a fluence of 10^23 m^-2, corresponding to an estimated displacement probability of 0.009 displacements per atom, reduced the film critical temperature by only 5-7%",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "Abstract confirms the fluence and a slight Tc change; 5-7 % and 0.009 dpa could not be checked."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "while leaving the critical-current density unchanged [34].",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The cited abstract reports Jc degradation up to 30 %."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "focused on semiconductor technologies, for which displacement damage often increases dark-count rates and requires mitigation by cooling or annealing [11].",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The cited study shows exactly this for avalanche photodiodes."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "NbTiN superconducting nanowires can efficiently detect alpha and beta particles while exhibiting negligible response to gamma rays [32].",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Abstract reports near-unity alpha and beta efficiency and gamma blindness."
+    }
+  ]
+}

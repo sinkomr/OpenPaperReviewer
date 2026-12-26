@@ -1,0 +1,635 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Two devices fabricated from the same NbN film were characterized. Both devices have a length of 10 µm.",
+      "location": "Sec. II",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plain description of the samples; widths, film and process are given."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The PicoHarp 300 uses programmable constant-fraction discrimination on both the synchronization and detector channels, reducing sensitivity of the timing pickoff to pulse-amplitude variation",
+      "location": "Sec. II",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A standard property of constant-fraction timing; residual walk is not quantified."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The estimated Gaussian-equivalent beam waist is w0 ≈ 0.3 µm.",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "The waist is given as an estimate with no method, measurement, uncertainty or position on the strip."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The TOA histograms are described by sums of exponentially modified Gaussian (EMG) components",
+      "location": "Abstract; Sec. IV, Fig. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001"
+      ],
+      "summary": "The red mixture curves follow the three displayed histograms per device; no residuals or goodness of fit are given."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the wider device exhibiting components assigned to photon numbers up to n = 8.",
+      "location": "Abstract; Sec. IV, Fig. 2b; Sec. VI",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Sec. III",
+        "C-001"
+      ],
+      "summary": "Eight timing components are visible in Device B; their photon-number labels rest on a Poisson analysis that the displayed numbers do not support."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Their normalized areas follow the conditional Poisson description expected for coherent-state illumination, supporting the assignment of the resolved timing components to photon-number classes.",
+      "location": "Sec. IV, Fig. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a component areas",
+        "paper: Fig. 2 annotations",
+        "C-001"
+      ],
+      "summary": "Component areas traced from Fig. 2a disagree with Poisson weights at the annotated means, and those means are not proportional to optical power."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The fitted Poisson mean, ⟨n⟩fit, increases with optical power.",
+      "location": "Sec. IV, Fig. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The annotated means increase monotonically with power in both devices; their non-proportionality is treated in B-03."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The annotations give the incident optical power P and the fitted Poisson mean ⟨n⟩fit",
+      "location": "Fig. 2 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Sec. II"
+      ],
+      "summary": "At 100 kHz, 0.21 µW is 5×10^6 photons per pulse against a fitted mean near 1; the point where power is measured is not stated."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "For a given photon-number component, the fitted timing parameters remain broadly stable over the optical-power range in which the corresponding component is well populated.",
+      "location": "Sec. IV",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "No parameter-versus-power data are shown."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Increasing the incident optical power changes the populations of these components without revealing additional peaks.",
+      "location": "Sec. IV",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "The highest powers shown have the same earliest peak as the middle powers; only three powers per device are displayed."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The EMG exponential-tail parameter τn decreases strongly with photon number",
+      "location": "Abstract; Sec. IV, Fig. 3a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a",
+        "paper: Fig. 2"
+      ],
+      "summary": "Monotonic in both devices, from about 490 to 34 ps (A) and from about 2.1 ns (B); visible directly in the histogram tails."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the Gaussian-location parameter µn continues to shift between neighboring components.",
+      "location": "Abstract; Sec. IV, Fig. 4a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "µn moves earlier at every step in both devices."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Device A shows progressively compressed µn spacing at larger n, whereas Device B retains a comparatively uniform sequence",
+      "location": "Sec. IV, Fig. 4a",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "B spacings read from Fig. 4a fall from about 0.66 to 0.26 ns, so B also compresses, less than A."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "In both devices, σn decreases with photon number and approaches a floor at larger n.",
+      "location": "Sec. IV",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "The σn data are only in the unsupplied supplement."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Photon-Number Discrimination from Increasing Time-of-Arrival Separation",
+      "location": "Title",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 4a",
+        "paper: Fig. 5a"
+      ],
+      "summary": "Absolute arrival-time separation decreases with n in both devices; only the separation relative to component width increases."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Adjacent TOA peaks become more distinguishable relative to their widths at higher photon number",
+      "location": "Abstract; Sec. IV, Fig. 5a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "The fitted width-normalised separation rises from 0.55-0.76 to 1.1-2.15; A dips at its last pair, within the wording \"generally\"."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "For both devices, adjacent pairs with n ≥ 3 satisfy R > 1.",
+      "location": "Sec. IV, Fig. 5a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Central values exceed 1; Device B at n=3 (about 1.08 ± 0.11) is within its error bar of 1."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "in contrast to the compression of neighboring photon-number timing shifts observed in conventional narrow-wire SNSPDs.",
+      "location": "Abstract; Sec. IV",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a",
+        "paper: Sec. IV",
+        "C-001"
+      ],
+      "summary": "The timing shifts here compress too (about 2.5-2.7×); what differs is that widths shrink faster, and the decrease is gentler than the n^-1/2 law."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "For the components assigned to n = 7 and n = 8, the FWHM-normalized peak separation is 2.15, and the fitted EMG distributions yield an equal-prior pairwise TOA-assignment fidelity of 99.6%.",
+      "location": "Abstract; Sec. IV, Fig. 5; Sec. VI",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Eqs. (11)-(12)",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "As a property of the two fitted distributions the values are consistent; they are not a measured photon-number assignment accuracy."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "For equal prior probabilities, … is the optimal single-event assignment fidelity obtainable from the fitted TOA distributions of the specified adjacent components",
+      "location": "Sec. IV, Eq. (12)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "This is the standard Bayes two-class result."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "For the timing fits, deff is held fixed at 25 nm, motivated by the hotspot-interaction scale reported in Ref.18, with β = deff/W.",
+      "location": "Sec. III, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b legend",
+        "paper: Fig. 4c",
+        "paper: Sec. III",
+        "C-002"
+      ],
+      "summary": "Fig. 4b gives β = 0.12 and 0.06, which is d_eff ≈ 384 nm, not 25 nm (β = 0.0078, 0.0039); the plotted fit values reproduce only with the former."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Equation (6) reproduces these trends with cnuc = 7.86 and pnuc = 0.65 for Device A, and cnuc = 9.36 and pnuc = 0.54 for Device B.",
+      "location": "Sec. IV, Fig. 3a",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a",
+        "paper: Eq. (6)"
+      ],
+      "summary": "Eq. (6) follows the overall fall, but misses A at n=2 (about 250 against 160 ps) and lies several times above B at n=6-8; τ0 is not reported."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Equation (10) describes the measured µn values with T0 = 966 ps and γ = 0.26 for Device A, and T0 = 3664 ps and γ = 0.14 for Device B.",
+      "location": "Sec. IV, Fig. 4a",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a,b"
+      ],
+      "summary": "The curves follow the data, but only with β from the figure legend rather than the text; µc is not listed and γ for B is 0.13 in the legend."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "We parameterize the effective traversal barrier as Utrav(n) = U0 (1 − α/(1 − nβ)) … Using an activated dependence",
+      "location": "Sec. III, Eqs. (9)-(10); Fig. 4c",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Eqs. (8)-(10)",
+        "paper: Fig. 4c"
+      ],
+      "summary": "The fitted barrier is negative for most measured n (j_gap above jc), where a thermally activated crossing time has no meaning."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "A phenomenological model motivated by absorption-site-dependent vortex processes and collective current redistribution captures these timing trends.",
+      "location": "Abstract; Secs. III-IV",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4",
+        "paper: Sec. II",
+        "paper: Sec. III"
+      ],
+      "summary": "Two flexible empirical forms fit the two trends; the stated physical ingredients are not tested and two conflict with the paper’s own numbers."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "In the phenomenological model, the decrease of τn reflects the increasing likelihood of photon absorption near a strip edge",
+      "location": "Sec. IV, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. II (w0, widths)",
+        "paper: Sec. III",
+        "C-005"
+      ],
+      "summary": "A 0.3 µm spot covers a small part of a 3.2 or 6.4 µm strip, so absorption uniform across the width, the basis of this reading, is not the stated experiment."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "In the phenomenological model, … the continued separation of neighboring µn values is associated with current redistribution caused by multiple photon-induced hotspots.",
+      "location": "Sec. IV, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Sec. III",
+        "paper: Fig. 4",
+        "C-001"
+      ],
+      "summary": "No measurement separates current redistribution from faster pulse rise, residual timing walk or other n-dependent delays."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "If the highest resolved photon number Nmax marks an effective perturbed fraction of order unity, then deff ∼ W/Nmax.",
+      "location": "Sec. V, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Fig. 2"
+      ],
+      "summary": "The estimate is conditional on a premise that is not tested; shrinking spacing at finite timing resolution also ends a peak sequence."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "the simulated timing structure is strongly smeared for deffMC ≲ w0, where better peak separation emerges for approximately deffMC ≳ 2w0.",
+      "location": "Sec. V, Fig. 6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: Sec. V"
+      ],
+      "summary": "Fig. 6 shows the trend, but the simulation is not described well enough to check."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "Both place the effective scale relevant to the present timing picture at several hundred nanometers, larger than the hotspot interaction length of order 25 nm",
+      "location": "Sec. V, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-08",
+        "E-09"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Fig. 4b",
+        "C-002"
+      ],
+      "summary": "Both figures are assumption-driven readings of the same peak structure, and the timing fits are said to use 25 nm."
+    },
+    {
+      "id": "E-11",
+      "group": "E",
+      "text": "Characteristic hotspot-interaction length scales reported for NbN are of order 25 nm18",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Ref. 18 reports 23 ± 2 nm; its use as a transverse width in the model is treated in E-01."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "These results support wide SMSPDs as a platform for TOA-based photon-number discrimination at high photon number",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Figs. 2, 5",
+        "paper: Sec. V",
+        "C-003"
+      ],
+      "summary": "Resolved timing structure is shown; calibrated photon-number discrimination is not, and efficiency and count rate are not reported."
+    }
+  ]
+}

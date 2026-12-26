@@ -1,0 +1,534 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "we introduced a constraint-traceable design workflow in which body radius and neck-length fraction were scanned under fixed outer-envelope volume and geometry-based mass limits.",
+      "location": "Abstract; Sec. 2.2; Fig. 1b",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The described two-parameter scan reproduces the plotted hold-time contours to about 1 %."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The temperature-integrated G10 conductivity was calculated from the NIST G-10 CR warp-direction fit",
+      "location": "Sec. 2.3, Eq. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed value matches; coefficients were not checked against the NIST page."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The common scale factor was calibrated using only the first 40 h of the weighing record, yielding ϵside ≈ 0.008 and ϵbottom ≈ 0.021.",
+      "location": "Sec. 2.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "An independent refit returns the quoted values."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "At that radius, the 3.85 kg mass-proxy boundary intersected at r = 0.361.",
+      "location": "Sec. 3.1; Fig. 1b",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2, Eq. 4",
+        "paper: Fig. 1b"
+      ],
+      "summary": "The mass line that fixes the design point uses wall and plate thicknesses the paper does not give."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The longest-duration feasible grid point lay adjacent to the 3.85 kg and 550 mm constraint intersection",
+      "location": "Abstract; Sec. 3.1",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [],
+      "summary": "Re-implementation puts the feasible maximum at the corner under all variants tried."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The two constraint limits originate from instrument-level requirements of the target compact HTS-SQUID magnetometer platform.",
+      "location": "Sec. 2.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2",
+        "paper: Sec. 2.4",
+        "paper: Eq. 1"
+      ],
+      "summary": "The numerical limits are undocumented, and the reference vessel slightly exceeds both."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Both permitted length and geometry-based mass are nearly fully used, and the exact intersection contains no fabrication or assembly reserve.",
+      "location": "Sec. 3.1",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [],
+      "summary": "Follows from the definition of the point."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "A reference Dewar was experimentally monitored for 137.3 h, consuming 1.22 L liquid-nitrogen of its initial inventory.",
+      "location": "Abstract; Sec. 2.4; Fig. 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The record is shown and the volume follows from it."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "A thermal model calibrated over the first 40 h reproduced the remaining 97.3 h.",
+      "location": "Abstract; Sec. 3.2; Fig. 2a",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2a",
+        "paper: Sec. 3.2"
+      ],
+      "summary": "Holdout mass agrees to 0.014 kg RMSE, but residuals drift and late boil-off is about 20 % above the model."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The measured average effective heat load over the observed interval was 0.397 W, compared with 0.385 W from the model.",
+      "location": "Sec. 3.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Both averages recompute."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "predicting 224 h hold time from a body-only initial fill to a residual liquid depth of 10 mm.",
+      "location": "Abstract; Secs. 3.1, 3.2; Fig. 2a",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2a",
+        "paper: Sec. 3.2"
+      ],
+      "summary": "Extrapolating from the measured tail gives about 190–220 h; 224 h carries no range."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The model-assigned total heat load decreased from 0.584 W initially to 0.254 W at 137 h and 0.164 W at the extrapolated endpoint (Fig. 2b).",
+      "location": "Sec. 3.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the plotted model curves."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "In the model, the decline follows both the increasing dry-wall conduction length and the shrinking liquid-cooled sidewall area.",
+      "location": "Sec. 3.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A correct description of the model."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Its agreement with the long-duration inventory measurement shows that the overall thermal behavior can be represented with sufficient fidelity to compare candidate geometries and project the usable cryogenic duration beyond the measurement window.",
+      "location": "Sec. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Secs. 2.3, 3.2",
+        "C-006"
+      ],
+      "summary": "Geometry dependence is untested and the projection drifts from the data."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "showed a superconducting transition and Fraunhofer-like junction response",
+      "location": "Abstract; Sec. 3.3; Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Both features are visible in Fig. 3."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "provide complementary evidence that the junction retains Josephson weak-link operation under liquid-nitrogen conditions.",
+      "location": "Sec. 3.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.5",
+        "paper: Fig. 3",
+        "C-001"
+      ],
+      "summary": "The field map's temperature is not given, and its Ic is far above the R(T) fit's extrapolation to 77 K."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The selected 81–87 K interval was described by the conditional Ambegaokar–Halperin model, yielding neff = 2.03.",
+      "location": "Sec. 3.3; Fig. 3a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a",
+        "paper: Sec. 2.5"
+      ],
+      "summary": "n = 2.03 holds only for an unreported R_N near 0.42 ohm."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The offset-corrected differential-resistance map displayed a central maximum critical current of 222.50 µA and two resolved side lobes",
+      "location": "Sec. 3.3; Fig. 3b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The current agrees with the map; the lobe count understates what is plotted."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "exhibited a finite-width superconducting transition, with T10 = 85.746 K, T50 = 88.240 K, and T90 = 89.001 K",
+      "location": "Sec. 3.3; Fig. 3a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The values read back from the plotted curve."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "a maximum voltage-modulation depth of 36.2 µV",
+      "location": "Abstract; Sec. 3.4; Fig. 4a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Read back from the plotted curves."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Periodic voltage–flux modulation at 77 K was resolved throughout the tested bias-current range from 40 to 70 µA",
+      "location": "Sec. 3.4; Fig. 4a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown in Fig. 4a."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "a median noise level of 41.5 fT Hz−1/2 from 100 to 1000 Hz.",
+      "location": "Abstract; Sec. 3.4; Fig. 4b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b",
+        "paper: Sec. 2.6",
+        "C-001"
+      ],
+      "summary": "The figure holds for ac-biased operation, which is unstated; the spectrum matches one already in Ref. 26."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "This performance lies within the state-of-the-art range reported for HTS SQUID magnetometers operated at liquid-nitrogen temperature [27–32].",
+      "location": "Sec. 3.4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [],
+      "summary": "41.5 fT/√Hz is within the values of the cited works that were opened."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "this low-noise behavior is retained when the SQUID is operated in the developed nonmagnetic G10 Dewar",
+      "location": "Sec. 3.4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Secs. 2.6, 3.4",
+        "C-001"
+      ],
+      "summary": "No before-and-after comparison supports \"retained\"."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "These results establish a reproducible method for selecting Dewar geometry under coupled constraints",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-04"
+      ],
+      "depends_on": [
+        "A-01",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Eq. 4",
+        "paper: Data Availability"
+      ],
+      "summary": "The thermal calculation is reproducible; the mass constraint is not."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "demonstrate compatibility with long-endurance and low-noise HTS-SQUID magnetometer systems.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "B-01",
+        "D-03",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Secs. 2.4, 3.4",
+        "C-001"
+      ],
+      "summary": "Endurance and noise are shown separately, not as one working system."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "indicates that the lightweight nonmagnetic G10 architecture introduces no evident system-level penalty to the HTS-SQUID measurement chain.",
+      "location": "Sec. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Sec. 4",
+        "paper: Fig. 4b"
+      ],
+      "summary": "Absence of a penalty needs a comparison that is not there."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the approach provides a transferable framework for designing cryogenic enclosures in compact HTS magnetometers",
+      "location": "Sec. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. 4"
+      ],
+      "summary": "Transferability is asserted, not tested."
+    }
+  ]
+}

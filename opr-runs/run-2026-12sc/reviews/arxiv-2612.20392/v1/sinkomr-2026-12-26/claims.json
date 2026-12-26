@@ -1,0 +1,559 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "fabricated in aluminum with resonance frequencies spanning a 200 MHz band centered near 5.1 GHz",
+      "location": "Abstract; Sec. I; Fig. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: Abstract"
+      ],
+      "summary": "VNA dips lie within the stated band."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "quality factors of order 105",
+      "location": "Abstract (10^5); Sec. II; Sec. III-B (linewidth estimate)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 6, 7",
+        "paper: Sec. III-B"
+      ],
+      "summary": "Loaded Q read from the figures is 2-5 x 10^4; only internal Q is of order 10^5."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Fifteen out of sixteen resonances are clearly resolved within a 200 MHz band centered near 5.1 GHz",
+      "location": "Fig. 3 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Fifteen dips are visible and the drawing has sixteen resonators."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The sixteenth resonator is absent, attributed to a fabrication defect.",
+      "location": "Fig. 3 caption",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 3 caption"
+      ],
+      "summary": "No inspection or test of the missing resonator is shown."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "after installing the cryogenic optical fiber, the additional heat load shifted the resonance frequencies by about 14 MHz toward lower values",
+      "location": "Sec. IV-B",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV-B",
+        "paper: Figs. 6, 7",
+        "C-001"
+      ],
+      "summary": "No temperature is reported, and the loss seen with the shift is far too small for thermal quasiparticles."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "typically custom-designed RF hardware [9], [11], [12] or high-end digitizers, represent a significant fraction of the total system cost",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "The cited works describe dedicated hardware but were not found to quantify cost."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "exceeds the pair-breaking threshold 2∆ of the superconductor",
+      "location": "Sec. III",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "1240/1550 eV is 0.80 eV, far above any aluminium gap."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The system generates a multi-tone frequency comb at intermediate frequency using direct digital synthesis (DDS) and upconverts it to the microwave regime via I/Q modulation",
+      "location": "Abstract; Sec. III-B, III-C",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. III-B, III-C",
+        "paper: Fig. 7a"
+      ],
+      "summary": "The design is described and the three-tone data behave as expected."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The programmable logic implements 16 parallel DDS-based demodulation channels with a boxcar integrator",
+      "location": "Abstract; Sec. III",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. III-B, III-D",
+        "C-002"
+      ],
+      "summary": "Described consistently and within the DSP budget; performance with 16 tones is not shown."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "producing one complex sample per tone every 10 µs",
+      "location": "Abstract; Sec. III-D; Sec. V",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III-D",
+        "paper: Fig. 8"
+      ],
+      "summary": "1250 samples at 125 MHz is 10 µs."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the frequency resolution is ∆f = fclk /232 ≈ 29 mHz",
+      "location": "Sec. III-B; Sec. V",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III-B"
+      ],
+      "summary": "125 MHz / 2^32 is 29.1 mHz."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "a residual image sideband, which is suppressed by about 20 dB in our setup",
+      "location": "Sec. III-C",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III-C"
+      ],
+      "summary": "No spectrum or measurement is shown."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "each channel selectively extracts the amplitude and phase of its assigned tone while rejecting all others",
+      "location": "Sec. III-D",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. III-D"
+      ],
+      "summary": "Rejection is strong but finite, and no crosstalk is measured."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "well below the quasiparticle recovery time of the MKIDs, ensuring that no detector event is missed",
+      "location": "Sec. III-D",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Sec. III-D",
+        "paper: Fig. 8"
+      ],
+      "summary": "No recovery time is measured and no event-detection efficiency is tested."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "operating in scatter-gather mode, enabling continuous, gap-free acquisition",
+      "location": "Sec. III-D",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. III-D"
+      ],
+      "summary": "No long record or dropped-frame count is shown."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "occupying 64 of the 80 DSP slices available on the Zynq-7010",
+      "location": "Sec. III-D",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. III-D",
+        "C-002"
+      ],
+      "summary": "16 x 4 = 64, and the device has 80 slices."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The readout is validated against a vector network analyzer (VNA)",
+      "location": "Abstract; Sec. IV-A; Sec. V",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: Sec. IV-A"
+      ],
+      "summary": "Only one resonator amplitude is compared, with offline demodulation."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The Red Pitaya resolves all 15 resonances observed with the VNA",
+      "location": "Sec. IV-A",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV-A",
+        "paper: Fig. 3 caption"
+      ],
+      "summary": "No Red Pitaya data for the array are shown; the figure referred to is from the VNA."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "We demonstrate the readout of a 15-pixel MKID array",
+      "location": "Abstract; Sec. I; Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-02"
+      ],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 3, 6, 7, 8",
+        "paper: Sec. III-B"
+      ],
+      "summary": "Readout is shown for three pixels, and the stated IF bandwidth cannot hold the whole array at once."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "for a single resonator, both instruments recover the same resonance line shape",
+      "location": "Sec. IV-A; Fig. 6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Centre within 3 kHz and width within 6%."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Upon irradiation, the resonance shifts to lower frequency and broadens",
+      "location": "Sec. IV-B; Fig. 7b; Sec. V",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "All three dips move down by 19-33 kHz, widen slightly and become shallower."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "both signatures of the increased kinetic inductance and enhanced quasiparticle density induced by photon absorption",
+      "location": "Sec. IV-B",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 7, 8"
+      ],
+      "summary": "The response follows the laser and has the expected signs."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "causing the transmitted amplitude to increase by approximately 3 dB and the phase to shift by approximately 6 degrees",
+      "location": "Sec. IV-C; Fig. 8a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8a"
+      ],
+      "summary": "Mean steps read from the figure are 2.5 dB and 5.9°."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The three pixels respond to every light pulse with phase steps of 5 to 7 degrees, clearly above the noise level of about 2 degrees",
+      "location": "Sec. IV-C; Sec. V",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8b"
+      ],
+      "summary": "The 5084.9 MHz pixel steps by about 8°, outside the quoted range."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "demonstrating real-time detection of the resonator response and simultaneous multiplexed readout of three pixels",
+      "location": "Abstract; Sec. IV-C",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Three tones recorded together respond to the pulses."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "with phase steps of 5 to 7 degrees consistent with the single-pixel measurements, confirming that multiplexing does not degrade the per-pixel response",
+      "location": "Sec. V (also Sec. IV-C)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 8",
+        "paper: Sec. IV-C"
+      ],
+      "summary": "A single-tone comparison exists only for pixel 5 and only for step size."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "These results establish the Red Pitaya as a viable low-cost platform for multiplexed MKID readout",
+      "location": "Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-03",
+        "D-05",
+        "D-06"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Fig. 8",
+        "C-003",
+        "C-007"
+      ],
+      "summary": "Shown as a three-pixel proof of concept; noise, crosstalk and cost are not reported."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "opening a path toward larger arrays and more demanding applications in astrophysics and particle physics",
+      "location": "Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Sec. III-B",
+        "paper: Sec. III-D"
+      ],
+      "summary": "No route past the bandwidth, DSP or channel limits is shown."
+    }
+  ]
+}

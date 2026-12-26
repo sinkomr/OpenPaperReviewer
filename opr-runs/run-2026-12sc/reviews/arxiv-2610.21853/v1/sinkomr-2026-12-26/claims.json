@@ -1,0 +1,553 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "frequencies at the zero-flux sweet spot of 3.9 GHz (Sample 1) and 3.1 GHz (Sample 2) with Josephson energies Ej of 8.3 GHz and 14.42 GHz and charging energy Ec of 0.164 GHz and 0.147 GHz, respectively.",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "paper: Fig. 5"
+      ],
+      "summary": "The (E_J, E_c) pairs are swapped between samples, per the transmon formula and Fig. 5."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The energy relaxation time T1 is in the range of 100 µs and shows commonly reported but poorly understood fluctuations depending on the cool down and the flux bias",
+      "location": "p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Order of magnitude matches Table I, though some panels show shorter T1."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The Stark shift induced by a strong off-resonant drive follows, to leading order in the transmon’s weak anharmonicity α based on the first two levels,",
+      "location": "Supp. II, p. 10, introducing Eq. (S.1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (S.1)",
+        "C-004"
+      ],
+      "summary": "Eq. (S.1) is half the standard result; calibration is empirical, so no result changes."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "By calibrating each of them separately we readily differentiate lines that are not Stable with Stark Shift drive and thus are linked with a DUST process involving the drive.",
+      "location": "Supp. II, p. 10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 8 shows tone-dependent lines separated from stable ones."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "This qubit had a temperature of 10 mK at 3.13 GHz giving around 1 % of state 1",
+      "location": "Supp. IV, p. 13",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 13 (its own two numbers)"
+      ],
+      "summary": "10 mK would give 3e-7 excited population, not 1 %."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The measurement of excess population indicates that the energy released during the jump down has excited a long-lived element of the environment, that subsequently relaxed back into the qubit.",
+      "location": "p. 3, Fig. 2b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Resonant, non-exponential and pumpable return signal supports a long-lived element."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "This method erases most of the lines visible in Fig. 2a, revealing three long-lived TLSs within the frequency span of 80 MHz.",
+      "location": "p. 3, Fig. 2b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Three stable lines are visible; two-level character is inferred, not tested for each."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The ’TLS’ labeled lines do not show flux dependence within the accuracy of the calibration.",
+      "location": "Fig. 2 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Lines are horizontal while the qubit tunes across them."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The ’DUST’ labeled lines are flux dependent and likely originate from multi-photon processes involving the qubit, readout, TLS and Stark Shift pulse",
+      "location": "Fig. 2 caption",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Flux dependence is visible and the mechanism is stated as likely."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the decay experiment performed on a long-lived TLS with enough delay between the qubit resets still shows a lowering of the T1 when in resonance.",
+      "location": "Supp. III, p. 11",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A clear T1 dip is shown at the TLS frequency."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "we introduce a pump-probe technique which allows us to measure their intrinsic relaxation time.",
+      "location": "p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Useful adaptation, but qubit-mediated TLS pump–probe already existed."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "This fit reveals that by repeating the pumping cycle N -times we can polarize the TLS",
+      "location": "p. 3, Fig. 3b,c insets",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Measured return rises with N."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The higher TLS polarization reported in panel c compared to b is explained by the larger number of pumping cycles N.",
+      "location": "Fig. 3 caption",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "Consistent with the trend with N."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Pump–probe measurements at varying detunings from these objects reveal intrinsic lifetimes exceeding one second.",
+      "location": "abstract; p. 4; p. 5",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Several plotted lifetimes above 1 s on two objects follow a Purcell trend; raw decays are not shown."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The solid lines show the fitted Purcell decay in which the width Γ of the Purcell formula is taken to be the qubit T2 fixed at 15, 50, and 7 µs.",
+      "location": "Fig. 4 caption",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c",
+        "paper: Table I"
+      ],
+      "summary": "Curve shapes fit, but one fixed T2 disagrees with Table I and no uncertainties are given."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Their weak coupling to the qubit, in the kilohertz range",
+      "location": "abstract; Fig. 4c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [],
+      "summary": "kHz coupling follows from the fits and an independent area estimate."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "we find a remarkably narrow Purcell linewidth in the range of 100 kHz",
+      "location": "p. 2; p. 4, Fig. 4a",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The measured feature is about 0.1 MHz wide."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The dashed lines show the Lorentzian fit with width around .1 MHz, close to the qubit decoherence rate of (15 µs)−1 .",
+      "location": "Fig. 4 caption; p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 4a and caption",
+        "paper: Table I",
+        "paper: p. 11 panel"
+      ],
+      "summary": "A qubit-limited full width would be 21 kHz; the measured one is about 100 kHz."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the 100 kHz TLS linewidth (cf Fig. 4a) indicates the qubit as the dominant dephasing mechanism and suggests not only a long-lived, but also a remarkably coherent TLS family.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 4a",
+        "paper: p. 5"
+      ],
+      "summary": "The width exceeds the qubit limit several-fold, so it cannot show qubit-dominated dephasing."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "With higher detuning we uncover a dramatic increase of TLS lifetime",
+      "location": "p. 4, Fig. 4b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown directly in the decay curves."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "When on resonance, the qubit constitutes the main decay channel for the TLS, via the Purcell effect",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Lifetime drops by orders of magnitude on approaching resonance."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "is consistent with positional defects described by the standard tunneling model, without excluding other microscopic origins such as magnetic spin impurities or trapped quasiparticles.",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [],
+      "summary": "A weak compatibility statement that the data do not contradict."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Extrapolating to kHz coupling, we would expect intrinsic decay times in the seconds, consistent with our measurement",
+      "location": "p. 4–5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "C-001"
+      ],
+      "summary": "The cited source's fitted power law gives about 10–20 ms at these couplings, not seconds."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "While the scaling of the measured coupling and intrinsic relaxation time is consistent with tunneling positional defects",
+      "location": "p. 5, conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 4c legend",
+        "C-001"
+      ],
+      "summary": "Three points with model-dependent g cannot establish a scaling."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the measurements reported in Fig. 4c, which go orders of magnitude beyond previously reported intrinsic lifetimes",
+      "location": "p. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "C-002",
+        "C-003",
+        "C-008"
+      ],
+      "summary": "An earlier bound of at least 50 ms makes the margin smaller and less certain than stated."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "identify microscopic degrees of freedom that outlive the qubit by orders of magnitude.",
+      "location": "abstract; conclusion",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "Measured ratios exceed three orders of magnitude."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "we can expect that it will be commonplace for future higher quality qubits to be mostly coupled to long-lived TLSs.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "A number skew toward weak coupling does not show loss will be dominated by it."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "In this scenario, each order of magnitude increase in qubit lifetimes unlocks two orders of magnitude higher coherence in the TLS subspace.",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-06"
+      ],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "Asserted without derivation or stated assumptions."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "these results establish superconducting qubits as a sensitive probe of exceptionally long-lived microscopic degrees of freedom and open a route toward their controlled access and functionalization.",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "E-05"
+      ],
+      "basis": [],
+      "summary": "The detection and pumping shown support it."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "In the case of the qubit and TLSs reported in this work, we are within an order of magnitude from accessing this strong coupling regime.",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [],
+      "summary": "g and Γ2 are of the same order."
+    }
+  ]
+}

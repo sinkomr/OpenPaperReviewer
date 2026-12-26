@@ -1,0 +1,782 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Gold nanowires, co-fabricated atop NbTiN superconducting nanowires within the same lithographic footprint",
+      "location": "Abstract; Results, fabrication paragraph; Fig. 2a,d",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Results, fabrication paragraph",
+        "paper: Fig. 2a,d"
+      ],
+      "summary": "A standard self-masked process, described and consistent with the SEM images."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Gold nanowires ... act as polarization-selective plasmonic metamaterials inducing resonant absorption in the NbTiN.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02",
+        "B-04",
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 2b,c,e,f",
+        "paper: Fig. 3c,d"
+      ],
+      "summary": "Count rates depend on polarization; that resonant gold plasmonics causes it rests on simulation alone, as the measured spectra are duplicated."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The S-shaped device shows differential absorption between helicities, reaching 15% for |L⟩ compared to 5% for |R⟩ at 1550nm, achieving a circular polarization visibility of ≈0.5",
+      "location": "Results, first paragraph; Fig. 2b",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Plot reads about 15% and 5% at 1550 nm, giving (15-5)/20 = 0.5."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "a peak absorption of 44% at 1550nm for the preferred axis",
+      "location": "Results, second paragraph; Fig. 2e",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2e"
+      ],
+      "summary": "Fig. 2e is labelled 44% for H at the 1550 nm line."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "yielding a linear-polarization visibility of ≈0.4 (Fig. 2e)",
+      "location": "Results, second paragraph; Fig. 2e",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2e"
+      ],
+      "summary": "The figure's own 44% and 25% give 0.28, not 0.4."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The measured curves for |R⟩ and |L⟩ diverge around 1550nm, with the |L⟩ reflection dipping significantly below |R⟩, consistent with preferential absorption of the left-handed component.",
+      "location": "Results, first paragraph; Fig. 2c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c, Fig. 2f"
+      ],
+      "summary": "The dashed curves of Fig. 2c reappear in Fig. 2f, labelled for a different device and basis."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The measured and simulated spectra show close agreement across the telecom C-band confirming that the FDTD model accurately captures the plasmonic near-field coupling mechanism",
+      "location": "Results, first paragraph; Fig. 2c",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-04"
+      ],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 2c, 2f"
+      ],
+      "summary": "Measured curves are not identifiable as this device's, and differ from simulation by about 10 points at 1550 nm."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "|H⟩ and |V⟩ exhibit a clear and sustained separation across the telecom band, with the |H⟩ reflection remaining consistently lower than |V⟩ near 1550nm",
+      "location": "Results, second paragraph; Fig. 2f",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c, Fig. 2f"
+      ],
+      "summary": "Same duplication: the measured H and V curves are the measured L and R curves of Fig. 2c."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The measured and simulated spectra are in good agreement, with minor deviations attributable to fabrication imperfections such as edge roughness and dimensional tolerances",
+      "location": "Results, second paragraph; Fig. 2f",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-06"
+      ],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 2f"
+      ],
+      "summary": "No measurement of roughness or dimensions, no simulation including them, and the measured curves are in question."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "At 3 K, we measure 𝑅𝑚 = 4.1 𝑘Ω.",
+      "location": "Single photon counting performance, first paragraph",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Single photon counting performance"
+      ],
+      "summary": "No method is given for measuring gold resistance in contact with a superconductor at 3 K."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Both exhibit nearly identical electrical transients (Fig. 3a), with peak amplitudes of ~100mV, rise time <1ns, and exponential decay constants of 6-7 ns.",
+      "location": "Single photon counting performance; Fig. 3a",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Amplitudes and decay scale are similar; the hybrid trace decays visibly more slowly and no fitted values are given per device."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The unchanged decay dynamics indicate that 𝐿𝑚≪𝐿𝑘 and that the metallic branch does not distort the reset process.",
+      "location": "Single photon counting performance; Fig. 3a",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3a inset, R_m = 4.1 kΩ"
+      ],
+      "summary": "Pulses bound distortion of reset roughly, but a 4.1 kΩ branch beside a ~50 Ω readout cannot constrain L_m."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "comparable DCR for both the M-SNSPD (𝜇= 7.12 ± 3.4 counts) and the reference SNSPD (𝜇= 9.60 ± 3.8 counts), demonstrating that the metallic overlayer introduces no measurable excess dissipation or thermal hotspots",
+      "location": "Single photon counting performance; Fig. 3b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b and caption"
+      ],
+      "summary": "One pair of devices; no bin width, so no dark count rate; caption swaps top and bottom."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "while retaining the high-count rates and low dark count rates of conventional SNSPDs",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3a,b,c,d"
+      ],
+      "summary": "Only similarity to one bare reference wire is shown; no maximum count rate, dark count rate in Hz or detection efficiency."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the count rate follows Malus’s law 𝑅(𝜃) = 𝐴+ 𝐶 𝑐𝑜𝑠2(𝜋/𝑃∙(𝜃−𝜙0)), with 𝐴= 36.8kHz, 𝐶= 27.1kHz, 𝑃= 90.0°, yielding a visibility of ≈ 0.27",
+      "location": "Single photon counting performance; Fig. 3c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "C/(2A+C) = 0.269 and the data follow the fit within their scatter."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The count rate maxima and minima coincide with |H⟩ and |V⟩, confirming a projective measurement onto the geometrically defined linear polarization basis.",
+      "location": "Single photon counting performance; Fig. 3c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "Visibility 0.27 is a weak POVM element, not a projector; the waveplate zero is not stated."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "is well described by 𝑅(𝜃) = 𝐴+ 𝐵cos(4𝜃+ 𝜙4) + 𝐶sin (2𝜃+ 𝜙2) , with 𝐴= 39.7 kHz, 𝐵= 3.2kHz, 𝐶= 19.3kHz",
+      "location": "Single photon counting performance; Fig. 3d",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d"
+      ],
+      "summary": "The curve follows the points closely and its extremes match the stated amplitudes."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "yields a circularity of |𝐶|/(|𝐵| + |𝐶|) ≈ 0.86, confirming dominant circular dichroism and a strong preferential response to |L⟩ over |R⟩.",
+      "location": "Single photon counting performance; Fig. 3d",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. 3d fit values"
+      ],
+      "summary": "Circular response does dominate, but the ratio halves the linear term; equal-footing amplitudes give 19.3/(19.3+6.4) = 0.75."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "U-shaped wires provide linear polarization selectivity, while S-shaped meanders distinguish circular polarization",
+      "location": "Abstract; Fig. 3c,d",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c,d"
+      ],
+      "summary": "Photon-count data show a linear-angle dependence for the U pixel and a helicity dependence for the S pixel."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "By arranging them into a four-pixel array we realize simultaneous projection onto four polarizations",
+      "location": "Abstract; Polarization state tomography; Fig. 4a",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3c,d",
+        "paper: Fig. 4a"
+      ],
+      "summary": "An array of four geometries exists; only two pixel responses are shown, both weak or tilted, not projections onto H, V, D, L."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "whose measurement axes are distributed across the Poincaré sphere with a condition number κ ≈ 3.23",
+      "location": "Polarization state tomography, first paragraph; Fig. 5d",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. 3c (visibility 0.27), Fig. 3d",
+        "paper: recomputation"
+      ],
+      "summary": "3.23 holds for the ideal H, V, D, L target axes; with the measured visibilities the realized array's value is about 9."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "demonstrate continuous polarization state tomography with an ensemble average fidelity exceeding 98%",
+      "location": "Abstract; Fig. 4b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4b, Methods text"
+      ],
+      "summary": "Fig. 4b reaches ≈98–98.5% for 19 states, but calibration/test independence, state list, reference-state uncertainty and the photon axis are missing or wrong."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "As counts accumulate, all reconstructions converge toward the true state.",
+      "location": "Polarization state tomography; Fig. 4b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "Visible traces end between about 96 and 100%."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "At short integration times, the individual fidelity traces (light blue) fluctuate widely, reflecting the broad likelihood landscape when few photons have been detected.",
+      "location": "Polarization state tomography; Fig. 4b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 4b axes",
+        "paper: Fig. 5d"
+      ],
+      "summary": "At the photon numbers on the axes, shot noise cannot give fidelity dips to 20% at 20 ms."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Average number of detected photons",
+      "location": "Fig. 4b, top axis (1.5×10³, 1.5×10⁶, 2.6×10⁶)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b axes",
+        "paper: Fig. 3c,d rates"
+      ],
+      "summary": "Counts that grow with time cannot be 1.5×10³ near 1 ms and 1.5×10⁶ at 75 ms; the totals also far exceed the count rates shown elsewhere."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Convergence is faster for states aligned with the more informative pixel axes and slower for states that fall near the weakest measurement direction",
+      "location": "Polarization state tomography; Fig. 4b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "No trace is labelled by state and no Fisher information per direction is shown."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "The real and imaginary parts of the reconstructed density matrix ρout closely match those of the input state ρin in both amplitude and phase",
+      "location": "Polarization state tomography; Fig. 4c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c labels and bars"
+      ],
+      "summary": "Input and output agree, but the bars (diagonals ≈0.83/0.15, |Im| ≈0.1) are not the matrices of the stated angles (0.41/0.59, 0.38)."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "The resulting fidelity of 99.57% confirms that near-unity polarization-state tomography is achievable at the millisecond timescale without any external polarizing optics.",
+      "location": "Polarization state tomography; Fig. 4c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "D-09"
+      ],
+      "basis": [
+        "paper: Fig. 4b, 4c"
+      ],
+      "summary": "One state called representative; the 19-state mean at 15 ms in Fig. 4b is about 92%."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "With one pixel removed (three detector configuration), fidelity plateaus near 83%, regardless of how many photons are accumulated. With two pixels removed, it plateaus near 73%.",
+      "location": "Discussion of Fig. 5c",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5c",
+        "paper: calibration paragraph",
+        "paper: algebra"
+      ],
+      "summary": "A plateau follows when the lost pixel breaks rank, but with flux-normalized rates, removing H or V leaves all three Stokes components measurable."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The full four-pixel configuration has no blind spot, and its fidelity continues to improve with photon number until it converges to near unity.",
+      "location": "Discussion of Fig. 5c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 4b, 5c"
+      ],
+      "summary": "Full rank is right; the data level off near 98–98.5% within the window shown."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Three regimes emerge. At low photon counts the reconstruction is shot noise dominated; fidelity is largely insensitive to visibility",
+      "location": "Discussion of Fig. 5a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a",
+        "paper: Supplementary Information not supplied"
+      ],
+      "summary": "The framework is in supplementary material that is not available."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Despite lower visibility, detector B achieves a 46% higher Fisher information rate, allowing a ~31% reduction in integration time",
+      "location": "Discussion of Fig. 5b",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "The efficiency and visibility of A and B are not given."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "To achieve near-perfect reconstruction with our basis (𝜅 = 3.23), a factor of approximately 3.5 more photons are required compared to the theoretically optimal tetrahedral basis (𝜅 = 1.73)",
+      "location": "Discussion of Fig. 5d",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5d"
+      ],
+      "summary": "Fig. 5d's own curves differ by about 1.5, not 3.5."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "all three cases confirming the expected 𝑉−2 scaling",
+      "location": "Discussion of Fig. 5d",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5d"
+      ],
+      "summary": "The κ = 14.15 points level off near 10⁵ at low visibility instead of following the dashed V⁻² curve."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "All single photon detection technologies currently lack the intrinsic capability of polarization state discrimination.",
+      "location": "Main, first paragraph",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "A four-pixel nanowire array resolving polarization states of linearly polarized single photons was reported in 2020-2021."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "are only limited to linear polarimetry leveraging the absorption anisotropy brought about by the geometry of the nanowire design [7-11].",
+      "location": "Main, first paragraph",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-004",
+        "C-005",
+        "C-006",
+        "C-008"
+      ],
+      "summary": "Linear anisotropy of nanowire geometry is real, but the cited works do not demonstrate linear polarimetry."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "All current metamaterials solutions, where the plasmonic resonators were added on top of stand-alone single photon detectors, including SNSPDs, have focused on increasing absorption and improving overall efficiency [16,17]",
+      "location": "Main, second paragraph",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Neither cited work adds plasmonic metamaterial resonators on a detector."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Our four-pixel array demonstrates that complete, high-fidelity quantum state tomography can be achieved on-chip without the need for extrinsic, lossy, or mechanically unstable polarizing optics.",
+      "location": "Discussion",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 4b",
+        "paper: calibration paragraph"
+      ],
+      "summary": "Shown only for pure prepared states, with the instrument matrix, state list and reference uncertainties that would establish completeness and accuracy not given."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "the underlying principle of near-field mode shaping is generalizable. Future iterations could focus on spectral, spatial or orbital angular momentum degrees of freedom",
+      "location": "Discussion",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Discussion"
+      ],
+      "summary": "An outlook with no test here; it would need a simulation or device for another degree of freedom."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "The ability to tune the metallic branch’s impedance and thermal properties offers a path toward optimizing detector jitter and reset times without compromising optical selectivity.",
+      "location": "Discussion",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Discussion"
+      ],
+      "summary": "No jitter is measured and no branch parameter is varied."
+    }
+  ]
+}
