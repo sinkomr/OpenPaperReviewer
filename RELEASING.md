@@ -1,6 +1,6 @@
 # Releasing
 
-Steps for a maintainer. Nothing here happens automatically.
+Steps for a maintainer. Nothing is released until someone presses the button described in "Publishing a release".
 
 ## Before any release
 
@@ -28,12 +28,25 @@ Steps for a maintainer. Nothing here happens automatically.
    claude plugin eval ./plugin --ablation none --scaffold --allow-tools Write Edit "Bash(python3 *)"
    ```
 
-3. If the rubric, the phases or the rules changed, raise the version in `plugin/.claude-plugin/plugin.json`, in `plugin/.codex-plugin/plugin.json` and in the frontmatter of `plugin/skills/open-paper-reviewer/SKILL.md`. A test fails if the three differ.
-4. Build the release files. This writes three zips to `dist/`: `open-paper-reviewer-plugin-<version>.zip` for plugin uploads, `open-paper-reviewer-skill-<version>.zip` for skill uploads (one top-level folder with `SKILL.md` inside it, no plugin manifest), and `open-paper-reviewer-phase-prompts-<version>.zip`, the single-phase prompts for other LLMs:
+3. If the rubric, the phases or the rules changed, raise the version in `plugin/.claude-plugin/plugin.json`, in `plugin/.codex-plugin/plugin.json` and in the frontmatter of `plugin/skills/open-paper-reviewer/SKILL.md`. A test fails if the three differ. Add a section for the new version to `CHANGELOG.md`; it becomes the release notes.
+4. To look at the release files before publishing, build them. The release workflow builds its own copies. This writes three zips to `dist/`: `open-paper-reviewer-plugin-<version>.zip` for plugin uploads, `open-paper-reviewer-skill-<version>.zip` for skill uploads (one top-level folder with `SKILL.md` inside it, no plugin manifest), and `open-paper-reviewer-phase-prompts-<version>.zip`, the single-phase prompts for other LLMs:
 
    ```bash
    python3 scripts/make_release_zip.py
    ```
+
+## Publishing a release
+
+The `Release` workflow (`.github/workflows/release.yml`) publishes the version that is on `main`.
+
+1. Finish the steps above and merge the new version into `main`.
+2. On GitHub, open Actions, choose Release, select Run workflow, leave the branch on `main`, and press Run workflow.
+
+It runs the unit tests and both strict plugin validations, builds the three zips, then creates the tag `v<version>` and the release with the zips attached. The notes are the `CHANGELOG.md` sections of every version since the latest release; edit them on the release page if needed. If a check fails, or the tag already exists, or the version is not newer than the latest release, nothing is published.
+
+Tick "Rehearsal only" to check and build without publishing. The zips and the notes are then on the run's page.
+
+The workflow does not run the regression cases, which need a Claude sign-in and cost money, or `check_card_sources.py`, which takes about half an hour and depends on other sites answering. Run those yourself first.
 
 ## First publication
 
@@ -50,7 +63,7 @@ Steps for a maintainer. Nothing here happens automatically.
    ```
 
 4. On GitHub, protect both branches: require the CI check on `main` and the review validation check on `reviews`, and require a maintainer's approval for pull requests.
-5. Create a release tagged with the version and attach the three zips from `dist/`.
+5. Create a release tagged with the version and attach the three zips from `dist/`. The workflow above needs an earlier release to compare with, so make the first one by hand.
 6. Check that installation works from the public repository in Claude Code and in Codex, using the commands in `README.md`.
 
 ## Anthropic's directory
