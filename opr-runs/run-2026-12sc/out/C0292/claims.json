@@ -1,0 +1,969 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "This technology stores persistent currents in superconducting loops on chip to be used to provide flux biasing for superconducting circuits, like qubits.",
+      "location": "Abstract, p.1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "C-001"
+      ],
+      "summary": "Persistent-current flux biasing is established and the SJJ cell is shown biasing a transmon."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Each of the flux memory designs consume zero power when they are not being programmed, dissipate zero heat while storing flux",
+      "location": "Design and Methods, p.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7b",
+        "C-001"
+      ],
+      "summary": "A persistent supercurrent with sources and heater off dissipates nothing; no power measurement is shown."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "provide DC flux to another superconducting device with steady bias for hours or longer",
+      "location": "Design and Methods, p.2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7b",
+        "paper: Figs. 8-9"
+      ],
+      "summary": "Hours-long retention is shown for one SJJ cell; no time series exists for flux lock or htron."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Higher 𝛽, leads to higher values for N, the number of stored flux quanta",
+      "location": "p.4, inequality N < β/2π",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.4"
+      ],
+      "summary": "N < β/2π = L·Ic/Φ0 follows from the critical-current limit."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "A tradeoff in storing more flux quanta is the depth of potential energy minima which get shallower in response to larger N approximated by the expression",
+      "location": "p.4, barrier expression",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.4"
+      ],
+      "summary": "The printed barrier expression is dimensionally wrong: NΦ0/Ic has units of inductance."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The range and step size of the flux output of one memory cell is determined by the following equation",
+      "location": "p.5, Eq. (1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1)"
+      ],
+      "summary": "Eq. (1) follows from flux quantization in the load loop and the mutual inductance."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Bunyk et al [11] pioneered the concept of flux memory (Fig. 1a) by developing a flux digital-to-analog converter (DAC) to control flux qubits with zero static power dissipation.",
+      "location": "Introduction, p.1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Bunyk 2014 describes a second-generation flux DAC; earlier D-Wave work already reported flux DACs."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "digital control with a clear one-to-one correspondence between an input pulse and a single flux quantum loading event",
+      "location": "p.2-3, flux lock description",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8c"
+      ],
+      "summary": "No loading-by-pulse data are shown, and the unloading steps in Fig. 8c are unequal."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "Compared to the SJJ it also requires less alpha-flux, and therefore less current or a smaller mutual inductor (and hence footprint).",
+      "location": "p.3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.3"
+      ],
+      "summary": "No drive-flux, mutual-inductance or footprint numbers compare the two cells."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "Two of them can be employed for fine and coarse load biases and they are less sensitive to parameter inaccuracies.",
+      "location": "p.2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.2"
+      ],
+      "summary": "No two-stage device or parameter-margin data are shown."
+    },
+    {
+      "id": "A-11",
+      "group": "A",
+      "text": "current compliance is limited by the superconducting loop, not the critical current of a Josephson junction, so all possible trapped flux states are accessible",
+      "location": "p.3, htron description",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "The compliance argument is sound; access to all states is not shown beyond about 14 quanta."
+    },
+    {
+      "id": "A-12",
+      "group": "A",
+      "text": "it necessarily dissipates heat in the cold space for this mode of operation",
+      "location": "p.3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.3"
+      ],
+      "summary": "A resistive heater pulse dissipates energy at base temperature."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We use a SPICE simulation model to capture the behavior of the SJJ flux memory",
+      "location": "p.5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. 5"
+      ],
+      "summary": "The simulation shows the generic hysteresis; no parameters are given and it is not overlaid on data."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We observe the expected hysteretic behavior of a single memory cell by sweeping 𝛼 current in x-axis with the same sweep range and steps but in the opposite direction",
+      "location": "p.7, Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Forward and reverse sweeps follow different paths."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "we found that the detector measures 0.4 Φ0 at 0 mA 𝛼 current",
+      "location": "p.7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "Fig. 5b has no feature at 0.4 Φ0 at 0 mA."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Our results agree with hysteretic behavior as a function of the 𝛼 current that our model predicts, as shown in Fig. 3.",
+      "location": "p.7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. 5"
+      ],
+      "summary": "Agreement is qualitative; the return sweep shows no rail although it moves much further than the forward sweep."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "we used the SJJ flux memory circuit to provide DC bias to a flux tunable transmon with an upper sweet spot of 10.2 GHz",
+      "location": "p.8, Fig. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Fig. 6 shows the transmon frequency following the memory-setting current through the sweet spot."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The flat region of the transmon frequency is when the SJJ circuit hits compliance set by the critical current of the junction and cannot provide more flux.",
+      "location": "Fig. 6 caption, p.8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Saturation at the arc's starting frequency is what a junction-limited cell does."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "This readout scheme allowed us to see the discrete SFQ steps in Φdevice of the flux biased transmon device.",
+      "location": "p.9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7a"
+      ],
+      "summary": "Fig. 7a shows a clear staircase of discrete frequency states."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "a single memory state step change shifting the transmon frequency by 30MHz",
+      "location": "Fig. 7a caption, p.8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7a"
+      ],
+      "summary": "Plotted steps run from about 31 MHz down to about 20 MHz, mean about 26 MHz."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "The narrower steps are results of power leakage from the continuous wave (CW) microwave IQ mixing side band",
+      "location": "Fig. 7a caption, p.8-9",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7a"
+      ],
+      "summary": "No sideband frequencies or mixer-off check are given."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "We found the transmon remained biased with a constant flux bias for over 20 hours",
+      "location": "p.9, Fig. 7b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7b"
+      ],
+      "summary": "One run shows an unchanged resonance for about 22.7 h."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "after which the transmon frequency returned to its zero-flux resonance frequency of 10.2 GHz, outside the range shown in Fig. 7b",
+      "location": "p.9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7b"
+      ],
+      "summary": "The 10.2 GHz resonance is not shown, and unexplained weak lines appear at 9.86-9.97 GHz."
+    },
+    {
+      "id": "B-12",
+      "group": "B",
+      "text": "The flux memory state eventually experienced a flux event, likely due to thermal noise [16].",
+      "location": "p.9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "C-004"
+      ],
+      "summary": "One unrepeated event, possibly a loss of many quanta, does not identify thermal activation."
+    },
+    {
+      "id": "B-13",
+      "group": "B",
+      "text": "SJJ flux memory can be used as a current source for biasing superconducting components on a time scale of the order of a day.",
+      "location": "p.9",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-10"
+      ],
+      "basis": [
+        "paper: Fig. 7b"
+      ],
+      "summary": "One cell held a transmon bias for about a day."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We found we can step the output of a single flux lock cell by addressing its memory state via the two inputs",
+      "location": "p.10, Fig. 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Fig. 8 shows stepping by the Δ sweep and by α pulses."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "until the flux stored in the Δ loop exceeded the stored current threshold of 86% of 2𝐼𝑐",
+      "location": "p.10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8a"
+      ],
+      "summary": "Neither Ic nor the loop current is given, so 86% cannot be checked."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "to confirm that we can control the resolution with the minimum designed memory step",
+      "location": "p.10",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8a",
+        "paper: Table 1"
+      ],
+      "summary": "The Fig. 8a staircase has about 20 mΦ0 steps, near the 22.5 mΦ0 design."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "We found that we needed 13 pulses to reset the cell, as shown by the plateau in Fig. 8c.",
+      "location": "p.10, Fig. 8c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8c"
+      ],
+      "summary": "The plateau starts at 12 to 13 pulses and stays flat to 20."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "so that we could measure its performance and compare it to simulations",
+      "location": "p.10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 8"
+      ],
+      "summary": "No simulation of the flux lock appears in the paper."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we can program the htron to output a wide range of flux bias currents to bias a superconducting load",
+      "location": "p.11, Fig. 9a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "The shown range is about 0.31 Φ0, comparable to the SJJ cell."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Our results show the expected linear dependence, given by 𝑁Φo = 𝐿𝑙𝑜𝑎𝑑 𝐼Δ",
+      "location": "p.11",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "Detected flux is linear in the input current."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We verified that the fundamental step size of the htron memory cell was in units of flux quantum",
+      "location": "p.11, Fig. 9b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9b"
+      ],
+      "summary": "Fig. 9b shows a regular staircase with equal steps."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The step pattern confirms the minimum memory step size and verifies the design values of htron flux memory.",
+      "location": "p.11",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 9b"
+      ],
+      "summary": "The measured step is 36 mΦ0 in Fig. 9b (43.8 in Table 1) against a 62.5 mΦ0 design."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The htron is capable of storing hundreds of flux quanta because it is only limited by the current of the traces",
+      "location": "p.11",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "The data reach about 14 quanta; no trace critical current or loop limit is given."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The htron has the distinct advantage of being able to store more flux than the other two approaches.",
+      "location": "Conclusion, p.12",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Figs. 6, 9",
+        "paper: Fig. 8c"
+      ],
+      "summary": "Higher capacity is a design expectation; the measured htron range is not the largest."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "𝐼α is then turned off to make the loop superconducting again, before which 𝐼Δ is turned off.",
+      "location": "p.6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.6"
+      ],
+      "summary": "As written, the input current is removed while the loop is still normal, which would trap nothing."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "We tested the novel htron flux memory and compared the experimental results to simulations.",
+      "location": "p.11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 9"
+      ],
+      "summary": "No htron simulation or comparison appears."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "achieve within 10% targeting goal for JJ based memory and 30% for cryotron-based design",
+      "location": "Table 1 caption, p.4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 9b",
+        "paper: Fig. 7a"
+      ],
+      "summary": "SJJ is 11% off by the table itself; the htron figure data are 42% off."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Single JJ 5.2 4.63",
+      "location": "Table 1, p.4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 7a"
+      ],
+      "summary": "The 4.63 mΦ0 step is not derived, and Fig. 7a suggests about 3.8 mΦ0."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Flux lock 22.5 20.8",
+      "location": "Table 1, p.4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Fig. 8a gives 20.4 ± 1 mΦ0 and Fig. 8c a mean near 21 mΦ0."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Htron 62.5 43.8",
+      "location": "Table 1, p.4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9b"
+      ],
+      "summary": "Fig. 9b gives a step of 36 mΦ0, not 43.8."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Fabrication variation of the inductance in a given metal layer accounts for the differences.",
+      "location": "p.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1 caption"
+      ],
+      "summary": "No inductance measurement supports the attribution, and kinetic inductance was not modelled."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "We developed three types of flux memory and draw comparisons among them for circuit design. We demonstrate the utility of flux memory by using an in-situ flux detector and characterize each approach",
+      "location": "Abstract, p.1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5, 8, 9"
+      ],
+      "summary": "All three cells are built and each is shown modulating a flux detector."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "once flux is set in a memory cell, benchtop DC control sources can be powered off, leaving the on-chip flux bias in place",
+      "location": "Abstract, p.1",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7b"
+      ],
+      "summary": "Shown once, for the SJJ cell."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "We propose that flux memory can be arranged in a two-dimensional configuration to multiplex control signals and reduce how line counts scale",
+      "location": "Abstract, p.1",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001"
+      ],
+      "summary": "As a proposal, row-column addressing gives 2N lines for N×N cells."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "our experimental results pave the path to the proposed scalability",
+      "location": "Abstract, p.1",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5-9",
+        "C-001"
+      ],
+      "summary": "Single-cell programming is a prerequisite; selectivity in an array is untested."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "By selectively biasing the 𝛼 and Δ control lines, we can control any cell in the 2D grid",
+      "location": "p.3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "No grid data are shown."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "All three of these circuit types can be programmed via two independent control signals",
+      "location": "Conclusion, p.12",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1",
+        "paper: Figs. 7-9"
+      ],
+      "summary": "Each design has α and Δ inputs that are used in operation."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "The number of control lines scales linearly number of devices",
+      "location": "Conclusion, p.12",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.3",
+        "paper: Fig. 2"
+      ],
+      "summary": "With 2N lines for N² devices, lines scale as the square root of device count."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "We demonstrate the use of flux memory to flux bias a transmon qubit and show the tunability of the qubit state to a target frequency which remained stable on chip for 20 hours.",
+      "location": "Abstract, p.1",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 6, 7"
+      ],
+      "summary": "SJJ-biased transmon tuned in steps and held near 9.8 GHz for over 20 h, once."
+    },
+    {
+      "id": "F-09",
+      "group": "F",
+      "text": "We have also shown the stability of these non-volatile memory elements as function of time in the order of 20 hours which makes them suitable candidates for quantum information processing applications.",
+      "location": "Conclusion, p.12",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "B-10"
+      ],
+      "basis": [
+        "paper: Fig. 7b",
+        "C-005"
+      ],
+      "summary": "Stability is shown for one SJJ cell, and no qubit coherence or flux-noise data bear on suitability."
+    }
+  ]
+}
