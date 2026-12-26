@@ -1,0 +1,750 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "combines a diverging arteriolar network and a converging venular network with physiological junction spacing",
+      "location": "Abstract; Sec. 2.1; Fig. 1b",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "Fig. 1b,c shows the connected diverging/converging design; spacing is of the quoted order."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the channels have a rounded cross-section, which avoids the sharp corners of conventional rectangular microchannels",
+      "location": "Sec. 1; Fig. 1d",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Sec. 2.1"
+      ],
+      "summary": "One cross-section is shown; wide channels of 80 µm height cannot be circular."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "we present a low-cost biomimetic microfluidic platform",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2"
+      ],
+      "summary": "No cost figure or comparison is given; the listed tools include a clean room, laser writer and high-speed camera."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "We integrated tunable multispectral illumination with a YOLO-based deep learning model for automated particle tracking",
+      "location": "Abstract; Sec. 2.4; Tables 1, 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.4",
+        "paper: Table 2"
+      ],
+      "summary": "Detector validation is reported, but not the test split or performance by hematocrit and LED setting."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "By linking frame-by-frame detections into continuous Lagrangian trajectories, each particle passage is counted exactly once regardless of its speed",
+      "location": "p. 9; also p. 8",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Sec. 2.4 (memory zero",
+        "paper: split at rejected links)",
+        "paper: Table 2"
+      ],
+      "summary": "Zero-memory linking breaks a track at every missed detection, so long-dwelling particles can be counted several times."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "If counted frame by frame, slow-moving near-wall particles are detected repeatedly over multiple frames, which artificially inflates the measured wall concentration by as much as 300%--400%",
+      "location": "p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 8"
+      ],
+      "summary": "No frame-count comparison is shown, and a frame count measures concentration, which is not an artefact."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Close to the wall the velocity is low, about 1--1.5 mm s−1 , it rises steeply between roughly 15 and 25 µm, and then levels off in the channel core.",
+      "location": "p. 5; Fig. 4b–d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "Holds for outlet, junction and upper inlet; the lower inlet rises at about 10–15 µm."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "This is the signature of a blood-like suspension: RBCs concentrate in the core, a cell-free layer forms near the wall, and the shear-thinning behavior of blood allows the core to move almost as a plug",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b–d"
+      ],
+      "summary": "A flat velocity from 5 to 13 µm followed by a threefold step is not what a cell-free layer with a plug core produces."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The velocity profile in junction (Fig. 4c) is the flattest profile compared to other regions. Its core velocity is only about 3.3 mm s−1",
+      "location": "p. 5; Fig. 4c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "Fig. 4c shows the lowest, flat plateau of about 3.3 mm/s."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "pressure ∆P systematically elevates Vw across all regions",
+      "location": "p. 6; Fig. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Every Fig. 5 region and Ht shows Vw increasing with ΔP."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "In both the upper and lower inlets, Vw increases monotonically with Ht across all pressure levels",
+      "location": "p. 6; Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5, upper inlet, 15 mbar"
+      ],
+      "summary": "At 15 mbar the upper-inlet Vw falls from 2.47 to 2.21 mm/s between Ht 5 and 10 %, well outside its error bars."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "At high driving pressures (∆P = 15--20 mbar), Vw steadily decreases as Ht increases",
+      "location": "p. 6; Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5, junction"
+      ],
+      "summary": "True at 20 mbar (2.85 to 2.13 mm/s); at 15 mbar the series is flat within error (2.00, 2.02, 2.12, 2.01, 1.90)."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "particle speeds respond differently to hematocrit depending on local branch geometry",
+      "location": "Abstract; Figs. 5, 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-10"
+      ],
+      "basis": [
+        "paper: Figs. 5, 6",
+        "paper: p. 8"
+      ],
+      "summary": "The near-wall contrast between junction and inlets at 20 mbar is visible; a geometry dependence of Vc is not shown and the Vc data have a duplication."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Across all regions, Vc increases monotonically with the applied pressure gradient ∆P",
+      "location": "p. 7; Fig. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "All 20 region–Ht combinations increase with ΔP."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "the relative magnitudes between branches adhere strictly to mass conservation: Vc in the main outlet (∼ 12.5--15.0 mm s−1 at 20 mbar) is roughly double that of either inlet branch",
+      "location": "p. 7; Fig. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a,b,d",
+        "paper: Fig. 6"
+      ],
+      "summary": "For similar profile shapes, the figure widths give an outlet/inlet ratio near 0.9–1.4, not 2; Fig. 4 shows 1.27. No flow rate is computed."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "Vc (Ht) displays remarkably uniform behavior across all four regions",
+      "location": "p. 8; Fig. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6, upper-inlet and junction panels",
+        "paper: Fig. 4c,d"
+      ],
+      "summary": "The inlets and outlet share the trend; the junction medians equal the upper-inlet medians at 14 of 20 conditions, so the junction cannot be counted as independent."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "Vc peaks at low hematocrit (Ht ≈ 10%) and steadily decreases as Ht increases from 10% to 30%",
+      "location": "p. 7; Fig. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "The fall from 10 to 30 % holds; 4 of 16 series peak at 5 %, not 10 %."
+    },
+    {
+      "id": "B-12",
+      "group": "B",
+      "text": "This layer acts as a low-viscosity lubricant (the Fåhræus--Lindqvist effect), reducing overall flow resistance and briefly boosting fluid speeds",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-007"
+      ],
+      "summary": "The effect compares tube diameters; it does not show resistance falling when hematocrit is raised from 5 to 10 %."
+    },
+    {
+      "id": "B-13",
+      "group": "B",
+      "text": "the velocity ratio Vc /Vw decreasing from ∼4 to ∼1.5 as hematocrit rises",
+      "location": "Abstract; p. 8; Conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-10"
+      ],
+      "basis": [
+        "paper: Figs. 5, 6"
+      ],
+      "summary": "The median ratio falls from about 2.9 to 1.8; ranges are 2.3–4.6 and 1.1–2.9, and one series rises."
+    },
+    {
+      "id": "B-14",
+      "group": "B",
+      "text": "This dramatic reduction in velocity contrast confirms a severe flattening of the core velocity profile, creating the steep near-wall shear gradient that physically drives rigid particle margination",
+      "location": "p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-13"
+      ],
+      "basis": [
+        "paper: Figs. 5–7"
+      ],
+      "summary": "MI falls from Ht 20 to 30 % while the ratio keeps falling, and no shear gradient is measured."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Optimal margination occurs at an intermediate hematocrit of approximately 20 %",
+      "location": "Abstract; Figs. 7, 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Table 1"
+      ],
+      "summary": "The index is highest at the 20 % point in all 16 Fig. 7 rows; detection effects that change with the LED setting are not excluded."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "increasing the driving pressure ∆P from 5 to 20 mbar systematically decreases M I",
+      "location": "p. 9; Fig. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Every region and Ht column of Fig. 7 decreases monotonically with ΔP."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This suppression is driven by shear-induced changes in red blood cell mechanics.",
+      "location": "p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 9"
+      ],
+      "summary": "Cell elongation, lift and residence time are not measured."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "reflecting a competition between steric expulsion from the red blood cell core and viscous damping at high cell concentrations",
+      "location": "Abstract; p. 8–10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. 3",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Neither expulsion nor damping is measured, and nothing distinguishes this from other causes."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "reaching absolute minimum values (M I = 0.19--0.54)",
+      "location": "p. 9; Fig. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Fig. 7 junction values are below both inlets at all 20 conditions and span 0.19–0.54."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Downstream in the main outlet, M I undergoes a partial recovery (M I = 0.40--0.70), yet remains below the levels observed in the supplying inlet branches.",
+      "location": "p. 9; Fig. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "The outlet exceeds both inlets at all four pressures at Ht 5 %, and at 30 % and 20 mbar."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "provides direct physical confirmation of the mesoscale numerical predictions by [20]",
+      "location": "p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "[20] predicts a narrow central cell-free layer after a confluence; the paper measures a wall-band fraction and no central layer."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the margination index increases monotonically along successive arteriolar bifurcations",
+      "location": "Abstract; p. 10; Fig. 8a–c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Eq. 1",
+        "paper: Fig. 8"
+      ],
+      "summary": "The fixed-band index rises in Fig. 8, but channels narrow at the same time and no width reference is given."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "drops at each venular confluence",
+      "location": "Abstract; p. 10; Figs. 7, 8d–f",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Fig. 4a",
+        "paper: Eq. 1"
+      ],
+      "summary": "The index is lower in junction regions, but the junction is wider; how much of the VB1 drop is redistribution depends on a width correction the paper does not make."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "where streamline mixing resets the cell-free layer",
+      "location": "Abstract; p. 9–11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. 3"
+      ],
+      "summary": "Neither the cell-free layer nor transverse flow is measured anywhere."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "flow division at each bifurcation continuously channels this particle-enriched wall layer into the smaller daughter branches",
+      "location": "p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Eq. 1",
+        "paper: p. 10"
+      ],
+      "summary": "No particle fluxes or flow splits are reported, and narrowing alone raises the index."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "when Ht is further increased from 20% to 40%, M I systematically decreases across the network",
+      "location": "p. 10–11; Fig. 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Fig. 8c,f are visibly lower than 8b,e; this is a colour-map comparison of the index."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "network topology modulates margination in ways that single-channel models cannot capture",
+      "location": "Abstract; Conclusion",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. 3",
+        "paper: no single-channel control"
+      ],
+      "summary": "The index varies between regions of a network; no single-channel comparison or width control shows topology rather than width causes it."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "These findings have direct implications for the design of particulate drug carriers and for understanding the hemodynamic distribution of circulating cells and platelets in vivo.",
+      "location": "Conclusion",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2",
+        "paper: Sec. 4"
+      ],
+      "summary": "10 µm rigid beads in rigid PDMS can motivate, not establish, implications for carriers or platelets."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "most microfluidic studies remain limited to single straight channels with rectangular cross section",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-009"
+      ],
+      "summary": "A fair background statement; some bifurcating-network studies exist and are not cited."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "bifurcation-induced cross-streamline migration can reverse the lateral drift accumulated in straight vessel segments",
+      "location": "Conclusion",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "[20] reports that at bifurcations margination is largely unaffected; the reversal is at confluences."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Experiments and simulations with artificially stiffened RBCs revealed geometry-dependent distributions, with central and corner peaks and a nonmonotonic dependence on flow rate and hematocrit",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The abstract of [18] reports exactly this."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "found that margination depends on hematocrit and particle concentration",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-010"
+      ],
+      "summary": "[22] exists, but its abstract and text could not be opened."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "effectively pushing tracers out of the core and trapping them along the vessel wall [10, 56]",
+      "location": "p. 8–9",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "[10] explains margination by collision asymmetry and [56] measures RBC lift and diffusion; neither shows trapping by a velocity-ratio gradient."
+    }
+  ]
+}
