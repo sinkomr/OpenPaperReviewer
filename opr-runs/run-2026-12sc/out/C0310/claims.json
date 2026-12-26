@@ -1,0 +1,696 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "a wafer-scale JJ resistance tuning precision of 𝜎 = 0.50 ± 0.05% can be achieved",
+      "location": "Abstract; Table II, Fig. 2(b)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II, Fig. 2(b)"
+      ],
+      "summary": "Fourteen parallel-tuned wafers give a within-wafer spread of 0.50% just after tuning."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "alongside a short-free component yield of 98.8% among screened chiplets",
+      "location": "Abstract; Sec. II",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, Fig. 1(c)"
+      ],
+      "summary": "738 of 747 screened junctions survived on one wafer; the arithmetic and map agree."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "we project an upper bound of 188 short-free 9Q chiplets (> 1600 qubits), assuming every chiplet passes screening. Including the 61% screening pass rate observed on this wafer gives about 115 chiplets (about 1000 qubits)",
+      "location": "Sec. II; Conclusion",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "The arithmetic follows and the assumptions (one wafer, tuning shorts only) are stated."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The probability of short per annealing pulse is ∼ 6 × 10−6",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "9 / 1.6e6 = 5.6e-6."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the pulse-level short ratio is relatively independent of tuning-distance and targeting factors",
+      "location": "Sec. II",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "No figure or number shows the short ratio against tuning distance or target."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "By the week-14 post-operation, the wafer-level distribution exhibited a global aging offset of approximately 2%, and the 1-𝜎 spread widened from 0.4% to approximately 0.9%",
+      "location": "Sec. II, Fig. 1(b,d), Table I",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, Fig. 1(d)"
+      ],
+      "summary": "Table I gives 0.70 to 2.87% in offset and 0.44 to 0.94% in spread."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "This temporal broadening of the resistance spread constitutes a major source of error in the frequency-targeting workflow (see Section V)",
+      "location": "Sec. II",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Sec. II",
+        "paper: Sec. V",
+        "paper: Appendix A",
+        "paper: Fig. 1(d)"
+      ],
+      "summary": "Aging matters over months of storage; after about a week, as for this processor, it adds little to the error."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "the total wafer-level spread is approximately double the chip-level median spread. This discrepancy is primarily driven by the spatial variation in chip-to-chip offsets across the wafer substrate",
+      "location": "Sec. II, Fig. 1(d)",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(d)"
+      ],
+      "summary": "Variance decomposition of 0.44% total and 0.25% within supports it."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "Longitudinal tracking of an ABAA-tuned wafer reveals reasonable temporal stability, with wafer-level spread degradation constrained to a factor of ∼ 2 for up to 14 weeks post-tuning",
+      "location": "Conclusion",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Table I",
+        "paper: Sec. V"
+      ],
+      "summary": "The spread statement holds; the larger mean drift of 2.2% (about 50 MHz) is left out here."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "At 9 parallel channels, the median throughput gain is ∼ 4.5 (approximately half the parallel channel count)",
+      "location": "Sec. III, Fig. 2(a)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "Fig. 2(a) shows the median near 4.6, with 224 touchdowns."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "we project that 108 parallel channels for ABAA, which is equivalent to a 36Q QPU (36 qubits plus TCs and IMCs) in a single probe card touchdown, would still give an approximately 30-fold gain in throughput",
+      "location": "Sec. III; Conclusion",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. III, Fig. 2(a)"
+      ],
+      "summary": "The 30-fold figure is an extrapolated annealing-time ratio, without overheads or a described extrapolation method."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "demonstrating that parallel and serial ABAA achieve equivalent targeting performance",
+      "location": "Sec. III, Table II",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II"
+      ],
+      "summary": "Post-tuning spread and offset overlap across 10 serial and 14 parallel wafers."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "we demonstrate a strong correlation between yield, tuning speed, and junction breakdown voltage",
+      "location": "Abstract; Sec. IV, Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Short probability falls by about two orders per 100 mV; tuning time rises with BDV, with more scatter."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "establishing the latter as a vital process control parameter for meeting production goals",
+      "location": "Abstract; Sec. IV; Appendix B",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(a)",
+        "paper: Fig. S2(b)"
+      ],
+      "summary": "The steep dependence of short rate on BDV makes monitoring it useful for choosing the voltage."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the ABAA short probability per annealing pulse decreases exponentially with increasing BDV at a constant annealing voltage, as well as when the annealing voltage amplitude is reduced",
+      "location": "Sec. IV, Fig. 3(a)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)"
+      ],
+      "summary": "Log-linear trends over two to three decades at four voltages."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the 15% tuning time (wafer-median) exhibits exponential growth as a function of increasing BDV at a constant annealing voltage",
+      "location": "Sec. IV, Fig. 3(b)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "Tuning time rises with BDV, but the data do not single out an exponential form."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "In controlled junction tests, raising the oxidation pressure, raising the oxidation temperature, or lowering the oxygen flow rate used to reach the set static oxidation pressure each increased the wafer median BDV and the wafer median RA product",
+      "location": "Sec. IV",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "The controlled tests are described in one sentence with no data."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The positive correlation between the JJ BDV and the RA product is well-established [36, 37]",
+      "location": "Sec. IV",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-005",
+        "paper: Sec. IV"
+      ],
+      "summary": "Neither cited work, in the versions read, reports a breakdown-voltage measurement."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "It demonstrates effective process control by adaptively selecting annealing voltages based on the measured BDV of incoming JJ devices, achieving the ABAA yield performance target of ≤ 2 × 10−5 /pulse while maintaining predictable process throughput",
+      "location": "Appendix B, Fig. S2(b)",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. S2(b)",
+        "paper: Fig. 3(a)"
+      ],
+      "summary": "The target is met, but no fixed lower voltage is compared and tuning time varies about twofold."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the measured qubit-frequency targeting error is 132 ± 30 MHz relative to the design",
+      "location": "Abstract; Sec. V, Table III, Fig. S1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1, Table S1"
+      ],
+      "summary": "Recomputed from the 36 printed values: mean 132.4 MHz, standard deviation 30.2 MHz."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "to an ABAA-tuned distribution of 𝜇 ± 𝜎 = 9 ± 12 MHz",
+      "location": "Sec. V, Table III, Fig. S1(a)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table III",
+        "paper: Eqs. (S1)–(S2)",
+        "paper: Fig. 4(b,c)"
+      ],
+      "summary": "Resistances 0.39% above target imply about −9 MHz under the stated model, not +9 MHz, and per-qubit predictions do not fall with resistance."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "ABAA tuning yields a ∼ 9-fold reduction in the predicted frequency spread",
+      "location": "Sec. V",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table III"
+      ],
+      "summary": "106 / 12 = 8.8."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The measured spread within chiplets is 20.0 MHz (1𝜎), comparable to the 18.4 MHz empirical precision of Ref. [28] obtained on the same basis",
+      "location": "Sec. V",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table S1",
+        "C-001"
+      ],
+      "summary": "Recomputed 20.0 MHz; Ref. [28] gives 18.4 MHz after removing chip offsets."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "For individual qubits, the predicted and measured errors are not correlated (Pearson correlation coefficient 𝑟 = 0.13; 95% confidence interval −0.16 to 0.45)",
+      "location": "Sec. V",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1"
+      ],
+      "summary": "Reproduced r = 0.13 and, by bootstrap, the interval."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "is therefore dominated by a systematic offset common to all four chiplets, which we attribute to the charging energy of the assembled flip-chip device and to the calibration of the Ambegaokar–Baratoff coefficient",
+      "location": "Sec. V; Appendix A",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Appendix A",
+        "paper: Table S1"
+      ],
+      "summary": "The offset is shown; its two proposed causes are argued but not measured."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "This demonstrates that the relative frequencies between qubits are preserved, as common global offset errors in absolute 𝑓01max cancel out when deriving Δ𝑁𝑁",
+      "location": "Sec. V, Fig. 4(e)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table III, Fig. 4(e)",
+        "paper: Fig. S1"
+      ],
+      "summary": "Mean detuning error 1 MHz with 32 MHz spread against a 132 MHz common frequency offset."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "because all 9Q chiplets share the same level of global offset in 𝑓01max , we observe no significant difference in detuning targeting errors between the TC edges",
+      "location": "Sec. V",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S1",
+        "paper: Fig. S1"
+      ],
+      "summary": "Chiplet offsets differ by up to 55 MHz, and inter-module edges have about 1.6 times larger errors; no test is reported."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "Coupler targeting is therefore largely preserved through the QC ABAA process, with no significant aging over that period",
+      "location": "Appendix D, Fig. S4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Appendix D, Fig. S4"
+      ],
+      "summary": "Coupler resistances change by −0.13 ± 0.63% across the process."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "their as-fabricated targeting error already meets the coupler frequency tolerance of our design [13]",
+      "location": "Appendix D",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "paper: Appendix D"
+      ],
+      "summary": "No tolerance value is given in the paper, and the cited preprint states none."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "we demonstrate a successful implementation of ABAA tuning on a quad-module quantum processor (Rigetti Cepheus-1-36Q™) that achieved high median two-qubit gate fidelity",
+      "location": "Abstract; Sec. V",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. V, Fig. 4(e)"
+      ],
+      "summary": "A working 36-qubit device with a 99.5% median of best-per-edge CZ fidelities is reported."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "We observe an association between detuning accuracy and the attainable ceiling of 2Q gate performance: the upper range of measured CZ fidelities decreases as the qubit-qubit (q-q) detuning deviates from the design value",
+      "location": "Introduction; Sec. V; Conclusion",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. V"
+      ],
+      "summary": "The per-edge trend is weak and not significant by the paper’s own tests; the all-record percentile is untested."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "These results confirm the efficacy and scalability of ABAA for high-precision Hamiltonian targeting",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "D-01",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Table III",
+        "paper: Sec. V",
+        "paper: Appendix A"
+      ],
+      "summary": "Resistance and relative-frequency targeting are shown; absolute frequency is off by 132 MHz and only one processor was cooled."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This implementation achieved an empirical targeting precision of ∼ 30 MHz (1𝜎) relative to an optimized Hamiltonian design in both 𝑓01max and qubit-qubit detunings",
+      "location": "Conclusion",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table III, Table S2"
+      ],
+      "summary": "30 MHz and 32 MHz are the measured spreads; the word precision excludes the offset."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "All 36 qubits on the ABAA-tuned processor were operational, with median 𝑇1 = 25.6 𝜇s and median 𝑇2∗ = 14.2 𝜇s",
+      "location": "Sec. V, Fig. S3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3"
+      ],
+      "summary": "Fig. S3 shows 36 qubits with these medians."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "implementation of ABAA within a foundry-scale wafer process flow, and on chiplet-based, scalable Quantum Processing Units (QPUs), has not been demonstrated",
+      "location": "Introduction",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I"
+      ],
+      "summary": "No counterexample is known among the works read; no novelty search was done."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "elucidating the microscopic mechanisms of defect healing and performance enhancement in Josephson-junction-based qubits [31, 32]",
+      "location": "Introduction",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008"
+      ],
+      "summary": "Ref. [32] is a 2008 X-ray absorption study of minerals and glasses and says nothing about ABAA or junctions."
+    }
+  ]
+}
