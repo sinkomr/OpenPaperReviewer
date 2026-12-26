@@ -1,0 +1,423 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "A needle-shaped, pyramidal specimen fabricated by laser ablation and focused ion beam milling enables both modalities to image the same region.",
+      "location": "Abstract; Figs. 1, 2, S2",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Figures show the shared region imaged by both modalities."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Within this shared volume, 360°-ET provides a missing-wedge-free, high-resolution 3D experimental reference.",
+      "location": "Abstract; Sec. 4.4",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Deposited tilt angles confirm complete angular coverage."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The HR nano-CT data exhibits a 16.09 nm voxel size, which satisfies the Nyquist-Shannon sampling theorem [67] given the 3D FSC resolutions of 72.4 nm (one-bit) and 62.8 nm (half-bit)…",
+      "location": "Sec. 4.6.1; Table 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The quoted ratios follow from Table 2."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "…the ET-informed nano-CT result (Figure 3c; Supplementary Video 9), obtained with adapted parameters (Table 3), more closely follows ET-resolved boundaries and suppresses halo-induced over-segmentation.",
+      "location": "Sec. 2.2; abstract (\"improving pore delineation\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2",
+        "paper: Fig. 3d",
+        "paper: Table 3",
+        "paper: Sec. 4.6.2"
+      ],
+      "summary": "Visual overlays without an ET outline or any score; baseline also differs in hand-set parameters."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "…improving pore delineation and pore-size estimates relative to uninformed thresholding.",
+      "location": "Abstract (the pore-size part); Secs. 2.2, 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. S6",
+        "paper: Supplementary Sec. 5",
+        "C-004"
+      ],
+      "summary": "Sizes shift smaller, but Fig. S6 shows no reference they move towards."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "…a narrower pore size distribution (full width at half maximum 587 nm vs. 722 nm for the uninformed case…",
+      "location": "Sec. 2.2; Fig. S6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Widths are consistent with the plotted curves."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "In the mesopore range, the ET-derived pore size distribution matches well with nitrogen physisorption (black).",
+      "location": "Supplementary Sec. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Peak positions agree."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "In the macropore range, ET and nano-CT agree with mercury intrusion porosimetry (red).",
+      "location": "Supplementary Sec. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S6",
+        "C-004"
+      ],
+      "summary": "The plotted peaks differ from the porosimetry peak by about 35 to 70 percent; no conclusion rests on it."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "…only pairs with s(i) ≥ 0.70 are retained, which results in n = 17074 pairs.",
+      "location": "Sec. 4.6.3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.3.1",
+        "paper: Figs. 6, S9",
+        "C-009"
+      ],
+      "summary": "About 15 percent of pairs score below the stated cut, and they carry much of the IoU gain."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Since patches from neighboring sections of the specimen are similar, a random partition would yield validation and test data that are highly correlated with the training data. Therefore, the partition is based on the positions of the patches within the specimen.",
+      "location": "Sec. 4.7.1",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.7.1",
+        "C-009",
+        "C-003"
+      ],
+      "summary": "Many held-out patches reappear, shifted, inside training patches."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "For illustration, we chose a single GAN checkpoint – the 75-epoch model – that achieved the highest validation IoU (Figure 7).",
+      "location": "Sec. 2.3.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Secs. 2.3.2, 4.7.4"
+      ],
+      "summary": "Highest only within a restricted candidate set, stated inconsistently."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Second, a generative adversarial network (GAN) trained on paired grayscale nano-CT inputs and high-resolution ET targets produces super-resolved 2D images with ET-like contrast, reduced halos, and sharper pore-material interfaces.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in the figures and deposited outputs."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "…the IoU(SuperRes, HighRes) is in 73% of the tested image pairs higher than IoU(LowRes, HighRes), indicating substantial improvements in morphological agreement.",
+      "location": "Sec. 2.3.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 7, 8, S8",
+        "C-009"
+      ],
+      "summary": "A small mean gain on one region and about none in the share improved on the other."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Next, SRC(SuperRes, HighRes) is higher than SRC(LowRes, HighRes) in 97% of the test image pairs…",
+      "location": "Sec. 2.3.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reproduced from the deposited metrics."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "…SSIM improves in 96% of image pairs and ESSIM improves in 98% of image pairs.",
+      "location": "Sec. 2.3.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reproduced from the deposited metrics."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "…the proposed super-resolution method consistently delivers substantial gains in grayscale fidelity and interfacial sharpness.",
+      "location": "Sec. 2.3.2; Sec. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Sec. 4.8",
+        "paper: Fig. 8",
+        "C-009"
+      ],
+      "summary": "Most of the metric gain is reproduced by zeroing the background without a network."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "…from LowRes to HighRes and SuperRes, the interface width decreases (from 47.93 nm to 32.47 nm and 32.34 nm)…",
+      "location": "Sec. 2.3.2; Figs. S17, S18",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Values match the plotted medians."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Mesopore-like textures below the resolving power of nano-CT reflect learned microstructural priors rather than experimentally verified features.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Textures vary between checkpoints and correlate weakly with ET."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Given the limited dynamic range – SRC 74.09-98.12% (only 4/120 below 90%) and SSIM 93.24-98.12%…",
+      "location": "Sec. 2.3.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "The stated maximum is below two entries of Table 1."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "This indicates robust generalization to larger ROIs despite domain shifts…",
+      "location": "Sec. 2.3.4; Fig. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11"
+      ],
+      "summary": "One image judged by eye cannot show robustness."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "This study introduces electron-tomography-informed nano-CT (ETiCT), a two-part strategy that uses high-resolution electron tomography (ET) to improve lower-resolution nano-CT images of larger volumes.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "ET-guided nano-CT segmentation was already reported in the paper's reference 2."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "…methods to generate grayscale super-resolution nano-CT directly from grayscale high-resolution ET – particularly under Zernike phase-contrast conditions – are still lacking.",
+      "location": "Sec. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "No counterexample found in a limited search."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Together, these ETiCT workflows improve segmentation fidelity and interface sharpness, supporting quantitative, scale-bridging 3D characterization of hierarchical porous and particulate materials.",
+      "location": "Abstract; Sec. 3",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Secs. 2.3.4, 3, 4"
+      ],
+      "summary": "One specimen, 2D super-resolution and no validated larger-volume descriptor."
+    }
+  ]
+}
