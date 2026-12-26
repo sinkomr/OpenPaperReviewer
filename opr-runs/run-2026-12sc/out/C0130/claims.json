@@ -1,0 +1,589 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "When an intrawell transition becomes resonant with a lossy readout mode, excitations are transferred out of the qubit and dissipated, as established by spectroscopy and relaxation measurements.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2a, 2d",
+        "paper: S14"
+      ],
+      "summary": "Anticrossings and a T1 dip to near 2/κb show the transfer for the first excited manifold."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "coupling the intra-well excitations to the readout resonator while acting as the identity on the logical qubit.",
+      "location": "p.3, Eq. (1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Algebra is correct within the shifted-Fock approximation."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Importantly, this interaction cools the excited states while leaving the computational manifold essentially unaffected.",
+      "location": "p.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 4b",
+        "paper: S10"
+      ],
+      "summary": "Parity argument and TZ data show no large disturbance of the code space."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "without additional cooling drives or circuit elements.",
+      "location": "Abstract, last sentence",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The circuit and pulse descriptions contain no dedicated cooling hardware or tone."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Increasing the squeezing amplitude shifts intra-well transition frequencies through the readout resonance, producing avoided crossings at ω01 = δb and near ω02 = 2δb",
+      "location": "Fig. 2a caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in the raw map."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Both the resonance markers and photon-number contours are determined independently from spectroscopy",
+      "location": "Fig. 3a caption",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: S3, Figs. S4, S10"
+      ],
+      "summary": "Calibration is independent of the lifetimes; a few-MHz detuning mismatch between sections is noted."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "On resonance, the relaxation time drops to (κb /2)−1 , the strong-coupling limit set by the readout linewidth",
+      "location": "p.4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "Read values agree with the limit to about 25 %."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "This directly demonstrates that the readout resonator cools the first excited manifold.",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2d",
+        "paper: S6",
+        "paper: S8C"
+      ],
+      "summary": "Faster relaxation is shown; reduced population is not measured."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Cooling is not limited to the first excited manifold.",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Figs. S12, S13"
+      ],
+      "summary": "Higher-level cooling rests on spectroscopy and simulation."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Spectroscopy reveals avoided crossings between intra-well excitations and the filter mode (Supplementary Information Sec. S9), supporting the same cooling mechanism as for the readout resonator.",
+      "location": "p.5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Spectroscopy shows the hybridisation with the filter."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Autonomous cooling thus brings minutes-long bitflip protection to Kerr-cat qubits",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 2d, 3a, 4a",
+        "paper: S7B",
+        "paper: S8",
+        "C-005"
+      ],
+      "summary": "Long lifetimes are shown; their attribution to cooling lacks a control."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The bit-flip time is strongly enhanced along the cooling resonances",
+      "location": "p.1–2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a, 3b"
+      ],
+      "summary": "Enhancement covers a broad region; no peak on the readout-resonance line, only a broad plateau on the filter side."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "we infer an idle bit-flip time of TX = 448 ± 57 s",
+      "location": "p.5; abstract (\"reaching 450 s\")",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5d",
+        "paper: Fig. S5",
+        "paper: Methods"
+      ],
+      "summary": "Flip counts reproduce the value within Poisson error."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "more than five orders of magnitude beyond previous Kerr-cat bit-flip times",
+      "location": "p.5; abstract",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "C-001",
+        "C-005"
+      ],
+      "summary": "The ratio holds against the best prior value found."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "We observe the predicted exponential scaling of Kerr-cat bit-flip times with photon number",
+      "location": "Abstract; Fig. 4a",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a",
+        "paper: Methods",
+        "paper: S7B"
+      ],
+      "summary": "Exponential trend over seven decades reproduces; it holds along a ray where detuning grows with n̄."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "by a factor of 1.82 ± 0.06 per additional photon across the readout and Purcell-filter resonances",
+      "location": "p.5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [],
+      "summary": "Refit of digitized data agrees."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "TX rises from 52 ± 3 µs at n̄ = 7.4 to 448 ± 57 s at n̄ = 33.8, an increase of approximately seven orders of magnitude, with no observed saturation.",
+      "location": "p.5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "Arithmetic and figure agree."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "exponential suppression of bit flips with photon number is a defining prediction for Kerr-cat qubits, it has not previously been observed experimentally.",
+      "location": "p.5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-005"
+      ],
+      "summary": "Short exponential-like segments were reported before."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "we measure bit-flip times of TX = 519 ± 38 ms on the readout resonance (n̄ = 22.4), and TX = 15.4 ± 1.9 s between the two resonances (n̄ = 27.3).",
+      "location": "p.5, Fig. 3b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Values match the traces."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "Near zero detuning, in the conventional Kerr-cat regime (Fig. 3a, inset), bit-flip times remain at the millisecond scale, as in previous experiments",
+      "location": "p.5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Map colours match the stated scale."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "at strong driving this improvement is typically interrupted by multiphoton resonances with the readout resonator, which sharply degrade the bit-flip protection",
+      "location": "p.1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Source supports the statement."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Phase-flip rates remain consistent with intrinsic photon loss at operating points with seconds-long bit-flip times.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "No excess phase-flip rate at the one point beyond a second."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "At the same time, the phase-flip rate retains its expected linear dependence on photon number.",
+      "location": "p.2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "Scatter does not test linearity."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the phase-flip time decreases with photon number, remaining consistent with the single-photon-loss limit [5, 36] TZ ≈ T1 /(2n̄), with T1 ≈ 8 µs",
+      "location": "p.5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b",
+        "paper: Table S1",
+        "paper: Eq. (5)"
+      ],
+      "summary": "Agreement holds within a factor of about 1.7; some points exceed the limit."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "TX = 3.55 ± 0.23 s and TZ = 113 ± 24 ns, yielding a noise bias of TX /TZ ≈ 3 × 107 .",
+      "location": "p.5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Arithmetic agrees."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "A Z(π) rotation takes only 8 ns, 26 times shorter than TZ .",
+      "location": "p.5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Numbers follow from the fitted Rabi frequency."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "We further demonstrate fast Z gates without measurable degradation of bit-flip protection",
+      "location": "Abstract; Fig. 5b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "Shown at a 0.6 s point only."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "single-shot readout with a bit-flip probability below 10−6 per measurement.",
+      "location": "Abstract; Fig. 5d",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "All estimates are below the bound."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "With a 4 µs pulse, we achieve an assignment infidelity of (5.1 ± 0.5) × 10−7",
+      "location": "p.5–6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods",
+        "paper: Fig. S6"
+      ],
+      "summary": "Definition is stated and the count is consistent."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "when the readout modes are sufficiently cold and their frequencies lie below that of the squeezing drive, these resonances can instead provide autonomous cooling.",
+      "location": "p.6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Conditional statement follows from the model."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "bringing Kerr-cat protection into the regime previously achieved only through dissipative stabilisation.",
+      "location": "p.6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "Matches the sources read."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "These results make Kerr-cat qubits a promising platform for quantum error correction that exploits their strongly biased noise.",
+      "location": "p.6, last sentence",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.5–6",
+        "C-001"
+      ],
+      "summary": "\"Promising\" is not testable as written, and present phase-flip times are short."
+    }
+  ]
+}
