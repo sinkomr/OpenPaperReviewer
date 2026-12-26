@@ -1,0 +1,716 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "These charged-particle-optical devices are fabricated using wafer-scale lithography.",
+      "location": "Sec. III; Sec. II A; Sec. IV; Fig. 1(b)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV, Fig. 1(b)"
+      ],
+      "summary": "Process flow is described and two fabricated geometries are imaged."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The fabricated lateral dimensions of the magnetic pole pieces are in the range of 10 – 100 µm.",
+      "location": "Sec. II B; also Sec. I ('several tens of µm across') and Sec. III",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a) inset, scale bar 300 um",
+        "paper: Fig. 1(b), scale bar 250 um"
+      ],
+      "summary": "The imaged and characterized devices are several hundred micrometres across, not 10-100 um."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "various planar multipole designs — such as dipoles, quadrupoles, and higher-order multipoles with arbitrarily shaped pole pieces — can be fabricated with high precision",
+      "location": "Sec. II A",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Figs. 1(b), 2(a)"
+      ],
+      "summary": "Only dipoles are shown; other multipoles are a reasonable expectation, not a demonstration."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "A 50 Ω series resistor is added on the PCB, which, together with the negligible impedance of the Cu strip, provides radio-frequency (RF) impedance matching.",
+      "location": "Sec. II A",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A, Sec. IV (only a nominal current is given)",
+        "C-002"
+      ],
+      "summary": "No reflection or current measurement is shown, and bond wires are not negligible at GHz, so the current versus frequency is unknown."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "This enables driving currents of several hundred mA through the Cu strips at GHz frequencies",
+      "location": "Sec. II A",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Sec. IV (nominal 125 mA only)"
+      ],
+      "summary": "Only a nominal 125 mA generator setting is documented; no current at GHz is measured."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "MOKE measurements of the Py pole pieces reveal so-called weak out-of-plane (OOP) stripe domains as the remanent magnetization",
+      "location": "Sec. II B; Fig. 2(a)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "Stripe contrast is visible in the Kerr images and is expected for 800 nm permalloy."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The in-plane magnetization reversal curve extracted from the MOKE contrast shows particularly soft-magnetic switching with three distinct regions.",
+      "location": "Sec. II B; Fig. 2(a)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "The loop saturates near 15 mT, has coercivity of order 1-2 mT and a distinct steep section."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "exhibit an almost linear, hysteresis-free switching behavior at low frequencies",
+      "location": "Sec. III",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "Fig. 2(a) shows an open pole-piece loop with remanence about half of saturation; the near-harmonic 1 MHz beam motion does not test hysteresis."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The deflectors provide beam deflection angles of 300 µrad at 80 keV",
+      "location": "Sec. III; Fig. 2(b)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "Fig. 2(b) shows 300-320 urad peak-to-peak from 10 to 100 MHz at nominal 125 mA."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The ED measurements (Fig. 2 (b)) show a constant deflection power below 1 GHz",
+      "location": "Sec. II B; Fig. 2(b)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "Below 1 GHz the angle varies between about 247 and 319 urad, a drop of some 20%, so it is roughly flat rather than constant."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "In the frequency regime above ≈ 1 GHz, the microoptics exhibit resonances in the deflection amplitude",
+      "location": "Sec. II B; Fig. 2(b)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "The measured response has clear minima and maxima between 1 and 4 GHz; their origin is judged separately."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "At specific frequencies (e.g., 2.75 GHz), the deflection power becomes comparable to that at low frequencies",
+      "location": "Sec. II B; Fig. 2(b); Abstract ('several GHz')",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "230 urad at 2.75 GHz and 236 urad at 3.25 GHz against 300 urad at 10 MHz."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the dipolar deflector, which nominally deflects the electron beam only along one dimension, also deflects the beam in the perpendicular direction at these resonance frequencies",
+      "location": "Sec. II B; Fig. 2(b) insets",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2(b) insets",
+        "paper: Appendix S1"
+      ],
+      "summary": "Ellipses appear at 3 and 3.25 GHz but also at the 1 GHz minimum, and Appendix S1 reports slight ellipticity at 1 MHz."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "At lower magnetic fields (µ0 Hstat ⪅ 15 mT), however, additional sharp resonances are visible for both in-plane (IP) and out-of-plane (OOP) orientations",
+      "location": "Sec. II B; Fig. 2(c); Extended Data Fig. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(c), Extended Data Fig. 2"
+      ],
+      "summary": "Additional branches below the saturated-state resonance are visible in the maps for three heights and two orientations."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "This indicates that the observed resonances result from the interaction of stripe domains with microwave radiation.",
+      "location": "Sec. II B",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs. 2(a), 2(c)",
+        "paper: C-013 unverified"
+      ],
+      "summary": "The extra branches lie in the stripe-domain field range, which is a reasonable assignment for thick permalloy."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the observed FMR resonances occur at similar frequencies as those in the ED measurements (corresponding to µ0 Hstat = 0 mT)",
+      "location": "Sec. II B; Fig. 2(b), 2(c)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs. 2(b), 2(c)",
+        "paper: Extended Data Fig. 2(f)"
+      ],
+      "summary": "Both span a few GHz, but no zero-field spectrum or frequency list is given, and the ED peaks cannot be matched to FMR lines."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "suggesting that these are the same phenomenon and that ferromagnetic resonance is responsible for the enhanced deflection at GHz frequencies",
+      "location": "Sec. II B; Sec. III; title",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-05",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Sec. II A-B, Figs. 2(b), 2(c)",
+        "paper: no electrical characterization",
+        "C-002"
+      ],
+      "summary": "Stripe-domain resonances exist in the pole pieces, but electrical resonances of the drive line are not excluded as the cause of the deflection peaks."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "it is likely responsible for the additional perpendicular deflection of the electron beam seen in Fig. 2 (b)",
+      "location": "Sec. II B",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 2(b) insets",
+        "paper: Appendix S1"
+      ],
+      "summary": "Ellipticity also appears off the maxima and at 1 MHz, where no precession is expected, and no test is made."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "These frequencies were identified as magnonic resonances mediated by magnetic stripe domains in the pole pieces of the deflectors which can be tuned by changing the pole piece material or geometry.",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Extended Data Fig. 2",
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "FMR branches change with height, but no other material was tried and no deflection peak was shown to move with geometry."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "that are switchable on sub-nanosecond timescales",
+      "location": "Sec. III; also Sec. I",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "Steady sinusoidal deflection at up to 3.25 GHz is shown; no step or gated switching, rise time or ring-up is measured."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "While the measured resonance frequency fres = 52 MHz agrees well with the simulations",
+      "location": "Sec. II C; Fig. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Both curves peak at 52 MHz on a 1 MHz grid."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the experimentally observed gyration diameter d is significantly larger than in the simulated data",
+      "location": "Sec. II C; Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "About 440 nm measured against about 113 nm simulated at 52 MHz."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The electron beam was periodically deflected onto the sample for short (≈ 6 ns) time windows at a 50 MHz repetition rate.",
+      "location": "Sec. II C",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Supplementary Video 1"
+      ],
+      "summary": "The vortex arcs in each frame span roughly a third of the orbit, consistent with a window near 6 ns of a 20 ns period."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The clockwise gyration of the vortex core then implies negative polarity p = −1",
+      "location": "Sec. II C",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "C-002"
+      ],
+      "summary": "Clockwise rotation implies p = -1 in the image frame, as in earlier work using the same relation."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "deformed in the lower-left part due to a material defect or grain boundary which the vortex core avoids",
+      "location": "Sec. II C; Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4, 5(b)",
+        "C-003",
+        "C-002"
+      ],
+      "summary": "The orbit is not circular, but no defect or grain is imaged and ellipticity has other expected causes."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "While the average velocity of the vortex core is 38 m/s, it increases up to 46 m/s when the vortex core moves around the unfavorable defect position",
+      "location": "Sec. II C; Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Figs. 4, 5(a), 5(b) and scale bars",
+        "paper: Sec. IV"
+      ],
+      "summary": "The orbit shown in Fig. 5 has a diameter near 390 nm, which at 50 MHz gives about 60 m/s, not 38 m/s."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The measured velocity agrees with values obtained in other studies when accounting for different resonance frequencies due to different sample geometries",
+      "location": "Sec. II C",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06"
+      ],
+      "basis": [
+        "paper: Sec. II C",
+        "C-010"
+      ],
+      "summary": "No values or scaling are given, and speed depends on drive amplitude as well as frequency."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "it is far below the critical velocity of 250 – 330 m/s",
+      "location": "Sec. II C",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008",
+        "C-009"
+      ],
+      "summary": "Cited works give 250-330 m/s; even 60 m/s is far below it."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "the gyration of a magnetic vortex core residing in the center of a Landau pattern was imaged in a time-resolved manner, demonstrating the suitability of the approach for UTEM applications",
+      "location": "Sec. III; Abstract; Fig. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Supplementary Video 1"
+      ],
+      "summary": "Nine phase steps show the core arc advancing clockwise around the orbit, in step with simulation."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "The magnetization was found to be constant along the out-of-plane direction; therefore, the film was only sampled with one pixel in that direction",
+      "location": "Sec. IV",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "No multi-layer test run is shown, and the single 33 nm cell exceeds the 5 nm exchange length."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the switching speed of previously demonstrated miniaturized magnetic electron optics was limited to 100 MHz [18], mostly due to the high inductance of their magnetic pole pieces",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The 100 MHz figure holds, but the cited paper gives it for the whole assembly and does not attribute it to pole-piece inductance."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "they still offer limited time resolution, are technically complex, and require substantial modifications of the TEM column",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "Cavity and stripline choppers reach about 0.7-10 ps, far better than shown here; complexity and column changes are fair points."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "we present an approach to achieve sub-nanosecond time resolution in UTEM using a µm-sized magnetic deflector",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Sec. II C, Appendix S2"
+      ],
+      "summary": "The demonstrated time window is about 6 ns; sub-ns resolution is a projection for a setup not built."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "In improved electron-optical setups (see Supplementary Information), the time resolution can reach the picosecond range at high pulse repetition rates in the GHz regime",
+      "location": "Sec. III; Appendix S2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-10"
+      ],
+      "basis": [
+        "paper: Appendix S2",
+        "paper: Fig. 2(b)",
+        "C-007"
+      ],
+      "summary": "Slit geometry gives about 70 ps at 5 um and 3 ps at 250 nm; spot size, current and jitter for the latter are not analysed."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Considering an experimentally feasible deflection angle of 220 µrad at 80 keV (≈ 130 µrad at 300 keV) and 3 GHz",
+      "location": "Appendix S2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2(b)",
+        "paper: Appendix S2"
+      ],
+      "summary": "Fig. 2(b) shows about 161 urad at 3.0 GHz, and 220 urad at 80 keV scales to about 104 urad at 300 keV, not 130."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The flexible lithographic fabrication paves the way for miniaturized quadrupoles, which can be used as fast-switchable two-dimensional deflectors or line-focusing elements.",
+      "location": "Sec. III",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Micro-quadrupoles used as 2D deflectors exist, so the outlook is reasonable."
+    }
+  ]
+}
