@@ -1,0 +1,114 @@
+name: Release
+
+# Started by hand: Actions > Release > Run workflow. See RELEASING.md.
+on:
+  workflow_dispatch:
+    inputs:
+      rehearsal:
+        description: Rehearsal only (check and build, publish nothing)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Check and build
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REHEARSAL: ${{ inputs.rehearsal }}
+    steps:
+      - name: Releases come from main only
+        if: ${{ !inputs.rehearsal && github.ref != 'refs/heads/main' }}
+        run: |
+          echo "::error::Choose the main branch to publish a release, or tick the rehearsal box."
+          exit 1
+
+      - name: Check out
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Read the version and write the release notes
+        id: version
+        run: |
+          version=$(python3 -c 'import json; print(json.load(open("plugin/.claude-plugin/plugin.json"))["version"])')
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          mkdir -p dist
+          tags=$(gh api --paginate "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v" --jq '.[].ref')
+          if grep -Fxq "refs/tags/v$version" <<< "$tags"; then
+            if [ "$REHEARSAL" != "true" ]; then
+              echo "::error::v$version already exists. Raise the version before releasing again."
+              exit 1
+            fi
+            echo "::notice::v$version is already released, so these notes cover that version alone."
+            python3 scripts/release_notes.py > dist/release-notes.md
+          else
+            latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+            python3 scripts/release_notes.py --since "$latest" > dist/release-notes.md
+          fi
+
+      - name: Unit tests, including that the three version numbers agree
+        run: python3 -m unittest discover -s tests
+
+      - name: Validate the plugin and the marketplace
+        run: |
+          npm install --global @anthropic-ai/claude-code
+          claude plugin validate --strict ./plugin
+          claude plugin validate --strict .
+
+      - name: Build the zips
+        run: python3 scripts/make_release_zip.py
+
+      - name: Show the result on the run's page
+        run: |
+          {
+            echo "## Files"
+            (cd dist && sha256sum -- *.zip) | sed 's/^/    /'
+            echo
+            echo "## Release notes for v${{ steps.version.outputs.version }}"
+            cat dist/release-notes.md
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the files for the publish job
+        uses: actions/upload-artifact@v7
+        with:
+          name: release-files
+          path: dist/
+          if-no-files-found: error
+
+  # The only job that can write to the repository. It runs no code from npm or the repository.
+  publish:
+    name: Tag and publish
+    needs: build
+    if: ${{ !inputs.rehearsal && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Get the files
+        uses: actions/download-artifact@v8
+        with:
+          name: release-files
+          path: dist
+
+      - name: Create the tag and the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          gh release create "v$VERSION" dist/*.zip \
+            --target "$GITHUB_SHA" \
+            --title "v$VERSION" \
+            --notes-file dist/release-notes.md \
+            --latest
+          gh release view "v$VERSION" --json url --jq '"Published: " + .url' >> "$GITHUB_STEP_SUMMARY"
