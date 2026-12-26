@@ -1,0 +1,723 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "2θ-ω symmetric scan fitting was used to confirm a complete transition into the infinite layer phase and to confirm the thicknesses for the sample heterostructures",
+      "location": "Experimental, p. 2; Fig. S1, Table I",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1",
+        "paper: Table I"
+      ],
+      "summary": "XRD scans and fitted thicknesses are shown for all six compositions."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Hence all experiments use a 3 keV muon incident beam",
+      "location": "SI A, p. 14",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II (x = 0% 2.25 keV",
+        "paper: x = 20% 2.75 keV)"
+      ],
+      "summary": "The run log lists 2.25 and 2.75 keV for the reused 2021 data."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The horizontal dashed line represents the threshold FM value corresponding to a fully magnetic nickelate layer, as determined by the fraction of incident muons implanted in the film calculated using TRIMP.SP.",
+      "location": "Results, p. 5; Fig. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c,f",
+        "paper: Table I",
+        "C-001"
+      ],
+      "summary": "The reference levels carry no uncertainty and two samples with equal caps give an unexplained 0.61 against 0.47."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "For all doping levels, the ZF spectra exhibit an increasingly damped exponential form upon cooling.",
+      "location": "Results, p. 4; Figs. 1, S4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1",
+        "paper: Fig. S4"
+      ],
+      "summary": "The raw spectra relax faster at 5 K than at high temperature in every sample."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The ZF spectra provide evidence for the presence of local electronic moments that are quasi-static on the muon timescale within the measured temperature range between T = 300 K and T = 5 K.",
+      "location": "Results, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Fig. S5a",
+        "paper: Eq. 3 text, p. 5"
+      ],
+      "summary": "The paper itself takes 300 K as paramagnetic and finds beta near 2 there for x = 0."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "For all ZF curves we find β < 2, indicating the presence of electronic moments over the entire doping series.",
+      "location": "Results, p. 4; Fig. S5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S5a,f",
+        "C-001"
+      ],
+      "summary": "Fitted beta equals 2 within error at x = 0 (250, 320 K) and at x = 25% (60 K)."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "β also tends to decrease gradually towards lower temperature, indicating a crossover to a magnetic ground state in (La,Sr)NiO2 that may be short-range ordered or glassy in nature.",
+      "location": "Results, pp. 4-5; Fig. S5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. S5b,f",
+        "C-001"
+      ],
+      "summary": "Beta rises on cooling over part of the range at x = 5% and x = 25%."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We find that the nickelate samples reach a fully magnetic state across all doping levels at temperatures between 5 - 15 K.",
+      "location": "Results, p. 5; Fig. 2; Conclusions",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Table I",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "A large low-temperature magnetic fraction is shown; 'all of the nickelate' rests on uncalibrated reference levels."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The steepest increase in FM towards a fully magnetic state occurs at around T = 40 K, indicating a crossover towards a static (on the timescale of the muon) magnetic ground state.",
+      "location": "Results, p. 5; Fig. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d,f"
+      ],
+      "summary": "For x = 15% and 25% the steep rise is at about 10-25 K."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "We find that local moments experience spin freezing into a glassy state at temperatures on the order of a few tens of kelvin regardless of the doping level.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Fig. 3",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "Freezing is seen at every doping, but its onset and midpoint span roughly 20 to 100 K or more, and glassiness is tested in one sample."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We see a broad peak at 40 K in the underdoped samples (x = 5%, x = 10%) and another weaker peak at 15 K in the overdoped sample (x = 25%).",
+      "location": "Results, p. 5; Fig. 3a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "The 40 K peaks are clear; the 25% feature is very weak and sits near 12.5 K."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "However, static inhomogeneous broadening does not exhibit an intrinsic frequency-dependent temperature shift, therefore peak shifts are dominated by dynamic fluctuations. As shown in Fig. 3(b), the peak depolarization rate for the x = 5% sample shifts from 40 K to 75 K",
+      "location": "Results, p. 6; Fig. 3b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The maximum moves, but the high-field rate is several times larger even at 300 K, so a field-proportional static term is large and temperature dependent."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The temperature of the peak, when present, is lowered with increased hole doping, suggesting faster fluctuations and less thermal energy required to melt the moments.",
+      "location": "Discussion, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a",
+        "paper: Table I"
+      ],
+      "summary": "Rests on two compositions at 40 K and one marginal feature at 25%; the other three do not follow a monotonic trend."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "we measured the LF spectra of films representative of the under-doped (x = 5%), superconducting (x = 15%), and over-doped (x = 25%) regimes. We conducted these measurements at T = 40 K",
+      "location": "Results, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 5",
+        "paper: Table VI"
+      ],
+      "summary": "Figures and run log show x = 10%, not 5%, and 45 K for that sample."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "For all doping levels, the LF spectra measured at 40 K show a decaying asymmetry profile at both 25 and 100 G, this behavior is indicative of dynamic moments.",
+      "location": "Results, p. 7; Fig. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Slow relaxation persists in LF well above the fitted static width."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The fluctuation rate, as extracted from the global fit curves, is at least 1.5× greater at 40 K compared to 5 K, consistent with the slowing down of dynamic moments as the sample is cooled.",
+      "location": "Results, p. 7; Fig. 5a",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "The central values give ratios of about 1.6, 1.6 and 2.7."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "we note that r, which is already less than 1, decreases even more from 40 K to 5 K, showing a growing static contribution from spin freezing at lower temperatures.",
+      "location": "Results, p. 7; Fig. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 5b,c",
+        "paper: Fig. 2"
+      ],
+      "summary": "r falls and freezing grows as stated, but through a lower fluctuation rate; the fitted static width falls at x = 15% and 25%."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "In contrast, the fluctuation rate increases with doping when measured at 40 K.",
+      "location": "Results, p. 7; Fig. 5a",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Only the x = 25% rate stands apart, by about 1.2-1.5 standard errors, and x = 10% was measured at another temperature and magnetic fraction."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "we see that the low-temperature fluctuation rate is relatively constant across all doping, meaning that the slow spin dynamics are not sensitive to Sr-doping at 5 K.",
+      "location": "Results, p. 7; Fig. 5a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "0.86-0.95 per µs with errors of about 0.15 at all three compositions."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "The persistence of a fully magnetic state across all samples indicates that magnetism is intrinsic, i.e., cannot be attributed to defects, and occurs independently of the hole concentration.",
+      "location": "Results, p. 5; Conclusions",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "F-02"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "Widespread magnetism at every doping is shown; full volume does not by itself exclude dilute defects or oxygen disorder."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "the defect density would have to be almost one defect per unit cell to account for the observed 100% low-temperature magnetic volume fraction.",
+      "location": "Discussion, p. 7",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b",
+        "C-006"
+      ],
+      "summary": "Dipolar estimate and dilute spin-glass muon work show that a few per cent of moments can produce the measured fields."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Atomic resolution imaging of similar samples show limited defects, meaning that the observed magnetism is likely intrinsic [39].",
+      "location": "Discussion, p. 7",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "Ref. [39] images optimised films; it shows extended faults in some and says nothing about point defects or the measured samples."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "By extension, the local moments are insensitive to superconductivity, as we observe no anomalies in either ZF or wTF measurements at the superconducting transition temperature.",
+      "location": "Discussion, p. 7; Introduction, p. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d,e",
+        "paper: Tables II, IV"
+      ],
+      "summary": "Only one temperature below Tc0 was measured on each superconducting sample."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "These observations suggest that magnetism and superconductivity are largely decoupled phenomena",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-04",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "Coexistence across the dome is shown; absence of coupling is not tested."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "The persistence of a fully magnetic state stands in contrast with other superconducting systems, including the cuprates and iron pnictides, which exhibit a suppression of magnetic volume fraction with increased doping [57, 58].",
+      "location": "Results, p. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "C-008",
+        "C-009"
+      ],
+      "summary": "Both cited works are on iron pnictides; no cuprate source is given."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "The observation of dynamical peaks in the µSR depolarization rate is consistent with recent 17O NMR studies on LaNiO2 that report a similar broad peak in the spin-lattice relaxation rate (1/T1 ) at T ≈ 52 K [62].",
+      "location": "Results, p. 6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Ref. [62] reports a broad 1/T1 peak with freezing temperature about 52 K."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "A similar frequency-dependent shift in relaxation rate has been observed in under-doped La2−x Srx CuO4 cuprates using LF µSR.",
+      "location": "Results, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-010"
+      ],
+      "summary": "Only the abstract of ref. [64] was reached; it covers NQR and muon work at x < 0.02 and mentions no frequency-dependent LF shift."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "Based on the magnetic volume fraction, spin freezing appears to set in at ~ 40 K, which is in close agreement with the onset temperature of the optical behavior attributed to spin glass [24].",
+      "location": "Discussion, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "C-003",
+        "paper: Fig. 2e"
+      ],
+      "summary": "Ref. [24] reports an onset near 80 K and a cusp near 20 K for La0.8Sr0.2NiO2, not about 40 K."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "In both experiments, the onset temperature of the glassy behavior is not impacted by whether or not there is a superconducting transition, further demonstrating a decoupling of superconductivity and magnetism.",
+      "location": "Discussion, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-04"
+      ],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The Kerr study measured only superconducting films; its comparison with bulk LaNiO2 uses another technique and sample form."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "We also note that the onset temperature for glassy behavior coincides with the temperature showing sign reversal in the hall coefficient; and where an insulating upturn is observed in under-doped samples [68].",
+      "location": "Discussion, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-011",
+        "paper: Fig. S2"
+      ],
+      "summary": "Hall sign reversal appears only at higher doping (about 60 K at x = 0.28), so the coincidence is loose and doping dependent."
+    },
+    {
+      "id": "G-06",
+      "group": "G",
+      "text": "recent x-ray absorption spectroscopy experiments on the La compounds, analogous to those we study here, demonstrate that the effect of hole-doping is to shift spectral weight from the Ni 3d orbitals to hybridized O 2p orbitals and that the holes have little effect on the La 5d/4f hybridized band occupation [76].",
+      "location": "Discussion, p. 9",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-012"
+      ],
+      "summary": "Ref. [76] studies Ca-doped La films, and reports La-derived features that vary with doping without a clear trend."
+    },
+    {
+      "id": "G-07",
+      "group": "G",
+      "text": "Recent optical conductivity measurements have probed the doping-dependent electronic structure of Nd-based infinite layer nickelates, and have found that increased hole doping depletes, but does not completely eliminate, the electron pocket, even well into the overdoped regime",
+      "location": "Discussion, p. 9",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-013"
+      ],
+      "summary": "Ref. [75] reports shrinking electron pockets with no complete depletion beyond the dome."
+    },
+    {
+      "id": "H-01",
+      "group": "H",
+      "text": "We also observe a subtle destabilization of the glassy state with increased hole doping.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03",
+        "E-05"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3a, 5a",
+        "C-002"
+      ],
+      "summary": "The x = 25% mosaic freezes lower than x = 5 and 10%; a systematic doping trend is not resolved."
+    },
+    {
+      "id": "H-02",
+      "group": "H",
+      "text": "The subtle trend we observe with hole doping - that the fluctuation rate increases and the onset freezing temperature decreases - can therefore only be reconciled if the RKKY interaction strength itself is decreasing with doping.",
+      "location": "Discussion, p. 9",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "H-01",
+        "E-05"
+      ],
+      "basis": [
+        "paper: p. 9"
+      ],
+      "summary": "Other explanations are not excluded and the trend it explains is weak."
+    },
+    {
+      "id": "H-03",
+      "group": "H",
+      "text": "our overall observation of a decoupling of local moments and superconductivity tends to favor the HS picture.",
+      "location": "Discussion, p. 8",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-05"
+      ],
+      "basis": [
+        "paper: p. 8",
+        "C-014"
+      ],
+      "summary": "No step connects decoupling to a high-spin hole, and spectroscopy on Nd films favours low spin."
+    },
+    {
+      "id": "H-04",
+      "group": "H",
+      "text": "the systematic doping-dependent magnetic behavior is not yet fully resolved ... an investigation of the dynamics of local electronic moments across the hole-doping phase diagram, including over- and under-doped compounds, was previously absent.",
+      "location": "Abstract; Discussion, p. 7",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-003"
+      ],
+      "summary": "Earlier muon work covered undoped and near-optimal compositions only."
+    }
+  ]
+}
