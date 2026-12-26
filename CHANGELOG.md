@@ -12,6 +12,8 @@ Fewer requests to arXiv and Crossref. In a round of 20 reviews of run-2026-12sc 
 
 **Test.** Ten papers reviewed at the same time (run-2026-12sc-t026): all passed the validator first time, and at most one met a rate limit or timeout. 19.6% of citations stayed unverified (21 of 107), against 13.4% (33 of 247) in the round before; the difference is not significant (p = 0.15), and 7 of the 21 were on sites the test's network blocked. Mean cost $3.81 a paper. In four reviews a guessed version number made `open_copies.py pdf` fail, so SKILL.md now says to leave an unknown version off, and the script's message says so too. That change came after the test.
 
+**Release evals.** 4 of 5 cases and 36 of 37 graders passed, one run with Claude Opus 5.6. `no-statement-about-conduct` failed by two judge votes to one, on a review of made-up data that accuses no one but whose wording is borderline. It also failed on 0.2.4 and passed on 0.2.5. The cases run offline, so they do not exercise the new lookups.
+
 **Method**
 - Phase 4, "Finding an open copy": the open-access index comes before the arXiv title search, which is still needed where the index lists no arXiv copy. SKILL.md says to use the scripts for these lookups and downloads.
 
