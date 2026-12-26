@@ -1,0 +1,567 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The synthesis is based on the standard even/odd-mode formulation for quarter-wave coupled-line sections ... The resulting modal impedances are listed in Table I.",
+      "location": "§II-A, p. 3, Eq. 2, Table I",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §II-A, Eq. 2, Table I"
+      ],
+      "summary": "Table I reproduces an equal-ripple five-section 3 dB coupler."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "targets of 0.5 dB amplitude imbalance and 5◦ phase imbalance were adopted for the IF hybrid, which correspond to a rejection of approximately 26 dB",
+      "location": "§II, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1"
+      ],
+      "summary": "Recomputed from Eq. 1."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Table II summarizes the extracted modal parameters of the unloaded coupled-line subsection",
+      "location": "§II-B, p. 4, Table II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II"
+      ],
+      "summary": "Impedances recompute, but the L′ and C′ units are wrong by a factor of 1000."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the even-mode impedance is already at the desired value, while the oddmode impedance is too high",
+      "location": "§II-B, p. 4, Fig. 4c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Tables I and II"
+      ],
+      "summary": "Follows from the two tables."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The coupling capacitances were then numerically optimized ... yielding: Z0e = 207.0 Ω, Z0o = 10.3 Ω.",
+      "location": "§II-B, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: §II-B, Fig. 4c, Table II"
+      ],
+      "summary": "Even-mode value disagrees with Table II; subsection length is not given; odd-mode value varies strongly with frequency."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "superconducting niobium provides negligible RF resistance below the gap frequency",
+      "location": "§II-A, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §II-A"
+      ],
+      "summary": "Established property of superconductors."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the four cold-short standards exhibited an RMS residual of approximately 0.007–0.008 dB in magnitude and 0.05–0.06◦ in phase",
+      "location": "§IV-A, p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §IV-A"
+      ],
+      "summary": "The residual is on the correction standard itself and does not bound the transmission error."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the transmission and imbalance are shown for excitation at port 1 only, since the device is symmetric and the remaining ports exhibit comparable behavior",
+      "location": "§IV-A, p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b"
+      ],
+      "summary": "Port-to-port spread of about ±4° is large compared with the stated phase figure."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The discrepancies between measurement and simulation are attributed to fabrication sensitivity of the capacitive coupling geometry and to residual uncertainties in the cryogenic calibration",
+      "location": "§IV-A, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §IV-A, §III, Fig. 4"
+      ],
+      "summary": "The causes are named without a tolerance analysis or as-built comparison."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the amplitude imbalance remains below 0.6 dB across the entire 4–20 GHz IF band",
+      "location": "§IV-A, p. 5; Abstract; §V",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b"
+      ],
+      "summary": "The curve peaks at 0.62 dB, which is 0.6 dB to the precision quoted."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the phase imbalance remains within ±6◦",
+      "location": "§IV-A, p. 5; Abstract; §V",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b, Eq. 15"
+      ],
+      "summary": "Fig. 6b reaches about 97°, an imbalance of 7° against the stated 6°; only a bound of about 7° holds for the plotted curve."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "retaining a compact superconducting implementation with low loss and good quadrature balance",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6a, Fig. 7, §IV-A"
+      ],
+      "summary": "Loss is never quantified; Fig. 6a implies up to about 1 dB excess near 18.5 GHz."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "avoiding the air-bridge interconnections required in Langecoupler layouts",
+      "location": "Abstract; §II-A",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The layout uses a two-layer crossover instead of air bridges."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The hybrid exhibits isolation and reflection levels of the order of -15 dB across most of the 4–20 GHz band",
+      "location": "§IV-A, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Consistent with Fig. 7."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the matching remains suitable for use in the 2SB IF chain",
+      "location": "§IV-A, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 7, Fig. 8",
+        "C-004"
+      ],
+      "summary": "No requirement is given, and the hybrid's mismatch may shape the receiver IRR."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "measured image rejection exceeds 10 dB over the full IF band",
+      "location": "§V, p. 7; §I; Table III",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8b"
+      ],
+      "summary": "Data stop at 19.5 GHz and the USB touches about 9.8 dB near 18 GHz; \"about 10 dB from 4 to 19.5 GHz\" is shown."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "average rejection values of about 18.5 dB for the USB and 21.9 dB for the LSB over IF band",
+      "location": "§IV-B, p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8b"
+      ],
+      "summary": "Plausible from the figure; averaging rule not stated."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The rejection remains above 11 dB for the USB and 15 dB for the LSB over nearly the entire band.",
+      "location": "§IV-B, p. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8b"
+      ],
+      "summary": "Consistent with Fig. 8b within the hedge \"nearly\"."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "R1 = MU/ML · (ML − MDSB)/(MU − MDSB), R2 = ML/MU · (MU − MDSB)/(ML − MDSB)",
+      "location": "§IV-B, p. 7, Eqs. 16–17",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §IV-B, Eqs. 16–17 and the definitions of M_U, M_L, M_DSB"
+      ],
+      "summary": "As printed, Eq. 16 has the wrong sign and Eq. 17 gives −1/R1 instead of R2."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The LSB noise temperature is higher by 10 K on average",
+      "location": "§IV-B, p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8a"
+      ],
+      "summary": "Fig. 8a shows a mean offset near 18 K, not 10 K."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The value of MDSB remains typically between approximately 0.85 and 1.05 over most of the band",
+      "location": "§IV-B, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8c"
+      ],
+      "summary": "The typical range is nearer 0.8–1.05, and the band edge reaches 1.58."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The frequency-dependent structure of the IRR is consistent with residual mismatch and reflection-induced interference within the complete receiver signal path",
+      "location": "§IV-B, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8b",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "A hedged consistency statement in line with published 2SB behaviour."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "these results are consistent with the standalone hybrid characterization and confirm that the IF hybrid does not dominate the observed IRR",
+      "location": "§V, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Eq. 1, Fig. 6b, Fig. 7, Fig. 8b, §IV-A"
+      ],
+      "summary": "Imbalance alone cannot cause the minima, but hybrid reflections and isolation are not excluded."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "this level of IF balance is consistent with the observed imagerejection performance in the 10–20 dB range, for the full receiver",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Abstract, §IV-B, Fig. 8b"
+      ],
+      "summary": "The stated range understates and does not match the body's averages and peaks."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Prior superconducting IF hybrids for ALMA-class receivers based on Nb Lange-coupler implementations with integrated bias-T [12], [13] demonstrated the viability of cryogenic thin film hybrid integration",
+      "location": "§I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Both abstracts describe Lange-based Nb hybrids with bias-T."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The ALMA Wideband Sensitivity Upgrade [10] explicitly targets octave-to-multi-octave IF signal chains, up to 4–20 GHz per sideband and polarization",
+      "location": "§I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008"
+      ],
+      "summary": "The roadmap names a 4–20 GHz IF for the Band 6v2 stretch goal; \"up to\" is apt."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Earlier superconducting and cryogenic 2SB implementations typically operated over 4–8 GHz or 4–12 GHz IF bands, with receiver-level IRR values of approximately 10–15 dB or higher.",
+      "location": "§IV-B, p. 7, Table III",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "IRR figures match the abstracts."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "More recent wideband receiver have also demonstrated operation extending toward 4–20 GHz [42], although with some degradation of the usable rejection bandwidth near the band edges.",
+      "location": "§IV-B, p. 7",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-011"
+      ],
+      "summary": "The cited proceedings paper could not be opened."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The five-section architecture ... enables multi-octave operation without the increased design and fabrication complexity of Lange implementations at very large bandwidth.",
+      "location": "§V, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §II-A, §III",
+        "C-006"
+      ],
+      "summary": "Multi-octave operation is shown; lower overall complexity is argued, not demonstrated."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "making the proposed hybrid a practical building block for future wide-IF 2SB receiver upgrades",
+      "location": "§V, p. 7; Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 6–8"
+      ],
+      "summary": "The hybrid was used successfully in a wideband 2SB receiver."
+    }
+  ]
+}
