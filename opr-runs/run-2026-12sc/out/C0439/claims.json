@@ -1,0 +1,549 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "we engineer dissipation in a flux-tunable transmon qubit by using sideband modulation to bring it into resonance with a lossy resonator, opening an on-demand Purcell decay channel",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1b, 3a",
+        "C-001"
+      ],
+      "summary": "A sharp modulation-induced loss dip appears at the expected frequency."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Parametric frequency modulation is a standard tool in superconducting circuits for activating tunable interactions and implementing quantum gates.",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established technique."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "resulting in a time-dependent qubit frequency ωq (t) ≈ ωq + Am cos(ωm t), where ωq is the static transition frequency, Am is the effective modulation amplitude, and ωm is the modulation frequency.",
+      "location": "Sec. II.A, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.A–B",
+        "C-002"
+      ],
+      "summary": "At the stated sweet spot the modulation is at 2ωm, not ωm; conclusions are unaffected."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Without this n = 2 sideband modulation, the resonant coupling geff strictly vanishes, and the qubit remains Purcell-protected.",
+      "location": "Sec. II.A, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Standard dispersive statement consistent with the data."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the qubit frequency is shifted to ωq,on /2π = 4.259 GHz due to modulation-induced AC Stark shift.",
+      "location": "Sec. II.B, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.B",
+        "C-002"
+      ],
+      "summary": "The shift is plausible; calling it an AC Stark shift is not borne out."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "We measure modulation-induced qubit-resonator coupling geff /2π = 0.14 MHz and a resonator decay rate of κ/2π = 0.375 MHz.",
+      "location": "Sec. II.B, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.B, Fig. 3b"
+      ],
+      "summary": "Values fit most of the data but their measurement is not shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "pulsing this channel on and off does not simply lower the time-averaged decay rate; instead, it reorganizes the dissipation spectrum into a structured interference pattern.",
+      "location": "Abstract; Sec. II.C",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Figs. 1b, 1c, 3b"
+      ],
+      "summary": "The fringes appear only with repeated pulses and move with their timing."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "In the continuous case, the spectrum is characterized by a single, relatively broad resonance dip centered at the n = 2 sideband transition",
+      "location": "Sec. II.C, p. 3; Figs. 1b, 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown directly."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Near the center of the spectrum, the interference features are separated by δωm /2π = 1/(2tc ), where tc = τon + τoff is the duration of one on/off block.",
+      "location": "Sec. II.C, p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1b, 1c, 3b"
+      ],
+      "summary": "Measured spacings match 1/(2tc) at several durations."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "At larger detunings, a weaker set of off-center features appears with twice this spacing.",
+      "location": "Sec. II.C, p. 3; Figs. 1b, 3c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Spacing is twice the central one, within a few per cent."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The resulting two-dimensional spectrum shows that both the central interference dips and the weaker detuned features shift systematically with τ.",
+      "location": "Sec. II.C; Fig. 1c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible directly in the map."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "For an initial state |ψ0 ⟩ = |e, 0⟩, the excited-state probability after N on/off blocks Pe (N ) is calculated using the Chebyshev-polynomial representation of powers of a 2 × 2 matrix",
+      "location": "Sec. III.A, Eq. (3); App. A",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Algebra is correct and reproducible."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "δon/off = nωm − ωr − ωq,on/off are corresponding sideband detunings in the on/off segments",
+      "location": "Sec. III.A, p. 4; App. A",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.A versus Sec. III.B, Eq. (4)"
+      ],
+      "summary": "Sign misprint; the calculations use the correct expression."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Thus, the central-dip spacing is set by the cycle time. The single-window coupling and resonator loss primarily determine the envelope, width, and contrast",
+      "location": "Sec. III.B, Eqs. (4)–(6)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Derivation correct and matched by data."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the transfer probability separates into two factors: one describing the response of a single modulation window and one describing interference among the N repeated windows.",
+      "location": "Sec. III.A; App. B, Eqs. (B1)–(B5)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "Correct algebra for the transfer probability."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "reveals a close structural correspondence to N-slit Fraunhofer diffraction, with each on-window acting as a temporal aperture.",
+      "location": "Abstract; Sec. II.D; App. B; Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: App. B",
+        "C-004"
+      ],
+      "summary": "The grating-like factorisation is correct for the transfer probability."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "A Chebyshev-propagator model for the repeated on/off block reproduces the measured spectra",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "A-06"
+      ],
+      "basis": [
+        "paper: Figs. 3b, 3d"
+      ],
+      "summary": "Central fringe positions are reproduced; depths not everywhere, and fitted quantities are unstated."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the same repeated-block model based on Eq. (3) reproduces the emergence and growth of multiple interference dips as the number of on/off blocks is increased.",
+      "location": "Sec. III.A; Fig. 3b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "A-06"
+      ],
+      "basis": [
+        "paper: Fig. 3b, Sec. II.B, Eq. (3)"
+      ],
+      "summary": "The curve labelled N = 3 matches the stated parameters only at N of about 6."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The agreement is also visible in the two-dimensional comparison, where the simulated spectra capture the evolution of the central interference features with pulse duration and modulation detuning.",
+      "location": "Sec. III.A; Figs. 3d, 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The evolution of the fringes is captured."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "showing interference features confined within the single-slit, sinc2 Ωτon/2 envelope (dashed black curves)",
+      "location": "Fig. 3 caption (d)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1c, 3d, 4"
+      ],
+      "summary": "The envelope level is undefined and weak fringes lie outside it."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "these smaller dips are consequence of sharp on/off switching edges (solid red line) which are not captured with the piecewise-constant model (cyan dashed) where we assume smooth switching.",
+      "location": "Fig. 3 caption (c); Sec. III.C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.C, Eqs. (7)–(9)",
+        "C-004"
+      ],
+      "summary": "No edge-rate test; the comparison model already switches instantaneously."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Including the switching-induced loss channels reproduces the positions of both the central and outer dips.",
+      "location": "Sec. III.C, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "Central and positive-side dips agree; far negative outer dips are off by up to 0.28 MHz."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "these resonances can be suppressed by using smoother pulse edges, which reduce the higher-frequency Fourier components generated by abrupt switching.",
+      "location": "Sec. III.C, p. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Sec. III.C"
+      ],
+      "summary": "Asserted without data."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Because the total cycle time (tc = 3τ ) is the same in both cases, the interference dips have the same frequency spacing; the main difference appears in their width and contrast.",
+      "location": "Sec. III.D; Fig. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in the Fig. 4 maps."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "As a result, the (2τ, τ ) sequence produces a narrower envelope, so fewer interference dips fit within the central response, but the longer interaction time makes the visible dips stronger.",
+      "location": "Sec. III.D",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown by Fig. 4 and expected from the pulse length."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Experimental data and simulation of (a) longer-off sequences, (τon , τoff ) = (2τ, τ ), and (b) longer-on sequences, (τon , τoff ) = (τ, 2τ ).",
+      "location": "Fig. 4 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4 schematics, Sec. III.D"
+      ],
+      "summary": "The two ordered pairs in the caption are swapped."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Thus the duty cycle provides a direct control knob over the balance between coherent exchange and phase accumulation, thereby shaping both the contrast and spacing of the interference pattern.",
+      "location": "Sec. III.D",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.D, Eq. (6)"
+      ],
+      "summary": "At fixed block time the duty cycle does not change the spacing."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "By varying the pulse duration and duty cycle, we demonstrate control over the spacing, contrast, and envelope of the dissipation spectrum.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1c, 3d, 4"
+      ],
+      "summary": "The maps show the three kinds of control."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "These results establish pulsed parametric modulation as a direct method for shaping engineered dissipation in superconducting circuits and provide a new control knob for open quantum system dynamics.",
+      "location": "Abstract; Sec. IV",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "E-05"
+      ],
+      "basis": [
+        "paper: Figs. 1–4",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The method is demonstrated; the general idea has uncited precedents."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "opening a route to dynamically reconfigurable many-body dissipative phases, directional photon routing, and non-Hermitian Floquet physics [56] that are inaccessible with static reservoir engineering",
+      "location": "Sec. IV, p. 7",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "Speculative outlook; inaccessibility is not shown."
+    }
+  ]
+}
