@@ -12,9 +12,9 @@ Version read: arXiv:1501.06817v3, published version not opened
 Open copies searched for: OpenAlex listed the arXiv copy.
 
 ## 3. What the source reports
-Edge-contacted encapsulated graphene junctions of order 1 µm or shorter, ballistic.
+Edge-contacted encapsulated graphene junctions up to 1.5 µm long, ballistic.
 
-Supporting quotation: "the graphene has a high quality due to its encapsulation in hexagonal boron nitride"
+Supporting quotation: "relatively large supercurrents are observed over unprecedented long distances of up to 1.5 µm"
 
 ## 4. How the paper uses it
 | Passage in the paper (location) | What the paper says the source shows | Claim ids |

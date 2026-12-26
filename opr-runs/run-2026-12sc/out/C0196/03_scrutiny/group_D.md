@@ -17,7 +17,7 @@
 
 **Claim (verbatim).** "reveals a zero-resistance contour that coincides with the zero-resistance region observed in the four-probe internal voltage, indicating that global switching is constrained by the central region of the device." (Sec. II.2, pp. 4–5)
 
-**Check.** The white regions of Fig. 4a and 4c match. At zero field, however, V34 also leaves zero at that current (Fig. 1f), so the coincidence does not single out the central region. No V34 field map is shown.
+**Check.** The white regions of Fig. 4a and 4c match. At zero field, however, V34 also leaves zero at that current (Fig. 1f), so the coincidence does not single out the central region. That V23 carries most of the first voltage (15 of 18 µV at 0.55 µA) does not show which region limits the current, since both switch together. No V34 field map is shown.
 
 - **Headline:** no
 - **Verdict:** Partially Supported

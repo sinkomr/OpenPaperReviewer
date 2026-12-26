@@ -97,14 +97,14 @@
 
 **Claim (verbatim).** "The associated voltage scale is small (∼8 µV at ∼0.5 µA) and dissipated power is on the order of 10 pW" (Sec. III, p. 5)
 
-**Check.** At 0.50 µA all voltages in Fig. 1d,f are zero. The negative window is 0.58–0.70 µA, where V23 falls from 15 to 8.5 µV. Power: V23·I = 9.7 µV × 0.65 µA = 6 pW; V14·I = 32.7 µV × 0.65 µA = 21 pW. The order of 10 pW holds.
+**Check.** At 0.50 µA all voltages in Fig. 1d,f are zero. The negative window is 0.58–0.70 µA, where V23 falls from 15 to 8.5 µV. Power: V23·I = 9.7 µV × 0.65 µA = 6 pW; V14·I = 32.7 µV × 0.65 µA = 21 pW. The order of 10 pW holds. If 8 µV means the drop in V23 (15 to 8 µV) and ∼0.5 µA the switching current, the sentence is loose rather than wrong.
 
 - **Headline:** no
 - **Verdict:** Partially Supported
 - **Severity:** Minor
 - **Confidence:** High
 - **Basis:** paper: Fig. 1d
-- **Would settle it:** Correct the current to about 0.6–0.7 µA and name the voltage.
+- **Would settle it:** Correct the current to about 0.65–0.8 µA and name the voltage, or say that 8 µV is the size of the drop in V23.
 - **Summary:** At 0.5 µA V23 is zero; 8 µV belongs to 0.65–0.8 µA.
 
 ## Group A summary

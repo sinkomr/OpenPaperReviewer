@@ -18,7 +18,7 @@
 
 **Claim (verbatim).** "The monolayer graphene normal region, with its long mean free path, can support substantial supercurrent in such large devices [29, 30]." (Sec. I, p. 1)
 
-**Check.** Borzenets et al. measure junctions up to 2 µm [C-004]; Calado et al. shorter ones [C-005]. They support micron-scale supercurrent, not "such large devices" as 6 µm, which the present data show themselves.
+**Check.** Borzenets et al. measure junctions up to 2 µm [C-004]; Calado et al. up to 1.5 µm [C-005]. They support micron-scale supercurrent, not "such large devices" as 6 µm, which the present data show themselves.
 
 - **Headline:** no
 - **Verdict:** Partially Supported

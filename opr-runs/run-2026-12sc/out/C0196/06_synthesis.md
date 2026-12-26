@@ -16,7 +16,7 @@ This is an AI-assisted review. It assesses the paper's claims and evidence, not 
 
 ## 1. Summary
 
-The paper reports a six-terminal graphene Hall bar with superconducting contacts (3 µm × 6 µm) in which the voltage between the two inner probes falls with rising current just after switching: a negative differential longitudinal resistance (NDLR). That observation is well established, by ac and dc data and against gate, temperature and field. A resistor-and-junction network reproduces it, and the review's own reimplementation confirms that the non-neighbour normal conductances are what make it appear. The account of which regions switch when is not right as written: the paper's own Fig. 1(e,f) shows the drain-side 3–4 region resistive from the first switching current, where the text and model say it stays superconducting. The NDLR also appears in the model with no non-neighbour Josephson coupling, although such coupling improves the fit. Data for the control devices and the other five devices are not available.
+The paper reports a six-terminal graphene Hall bar with superconducting contacts (3 µm × 6 µm) in which the voltage between the two inner probes falls with rising current just after switching: a negative differential longitudinal resistance (NDLR). That observation is well established, by ac and dc data and against gate, temperature and field. A resistor-and-junction network reproduces it, and the review's own reimplementation confirms that the non-neighbour normal conductances are what make it appear. The account of which regions switch when is not right as written: the paper's own Fig. 1(e,f) shows the drain-side 3–4 region resistive from the first switching current, where the text and model say it stays superconducting. The model favours non-neighbour Josephson coupling, but does not reproduce the measured switching order. Data for the control devices and the other five devices are not available.
 
 **In plain language.** A small graphene chip with several superconducting contacts shows an unusual effect: pushing more current through it makes one internal voltage go down. The effect is real in the data. The explanation is broadly plausible but its detailed step-by-step picture disagrees with one of the measured voltages. Some supporting experiments are mentioned but not shown.
 
@@ -25,7 +25,8 @@ The paper reports a six-terminal graphene Hall bar with superconducting contacts
 - A multiterminal graphene junction carrying supercurrent across 6 µm with sequential switching of its regions (A-01, A-02, E-05).
 - A pronounced NDLR in the inner four-probe voltage and none in the 1–4 voltage, seen in dV/dI and dc V (A-03, A-04, A-07), on both doping sides and smoothly with density (B-02, B-04).
 - The NDLR onset follows the source-side (1–2) switching, at zero field and against field (D-03, D-04; A-05 in part).
-- In an RSJ network the non-neighbour normal conductances redistribute current and produce the NDLR; a strictly neighbour-only network does not (C-08, C-10, C-11).
+- An RSJ network reproduces the NDLR qualitatively (C-05).
+- In that network the non-neighbour normal conductances redistribute current and produce the NDLR; a strictly neighbour-only network does not (C-08, C-10, C-11).
 - A conductance matrix whose largest element is 1–4 and smallest 2–3 and 5–6, as expected for near-ballistic transport (C-02, C-03).
 - No interference period matching the full device area (D-01).
 
@@ -41,7 +42,7 @@ None.
 
 #### I-1: The drain-side region is resistive where the text says it is superconducting (C-07, D-10, D-02)
 
-In Fig. 1(d,f) the voltages V23, V34 and V14 leave zero together at 0.53–0.54 µA. V34 is 2.0, 3.1 and 7.3 µV at 0.54, 0.55 and 0.59 µA, while V12 stays near zero until about 0.58 µA; V12+V23+V34 equals V14 within 1 µV. The text says that just above the first switching current the junctions near both ends remain superconducting, and that V12 and V34 remain zero. That is the behaviour of the symmetric model, not of the device. It also removes the argument that the inner zero-resistance boundary reflects the central region alone. The measured order is 2–3 with 3–4, then 1–2.
+In Fig. 1(d,f) the voltages V23, V34 and V14 leave zero together at 0.53–0.54 µA. V34 is 2.3, 3.1 and 7.3 µV at 0.54, 0.55 and 0.59 µA, while V12 stays near zero until about 0.58 µA; From 0.55 µA up, V12+V23+V34 equals V14 within 0.3 µV. The text says that just above the first switching current the junctions near both ends remain superconducting, and that V12 and V34 remain zero. That is the behaviour of the symmetric model, not of the device. It also removes the argument that the inner zero-resistance boundary reflects the central region alone. The measured order is 2–3 with 3–4, then 1–2.
 
 ![Voltages against bias current near switching](figures/fig1_switching_order.png)
 
@@ -49,11 +50,11 @@ In Fig. 1(d,f) the voltages V23, V34 and V14 leave zero together at 0.53–0.54 
 
 Resolution: an asymmetric network compared with all four voltages, and a V34 field map.
 
-#### I-2: What the model shows about nonlocal Josephson coupling is narrower than the abstract says (C-05, C-06, C-04)
+#### I-2: What the model shows about nonlocal Josephson coupling is narrower than the abstract says (C-06, C-04)
 
-The reimplementation reproduces the paper's simulated curves. It also shows: between first switching and about 0.6 µA the model forces V23 = V14, while the data differ by up to 8 µV; the model's high-bias dV14 is 0.080 kΩ against 0.057 measured; with all non-neighbour critical currents set to zero the NDLR persists; including them lowers the rms error (3.5 µV for the caption values, 2.2 µV for a better set, 5.9 µV for the best local-only set found); and quite different critical-current sets fit, so individual couplings are not determined. Established: non-neighbour supercurrents improve an RSJ description. Not established: that they are needed for the NDLR, that the modelled switching sequence is the real one, or that every pair of terminals is Josephson coupled. The paper itself says a complete quantitative model is missing (Sec. III); the abstract does not.
+The reimplementation reproduces the sign and position of the simulated NDLR, so that claim stands as a qualitative one (C-05). It also shows: between first switching and about 0.6 µA the model forces V23 = V14, while the data differ by up to about 10 µV; the model's high-bias dV14 is 0.080 kΩ against 0.057 measured; with non-neighbour critical currents set to zero, the best-fitting networks lose V23 altogether above 0.62 µA, unlike the data, and fit worse (rms 5.9 against 3.5 µV); yet quite different critical-current sets fit (one reaches 2.2 µV), so individual couplings are not determined. Established: non-neighbour supercurrents improve an RSJ description. Not established: that the modelled switching sequence is the real one, or that every pair of terminals is Josephson coupled. The paper says a complete quantitative model is missing (Sec. III); the abstract's statement that nonlocal Josephson coupling determines the sequence does not carry that limit.
 
-Resolution: show fits with and without non-neighbour couplings on all voltages, or measure supercurrent between chosen non-adjacent pairs.
+Resolution: fit all four voltages with an asymmetric network, or measure supercurrent between chosen non-adjacent pairs.
 
 #### I-3: Controls and replication are described but not shown (C-13, C-14, C-15, B-10)
 
@@ -109,7 +110,7 @@ Transport data are presented with both ac and dc voltages and are internally con
 | A-03: pronounced NDLR in the four-probe response | established |
 | A-04: none in two-terminal measurements | established |
 | C-04: nonlocal coupling between all pairs | established in part |
-| C-05: network reproduces the NDLR | established in part |
+| C-05: network reproduces the NDLR | established (qualitatively) |
 | C-06: nonlocal Josephson coupling determines switching sequence | established in part |
 | C-08: nonlocal normal conductance redistributes current | established |
 | D-03: NDLR follows source-side switching | established |
@@ -143,10 +144,10 @@ Transport data are presented with both ac and dc voltages and are internally con
 | C-02 | the strongest conduction channel corresponds to nonlocal coupling betw… | 1 | Supported |  | Medium |
 | C-03 | This is consistent with a predominantly ballistic transport picture, i… | 1 | Supported |  | Medium |
 | C-04 | We show that this enlarged structure supports nonlocal coupling betwee… | 2 | Partially Supported | Major | Medium |
-| C-05 | We reproduce the NDLR response with a network containing the interplay… | 2 | Partially Supported | Major | High |
+| C-05 | We reproduce the NDLR response with a network containing the interplay… | 2 | Supported |  | High |
 | C-06 | nonlocal Josephson coupling, which determines the switching sequence o… | 2 | Partially Supported | Major | Medium |
 | C-07 | Just above Isw , the central junction along the 2–3 link switches to a… | 2 | Contradicted | Major | High |
-| C-08 | nonlocal normal-state conductance, which redistributes current after d… | 2 | Supported |  | High |
+| C-08 | nonlocal normal-state conductance, which redistributes current after d… | 2 | Supported |  | Medium |
 | C-09 | This additional switching redistributes the current away from the 2–3 … | 2 | Partially Supported | Minor | Medium |
 | C-10 | the NDLR is inconsistent with a nearest-neighbor-only connectivity mod… | 2 | Supported |  | Medium |
 | C-11 | The simulations qualitatively reproduce the essential experimental fea… | 1 | Supported |  | High |
@@ -192,6 +193,7 @@ Transport data are presented with both ac and dc voltages and are internally con
 
 - The supplementary information was not available (not in the PDF, no arXiv ancillary files; no published version found).
 - Cited sources were read as arXiv copies; published versions were not opened. References not listed in Appendix B were checked for record only; [25] was not found by the lookup and [46] has no identifier.
+- The test that removes nonlocal conductances from the model is crude (no refit), and the local-only parameter grid is coarse.
 - Values from line plots come from vector paths; map values from embedded images and colour bars.
 - The network calculation is the review's own, uses conductances read from line widths, omits noise, capacitance and heating, and its parameter search does not guarantee a global optimum.
 - No raw data or code are available.

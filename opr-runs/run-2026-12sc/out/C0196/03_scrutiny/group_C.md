@@ -54,39 +54,38 @@
 - **Would settle it:** Measure a zero-resistance state or current–phase dependence between individual non-adjacent pairs, with the others floating.
 - **Summary:** Normal-state coupling between all pairs is shown; Josephson coupling between all pairs is not.
 
-### C-05: The sign and position of the NDLR are reproduced; the voltages around 
+### C-05: The NDLR response is reproduced, qualitatively
 
 **Claim (verbatim).** "We reproduce the NDLR response with a network containing the interplay between two distinct forms of nonlocality" (Abstract)
 
-**Check.** A reimplementation of Fig. 3b with the caption's Ic and conductances folded from Fig. 3a reproduces the paper's simulated curves (negative dip near 0.61 µA, dV14 ≈ 0.08 kΩ at 1.15 µA), so the model result is sound. Against the data: (i) between first switching and about 0.6 µA the model has V34 = V12 = 0 and hence V23 = V14, while measured V34 is 3–7 µV and V14 exceeds V23 by up to 8 µV; (ii) the model switches 1–2 and 3–4 together; (iii) its high-bias dV14 is 0.080 kΩ against 0.057 measured; (iv) the four critical-current values were fitted. The paper calls the agreement qualitative in Sec. II.1, and states that a complete quantitative model is missing. The abstract does not carry that limit. P-8.
+**Check.** A reimplementation of Fig. 3b with the caption's Ic and conductances folded from Fig. 3a gives the zero-voltage state, a negative dV23/dI14 near 0.61 µA and dV14/dI14 ≈ 0.08 kΩ at 1.15 µA, as in Fig. 3c (the dip's depth depends on the current step). The claim is about the NDLR response, and the paper calls the agreement qualitative (Sec. II.1, p. 4) and says a complete quantitative model is missing (Sec. III, pp. 5–6). Other voltages are not reproduced: below about 0.6 µA the model has V34 = V12 = 0, while measured V14 exceeds V23 by up to about 10 µV, and its high-bias dV14 is 0.080 kΩ against 0.057 measured. These bear on the switching sequence, counted under C-06 and C-07. P-8.
 
 - **Headline:** yes
-- **Verdict:** Partially Supported
-- **Severity:** Major
+- **Verdict:** Supported
+- **Severity:** none
 - **Confidence:** High
-- **Basis:** paper: Fig. 3c; Fig. 1d,f
-- **Would settle it:** Fit all four measured voltages with an asymmetric network and report residuals.
-- **Summary:** The sign and position of the NDLR are reproduced; the voltages around it are not.
+- **Basis:** paper: Fig. 3c; Sec. II.1, p. 4
+- **Summary:** The network reproduces the sign and position of the NDLR, qualitatively; other voltages differ (see C-06, C-07).
 
-### C-06: Non-neighbour couplings improve the fit, but the NDLR does not require
+### C-06: Non-neighbour couplings are favoured; the modelled sequence is not the measured one
 
 **Claim (verbatim).** "nonlocal Josephson coupling, which determines the switching sequence of the superconducting network" (Abstract)
 
-**Check.** Two tests with the reimplemented model (parameters and method in 05_methods.md, Topic 3). (1) With Ic13 = Ic24 = Ic14 = 0 and the nonlocal conductances kept, Ic12 = Ic34 = 480 nA and Ic23 = 460 nA still give a negative dV23/dI14, so non-neighbour Josephson coupling is not needed for the NDLR. (2) That local-only network fits V14, V23, V12 worse (rms 5.9 µV) than the paper's values (3.5 µV), so non-neighbour couplings are favoured quantitatively within this model class. The sequence in the paper's model (2–3, then 1–2 and 3–4 together) is not the measured one (2–3 with 3–4, then 1–2). The narrower statement established is that including non-neighbour supercurrents improves an RSJ description.
+**Check.** (1) With Ic13 = Ic24 = Ic14 = 0 and the nonlocal conductances kept, the model can still give a negative dV23/dI14, but in the best-fitting sets V23 then falls to zero above 0.62 µA, against 8–13 µV measured. A coarse grid found sets keeping V23 finite only with a weak dip and about twice the measured voltage (05_methods.md, Topic 3). So the model supports a role for non-neighbour supercurrents (rms 3.5 µV with the caption values, 5.9 µV for the best local-only set). (2) The modelled sequence (2–3, then 1–2 and 3–4 together) is not the measured one (2–3 with 3–4, then 1–2). (3) Quite different Ic sets fit (C-12). Established: an RSJ description needs more than neighbour couplings here; not that the modelled couplings set the device's sequence.
 
 - **Headline:** yes
 - **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 1f; Fig. 3b,c
-- **Would settle it:** Show the best local-only and best nonlocal fits side by side, or measure supercurrent between non-adjacent pairs directly.
-- **Summary:** Non-neighbour couplings improve the fit, but the NDLR does not require them and the modelled sequence differs from the measured one.
+- **Would settle it:** An asymmetric model that reproduces the measured switching order, or supercurrent measured between non-adjacent pairs.
+- **Summary:** Non-neighbour supercurrents improve the model, but its switching sequence differs from the measured one.
 
 ### C-07: Measured V34 is finite from the first switching current
 
 **Claim (verbatim).** "Just above Isw , the central junction along the 2–3 link switches to a finite-voltage state, while the junctions near the left and right ends remain superconducting." (Sec. II.1, p. 4)
 
-**Check.** This describes the model, but is written about the device. In Fig. 1f V34 leaves zero at 0.53 µA together with V23 and reaches 2.0 µV at 0.54, 3.1 µV at 0.55 and 7.3 µV at 0.59 µA; dV34/dI14 is 0.07–0.12 kΩ there (Fig. 1e). V12 stays near zero until about 0.58 µA, and the sum V12+V23+V34 matches V14 within 1 µV, so the 3–4 voltage is not a reading error. The right-end region is therefore resistive.
+**Check.** This describes the model, but is written about the device. In Fig. 1f V34 leaves zero at 0.53 µA together with V23 and reaches 2.3 µV at 0.54, 3.1 µV at 0.55 and 7.3 µV at 0.59 µA; dV34/dI14 is 0.07–0.12 kΩ there (Fig. 1e). V12 stays near zero until about 0.58 µA, and from 0.55 µA up V12+V23+V34 matches V14 within 0.3 µV, so the 3–4 voltage is not a reading error. One end region is therefore resistive, whichever of the two trace labels is taken.
 
 - **Headline:** no
 - **Verdict:** Contradicted
@@ -100,12 +99,12 @@
 
 **Claim (verbatim).** "nonlocal normal-state conductance, which redistributes current after different regions switch." (Abstract)
 
-**Check.** With only neighbouring conductances (G12, G23, G34) the reimplemented model shows no negative dV23/dI14, with either the paper's Ic or local Ic only; restoring the nonlocal conductances restores it. The measured back-bending sets in when the 1–2 region switches, as this picture requires. The evidence is a model, not a direct current map.
+**Check.** With only neighbouring conductances (G12, G23, G34) the reimplemented model shows no negative dV23/dI14, with either the paper's Ic or local Ic only; restoring the nonlocal conductances restores it. The test is crude: removing conductances without refitting also raises the resistance many-fold. The measured back-bending sets in when the 1–2 region switches, as this picture requires. The evidence is a model, not a direct current map.
 
 - **Headline:** yes
 - **Verdict:** Supported
 - **Severity:** none
-- **Confidence:** High
+- **Confidence:** Medium
 - **Basis:** paper: Fig. 3b,d
 - **Summary:** Removing the nonlocal conductances removes the NDLR in the model.
 
@@ -127,7 +126,7 @@
 
 **Claim (verbatim).** "the NDLR is inconsistent with a nearest-neighbor-only connectivity model, in which each junction switches independently and transport is governed only by the superconducting phase differences of neighboring leads." (Sec. II, p. 2)
 
-**Check.** The paper shows no such simulation. The reimplementation with neighbouring Ic and neighbouring conductances only gives no negative dV23/dI14, so the statement holds for a network that is neighbour-only in both. It does not extend to Josephson coupling alone (C-06).
+**Check.** The paper shows no such simulation. The reimplementation with neighbouring Ic and neighbouring conductances only gives no negative dV23/dI14, so the statement holds for a network that is neighbour-only in both. With nonlocal conductances kept, neighbour-only Ic can give a negative slope, but in the best fits V23 then vanishes, unlike the data (C-06).
 
 - **Headline:** no
 - **Verdict:** Supported
@@ -208,6 +207,6 @@
 
 ## Group C summary
 
-- Verdicts: 5 Supported, 5 Partially Supported, 0 Unsupported, 1 Contradicted, 4 Cannot Evaluate
+- Verdicts: 6 Supported, 4 Partially Supported, 0 Unsupported, 1 Contradicted, 4 Cannot Evaluate
 - Claims that other groups depend on: C-05, C-07
 - Registry changes made in this phase: none
