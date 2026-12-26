@@ -1,0 +1,782 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "With rolling velocities v ≲ 20 µm/s, the particle Reynolds number is Re = ρw va/η ≲ 10−4 and thus, inertia is negligible",
+      "location": "Sec. II.D, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Arithmetic holds."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The magnetic field was ∼10 mT for f ≤ 20 Hz and ∼15 mT for 20 < f ≤ 40 Hz, ensuring synchronous rotation in this frequency range.",
+      "location": "Sec. II.C, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Constant far-field ξ from 5 to 40 Hz is consistent with synchronous rotation."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "It has been shown that the effect of the RPY tensor upon these spherical beads approximates well the effect of higher-order contributions upon the solid body",
+      "location": "Sec. II.F, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.F",
+        "C-006"
+      ],
+      "summary": "Cited work validates a rigid, constrained multiblob, not this spring model."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "To simulate the experimental system, we used a homemade Stokesian Dynamics [27] code written in CUDA/C++.",
+      "location": "Sec. II.F, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.D and II.F",
+        "C-002"
+      ],
+      "summary": "Simulated obstacles are about 16 µm high against 11.5 µm in experiment."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The numerical data underlying the figures in the main text and Supplementary Information are openly available in the Zenodo repository",
+      "location": "Data availability, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Data availability",
+        "C-009"
+      ],
+      "summary": "The cited Zenodo DOI was not registered on the review date."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "It then moves away from the obstacle and relaxes to a larger quasi-steady separation, which we define as the scattering distance rsc",
+      "location": "Sec. III.A, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a,c"
+      ],
+      "summary": "Trajectories and r(φ) show the plateau."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "For t > 0, ξ(t) becomes transiently negative, indicating a brief reversal of the particle motion",
+      "location": "Sec. III.A, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Negative excursion is visible in Fig. 2b."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The minimum distance, rmin, depends only weakly on f",
+      "location": "Sec. III.A, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S2"
+      ],
+      "summary": "rmin rises 45% over the range: weaker than rsc, not absent."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the scattering distance, rsc, increases systematically",
+      "location": "Sec. III.A, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c,d"
+      ],
+      "summary": "The overall increase is clear."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "leading to a scattering distance that increases as rsc ∼ f 1/2",
+      "location": "Abstract; Sec. IV; Fig. 2d",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 2c,d"
+      ],
+      "summary": "The data are compatible with 1/2 but do not single it out."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "for each prescribed height, data at different frequencies collapse onto a single curve",
+      "location": "Sec. III.A, p. 5, Fig. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3, Fig. S2"
+      ],
+      "summary": "Approximate collapse; normalisation is inconsistent with experiment."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "rmin is set by the particle height and obstacle geometry alone",
+      "location": "Sec. III.A, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 3, Fig. S2"
+      ],
+      "summary": "True for fixed-height Stokes flow; not shown for the experiment."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "which generates a vertical lift that competes with the frequency-independent buoyant weight",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.A, Fig. S1",
+        "C-002"
+      ],
+      "summary": "Lift appears in one simulation; no experimental height or force balance."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "finite obstacle height breaks the vertical symmetry of the rotational flow, generating a hydrodynamic lift",
+      "location": "Abstract; Sec. III.A; Sec. IV, p. 8",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. III.A, Fig. 4c",
+        "C-002"
+      ],
+      "summary": "No obstacle-height variation supports the finite-height cause."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "producing a vertical hydrodynamic lift that is absent in the large-obstacle limit",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I",
+        "C-002"
+      ],
+      "summary": "No data here show it; the preprint of the cited work does not state it."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "However, such lift occurs only at short distances",
+      "location": "Sec. III.A, p. 5",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.A",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "Cited preprints do not show it, and no estimate is given."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The resulting vertical displacement weakens the hydrodynamic coupling with the substrate, leading to a scattering distance that increases",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. III.A, Fig. S1",
+        "C-002"
+      ],
+      "summary": "The causal chain is not measured in experiment."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The square-root scaling follows directly from the lift scaling linearly with f and decaying as r−2",
+      "location": "Sec. III.A, p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eqs. 3–5"
+      ],
+      "summary": "The implication is correct; the r⁻² premise is an unvalidated choice."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "directly showing the particle moving away from the obstacle while rising above the substrate before escaping",
+      "location": "Sec. III.A, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1"
+      ],
+      "summary": "Fig. S1 shows what is described."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "For much larger obstacles, this asymmetry is suppressed, consistent with the stable hydrodynamic trapping reported previously",
+      "location": "Sec. III.A, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. III.A",
+        "C-001"
+      ],
+      "summary": "Asserted; ref. 21 does not address vertical asymmetry."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "the particle becomes hydrodynamically trapped at a well-defined orbit radius, escaping only through thermal fluctuations",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Ref. 21 says trapped rollers do not orbit; they sit at a point in the wake."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "At low frequencies, the particle penetrates the lattice, whereas at higher frequencies it is scattered and slides along the lattice edge.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a,b"
+      ],
+      "summary": "Shown directly by trajectories and the state diagram."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "When this distance becomes sufficiently large relative to the spacing between neighboring obstacles, the lattice edge acts as a hydrodynamic barrier that prevents penetration.",
+      "location": "Abstract; Sec. III.B",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 2d, 4b"
+      ],
+      "summary": "The criterion matches all four brackets within errors."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The transition shifts to higher frequencies as lp increases, in agreement with the predicted scaling f ∗ ∼ lp2 .",
+      "location": "Sec. III.B, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "Data allow lp² but equally or better a straight line, which is what is drawn."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The steady-state distance d (Fig. 4c) increases with f for all lattice spacings, following the same scaling d ∼ f 1/2",
+      "location": "Sec. III.B, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Figs. 4c, S3"
+      ],
+      "summary": "Exponent 1/2 is not established for the two widest lattices."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The same scaling is observed for a continuous wall, for which d is larger than for the obstacle lattices at the same frequency.",
+      "location": "Sec. III.B, p. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4c, S3e"
+      ],
+      "summary": "Visible in Fig. 4c."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "as also reproduced by numerical simulations (see Movie SM3)",
+      "location": "Sec. III.B, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Movie SM3"
+      ],
+      "summary": "Qualitative reproduction is visible in the movie."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "particles of the same size but different densities can therefore exhibit different values of rsc",
+      "location": "Sec. III.B, p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Sec. III.B",
+        "C-002"
+      ],
+      "summary": "Untested prediction from an unvalidated scaling."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the particle enters a sustained sliding state at a nearly constant distance d from the lattice edge",
+      "location": "Sec. III.C, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5c, 6b–d, Movies SM4, SM5"
+      ],
+      "summary": "Movies and trajectories show sustained sliding."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the obstacle-induced pressure arrests penetration without suppressing the tangential component of the rolling motion",
+      "location": "Sec. III.C, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2b, 5b, S4b, Movies SM4, SM5"
+      ],
+      "summary": "Sliding is far slower than the projected free speed at high f."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "we find that d increases and vsc decreases with θ",
+      "location": "Sec. III.C, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S4a,b"
+      ],
+      "summary": "Speed trend holds; d trend is not monotonic everywhere."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "For large obstacle spacings, vsc increases with f , whereas for the densest lattice (lp = 6 µm) it increases at low frequencies and then saturates",
+      "location": "Sec. III.C, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "Trends visible for lp 6, 8 and 11."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The distribution shifts to larger d and broadens with increasing frequency",
+      "location": "Fig. 5 caption; Sec. III.C",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a,c"
+      ],
+      "summary": "5 Hz is bimodal and widths are not monotonic."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "producing a non-monotonic dependence of the sliding velocity on particle–edge separation",
+      "location": "Sec. IV, p. 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5d, 6a"
+      ],
+      "summary": "Clear in two lattices; weaker for the densest."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "Together with the non-monotonic dependence of vsc on d, this provides an explanation for the saturation of the sliding velocity at high frequencies.",
+      "location": "Sec. III.C, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05",
+        "E-06"
+      ],
+      "basis": [
+        "paper: Figs. 5b, 5c, 5d, 6a"
+      ],
+      "summary": "Saturation follows qualitatively; Figs. 5b and 5d disagree at low frequency."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "As lp increases, the angular modulation becomes more pronounced",
+      "location": "Sec. III.C, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6e–g"
+      ],
+      "summary": "Clear at 14 µm; 6 and 11 µm are alike."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "The velocity maximum shifts to larger d as lp increases",
+      "location": "Sec. III.C, p. 7, Fig. 6a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6a"
+      ],
+      "summary": "Order of maxima is visible."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "the particle in a denser lattice is pushed beyond the maximum, whereas in a more open lattice it is not",
+      "location": "Sec. III.C, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-09"
+      ],
+      "basis": [
+        "paper: Figs. 5a, 6a"
+      ],
+      "summary": "Holds for 14 µm, not for 11 µm."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Particles sliding together move faster than an isolated particle across the full frequency range examined",
+      "location": "Sec. III.D, p. 7, Fig. 7a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7a"
+      ],
+      "summary": "Not resolved at 5 Hz."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The same boundary also supports collective sliding, with hydrodynamically coupled particles moving faster than isolated rollers.",
+      "location": "Sec. IV, p. 8; Sec. III.D",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Sec. II.C, Fig. 7"
+      ],
+      "summary": "Speed-up grows with frequency at fixed field, as hydrodynamic coupling predicts."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "their steady distance d from the lattice edge remains comparable to that of an isolated particle within experimental uncertainty",
+      "location": "Sec. III.D, p. 7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7b"
+      ],
+      "summary": "Same order, but a flatter trend than for single rollers."
+    }
+  ]
+}
