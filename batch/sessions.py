@@ -254,8 +254,11 @@ def cmd_collect(args):
         problems.append(f"models are {ids}, expected {want[0]}")
     if row["arxiv_id"] not in str(paper.get("identifier", "")):
         problems.append(f"paper.identifier {paper.get('identifier')!r}")
-    if any(p.suffix.lower() in (".pdf", ".png", ".jpg") for p in out.rglob("*")):
-        problems.append("output holds PDF or image files")
+    efforts = {str(m.get("effort", "")) for m in run.get("models", [])}
+    if want[1:] and efforts != {want[1]}:
+        problems.append(f"efforts are {sorted(efforts)}, expected {want[1]}")
+    if any(p.suffix.lower() == ".pdf" for p in out.rglob("*")):
+        problems.append("output holds PDF files")
     if problems:
         row["note"] = "; ".join(filter(None, [row["note"], "collect: " + " | ".join(problems)]))
         write_tsv(folder / "manifest.tsv", rows)

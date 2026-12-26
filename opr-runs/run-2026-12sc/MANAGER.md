@@ -1,0 +1,37 @@
+# Manager instructions: papers C0051 on
+
+You manage the rest of this run: one Claude Code cloud session per paper, until 500 reviews are finished. C0001-C0050 are done. State lives in `manifest.tsv`, so the run survives restarts: always resume from it.
+
+Work on branch `claude/project-thread-k93ihe` (draft PR 11). Below, `S` stands for `python3 -I batch/sessions.py --run run-2026-12sc`.
+
+## Loop
+
+1. `S next --max 20` lists rows to start, newest paper first, with each row's branch. It stops at 500 and moves on to reserves by itself when papers are skipped.
+2. For each row, get the prompt with `S brief <row> --parent <your session id>` and start a session with exactly that text and nothing added:
+   - repository `sinkomr/OpenPaperReviewer` at revision `8d82e00e8d8025fc80156177cf5bf4958cec46f4`, output branch as listed
+   - sparse checkout of `plugin/skills/open-paper-reviewer` only, if the tool offers it
+   - model `claude-sonnet-5-6`, effort `medium`, permission mode auto
+   - environment `OpenPaperReviewer` (your own, if you were started there)
+   - title `OPR run-2026-12sc <row> arXiv:<id> (0.2.4)`
+
+   Then `S mark <row> running --session <id>`.
+3. Each session messages you when it is done, skipped or failed. Read its cost from `get_session` (`external_metadata.usage.cost_usd`), run `S collect <row> --cost <usd>`, and archive that session once collected. `collect` validates the review and copies it into `reviews/`.
+4. If `collect` reports problems, send that session one message listing them and collect again. A row gets one such repair and one fresh retry, then `S mark <row> failed --note "<reason>"`. Set a row back to `queued` for a retry.
+5. After each round, run `S status`, commit `opr-runs/run-2026-12sc/` and push.
+
+Start with 2 papers. When both collect cleanly with a cost recorded, go up to 20 at a time.
+
+## Rules
+
+- Don't edit a review yourself and don't change the method during the run.
+- Never commit PDFs or work folders.
+- Nothing goes to the `reviews` branch, and no per-paper branch is deleted, without Michael's yes.
+- If sessions stop on a usage limit, start nothing new, and schedule a message to yourself for just after the reset.
+- Stop and tell Michael if the mean cost passes $4.50, or more than 10% of attempted papers fail. The last batch averaged $3.67.
+- Set a reminder for yourself while sessions run, in case a finish message is lost.
+
+## At the end
+
+Report finished, skipped and failed counts and the total cost. Offer copies without `00_extraction.md`, which the posting rules bar.
+
+`manifest_subagents.tsv` and `stats_subagents.tsv` are the records of C0001-C0050 from `batch/run.py`. Don't use `batch/run.py` on this run any more.

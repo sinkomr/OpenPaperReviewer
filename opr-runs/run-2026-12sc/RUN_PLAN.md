@@ -1,5 +1,7 @@
 # run-2026-12sc: 500 experimental superconductor papers
 
+**From C0051 on, follow [MANAGER.md](MANAGER.md)**: one cloud session per paper, chosen by Michael on 2026-12-26 so that cost is recorded per paper and reviewers see only their own brief. Where it differs from the text below, MANAGER.md wins.
+
 - **Papers:** `candidates.tsv`, newest first by first submission date (500 main, 112 reserve). Superconducting materials and devices; no theory, and no quantum algorithm or processor papers.
 - **Method:** OpenPaperReviewer 0.2.4, commit 8d82e00e.
 - **Reviewer model:** claude-sonnet-5-6 at medium effort, for Phases 0 to 6 and for a separate Phase 7 agent.
