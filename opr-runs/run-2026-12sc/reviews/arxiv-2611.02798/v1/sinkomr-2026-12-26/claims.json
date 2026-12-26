@@ -1,0 +1,622 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "It consists of N = 825 Al/Al2O3/Al junctions in series … The resistance of the array in the normal state is RN ≈ 8.96 MΩ",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "paper: Fig. 2"
+      ],
+      "summary": "Arithmetic and gap-voltage scale agree."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The Josephson energy EJ/kB ≈ 0.684 K (EJ ≈ 59 µeV) was then estimated using the Ambegaokar-Baratoff formula",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "Recomputed value agrees."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Coulomb blockade thermometry [19] at T ≈ 4.2 K was used to estimate the charging energy EC/kB ≈ 0.226 K (EC ≈ 20 µeV).",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "No data or uncertainty for a parameter the theory depends on exponentially."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "a more accurate estimate relying on the dispersion of the energy levels in a Cooper pair box [20] yields λ/kB ≈ 23 mK (λ ≈ 2.0 µeV)",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03"
+      ],
+      "basis": [
+        "paper: p. 2, Eq. (1)"
+      ],
+      "summary": "Consistent with Eq. (1) given the inputs."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "we estimate the stray capacitance along the lines of Refs. [21, 22] and find Cg ≈ 50 aF",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "paper: Fig. 1",
+        "C-001"
+      ],
+      "summary": "Order-of-magnitude estimate, too coarse to test agreement at the 30 % level."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "These numbers yield EJ/Eg ≈ 0.04, clearly placing the array deep in the insulating regime.",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-05"
+      ],
+      "basis": [
+        "paper: p. 1, 2"
+      ],
+      "summary": "Robust to the uncertainty of Cg."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Current-voltage characteristics do not reveal any critical current and instead display the presence of threshold voltage and finite activation energy, consistent with the Coulomb blockade.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "The blockade and its thermal lifting are visible in the data."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We attribute these oscillations to Josephson junctions switching one by one into their normal state, each time the voltage increases by ∼ 2∆Al/e [9, 23–25].",
+      "location": "p. 1–2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001"
+      ],
+      "summary": "Period matches twice the gap voltage."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "we find a clear evidence of the Coulomb blockade of the current across the array, with the threshold voltage in the range of ∼ 60 − 90 µV",
+      "location": "p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "Visible directly in the I–V curve."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We find that the temperature dependence is well described by the Arrhenius law, I(V) ∝ exp[−E(V)/kBT]",
+      "location": "p. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "paper: Fig. S1"
+      ],
+      "summary": "Activation is evident, but one Arrhenius law with one energy is not established at all biases."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the activation energy of the current E(V) is a decreasing function of bias V",
+      "location": "p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(c)",
+        "paper: Fig. S1"
+      ],
+      "summary": "The trend survives refitting."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The corresponding activation energy is E0/kB ≈ 0.48 K (E0 ≈ 42 µeV).",
+      "location": "p. 2, V ≈ 10 µV",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "paper: Fig. S1(a)"
+      ],
+      "summary": "Right order, but method-dependent at about the 25 % level; needs an uncertainty."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "we refine its experimentally found value by extrapolating E(V) to E → 0 leading to Vth ≈ 87 µV.",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 3(c)",
+        "paper: Fig. 4",
+        "paper: Fig. S1"
+      ],
+      "summary": "87 µV depends on the fit scale and the assumed straight line."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Replacement C → C⋆ results in an exponentially small soliton energy, ∼ e√(λ/Cg), and suppressed values of threshold voltage and activation energy.",
+      "location": "p. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1)",
+        "C-005"
+      ],
+      "summary": "Follows from the cited quantum capacitance."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "A stationary value q(0) may thus be found if the bias is below the threshold: Vth = 2√(λ/Cg).",
+      "location": "p. 3, Eq. (9)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eqs. (4)–(9)"
+      ],
+      "summary": "Derivation checked."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The activation energy is then identified as the difference between maximal and minima energies (11) evaluated at two solutions q(0) of Eq. (8)",
+      "location": "p. 4, Eqs. (11), (12)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Eqs. (10)–(12)"
+      ],
+      "summary": "Algebra reproduced."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "one then deduces that the maximal voltage at which a stationary charge displacement field is created in the array is reduced from Vth = 2√(λ/Cg) to Ṽth = √(2λ/Cg)",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Eqs. (13)–(16)"
+      ],
+      "summary": "Algebra consistent within the stated model."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The clean limit theory for charge-2e solitons comes close to explaining the experiment but overestimates the threshold voltage and activation energy by a factor of 2 ÷ 4.",
+      "location": "p. 6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03",
+        "B-06",
+        "B-07"
+      ],
+      "basis": [
+        "paper: pp. 4, 6"
+      ],
+      "summary": "The upper factor is nearer 5 than 4; \"close\" is generous."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The latter value is much closer to the one found in the experiment, E(0)/eVth ≈ 0.6.",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "B-07"
+      ],
+      "basis": [
+        "paper: p. 2, Fig. 3(c)"
+      ],
+      "summary": "The paper's own numbers give 0.5."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Random displacement charges, a rather ubiquitous kind of disorder, “softens” the energy gap … That could have explained a reduced threshold bias for a short array, but not for a relatively long one studied in our experiment.",
+      "location": "p. 1; p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Length scaling of the disordered threshold is established."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "yielding an average threshold voltage Vth ≈ 382 µV with the quoted array’s parameters. However, we uncover a substantial width of the threshold distribution function",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "paper: ref. [27]",
+        "C-003"
+      ],
+      "summary": "Prefactors rest on unpublished work."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We may conjecture that in case disorder is present, the current measurement setup would preferentially select the “distribution tail” configurations corresponding to a lower threshold.",
+      "location": "p. 4–5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: p. 4–5"
+      ],
+      "summary": "No evidence, and the required tail is very far out."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "excess quasiparticles in the leads, which are inevitably present under the conditions of the experiment, i.e. with bare superconducting aluminum leads without quasiparticle traps [31].",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007",
+        "C-004"
+      ],
+      "summary": "Presence of some excess quasiparticles is well established."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "we find that the inter-soliton distance exceeds their size at at temperatures below 200 mK – a necessary condition for Eq. (15) to hold.",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "The paper's own formula gives about 160 mK."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We explain it by strong quantum fluctuations of charge associated with a large value of Josephson energy, EJ ≫ EC, where EC is the charging energy associated with the inter-island capacitance.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "B-07",
+        "A-03"
+      ],
+      "basis": [
+        "paper: p. 2, 4–5",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Accounts for part of the reduction; the baseline and the rest rest on further assumptions."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Comparison between the data and theory points to an exponential (in parameter EJ/EC) suppression of the threshold.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "B-07"
+      ],
+      "basis": [
+        "paper: pp. 2–5",
+        "paper: abstract",
+        "C-002"
+      ],
+      "summary": "One device cannot show an exponential dependence."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We achieve a quantitative agreement with theory by accounting for charge-e solitons associated with the quasiparticles entering the array from its leads.",
+      "location": "Abstract; p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "B-07",
+        "B-06",
+        "A-03",
+        "A-05"
+      ],
+      "basis": [
+        "paper: pp. 4–6",
+        "paper: Fig. 4",
+        "C-002"
+      ],
+      "summary": "Closer than charge 2e, but 30–40 % high with unquantified inputs and neglected disorder."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This scenario however underestimates the current below threshold in comparison with the experiment.",
+      "location": "Abstract; p. 5–6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "C-004"
+      ],
+      "summary": "Reproduced; the gap is three orders of magnitude."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Therefore, we attribute the blockaded transport to the propagation of charge solitons along the array.",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-06",
+        "B-07"
+      ],
+      "basis": [
+        "paper: p. 6",
+        "C-001"
+      ],
+      "summary": "Standard and consistent with the energy scales."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "In this work, we uncover the culprit behind this problem: a large value of the Josephson energy EJ compared to the charging energy EC",
+      "location": "p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 1",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The mechanism was already stated in the cited literature."
+    }
+  ]
+}
