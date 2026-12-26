@@ -1,0 +1,673 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We experimentally demonstrate a balanced architecture that ... by spatially separating the amplified signal from the output pump and generated idler",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 5",
+        "C-004"
+      ],
+      "summary": "Signal, pump and idler are measurably routed to different ports, at roughly -14 dB image and -21 dB pump leakage."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "doubles the instantaneous image-rejected bandwidth available to a 3WM TWPA",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Sec. 3.2"
+      ],
+      "summary": "Within 1.8-3.2 GHz the computed gain is about 1.7x, at about -14 dB typical leakage, not a measured doubling."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Thus, while the amplified signal fields remain in phase between the two TWPAs, both the pump and the generated idler are in anti-phase.",
+      "location": "Sec. 2.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 6-17"
+      ],
+      "summary": "Follows from the idler phase relation and the 180-degree hybrid matrix."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "so that the gain measured at the signal port is, ideally, equal to the gain of either constituent TWPA",
+      "location": "Sec. 2.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eqs. 18-20"
+      ],
+      "summary": "Coherent recombination recovers the split power for identical arms and ideal hybrids."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the same expression applies to the in-phase component after interchanging the desired and isolated output ports",
+      "location": "Sec. 2.3, Eqs. 21-25",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eqs. 21-25"
+      ],
+      "summary": "The small-error result (eta^2 + epsilon^2)/4 follows from Eq. 24."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "this results in an expected 𝑅𝑖 = 1 (0 dB) at 𝜔 𝑑 = 𝜔 𝑝 /2, exactly as is seen in our experimental results in Figure 7",
+      "location": "App. 6.4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 7"
+      ],
+      "summary": "A spike near 0 dB appears at 2.375 GHz as derived."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "These devices individually show approximately 17 dB of gain, with at least 15 dB gain spanning an octave from 1.5–3.2 GHz",
+      "location": "Sec. 3.1, Fig. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "Mean gain is 17-18 dB, but ripple troughs fall to about 12 dB, so \"at least 15 dB\" holds only for a smoothed value."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "with a nearly identical gain profile for the two devices excluding variations in the standing-wave ripple",
+      "location": "Sec. 3.1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "The two gain envelopes overlap across 1-3.5 GHz."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "we therefore define the working range for this balanced TWPA from 1.8–3.2 GHz",
+      "location": "Sec. 3.2, Fig. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "At the 1.8 GHz edge the bare hybrids already leak about -11 dB, well above the -20 dB the text cites."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Therefore, we do not anticipate the image or pump rejection ratio to exceed this level even with a pair of perfectly identical TWPAs",
+      "location": "Sec. 3.2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Sec. 3.3"
+      ],
+      "summary": "A useful estimate, not a bound: errors can cancel, the floor varies with frequency, and the quoted pump rejection is past -20 dB."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "we can estimate that the phase imbalance in the two TWPAs is below 35◦ at these frequencies",
+      "location": "Sec. 3.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Eq. 25"
+      ],
+      "summary": "With all leakage assigned to phase, -14 dB gives 23 degrees, inside the 35 degree bound."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "This translates to about 0.05% difference in electrical length between the two TWPAs used in this experiment.",
+      "location": "App. 6.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. 6.2, Fig. 6 and Eq. 35"
+      ],
+      "summary": "An inductance ratio of 0.9995 gives a 0.025% length difference, since phase velocity goes as L^-1/2."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "we estimate that the average normal-state sheet resistance of the superconducting film varied by about 0.05% between the two TWPAs",
+      "location": "Sec. 4.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: App. 6.2, Fig. 6, Eq. 36",
+        "C-009"
+      ],
+      "summary": "Fig. 6 fixes only the product of inductance mismatch and I*^2, and does not isolate sheet resistance from Tc or geometry."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "we demonstrate approximately 20 dB of signal gain across nearly an octave of bandwidth",
+      "location": "Abstract; Sec. 3.3; Sec. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Fig. 4 averages 19 dB over 1.8-3.2 GHz (0.83 octave), with ripple between about 15 and 25 dB."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "together with pump rejection below –20 dB",
+      "location": "Abstract; Sec. 3.3, Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 shows 21 dB between the ports at 4.75 GHz in one setting."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "and an average image rejection of approximately –15 dB over the operating band",
+      "location": "Abstract; Secs. 3.3, 5; Fig. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 7"
+      ],
+      "summary": "Fig. 4 averages about -14 dB, but it does not match the trace Fig. 7 labels as idler image rejection, which peaks about 1 dB higher."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "We see that the idler rejection ratio averages at the –15 dB level, closely corresponding to the imbalance measured in the bare back-to-back hybrid configuration shown in Figure 3",
+      "location": "Sec. 3.3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. 4",
+        "paper: Sec. 4.1"
+      ],
+      "summary": "The bare-hybrid trace is -17 to -23 dB over 2.0-3.2 GHz; -15 dB corresponds to the with-TWPA trace."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "resulting in the imbalance shown in Figure 3 and limiting our image rejection ratio to the –15 dB level",
+      "location": "Sec. 4.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 3, 6",
+        "paper: Sec. 4.2, Eq. 34"
+      ],
+      "summary": "Fig. 3 supports arm mismatch as the main limit, but the hybrid share and film versus wiring are not separated by any test."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This is an expected result corresponding to the point where the 3WM signal and idler are at the same frequency",
+      "location": "Sec. 3.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: App. 6.4",
+        "paper: Fig. 4"
+      ],
+      "summary": "The single spike sits at half the pump frequency."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The leaked pump power to the signal output port is thus well below the saturation power of a typical cryogenic HEMT",
+      "location": "Sec. 3.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. 3.3, Fig. 5"
+      ],
+      "summary": "No gain budget or HEMT saturation value is given; the \"25 dB below\" figure has no described basis."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The directly transmitted signal scales as cos(𝛿/2), whereas the first reflected contribution scales as cos(3𝛿/2), the second as cos(5𝛿/2), and so on.",
+      "location": "Sec. 4.2, Eqs. 26-34",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eqs. 26-34"
+      ],
+      "summary": "The series and its sum-port and difference-port forms follow, for equal round-trip coefficients."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "even small imbalances in the relative phase of the two arms, 𝛿, would result in suppression of the gain ripple",
+      "location": "Sec. 4.2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Eq. 33"
+      ],
+      "summary": "Suppression exists but is second order in delta: at most 16% of the first round-trip amplitude at 23 degrees."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "we see a reduction in gain ripple compared to the individual TWPA case in the 2.4–3 GHz regime",
+      "location": "Sec. 4.2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4"
+      ],
+      "summary": "Balanced ripple in 2.4-3.0 GHz is about 3-4 dB peak-to-peak against 4-6 dB for the single devices."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "This explains the results of Figure 4 ... This occurs primarily in the frequency range at which the imbalance of the two TWPAs starts to increase, as shown in Figure 3.",
+      "location": "Sec. 4.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Eq. 33",
+        "paper: Figs. 3, 4"
+      ],
+      "summary": "The predicted suppression for the delta present is too small to explain the reduction, which also appears where the imbalance is lowest."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "there is a possible trade-off between optimising for very high levels of idler rejection or, alternatively, leaving small imbalances and benefiting from the slightly reduced gain ripple",
+      "location": "Sec. 4.2; Sec. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Eqs. 25, 33"
+      ],
+      "summary": "The trade exists in the model, but small imbalances buy very little ripple reduction for a first-order cost in leakage power."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "This provides a practical means of separating the signal from the idler and pump without sacrificing the original gain-bandwidth performance of TWPAs.",
+      "location": "Sec. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. 3.2",
+        "paper: Figs. 2, 4, 7"
+      ],
+      "summary": "Gain is kept, but the usable band shrinks from 1.5-3.2 to 1.8-3.2 GHz with these hybrids."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "These results establish balanced TWPAs as a practical approach to broadband parametric amplification",
+      "location": "Abstract; Sec. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "C-01",
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Secs. 3-5",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "A proof of port separation in one device pair is shown; noise, compression, stability and repeatability are not measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "These results establish the balanced TWPA as a practical route towards broadband, low-noise parametric amplification",
+      "location": "Sec. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: whole paper, no noise measurement",
+        "C-005"
+      ],
+      "summary": "No noise quantity is measured or modelled for the balanced device."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "enabling improved contamination free bandwidth and eliminating the need for complex filtering",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 4, 5"
+      ],
+      "summary": "Filtering demands are relaxed, but with pump at -21 dB and image near -14 dB (worst about -4 dB) neither is removed."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "maintaining good pump and idler rejection levels across an approximately 2:1 bandwidth",
+      "location": "Sec. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 4, 5"
+      ],
+      "summary": "The band is 1.78:1, and pump rejection was measured at one frequency only."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "TWPAs exploiting either the nonlinear inductance of a superconducting transmission line or the current response of Josephson junctions have demonstrated broad gain bandwidths",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "Established by the literature, for example the first NbTiN travelling-wave amplifier."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The approach proposed in Ref. [16] places two nominally identical TWPAs in parallel between a pair of hybrid couplers",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "Ref [16] proposes exactly this, including the DC-3WM 180-degree-hybrid form."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "placing the two TWPAs immediately adjacent to one another on a wafer, ensuring that any variation in superconducting film properties is identical for the two devices",
+      "location": "Sec. 4.1",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "C-007",
+        "paper: App. 6.2"
+      ],
+      "summary": "Proximity should reduce gradient mismatch; \"identical\" is not shown, and ref [34] maps wafer-scale variation rather than neighbouring devices."
+    }
+  ]
+}
