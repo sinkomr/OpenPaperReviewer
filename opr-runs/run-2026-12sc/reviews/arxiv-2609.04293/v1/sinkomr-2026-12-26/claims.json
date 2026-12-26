@@ -1,0 +1,680 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "In the CERN version-II geometry, the separation between these modes was below 1 MHz [25]",
+      "location": "Sec. II, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "An opened source gives 0.64 MHz for the CERN version-II geometry."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The closest quadrupole-dipole separation is increased to 10.6 MHz, exceeding the 6 MHz requirement",
+      "location": "Sec. II, p. 3; Table I",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Table I, Table II",
+        "C-001"
+      ],
+      "summary": "Holds as a simulated design value; the authors' earlier paper gives 8.5 MHz for the same dimensions, which should be explained."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The optimized geometry satisfies the RF design requirements in Table I.",
+      "location": "Sec. II, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Table I values meet the stated requirements."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the JLab design supports four usable quadrupole modes at 400, 806, 1221, and 1640 MHz",
+      "location": "Sec. II, p. 3; abstract; conclusions",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 13, FIG 14"
+      ],
+      "summary": "Data are shown at all four frequencies."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The lower values of the second and fourth quadrupole modes are attributed to additional RF loss at the middle flange",
+      "location": "Sec. III A, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5, FIG 2"
+      ],
+      "summary": "The attribution is plausible from the field maps but not quantified."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Bpk,max decreases approximately as Rs^(-1/2). The results show that low-Rs samples can be measured to substantially higher fields",
+      "location": "Sec. III B, pp. 6–7; Eq. 5; FIG 9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Direct algebra from the calorimetric relation."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the thermal conductivity of the Cu substrate is approximately 10–25 times higher than that of Nb … Therefore, the Nb substrate requires a larger DC heater power than the Cu-based sample",
+      "location": "Sec. III B, p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7 (stated conductivities) with FIG 9 and FIG 19 (Cu-based sample needs less power)"
+      ],
+      "summary": "Higher substrate conductivity would raise the heater power needed, so it cannot explain the lower power of the Cu-based sample."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Cernox B provided an independent temperature readback and agreed with Cernox A at the millikelvin level",
+      "location": "Sec. III B, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6"
+      ],
+      "summary": "Asserted without data."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "After this adjustment, the relative uncertainty in Qk for the 2nd mode was reduced from approximately 45% to approximately 12%",
+      "location": "Sec. IV B, p. 12; FIG 16",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 16",
+        "C-005"
+      ],
+      "summary": "The calculated values are as stated, on a standard uncertainty model."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "a moderate reduction of the resonator effective Q0 does not directly affect the extracted sample surface resistance",
+      "location": "Sec. IV B, p. 12",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 2–3"
+      ],
+      "summary": "Follows from the calorimetric definition of Rs."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Commissioning measurements on bulk Nb and Nb3Sn-Ta-Cu samples validated the system response over a broad range of frequency, temperature, and RF field.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 13, FIG 14, Sec. III",
+        "C-007"
+      ],
+      "summary": "Operation is shown, but there is no reference comparison and two P1 datasets differ by up to about 50%."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The highest field reached was 60 mT at 400 MHz and 4 K",
+      "location": "Sec. III B, p. 7; FIG 11; abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 11",
+        "C-009"
+      ],
+      "summary": "The point is plotted and the conversion is right."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The maximum accessible Bpk was limited by the heater-power-budget boundary described in FIG 9, rather than by quench.",
+      "location": "Sec. III B, p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: FIG 9, FIG 11"
+      ],
+      "summary": "The highest-field point is consistent with the heater budget."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The lowest measured Rs was approximately 15 nΩ at 400 MHz and 1.8 K.",
+      "location": "Sec. III B, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 12"
+      ],
+      "summary": "The figure's lowest point is about 11 nΩ, not 15 nΩ."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The measured Rs increases rapidly at 4.0-5.5 K, particularly at the lower-frequency modes.",
+      "location": "Sec. III B, p. 8; FIG 14",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 14"
+      ],
+      "summary": "Matches the plotted data."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Compared with the Nb sample, the Nb3Sn-Ta-Cu sample exhibits lower Bpk,max (~25 mT) due to its smaller available heater-power budget.",
+      "location": "Sec. III B, p. 8; FIG 13",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: FIG 9, FIG 13"
+      ],
+      "summary": "P1 fields stop near the heater budget."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The commissioned system operates from 1.8 K to near the superconducting transition temperature of the sample",
+      "location": "Abstract; Table V",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 12, FIG 14, p. 9"
+      ],
+      "summary": "Data reach 9 K, roughly half of Tc for Nb3Sn and nothing above 4.75 K for Nb."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The approximately linear behavior over the selected fitting ranges supports the Arrhenius approximation used in Eq. (7).",
+      "location": "Sec. III C, p. 9; FIG 15",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 15"
+      ],
+      "summary": "The plotted data are approximately linear."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "For the bulk-Nb sample JN1, the extracted Δ/kB values are 16.0, 18.5, and 16.4 K at 400, 806, and 1221 MHz … giving a three-frequency mean of 17.0 K.",
+      "location": "Sec. III C, p. 9; Table III",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 12, FIG 15a, Table III",
+        "C-003"
+      ],
+      "summary": "A free-R0 refit of the plotted data reproduces the values."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The corresponding values obtained from the single-cell cavities ML-02 and RDT-5 are 19.2 and 18.3 K, respectively",
+      "location": "Sec. III C, p. 9 (cavities cited to [32], p. 8)",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "paper: p. 8"
+      ],
+      "summary": "The cited paper does not report these gaps or the cavity ML-02."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the extracted Δ/kB values are 39.9, 35.5, 34.2, and 39.3 K … The QPR mean is close to this expected range",
+      "location": "Sec. III C, p. 9; Table III",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 14, FIG 15b, Table III",
+        "C-004"
+      ],
+      "summary": "Compatible with Nb3Sn, but the data fitted are not those shown and the precision is overstated."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Because P1 and TE1NS001 were produced by different coating processes on different substrates … the observed difference is reasonable.",
+      "location": "Sec. III C, p. 9",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: p. 9"
+      ],
+      "summary": "The judgement is too loose to test."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The consistency of the QPR-extracted energy-gap values across frequencies for both Nb and Nb3Sn also supports the approximately f^2 dependence of RBCS",
+      "location": "Sec. III C, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Eq. 6, FIG 15"
+      ],
+      "summary": "Slopes are insensitive to the f² factor, and P1 at 400 MHz is offset from the other modes."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The fit uncertainty of each extracted energy-gap parameter was obtained from the standard error of the Arrhenius-fit slope. The experimental uncertainty was propagated from the measured Rs uncertainty",
+      "location": "Sec. III C, p. 9; Table III",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table III, FIG 12, FIG 15"
+      ],
+      "summary": "R0 uncertainty is omitted and the quoted errors are smaller than the frequency-to-frequency spread."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "analyzed … to extract the effective superconducting energy gap and provide an additional validation of the measured surface resistance.",
+      "location": "Sec. III B–C, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Eq. 6, FIG 15"
+      ],
+      "summary": "A gap is blind to the absolute calibration of Rs."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "The extracted superconducting energy-gap parameters are consistent with the reported values for Nb and Nb3Sn, as well as with those obtained from single-cell cavity measurements.",
+      "location": "Abstract; conclusions",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-03",
+        "D-04",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Table III, FIG 14, FIG 15",
+        "C-002",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Gaps have the right size, but the comparison is coarse and its inputs are partly undocumented."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The combined relative standard uncertainties are 8.3% for Bpk",
+      "location": "Abstract; Sec. IV C, Eq. 19",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: FIG 11, FIG 16, Eq. 19"
+      ],
+      "summary": "Holds at most for the adjusted couplers; plotted Nb bars reach about 11% (400 MHz) and 21% (806 MHz), and c2 is omitted."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "and below 18% for Rs when r = PDC2/PDC1 < 0.9.",
+      "location": "Abstract; Sec. IV C, Eq. 24; FIG 18",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: FIG 9, 11–13, Eq. 24",
+        "C-007"
+      ],
+      "summary": "True only for one configuration and a partial budget; presented data exceed it and do not follow Eq. 24."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the ill-conditioned region with r > 0.9 corresponds primarily to … approximately 5–10 mT. In this region, the resulting error bars of the extracted Rs are typically greater than 30%.",
+      "location": "Sec. IV C, p. 13",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 11, FIG 13"
+      ],
+      "summary": "The plotted low-field bars are mostly 13–22%, not above 30% (only the JN1 806 MHz ones are about 42%)."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "For the measurement ranges used in this work, their voltage and current readout resolutions are sufficiently fine … and therefore do not limit the thermal-power detectability.",
+      "location": "Sec. V, p. 13",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 13"
+      ],
+      "summary": "Digit resolution is ample."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "for the sample assemblies evaluated in this work, Cu-based samples provide better thermal-power resolution than the conservative Nb-based limit.",
+      "location": "Sec. V, p. 14; FIG 19",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: FIG 19"
+      ],
+      "summary": "Matches the computed curves for these two assemblies."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The worst-case Bpk resolution at the 95% confidence level is approximately 1.35 mT",
+      "location": "Abstract; Sec. V, p. 16",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: pp. 15–16"
+      ],
+      "summary": "The inputs of the number are not stated."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "the Rs resolution is below 1 nΩ at 10 mT and 2 K.",
+      "location": "Abstract; FIG 20; conclusions",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Eqs. 24, 27–31, FIG 9, FIG 19, FIG 20",
+        "C-006"
+      ],
+      "summary": "The paper's 95% definition gives about 4–6 nΩ with its stated DC uncertainties; the plotted value is a calculated readout step."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "The Jefferson Lab QPR is the first North American implementation of a quadrupole resonator system.",
+      "location": "Sec. I, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "A priority claim that cannot be checked from the material."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "These results establish the JLab QPR as a calibrated, multi-frequency platform with quantified measurement uncertainty for SRF material characterization.",
+      "location": "Abstract; conclusions",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-01",
+        "E-02"
+      ],
+      "depends_on": [
+        "A-04",
+        "C-01",
+        "E-01",
+        "E-02",
+        "E-07"
+      ],
+      "basis": [
+        "paper: Sec. III, IV, V",
+        "C-007"
+      ],
+      "summary": "The platform works; its calibration accuracy and uncertainty are not yet established."
+    }
+  ]
+}

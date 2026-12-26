@@ -1,0 +1,95 @@
+"""TM010-like mode of a cylinder (R) with an off-axis conducting rod (a), offset d."""
+import numpy as np
+R, a, L = 0.0515, 0.015, 0.220          # m, from the paper (diameters 103 mm, 30 mm; height 220 mm)
+c, mu0 = 299792458.0, 4e-7*np.pi
+tau, wt = np.polynomial.legendre.leggauss(80)
+th, wth = (tau+1)*np.pi/2, wt*np.pi/2
+tt, wtt = np.polynomial.legendre.leggauss(200)
+T = (tt+1)*5.0; wT = wtt*5.0              # t in [0,10] for the Y_m tail
+
+def JY(M, x):
+    x = np.atleast_1d(x).astype(float)
+    J = np.zeros((M+1, x.size)); Y = np.zeros_like(J)
+    s = np.sin(th)
+    sh = np.sinh(T)
+    for m in range(M+1):
+        arg = m*th[None, :] - x[:, None]*s[None, :]
+        J[m] = (np.cos(arg) @ wth)/np.pi
+        e = np.exp(m*T[None, :] - x[:, None]*sh[None, :]) + (-1)**m*np.exp(-m*T[None, :] - x[:, None]*sh[None, :])
+        Y[m] = (np.sin(-arg) @ wth)/np.pi - (e @ wT)/np.pi
+    return J, Y
+
+M = 10
+def basis(k, r, ang):
+    J, Y = JY(M, k*r); Ja, Ya = JY(M, k*a)
+    B = (J*Ya - Y*Ja)                     # vanishes on the rod
+    B = B*np.cos(np.arange(M+1)[:, None]*ang[None, :])
+    return B.T
+
+def outer_points(d, n=60):
+    # outer wall circle centred at (-d,0) in rod coordinates, upper half (mirror symmetry)
+    p = (np.arange(n)+0.5)*np.pi/n
+    x, y = -d + R*np.cos(p), R*np.sin(p)
+    return np.hypot(x, y), np.arctan2(y, x), p
+
+rng = np.random.default_rng(1)
+def sigma(k, d):
+    rb, ab, _ = outer_points(d)
+    q = rng.random((4000, 2))
+    x = -d + R*(2*q[:, 0]-1); y = R*q[:, 1]
+    keep = ((x+d)**2+y**2 < R*R) & (np.hypot(x, y) > a)
+    ri, ai = np.hypot(x[keep], y[keep])[:80], np.arctan2(y[keep], x[keep])[:80]
+    A = np.vstack([basis(k, rb, ab), basis(k, ri, ai)])
+    scale = np.linalg.norm(A, axis=0); A = A/scale
+    Q, Rr = np.linalg.qr(A)
+    U, S, Vt = np.linalg.svd(Q[:len(rb)])
+    coef = np.linalg.solve(Rr, Vt[-1])/scale
+    return S[-1], coef
+
+def first_mode(d):
+    ks = np.linspace(55, 90, 141)
+    vals = []
+    for k in ks:
+        rng.bit_generator.state = np.random.default_rng(1).bit_generator.state
+        vals.append(sigma(k, d)[0])
+    vals = np.array(vals)
+    mins = [i for i in range(1, len(ks)-1) if vals[i] < vals[i-1] and vals[i] < vals[i+1] and vals[i] < 0.1]
+    i = mins[0]
+    lo, hi = ks[i-1], ks[i+1]
+    f = lambda k: (rng.bit_generator.__setattr__('state', np.random.default_rng(1).bit_generator.state), sigma(k, d)[0])[1]
+    for _ in range(45):
+        m1, m2 = lo+(hi-lo)*0.382, lo+(hi-lo)*0.618
+        if f(m1) < f(m2): hi = m2
+        else: lo = m1
+    k = (lo+hi)/2
+    rng.bit_generator.state = np.random.default_rng(1).bit_generator.state
+    s, coef = sigma(k, d)
+    return k, s, coef
+
+def quantities(d):
+    k, s, coef = first_mode(d)
+    # area integrals on a polar grid about the rod centre, half plane
+    na, nr = 90, 60
+    ang = (np.arange(na)+0.5)*np.pi/na
+    rmax = -d*np.cos(ang) + np.sqrt(R*R - (d*np.sin(ang))**2)
+    g, w = np.polynomial.legendre.leggauss(nr)
+    I1 = I2 = 0.0
+    for j in range(na):
+        r = a + (rmax[j]-a)*(g+1)/2; wr = w*(rmax[j]-a)/2
+        u = basis(k, r, np.full(nr, ang[j])) @ coef
+        I1 += 2*np.sum(u*r*wr)*np.pi/na; I2 += 2*np.sum(u*u*r*wr)*np.pi/na
+    area = np.pi*(R*R-a*a)
+    # wall integral of (du/dn)^2 on the outer circle and on the rod
+    h = 1e-6
+    rb, ab, p = outer_points(d, 180)
+    x, y = -d+R*np.cos(p), R*np.sin(p)
+    def u_xy(x, y): return basis(k, np.hypot(x, y), np.arctan2(y, x)) @ coef
+    dn = (u_xy(x, y) - u_xy(x-h*np.cos(p), y-h*np.sin(p)))/h
+    wall = 2*np.sum(dn**2)*R*np.pi/180
+    q = (np.arange(180)+0.5)*np.pi/180
+    dnr = u_xy((a+h)*np.cos(q), (a+h)*np.sin(q))/h
+    wall += 2*np.sum(dnr**2)*a*np.pi/180
+    f = k*c/(2*np.pi)
+    G = 2*np.pi*f*mu0*L*k*k*I2/(L*wall + 2*k*k*I2)
+    C = I1**2/(area*I2)
+    return f, G, C, s, area*L
