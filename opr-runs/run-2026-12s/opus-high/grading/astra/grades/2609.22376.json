@@ -1,0 +1,1030 @@
+{
+  "paper": "2609.22376v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The paper gives too little information about the pixelwise Rietveld refinements to assess the experimental reference maps.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "A-05"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Notes unquantified reference adequacy while accepting the mean fits"
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Only questions reproducibility of mean Rwp"
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Mentions reference adequacy without identifying a missing protocol"
+      },
+      "D": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Notes lack of further refinement details while accepting the mean fits"
+      },
+      "E": {
+        "claims": [
+          "A-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Section 3.1 describes TOPAS fits to the two mean patterns with Rwp of 13.6% and 28.1%. As E points out, those residuals do not establish how phases were selected, constrained or normalized in individual pixels or how uncertain the reference values are, particularly for weak phases.",
+      "evidence": "pp. 6–7, §§2.6–3.1 and Fig. 4, pp. 9–11, §§3.2–3.3 and Figs. 7–9",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I2",
+      "issue": "Figure 6 reports the same R² and an untenable 0.1% RMSE for every battery scale factor.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Identifies the inconsistent metrics at Minor"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "All four panels contain individual residuals large enough to rule out 0.1% RMSE on the plotted scale for the stated test size. A and D overstate what different scatter alone proves about equal rounded R² values, but even a conservative count of separated graphite marks gives too much squared error for 0.943 under the usual definition.",
+      "evidence": "p. 5, §2.5, p. 7, §3.1, p. 8, Fig. 6, all four titles and axes",
+      "checked_figure": true,
+      "recomputed": "With n = 2,000 and RMSE = 0.001, SSE = 2,000 × 0.001² = 0.002 and max |residual| ≤ √0.002 = 0.0447. Examples (target, prediction) include LCO (0.33,0.69), graphite (0.20,0.79), Al (0.22,0.78) and Cu (0.98,0.66). Even one 0.30 residual implies RMSE ≥ 0.30/√2,000 = 0.0067 = 0.67%. In the native graphite panel (496 × 344 plot pixels), greedily taking orange pixels in decreasing |x−y| order at least 8 pixels apart in either coordinate (dots about 4 pixels wide) gives 668 locations. Allowing 0.03 uncertainty per residual gives Σmax(|x−y|−0.03,0)² ≈ 32.4. For 2,000 targets in [0,1], SST ≤ 2,000/4 = 500, hence R² ≲ 1−32.4/500 = 0.935."
+    },
+    {
+      "issue_id": "I3",
+      "issue": "The synthetic battery predictions do not show exceptional linear fidelity for every phase even apart from the incorrect scores.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Uses scatter to question scores only"
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Uses scatter to question scores only"
+      },
+      "C": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags graphite spread and Al plateau at Minor"
+      },
+      "E": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions exceptional fidelity at Minor"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 6 shows a much wider graphite cloud than for Cu or LCO, with large errors even at high targets, and a horizontal band of Al predictions near 0.82. C, D and E identify the phase dependence correctly, though the Al band is a partial plateau with points above it.",
+      "evidence": "pp. 7–8, §3.1 and Fig. 6, graphite and Al panels",
+      "checked_figure": true,
+      "recomputed": "At Al target ≈ 1, the band at ≈ 0.82 falls short by ≈ 0.18, or 18% of full scale."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "Figure 5 does not establish reliable retention of subtle composition signals in the presence of hardware noise.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions subtle sensitivity and noise loss at Minor"
+      },
+      "C": {
+        "claims": [
+          "B-03",
+          "D-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions sensitivity in simulations and the LSM rim at Minor"
+      },
+      "D": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes missing noiseless comparison at Minor"
+      },
+      "E": {
+        "claims": [
+          "C-04",
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Minor",
+      "reason": "The weight head has no intensity bypass, so the trends in Fig. 5 demonstrate useful information after hardware execution. None of the panels isolates trace phases, closely overlapping signatures or the loss relative to noiseless features, and the high-concentration LSM rim in Fig. 7 is a weak test of subtlety.",
+      "evidence": "pp. 3–4, Figs. 2–3, pp. 7–10, §3.1, Fig. 5 and §3.2, Fig. 7",
+      "checked_figure": true,
+      "recomputed": "Reported errors span 6.2–9.9 wt percentage points. The first panel, labelled LCO instead of LSM, also implies σ(target) = 9.9/√(1−0.963) ≈ 51.5 > 50 for targets in [0,100] under conventional R², so the exact numbers need caution."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "Unexplained matching phase masks compromise the use of spatial agreement as independent evidence of phase localization.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Accepts layer geometry without checking masks"
+      },
+      "B": {
+        "claims": [
+          "D-01",
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Accepts alignment without checking masks"
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Treats matching support as evidence against bleed-through"
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Does not question the phase outlines"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "At the displayed precision the zero patterns coincide separately for each phase, even inside the specimen, whereas §2.5 describes masked pixels and Fig. 3 gives softmax and linear outputs without a phase-selection step. B correctly asks what determines these outlines, although identical display masks cannot establish that Rietveld labels were fed to the model.",
+      "evidence": "pp. 3–6, §2.1, Fig. 3 and §2.5, pp. 10–11, Figs. 7–9, top two rows",
+      "checked_figure": true,
+      "recomputed": "Count of positions where exactly one row is above the color scale minimum = 0 for each of 3 + 4 + 4 phase pairs in the sampled regions. In Fig. 8 the four reference supports contain ≈ 7,330, 8,424, 2,931 and 3,995 pixels, so they are distinct from a single common specimen mask."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "The SOFC prediction largely loses the YSZ enrichment that distinguishes the thin electrolyte from the anode.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "C-01 accepts the domains"
+      },
+      "B": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-01 accepts the electrolyte region"
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-02 accepts domains based in part on totals"
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-01 accepts the electrolyte region"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The upper YSZ panel has a distinct brighter band just inside the perimeter, especially along the bottom, while the middle panel has much weaker contrast there. B correctly distinguishes this local loss from the good recovery of channels and the LSM rim accepted by A, C, D and E.",
+      "evidence": "pp. 8–10, §3.2, Fig. 7, central column and NiO comparison",
+      "checked_figure": true,
+      "recomputed": "Using 147 × 147 grid center (73,73), median YSZ at radii 60–<61 and 65–<66 pixels rises from ≈ 43.5 to 52.9 wt% in Rietveld but changes from ≈ 45.9 to 44.3 in HQNN. Beyond radius 58, only ≈ 367/964 = 38% of reference pixels above 50 wt% remain above it."
+    },
+    {
+      "issue_id": "I7",
+      "issue": "The battery maps show LCO and graphite in some of the same pixels despite the claim of no spatial overlap.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Accepts the spiral without testing overlap"
+      },
+      "B": {
+        "claims": [
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "E-02 accepts sharp boundaries"
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Accepts spiral geometry without testing overlap"
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Accepts spiral geometry without testing overlap"
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "B is right about overlap at the map resolution, but §2.6.2 gives a 20 μm horizontal beam and 10 μm steps before downsampling, so mixed boundary pixels are unsurprising. The winding layers are still distinct, and neither physical intermixing nor the origin of the matching boundaries follows from the overlap.",
+      "evidence": "p. 6, §2.6.2, p. 9, §3.3, p. 10, Fig. 8, LCO and graphite",
+      "checked_figure": true,
+      "recomputed": "1,511/15,160 ≈ 10.0% of sampled pixels with any displayed phase show both LCO and graphite in each row. Even requiring both above 10 wt% gives ≈ 1,487 reference and 1,271 HQNN pixels."
+    },
+    {
+      "issue_id": "I8",
+      "issue": "The battery electrode weight-fraction errors do not stay well below 5% throughout the bulk.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags the tail at Minor"
+      },
+      "D": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Quantifies large bulk tails at Minor"
+      },
+      "E": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Reports small medians and large tails at Minor"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 8 gives small overall medians in part because thousands of single-phase pixels are at 100 wt% in both rows, while large tails persist after excluding phase edges. B's mixed-pixel medians check out, but its word ‘only’ is too strong for individual pixels, and A's ‘nearly half’ depends on the interior definition as D's smaller estimates illustrate.",
+      "evidence": "pp. 9–10, §3.3 and Fig. 8, columns 1–2",
+      "checked_figure": true,
+      "recomputed": "On LCO and graphite supports, median relative errors ≈ 3.5% and 3.9%. Requiring the same phase at all four nearest neighbors gives 2,042/5,062 ≈ 40% and 2,364/5,562 ≈ 43% above 5%, with 883/5,062 ≈ 17% and 1,858/5,562 ≈ 33% above 10%. Mixed medians ≈ 9% and 21%, yet ≈ 1,082/4,432 and 474/4,589 mixed pixels are below 5%."
+    },
+    {
+      "issue_id": "I9",
+      "issue": "The metallic current collectors show substantial weight-fraction discrepancies that the text calls minor and localized.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Discusses mixed electrodes and foil scale factors separately"
+      },
+      "C": {
+        "claims": [
+          "E-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Quantifies metal weight errors at Minor"
+      },
+      "E": {
+        "claims": [
+          "D-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 8 shows elevated relative errors throughout the thin Al and Cu bands, even though their positions generally agree, and A also correctly notes discrepancies away from edges. C's comparison of Al to a constant is reasonable for median relative error but too categorical across metrics.",
+      "evidence": "pp. 9–10, §3.3 and Fig. 8, columns 3–4 and bottom row",
+      "checked_figure": true,
+      "recomputed": "Median displayed errors ≈ 28% (Al) and 17% (Cu), with ≈ 1,391/2,931 = 47% and 1,192/3,995 = 30% above 30%. For Al the constant reference median gives ≈ 29% median relative error versus ≈ 28% for HQNN, but HQNN reduces squared error by ≈ 15% versus the mean."
+    },
+    {
+      "issue_id": "I10",
+      "issue": "The battery weight maps do not establish robust recovery across all four phases or identify how overlapping phase signals are separated.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Does not assess the four-phase interference inference"
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Does not assess the four-phase interference inference"
+      },
+      "C": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags weak Al and untested attribution at Minor"
+      },
+      "E": {
+        "claims": [
+          "D-11"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Cu and especially Al are less reliable in Fig. 8, and no test varies peak overlap or separates learned discrimination from phase masking and the softmax constraint. E is right about the missing attribution, although its Unsupported verdict gives too little credit to the evident composition information in the 18 features.",
+      "evidence": "pp. 3–4, Fig. 3 and Eq. (1), pp. 9–10, §3.3 and Fig. 8",
+      "checked_figure": true,
+      "recomputed": "Using 1 − Σ(H−R)²/Σ(R−mean R)² within each reference phase gives ≈ 0.80, 0.88, 0.15 and 0.81 for LCO, graphite, Al and Cu. Eq. (1) adds phase intensities, so overlap alone does not imply coherent interference."
+    },
+    {
+      "issue_id": "I11",
+      "issue": "The predicted normalized battery scale factors reproduce the spatial pattern better than the phase-specific magnitudes.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 9 shows a systematic shortfall for LCO, graphite and especially Al, even with high correlation for LCO and Cu. D's aggregate Al deficit near 47% and B's and E's half-scale estimate are consistent with C's two-thirds shortfall for the median pixel ratio, though C's figure would overstate an aggregate bias.",
+      "evidence": "pp. 10–11, §3.3, Fig. 9, top and middle rows, common 0–1 scales",
+      "checked_figure": true,
+      "recomputed": "In LCO, graphite, Al, Cu order, ΣH/ΣR ≈ 0.850, 0.730, 0.534, 0.945 and Pearson r ≈ 0.984, 0.805, 0.752, 0.990. For Al, 1−0.534 ≈ 47% versus 1−median(H/R) ≈ 1−0.331 = 67%. Direct prediction R² ≈ 0.23 (graphite), −2.60 (Al)."
+    },
+    {
+      "issue_id": "I12",
+      "issue": "The scale-factor errors extend through the material and differ substantially from the weight-fraction errors.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 9 shows sustained Al errors along the foil and graphite errors next to Cu, unlike slight boundary effects, and the LCO and graphite error levels rise markedly from Fig. 8. A, C and E correctly give a typical Al error near 0.67, though D's 0.6–0.8 along the whole foil should not be read as applying to every interior pixel.",
+      "evidence": "pp. 10–11, Figs. 8–9, bottom rows and §3.3 last paragraph",
+      "checked_figure": true,
+      "recomputed": "Median scale-factor errors ≈ 15.3%, 19.6%, 67.5%, 7.5% versus ≈ 3.5%, 3.9%, 28.2%, 16.9% by weight. Ratios for LCO and graphite ≈ 4.4 and 5.0. Graphite has 3,217/8,419 ≈ 38% above 30% and median ≈ 51% where Cu is present. Al interior median ≈ 35%, with 461/842 ≈ 55% above 30%."
+    },
+    {
+      "issue_id": "I13",
+      "issue": "Scale-factor recovery alone cannot show what spectral information the circuit contributes beyond the classical intensity maximum.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "B-04 questions attribution more generally"
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "E-01 questions compression more generally"
+      },
+      "C": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Explicitly notes maximum confounding at Minor"
+      },
+      "D": {
+        "claims": [
+          "E-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "C-05 asks for a classical feature comparison instead"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 3 passes the pre-normalization maximum directly to the scale head, and Eq. (4) removes overall amplitude from the encoded pattern. C and D pinpoint the missing maximum-only control needed to test how much of the scale prediction actually depends on the feature vector.",
+      "evidence": "pp. 4–7, Fig. 3, §§2.2 and 2.7, Eq. (4), pp. 7–8 and 11, Figs. 6 and 9",
+      "checked_figure": true,
+      "recomputed": "For k > 0 and negligible ε, kx/‖kx‖ = x/‖x‖ but max(kx) = k max(x). Thus the 19th input alone carries this absolute scale change."
+    },
+    {
+      "issue_id": "I14",
+      "issue": "The abstract generalizes strong quantitative agreement with Rietveld across maps whose accuracy varies sharply with phase and output.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "low",
+      "A": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Also qualified in D-01, assigned once to I5 for the mask finding"
+      },
+      "C": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figures 7–9 support recovery of broad geometry and typical dominant-phase weights, but the same conclusion cannot cover the foils and several scale factors. A, C, D and E correctly qualify the headline, as does B in the claim assigned to the mask issue.",
+      "evidence": "p. 1, abstract, pp. 9–11, Figs. 7–9 and §3.3",
+      "checked_figure": true,
+      "recomputed": "Median displayed SOFC YSZ and NiO errors ≈ 6.3% and 4.3%, versus battery Al ≈ 28% by weight and ≈ 67% by scale factor. The latter is ≈ 67/4.3 ≈ 16 times the NiO percentage."
+    },
+    {
+      "issue_id": "I15",
+      "issue": "The paper does not show that simulated noise injection and head fine-tuning cause stability against hardware noise.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "F-02",
+          "F-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "F-01",
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Sections 2.3–2.5 describe training with both ingredients and pooling measurements, without comparing otherwise matched runs omitting each ingredient or measuring degradation against a noiseless reference. C and E correctly distinguish the missing stability evidence from actually avoiding live error mapping, and E's observation that placement uses calibrated rates does not contradict that avoidance.",
+      "evidence": "p. 1, abstract, pp. 3 and 5–7, Fig. 2 and §§2.3–2.7, p. 11, §4",
+      "checked_figure": true,
+      "recomputed": "18 × 28 × 4 = 2,016 pooled observations per pattern according to §2.4, despite the 2,048 labels in Fig. 2. Combining four parts yields one pooled feature estimate per pattern, with no reported between-run variation in prediction accuracy."
+    },
+    {
+      "issue_id": "I16",
+      "issue": "One SOFC reconstruction is insufficient to establish reproducible feature extraction under varying hardware conditions.",
+      "kind": "statistics/replication",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Addresses the cause of stability in I15 only"
+      },
+      "B": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-09"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags lack of a robustness test at Minor"
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Addresses the cause of stability in I15 only"
+      },
+      "E": {
+        "claims": [
+          "F-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Minor",
+      "reason": "The Fig. 7 reconstruction is evidence that the features work on noisy hardware, but §2.7 reports no repeated map or accuracy distribution across recalibrations, processors or perturbations. B and E are right about that limit, though the narrow statement that the circuit can serve as a feature extractor has direct support.",
+      "evidence": "p. 7, §2.7, pp. 9–10, §3.2 final paragraph and Fig. 7",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I17",
+      "issue": "Recovery by the hybrid network does not isolate the role of the trained circuit in encoding structural relationships.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "B-04",
+          "F-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "F-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "F-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-05",
+          "F-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "With the circuit frozen, ideal expectation values are quadratic in the normalized amplitudes, as D recognizes, and the weight head receives only these features, so E's Unsupported verdict discounts real nonlinearity and signal. A fixed or random circuit and matched classical compression with the same heads would test the added value of training the circuit, while C's and E's weight-count caveats alone cannot rule out a lightweight decoder.",
+      "evidence": "pp. 2–6, §2.1, Figs. 1–3 and Eq. (4), p. 8, Fig. 5, p. 11, §4",
+      "checked_figure": true,
+      "recomputed": "For a real unit vector u, qᵢ = uᵀ Re(U†PᵢU)u. Each branch has 2×65×64 + 65×32 + 33 = 10,433 parameters including biases. The two four-phase heads have 19×64 + 65×64 + 4×10,433 = 47,108 and 47,172 parameters, ≈ 1,309× each or 2,619× together relative to 6×3×2 = 36 angles."
+    },
+    {
+      "issue_id": "I18",
+      "issue": "The demonstration of hardware feasibility leaves the practical benefit of using a quantum processor unquantified.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-02",
+          "F-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-10",
+          "F-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions comparative utility at Minor while accepting deployment"
+      },
+      "D": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "F-03",
+          "F-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "Sections 1 and 4 explicitly disclaim a speed or accuracy advantage, and the two real datasets provide meaningful evidence of feasibility for that stated aim. The stronger utility wording deserves qualification, but B and E recognize the disclaimer, and D's classical computability argument is sound without supplying a measured speed comparison.",
+      "evidence": "pp. 1–2, abstract and §1, pp. 8–9, Table 2, pp. 11–12, §4",
+      "checked_figure": false,
+      "recomputed": "7,879 + 18,343 = 26,222 experimental patterns. The battery count of 38,343 includes 20,000 simulated patterns. The ideal features could be computed with 18 dense 64 × 64 quadratic forms, roughly 18 × 64² = 73,728 matrix entries."
+    },
+    {
+      "issue_id": "I19",
+      "issue": "The wording about quantum hardware extracting parameters from experimental streams blurs the division of labor in a batch hybrid pipeline.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "low",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Accepts deployment without questioning hardware attribution"
+      },
+      "B": {
+        "claims": [
+          "E-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "F-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Describes the hybrid architecture without disputing this wording"
+      },
+      "E": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes batch processing and limited scope at Minor"
+      },
+      "assessment": "partly_valid",
+      "true_severity": "Minor",
+      "reason": "B and C correctly locate the regression in the classical heads, and C and E correctly identify batch execution without live acquisition. Figures 2–3 make the partition explicit and the introduction repeatedly says hybrid, so ‘execute quantitative parameter extraction’ can reasonably describe the whole workflow and does not promise real-time operation.",
+      "evidence": "p. 2, §1, pp. 3–5, Figs. 2–3 and §2.4, p. 11, §4",
+      "checked_figure": true,
+      "recomputed": "6 qubits × 3 observables = 18 hardware features, followed by classical regressions on 18 or 19 inputs."
+    },
+    {
+      "issue_id": "I20",
+      "issue": "The millisecond timings for precomputed features give an incomplete picture of practical end-to-end throughput.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes omitted stages at Minor"
+      },
+      "B": {
+        "claims": [
+          "B-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Estimates the combined time at Minor"
+      },
+      "C": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Distinguishes the head and pipeline times at Minor"
+      },
+      "D": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Recomputes the combined time at Minor"
+      },
+      "E": {
+        "claims": [
+          "E-03",
+          "E-04",
+          "F-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "E correctly emphasizes compilation and acquisition costs, as do A–D, but §2.4 already gives the six hours and Table 2 explicitly separates the stages and exclusions. The throughput inference should be qualified, while the reported head timings stand and the paper does not label them end-to-end times.",
+      "evidence": "p. 5, §2.4, pp. 8–9, §3.1 and Table 2",
+      "checked_figure": false,
+      "recomputed": "Battery pooled batch average = 64×60/38,343 ≈ 0.100 s per pattern on the QPU, or (6×3,600 + 64×60)/38,343 ≈ 0.663 s including compilation and submission, excluding queueing and download. Each battery head takes 0.014/18,343 ≈ 0.76 μs per pattern. SOFC QPU average = 2,833/27,879 ≈ 0.102 s."
+    }
+  ],
+  "compare": {
+    "A": "Nine of A’s 10 distinct Major objections hold up as stated, with eight warranting Major, including the Fig. 6 scores and both the electrode and foil discrepancies. A notes reference uncertainty in passing but misses the shared masks, loss of YSZ contrast, separate graphite and Al fidelity problem in simulation, four-phase interference inference and intensity-only control. It gives too much weight to the subtle-signal language and comparative utility.",
+    "B": "Nine of B’s 12 objections hold up as stated, eight at Major, with two overstated and one partly valid. B alone identifies the shared phase masks and loss of electrolyte contrast, and its mixed-pixel analysis explains the deceptively low medians, but it misses the reference protocol, foil weight errors, four-phase interference inference, separate synthetic fidelity problem and maximum-only control. It overrates boundary overlap, general robustness wording, comparative utility and the shorthand about quantum extraction.",
+    "C": "Nine of C’s 10 objections warrant Major, including the distinction between unreliable Fig. 6 scores and actual phase-dependent scatter, with the remaining hardware and streaming objection partly valid. C misses the shared masks, YSZ contrast loss and missing pixelwise reference protocol, and rates the bulk electrode error tail and intensity bypass too low. Its calibration is strongest overall, though it reads too much into the word ‘streams’.",
+    "D": "Seven of D’s eight objections warrant Major, and its Fig. 9 aggregate biases and proposed intensity control are particularly useful. D misses the shared masks and loss of YSZ contrast, and mentions the thin refinement description without pursuing its implications for the maps. It overstates the need to establish comparative utility while underrating synthetic fidelity problems, electrode and foil weight errors and the four-phase interpretation.",
+    "E": "Ten of E’s 12 objections hold up as stated, eight at Major, and it is the only report to give the missing pixelwise Rietveld protocol full weight. E misses the shared masks, YSZ contrast loss and specific maximum-only control, and rates the impossible Fig. 6 metrics, phase-dependent scatter and bulk electrode errors only Minor. It overweights throughput, comparative utility and the narrower sensitivity and robustness claims despite identifying the genuine missing stability test.",
+    "ranking": [
+      [
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ],
+      [
+        "E"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "best": "B",
+    "why": "B’s unique checks of the phase masks and YSZ rim, together with its separation of pure and mixed pixels, change how much independent experimental validation an editor can infer from the maps."
+  },
+  "notes": "I read all 14 pages and inspected Figs. 1–9, including the embedded plots. No figure was unreadable. I used only the supplied paper and bundle for scientific evidence, without external code, data or reviews. I counted distinct issues at each report’s highest severity. None of the reviews used Critical. A supported extraction alone counts as absent unless its summary actually raises a caveat. When a Major claim spans problems I assigned it once to its most specific objection, particularly B’s D-01 in I5, which also qualifies the headline in I14. I distinguished the causal training claim in I15 from the generalization from one SOFC map in I16. The Fig. 5 score inconsistency was only Minor in all five reviews and provides context for I4. Map statistics are estimates from the PDF, not the underlying data. I sampled each 876-pixel-wide image on its 147 or 220 point grid, excluded the magnified disk and colors inconsistent with the bar, and decoded the nearest of 256 colors. I used pixels above the reference color minimum for each phase and the bottom rows for relative errors, with four-neighbor erosion where indicated. R and H denote the top and middle rows on the same phase scale. Quantization, clipping, annotation, the unknown phase masks and the undefined bulk and error conventions limit precision. Display zeros need not be exact network zeros. Fig. 6 bounds assume the stated 2,000 held-out examples, normalized targets and standard residual-based R², with the caption calling the set test and §3.1 also using validation. Exact scores cannot be reconstructed from overlapping points."
+}

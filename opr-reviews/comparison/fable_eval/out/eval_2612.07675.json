@@ -1,0 +1,186 @@
+{
+ "paper": "arXiv:2612.07675",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The only evidence for a Fermi-surface change is the MR minimum near 4 T; the fitted mobilities (0.39-0.46 m2/Vs, so mu*B about 3.5-4 at 9 T) make a positive orbital term on top of a saturating negative spin-disorder term the default expectation, and it is never considered. The premise is also inconsistent with the paper's own data: the AFM anomaly is gone above about 3 T (Fig. 1(d) inset), the upturn persists above T_N in LMR at 2.5 and 3 K (Fig. 2(c)), and M(B) is still rising at 4-7 T (Fig. 1(c)).",
+   "evidence": "Sec. III.B p.5; Fig. 2(b),(c); Fig. 1(c),(d) inset; SM S3 mobilities",
+   "checked_figure": true,
+   "recomputed": "mu_h2*B = 0.3873 m2/Vs x 9 T = 3.5; mu_e*B = 0.4571 x 9 = 4.1. Fig. 2(c): LMR at 2.5 K and 3 K (T_N = 2.2 K) has a minimum near 3.5 T (about -16%) and recovers to about -7% at 9 T. M(2 K) about 4.7 muB at 4 T vs about 5.7 muB at 7 T."
+  },
+  {
+   "issue_id": "X2",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "rho_xy has a negative low-field slope turning positive (Fig. 2(d)), which is what R0*B + Rs*M with a saturating Dy magnetization also gives; the introduction itself cites large AHE in DyPtBi, TbPtBi and GdPtBi, yet no rho_xy vs M analysis is made. Multiband transport remains plausible (nonlinearity survives to 30-50 K), but electron-plus-hole pockets are an inference, not shown, and the M-linked term must be separated before fitting.",
+   "evidence": "Abstract; Sec. III.B p.5; Fig. 2(d) and inset; Fig. 1(c); SM S3",
+   "checked_figure": true,
+   "recomputed": "Brillouin argument g*J*muB*B/(kB*T) with gJ = 10: at 30 K and 9 T = 10 x 0.672 x 9/30 = 2.0, so M is still nonlinear at 30 K at high field; mu0*M for 6 muB/f.u. in a cell of about 69 A^3 is about 1.0 T."
+  },
+  {
+   "issue_id": "X3",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Recomputed from the printed 2 K three-band parameters: sigma(0) = e*sum(n*mu) = 1536 S/cm, i.e. rho = 0.65 mOhm cm, against about 4.3 mOhm cm measured in Fig. 2(a) (factor 6.6). The same parameters do reproduce sigma_xy (10.1 kS/m at 9 T, as in Fig. S3(a)), so the fit is to sigma_xy only and the n, mu values are not physical carrier parameters; the MR mismatch (+520% vs about -3%) is a weaker argument because magnetic scattering is not in the model, but the zero-field check is decisive.",
+   "evidence": "SM Sec. S3 p.4, Fig. S3(a); Fig. 2(a),(b)",
+   "checked_figure": true,
+   "recomputed": "e*(1.3e24*0.0691 + 1.16e24*0.3873 + 9.18e23*0.4571) = 1.602e-19 * 9.587e23 = 1.536e5 S/m = 1536 S/cm -> 0.651 mOhm cm; measured 1/4.3 mOhm cm = 233 S/cm; ratio 6.6. Three-band MR: +199% at 4 T, +519% at 9 T. Model sigma_xy(9 T) = 10.1 kS/m."
+  },
+  {
+   "issue_id": "X4",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The sigma_xy curves at 2 K and 4 K in Fig. S3 are nearly identical in shape and size, yet one is fitted with three bands and the other with two; the fitted densities in Fig. S3(f) are non-monotonic (n_h about 1, 1.2, 8, 4 x1e18; n_e about 7.5, 20, 4, 14 x1e16 cm-3) and n_e jumps twelvefold between 4 K and 2 K. A change in the number of fit terms is a modelling choice and cannot corroborate a Fermi-surface reconstruction, especially given X3.",
+   "evidence": "Sec. III.B p.5; SM S3, Fig. S3(a),(b),(f)",
+   "checked_figure": true,
+   "recomputed": "n_e(2 K)/n_e(4 K) = 9.18e17 / about 7.5e16 = about 12."
+  },
+  {
+   "issue_id": "X5",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "No residuals, parameter uncertainties or two-band comparison curve are shown for the 2 K fit; the SM only asserts that two bands 'could not' fit. With six free parameters on a smooth curve this should be documented, but it is a presentation gap subordinate to X3/X4.",
+   "evidence": "Sec. III.B p.5; SM S3 text and Fig. S3(a)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X6",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Fig. S4(c) right axis runs from -0.08 to -0.15 mOhm cm and all six C2 points at 2 K are negative (about -0.085 to -0.144); only C4 crosses zero near 4 T. The abstract and Sec. III.C statement that both components change sign is contradicted by the paper's own figure (Sec. IV correctly mentions only the four-fold term); the 4 T scale survives through C4.",
+   "evidence": "Abstract; Sec. III.C p.5; SM Fig. S4(c); Sec. IV p.9",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X7",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "In Fig. S4(a) the two-harmonic fit follows the 2-4 T curves at 2 K but at 5, 7 and 9 T misses the flat minima, the notches on the 90/270 deg peaks and the split peaks near 0/180 deg by roughly 0.1-0.2 mOhm cm; 4 K fits are good. 'Reasonably well over the entire field range' is too generous and higher harmonics are present, but the sign of C4 is not in doubt.",
+   "evidence": "Sec. III.C p.5; SM Fig. S4(a),(b)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X8",
+   "assessment": "partly_valid",
+   "severity": "Minor",
+   "reason": "Phases and uncertainties are indeed not reported and the field grid is coarse, but the sign reversal is not a fitting artefact: in the raw rho(theta) at 2 K the maxima sit near 55/125 deg at 2-3 T and at 0/90/180 deg at 5-9 T (Fig. S4(a), Fig. 3(b)-(g)), i.e. the four-fold term shifts by 45 deg, and the 4 T point lies essentially at zero. The claim that the reversal is 'not robust' is wrong; only the request to state the phase convention stands.",
+   "evidence": "SM Fig. S4(a),(c); Fig. 3(b)-(g),(n)",
+   "checked_figure": true,
+   "recomputed": "C4(2 K) about -0.07, -0.075, -0.005, +0.05, +0.15, +0.235 mOhm cm at 2, 3, 4, 5, 7, 9 T (read from Fig. S4(c))."
+  },
+  {
+   "issue_id": "X9",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Reading rho at fixed angles from Fig. S4(a) shows the high-field recovery is strong along the cube axes and weak at 45 deg, so the C4 sign change is the angular dependence of the same MR upturn, not an independent measurement. The paper itself reports the two-fold to four-fold crossover near 4 T at 4 K, above T_N, without a C4 sign change, which undercuts linking the scale to the AFM state.",
+   "evidence": "Sec. III.C p.5; Sec. V p.10; SM Fig. S4(a),(c),(d); Fig. 3(n),(o); Fig. 2(b)",
+   "checked_figure": true,
+   "recomputed": "rho(2 K) in mOhm cm from Fig. S4(a): theta = 0: 4.48, 3.98, 3.68, 3.85, 4.09, about 4.25 at 2, 3, 4, 5, 7, 9 T; theta = 90: 4.66, 4.25, 3.93, 4.17, 4.45, 4.6; theta = 45: 4.70, 4.27, 3.80, 3.87, 4.05, 4.05. Rise from 4 T to 9 T: about +0.6 on axes, +0.25 at 45 deg."
+  },
+  {
+   "issue_id": "X10",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The headline interpretation rests on the MR minimum and the C4 zero crossing alone; no quantum oscillations, field-dependent Hall density or other Fermi-surface probe is given and orbital/magnetic-scattering explanations are not tested (X1, X9). The 4 T feature is placed 'in the AFM state' (Sec. III.B, V), 'in the spin-polarized regime' (Sec. IV) and 'near the crossover' (abstract), while heat capacity puts the AFM boundary at about 3 T and the measurement at 2 K is only 0.2 K below T_N. The wording is hedged ('suggesting'), so the claim is unsupported rather than refuted.",
+   "evidence": "Abstract; Sec. III.B p.5; Sec. IV p.9; Sec. V p.10; Fig. 1(d) inset",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X11",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Sec. V says the results 'allow us to assess the relative importance' of the mechanisms and 'show' that transport is 'governed by' multiband conduction plus field-induced electronic evolution, but no decomposition of the MR or Hall signal into these contributions is made; this hardens the earlier 'suggests'. It is a wording overclaim that follows from X3 and X10 rather than a separate flaw.",
+   "evidence": "Sec. V p.10; Abstract last sentence",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X12",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The numbers are right (optics falls 21% from 295 to 35 K, transport 46%), but the paper says in the same sentence that the temperature dependence and the 35 K minimum 'are more pronounced in the transport data', absolute values agree within about 8-26%, and the optical points do show a shallow minimum and a small low-T rise (0.128 to 0.133). Agreement at this level between Drude-fit and dc values is normal; only the remark that Eq. (3) 'accounts for' sigma_dc is near-tautological.",
+   "evidence": "Sec. III.D p.7; Fig. 5(a),(b) and inset; Eq. (3)",
+   "checked_figure": true,
+   "recomputed": "Transport: (0.220-0.119)/0.220 = 46% (ratio 1.85); optics: (0.162-0.128)/0.162 = 21% (ratio 1.27). Eq. (3) check: omega_p = 180 meV = 1452 cm-1, gamma = 260 cm-1 -> 1452^2/(60*260) = 135 S/cm (plotted 0.133e3); 150.5 meV, 155 cm-1 -> 159 S/cm (plotted 0.162e3)."
+  },
+  {
+   "issue_id": "X13",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "With a degenerate carrier system (unscreened omega_p about 180 meV) interband transitions of any linear crossing are Pauli-blocked below 2E_F, a Drude tail dominates below about 300 cm-1, the data start at 130 cm-1 (GdPtBi window was 50-800 cm-1), and a linear term of order 10 S/cm would be hidden in the flat about 50 S/cm background absorbed by the broad L1 oscillator. The absence of a visible linear sigma_1 therefore does not show that the crossings are absent; the sentence should be softened, which the paper partly does later ('should not be overinterpreted', 'cannot be excluded').",
+   "evidence": "Sec. III.D p.6-8; Fig. 4(b) and inset",
+   "checked_figure": true,
+   "recomputed": "Parabolic estimate n = 1e18 cm-3, m* = 0.1: E_F = hbar^2*(3*pi^2*n)^(2/3)/(2m*) = 36 meV, 2E_F about 580 cm-1. Dirac interband term e^2*omega/(24*pi*hbar*v_F) at 1000 cm-1 with v_F = 5e5 m/s = about 12 S/cm per node."
+  },
+  {
+   "issue_id": "X14",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The T^2 Drude-weight scaling does require kT above the chemical potential, which is not met at 1e18 cm-3, so the omega_p trend is not diagnostic, and ref. [52] (TaAs) reports a T^2 Drude width, not weight (checked against its abstract). But the paper writes 'close to charge neutrality', says explicitly that Dirac-like contributions 'cannot be excluded', and only claims the data 'argue against a dominant' massless-Dirac contribution, so the caveat is already stated.",
+   "evidence": "Sec. III.D p.8; Fig. 5(b); ref. [52] = arXiv:1510.00470 abstract",
+   "checked_figure": true,
+   "recomputed": "Dirac estimate: k_F = (3*pi^2*1e24)^(1/3) = 3.1e8 m-1; E_F = hbar*v_F*k_F with v_F = 5e5 m/s = 100 meV, T_F about 1200 K >> 300 K. omega_p: about 180 meV at 5 K to 150 meV at 295 K (Fig. 5(b))."
+  },
+  {
+   "issue_id": "X15",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The abstract's flat 'revealed that the compound is a narrow-gap semiconductor' is stronger than Sec. IV, where the 27 meV MBJ gap becomes 0.25 eV for a 1% smaller lattice and GGA gives an inverted zero-gap state, and the relaxed lattice parameter is never quoted or compared with experiment. However the paper discloses all of this itself (Sec. IV, Sec. III.D 'should not be overinterpreted', Sec. V), and preferring MBJ over GGA for gaps is standard.",
+   "evidence": "Abstract; Sec. II.B; Sec. IV p.8; Fig. 6(a),(b); Fig. S7",
+   "checked_figure": false,
+   "recomputed": "0.25 eV / 0.027 eV = about 9x for a 1% lattice change."
+  },
+  {
+   "issue_id": "X16",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The statement is worded as 'the present results suggest' and is an accurate summary of the calculations (trivial in MBJ, inverted in GGA, partial inversion in FM MBJ); the paper does not claim an experimental determination of band order. It would be cleaner to say 'calculations suggest', but this is a labelling point, not a flaw.",
+   "evidence": "Sec. V p.10; Sec. IV p.8; Fig. 6, Fig. S7",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X17",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Fig. 7 shows band dispersions for imposed FM magnetization along [001], [011], [111]; no Fermi surface, velocities or conductivity are computed, the measured state at 2-4 K is not a saturated ferromagnet, and [001] and [100] magnetization are symmetry-equivalent so the calculation cannot produce the two-fold term. 'Can account for' should read as a qualitative possibility (the paper does say 'possible explanation' two sentences later).",
+   "evidence": "Sec. IV p.9; Fig. 7(a)-(d)",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X18",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The Fig. 3 caption says B rotates in the (001) plane (which contains I parallel to [010]) while the text and the Fig. 3(a) schematic give the (010) plane; the SM contents list gives I parallel to [100], B in (100) for Fig. S4 (symmetry-equivalent), and the Fig. S5 caption mislabels panels. These are labelling errors to fix; text and schematic agree, so the geometry is identifiable.",
+   "evidence": "Sec. III.C p.5; Fig. 3(a) and caption; SM contents list; Fig. S4, S5 captions",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X19",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "For I along [010] and B rotated in the (010) plane of a cubic (Td) crystal, the (10-1) mirror plus Onsager symmetry gives rho(theta) = rho(90 deg - theta), so a cos(2 theta) term is forbidden in the paramagnetic state; yet C2 is about 3-4% of rho and dominant at low field at 4 K, above T_N (Fig. S4(d)). The paper never discusses misalignment, sample-shape/demagnetization (mu0*M about 1 T) or strain, and instead attributes the anisotropy to band structure; this control is needed before the two-fold term, a headline observation, is interpreted.",
+   "evidence": "Abstract; Sec. III.C; Fig. 3(h)-(m),(o); SM Fig. S4(b),(d)",
+   "checked_figure": true,
+   "recomputed": "Mirror x<->z leaves rho_yy unchanged and maps B = (Bx,0,Bz) to -(Bz,0,Bx); with rho_yy(B) = rho_yy(-B) this gives 90-deg periodicity. |C2|/rho at 4 K = 0.11-0.18 / about 4.5 = 2.5-4%. A pure LMR admixture (LMR-TMR about 30% at 9 T, 2 K) would need sin^2(alpha) about 0.1, alpha about 18 deg."
+  },
+  {
+   "issue_id": "X20",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "rho rises only from about 4.5 to 8.3 mOhm cm (x1.8) on cooling to about 35 K and then falls to about 4.3 mOhm cm, so 'semiconductor-like' applies only above 35 K and the implied activation energy is a few meV. But the text describes the maximum and the low-T metallic regime accurately, and the term is common shorthand for d(rho)/dT < 0 in low-carrier half-Heuslers; the abstract wording is loose rather than wrong.",
+   "evidence": "Abstract; Sec. III.B p.3-4; Fig. 2(a)",
+   "checked_figure": true,
+   "recomputed": "8.3/4.5 = 1.84. Activation from rho ~ exp(Ea/kT): ln(5.6/4.5)/(1/150-1/300) = 66 K -> Ea about 5.7 meV; ln(6.9/5.0)/(1/100-1/200) = 64 K -> 5.5 meV."
+  }
+ ],
+ "overall": "This issue set is largely reliable: the objections to the Hall analysis and to the 4 T 'Fermi-surface reconstruction' interpretation are correct and checkable from the paper's own figures. The most important real problems are that the printed 2 K three-band parameters give a zero-field conductivity 6.6 times the measured one (X3), that the electronic-structure reading of the 4 T feature has no Fermi-surface probe and ignores orbital MR, the roughly 3 T AFM boundary and the same crossover above T_N (X1, X9, X10), and that the two-fold AMR term is symmetry-forbidden for the stated geometry while the abstract wrongly says it changes sign (X19, X6). The weaker items (X12, X14, X15, X16, X18, X20) restate caveats the paper already gives or flag loose wording, and X8 is mostly wrong because the four-fold sign reversal is visible directly in the raw angular scans."
+}

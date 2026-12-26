@@ -1,0 +1,681 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "symmetry constrains the BCD tensor to a diagonal form",
+      "location": "Results p. 5; Suppl. Note 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Suppl. Note 1",
+        "C-002"
+      ],
+      "summary": "Point group 32 with a traceless dipole gives diag(D0, D0, -2D0); Fig. 3d and an independent calculation agree."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the BCD only contributes to the cross-axial susceptibility",
+      "location": "Introduction p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eq. (1)",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "With a diagonal D, the Levi-Civita factor removes any BCD term in chi_xxx."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The symmetry-allowed nonlinear susceptibility tensor for the space group of Te is expressed as follows",
+      "location": "Results p. 6, Eq. (2)",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2)",
+        "C-003"
+      ],
+      "summary": "Eq. (2) and its two independent components match the cited work."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The second-order susceptibility of NHE and the corresponding BCD can be determined by the angle-dependent NHE",
+      "location": "Results p. 6; Eq. (3); Suppl. Note 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eq. (3), Suppl. Note 2"
+      ],
+      "summary": "Eq. (3) follows for a uniform current in an anisotropic slab, but its geometric inputs are not given and BCD needs a further assumption."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "those measurements did not directly access the BCD, because they were performed in in-plane configurations where the intrinsic BCD contribution vanishes by symmetry.",
+      "location": "Introduction p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "C-003",
+        "C-004",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "Holds for refs. 41 and 42; refs. 30 and 43 measured field-induced and thermoelectric effects, not the zero-field nonlinear Hall effect."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "direct experimental access to the quantum geometric quantities has remained elusive.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction p. 3",
+        "C-009",
+        "C-011"
+      ],
+      "summary": "The paper itself cites direct measurements of the quantum metric and earlier nonlinear Hall measurements of the BCD."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The handedness is confirmed by the rotation of 30°.",
+      "location": "Fig. 2a caption; Methods p. 14",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a, Methods p. 14",
+        "C-007"
+      ],
+      "summary": "Two projections per flake with no tilt sense or simulations cannot be checked, and the imaged flakes are not identified as the measured devices."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "In both devices, the NHE voltages scale linearly with … for all measured angles, confirming its second-order origin.",
+      "location": "Results p. 7; Fig. 2c,d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c,d"
+      ],
+      "summary": "Fig. 2c,d show straight lines in I squared at all angles."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "those are well fitted with the equation (3).",
+      "location": "Results p. 7; Fig. 2e",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2c-e, Suppl. Fig. 1"
+      ],
+      "summary": "Data at 22.5° are about 0.41 to 0.50 of the 45° value, not the 0.71 that sin cos requires; the 45° points exceed the curves by 15 to 33%."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Angle-resolved measurements on left- and right-handed Te devices reveal a second-order transverse response whose sign reverses with crystal chirality.",
+      "location": "Abstract; Fig. 2c-e",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c-e",
+        "C-003"
+      ],
+      "summary": "The two devices show opposite signs; attributing this to chirality rests on one device each and an assignment not shown for those devices."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The magnitude of the susceptibility is similar for Te devices with different chirality, but their signs are opposite.",
+      "location": "Results p. 7; Table 1",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "Table 1 values differ by 19% and have opposite signs."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The cross-axial second-order susceptibility is experimentally measured 2.28 and 2.81 times larger than the longitudinal one for the LH-Te device and the RH-Te device, respectively",
+      "location": "Conclusion p. 12; Abstract; p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07",
+        "C-08"
+      ],
+      "basis": [
+        "paper: Table 1, Suppl. Table 1, Fig. 2e, Suppl. Fig. 1"
+      ],
+      "summary": "The arithmetic is right, but both values come from fits that miss the data, with no uncertainties and unstated geometry."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "indicating a strong BCD-driven contribution.",
+      "location": "Abstract; p. 7; Conclusion",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Eq. (2), Eqs. (5)-(6)",
+        "C-003",
+        "C-008"
+      ],
+      "summary": "Skew scattering and side jump are also allowed in chi_yxz, so its size relative to chi_xxx does not show how much comes from the BCD."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "By fitting the observed data to the equation (3), the corresponding non-linear susceptibilities are obtained for both Te devices with opposite chirality as shown in Table 1.",
+      "location": "Results p. 7; Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Table 1, Eq. (3), Fig. 2e"
+      ],
+      "summary": "The values cannot be recomputed: no dimensions or resistances, no uncertainties, and the fitted form does not describe the data."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the corresponding longitudinal susceptibility (χxxx) governing in-plane NHE is determined",
+      "location": "Results p. 7; Suppl. Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Suppl. Fig. 1, Suppl. Table 1",
+        "C-003"
+      ],
+      "summary": "The value agrees with earlier work, but its fit curve peaks near 55° while the data peak at 45°."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "a topologically non-trivial hedgehog-type BC distribution appears.",
+      "location": "Results p. 8; Fig. 3b",
+      "type": "model",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b, p. 8",
+        "C-002"
+      ],
+      "summary": "Fig. 3b shows a field that vanishes at H, points inward in-plane and outward along kz; that is a linear saddle texture, not a monopole hedgehog."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Furthermore, the BC distribution changes from hedgehog to anti-hedgehog in right-handed chiral Te.",
+      "location": "Results pp. 8-9; Fig. 3c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c",
+        "C-002"
+      ],
+      "summary": "Inversion maps one enantiomer on the other and reverses the curvature gradients, as Fig. 3c shows."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The BCD also reverses its sign for opposite handedness, consistent with the experimentally observed chirality-dependent cross-axial NHE.",
+      "location": "Results p. 9; Abstract; Fig. 3d",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d",
+        "C-002"
+      ],
+      "summary": "Fig. 3d shows exact sign reversal of Dxx, Dyy and Dzz, as symmetry and an independent calculation require."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "First-principles calculations attribute this behavior to a topologically nontrivial hedgehog-like BC texture near the H points",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 3b-d",
+        "C-002"
+      ],
+      "summary": "Calculation supports a chirality-odd dipole, not the measured size: near the valence-band edge it is over ten times smaller, and the texture is not shown to be a hedgehog."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "which yields equation (4)",
+      "location": "Results pp. 9-10; Suppl. Note 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eq. (1), Suppl. Note 1, Suppl. Note 3",
+        "C-001"
+      ],
+      "summary": "Eq. (4) keeps only the E_x E_z ordering of chi_yxz; the yzx term carries Dzz = -2 Dxx and raises the prefactor by 3/2."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Standard one-band model was used to fit the linear Hall to extract the mobility of the devices, which further provided the scattering time",
+      "location": "Results p. 10; Suppl. Fig. 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Suppl. Fig. 2, Suppl. Fig. 3, p. 5"
+      ],
+      "summary": "One Hall trace supports 294 fs; nothing shown gives 308 fs, and its slope is hard to reconcile with the quoted resistivity and thickness."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "we obtained Dxx = -0.0676 and Dxx = 0.0616 from the RH- and LH-Te, respectively",
+      "location": "Results p. 10; Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Table 1, Eq. (4), p. 10",
+        "C-001"
+      ],
+      "summary": "Neither value follows from Eq. (4); the LH value follows from the corrected formula, while the RH inputs give 0.077, not 0.068."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "which are within the range expected from the theoretical calculation shown in Figure 3c.",
+      "location": "Results p. 10; Conclusion p. 12",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 3d, Table 1",
+        "C-002"
+      ],
+      "summary": "Near the valence-band edge Fig. 3d gives |Dxx| near 0.005 or less; on the valence side 0.06 occurs only some 0.5 eV deeper, where the calculated LH sign is opposite."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Temperature dependent longitudinal resistivity",
+      "location": "Fig. 4a,c and caption, p. 18",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a,c, Suppl. Fig. 3a,c, Suppl. Note 4"
+      ],
+      "summary": "Fig. 4a (LH) is exactly half of the RH rho_xx of Suppl. Fig. 3, and 4c (RH) half of the LH one, at all ten temperatures."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The data were fitted using the scaling form",
+      "location": "Results p. 10, Eq. (5); Fig. 4b,d",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b,d"
+      ],
+      "summary": "A quadratic in rho_l follows the ten points of each panel."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Fitted coefficients in equation (5) for scaling cross-axial nonlinear Hall effect with longitudinal resistivity for each chirality.",
+      "location": "Table 2; Suppl. Table 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2, Fig. 4b,d, Suppl. Table 2, Suppl. Fig. 3"
+      ],
+      "summary": "The printed powers of ten do not reproduce the plotted curves: out-of-plane beta, gamma and delta are low by about 10⁴."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The sign-reversal of the full coefficient set upon switching crystal chirality is consistent with the result",
+      "location": "Results p. 11",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-03"
+      ],
+      "basis": [
+        "paper: Table 2, Fig. 4b,d"
+      ],
+      "summary": "delta reverses clearly; beta and gamma are consistent with zero in a refit of the points."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "However, this is clearly inconsistent with the experimental results shown in Table 2 that γ and δ have the same sign for each chirality.",
+      "location": "Results p. 11",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-04"
+      ],
+      "basis": [
+        "paper: Eq. (6), Fig. 4b,d",
+        "C-008"
+      ],
+      "summary": "gamma contains independent terms, so a shared sign with delta excludes neither side jump nor skew scattering; gamma is also not significantly nonzero."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "the intrinsic BCD contribution for the cross-axial nonlinear transverse transport of Te is dominant",
+      "location": "Results p. 11; Conclusion",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-05",
+        "F-01"
+      ],
+      "basis": [
+        "paper: Eqs. (5)-(6), Fig. 4, Suppl. Fig. 3, Suppl. Note 4",
+        "C-008"
+      ],
+      "summary": "delta = Cin + C1sj + C11 cannot be split by these data, and the in-plane signal, with no intrinsic term, scales the same way."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "γ and δ have opposite sign for the in-plane configuration, where the NHE is entirely independent of the BCD and is rather governed by the side-jump mechanism",
+      "location": "Discussion p. 11; Suppl. Table 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Suppl. Fig. 3, Suppl. Table 2",
+        "C-003"
+      ],
+      "summary": "The in-plane linear term is negligible and not resolvable from the points, so these data do not show side-jump dominance."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "cannot have an intrinsic origin",
+      "location": "Suppl. Note 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Suppl. Note 1",
+        "C-003"
+      ],
+      "summary": "Follows from the diagonal BCD tensor."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "Direct Observation of Chirality-Dependent Berry Curvature Dipole via Cross-Axial Nonlinear Hall Effect in Trigonal Te",
+      "location": "Title; Abstract; Conclusion",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-06",
+        "E-04",
+        "F-06"
+      ],
+      "depends_on": [
+        "C-03",
+        "C-06",
+        "E-04",
+        "F-06"
+      ],
+      "basis": [
+        "paper: Figs. 2-4, Table 1",
+        "C-002",
+        "C-008"
+      ],
+      "summary": "A chirality-odd cross-axial voltage is seen, but its intrinsic BCD share is not isolated and the value inferred is far above calculation."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "These results establish cross-axial nonlinear Hall transport as a symmetry-selective probe of chirality-controlled quantum geometry in tellurium and related chiral materials.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "G-01"
+      ],
+      "basis": [
+        "paper: Eqs. (1)-(2), Eq. (6)",
+        "C-001"
+      ],
+      "summary": "Symmetry does select a channel that contains the BCD, but the channel also contains extrinsic terms and the probe is not validated here."
+    }
+  ]
+}

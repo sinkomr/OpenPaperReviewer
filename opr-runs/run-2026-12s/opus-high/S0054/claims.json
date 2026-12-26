@@ -1,0 +1,613 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The layers were deposited at room temperature to minimize thermally activated lithium diffusion during growth, ensuring the formation of an amorphous thin multilayer.",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3, no structural data"
+      ],
+      "summary": "Amorphous state is asserted from deposition temperature; no structural measurement is shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The total thickness of this stack structure was approximately 450 nm.",
+      "location": "p. 3; repeated p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "450 nm is consistent with Fig. 2's ~4100 × 10^15 at./cm² at a normal oxide density."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The NDP spectrum, calibrated using a certified boron reference standard (NIST Standard Reference Material 2137), yielded a total lithium areal density of 2.21 ± 0.08 × 10^16 atoms cm−2.",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4 (NDP value)",
+        "paper: Fig. 2, Fig. 3 (Li integrals ≈ 3.3–5.1 × 10^17 cm−2)"
+      ],
+      "summary": "NDP total Li (2.21e16/cm²) is 15–23× below the Li integral of the paper's own ERDA profiles."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "In contrast, the ToF-ERDA technique (Time-of-Flight Elastic Recoil Detection Analysis) enables the acquisition of quantitative multi-element depth profiles with high sensitivity to lithium and nanometer-scale resolution [13–16].",
+      "location": "p. 3; abstract s4 (\"utilizing time-of-flight (ToF) measurements and nanometer-scale resolution\")",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2 transition widths",
+        "C-002"
+      ],
+      "summary": "~10 nm-class resolution holds near the surface; at the buried interface it is unquantified and Fig. 2 transitions are 55–80 nm wide."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Theory predicts the formation of electrostatic potentials and space-charge layer at interfaces in solid-state battery interfaces [6].",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Ref. [6] predicts interfacial potential drops and Li+ space-charge layers in LixCoO2-based SSBs."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The resulting elemental profiles shown in Fig. 2 clearly resolve the multilayer architecture: Cu identifies the current collectors, Co the LCO cathode layer, P, Ge, and Al the LAGP electrolyte.",
+      "location": "p. 4, Fig. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "Fig. 2 shows the Cu/LCO/LAGP/Fe2O3/Cu/Al2O3 sequence in the expected order."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Lithium is concentrated primarily at the cathode/electrolyte interface",
+      "location": "p. 4, Fig. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2 (Li co-located with Co",
+        "paper: Li maximum at depth ≈ 2000, where P = Ge = 0)"
+      ],
+      "summary": "Fig. 2 shows Li tracking Co through the whole LCO layer, peaking away from the LCO/LAGP interface."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The same multilayer structure was subsequently characterized in its pristine state using the ToF-ERDA setup … The corresponding lithium distributions are shown in the ToF-ERDA profiles in Fig. 3.",
+      "location": "p. 4, Figs. 2–3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2 vs Fig. 3 \"Li, 0V, 1st\" (centroid, areal density)"
+      ],
+      "summary": "The pristine Li profiles of Fig. 2 and Fig. 3 differ by ~75 nm in centroid and 55% in Li integral."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The application of a potential of +1 V to the anode results in a decrease in lithium concentration within the cathode, accompanied by lithium accumulation",
+      "location": "pp. 4–5, Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Fig. 3's 1 V curve is depleted at LCO depths and enriched deeper, beyond the scatter of the other three curves."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "accompanied by lithium accumulation at the adjacent LCO/LAGP interface on the electrolyte side.",
+      "location": "p. 5, Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3 (1 V excess ≈ 3300–6000 × 10^15 at./cm², half maximum ≈ 3750–5050)",
+        "paper: Fig. 2 (LAGP width ≈ 1150 × 10^15 at./cm²)"
+      ],
+      "summary": "The 1 V Li excess is wider than the whole LAGP layer and 40–85% of it lies below the LAGP, not at an interface."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This behavior does not correspond to a uniform shift of the entire lithium profile",
+      "location": "p. 5, Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "The 1 V profile changes shape (lower plateau, longer tail) rather than shifting rigidly."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Integration of the lithium signal across the LCO and LAGP layers shows that the total lithium content remains constant within experimental uncertainty.",
+      "location": "p. 5; abstract s4 (\"while conserving its total content\"); p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 integrals (reviewer's digitization)",
+        "paper: p. 4 (NDP before bias only)"
+      ],
+      "summary": "Full-depth ERDA integrals agree within ~3–4%, uncertainty unstated; an LCO+LAGP window gives a 3–8% deficit at +1 V."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The applied electric field therefore does not extract lithium from the analyzed structure or induce measurable lithium losses into the current collector or substrate.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. 2"
+      ],
+      "summary": "Conservation of the total does not show that no Li entered the collector or substrate; the 1 V excess lies at those depths."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Quantitatively, the redistributed lithium corresponds to approximately 9.3% of the total lithium content in the system.",
+      "location": "p. 5; repeated pp. 6–7 and p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 (reviewer's digitization)"
+      ],
+      "summary": "9.3% is reproducible from Fig. 3 but rests on one curve, with no uncertainty; equivalent states differ by 3–6%."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "Upon removal of the positive bias, the lithium distribution returns close to its original state.",
+      "location": "p. 6, Fig. 3 (\"Li, 0V, 2nd\")",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "\"0V, 2nd\" matches \"0V, 1st\" within the curve scatter after the +1 V step."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Application of −1 V restores the lithium concentration within the cathode.",
+      "location": "p. 6, Fig. 3 (\"Li, -1V\")",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 (\"Li, 0V, 2nd\" vs \"Li, -1V\")"
+      ],
+      "summary": "Cathode Li at −1 V is at its initial level, but it was already restored at the preceding 0 V step."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Upon polarity reversal, the lithium redistribution is completely reversed",
+      "location": "abstract s5; p. 8 (\"released upon reversal of the applied polarity\")",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: p. 6 (\"Upon removal of the positive bias, the lithium distribution returns close to its original state\")"
+      ],
+      "summary": "The profile recovers on bias removal, before −1 V is applied; reversal by polarity was not isolated."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "we show that an applied bias of ±1 V results in a reversible redistribution of approximately 9.3% of lithium in the interface region",
+      "location": "abstract s4; p. 8 (\"Under an applied voltage of ±1 V, approximately 9.3% of the total lithium content was reversibly redistributed\")",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: p. 5 (\"of the total lithium content in the system\")"
+      ],
+      "summary": "Only +1 V redistributes Li; the abstract's denominator (\"interface region\") differs from the body's (\"total\")."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Based on the lithium areal density calibrated by the NDP method, this fraction represents 2.06 × 10^15 Li atoms per cm−2.",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-03"
+      ],
+      "depends_on": [
+        "A-03",
+        "C-06"
+      ],
+      "basis": [
+        "paper: p. 5 (arithmetic)",
+        "paper: Figs. 2–3 vs p. 4 (inventory)"
+      ],
+      "summary": "Arithmetic is right, but it scales an NDP inventory that the paper's ERDA data put 15–23× higher."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "For the 5 mm2 area analyzed by ToF-ERDA, this corresponds to approximately 1 × 10^14 lithium atoms, equivalent to a reversible ionic charge of 1.7 ×10−5 C.",
+      "location": "p. 5; p. 8 (\"accommodates a small but measurable amount of ionic charge\")",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-01",
+        "A-03"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "paper: p. 4"
+      ],
+      "summary": "Correct arithmetic on an unestablished inventory; the charge was never measured electrically."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The combination of these complementary measurements therefore links the locally resolved changes in the lithium depth profile to the independently determined total lithium inventory.",
+      "location": "p. 8; abstract s4 (\"By combining … with the Neutron Depth Profiling (NDP) method for the absolute quantification of lithium\")",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-03"
+      ],
+      "depends_on": [
+        "A-03",
+        "C-04"
+      ],
+      "basis": [
+        "paper: pp. 3–4 (NDP only before bias)",
+        "paper: Figs. 2–3 vs p. 4"
+      ],
+      "summary": "NDP was measured only before biasing and disagrees with ERDA, so it links nothing to the bias result."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The recovery of the original lithium distribution excludes irreversible lithium trapping at the interface and suggests that the observed change results from reversible internal lithium redistribution rather than decomposition, permanent cathode delithiation, or beam-induced migration or loss.",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "C-002"
+      ],
+      "summary": "Recovery after one cycle excludes large persistent changes, not sub-resolution interphases or bias-coupled beam effects."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "indicating reversible interfacial ionic polarization rather than irreversible lithium loss or permanent interphase formation.",
+      "location": "abstract s5; pp. 6–8",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-04",
+        "C-07",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: p. 5 (2.06 × 10^15 cm−2)",
+        "C-001"
+      ],
+      "summary": "Reversibility holds for one cycle; the displaced charge is far beyond 1 V electrostatics, so \"polarization\" is unestablished."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "drives the redistribution of a limited population of mobile lithium ions over a nanometer-scale region",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 3 (extent of the 1 V difference)",
+        "paper: p. 3 and pp. 7–8 (the paper's use of \"nanometer-scale\")"
+      ],
+      "summary": "The 1 V changes span ~4000–4500 × 10^15 at./cm² (~450 nm), most of the stack, not a nm-scale region."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the interface selects only a limited population of mobile lithium ions, while the majority of lithium remains immobile on the timescale of the experiment",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: pp. 5–6 (no time or voltage dependence)"
+      ],
+      "summary": "A finite fraction does not distinguish a selected mobile population from a driving-force or time limit."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Lithium ions associated with shallow potential wells or well-connected migration pathways can respond to the applied field, whereas those trapped in deeper energy minima remain immobile on the experimental timescale.",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-01"
+      ],
+      "depends_on": [
+        "A-01",
+        "E-05"
+      ],
+      "basis": [
+        "paper: p. 7"
+      ],
+      "summary": "An untested energy-landscape hypothesis; the amorphous state it assumes was not shown."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "These results demonstrate that buried interfaces in solid-electrolyte systems can behave as electrically reconfigurable ionic regions with an intrinsic reversible freedom for ion motion, thereby providing direct microscopic insight into the physics of space-charge formation",
+      "location": "abstract s6; p. 8 (\"The interface, therefore, behaves more like an electrically reconfigurable ionic region\")",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: E-03 magnitude estimate (paper: p. 5)"
+      ],
+      "summary": "A reversible bias-driven Li shift in one stack is shown; \"interfacial\", \"intrinsic\" and \"space-charge\" are not."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "However, no direct experimental evidence has yet been found showing that buried solid-state interfaces can reversibly redistribute lithium under the influence of an electric field.",
+      "location": "p. 3; abstract s2",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3 (asserted without evidence)",
+        "C-003",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The priority claim is asserted without a survey; obvious candidate prior work was not addressed."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "establishes a way for connecting nanoscale lithium redistribution with the space-charge effects, interfacial resistance, and low-voltage electrochemical response in solid-state ionic devices.",
+      "location": "p. 8",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "E-03"
+      ],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: pp. 7–8"
+      ],
+      "summary": "No electrochemical quantity was measured, so no connection to resistance or capacitance is established."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "In conclusion, we observe a reversible electric-field-driven lithium polarization at the buried amorphous LCO/LAGP interface of a solid-state battery.",
+      "location": "p. 8; title; abstract s3",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02",
+        "C-07",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. 2",
+        "paper: p. 5"
+      ],
+      "summary": "A reversible bias-driven Li redistribution is shown once; its interfacial location and polarization mechanism are not."
+    }
+  ]
+}

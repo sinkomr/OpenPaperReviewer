@@ -1,0 +1,499 @@
+{
+ "paper": "arXiv:2610.12726v1 - Homogeneous to multi-scale inhomogeneous complex magnetism in Ba3LnRu2O9 (Ln = Gd, Ho), Revealed by muSR and Machine-Learned Muon-Site Calculations",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The persistence of two exponential components at all temperatures is read as magnetic heterogeneity, although both components are present at 100 K in the paramagnet and the paper itself later attributes them to two muon sites.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3a shows A1 ~ 12 % and A2 ~ 10 % at 100 K, far above both transitions, and p. 9 says the 24l/12j sites 'naturally explain' the two channels, so the two-component form carries no information on spatial inhomogeneity.",
+   "evidence": "p. 3 text; Fig. 3a (p. 4); p. 9 muon-site paragraph",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The muSR data do not themselves identify a 46 K energy scale: the relaxation is finite up to 100 K and lambda2 rises smoothly below ~60 K, so the 46 K scale and its Ru-Ho assignment are imported from neutron work.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-06",
+     "A-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-08",
+     "B-07",
+     "A-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3b: lambda1 is flat (~0.5-1 us^-1) from 100 K to ~20 K and lambda2 grows gradually from 60 K with only a single noisy point at 46 K; the text's 'relaxation persists up to nearly 46 K' is wrong since it persists to 100 K. The only feature near 46-50 K is the A1/A2 swap of two covariant fit amplitudes (neither review credits it), which is not enough for the abstract's 'muSR results identify two energy scales'.",
+   "evidence": "Fig. 3a,b (p. 4); pp. 3-4 text",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The temperature dependence of A1/A2 in Ba3HoRu2O9 (Fig. 4) is said to 'confirm genuine magnetic phase coexistence', but the ratio varies as much in the paramagnetic range, the amplitudes are covariant with a conserved sum, and the 2:1 benchmark is not derived.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-08",
+     "B-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03",
+     "C-04",
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4: ratio is ~0.3-0.9 between 20 and 46 K, 1.0-1.7 between 50 and 100 K and 0.7-3.1 below 10 K; with A1+A2 roughly conserved above 15 K the ratio tracks a fit trade-off between two exponentials, and the paper's own covariance caveat (p. 8) concedes this.",
+   "evidence": "Fig. 4 and Fig. 3a (p. 4); p. 5 and p. 8 text",
+   "checked_figure": true,
+   "recomputed": "From Fig. 3a at 46 K: A1 ~ 4.8, A2 ~ 16 -> 0.30; at 60 K: 13.5/8 ~ 1.7; at 10 K ratio ~ 3.1."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "Incomplete LF decoupling up to 3000 G is used to show that dynamic fluctuations survive in the ordered phase and that static and fluctuating regions coexist; incomplete decoupling alone cannot separate dynamics from static fields above the applied field.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02",
+     "C-07"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported on the grounds that the late-time tail lies below 1/3 and still relaxes"
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "The logical gap is real (computed site fields of 0.8-1.7 kG are comparable to the 3 kG maximum field), but persistent dynamics at 2-5 K are independently shown by the ZF/low-LF tail: Fig. 5a tail ~1.5 % of a ~22 % full asymmetry, well below the static-powder 1/3 and still relaxing. What is not shown is that the dynamic part is spatially separate ('regions'), which belongs to the headline-overclaim issue.",
+   "evidence": "Fig. 5a, Fig. 2a, Fig. 3a; p. 5 text",
+   "checked_figure": true,
+   "recomputed": "Tail/full asymmetry at 5 K, 25 G: ~1.5/22 = 0.07 < 1/3; at 3000 G: ~3/22 = 0.14 < 1/3."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The Redfield parameters in Table I are numerically inconsistent with Eq. (4) and Fig. 7 by about three orders of magnitude: Hloc ~ 0.8-1.5 kG with the tabulated tau_c gives lambda(0) of 47-690 us^-1, whereas the fitted lambda2 is 0.3-0.8 us^-1, which corresponds to Hloc of a few tens of gauss.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-03",
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "With gamma_mu = 2pi x 13.553 kHz/G the tabulated 5 K values give 690 us^-1 against 0.6 us^-1 plotted in Fig. 7a; even dropping the 2pi gives 17.5 us^-1. The abstract's 'strong local magnetic fields' and the 'excellent quantitative agreement' with the calculated dipolar fields both rest on these Hloc values, so two headline statements fall (borderline Major/Critical; rated Critical because nothing else in the paper supports kG-scale Redfield fields).",
+   "evidence": "Eq. (4), Table I (p. 7), Fig. 7a,e (p. 8)",
+   "checked_figure": true,
+   "recomputed": "gamma = 0.08516 us^-1/G. 5 K: 2*(0.08516*1488.2)^2*0.0215 = 2*16060*0.0215 = 690 us^-1. 60 K: 2*(0.08516*781.4)^2*0.0053 = 2*4428*0.0053 = 46.9 us^-1. Inverting lambda(0)=0.6 at tau_c=0.0215: Hloc = sqrt(0.6/0.043)/0.08516 = 44 G. Half-height field 1/(gamma*tau_c) = 546 G, while the Fig. 7a curve drops to half near ~1 kG."
+  },
+  {
+   "issue_id": "I6",
+   "issue": "Sizeable Redfield Hloc values at 50 and 60 K are taken to demonstrate short-range magnetic correlations above the ordering temperature, although a finite fluctuating-field amplitude is expected for any paramagnet with large Ho moments and the 50/60 K fits are constrained by a single high-field point.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "claim not extracted; the Hloc values are challenged only via C-05"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Redfield theory Hloc is the rms fluctuating field, which is non-zero in an uncorrelated paramagnet; Fig. 7d,e shows lambda2 flat to 1000 G with the drop carried by the 3000 G point alone, so neither Hloc nor tau_c is well determined there, and the statement is repeated in the Conclusion.",
+   "evidence": "p. 7 text; Table I; Fig. 7d,e (p. 8); Conclusion p. 11",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "A Redfield fit with a single correlation time per temperature, applied to one component only, cannot demonstrate 'distributed spin fluctuation timescales' or regions fluctuating at different rates.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Eq. (4) has one tau_c; Table I lists one value per temperature for lambda2 only, and lambda1 was excluded as unfittable, so no distribution of timescales is extracted; the abstract nevertheless says the analysis 'demonstrates' it.",
+   "evidence": "Eq. (4), Table I, p. 7; Abstract",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The 'comparatively homogeneous' state of Ba3GdRu2O9 is inferred from a Gaussian term whose width is only 1-3 G and therefore cannot be the ordered-state field distribution; the ~70 % of asymmetry lost below TN, where the real field scale sits, is not analysed, and the Gaussian-versus-exponential contrast with Ho comes from different fit models on different instruments.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-02",
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3d gives sigma = 0.10-0.26 us^-1, i.e. Delta = sigma/gamma = 1.2-3.1 G, while the paper's own calculation puts Gd-site fields at 3.2-5.1 kG; Fig. 3c shows A1+A2 falling from ~17 % to ~5 % through 15 K. Static order is shown, a narrow field distribution is not.",
+   "evidence": "Fig. 2b, Fig. 3c,d (pp. 3-4); p. 4-5 text; p. 9 Gd fields",
+   "checked_figure": true,
+   "recomputed": "0.10/0.08516 = 1.2 G; 0.26/0.08516 = 3.1 G. Asymmetry loss: (11.5+5.4) -> (1.5+3.6), i.e. 16.9 -> 5.1, a 70 % loss."
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The Gd A1/A2 ratio settling near 0.5 is claimed to be a 'perfect match with the 1:2 geometric expectation' that confirms a homogeneous static state, but the two surviving components are what is left after ~70 % of the signal has vanished, so their ratio is not the 1/3:2/3 static-powder split and says nothing about homogeneity.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "claim judged Unsupported but rated Minor; argues 1:2 is generic and the Ho and Gd rules differ"
+   },
+   "B": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3c: below 12 K A1 ~ 1.5 % (exponential) and A2 ~ 3.6 % (Gaussian, sigma ~ 0.1-0.15 us^-1) out of ~17 % at 50 K; the 2/3 transverse part is in the missing asymmetry, so 0.4-0.5 is a coincidence of two slowly relaxing residual terms, and Fig. 4 is devoted to this inference. Borderline Major/Minor because the homogeneity headline already fails under the previous issue.",
+   "evidence": "Fig. 3c, Fig. 4 (p. 4); p. 5 text",
+   "checked_figure": true,
+   "recomputed": "A1/A2 at low T = 1.5/3.6 = 0.42; residual fraction 5.1/16.9 = 0.30."
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The absence of ZF oscillations in Ba3HoRu2O9 is used as evidence of broadly distributed internal fields, but at a pulsed source the expected precession frequencies are far above the pass band, so the absence is uninformative.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "rated Minor because the paper itself states the alternative"
+   },
+   "B": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Major",
+   "reason": "The paper's own site fields (776-1678 G) imply 10.5-22.7 MHz, beyond what the ~70-80 ns ISIS pulse resolves, so no oscillation could have been seen whatever the distribution. The paper does state this alternative on p. 3 (so 'Unsupported' is slightly strong), but the Conclusion then lists 'absence of coherent oscillation' as evidence of a broad distribution without the caveat, and 'broad local-field distributions' is an abstract claim.",
+   "evidence": "p. 3 text; Conclusion p. 11; p. 9 dipolar fields",
+   "checked_figure": false,
+   "recomputed": "f = 13.553 kHz/G * H: 776 G -> 10.5 MHz; 1678 G -> 22.7 MHz; Gd 3248-5095 G -> 44-69 MHz."
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The 'excellent quantitative agreement' between calculated static dipolar fields (776-1678 G) and the Redfield Hloc (1412-1488 G) is not a test: a factor-of-two range is compared with a fit parameter that is itself numerically inconsistent, and a static ordered-moment field is compared with a fluctuating-field amplitude.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Four computed values (1678, 1448, 1273, 777 G) bracket almost any kG-scale number, and the Hloc they are matched to reproduces Fig. 7 only if it is ~44 G (see the Redfield issue), so the agreement is illusory.",
+   "evidence": "p. 9 text; Table I; Fig. 7",
+   "checked_figure": true,
+   "recomputed": "See Redfield recomputation: lambda(0)=0.6 us^-1 at tau_c=0.0215 us needs Hloc ~ 44 G, not 1488 G."
+  },
+  {
+   "issue_id": "I12",
+   "issue": "For Ba3GdRu2O9 the calculated 3.2-5.1 kG site fields are said to 'align perfectly' with the observed Gaussian relaxation, whose width corresponds to only 1-3 G.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "judged Partially Supported: kG fields fit the 70 % asymmetry loss, but the Gaussian width is no test"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The factor ~10^3 mismatch between calculated fields and the Gaussian width is real, so the sentence is wrong as written, but 'Contradicted' overstates it: kG static fields are what the ~70 % missing asymmetry at a pulsed source implies, so the calculation is not contradicted by the data, only untested by the Gaussian term. The substantive point is already counted under the Gd homogeneity issue.",
+   "evidence": "p. 9 text; Fig. 3c,d",
+   "checked_figure": true,
+   "recomputed": "3247.9 G / 3.1 G ~ 1.0e3; 5095.2 G / 1.2 G ~ 4e3."
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The muon-site/dipolar calculation cannot 'confirm' that a broad field distribution emerges from muons sensing coexisting K1/K2 domains: it yields four discrete static fields for an assumed two-phase model, says nothing about dynamics or domains, and cannot explain behaviour up to 46 K where K2 is absent.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The calculation takes the K1/K2 coexistence of Ref. [18] as input, so it cannot confirm it; the fields are for ordered moments below TN2 = 10 K, yet p. 9 invokes them for 'incomplete LF decoupling up to 46 K', and no experimental quantity is actually compared except the inconsistent Hloc.",
+   "evidence": "p. 9 and p. 11 text; Abstract",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I14",
+   "issue": "The muon stopping sites come from the authors' own unpublished machine-learning/electrostatic code with no independent validation (no DFT+mu, no site energies, no muon-induced distortion), yet are presented as rigorous.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-02",
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01",
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Major",
+   "reason": "Ref. [35] is by the same authors, Fig. 9 shows only electrostatic basins, and no energies or comparison with a standard method are given, which is a missing control for a result named in the title. 'Unsupported' for a reported calculation output is somewhat strong, and the claimed circular benchmark in [35] could not be checked here. In review A the dedicated claim (E-02) is Minor/'Cannot Evaluate'; the Major rating comes through E-05, whose summary cites the self-benchmark.",
+   "evidence": "Sec. II p. 3; pp. 8-9; Fig. 9; Ref. [35]",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I15",
+   "issue": "The headline description of Ba3HoRu2O9 as a 'multi-scale inhomogeneous magnetic state' with broad local-field distributions rests on inferences (two components, missing oscillations, incomplete decoupling) that each have an ordinary alternative; only a 10 K transition and persistent relaxation are actually shown.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Each leg is undercut elsewhere: two sites explain two components (p. 9), the pulsed-source cutoff explains missing oscillations (p. 3), and the Redfield field scale is inconsistent (Table I vs Fig. 7); no volume-fraction or field-distribution measurement is presented.",
+   "evidence": "Abstract; pp. 3-9; Conclusion",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I16",
+   "issue": "A series-wide statement that the rare-earth ion 'tunes' the ground state from homogeneous to inhomogeneous via 4d-4f competition is drawn from two compounds measured on two different spectrometers with different backgrounds and fit models.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02",
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Ho was measured on EMU (Abg 0.9 %) and Gd on HIFI (Abg 11 %, alpha 1.256), Gd has no LF data, and neither 'homogeneous' (Gd) nor 'inhomogeneous' (Ho) is established, so the two-point contrast does not support a tuning law.",
+   "evidence": "Sec. II p. 2-3; p. 4; Abstract; Conclusion",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I17",
+   "issue": "The mechanism is asserted rather than tested and is stated inconsistently: p. 10 says the inhomogeneous state is not simply due to Ho anisotropy but to competing 4d-4f interactions, while the Conclusion says rare-earth anisotropy controls the ground state.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03",
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "No measurement in the paper varies or isolates anisotropy or 4d-4f coupling; the argument on p. 10 is by analogy with RMn2O5 and R2BaNiO5, and the Conclusion's first sentence ('rare-earth anisotropy controls the magnetic ground state') contradicts 'not just a basic result of Ho being anisotropic'.",
+   "evidence": "p. 10 text; Conclusion pp. 11-12",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "Accuracy is high: of 15 issues raised at Major, 14 hold up (2 of them somewhat overstated) and one (incomplete LF decoupling does not show dynamics) is only partly valid because the sub-1/3 relaxing tail does show dynamics. Coverage: it uniquely caught the 50/60 K 'Hloc proves short-range correlations' claim, but under-rated two real problems that B raised (the pulsed-source oscillation argument and the meaningless Gd 1:2 amplitude ratio, both Minor in A). Calibration: it rated the thousand-fold Redfield inconsistency only Major and called the Gd dipolar-field sentence 'Contradicted' where 'untested' is the fair reading.",
+  "B": "Accuracy is high: all 14 issues raised at Major or Critical hold up (2 somewhat overstated in wording), and its one explicit 'Supported' where A objected (persistent dynamics) is physically correct and justified with the sub-1/3 tail. Coverage: it missed the 50/60 K short-range-correlation claim that A raised, and rated the Gd 'aligns perfectly' sentence Minor (defensibly). Calibration is the better of the two: the Redfield inconsistency is correctly singled out as Critical, and it adds correct Minor catches A lacks (A2 trend in Fig. 6 contradicting the text, moments being 8.1 K values, drifting Abg).",
+  "better": "B",
+  "why": "The two reports agree on almost all substantive problems, but B is slightly better calibrated (Critical for the Redfield error, correct physics on the persistent-dynamics and Gd 1:2 points) and makes one fewer misjudgement, so an editor relying on one report would be marginally better served by B."
+ },
+ "notes": "Figures on pp. 3, 4, 6, 8 were rendered and read by eye; values taken from plots are approximate. Ref. [35] (the muon-site code) and Ref. [18] supplement were not opened, so the claimed circular benchmark and the 8.1 K moment values were not independently verified. Review B's D-04 (line-shape contrast confounded by fit model/instrument) was merged into the Gd-homogeneity issue; keeping it separate would add one B-only Major issue partly covered by A's F-02. Several severity calls (46 K scale, Gd 1:2 ratio, oscillation argument, Redfield as Critical vs Major) are borderline. The difference between the reviews is small."
+}

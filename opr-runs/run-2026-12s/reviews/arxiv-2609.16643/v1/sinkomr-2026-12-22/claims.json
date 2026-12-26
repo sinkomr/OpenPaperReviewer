@@ -1,0 +1,607 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "For pure dephasing noise, a delta-like approximation of the selection window gives a straightforward inversion which maps the measured coherence of the sensor to the coupled noise",
+      "location": "p. 2, Eq. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1",
+        "C-005"
+      ],
+      "summary": "Standard inversion for pure dephasing; harmonics neglected."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The measured quantity is the weighted sum of NV coherence across the distribution",
+      "location": "p. 2, Eq. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eq. 2, Eqs. S4-S5"
+      ],
+      "summary": "Follows from averaging single-sensor decay over P(d)."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "sequence timing plays a dual role in ensemble noise spectroscopy, setting both the frequency selectivity and the weighted collection of signal across the ensemble",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eq. 2, Fig. 2a-d"
+      ],
+      "summary": "Follows from Eq. 2 and shown in simulation."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "in limit of short interaction times … The inversion … reconstructs the spectral shape of the source spectrum S′ with a coupling strength that is weighted by the expectation value of the depth scaling D(d)",
+      "location": "SI I B, Eq. S9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eqs. S6-S9"
+      ],
+      "summary": "First-order expansion is correct."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the amplitude of S′ and the true scale (i.e. width) of P cannot be disentangled from ensemble noise spectra without a priori knowledge of either",
+      "location": "SI I C",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eq. S10, Fig. S1"
+      ],
+      "summary": "Exact scaling degeneracy, correctly derived and shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "at a thickness of 7 nm the uninformed application of Eqn. 1 consistently underestimates S′ ∝ ω−0.8",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2e, Fig. S2"
+      ],
+      "summary": "Simulation shows the stated bias for the stated model."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "demonstrate how incorporation of the coupling distribution allows accurate parameter extraction of the noise",
+      "location": "abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 2e, Fig. S2, Fig. S1, Fig. S11"
+      ],
+      "summary": "Established in simulation for exact model and low noise; amplitude accuracy overstated; not validated experimentally."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the true noise profile is able to be extracted with high confidence. This remains true even in the presence of readout noise up to 2%",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2e, Fig. S2a, b"
+      ],
+      "summary": "Holds at 2 % noise for widths of about 7 nm or more; exponent errors are large for narrower distributions."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "indicate that a lower fit residual corresponds to more accurate S′ reconstruction",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 3b, Fig. S4b, d"
+      ],
+      "summary": "The correlation holds at low noise and reverses at 2 % noise."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "accurate S′ reconstruction can be achieved by accurately constraining depth distribution width, even when the precise shape of the distribution is not known",
+      "location": "p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 3d, Figs. S1, S3, S5"
+      ],
+      "summary": "Exponent tolerates shape errors; amplitude accuracy is scored on a logarithm."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Provided the coupling distribution is known with high confidence (i.e. capturing distribution width within 10%), our results suggest that accurate parameter extraction is possible even in the presence of realistic experimental noise up to 2%",
+      "location": "Sec. III",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2e, Fig. 3b, Fig. S2, Fig. S4d"
+      ],
+      "summary": "The two tolerances were not tested together and the separate tests do not give accurate extraction."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "the residual comparison accurately identifies the true form of the noise spectrum when the cut-off lies well within the measured band. This remains true in the presence of noise up to 2% and with the insertion of an imperfect … depth distribution",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 4c, d"
+      ],
+      "summary": "Simulated distinction factor exceeds one inside the stated band."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Spin measurements were conducted under a bias field of approximately 70 mT aligned with one set of NV axes",
+      "location": "Methods B",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b, Fig. S9a, Methods B"
+      ],
+      "summary": "NMR dips and 13C revivals give about 64 mT."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "we determine the depth distribution using NV-based nuclear magnetic resonance (NMR) measurements",
+      "location": "p. 5, SI III A",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eq. S26, Eq. 2, Fig. 2a, Figs. S8, S9a",
+        "C-003"
+      ],
+      "summary": "The ensemble NMR model leaves out the depth-dependent background decoherence that the paper shows elsewhere."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "dµ,2 = 5.09 nm and dµ,4 = 10.6 nm for the 2 keV and 4 keV distributions, respectively",
+      "location": "Fig. 5 caption",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 5 caption, Eq. S26"
+      ],
+      "summary": "Values quoted to three figures with no uncertainty and possibly biased deep."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The data spans frequencies from 1 to 10 MHz and constitutes six different XY8-N sequences",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5d, p. 2 definition of omega, Fig. S9a"
+      ],
+      "summary": "Plotted data extend well beyond 1-10 MHz, and the axis is angular frequency."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The data is lastly divided by the envelope to ensure consistent first-point normalisation in the presence of experiment noise",
+      "location": "SI III B",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI III B, SI II A, Fig. S9, Fig. 5d, Fig. S11a, Eq. 2"
+      ],
+      "summary": "Normalisation is consistent only if applied to the model too; it shapes the plotted Sbar roll-off, which the paper does not say."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Despite pronounced curvature that may suggest a frequency cut-off when interpreting the spectrum directly, we find that the data for both ensembles is well fit by a power-law",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 5d, e, Fig. S10, SI III B"
+      ],
+      "summary": "A power law fits the normalised data better than one Lorentzian, but the steep roll-off is from normalisation and no noise-referenced goodness of fit is given."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the residual resulting from a Lorentzian fit is approximately a factor of two greater than for a power-law fit",
+      "location": "p. 6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. S10"
+      ],
+      "summary": "Ratios follow from Fig. S10."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This matches well with the scale of distinction factor predicted by Fig. 4b for ∼ 2% noise",
+      "location": "p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 4c, Fig. 5e"
+      ],
+      "summary": "The simulated and experimental ratios are not the same test."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the similar residual between the power-law and double-Lorentzian … is corroborated with a similarity between S′ spectra over the measurable range",
+      "location": "SI III C",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. S10a-c"
+      ],
+      "summary": "For the 4 keV data the two fitted source spectra differ by several times."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The fitted exponents, α2 = 0.54(2) and α4 = 0.65(2) for the 2 and 4 keV ensembles respectively, are similar, reflecting the detection of a common surface noise profile",
+      "location": "p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 6, Fig. 5f, Fig. S11, SI III D"
+      ],
+      "summary": "Both fits are sublinear power laws, but the exponents differ by about four quoted standard errors and depend on the depth law."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "show that consistent information about the spectral character of MHz-range surface noise can be obtained from two sensing ensembles featuring distinct depth distributions",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 5f, Fig. S10c, Fig. S11"
+      ],
+      "summary": "Agreement is qualitative: both sublinear, not equal in exponent or amplitude."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "In this case the 4 keV fit implies more intense surface noise, with the difference possibly explained by a greater relative prevalence of bulk noise sources for the deeper implant",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: p. 6, SI I D, SI III C"
+      ],
+      "summary": "Offered as a possibility and not tested."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "The agreement between the extracted noise spectra showcases the accuracy of the noise spectrum deconvolution method when the underlying distribution of coupling strengths is well characterised",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07",
+        "D-09"
+      ],
+      "basis": [
+        "paper: Fig. 5f, Fig. S10c, Fig. S11b"
+      ],
+      "summary": "The spectra differ by 2-3 times at equal depth, and no known source tests accuracy."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "The recovery of a power-law noise spectrum deviates from single NV results which resolve Lorentzian spectra [16], and likely reflects the lateral distribution of noise sources across the diamond surface",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 6",
+        "C-001",
+        "C-006"
+      ],
+      "summary": "A mechanism stated as likely with no test."
+    },
+    {
+      "id": "D-12",
+      "group": "D",
+      "text": "We chose to present the d−3 scaling in the main text for consistency with the rest of the text and since the extracted power law exponents for the 2 and 4 keV data sets align more closely",
+      "location": "SI III D",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI III D, Fig. S11",
+        "C-002",
+        "C-001"
+      ],
+      "summary": "Surface spin noise is expected near d^-4; d^-3 was retained partly because it makes the two ensembles agree better."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "These complications have to date precluded sensitivity gains from sensing ensembles being realised in systems where an unknown spectral response is of interest",
+      "location": "p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1",
+        "C-008"
+      ],
+      "summary": "Ensemble noise magnetometry of unknown dynamics has been reported, without this correction."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "a systematic error large enough to misidentify critical behaviour in magnetic systems",
+      "location": "p. 3",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "C-004",
+        "paper: Fig. 2e"
+      ],
+      "summary": "Exponent bias of 0.2 is large on the cited theory scale."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Our results pave the way for using large quantum sensor ensembles for quantitative, broadband noise spectroscopy, with straightforward extension to other solid-state and molecular sensing platforms",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "Plausible for the algebra; needs a known coupling distribution, which is the hard part."
+    }
+  ]
+}

@@ -1,0 +1,791 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The distribution of grain sizes in a polycrystalline material can be determined from a 2D x-ray diffraction pattern by counting and characterizing diffraction spots, so long as the spots are discrete.",
+      "location": "Abstract, p. 1; Introduction p. 1-2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established premise, consistent with the paper's own patterns; the cited sources were not opened."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "As a result, the spot-counting approach to grain size determination is infeasible for many situations of practical interest.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: p. 2, Figs. 2, 4"
+      ],
+      "summary": "Overlap limiting counting is shown; \"many situations\" is not quantified."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The well-known Scherrer equation allows determination of an average grain size from peak broadening, but only works for small grains (typically < 200 nm) [3].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1",
+        "C-007"
+      ],
+      "summary": "Standard limit of the Scherrer method; the cited note could only be read in preview."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "But EBSD also has some limitations, including the need for careful sample preparation and relatively long acquisition times for large areas [2].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard, and visible in the paper's own sample preparation."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "DCT can be performed in the laboratory but struggles to reliably measure the shape of grains smaller than about 40 µm [4–7].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plausible background; sources not opened, so treat as a flag for an expert to check."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Our hierarchical Bayesian approach, which jointly infers the intensity prior, extends previous approaches to intensity distribution recovery [11, 13, 25].",
+      "location": "Discussion, p. 6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2 and p. 6"
+      ],
+      "summary": "Sources not opened; no common-data comparison in the paper."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Joint inference enables intensity information to be shared across the diffraction ring, meaning well-resolved spots can help constrain intensity distribution to inform decomposition in areas with high spot crowding [20, 21].",
+      "location": "Introduction, p. 2; Sec. 4.2, p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2, p. 7, Figs. 2-4, Sec. 6.3",
+        "C-004",
+        "C-008"
+      ],
+      "summary": "Sharing is implemented; its benefit is asserted, not isolated."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Joint inference removes the need to prescribe fixed intensity or grain-size expectation before running analysis.",
+      "location": "Discussion, p. 6; also Sec. 3 p. 7 (\"reducing the need for preliminary spot fitting or calibration scans\")",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. 6.3, p. 10 (bounds, recipe), Sec. 4.2 p. 7",
+        "C-004",
+        "C-006"
+      ],
+      "summary": "No fixed value is prescribed, but supplied bounds and recipe constants remain and their influence is not shown."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "GSD histogram convergence, and therefore completion of our analysis, is defined by that root-mean-square falling below 0.003.",
+      "location": "Sec. 6.4, p. 11; Sec. 4.2, p. 7-8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "True as a definition; it measures sampling precision, not between-chain agreement (noted for the synthesis)."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The inferred full integrated intensities are converted to apparent component volumes using a reflection-specific volume/count coefficient, and then to spherical-equivalent diameters.",
+      "location": "Sec. 4.3, p. 8; Sec. 6.6 Eqs. 7-8, p. 12-13",
+      "type": "method",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.3 p. 8, Sec. 6.1 p. 9, Sec. 6.6 pp. 12-13, Fig. 5",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Synthetic recovery uses the same model in both directions; no independent test of the real-data conversion, inputs unstated."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "we ascribe 2/3 of the flux to a Kα1 incident beam and 1/3 of the flux to a Kα2 beam, then combine detector responses.",
+      "location": "Sec. 6.6, p. 13",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard 2:1 doublet ratio, unreferenced; the doublet splits by about 4 pixels (4.0-4.2) on the {1 1 1} ring."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Baseline simulations use parameters matching the physical configuration of our XRD instrument [8, 23].",
+      "location": "Sec. 4.1, p. 7; Sec. 6.2, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 6.2 p. 9",
+        "C-001"
+      ],
+      "summary": "Geometry and detector match [23]; the flux and exposure differ without explanation."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "we additionally set our X-ray spot size to 510 µm: the maximum spot size on the associated physical instrument [23].",
+      "location": "Sec. 2.1, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1 p. 3",
+        "C-001"
+      ],
+      "summary": "The cited paper has no 510 µm figure; a simulation-setting detail."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "this hierarchical model allows recovery of diffraction peak intensities across a wide variety of grain-size distributions",
+      "location": "Abstract, p. 1; Sec. 2.1, Figs. 2, 3, 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3, 6",
+        "paper: Sec. 6.2 p. 9"
+      ],
+      "summary": "One narrow unimodal family, one realization per case; accurate for modes of 6 µm and above."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "recovery of diffraction peak intensities across a wide variety of grain-size distributions and crystallographic textures",
+      "location": "Abstract, p. 1; Sec. 2.1, Fig. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Sec. 6.2 p. 9"
+      ],
+      "summary": "One GSD and one fibre texture; GSD (not intensity) shown, biased at strong texture."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "But in larger regimes (6 µm to 10 µm) the intensity and grain-size distribution are accurately recovered even though there is substantial overlap of the diffraction spots.",
+      "location": "Sec. 2.1, p. 3, Fig. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "Fig. 2 supports 6-10 µm recovery for this GSD family; one realization per case."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "For the smallest grain sizes, diffraction spot overlap is severe and the RJMCMC method cannot accurately recover the intensity distribution.",
+      "location": "Sec. 2.1, p. 3, Fig. 2a, e, i",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 2e, i show it directly."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the mean nearest-neighbor spacing of the spots is approximately 0.786 times the nominal full widths at half-maximum (FWHM) and 74.7 % of the spots have a neighbor within one FWHM",
+      "location": "Sec. 2.1, p. 3 (6 µm mode)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Not independently reproducible; internally consistent with a random-spacing estimate."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the root mean squared error (RMSE) of the intensity distribution recovery is less than 0.02 (fig. 2 b, f, j)",
+      "location": "Sec. 2.1, p. 3, Fig. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "0.0192 and 0.0168 are printed on the figure."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "From the recovered peak intensities we infer grain-size distributions themselves",
+      "location": "Abstract, p. 1; Figs. 2-5",
+      "type": "model",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "C-01",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 2-5",
+        "C-001"
+      ],
+      "summary": "Works in simulation for 6 µm and larger; in experiment only the two coarsest-grained foils agree with EBSD."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Pooling results reduced the GSD RMSE when compared to single diffraction scans in all cases shown.",
+      "location": "Sec. 2.1, p. 3, Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Visually plausible; the RMSE values the claim is about are not shown."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "histograms with greater than 1000 counted spots seem to show smooth recovery",
+      "location": "Sec. 2.1, p. 3-4, Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Holds for the shown panels as a sufficient condition; the threshold is approximate."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "increasing the strength of the texture causes a shift in recovered GSD towards higher relative grain sizes in patterns with more spot overlap",
+      "location": "Sec. 2.1, p. 4, Fig. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 4g, h show the shift; single realizations."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "This behavior is consistent with unresolved intensity from weaker diffraction spots (smaller grains) being absorbed by brighter nearby peaks.",
+      "location": "Sec. 2.1, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-10"
+      ],
+      "basis": [],
+      "summary": "A hedged consistency statement that the spot-count deficit supports; not tested directly."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "overlap associated with smaller grain size or texturing can cause over-prediction in XRD-derived GSD.",
+      "location": "Discussion, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "C-10"
+      ],
+      "basis": [],
+      "summary": "Fig. 2i and 4h show over-prediction under overlap."
+    },
+    {
+      "id": "C-13",
+      "group": "C",
+      "text": "characterize the regimes of grain size and texture for which this approach is practical",
+      "location": "Abstract, p. 1; Discussion p. 6 (\"Sweeps of synthetic XRD data across a wide range of grain-size regimes and texture strengths demonstrate the conditions under which our approach can adequately recover GSD\")",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 2-4, 6",
+        "paper: Sec. 6.2 p. 9"
+      ],
+      "summary": "Four-to-five isolated conditions without a stated criterion or joint map."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we converted the GSD from the XRD measurements (which are based on a volume fraction) to equivalent area-weighted fractions through a spherical section transformation [24].",
+      "location": "Sec. 2.2, p. 5; Sec. 6.6 Eq. 9, p. 13",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Correct standard sphere-section transform; sphericity untested."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The small grain sizes and strong texture of this specimen are consistent with conditions for which grain sizes were over-predicted in analyzing synthetic data (Figures 2 and 4).",
+      "location": "Sec. 2.2, p. 5, Fig. 5a, e",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-12"
+      ],
+      "basis": [
+        "paper: Fig. 5e vs Figs. 2i, 4h, 6e"
+      ],
+      "summary": "Same direction as the simulated bias, but several times larger than any simulated over-prediction."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "For the 4 at.% Ti sample, the agreement between the XRD and EBSD GSDs is better.",
+      "location": "Sec. 2.2, p. 5, Fig. 5c, g",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Better than 0.7 and 3 at.% in Fig. 5g; peak height differs by about 60 %."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Although it is not apparent from the figure, the integrated intensity around the {1 1 1} ring is about 22% lower for the 4 at.% Ti sample than for the 3 at.% Ti sample, suggesting that the total volume of crystals contributing to the {1 1 1} ring is also lower, likely due to texture.",
+      "location": "Sec. 2.2, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2 p. 5",
+        "C-001"
+      ],
+      "summary": "One number stated in text; texture is not measured and alternatives are open."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "A smaller volume of scattering crystals, with similar grain-size distribution, implies less spot crowding, enabling recovery of smaller grains in the 4 at.% Ti sample.",
+      "location": "Sec. 2.2, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-04"
+      ],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 5f, g spot counts"
+      ],
+      "summary": "Premise unmeasured; the recovered spot counts are higher at 4 at.% than at 3 at.%."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Even closer agreement is observed for the 5 at.% Ti sample, with its larger average grain size.",
+      "location": "Sec. 2.2, p. 5, Fig. 5d, h",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 5h shows close agreement below about 25 µm and an XRD excess tail."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "shows good agreement with EBSD in the more favorable experimental cases",
+      "location": "Discussion, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-03",
+        "D-06"
+      ],
+      "basis": [
+        "paper: Fig. 5g, h",
+        "paper: Sec. 4.4 p. 8"
+      ],
+      "summary": "Qualitative match for two of four foils; no metric, uncertainties or position matching."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "we demonstrate the application of our technique by comparing grain-size distributions in Cu-Ti alloy specimens obtained from 2D x-ray diffraction patterns with those from electron backscatter diffraction (EBSD)",
+      "location": "Abstract, p. 1; Sec. 2.2 (\"We validate our analysis method using experimentally-measured XRD patterns\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "D-01",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 5, Sec. 2.2 pp. 4-5",
+        "C-001"
+      ],
+      "summary": "Comparison carried out; two of four foils agree qualitatively, so \"validate\" overstates."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "As expected, under a fixed pixel-width assumption, the histogram RMSE decreases monotonically with increasing detector distance.",
+      "location": "Sec. 2.3, p. 5, Fig. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The four printed RMSE values decrease; single realizations under a stated assumption."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "To a reasonable approximation, a given diffraction spot subtends a fixed solid angle on the detector. Thus, spot crowding can be reduced by increasing the distance between sample and detector",
+      "location": "Sec. 2.3, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.3 p. 5, Fig. 6 caption",
+        "C-001"
+      ],
+      "summary": "The conclusion holds under the Fig. 6 assumption and agrees with [23]; the stated premise is the opposite assumption."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Compared to EBSD, accessing these experimental volume regimes through XRD by taking more scans is more efficient due to shorter scan times and the lack of surface preparation requirements.",
+      "location": "Sec. 2.1, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4, Sec. 4.2 p. 7",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "Asserted; no timings for either method, and the analysis time is not reported."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "It is additionally possible to recover even smaller grains by characterizing smaller gauge volumes or using an hkl diffraction ring with a lower multiplicity.",
+      "location": "Sec. 2.1, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3 (no figure)"
+      ],
+      "summary": "Plausible, untested."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "This method of grain-size distribution determination is expected to be particularly useful in the context of high-throughput experimentation, where the minimal sample preparation requirements and short exposure times of single-shot x-ray diffraction are substantial advantages relative to microscopy techniques.",
+      "location": "Abstract, p. 1 (the sentence is in the abstract only; the Discussion, p. 6, makes the related statement \"especially well-suited for high-throughput characterization of bulk materials\")",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07",
+        "D-08"
+      ],
+      "basis": [
+        "paper: Sec. 6.2 p. 9, Sec. 6.4 p. 11, Fig. 3, Sec. 2.2",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "Hedged, but no short-exposure recovery test and no analysis time; single-shot holds for mid-sized grains only."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "is fast (∼ 1 s to 10 s per point with a laboratory system such as that in [23], or less at a synchrotron beamline)",
+      "location": "Discussion, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6, Sec. 6.2 p. 9",
+        "C-001"
+      ],
+      "summary": "[23] supports \"as short as 1 s\"; the data analysed here are 30 s (in [23]) or 150 s simulated."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Our approach to grain-size distribution determination from single-shot XRD patterns is complementary to EBSD.",
+      "location": "Discussion, p. 6",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A modest, standard statement."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "the presented framework is a promising approach for autonomous and high-throughput microstructural characterization.",
+      "location": "Discussion, p. 7",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "F-01"
+      ],
+      "basis": [
+        "paper: Sec. 3 p. 7"
+      ],
+      "summary": "\"Promising\" is fair; the \"demonstrated ability\" it rests on is narrower."
+    }
+  ]
+}

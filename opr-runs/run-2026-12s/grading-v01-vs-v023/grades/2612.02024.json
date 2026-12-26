@@ -1,0 +1,436 @@
+{
+ "paper": "arXiv:2612.02024 - Quantifying Electronic, Thermal, and Photonic Contributions to the Spatiotemporal Dynamics of Amorphous Silicon Thin Films",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "B and C are said to be determined from a fluence series (12.5-50 uJ/cm2), but only one fluence per film (233 nm at 50, 355 nm at 21 uJ/cm2) is shown or used.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The main text names only two data sets (233 nm/50 uJ and 355 nm/21 uJ) and says the B, C uncertainties come from values that 'reproduce the measured kinetics of both films'; no fluence-dependent kinetics appear in Figs. 3-6, so the density-scaling test that would separate BN^2 from CN^3 is not shown.",
+   "evidence": "Sec. II D and III C (p. 4, 6), Sec. III E p. 9; Figs. 3-6. SM content (one fluence per film) reported by both reviews, not available to me.",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The headline values B = (1.3+/-0.5)e-9 cm3/s and C = (1.5+/-0.5)e-27 cm6/s are not shown to be unique: uncertainties are an eyeball range over two data sets, with no covariance or sensitivity to the many assumed inputs (D, A, generation profile, spectral amplitudes).",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Table II errors are 'estimated from the range of values that still reproduce the measured kinetics of both films' (p. 6); with two initial densities (8.6e17 and 3.3e18 cm-3) straddling N* a B-C trade-off is expected and is not quantified.",
+   "evidence": "Table II; Sec. III C p. 6; Sec. III E p. 9",
+   "checked_figure": false,
+   "recomputed": "N* = B/C = 1.3e-9/1.5e-27 = 8.7e17 cm-3 (paper: 9e17, ok). With stated errors N* ranges 0.8e-9/2.0e-27 = 4e17 to 1.8e-9/1.0e-27 = 1.8e18. tau_c at N=7e18: BN=9.1e9, CN^2=7.35e10 s-1 -> 12 ps (paper ~10 ps, ok)."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The claim that the dominant recombination order depends on density (both 2nd and 3rd order needed) is not tested against B-only or C-only fits of the same data.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The crossover at N* ~ 9e17 cm-3 is an arithmetic consequence of the fitted B and C; the paper shows no fit with either term removed, which is the control needed for a paper that positions itself against Esser (2nd order) and Scholz (3rd order).",
+   "evidence": "Sec. III E p. 9 ('Our model retains both the second- and third-order terms and shows...')",
+   "checked_figure": false,
+   "recomputed": "At <N0> = 8.6e17: BN = 1.1e9 s-1, CN^2 = 1.1e9 s-1 (equal); at 3.3e18: BN = 4.3e9, CN^2 = 1.6e10 s-1 (Auger 3.8x)."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The abstract claim that the work 'addresses long-standing uncertainties concerning the dominant order and rate of recombination' is an overclaim: it adds a third, model-dependent estimate whose C is 65x Scholz's and B 4.6x below Esser's without reconciling them.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The explanation offered for the disagreement (fit windows of earlier work) is asserted, not tested by refitting restricted windows; the 65x gap in the Auger constant is stated but left unexplained.",
+   "evidence": "Abstract; Sec. III E p. 9",
+   "checked_figure": false,
+   "recomputed": "1.5e-27/2.3e-29 = 65; 6e-9/1.3e-9 = 4.6."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "Main text and Conclusions say the data are fit with a constant Smith parameter C_S ~ -0.4 after ~5 ps, whereas the supplement's prescription C_S = -0.4(1 - dT_norm) reportedly gives C_S ~ 0 at 5 ps and -0.4 only near 100 ps.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03",
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "cannot_determine",
+   "true_severity": "Major",
+   "reason": "The SM formula is not in the files I may read; both reviews report it identically, and Fig. 6(a) shows dTp still at its plateau (~3.3 K, its maximum) at 5 ps and dTe ~ 3.6 K, so any C_S tied to a normalised temperature would indeed not have reached its final value by 5 ps. If the SM is as described the objection is correct and affects one of the four numbers quoted in the Conclusions.",
+   "evidence": "Sec. III D p. 7; Conclusions p. 9; Fig. 6(a) p. 8",
+   "checked_figure": true,
+   "recomputed": "Fig. 6(a): dTp ~3.3 K at 5 ps (peak), ~1 K at >=100 ps; dTe 12 K -> 3.6 K (1-10 ps) -> 1 K (100 ps)."
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The separation into electronic (Drude-Smith, band-filling), thermal (band-gap shift) and photonic contributions is model-defined and not shown to be unique: term amplitudes (C_BF, C_S, dEg/dT) are fitted or prescribed and no alternative decomposition is tested.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "F-01",
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 5(a,b) shows three smooth, partly compensating spectral terms (BF negative and BG positive in the same 520-700 nm region) with separately adjustable amplitudes; agreement in Fig. 5(e,f) therefore shows sufficiency, not uniqueness, and no residuals or parameter correlations are given.",
+   "evidence": "Fig. 5(a,b,e,f) p. 7; Eqs. 5-8; Sec. III D",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The model is called 'transferable' and 'applicable to films of different thickness and grown under different conditions', but it is applied to two thicknesses from a single growth recipe of one material.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "F-01",
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The scope statement is correct (one PECVD recipe, 233 and 355 nm), but this is a framing claim to be toned down; no quantitative conclusion depends on it.",
+   "evidence": "Abstract; Introduction p. 2; Sec. II A",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The 'properly extracted' depth-resolved carrier evolution N(z,t) is a model output from depth-integrated R/T data with assumed transport inputs, not an independently tested measurement.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "True that Fig. 4(a)/6(c) are simulation outputs, but inferring profiles from a TMM-coupled model fitted to broadband R and T (which carry some depth sensitivity through the fringes) is accepted practice; the substantive missing control is the diffusion test, counted separately (I9).",
+   "evidence": "Abstract; Fig. 4(a) p. 6; Fig. 6(c) p. 8",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The headline statement that carrier diffusion (together with higher-order recombination) homogenises the carrier profile within 100 ps rests on an assumed D(t) (literature electron mobility via Einstein relation, no ambipolar treatment, no D = 0 or varied-D comparison), and the profile is not actually flat at 100 ps.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "D in Fig. 6(b) (17 -> 7 -> ~3 nm2/ps) is just mu = 7 -> 1 cm2/Vs times kT/e, i.e. an input; the fits are never shown to be sensitive to it, and Fig. 6(c) still has a ~1.6x front/back contrast and a residual dip at ~205 nm at 100 ps. Nonlinear recombination alone flattens the profile strongly, so the diffusion attribution is untested.",
+   "evidence": "Fig. 6(b,c) p. 8; Sec. III E p. 9; Abstract",
+   "checked_figure": true,
+   "recomputed": "D = mu kT/e: 1 cm2/Vs x 0.0259 V = 0.026 cm2/s = 2.6 nm2/ps; 7 cm2/Vs -> 18 nm2/ps (matches Fig. 6b). Fig. 6(c): 1 ps 7.0e18 (surface) vs ~0.6e18 (205 nm) = ~12x; 100 ps ~1.55e18 vs ~0.95e18 = 1.6x. Integral of D dt over 100 ps ~ 7x10 + ~4x90 = ~430 nm2; fringe period ~60 nm -> k^2 = 0.011 nm-2, damping exp(-4.7): diffusion can erase fringes in the model, but not the 233 nm-scale gradient (sqrt(2*430) = 29 nm)."
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The claim that the model reproduces dR/R, dT/T and dAbs 'for all measured wavelengths and times' is overstated: for the 355 nm film (SM figures) peak amplitudes are reportedly off by 30% or more, and no residuals or fit statistics are given.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same misfit noted (30-100% for 355 nm) but rated Minor; also mentioned inside E-01"
+   },
+   "assessment": "cannot_determine",
+   "true_severity": "Minor",
+   "reason": "The 355 nm comparisons are only in the SM, which I could not read; the 233 nm fits in Fig. 5(e,f) are good at 1 ps and 2000 ps apart from small deviations near 830-900 nm. Both reviews independently report a 355 nm amplitude misfit, so it is probably real; absence of any fit metric is verifiable and is a Minor-to-Major point depending on the size of the misfit.",
+   "evidence": "Fig. 5(e,f) p. 7; Sec. III E p. 8; SM Figs. S2-S7 not available",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I11",
+   "issue": "dEg/dT = -(8+/-1)e-4 eV/K is obtained by scaling the band-gap term to a computed temperature rise of ~1 K, so it is degenerate with the model's heat capacities and absorbed energy, and the +/-1 is not a derived uncertainty.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same objection, rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "The value scales inversely with the modelled dT (Fig. 6a: ~1 K at late times), which depends on assumed Cl/Cp; the quoted 12% error cannot cover that. But the result sits inside the cited 4-8e-4 eV/K range and no other conclusion depends on it, so it is a should-fix point rather than a weakened conclusion.",
+   "evidence": "Sec. III D p. 8; Fig. 6(a), Fig. 4(d)",
+   "checked_figure": true,
+   "recomputed": "Absorbed energy ~ <N0> x 2.38 eV = 3.3e18 x 3.81e-19 J = 1.26 J/cm3; with Cl ~ 1.7 J/cm3K -> mean dT ~ 0.7 K, consistent with the ~1 K near-surface value in Fig. 4(d)/6(a). Band shift then ~ 8e-4 eV; a 20% error in Cl moves dEg/dT by 20%."
+  },
+  {
+   "issue_id": "I12",
+   "issue": "'We observe a time-dependent diffusion coefficient' describes an imposed linear mobility-versus-Te law, not an observation, and no constant-D comparison is given.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same point, rated Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Correct that D(t) in Fig. 6(b) is a prescribed mapping of mu between literature limits; but the paper says on p. 9 'We define the carrier diffusion coefficient D(t) using the Einstein relation', and uses 'observe' for model outputs throughout, so this is a wording problem (the missing-control part is I9).",
+   "evidence": "Sec. III C p. 6; Sec. III E p. 9; Fig. 6(b)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The 'electronic temperature' that 'remains elevated over 100 ps' is only a few kelvin above ambient because the model's Ce is hundreds of times a carrier-gas heat capacity; Te is an effective bookkeeping variable, not evidence of hot carriers (and the cited support concerns perovskites).",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-03",
+     "C-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same point split over two Minor claims"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 6(a) peaks at dTe ~ 12 K although each carrier receives 0.66 eV excess energy; the implied Ce is ~200x that of the carrier gas. The statement is true inside the model and the physics label is misleading, but B, C and dEg/dT do not hinge on it; it mainly sets the clock for D(t), C_S(t) and band filling.",
+   "evidence": "Fig. 6(a) p. 8; Fig. 4(b) p. 6; Eq. 4b",
+   "checked_figure": true,
+   "recomputed": "dE = 2.38 - 1.72 = 0.66 eV; at N = 7e18: 0.74 J/cm3 deposited; dTe = 12 K -> Ce ~ 0.06 J/cm3K vs 3NkB = 2.9e-4 J/cm3K, ratio ~210. A real carrier gas would reach 0.66 eV/3kB ~ 2500 K."
+  },
+  {
+   "issue_id": "I14",
+   "issue": "The claims that evolving C_S 'avoids overestimation of decay rates' and that single-wavelength analyses without these terms 'lead to erroneous conclusions' are not demonstrated: no constant-C_S or single-wavelength fit of the authors' own data is shown.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-07",
+     "F-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "single-wavelength sentence judged Unsupported but Minor; the C_S 'avoids overestimation' sentence not extracted"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "This is the paper's explanation for why earlier B and C values disagree, yet no fit with C_S fixed (or a single-wavelength kinetic fit) is shown to yield different rate constants; Fig. 5(a,b) shows only that terms mix at a given wavelength. A referee would require this control before accepting the reconciliation argument.",
+   "evidence": "Sec. III E p. 8-9; Fig. 5(a,b)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I15",
+   "issue": "The first-order coefficient A = 1e5 s-1 (10 us) is assumed without a source, although ps-ns trapping is reported for a-Si:H; a larger A would be degenerate with B at the lower densities.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "low",
+   "A": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "A coefficient not questioned (C-01 only notes generically that some parameters are assumed)"
+   },
+   "B": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "A is indeed unsourced and never floated, and at N ~ 4e17-9e17 cm-3 a first-order rate of ~1e9 s-1 would compete with BN. But the ps 'trapping' in the literature is relaxation into tail states, which this model treats through C_S rather than as population loss, and the paper states the term is negligible; a sensitivity check is warranted, not a Major finding.",
+   "evidence": "Sec. III C p. 6; Table II",
+   "checked_figure": false,
+   "recomputed": "BN at 8.6e17 = 1.1e9 s-1; at late-time N ~ 4e17 (Fig. 6c, 1000 ps) BN = 5e8 s-1, versus A = 1e5 s-1: A would need to be ~1e4 times larger to matter."
+  }
+ ],
+ "compare": {
+  "A": "14 issues raised at Major; 12 are real (valid or valid_overstated) and 2 rest on the supplement, none is wrong. But only 7-8 deserve Major: A over-rates five interpretive or wording points (transferability, depth-profile as model output, dEg/dT error bar, 'observe' D(t), effective Te) and possibly the 355 nm fit. Coverage is complete for the real Major problems, including the missing constant-C_S / single-wavelength control that B rates only Minor; it misses only the unsourced A coefficient, which is Minor.",
+  "B": "10 issues raised at Major; 8 are real, 1 depends on the supplement and 1 (A = 1e5 s-1) is only partly valid. 6-7 deserve Major; it over-rates three (transferability, depth-profile, A coefficient). It under-rates one real Major gap (no demonstration that ignoring C_S evolution or using single wavelengths biases the rates) and does not extract the 'avoids overestimation' sentence. Its Minor ratings for dEg/dT, D(t) wording, Te and the 355 nm fit match my own, and it backs the diffusion objection with a D = 0 reproduction.",
+  "better": "B",
+  "why": "Both find the same core problems (unshown fluence series, non-unique B/C, untested recombination order and diffusion role, C_S inconsistency, non-unique decomposition); B's severity ratings are closer to a referee's, so an editor is less likely to be misled about what is essential, though the margin is small and A has one more genuine Major point."
+ },
+ "notes": "The Supplemental Material is not included in the provided paper files, so issues resting on it (C_S formula, 355 nm fits, single fluence per film, parameter table) could only be checked against the main text and figures; I5 and I10 are marked cannot_determine. Figure values were read by eye from 110-220 dpi renders. Review claim F-01 (A) was assigned to both I6 and I7 because it combines uniqueness and transferability; A's E-07 and F-06 were merged into I14 (medium confidence). No web lookups were made."
+}

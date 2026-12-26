@@ -1,0 +1,646 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "the S11 parameters can be expressed as follows",
+      "location": "Sec. 2.1, Eqs. (1)-(2)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (1)-(2)"
+      ],
+      "summary": "Zeros and poles of Eq. (2) are the eigenvalues of H(-1) and H(+1)."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "External probing channel shifts the EP conditions of the reflection-zero and scattering-pole spectra away from that of the intrinsic eigenmodes",
+      "location": "Sec. 2.1, Fig. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eq. (1)",
+        "paper: Fig. 1"
+      ],
+      "summary": "Follows from Eq. (1): thresholds are |kp + s gamma/2 - km|/2."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The resonant frequency of phonon is identified as: = 4.1584 GHz.",
+      "location": "Sec. 2.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "The -500 Oe trace has its minimum at 4.158 GHz."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The SAW resonator exhibits a measured quality factor of approximately 81",
+      "location": "Sec. 2.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2"
+      ],
+      "summary": "The measurement is in the missing supplement; loaded or unloaded is not said."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "A unified one-port input–output model connects the measured complex S₁₁ response to the field-driven dynamics of the reflection zeros and the angle-tuned intrinsic magnon–phonon eigenmodes.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c, 2d, 3a, 4a, 4c, 4d, 4f"
+      ],
+      "summary": "Inferred parameters reproduce the zero positions, but no fit to complex data is shown, and Eq. (2) as printed misses the resonance depth and double minimum."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the linear S11 values at H = 195 and 400 Oe are below 2×10−3, indicating near zero reflection",
+      "location": "Sec. 3.1, Fig. 2d",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "Fig. 2d minima are below 0.001 at both fields."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the reflection coefficient (<−70 dB) is nearly equal to zero",
+      "location": "Sec. 3.1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "The plotted 400 Oe minimum is about -63 dB, not below -70 dB."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "with an S11 dip of −22.8 dB",
+      "location": "Sec. 3.1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d",
+        "paper: Fig. 4a"
+      ],
+      "summary": "Figs. 2d and 4a show -34 dB at 330 Oe."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "there is a pronounced avoided crossing gap on the dispersion of phonons at H = ±330 Oe",
+      "location": "Sec. 3.1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c",
+        "paper: Fig. 4a"
+      ],
+      "summary": "The data show a 0.2 dB, 0.9 MHz double minimum and no repelled branches."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Their intersections locate the conditions at which both components simultaneously approach zero",
+      "location": "Sec. 3.1, Fig. 2e",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2e"
+      ],
+      "summary": "The Re and Im zero contours cross at four field-frequency points."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the corresponding trajectories of complex S11 in the Argand plane (Fig. 2(f)) approach and pass through the origin",
+      "location": "Sec. 3.1, Fig. 2f",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2f"
+      ],
+      "summary": "The 185, 195 and 400 Oe loci pass through the origin within line width."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The reflection coefficient is the lowest at the magnetic field where the π phase jump occurs",
+      "location": "Sec. 3.1, Fig. 2g",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2g"
+      ],
+      "summary": "195 and 400 Oe show abrupt steps of about 2.9 rad; 330 Oe a gradual one."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "a phase change > π appears at H = 185 Oe",
+      "location": "Sec. 3.1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2g"
+      ],
+      "summary": "Unwrapped, the 185 Oe phase steps down by about 3.4 rad, more than pi in size; the plotted spike is a wrap."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "the phase change caused by the magnetic moment reversal owing to magnetic dynamics can be ruled out",
+      "location": "Sec. 3.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1"
+      ],
+      "summary": "No magnetization loop or saturation field is given."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "the accumulated phase of the experimentally measured complex S11 changes by Δ𝜙 = −2𝜋",
+      "location": "Abstract; Sec. 3.1, Fig. 2h",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2g",
+        "paper: Fig. 2h"
+      ],
+      "summary": "A closed loop of measured points accumulates -2pi, consistent with the sign reversal between 185 and 195 Oe."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "the gap between the two RLs narrows with increasing θ and finally disappears",
+      "location": "Sec. 3.1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1"
+      ],
+      "summary": "The evidence is in S4, which is not supplied."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The low-loss reflection zero approaches and crosses the real-frequency axis twice",
+      "location": "Sec. 3.1, Fig. 3a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Follows from Eq. (2) when the bare zero sits slightly below the axis."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The magnetic-field magnitude tunes the magnon–phonon detuning, driving a low-loss reflection zero across the real-frequency axis and producing two field-tunable RLs with near-vanishing reflection.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c, 2g, 3a, 4c"
+      ],
+      "summary": "Near-zeros and one sign reversal are measured; the drawn field-to-detuning relation is far shallower than a saturated film allows and is not supported by magnon data."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "This behavior indicates that the system does not reach a reflection-zero EP at this point.",
+      "location": "Sec. 3.1, Fig. 3d",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 3d",
+        "paper: Fig. 4d"
+      ],
+      "summary": "The plotted g is below the plotted reflection-zero threshold."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The calculated phase evolution is also consistent with the experimentally observed restructuring of the S11 phase in Fig. 2(g).",
+      "location": "Sec. 3.1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2g",
+        "paper: Fig. 3b-f"
+      ],
+      "summary": "Qualitative agreement at the measured fields; no measurement beyond the second reflectionless field."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the phonon frequency splits at H = ±330 Oe, but no splitting and a single Lorentzian line shape are maintained at 500 Oe",
+      "location": "Sec. 3.2, Fig. 4a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Two shallow minima at ±330 Oe, one at -500 Oe."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "indicating a magnon-phonon coupling with g larger than dissipation rates difference at the resonant field",
+      "location": "Sec. 3.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4d",
+        "paper: Fig. 4e"
+      ],
+      "summary": "The double minimum does not show that g exceeds the EP threshold; 'difference' should read half the difference."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "g∝ h. The h value is determined by the magnetization orientation and the dominant strain component εxy",
+      "location": "Sec. 3.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Dreher et al. give the shear-strain driving field with a cos 2phi dependence."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the S11 frequency splits with two resonance peaks when |θ| ≤ 10° and merges with a single Lorentzian peak when |θ| > 10°",
+      "location": "Sec. 3.2, Fig. 4b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "Holds at positive angles; the -15 degree trace still has two features."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "We attributed the strong in-plane anisotropy to the non-uniform magnetic film growing on the IDT.",
+      "location": "Sec. 3.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Sec. 3.2",
+        "paper: Fig. 4b, 4d",
+        "C-001"
+      ],
+      "summary": "No measurement of non-uniformity supports the attribution; no conclusion rests on it."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The model reproduces the magnon–phonon anticrossing as well as the field-dependent reflection features observed experimentally",
+      "location": "Sec. 3.2, Fig. 4c",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2c",
+        "paper: Fig. 4c"
+      ],
+      "summary": "Near-zero positions agree; no anticrossing is visible, the double minimum is not reproduced and no quantitative comparison is given."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "𝑔 remains below the reflection-zero EP threshold and above the scattering-pole EP threshold, whereas it crosses the intrinsic-mode threshold 𝑔",
+      "location": "Sec. 3.2, Fig. 4d",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-06"
+      ],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "The fit that yields g and the thresholds is not supplied and has no uncertainties."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "the real parts of 𝜆± are split while their imaginary parts are nearly coalesced",
+      "location": "Sec. 3.2, Figs. 4e-f",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-07"
+      ],
+      "basis": [
+        "paper: Fig. 4d, 4e, 4f"
+      ],
+      "summary": "The split/coalesced pattern is as plotted, but the splittings and mean loss do not follow from the plotted g and threshold."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "Independently, rotating the magnetic field tunes the magnon-phonon coupling strength 𝑔",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-07"
+      ],
+      "basis": [
+        "paper: Fig. 4b, 4d",
+        "C-001"
+      ],
+      "summary": "The response changes strongly with angle and coupling must depend on it; the plotted g values are not established."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "driving the intrinsic magnon–phonon eigenmode spectrum across an exceptional point, identified by the exchange between real-part and imaginary-part eigenvalue splitting",
+      "location": "Abstract; Sec. 3.2; Conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-07",
+        "E-08",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 4a, 4b, 4d, 4e"
+      ],
+      "summary": "The exchange of splittings is computed from unshown fits, and the measured feature offered for it is not the eigenmode splitting."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Here, we demonstrate two-dimensional magnetic control of RLs and EPs in an on-chip magnon–phonon system",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "E-10"
+      ],
+      "basis": [
+        "paper: Sec. 3.1 (S4 statement)",
+        "paper: Fig. 4b"
+      ],
+      "summary": "Field magnitude and angle both change the response; independent control of the two singularities is not shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "These results establish a magnetically programmable non-Hermitian magnon-phonon platform for integrated wave control and compact vector magnetic sensing.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "E-10"
+      ],
+      "basis": [
+        "paper: Conclusion"
+      ],
+      "summary": "No sensing or wave-control measurement is reported; the Conclusion itself words this only as potential."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "By magnetically tuning the phase of a complex coupling constant, that work showed that its imaginary component provides an additional channel",
+      "location": "Introduction",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The arXiv version of Ref. [36] reports this."
+    }
+  ]
+}

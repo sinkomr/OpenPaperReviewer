@@ -1,0 +1,400 @@
+{
+ "paper": "arXiv:2611.09510v1 - Superconducting Fluctuation Driven Quantum Transport in Bi2Sr2CaCu2O8+delta Thin Films",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "SF is said to be 'established' as the dominant mechanism of the MC/transport near Tc, but this rests on flexible multi-parameter AL+MT fits (free Tc, C, tau_phi, D) pushed to T/Tc=1.02 outside the Gaussian regime, with no parameter uncertainties and with inhomogeneous-Tc broadening and vortex MR (and the unanalysed below-Tc MC / 'vortex-dynamics' half of the headline) not excluded.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-05",
+     "G-03",
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-13",
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2(b-d) fits use four free parameters including an ad hoc MT multiplier C, at T/Tc=1.021-1.166 where R(T) of B08D is already on the steep resistive drop; fitted values are not tabulated. SF is the plausible origin of the mS-scale cusp, so the conclusion is weakened rather than overturned.",
+   "evidence": "p.5 Fig. 2(b-d) legends; p.6 Eqs. 14-17 and fit-parameter paragraph; Fig. S3(b)",
+   "checked_figure": true,
+   "recomputed": "68/66.5 = 1.023 (legend 1.021), ln(T/Tc) = 0.021-0.022, i.e. reduced temperature ~2%, inside the critical/inhomogeneity-broadened region of a transition whose 10-90% width is ~10 K"
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The R(T) fluctuation fit of B18 covers only 78-88 K with three free amplitudes plus Tc, tau, tau_phi, yet the text concludes that transport over 78-100 K is governed by SF; the fit quality does not discriminate against a broadened/inhomogeneous transition.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-02",
+     "B-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim extracted, rated Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The stated fit window (78-88 K) and the claimed range (78-100 K) do differ (p.3), and Eq. 6 with free A_AL, A_MT, A_DOS will fit any smooth rounding; but this is a supporting statement about R(T), not a result on which a conclusion hinges, so Major is too high.",
+   "evidence": "p.3 text below Eq. 6 and Fig. 1(d)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The 80-90 K cusp of B08D is attributed to WAL because HLN fits it, but the fitted HLN parameters are not WAL-like (alpha' falls from 0.85 to 0.15 over 8 K, l_phi increases with temperature and is only ~22-35 nm) and there is no independent evidence of spin-orbit-driven antilocalization in the film.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03",
+     "D-06",
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05",
+     "C-12"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2(f,g) legends give alpha'=0.85, l_phi=27.5 nm at 82 K and alpha'=0.15, l_phi=34.8 nm at 90 K (21.9 nm at 80 K): l_phi growing on warming and a prefactor changing ~6x are both contrary to a single-channel WAL correction, so a two-parameter HLN fit to a rounded dome over +-0.8 T does not identify WAL.",
+   "evidence": "p.5 Fig. 2(e-g) legends and text; p.6 'WAL regime' paragraph",
+   "checked_figure": true,
+   "recomputed": "alpha' ratio 0.85/0.15 = 5.7; l_phi 21.9 -> 27.5 -> 34.8 nm at 80 -> 82 -> 90 K (rises with T)"
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The statement that SF 'does not exist' in the WAL window is asserted from the failure of one SF fit at 80 K and is inconsistent with the second film, where SF fits are used at the same or higher reduced temperature.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-12",
+     "C-14"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "B08D 'WAL-only' window is T/Tc=1.20-1.35, while B18 is fitted with the SF model up to 100 K, T/Tc=1.31 (Fig. S2(b)), so absence of SF at 1.2-1.35 Tc is contradicted by the paper's own second sample; fluctuation conductivity in Bi-2212 is also well known to extend well above 1.3 Tc.",
+   "evidence": "Abstract; p.6; Fig. 2(e-h); Fig. S2 and SI section 2 text",
+   "checked_figure": true,
+   "recomputed": "80/66.5 = 1.203, 90/66.5 = 1.353; 100/76.19 = 1.313 (legend 1.309)"
+  },
+  {
+   "issue_id": "I5",
+   "issue": "Fig. S2(f), labelled 105 K (T/Tc=1.373) for B18, shows a sharp cusp of about -48 mS at 1 T inside the 100-110 K window the text says has no SF and only a microsiemens WAL cusp, and the MC magnitudes across 80-110 K are non-monotonic in temperature.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "SI section-2 regime statement and Fig. S2(f) not examined; cross-sample mismatch only touched in D-08/E-04"
+   },
+   "B": {
+    "claims": [
+     "C-14"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Read from Fig. S2 at 300 dpi: 110 K about -6 microS at 0.7 T, 105 K about -48 mS at 1 T, 100 K about -0.3 mS at 1 T, 90 K about -0.12 mS at 1 T, 80 K about -0.35 mS at 1 T. The 105 K panel is ~150x the 100 K one and ~10^4x the 110 K one and is not mentioned in the text; whether it is a mislabel or real, the only replication data set is internally contradictory as presented.",
+   "evidence": "p.12 Fig. S2(a-f) and SI section 2 text",
+   "checked_figure": true,
+   "recomputed": "48 mS / 0.3 mS = 160; 48 mS / 6 microS = 8000; two panels are both labelled 90 K with T/Tc = 1.244 and 1.179 (i.e. 94.8 K and 89.8 K)"
+  },
+  {
+   "issue_id": "I6",
+   "issue": "Two-dimensional HLN/SF theory is justified by l_phi = 277 nm >> t at 68 K, but in the HLN window itself the fitted l_phi (22-35 nm) is comparable to or below the 35 nm thickness, so the 2D criterion is not met where the WAL analysis is done.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-09",
+     "G-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2(e-g) legends give l_phi = 21.9, 27.5, 34.8 nm against t = 35 nm (Table S3), while the text (p.4) quotes only the 68 K value of 277 nm; the 2D HLN form is therefore being applied where l_phi <= t.",
+   "evidence": "p.4 dimensionality paragraph; p.5 Fig. 2(b,e,f,g) legends; Table S3",
+   "checked_figure": true,
+   "recomputed": "l_phi/t = 21.9/35 = 0.63, 27.5/35 = 0.79, 34.8/35 = 0.99; 277.8/35 = 7.9 only at 68 K. Also sqrt(1e-4 m2/s x 4e-10 s) = 200 nm < 278 nm quoted"
+  },
+  {
+   "issue_id": "I7",
+   "issue": "A BKT transition (and hence quasi-2D superconductivity) is claimed as confirmed from a Halperin-Nelson R(T) fit and a gradual alpha(T) crossing 3, without a jump in alpha, without excluding heating/inhomogeneity/finite-size effects, and with T_BKT lying 10-27 K below Tc in 35-40 nm films.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "G-01",
+     "B-04",
+     "B-05",
+     "B-06",
+     "B-08",
+     "G-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": "Major only through G-01; the dedicated BKT claims B-04/B-05/B-06 are Minor and B-09 (hedged abstract wording) Supported"
+   },
+   "B": {
+    "claims": [
+     "B-05",
+     "B-09",
+     "B-04",
+     "B-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 1(f) shows alpha rising smoothly from 1 at ~77 K to 3 at 66 K with no discontinuity, the fits in Fig. 1(e) are at the high-current end, and the HN fit window (68-78 K) extends above the fitted mean-field Tc of 76.19 K; for B08D T_BKT=39.9 K is extrapolated from a 55-65 K window and Table S3 says 33 K. A ~23-bilayer film on a mm-scale bar should have T_BKT within a small fraction of Tc, so these are the signatures of a broadened transition (the paper's own ref. 41), not a demonstrated BKT transition.",
+   "evidence": "p.3 Fig. 1(d-f); p.4; Fig. S3(c); Table S3",
+   "checked_figure": true,
+   "recomputed": "35 nm / 1.54 nm per bilayer = 23 bilayers; (Tc - T_BKT)/Tc = (76.19-66.85)/76.19 = 12% for B18 and (66.5-39.9)/66.5 = 40% for B08D; Pearl length 2*lambda^2/d with lambda(0) ~0.25 um = 3.6 um at T=0, far below the mm sample size"
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The abstract argues that BKT signatures 'underscore' that the dominant physics is pairing-driven rather than single-particle interference, which is a non sequitur: BKT-like behaviour below Tc says nothing about the origin of the MC above Tc.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "abstract BKT sentence extracted as B-09 and judged Supported as a hedged statement; the inference is not assessed"
+   },
+   "B": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The logical gap is real (abstract, sentence 5), but it is a rhetorical link in the abstract rather than a separate result; it adds nothing beyond the BKT and SF-dominance issues and does not merit Major on its own.",
+   "evidence": "p.1 abstract",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The claim that WAL-like features emerge only in conjunction with superconducting fluctuations rests on a single non-superconducting control (B59g) that is 120 nm thick, strongly insulating (2-11 kOhm), annealed differently, and measured only at 2 K, where it shows a WL-sign cusp.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03",
+     "E-01",
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03",
+     "D-02"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. S5 shows one film with dR/dT<0 and negative MR at 2 K only; no MC is shown at 80-110 K, the film differs in thickness (120 vs 35-40 nm), resistance and anneal (830 C, 3 h), so it cannot isolate the role of superconductivity. The abstract sentence does not stand, but it is a supporting inference rather than the paper's central result, so Major rather than Critical.",
+   "evidence": "p.15 Fig. S5 and text; Tables S2, S3; abstract; p.5",
+   "checked_figure": true,
+   "recomputed": "Fig. S5(b): R falls from ~12990 to ~12750 Ohm at 2 T, i.e. -1.8% (WL sign) at 2 K"
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The Hall sign reversal is presented as a change of carrier type and a 'reorganization of transverse transport coincident with the onset of superconductivity', although it occurs inside the resistive transition in one film and is the well-known fluctuation/vortex Hall anomaly of cuprates.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-02",
+     "F-03",
+     "F-04"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claims extracted, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "E-02",
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 3(b) does show R_xy changing sign near 77-78 K and the paper itself cites the vortex/fluctuation explanation (refs. 52, 53); 'hole-like to electron-like carrier concentration' is loose wording that should be corrected, but the observation stands and no main conclusion depends on it.",
+   "evidence": "p.6 Fig. 3 and text; p.7",
+   "checked_figure": true,
+   "recomputed": "78/66.5 = 1.17 Tc (fit Tc), but Table S3 gives Tc0 = 74 K, so the reversal lies within the resistive transition"
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The stated gap that superconducting fluctuations in BSCCO have been studied spectroscopically rather than by transport is contradicted by the paper's own reference 34 (fluctuation conductivity of Bi-2212 whiskers) and by Table S1 (Heine 1999, Latyshev 1995 magnetoresistance studies of fluctuations).",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "G-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim extracted, Contradicted, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Ref. 34 is titled 'Possible dominance of the Maki-Thompson process in the fluctuation conductivity of Bi-2212 superconducting whiskers' and Table S1 rows 4 and 9 list MR studies of suppressed fluctuations, so the novelty framing is wrong and must be rewritten; it weakens the novelty case but not the data conclusions, hence Minor (borderline Major for an editor weighing novelty).",
+   "evidence": "p.2 introduction; reference 34; Table S1",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I12",
+   "issue": "Reproducibility 'across multiple samples' is overstated: the two analysed films put the SF and WAL-like windows at different reduced temperatures and have very different T_BKT/Tc, quoted Tc and T_BKT values vary between text, SI and Table S3, and the third film (B06C) has raw R(B) only with no MC analysis.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04",
+     "E-05",
+     "B-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "covered in E-04/E-05 at Minor"
+   },
+   "B": {
+    "claims": [
+     "F-03",
+     "B-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "WAL-like window is 80-90 K (T/Tc 1.20-1.35) in B08D but 100-110 K (1.31-1.44) in B18; T_BKT/Tc is 0.88 in B18 and 0.60 in B08D; Table S3 lists T_BKT 33 K and Tc0 74 K for B08D against 39.9 K and 66.5 K in the text, and T_BKT 78 K for B06C. 'Excellent agreement' and 'highly reproducible' therefore hold only for the qualitative sequence, which materially weakens the generality claimed in the conclusions.",
+   "evidence": "SI sections 2-4, Figs. S2-S4, Table S3; Fig. 2(h)",
+   "checked_figure": true,
+   "recomputed": "66.85/76.19 = 0.877; 39.9/66.5 = 0.600; 110/76.19 = 1.444"
+  },
+  {
+   "issue_id": "I13",
+   "issue": "The claim that quantum interference plays 'at most a subordinate' role confined to a narrow precursor regime is untested, because the combined model (Eq. 8) is never fitted and no interference term is included in the SF range.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "G-04",
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01",
+     "C-11"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": "raised inside F-01 (narrow QI precursor regime not shown); C-11 on the unfitted Eq. 8 is Minor"
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "It is true that Eq. 8 is never fitted (p.4-6), but the data themselves bound the interference-like term: the cusp is ~1-9 microS at 80-90 K against 3-12 mS at 68-72 K (Fig. 2), so 'subordinate near Tc' follows from magnitudes without a joint fit; the residual objection is to the WAL label, already covered above.",
+   "evidence": "p.5 Fig. 2(b-g) y-axes; Eq. 8",
+   "checked_figure": true,
+   "recomputed": "12 mS / ~1-9 microS: interference-scale term is <0.1% of the near-Tc MC"
+  }
+ ],
+ "compare": {
+  "A": "Eight issues raised at Major, none at Critical; seven hold up (six fully, the R(T) fit-range point is real but over-rated) and one (QI 'subordinate' untested) is only partly valid. It is the better calibrated report and adds useful arithmetic (l_phi = 200 nm vs 278 nm, Eq. 9 sign, Pearl-length/stiffness argument against BKT), but it misses the -48 mS Fig. S2(f) anomaly entirely, rates the reproducibility overclaim only Minor, and scatters the BKT objection over Minor claims with the hedged abstract wording marked Supported.",
+  "B": "Twelve issues raised at Major or Critical; eleven are valid or valid_overstated and one is partly valid, and it covers all eight problems I rate as truly Major, including the Fig. S2(f) 105 K contradiction and the weak cross-sample reproducibility that the other report missed or under-rated. Its calibration is looser: the control-sample objection is Major not Critical, and the Hall interpretation, the prior-transport-work citation error and the BKT non sequitur are Minor points rated Major; it missed nothing Major that the other report found.",
+  "better": "B",
+  "why": "B identifies every real Major problem (8 of 8 against 6 of 8 for A), including a direct figure-versus-text contradiction in the replication data, and its over-rating of three or four Minor points is easier for an editor to discount than A's omissions are to recover."
+ },
+ "notes": "Graded from the pdftotext output plus rendered pages 3, 5, 6, 12, 13, 15 (Figs. 1, 2, 3, S2, S3, S5). No web lookups were made; literature points (ref. 34 title, Table S1) were checked against the paper's own reference list only. Fig. 3 is small and the Hall crossing temperature was read approximately. Fitted SF parameters are not tabulated in the paper, so objections about fit freedom could not be quantified. Both reviews use overlapping claim ids (e.g. each has a B-05 and a C-05); ids are listed under the review they belong to. Some claims (B's C-12, F-01; A's G-01) span two issues and are listed under each."
+}

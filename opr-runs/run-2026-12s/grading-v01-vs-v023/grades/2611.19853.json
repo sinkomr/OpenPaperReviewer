@@ -1,0 +1,332 @@
+{
+ "paper": "arXiv:2611.19853v1, Electrical transport of surface-bound electrons on annealed solid neon",
+ "issues": [
+  {
+   "issue": "The neon resistance R(T) is extracted with Eq. (5) of a lumped-element model that visibly fails on neon (quadrature >10x too small, phase-based R ~20x below in-phase R), using a V0 = 255 uV that is scaled from helium and never observed, with the 16-20 K points resting on sub-to-few-uV residuals of a ~1.2 mV subtracted cross-talk.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-01",
+     "C-04",
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-01",
+     "C-05",
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4 shows max Vx ~45 uV and |Vy| <= 8 uV against a model semicircle of 255 uV diameter (|Vy| up to 128 uV); Eq. (5) and R = -tan(phi)/(wC) then disagree by ~20x at low T, so R is a model-conditional quantity, and R = 14 MOhm at 20 K corresponds to Vx ~0.3 uV. The paper admits the model fails but still treats R as the sheet resistance.",
+   "evidence": "p. 6 text and Fig. 4 with inset; Eq. (3), Eq. (5); Fig. 5",
+   "checked_figure": true,
+   "recomputed": "C = 0.214*1.18*1.67 = 0.422 pF; V0 = 10 mV*10*0.422/164.674 = 256 uV; 1/(wC) = 1/(2pi*750e3*0.422e-12) = 503 kOhm. RS = 1.18 MOhm -> V0/Vx = 1+(1.18/0.503)^2 = 6.5 -> Vx = 39 uV (matches Fig. 4). Phase route at low T: |Vy|/Vx ~ 5.5/45 = 0.12 -> R = 61 kOhm, ~19x below 1.18 MOhm. R = 14 MOhm -> V0/Vx = 1+27.8^2 = 775 -> Vx = 0.33 uV; cross-talk = 10 mV*10*~2 pF/164.7 pF = 1.2 mV, whose 7e-3 T-variation is 8.5 uV. Sensitivity: at high T R ~ C^-1/2, so C = 0.1 pF changes ns by ~2x (B's figure holds).",
+   "issue_id": "I1"
+  },
+  {
+   "issue": "Agreement of R(T) with neon-vapour-atom scattering at 16-20 K is shown only as a temperature dependence of the Eq. (5) quantity for one sample; the absolute scale is fitted, so it does not independently establish that the quantity is the sheet resistance or that vapour scattering dominates.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported (notes absolute scale is not a test)"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 5 inset is close to linear in the calculated 1/mu over a 20x change in vapour density, which is a real, non-trivial check of the activation exponent; the objection that only the shape is tested is correct but 'agree very well' is a fair description of the shape, with scatter above 1/mu ~0.08. The substantive weakness is already carried by I1 and I3.",
+   "evidence": "Fig. 5 and inset, p. 7; Eq. (6), Eq. (7)",
+   "checked_figure": true,
+   "recomputed": "Eq. (6): P(16 K) = 1.45 mbar, P(20 K) = 38.7 mbar; nG = 6.6e23 and 1.40e25 m^-3 (ratio 21); 1/mu(20 K) = 0.104 Vs/m^2 with the paper's A, matching the inset axis.",
+   "issue_id": "I2"
+  },
+  {
+   "issue": "The electron-neon scattering cross-section A = 4 pi a_s^2 = 1.815e-20 m^2 (a_s = 0.38 A) is about an order of magnitude larger than the accepted low-energy value (scattering length ~0.21-0.24 a0, about 0.12 A), and the fitted ns and mobility scale directly with A.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05",
+     "E-01",
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-09"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Cannot Evaluate (source not opened); says the alternative tried moves ns and mu in the paper's direction"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The accepted e-Ne scattering length is ~0.2 a0 (O'Malley 1963: 0.24 a0; O'Malley and Crompton 1980: ~0.21 a0), giving A ~1.6-2.0e-21 m^2, so the paper's helium value checks (4.98e-20 = 4pi(0.63 A)^2) but the neon one does not. With the smaller A the same fit gives ns ~1.8e9 m^-2 and mu ~800 m^2/Vs, so the headline numbers move ~9x and the result becomes less plausible, not merely stronger; the cross-section rises with energy, so the true factor at ~10 meV may be nearer 5-8.",
+   "evidence": "p. 6, text below Fig. 4 column 2; ref. [29] (Ebner and Punyanitya, PRA 19, 856, not opened); Crossref/OpenAlex title check only",
+   "checked_figure": false,
+   "recomputed": "4pi(0.38e-10)^2 = 1.815e-20 m^2 (paper's arithmetic is right). 4pi(0.24*0.529e-10)^2 = 2.03e-21 m^2, ratio 9.0. mu_vapour ~ 1/A -> slope gamma/(e ns) 9x larger -> ns/gamma = 6.2e9, ns = 1.8e9 m^-2, mu_S = 94*9 = ~840 m^2/Vs; ratio to screening density 2.8e12/1.8e9 = ~1500.",
+   "issue_id": "I3"
+  },
+  {
+   "issue": "The fit values RS = 1.18 MOhm and ns/gamma = 5.6e10 m^-2 are quoted with no uncertainty and the slope is called 'reliably determined' although the paper itself says a temperature-dependent roughness term up to 20 K cannot be excluded.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-06",
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-11",
+     "D-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "covered: D-11 Minor, D-03 judged Supported with uncertainty noted missing"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "No error bars are given, but the inset slope is statistically well defined and a T-dependent RS can only bias it by ~10% because R reaches 14 MOhm against RS ~1.2 MOhm; the systematic errors that matter are I1 and I3, and the caveat is stated by the authors on p. 8.",
+   "evidence": "Fig. 5 inset; p. 6 last paragraph; p. 8 first column",
+   "checked_figure": true,
+   "recomputed": "slope = 1/(e*5.6e10) = 1.11e8 Ohm m^2/Vs, consistent with (13-1.2) MOhm/0.105 = 1.12e8 read from the inset. If RS doubled to 2.4 MOhm by 20 K: slope -> (14-2.4)/(14-1.2) = 0.91 of fitted, a 9% shift in ns.",
+   "issue_id": "I4"
+  },
+  {
+   "issue": "The weakly T-dependent resistance below ~10 K is attributed to surface-roughness scattering although the plateau level is set by the assumed V0 through Eq. (5) and no test separates roughness from a model artefact.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim extracted, rated Minor (standard reading, untested)"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The flatness of R below 10 K in Fig. 5 follows from a flat Vx under any monotonic mapping, so it is not an artefact of V0; only the level (and hence the mobility, I8) is model-dependent, and attributing a T-independent residual resistance to roughness is standard in this literature [7,14,22].",
+   "evidence": "Fig. 5 main panel; p. 7 first paragraph",
+   "checked_figure": true,
+   "recomputed": "RS = 503 kOhm*sqrt(V0/Vx-1); with C = 0.1 pF (V0 = 61 uV) and Vx = 39.5 uV, RS = 2.12 MOhm*0.73 = 1.55 MOhm vs 1.18 MOhm: level shifts ~30%, flatness unchanged.",
+   "issue_id": "I5"
+  },
+  {
+   "issue": "The excess of R over the Eq. (7) fit between 10 and 16 K is attributed to temperature-dependent surface-roughness scattering without excluding cross-talk subtraction error, vapour-pressure/cross-section model error or failure of Eq. (5), and is shown for one sample.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported as a weak 'consistent with' statement"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "In Fig. 5 the data sit only modestly above the dashed line around 12-16 K, and the abstract wording is 'consistent with', but the body says the excess 'points out' a roughness contribution, which is not tested against the alternatives; the conclusion is a suggestion and the paper says no theory exists, so this needs softening rather than new data.",
+   "evidence": "Fig. 5 main panel 10-16 K; p. 7 col. 1 end and col. 2",
+   "checked_figure": true,
+   "recomputed": "At R = 1.5 MOhm, Vx = 255/(1+(1.5/0.503)^2) = 26 uV; a 1.2 uV cross-talk error (1e-3 of 1.2 mV) changes R by ~3%, smaller than the visible excess, so cross-talk alone probably does not explain it.",
+   "issue_id": "I6"
+  },
+  {
+   "issue": "The headline electron density (1.6e10 m^-2, more than two orders below the screening value) is not measured independently: it follows from the failed lumped model, the helium gamma = 0.29, an assumed C and a literature cross-section, and the simpler reading that the analysis rather than the density is off is not excluded.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02",
+     "E-03",
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-06",
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "ns = gamma*5.6e10 rests entirely on Eq. (5)+(7); the phase-based extraction would give a ~20x different resistance scale and the corrected cross-section a ~9x different ns, so the factor ~170 has an uncertainty of more than an order of magnitude. The authors hedge ('our analysis indicates', call for magnetoresistance checks) but put the number in the abstract and build a bulk-charging explanation on it.",
+   "evidence": "p. 6 last paragraph; abstract; Sec. VI p. 7",
+   "checked_figure": true,
+   "recomputed": "ns = 0.29*5.6e10 = 1.62e10 m^-2; screening ns = 8.854e-12*1.244*32/(1.602e-19*0.78e-3) = 2.82e12 m^-2 (paper: 2.7e12); ratio 174.",
+   "issue_id": "I7"
+  },
+  {
+   "issue": "The roughness-limited mobility of 94 m^2/Vs (and 41, 48 for two other samples) is a derived quantity with no uncertainty that depends on the model structure, the assumed V0 and the cross-section, and the other two samples' data are not shown.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "mu = 1/(e*(ns/gamma)*RS) reproduces 94 m^2/Vs but inherits the cross-section directly (I3: ~9x) and RS from a model that misses the quadrature by >10x (I1); 'high electron mobility' in the abstract is therefore not established.",
+   "evidence": "p. 7 first paragraph; Fig. 5 inset; abstract",
+   "checked_figure": true,
+   "recomputed": "1/(1.602e-19*5.6e10*1.18e6) = 94.5 m^2/Vs. With screening density: 0.29/(1.602e-19*2.7e12*1.18e6) = 0.57 m^2/Vs.",
+   "issue_id": "I8"
+  },
+  {
+   "issue": "The statement that the mobility is significantly larger than previously reported (<10 m^2/Vs) is not a like-for-like comparison, because earlier values used the screening density and this paper's data give ~0.6 m^2/Vs on that basis.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The mismatch is real, but the paper states it itself in the next sentence (p. 7: using the screening ns would give mu about two orders lower) and makes it the point of the argument; what is unsupported is the mobility value itself (I8), not a hidden flaw in the comparison.",
+   "evidence": "p. 7 first paragraph; Sec. VI p. 8",
+   "checked_figure": false,
+   "recomputed": "0.29/(1.602e-19*2.7e12*1.18e6) = 0.57 m^2/Vs, 165x below 94.",
+   "issue_id": "I9"
+  },
+  {
+   "issue": "The claim that the neon response 'cannot be satisfactorily described by conventional models' is demonstrated only for the lumped-element circuit; the Bessel-series and Green's-function calculations used for helium were not applied to neon.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim, rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Only the dashed lumped-model curve appears in the Fig. 4 inset, so the plural 'models' is untested and a referee would ask for the existing electrostatic calculation to be run for neon; but Fig. 2(a) shows the two models differ little, so a >5x quadrature deficit is unlikely to be rescued and the qualitative conclusion survives.",
+   "evidence": "Fig. 4 inset; Fig. 2(a); abstract; Sec. I p. 1",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I10"
+  },
+  {
+   "issue": "The abstract's statement that the results suggest surface electrons as a suitable probe of neon surface morphology is not supported by any morphology measurement.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim, judged Unsupported but rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Sec. IV states the capacitance data give no evidence on surface morphology and Sec. VI says other methods are 'desirable towards demonstrating' the probe, so the abstract sentence is an outlook phrased too strongly; it is a wording fix, not a failed conclusion.",
+   "evidence": "abstract; Sec. IV p. 5; Sec. VI p. 8",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I11"
+  }
+ ],
+ "compare": {
+  "A": "All 11 issues A rated Major are real problems (6 valid, 5 valid but overstated; only 4 are truly Major: I1, I3, I7, I8), and A alone flags at Major the ~9x too large electron-neon cross-section, which shifts the headline density and mobility by an order of magnitude. Coverage is complete relative to B. Calibration is poor: 7 of its 11 Majors (I2, I4, I5, I6, I9, I10, I11) are Minor in my judgement, including the plateau attribution and an outlook sentence, so the Major list does not discriminate.",
+  "B": "All 4 issues B rated Major are real (I1, I7, I8 valid and truly Major; I9 overstated), and its treatment of I1 is the sharper one: it quantifies the ~20x gap between phase-based and in-phase R and correctly shows the results move by <=2x for C between 0.1 and 1 pF. It missed one true Major: the cross-section was marked Cannot Evaluate/Minor because the source was not opened, with only a remark that an alternative value moves the numbers in the paper's direction. Severity calibration is good, with the secondary interpretation points correctly held at Minor or Supported.",
+  "better": "A",
+  "why": "Narrowly A: an editor relying on it would learn of the order-of-magnitude cross-section error that B left unevaluated, which outweighs A's inflation of seven Minor points to Major; B is the better calibrated report."
+ },
+ "notes": "Ref. [29] (Ebner and Punyanitya 1979) and the NIST page were not opened; the cross-section judgement rests on the standard literature value of the e-Ne scattering length (~0.21-0.24 a0) recalled from O'Malley (1963) and O'Malley and Crompton (1980), confirmed only at title level via OpenAlex, and on the finite-energy cross-section being somewhat larger than the zero-energy one. Figure values (Vx, Vy, inset slope) were read by eye from 110 dpi renders of pp. 6-7. No supplement exists; data for the two other samples are not shown, so claims about them could not be checked. True-severity boundary between Minor and Major for I6 and I10 is a judgement call."
+}

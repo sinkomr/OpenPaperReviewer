@@ -1,0 +1,408 @@
+{
+ "paper": "arXiv 2612.16357 - Anomalous Quantum Griffiths Singularity in Nanocrystalline Nb2.5Sn Thin Films",
+ "issues": [
+  {
+   "issue": "The claim that z-nu diverges and thereby establishes a quantum Griffiths singularity (13 nm film and the headline 'all films'/'new platform' statements) rests on few points, a fixed-exponent two-parameter fit with no uncertainties, and for Fig. 3(b) an extrapolation to a Bc** beyond every measured crossing.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02",
+     "F-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-02",
+     "D-09",
+     "G-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Fig. 3(b) the measured z-nu only reaches ~2.1 at B~2.2 T while the fitted Bc**=2.46 T lies above the highest crossing (2.23 T, Fig. 3(a)); Fig. 3(c) has three points, one of which (8.8 at 1.82 T) carries the divergence and is poorly matched by the fixed-exponent curve. No error bars, and the collapses are only in the SI.",
+   "evidence": "p. 9 Fig. 3(a)-(c); Eq. 3; abstract; Summary p. 13",
+   "checked_figure": true,
+   "recomputed": "Fig 3(b): C=0.7*(2.46-0.4)^0.6=1.08; predicted z-nu at 2.2 T = 1.08*(0.26)^-0.6 = 2.4 (data ~2.1) - max measured z-nu ~2, not divergent. Fig 3(c): C from (2.1 T, 2.7) = 2.7*0.4^0.6 = 1.56; predicted at 1.82 T = 1.56*0.12^-0.6 = 5.6 vs data 8.8.",
+   "issue_id": "I1"
+  },
+  {
+   "issue": "For the 12 nm film (B parallel) the divergence of z-nu at Bc*=1.25 T rests on a single point (z-nu~10.6 at ~1.35 T), and the lowest-temperature crossing (~1.0 T at 0.4 K) lies below the fitted Bc*.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4(d): all points but one have z-nu<2.5 at B>2.3 T; the single point near 1.35 T fixes Bc*. Fig. 4(c): the 0.4 K crossing is at ~1.0 T, below Bc*=1.25 T, which is inconsistent with Bc* being the T->0 end of a boundary approached from above. Only B noticed the second point; A raised the single-point weakness.",
+   "evidence": "p. 10 Fig. 4(c),(d) (rendered at 300 dpi)",
+   "checked_figure": true,
+   "recomputed": "C from (2.4 T, 2.4): 2.4*1.15^0.6 = 2.61; at 1.35 T: 2.61*0.10^-0.6 = 10.4, matches the lone point, so Bc* is set by that one point. Lowest crossing 1.0 T < 1.25 T.",
+   "issue_id": "I2"
+  },
+  {
+   "issue": "The 1.8 mT critical field of the 11 nm film is a fit parameter driven by one or two points, the 0.5 K crossing (~1.4 mT) lies below it, and no remanent-field/field-offset check is reported for mT-scale fields in a 9 T magnet.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same problem (fit parameter below lowest point, no offset statement) rated Minor"
+   },
+   "B": {
+    "claims": [
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4(h): only the points at ~2.2 mT (z-nu 2.4) and ~3.5 mT (1.35) rise; Fig. 4(g) lowest crossing ~1.4 mT at 0.5 K < Bc*=1.8 mT. Trapped flux in a 9 T superconducting magnet is typically of order mT, comparable to the whole 1-14 mT field axis, so the absolute value quoted in the Summary is not reliable without a calibration.",
+   "evidence": "p. 10 Fig. 4(e)-(h); p. 11; Summary p. 13; Methods p. 14 (9 T cryogen-free system)",
+   "checked_figure": true,
+   "recomputed": "1.4 mT (lowest crossing) < 1.8 mT (Bc*); sqrt(Phi0/(2 pi * 13.7 mT)) = 155 nm, i.e. a Josephson-coupling scale, not an Hc2 scale.",
+   "issue_id": "I3"
+  },
+  {
+   "issue": "The exponent product nu*psi is fixed at 0.6 in every fit, so calling the z-nu growth 'a hallmark of infinite-randomness criticality' assumes the activated-scaling form rather than testing it.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "C-02",
+     "F-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": "not a separate finding: 'fixed-form two-parameter fit' is part of C-02 (Major); F-07 (Minor) is only about the citation for the exponents"
+   },
+   "B": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Text p. 9 states nu=1.2 and psi=0.5 'were used', and Figs. 3(b,c), 4(d,h) all print nu*psi=0.6; with 3-8 points and no free exponent or alternative (power-law) comparison the data cannot discriminate infinite-randomness scaling. Fixing nu*psi is common practice in the QGS literature, but then it cannot be cited as evidence.",
+   "evidence": "p. 9 Eq. 3 and text; Fig. 3(b,c); Fig. 4(d,h); p. 10 'hallmark'",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I4"
+  },
+  {
+   "issue": "The finite-size scaling collapses that underlie every z-nu value are shown only in supplementary Figs. S2-S3, which the reviewers did not have.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-01"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "Cannot Evaluate, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "D-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "cannot_determine",
+   "true_severity": "Minor",
+   "reason": "The paper cites Figs. S2-S3 for the collapses; their absence from the review bundle is a limit on the review, not a demonstrated flaw of the paper. Putting collapses in the SI is standard; rating this Major is over-rating.",
+   "evidence": "p. 8 ('Figure S2 and S3 of supplementary information'); no supplement in the PDF",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I5"
+  },
+  {
+   "issue": "The 11 nm film is called a field-induced superconductor-insulator transition although its zero-field sheet resistance never falls below ~21 kOhm (~3 R_Q), so no superconducting state is shown.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4(e): the 0 mT curve drops only from ~25.5 to ~21 kOhm and flattens; the paper itself says the resistance saturates at ~20 kOhm. The field changes the sign of dR/dT of a resistive state; it is not an S-I transition, which weakens using this film as a QGS example.",
+   "evidence": "p. 10 Fig. 4(e),(f); p. 11 first paragraph",
+   "checked_figure": true,
+   "recomputed": "21 kOhm / 6.45 kOhm = 3.3 R_Q",
+   "issue_id": "I6"
+  },
+  {
+   "issue": "For the 12 nm film in parallel field the 'SIT' is claimed although the zero-field resistance is still ~3 kOhm at 0.4 K (no zero-resistance state reached).",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "D-02 (Minor) concerns the disorder attribution of the parallel-field transition, not the finite residual resistance"
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 4(a): the 0 T curve is at ~3 kOhm at the lowest temperature but is falling steeply from ~17 kOhm, and the field-driven sign change of dR/dT and crossings are clear; the missing zero-resistance point is a caveat to state, not a Major flaw.",
+   "evidence": "p. 10 Fig. 4(a),(b)",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I7"
+  },
+  {
+   "issue": "The claim that the anomalous QGS 'can be tuned through disorder and film thickness' rests on three films measured in different field orientations with critical fields differing a thousand-fold and no systematic series.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "13 nm is analysed in B-perp (Bc 1.70/2.46 T), 12 nm in B-parallel (1.25 T), 11 nm in B-perp (1.8 mT); one sample per thickness, no like-for-like orientation, and the Bc* values are themselves unreliable (I2, I3).",
+   "evidence": "p. 9 section title; Figs. 3, 4; p. 12",
+   "checked_figure": true,
+   "recomputed": "1.70 T / 1.8 mT = 944",
+   "issue_id": "I8"
+  },
+  {
+   "issue": "The attribution of the anomalous boundary to enhanced superconducting fluctuations / reduced superfluid stiffness is not tested: Js is not measured on the 11-13 nm films (only a 23 nm value from Ref. 32 is quoted) and no quantitative fluctuation analysis is made.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-04",
+     "F-03"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "p. 12 quotes Js(0)~8 K for a 23 nm film from Ref. 32 and says Js 'may become comparable' to the gap for thinner films; nothing is measured on the films studied and no fit of the boundary to a fluctuation model (as done for Pb) is given. It is an interpretation the abstract words as 'we attribute', so Major rather than Critical.",
+   "evidence": "Abstract; p. 12 second paragraph; Summary p. 13 ('Js ~ Tc')",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I9"
+  },
+  {
+   "issue": "The conclusion that the anomalous QGS is driven by fluctuations 'rather than spin-orbit coupling', and that SOI in Nb2.5Sn is 'moderate', has no spin-orbit measurement or citation behind it.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-05",
+     "F-01"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The Summary says the results 'demonstrate' a fluctuation origin 'rather than spin-orbit coupling', but p. 11 only asserts SOI 'is expected to be moderate' with no reference, weak-antilocalisation or parallel-critical-field analysis. The exclusion is unsupported; it is a mechanistic claim, not the central observation, so Major rather than Critical.",
+   "evidence": "p. 11 end of first Discussion paragraph; Summary p. 13",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I10"
+  },
+  {
+   "issue": "The paper states that the two prior anomalous-QGS reports attributed the anomaly to strong spin-orbit interaction, whereas the Pb paper attributes it to superconducting fluctuations in films with pronounced SOI.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01",
+     "F-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same mischaracterisation found for Pb, rated Minor; LAO/KTO part left Cannot Evaluate"
+   },
+   "B": {
+    "claims": [
+     "E-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The Pb paper's abstract says the boundary 'originates from the superconducting fluctuations in ultrathin Pb films with pronounced spin-orbit interaction', so the paper's summary is loose, and it does inflate the 'fluctuations rather than SOC' contrast; but the paper's own next sentences (Larkin, SOI modifying fluctuation conductivity) describe the mechanism roughly correctly. A citation-accuracy fix, Minor; its consequence is already counted in I10.",
+   "evidence": "p. 2 and p. 11; Crossref abstract of doi:10.1038/s41467-019-11607-w (checked)",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I11"
+  },
+  {
+   "issue": "The coherence length of ~3-4 nm used to call the films 'relatively thick' (t > xi) is unsourced, and the perpendicular field scale of the transition implies a longer length comparable to the thickness.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "xi unsourced; own estimate 5-7 nm still below thickness; rated Minor"
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "Converting the crossing field (2.2-2.5 T) to xi gives ~12 nm, but that field marks loss of global coherence in a granular film, not Hc2: Fig. 2(c) still shows the local onset drop near 12 K at 9 T, so the intragrain xi is below ~6 nm. The number is unsourced (valid, Minor), but the Major inference that xi ~ t is not established.",
+   "evidence": "Abstract; p. 3; p. 7 Fig. 2(c),(d); Fig. 3(a),(b)",
+   "checked_figure": true,
+   "recomputed": "xi = sqrt(Phi0/(2 pi B)): B=2.46 T -> 11.6 nm; 2.23 T -> 12.1 nm; B>9 T (onset survives at 9 T) -> xi < 6.0 nm",
+   "issue_id": "I12"
+  },
+  {
+   "issue": "The anomalous downturn of the phase boundary for the 13 nm film rests on two crossing points below 1 K with no uncertainties.",
+   "kind": "statistics/replication",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "B-02"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "non-monotonic boundary judged Supported; notes only that no uncertainties are given"
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 3(a): the boundary peaks at 2.23 T (1.0 K) and only the 0.75 K (~1.8 T) and 0.4 K (~1.7 T) points fall, so the 13 nm downturn alone is thin; but it is a ~25% drop, read directly from visible crossings in Fig. 2(d), and the same shape is shown with ~8 points in each of the other two films (Fig. 4(c),(g)). Error bars should be added; the observation stands.",
+   "evidence": "p. 9 Fig. 3(a); p. 7 Fig. 2(d); p. 10 Fig. 4(c),(g)",
+   "checked_figure": true,
+   "recomputed": "(2.23-1.70)/2.23 = 24% drop between 1.0 K and 0.4 K",
+   "issue_id": "I13"
+  },
+  {
+   "issue": "The Summary's statement that the phenomenon is 'governed by granularity and structural disorder' and tunable through intergranular coupling has no measurement linking granularity to the QGS behaviour.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "low",
+   "A": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "sentence not extracted; nearest are E-01 (disorder-driven stiffness) and D-04 (tuning), counted under I9 and I8"
+   },
+   "B": {
+    "claims": [
+     "G-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "True that no grain-size or intergranular-coupling variable is measured against Bc* or z-nu (grain data are in the unsupplied Fig. S1), but the SEM inset of Fig. 1(b) and the re-entrant R(T) do support a granular picture, and the substantive gap is the same untested mechanism already counted in I8 and I9; as a separate item it is Minor.",
+   "evidence": "Summary p. 13; p. 4 Fig. 1(b) inset; p. 11",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I14"
+  }
+ ],
+ "compare": {
+  "A": "A raised 8 of the 14 issues at Major (I1, I2, I4 inside C-02, I6, I8, I9, I10, I12); 7 of the 8 are valid as rated and one (coherence length, I12) is only partly valid and over-rated. Its one real miss at Major level is the 1.8 mT critical field (I3), which it saw but rated Minor without the remanent-field point, and it did not notice that the lowest-temperature crossings lie below the fitted Bc* in Fig. 4(c),(g). Severity calibration is good: nothing Critical, and it correctly kept the SI-only collapses, the 13 nm downturn and the prior-work citation at Minor or below.",
+  "B": "B raised 13 of the 14 issues at Major or Critical; 8 are valid as described (I1-I4, I6, I8-I10), 4 are real but over-rated (I7, I11, I13, I14), and one is a missing-supplement limitation rated Major (I5). Coverage is the more complete: it alone gives the Major rating to the 1.8 mT field with the remanent-field check, alone spots the crossing-below-Bc* inconsistency for the 12 and 11 nm films, isolates the fixed nu*psi point, and correctly keeps the coherence length Minor with a sensible 5-7 nm estimate. Calibration runs high: two Criticals for untested mechanism claims that are Major, and five Majors that are Minor.",
+  "better": "B",
+  "why": "Both reports reach the same correct core verdict, but B's is the more useful to an editor because it catches the concrete numerical flaws in the scaling fits (crossings below Bc*, mT-field calibration) that A missed or under-rated, at the cost of an inflation in severity that an editor can discount."
+ },
+ "notes": "No supplementary file was available, so anything resting on Figs. S1-S3 (collapses, SEM grain sizes) could not be checked. Figure values were read by eye from renders at 110 and 300 dpi. A's C-02 was mapped to both I1 and I4 because its summary names the fixed-form fit; that match is medium confidence, and I14 is a low-confidence separation from I8/I9. Only the Pb prior-work abstract was checked online (Crossref); the LAO/KTO paper was not opened. Neither review rated as Major the possibility that the multiple crossings and the downturn simply follow from the re-entrant two-step R(T) of a granular film rather than quantum criticality; B's C-04 (Minor) comes closest."
+}

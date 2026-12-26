@@ -1,0 +1,586 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "⟨100⟩-oriented silicon wafer with resistivity … and a thickness of 0.5 mm",
+      "location": "p. 1, last paragraph of the introduction",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard wafer description; resistivity is a stated specification, consistent with the dark null."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the trace recorded without optical pump displays no THz third-harmonic oscillations, which confirms the high purity of the intrinsic silicon sample",
+      "location": "p. 2, Fig. 1a bottom trace",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Flat no-pump trace in Fig. 1a; it shows a low dark carrier density, not a chemical purity."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Since silicon has a direct band gap of 3.43 eV, electron-hole pairs across this gap cannot be directly excited by 1.55 eV photons through either linear absorption or second-order nonlinear …",
+      "location": "p. 1, last paragraph",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "3.1 eV is below 3.43 eV; the claim is an energy count."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "which corresponds to the lowest order nonzero nonlinearity since second-order nonlinear responses vanish due to inversion symmetry of silicon",
+      "location": "p. 1, introduction",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard inversion-symmetry argument for bulk Si."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "no excitonic second-harmonic generation was measurable under the same conditions",
+      "location": "p. 3, left column",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "An asserted null with no data or detection limit; probably true for bulk Si but not shown."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "which is consistent with the centrosymmetric structure of silicon and excludes substantial nonlinear effects due to symmetry breaking at the surfaces or field-induced symmetry breaking",
+      "location": "p. 3, left column",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-05"
+      ],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [],
+      "summary": "The exclusion rests on an unreported null and does not reach surface contributions to THG."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The valence and conduction bands are characterized by nonparabolic dispersion relations, which is crucial for efficient nonlinear THz emission [18].",
+      "location": "Fig. 1 caption, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The citation is a handbook volume that was not reachable; no calculation is shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "While the (3f)P traces shift in the time domain following the shifting optical pump with respect to the THz drive pulse, the (3f)E traces remain at the same position.",
+      "location": "p. 2, Fig. 1a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Fig. 1a shows a pump-timed burst and a drive-locked burst at later delays."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the excitonic third-harmonic emission can be distinguished from the plasma THG with a temporal separation even shorter than 8 ps",
+      "location": "p. 2, Fig. 1a (t_pd = 37.4 ps)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "The two bursts in the 37.4 ps trace are about 8 ps apart within reading uncertainty."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the two traces exhibit a rich set of distinctly different spectral characteristics",
+      "location": "p. 2, Fig. 1f",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "One figure shows a narrow line at late delay and broader early-delay spectra, within a filter-limited window."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the plasma THG follows a linear dependence on the THz drive",
+      "location": "p. 3, Fig. 2b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Eight points in Fig. 2b follow a slope close to 1 over a factor of 9."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the excitonic THG exhibits a nearly perturbative cubic power-law dependence",
+      "location": "p. 3, Fig. 2b (exponent 2.9 +- 0.1)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The data give an exponent near 3 within about 0.3; the +-0.1 is not checkable from the fit details given."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The linear dependence of the plasma THG is attributed to the photoinduced change in the THz optical conductivity due to the photoexcitation of charge carriers …",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: p. 3, Fig. 2b",
+        "C-001"
+      ],
+      "summary": "The attribution is plausible, but a linear-in-field response to a conductivity change is not harmonic generation, which the paper does not separate."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "a nonperturbative nonlinear terahertz response",
+      "location": "Abstract 3; Conclusion, p. 4 (\"characterized by a nonperturbative power-law THz field dependence\")",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: p. 3 (\"nearly perturbative cubic power-law dependence\"), Fig. 2b",
+        "C-001"
+      ],
+      "summary": "The paper's own p. 3 calls I_f^2.9 \"nearly perturbative\"; the abstract calls it nonperturbative, against the convention in [22]."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "we observe a weak third-harmonic signal at negative pump-drive delays, see e.g. tpd = −357.5 ps in Fig. 1(a)",
+      "location": "p. 3, Fig. 1a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "One trace in Fig. 1a shows weak THG at a negative delay, clearly above the no-pump trace."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The maximum excitonic THG is reached around Iop = 12.4 µJ/cm2, which is followed by a continuous decrease towards the highest fluences. In contrast, the plasma THG increases monotonically and tends to saturate above about Iop = 100 µJ/cm2.",
+      "location": "p. 3 to p. 4, Fig. 3b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b, Fig. 4"
+      ],
+      "summary": "Figs. 3b and 4 show the maximum near 12 uJ/cm2 and the fall; the plasma component rises and saturates."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "at different pump-drive delays, the overall THz THG intensity exhibits evidently different dependence on the optical pump fluence",
+      "location": "p. 3 to p. 4, Fig. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "Fig. 4 and Fig. 1c-e show three different fluence dependences at three delays."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "we can estimate the photoexcited electron-hole pair density as n = 3.3 × 1016 cm−3",
+      "location": "p. 4 (with \"n ≳ 3 × 1017 cm−3\" at 120 µJ/cm2)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The surface density is reproduced to about 10% from my estimate, but inputs, uncertainty and the depth profile are missing."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the theoretical Mott density of nMott = 4.4 × 1017 cm−3 at room temperature under thermal equilibrium is not much greater",
+      "location": "p. 4 (extrapolation of [31, 32])",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "C-005"
+      ],
+      "summary": "The room-temperature Mott density is an unshown extrapolation, and the exciton maximum lies 13 times below it."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Above a critical charge density, dissociation of excitons occurs due to screening mediated by the enhanced Coulomb interaction.",
+      "location": "p. 4 (\"Mott phase [17, 30]\"); Conclusion: \"featuring a Mott crossover behavior\"",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "C-01",
+        "C-03",
+        "C-04",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 3b and 4, p. 4 (n_Mott 13 times above the maximum)",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The nonmonotonic density dependence is real, but its assignment to Mott dissociation is not shown against drive screening and 3f absorption."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "These features allow us to assign the (3f)P and (3f)E traces as plasma and excitonic THG, respectively.",
+      "location": "p. 2, right column",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-03",
+        "B-04",
+        "B-05",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 1a, Fig. 2b, Fig. 3b, p. 2 and p. 4 (no exciton-specific measurement)",
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "A distinct drive-locked component is shown; its assignment to excitons rests on no exciton-specific measurement."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "we can identify the formation of transient excitonic states on the picosecond time scale in our high-resolution nonlinear spectroscopic measurements",
+      "location": "Abstract 2",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 1a, Fig. 4",
+        "C-003"
+      ],
+      "summary": "No formation curve or time is given; the claim of picosecond formation of excitons rests on D-01."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "picosecond nonthermal many-body charge dynamics in high-purity silicon at room temperature",
+      "location": "Abstract 1 and title; \"far from thermal equilibrium\", p. 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "E-01"
+      ],
+      "basis": [
+        "paper: p. 1 and p. 4 (no measurement of the carrier distribution)",
+        "C-003"
+      ],
+      "summary": "\"Nonthermal\" is inferred from the excitonic assignment; no carrier distribution is measured."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the nonthermal many-body excitonic dynamics feature a characteristic time-dependent evolution",
+      "location": "Abstract 3; Fig. 1a, Fig. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 1a, Fig. 4 (no extracted time scale)"
+      ],
+      "summary": "A qualitative delay dependence is shown at one fluence; \"characteristic\" is not defined or quantified."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This indicates that excitonic correlations are built up from the electron-hole plasma on a shorter time scale due to the Coulomb interaction which is sensitively probed in our nonlinear spectroscopy, while a fully bound electron-hole pair is formed at later stage which is manifested by the resonant absorption in linear THz probe spectroscopy [27].",
+      "location": "p. 3, left column (with \"at least 50 ps\" from [15])",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 3",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Comparison of room-temperature THG with a cryogenic linear probe does not show that correlations form earlier."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "while the nonlinear dependence of excitonic THG arises naturally from band nonparabolicity",
+      "location": "p. 3 to p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "A-07"
+      ],
+      "basis": [],
+      "summary": "Nonparabolicity is named as the mechanism without a calculation, and its role for bound pairs is not argued."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the observed slow dynamics may be most intuitively attributed to trapped carriers due to possible imperfection at the sample surface",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-08"
+      ],
+      "basis": [],
+      "summary": "A hedged attribution with no measurement offered."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The binding energy of excitons in silicon is about 14.7 meV [14], corresponding to a thermal energy of T = 170 K. Therefore, in thermal equilibrium, excitons in silicon are not stable at room temperature due to strong thermal fluctuations.",
+      "location": "p. 1; Abstract 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1",
+        "C-002"
+      ],
+      "summary": "14.7 meV is 170 K, below the 300 K thermal energy; equilibrium excitons are a small minority (order 1%)."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "previous THz spectroscopic studies of excitonic dynamics in silicon were performed at liquid-helium temperatures where excitons are thermally stable",
+      "location": "p. 1",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The earlier studies are cryogenic (30 K and above), not strictly liquid-helium."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The observation of the high-order nonlinear response allows us to sensitively track the formation or dissociation of excitons down to picosecond time scales.",
+      "location": "p. 1; also p. 3 (\"demonstrate the powerfulness of our time-resolved high-harmonic generation spectroscopy\")",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01",
+        "D-04"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-04"
+      ],
+      "basis": [],
+      "summary": "Picosecond tracking of excitons is asserted; its basis is D-01 and no time constants are extracted."
+    }
+  ]
+}

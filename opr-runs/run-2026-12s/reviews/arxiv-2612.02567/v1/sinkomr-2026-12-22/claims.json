@@ -1,0 +1,721 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The thermal neutron flux was approximately 1012 neutrons · cm−2 · s−1 , and the irradiation duration was varied between 1 hr (sample L3), 10 hrs (M3), and 60 hrs (H3), corresponding to total fluences of 1.4 × 1016 , 1.4 × 1017 , and 8.4 × 1017 neutrons · cm−2",
+      "location": "Supplement Sec. I.A, p.10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supplement Sec. I.A"
+      ],
+      "summary": "Flux times duration gives fluences about 3.9 times lower than stated."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "defects in few-layer hexagonal boron nitride (hBN), where the flake thickness is smaller than the average inter-defect spacing",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 1f",
+        "paper: p.4"
+      ],
+      "summary": "3 nm is below the ~5 nm spacing implied by the stated density, and below ~7 nm for driven spins."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "For the highest-density samples, we obtain ρ ≈ 68 ppm, corresponding to an average inter-defect spacing of ∼ 5 nm",
+      "location": "p.4; Table I; Supplement Sec. III",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supplement Sec. III.B Eq. (11)",
+        "paper: Fig. 7"
+      ],
+      "summary": "A model-dependent estimate from thick samples, without uncertainty, assumed also for the 3 nm sample."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the VB− densities extracted from the E-splittings are in good agreement with those independently obtained from XY-8 many-body noise spectroscopy",
+      "location": "Supplement Sec. III.D.2, p.22",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 7 caption",
+        "paper: Sec. III.D.2"
+      ],
+      "summary": "The donor ratio was chosen per sample to reproduce the XY-8 densities, so agreement is not independent."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "we estimate ratio of ρ̃/ρ ≈ 0.34 at Ω = (2π) 65 MHz where ρ̃ denotes the density of driven spins, while ρ denotes the total density",
+      "location": "Supplement Sec. III.A, p.15",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: footnote 57"
+      ],
+      "summary": "A heuristic from a single-spin simulation; footnote and text use 3/8, 26 ppm and 28 ppm inconsistently."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we observe a saturation of T2XY8 at approximately ∼ 850 ns",
+      "location": "p.2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supplement Fig. 1"
+      ],
+      "summary": "L2 and L3 sit near 840–870 ns."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "we do not observe any coherence enhancement under DROID, suggesting that the saturated XY-8 coherence may not actually be limited by dipolar interactions",
+      "location": "p.2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supplement Fig. 2"
+      ],
+      "summary": "L2 and L3 DROID and XY-8 curves coincide."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "strong hyperfine coupling in VB− ensembles invalidates this diagnostic: electron-spin-mediated nuclear dynamics can also limit coherence",
+      "location": "p.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Supplement Secs. II, III.C",
+        "paper: Fig. 8c"
+      ],
+      "summary": "Saturation without an interaction limit is shown; nuclear dynamics as its cause is modelled, not isolated, and the additive model misses M2."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Both approaches predict a hyperfine-induced limit of T2XY8 ∼ 1 µs [42], consistent with the experimentally observed saturation at approximately 850 ns.",
+      "location": "p.3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Supplement Sec. III.C"
+      ],
+      "summary": "Order of magnitude only: estimates are 0.5, 0.6 and 0.9 µs and depend on pulse spacing."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "γe /(2π) ≈ 176 GHz T−1",
+      "location": "Supplement Sec. III.C.1, p.17",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b",
+        "paper: p.2"
+      ],
+      "summary": "The value is the angular ratio; γe/2π is 28 GHz/T."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "these processes are both important in our two-dimensional interacting ensemble",
+      "location": "Supplement Sec. IV, p.23",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8b"
+      ],
+      "summary": "The paper's own simulation shows comparable nuclear and interaction terms."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the dimensionality determines the stretch exponent β = D/3",
+      "location": "p.3, Eq. (1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Holds in the quasi-static window; at times beyond the correlation time β is D/6."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "sample H3 (70 nm thickness) exhibits three-dimensional spin dynamics with nearly exponential decay (β = 1.01 ± 0.06)",
+      "location": "p.3, Fig. 2e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I",
+        "paper: Fig. 2e"
+      ],
+      "summary": "β ≈ 1 is measured, but nuclear-limited samples give β ≈ 1 too, so it does not itself show 3D interactions."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "we observe a qualitatively different decoherence profile with a stretch exponent β = 0.69 ± 0.06",
+      "location": "p.3–4, Fig. 2e",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2e",
+        "paper: Table I"
+      ],
+      "summary": "H2 decays with a clearly lower exponent than the other samples."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This provides direct evidence that the dynamics are governed by inter-defect dipolar interactions and identifies sample H2 as a strongly-interacting, two-dimensional ensemble.",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-03",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 8b",
+        "paper: Table I",
+        "paper: Supplement Eq. (11)"
+      ],
+      "summary": "The match to 2/3 ignores the nuclear background the paper itself includes; its own simulation predicts β = 0.83 with it."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "we demonstrate dipolar-interaction dominated two-dimensional spin dynamics in ensembles of negatively charged boron vacancy",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 8b",
+        "paper: Table I"
+      ],
+      "summary": "Interactions and the nuclear background each supply about half of H2's XY-8 decay; dominance is not shown."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "For our highest-density samples (H2, H3 in Table I), we observe XY8-saturated coherence times well below the nuclear-spin limit of ∼ 1 µs",
+      "location": "p.3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supplement Fig. 1"
+      ],
+      "summary": "Times are below 1 µs; saturation is not shown for H2 or H3."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "We use many-body noise spectroscopy to characterize the effective dimensionality of the interacting ensemble.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c–e"
+      ],
+      "summary": "The measurement is made as described; its reading is judged in C-04."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "T2XY8 saturates below the nuclear-spin-induced limit in sample M3 (30 nm thickness), but not in sample M2 (3 nm thickness). This reflects the reduced number of nearby interacting defects in thinner ensembles.",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I",
+        "paper: Fig. 8c"
+      ],
+      "summary": "The observation holds; the model that explains it predicts M2 at 0.61 µs against 0.83 µs measured."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "This result supports the conclusion from XY8 noise spectroscopy that the XY8 coherence is limited by dipolar interactions.",
+      "location": "Supplement Sec. II.B, p.13",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supplement Fig. 2b",
+        "C-002"
+      ],
+      "summary": "DROID extends M3 from 388 to 683 ns."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Averaging over the random phases suppresses cross-site contributions, leaving only the desired infinite-temperature local autocorrelations.",
+      "location": "p.4; Supplement Sec. V",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supplement Sec. V",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "Derivation is standard and matches the published protocol."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "showing an echo revival at τwind = τunwind",
+      "location": "Fig. 3b caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "A clear peak at 35 ns."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The plateau behavior saturates for τwind ≳ 35 ns, indicating the random-state preparation.",
+      "location": "Supplement Sec. VI.A, p.27",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supplement Sec. VI.A"
+      ],
+      "summary": "No winding-time scan of C^XZ is shown."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "This observation indicates that dynamic fluctuations induce only minor additional decay, supporting the assumption that the disorder is predominantly quasi-static on the timescale of the experiment.",
+      "location": "Supplement Sec. VI.B, p.29",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11b",
+        "paper: Fig. 16"
+      ],
+      "summary": "The normalized signal loses about half (L3) and about 80% (H3)."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "These coefficients are used to extract C XX and C ZZ from the measured C XZ and C XY signals.",
+      "location": "Supplement Sec. VI.C.1, p.31",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (65)–(68)"
+      ],
+      "summary": "Cross terms of up to 0.12 are dropped without a shown effect; H2 borrows H3's coefficients."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the dipolar interactions reduce to an XXZ model",
+      "location": "p.4, Eq. (2)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2)",
+        "paper: Supplement Eq. (7)"
+      ],
+      "summary": "Eq. (2) has the opposite overall sign to supplement Eq. (7)."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "This hierarchy is indeed borne out by the data for our high-density three-dimensional sample H3",
+      "location": "p.5, Fig. 3c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "C^ZZ lies well above C^XX."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Our measurements of the local autocorrelations distinguish transport of the conserved component of the spin magnetization from the decay of the transverse components.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 13",
+        "paper: Fig. 16"
+      ],
+      "summary": "The non-interacting dilute control shows the same ZZ-over-XX hierarchy, so the hierarchy alone does not show transport."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The transport is substantially slower in two-dimensional flakes than in three-dimensional ensembles.",
+      "location": "Abstract; Fig. 3d",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 3d",
+        "paper: Fig. 16",
+        "paper: Fig. 17"
+      ],
+      "summary": "C^ZZ is higher in H2, but H2's extrinsic decay is not shown to be measured and the observed ratio is about twice the simulated intrinsic one."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This agreement demonstrates that the measured signals capture the local spin autocorrelation associated with interaction-driven transport dynamics.",
+      "location": "Supplement Sec. VI.C.3, p.33",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "C^ZZ agrees; C^XX departs by factors of several."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "which shows good agreement with the measured data, confirming the negligible role of interaction-induced spin dynamics in this dilute regime",
+      "location": "Supplement Sec. VI.C.2, p.32",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 13a"
+      ],
+      "summary": "Model without interactions follows the L3 data; density is <1 ppm."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "our DTWA simulations recover the expected diffusive power-laws only at times t ≳ 100 µs, beyond the experimentally accessible evolution times for both H2 and H3",
+      "location": "p.5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 17"
+      ],
+      "summary": "H3 reaches t^-3/2 near 30 µs, H2 near 300 µs."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The conserved S z density relaxes more slowly than the transverse S x spin components, consistent with spin diffusion",
+      "location": "p.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: p.5",
+        "paper: Fig. 17"
+      ],
+      "summary": "Slower relaxation follows from conservation; no diffusive law is observed."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "accessing lower dimensional interacting spin physics remains an outstanding challenge. Realizing this goal requires more than just a two-dimensional host material: interactions must dominate the spin dynamics.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Prior 2D-like ensembles exist in diamond, and the stated condition is a fair criterion."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "potentially enabling strongly coupled spin clusters to retain memory of the initial polarization for anomalously long time-scales [12, 60]",
+      "location": "p.4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-005"
+      ],
+      "summary": "Ref. [60] is about integrable-system hydrodynamics, not disordered spin clusters."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "A subsequent study on isotopically purified samples reported substantially longer XY-8 coherence times in h10B15N than in natural hBN for comparable He+ implantation parameters [2].",
+      "location": "Supplement Sec. III.D.1, p.22",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The cited figure shows ~500 ns against ~300 ns."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "our results establish VB− ensembles as a new platform for exploring the rich many-body physics which arises through the combination of disorder, long-ranged interactions, and reduced dimensionality",
+      "location": "p.5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 8b"
+      ],
+      "summary": "A promising platform; the interaction-dominated 2D regime is only partly shown."
+    }
+  ]
+}

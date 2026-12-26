@@ -1,0 +1,381 @@
+{
+  "paper": "2609.26407v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The conversion from the measured Ettingshausen amplitude to an absolute isothermal Sxy lacks the normalization, thermal boundary conditions and uncertainty analysis needed to check the subtraction in Fig. 4.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "B-01"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Recognizes the missing conversion and uncertainty but rates them Minor."
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Equations (3)–(6) separate field parity, and Fig. 3e supports a low-frequency extrapolation, but neither specifies how the surface oscillation gives the through-thickness temperature difference used with κxx and Πxy = TSxy. The scale matters because SII is independently determined and comparable to Sxy below TC, even though the field-odd signal itself is convincing.",
+      "evidence": "pp. 3–5, 8–9, Eqs. (2)–(6), Figs. 3a–g and 4a, Extended Data Fig. 3c.",
+      "checked_figure": true,
+      "recomputed": "At about 335 K for a = 0, treating Aodd as the full steady drop across 1 mm in a 1D heat balance gives κ(Aodd/j)/(dT) ≈ 4.1 × 4.4×10⁻⁹/(0.001 × 335) = 5.4×10⁻⁸ V/K versus about 9.4×10⁻⁸ in Fig. 4a. The factor of 1.7 illustrates sensitivity to surface versus full-drop and harmonic conventions, not a proven calibration error."
+    },
+    {
+      "issue_id": "I2",
+      "issue": "The uncertainty in aligning the thermography temperatures with the independently determined TC and transport temperatures is unreported.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Mentions TC uncertainty and possible spread, without addressing registration of the temperature scales."
+      },
+      "B": {
+        "claims": [
+          "B-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "Page 8 describes a reference thermometer calibration through the same optical path, and Fig. 3b accounts for composition-dependent self-heating by measuring each surface. B identifies a useful missing uncertainty, but its 10 K offset is hypothetical and would mainly affect the exact coincidence of the peak with TC.",
+      "evidence": "pp. 5, 8–9, Figs. 3b and 4a,c, Extended Data Fig. 2b.",
+      "checked_figure": true,
+      "recomputed": "10/480 = 0.021 in T/TC, about half the 19 K spacing from the ≈479 K point to ≈498 K. No offset of this size is demonstrated."
+    },
+    {
+      "issue_id": "I3",
+      "issue": "The comparison with spontaneous Ms leaves a conventional anomalous Nernst response to field-induced magnetization near and above TC unresolved.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-02",
+          "C-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-01",
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Extended Data Fig. 2a shows μ₀M around 0.13 T at 480 K and 0.33 T for MnSb even as the Arrott intercept vanishes, so reversing the field retains an conventional magnetization-dependent ANE as well as any proposed fluctuation term. Both reviews identify this control, though A overstates the strength of the last part of the tail and a distribution of TC is only a possibility.",
+      "evidence": "pp. 2–5, 8, Figs. 1, 2c,d, 3g and 4a,b (top), Extended Data Fig. 2a–c.",
+      "checked_figure": true,
+      "recomputed": "At 0.33 T, μ₀M(480 K)/μ₀M(300 K) ≈ 0.13/0.75 ≈ 0.17. For a = 0, |Sxy| in 10⁻⁷ V/K divided by its plotted half-bar is ≈0.24/0.10 = 2.4 at 498 K but ≈0.15/0.10 = 1.5 at 516 K (TC + 36 K), short of A's 2–3σ there. For a = 0.2 it is ≈0.13/0.05 = 2.6 near 465 K and ≈0.07/0.08 = 0.9 near 485 K."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "The 2–3 T Hall intercept neither establishes exact disappearance at TC nor supplies the Hall term at the Nernst measurement field.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Flags the zero-field comparison in the Mott and alternative-mechanism arguments, without separately challenging the intercept extraction or its use in SII."
+      },
+      "B": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Extended Data Fig. 4c ends at small positive intercepts near TC, and the zeros of SII above TC in Fig. 4 are not independently shown Hall intercepts. B correctly distinguishes the intercept from a 0.33 T measurement, though calling it spontaneous by definition is too strong because high-field linear extrapolation assumes a particular magnetization and Hall background.",
+      "evidence": "p. 5 and Transport measurements p. 9, Fig. 4a,b (bottom), Extended Data Fig. 4a–c.",
+      "checked_figure": true,
+      "recomputed": "Last plotted intercepts are ≈0.2×10⁻⁸ Ω m at ≈479 K for a = 0 and ≈0.5×10⁻⁸ Ω m at ≈447 K for a = 0.2. With B = μ₀H and M = χ′B, a Hall law ρxy = R₀B + RsM gives a zero intercept even when the magnetic term at 0.33 T is 0.33Rsχ′ in tesla-based units."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "The abstract can be read as claiming that the total Nernst signal itself emerges or peaks near TC.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Discusses the derived peaks without separately challenging the abstract's description of total Sxy."
+      },
+      "assessment": "partly_valid",
+      "true_severity": "Minor",
+      "reason": "A correctly observes that |Sxy| decreases through TC in both top panels of Fig. 4. However, Fig. 1 and p. 3 assign a maximum to the proposed contribution, and the abstract explicitly puts the peak in the conductivity, so 'manifests' can reasonably refer to persistence.",
+      "evidence": "Abstract p. 1, p. 3, Fig. 1 and Fig. 4a,b (top).",
+      "checked_figure": true,
+      "recomputed": "For a = 0, |Sxy| ≈ 0.62, 0.51 and 0.24 in 10⁻⁷ V/K at ≈459, 479 and 498 K. For a = 0.2 the corresponding sequence near 430, 447 and 465 K is ≈0.57, 0.39 and 0.13."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "With the displayed Hall sign and the usual longitudinal thermopower convention, Eq. (2) gives the opposite sign of SII from that plotted, changing the inferred peak.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Discusses sensitivity to subtraction without checking the sign."
+      },
+      "B": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Extended Data Figs. 3 and 4 give Sxx < 0, ρxx > 0 and ρAHE > 0, so αxx ≈ Sxx/ρxx gives positive −ρAHEαxx, whereas Fig. 4 plots negative SII. B's numerical check holds under that convention, and an unstated Hall index reversal or thermopower convention could resolve the discrepancy, making an explicit signed reconstruction essential.",
+      "evidence": "p. 2 Eqs. (1)–(2), pp. 4–5, 9, Fig. 4a, Extended Data Figs. 3a,b and 4c.",
+      "checked_figure": true,
+      "recomputed": "At a = 0 and ≈406 K, αxx ≈ −9.8×10⁻⁶/(3.6×10⁻⁶) = −2.72 A/(m K), so SII ≈ −(2.0×10⁻⁸)(−2.72) = +5.4×10⁻⁸ V/K versus −5.5×10⁻⁸ plotted. In 10⁻⁸ V/K, SI = Sxy − SII would be −8.3 − 5.4 = −13.7 instead of −2.9. With positive SII, |SI| near 459, 479 and 498 K is ≈6.2 + 3.4 = 9.6, 5.1 + 0.65 = 5.75 and 2.4 + 0 = 2.4, with no local maximum."
+    },
+    {
+      "issue_id": "I7",
+      "issue": "The claimed common peak in |SI| and |αxy| rests on one weakly resolved point in MnSb and a broad maximum below TC in the doped sample.",
+      "kind": "statistics/replication",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-04",
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The modest ρxx variation makes the middle panels of Fig. 4 and panel c essentially the same peak test, with no visible propagation of Hall uncertainty. B describes the doped data better than A's 'no peak' since a broad shoulder or maximum below TC is plausible, and larger low-temperature values do not by themselves refute a local peak.",
+      "evidence": "p. 5 Eq. (2) analysis, Fig. 4a–c, Extended Data Figs. 3b and 4c.",
+      "checked_figure": true,
+      "recomputed": "For a = 0, |αxy| in 10⁻² A/(m K) is ≈0.73 ± 0.19, 1.11 ± 0.27 and 0.59 ± 0.26. Assuming independent errors, the contrasts are 0.38/√(0.19² + 0.27²) = 1.15 and 0.52/√(0.27² + 0.26²) = 1.39 combined bars. For a = 0.2, ≈0.66 at T/TC ≈ 0.92–0.96 vs 0.52 near 1 gives only 0.14/√(0.16² + 0.14²) ≈ 0.66. For MnSb at ≈335 K, |SI|/ρxx ≈ 5.7×10⁻⁸/(3.25×10⁻⁶) ≈ 1.75×10⁻² A/(m K), consistent with B's point about the cropped range."
+    },
+    {
+      "issue_id": "I8",
+      "issue": "A finite Sxy alongside a vanishing extrapolated Hall resistivity does not establish a discrepancy with the Mott relation.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The diffusive Mott relation concerns the energy derivative of σxy at a common magnetic state, while Fig. 4 juxtaposes a finite-field thermopower with a Hall intercept and provides no such derivative. Even the tentative suggestion on p. 5 lacks this test, as both reports recognize.",
+      "evidence": "Abstract, pp. 2, 5, 7, 9, Eq. (2), Fig. 4 and Extended Data Fig. 4.",
+      "checked_figure": true,
+      "recomputed": "αxy ≈ −(π²kB²T/3|e|)(∂σxy/∂E)EF. At fixed nonzero field, σxy(E) = c(E − EF) gives σxy(EF) = 0 but ∂σxy/∂E = c, so a zero value alone does not imply a zero derivative."
+    },
+    {
+      "issue_id": "I9",
+      "issue": "The categorical dismissal of quasiparticle drag near TC lacks a material-specific test or bound.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Identifies the untested exclusion but rates it Minor."
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Shorter magnon lifetimes can suppress conventional magnon drag, but p. 5 gives no estimate for these samples and p. 10 simply discards transverse fluctuations, leaving a competing magnetic heat-transport mechanism unresolved. A's specific literature temperature range is unnecessary to this finding, and the Sxx curvature noted by B does not by itself identify magnetic drag.",
+      "evidence": "pp. 5–6 and 10 following Eq. (7), Extended Data Fig. 3a, references 14, 36 and 46–48.",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I10",
+      "issue": "The lack of a corresponding Hall-intercept anomaly does not exclude Berry-curvature or chiral-spin contributions to αxy.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Page 6 reasons by analogy with systems that also show a Hall anomaly, but those examples do not establish that the two anomalies must coexist. Contributions of opposite sign can cancel in σxy while retaining a large energy slope, and Extended Data Fig. 4c gives no constraint on that slope or on field-induced chirality.",
+      "evidence": "pp. 5–6, Eq. (2), Fig. 4c, Extended Data Fig. 4c and discussion of references 9, 51 and 52.",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I11",
+      "issue": "The model leaves unspecified how the proposed paramagnetic transverse response acquires the field-odd symmetry selected by the experiment.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Questions the fit and temperature dependence of Λxy without raising field reversal."
+      },
+      "B": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Above TC the mass in Eq. (7) depends only on reduced temperature, and the paper gives no transformation of ΛxyΓ₂ under reversal in Eqs. (9)–(11). B identifies a real gap, although a coefficient specified at one positive field could implicitly be odd, so this is not proof that the mechanism violates symmetry.",
+      "evidence": "pp. 8–11, Eqs. (5)–(11), Fig. 3c,d and Extended Data Fig. 5.",
+      "checked_figure": true,
+      "recomputed": "Writing αxy = C(H)F(Q,μGL), the odd part above TC is [C(H) − C(−H)]F/2, which is zero if C is unchanged. At TC the one-field curve gives −0.025 × 0.5 = −0.0125 A/(m K), requiring a reversal rule for comparison to the odd signal."
+    },
+    {
+      "issue_id": "I12",
+      "issue": "The selected cutoff and amplitude reproduce part of the paramagnetic decay but provide limited support for quantitative agreement across both samples.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-01",
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-03",
+          "E-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Both reports correctly limit the agreement mainly to paramagnetic MnSb, and B's factors are representative, though pp. 6 and 11 acknowledge the ordered-side discrepancy and qualitative intent. A understates the derivation in Eqs. (7)–(11), which skips intermediate steps, but agreement of one modeled component with part of the total αxy curve cannot validate the attribution.",
+      "evidence": "pp. 6, 9–11, Eqs. (7)–(11), Fig. 4c and Extended Data Fig. 5a,b.",
+      "checked_figure": true,
+      "recomputed": "For t = T/TC, μ = t − 1 above and 2(1 − t) below TC. In 10⁻² A/(m K), |αxy| = 2.5[0.5 + 0.25μ/(0.25 + μ) − 1.5√μ arctan(0.5/√μ)]. At t = 1.034, 1.07, 1.11, 1.15 this gives 0.48, 0.31, 0.22, 0.16 vs MnSb ≈0.59, 0.39, 0.25, 0.15. At t ≈ 1.031 the doped sample gives ≈0.23 vs 0.51 calculated (2.2×). MnSb at t ≈ 0.92 and 0.817 gives ≈0.45/0.150 = 3.0 and 0.91/0.054 ≈ 17 times the model."
+    },
+    {
+      "issue_id": "I13",
+      "issue": "The experiment does not isolate longitudinal spin fluctuations as the cause of the field-odd signal across TC.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-04",
+          "F-01",
+          "F-03"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "The single field magnitude in Fig. 3, finite magnetization at TC, uncertain difference peak and assumed longitudinal mode in Eq. (7) leave no discrimination between a conventional field-induced response and the proposed mechanism. B correctly treats this as fatal to the title's identification, while its broad prior-work observation in F-01 concerns chiral fluctuations already acknowledged on p. 6 and does not preempt the specific longitudinal proposal.",
+      "evidence": "Title and abstract p. 1, pp. 4–7, 10–11, Figs. 1, 3 and 4, Extended Data Figs. 2a, 4 and 5, reference 51.",
+      "checked_figure": true,
+      "recomputed": null
+    }
+  ],
+  "compare": {
+    "A": "Eight of A's nine distinct Major objections hold up at Major or higher, including the conversion, induced magnetization, weak peak, untested Mott inference and drag exclusion. A recognizes the zero-field Hall comparison but misses the specific intercept and subtraction problems, the sign ambiguity and the model's missing field-reversal argument. It overreads the abstract on total Sxy and rates the failure to establish the headline mechanism only Major.",
+    "B": "Nine of B's ten distinct Major or Critical objections hold up at that level, including the Hall extraction, sign check and model symmetry, and it correctly rates the causal attribution Critical. B identifies both the missing absolute conversion and the unsupported exclusion of drag but rates them Minor, so it misses neither entirely. It gives too much weight to a hypothetical temperature offset.",
+    "ranking": [
+      [
+        "B"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "best": "B",
+    "why": "B gives the editor stronger grounds for testing the central claim by checking the signed Hall subtraction, the field dependence of the model and the distinction between a surviving signal and an identified mechanism."
+  },
+  "notes": "I read all 20 pages and inspected Figs. 1–4 and Extended Data Figs. 1–5, including enlarged plots. Values are approximate readings from the PDF. Raw data, error-bar definitions and covariances were unavailable, so combined-bar comparisons are illustrative and give no formal significance. No external sources were used, and I did not verify A's statement about the temperature range of the cited drag work. The counts group repeated claims about the same peak and causal attribution. I treated the two Minor-only Seebeck objections as distinct from the Major objections to excluding other mechanisms."
+}

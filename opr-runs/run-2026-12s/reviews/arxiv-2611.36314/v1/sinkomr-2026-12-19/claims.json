@@ -1,0 +1,594 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We investigate this coupling using 128° YX lithium niobate devices coated with ZIF-8 or core–shell ZIF-8@ZIF-67 metal–organic frameworks.",
+      "location": "Abstract; title; Sec. II.A-B; Fig. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1a-c, Sec. II.A",
+        "C-011"
+      ],
+      "summary": "XRD and SEM cannot show a shell on isostructural ZIFs; only a Co-containing ZIF grown from ZIF-8 seeds is established."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Analysis of uncoated-device RF measurements yielded an apparent effective electromechanical coupling coefficient … of 6.52 ± 0.46% and a conductance-linewidth Q-factor of 42.1 ± 2.1.",
+      "location": "Sec. II.D, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.D, Fig. 2b"
+      ],
+      "summary": "values stated without the conductance data, method or source of uncertainty; no conclusion depends on them."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The comparable apparent Q values indicate that well-defined RF features are retained following coating",
+      "location": "Sec. II.D, p. 3; Fig. 2b",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2b, Sec. II.D"
+      ],
+      "summary": "a dip persists after coating, but the Q comparison rests on unshown data the paper says cannot be compared directly."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "VOC concentrations ranged from 0.5 to 20 ppm.",
+      "location": "Sec. II.C, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.C, Fig. 2a"
+      ],
+      "summary": "nominal ppm set points are stated; no calibration, verification or uncertainty, and the required liquid rates are nanolitres per minute."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Rather than tracking resonance-frequency shifts, we monitor the transmission parameter S₂₁ at 301 MHz, near a pronounced antiresonance-associated transmission minimum.",
+      "location": "Introduction, p. 1; Fig. 2b",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the readout frequency lies close to the dip of the core-shell device; the ZIF-8 device spectrum is not shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Changes in linear transmission magnitude followed sublinear power laws.",
+      "location": "Abstract; Sec. III.A; Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 3, Table I"
+      ],
+      "summary": "all four curves rise sublinearly and refits of the plotted points reproduce Table I; the power-law form is empirical."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "For ZIF-8, fitted exponents were 0.254 for methanol and 0.058 for acetone … 0.089 and 0.145, respectively.",
+      "location": "Abstract; Table I (0.25, 0.058, 0.090, 0.15); Conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "the fitted values reproduce from Fig. 3, but carry three figures and no uncertainty; the true error is at least ±0.01 to ±0.03."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Introducing the Co-based ZIF-67 shell reverses this relationship: the methanol exponent decreases from 0.25 to 0.090, whereas the acetone exponent increases from 0.058 to 0.15.",
+      "location": "Sec. III.A, p. 3; Abstract; Conclusion",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 3, Table I, Sec. II.B-C, Eq. 1"
+      ],
+      "summary": "the ordering reversal appears on the two devices measured and survives a common offset; attribution to the shell and the exponent values lack replicates and controls."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the core–shell methanol response is higher at low concentrations but becomes smaller than that of ZIF-8 above approximately 4.3 ppm.",
+      "location": "Sec. III.A, p. 3; Fig. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "the crossing computes to 4.0 to 4.2 ppm from the paper's fits, consistent with about 4.3 within fit uncertainty."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The core–shell coating increased the acetone response by approximately 1.8-fold at 0.5 ppm and 2.5-fold at 20 ppm",
+      "location": "Abstract; Sec. III.A, p. 3 (\"fitted responses\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3, Table I, Table II, p. 4 Conclusion"
+      ],
+      "summary": "1.8-fold holds; 2.5-fold is the fitted value, the measured 20 ppm ratio is 2.2 to 2.3 and the conclusion itself says 2.24."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "with a 4.8-fold enhancement in fitted local concentration sensitivity at 1 ppm.",
+      "location": "Abstract; Table I; Conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "4.8-fold follows from Table I (4.7 to 4.9); the fit-only uncertainty is about ±13% and it depends on the chosen reference concentration."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "These results show that core–shell architecture modifies both response amplitude and molecule-dependent concentration scaling.",
+      "location": "Abstract; Sec. III.A",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-01",
+        "B-03"
+      ],
+      "depends_on": [
+        "A-01",
+        "B-03",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3, Tables I and II, Sec. II.B",
+        "C-004"
+      ],
+      "summary": "the two devices differ in amplitude and exponents; attribution to the core-shell architecture lacks replicates, matched loading and a verified shell."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "enhances the fitted local acetone sensitivity by approximately 4.8-fold at 1 ppm and the measured transmission response by 2.24-fold at 20 ppm, while producing comparable phase shifts.",
+      "location": "Conclusion, p. 4; Table II",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "4.8-fold and 2.24-fold both recompute from Tables I and II; phase shifts are equal to 5% without a stated uncertainty."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The core–shell architecture therefore produces a substantially greater amplitude response without a corresponding enhancement in the phase perturbation.",
+      "location": "Sec. III.B, p. 4; Table II",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Table II and the text agree and match Fig. 3; the observation is for one concentration and without stated uncertainty."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Methanol exhibits a different concentration-dependent behaviour, consistent with the contrasting response exponents observed in Fig. 3 as shown in Table II.",
+      "location": "Sec. III.B, p. 4; Table II",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Table II, Fig. 3"
+      ],
+      "summary": "methanol ordering holds; Table II lacks a concentration and its core-shell value (0.122) is about 9% above Fig. 3 (0.112)."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "A simple Freundlich-type adsorption description provides a physical basis for considering the observed sublinear behaviour without equating the response exponent directly with an adsorption-isotherm parameter.",
+      "location": "Introduction, p. 1-2; Sec. III.A (Eq. 4)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. III.A, Eq. 4, no isotherm",
+        "C-001",
+        "C-010"
+      ],
+      "summary": "a hedged analogy; no isotherm is measured, and at relative pressures near 1e-4 or lower strong curvature is not what equilibrium theory suggests."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Heterogeneous adsorption and altered electrical loading, potentially involving dielectric polarization and interfacial charge redistribution, offer a physical interpretation without directly establishing net molecular charge transfer experimentally.",
+      "location": "Abstract; Sec. III.B; Conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. III.B, Table II, Sec. II.C",
+        "C-009",
+        "C-006"
+      ],
+      "summary": "electrical loading is plausible by an order-of-magnitude check, and the paper hedges; polarization, charge redistribution and mass loading are not separated."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Together, the reversal in concentration-response scaling and the enhanced acetone transmission demonstrate that changing the MOF architecture reshapes the electrical signatures of molecular adsorption",
+      "location": "Sec. III.B, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "B-03",
+        "C-01",
+        "D-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. III.B p. 4 (the limitation sentence), Abstract, Conclusion p. 4, Fig. 3, Tables I and II"
+      ],
+      "summary": "\"demonstrate\" outruns single-frequency, one-device-per-coating data that the paper's own text says cannot separate capacitive from motional contributions; the abstract and conclusion already hedge."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The power-law exponent therefore captures a fundamental characteristic of the MOF–SAW sensing interface: how molecular concentration is translated into an electrical response through the combined influence of adsorption and transduction.",
+      "location": "Sec. III.A, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table I, Sec. III.A"
+      ],
+      "summary": "beta describes each device's empirical mapping; its status as an interface property is not shown and depends on offsets."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Concentration-response scaling thus complements signal magnitude as an electrical signature for molecular discrimination",
+      "location": "Abstract; Conclusion (\"complementary signatures for molecular discrimination through MOF engineering\")",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 3, Table I, Sec. II.C",
+        "C-001"
+      ],
+      "summary": "exponents differ between two analytes on each coating; no discrimination test, mixtures, humidity or replicates, and beta needs known concentrations."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "molecular discrimination and real-time environmental monitoring",
+      "location": "Abstract (last sentence)",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: no time-resolved data in Sec. II-III",
+        "paper: Fig. 3 shows endpoints only"
+      ],
+      "summary": "no time-resolved or field data are shown; an application aspiration in the abstract."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "similar response magnitudes may conceal distinctly different concentration-dependent behaviour.",
+      "location": "Introduction, p. 1; Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "ZIF-8 methanol and acetone have overlapping magnitudes at 0.5 to 1 ppm and very different exponents."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "MOF-coated SAW devices have demonstrated gas detection at ppm concentrations [3], including ZIF-functionalized devices for methane and carbon dioxide [4].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-004"
+      ],
+      "summary": "[3] supports ppm detection; [4] is a ZIF-8 SAW study at vol-% concentrations."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "high adsorption capacity alone does not guarantee chemical discrimination, especially when different vapors produce overlapping sensing signals [2].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the source supports the substance (capacity or preference does not give selectivity in mixtures), not the exact wording."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "ZIF-8 consists of approximately 11.6 Å cavities connected by six-membered-ring windows with a nominal crystallographic aperture of 3.4 Å [10].",
+      "location": "Sec. III.A, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the numbers are those of the source."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "Rotation of the 2-methylimidazolate linkers can modify the effective aperture, allowing molecular access beyond that predicted by the static crystal structure [10], [11].",
+      "location": "Sec. III.A, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "both sources show linker swing in ZIF-8 on gas adsorption."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "crystallographic and computational investigations have identified multiple adsorption sites with different interaction energies within ZIF-8 [10].",
+      "location": "Sec. III.A, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the source identifies six adsorption sites and classifies them by energy."
+    },
+    {
+      "id": "G-06",
+      "group": "G",
+      "text": "The ZIF-8@ZIF-67 interface may further influence this electrical response [8].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "the source shows an interface state in the optical regime; the RF relevance is the paper's hedged extension."
+    },
+    {
+      "id": "G-07",
+      "group": "G",
+      "text": "Earlier electrical-resonance studies have demonstrated how adsorption-induced capacitance changes can be related to equivalent charge modulation [9].",
+      "location": "Introduction, p. 1; Sec. III.B, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008"
+      ],
+      "summary": "only the abstract was reached; it does not settle whether capacitance is related to equivalent charge there."
+    },
+    {
+      "id": "G-08",
+      "group": "G",
+      "text": "Electrical loading and acoustoelectric coupling can influence SAW propagation [6]",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the theory abstract supports electrical effects on SAW velocity; abstract-level access."
+    },
+    {
+      "id": "G-09",
+      "group": "G",
+      "text": "molecular adsorption within a MOF may additionally modify dielectric polarization, effective capacitance, and interfacial charge distribution [7].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "capacitive response of ZIF-8 to acetone is supported; interfacial charge is not shown in the abstract."
+    }
+  ]
+}
