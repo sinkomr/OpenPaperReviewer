@@ -1,0 +1,977 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "we estimate a gap difference δ∆ ≈ 40 µeV, corresponding to δ∆/h ≈ 10 GHz.",
+      "location": "p.2, Experimental design",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Arithmetic follows from the cited model for the target thicknesses."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "we use the empirical model ∆(t) ∝ A/t with A = 900 µeV · nm from Refs. [29, 30].",
+      "location": "App. A, p.6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: App. A"
+      ],
+      "summary": "The cited model has an additive bulk gap that the paper omits."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The engineered gap difference therefore exceeds the maximum frequency for both transmons.",
+      "location": "p.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Follows from the estimated gap and measured frequencies."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "nonequilibrium QPs can relax on nanosecond timescales [35, 36], much faster than the millisecond-scale QP lifetimes reported in Al [37].",
+      "location": "p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Al half checked in the source; Nb half not opened."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "thin Au films on Nb can host subgap states [38]",
+      "location": "p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Source reports the features."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the JJ leads are connected to the surrounding Nb through 300 nm-thick Al bandages whose gap is lower than that of the junction leads.",
+      "location": "p.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Follows from the thickness model."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "an all-Al transmon designed to reproduce the strongly gap-engineered devices of Ref. [30].",
+      "location": "p.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: p.2, Table I"
+      ],
+      "summary": "Same approach, but thinner-lead thickness and gap difference differ."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "Junction gap engineering can thus protect against QP-induced relaxation while leaving the qubit susceptible to QP-induced phase errors [32].",
+      "location": "p.1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Source reports this."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "For Po ≤ 0.1 nW, both devices have T1 ∼ 40 µs to 50 µs, with no measurable optically induced excess relaxation.",
+      "location": "p.3, Fig. 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the stated dark values."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Above this power, the Al transmon shows a clear increase in relaxation rate, consistent with QP poisoning",
+      "location": "p.3, Fig. 2a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Large monotonic effect."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "closely matching the behavior reported in Ref. [30].",
+      "location": "p.3, on the Al transmon",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "C-001",
+        "paper: Fig. 2a, 2d"
+      ],
+      "summary": "At equal frequency shift the Al device loses far more T1 than the cited strongly gap-engineered qubits."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the Nb transmon shows no measurable increase in Γ for Po ≤ 10 nW.",
+      "location": "p.3, Fig. 2a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Fig. 2a itself shows a resolved 35 % rise in relaxation rate up to 10 nW."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Above 10 nW, Γ increases sharply, and the qubit response vanishes for Po > 100 nW.",
+      "location": "p.3, Fig. 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Sharp rise is plotted."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "we demonstrate that the niobium device withstands more than an order of magnitude higher near-infrared optical power before excess relaxation appears.",
+      "location": "Abstract; p.5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "The two measured devices differ by roughly 10–30× in power at equal small excess rate."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The frequency difference may contribute to the quantitative comparison, with the higher-frequency Al transmon expected to be somewhat more sensitive, but cannot account for the large observed difference in the onset of QP-induced relaxation.",
+      "location": "p.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "A 1 GHz margin change is unlikely to give a tenfold onset difference."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "The loss in the Al resonator increases monotonically with Po, as shown in Fig. 2(b), consistent with increasing distributed microwave loss from optically generated QPs.",
+      "location": "p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Monotonic over four powers."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "the resonator on a Nb chip shows no measurable linewidth increase for Po ≤ 10 µW.",
+      "location": "p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "No data are shown above 100 nW."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "the internal quality factor of the Nb resonator appears to increase slightly with increasing Po, reaching ∼ 20 % higher than its zero-power value at Po = 100 nW.",
+      "location": "p.3, Fig. 2b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plotted ratio agrees."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The Al transmon exhibits an optical-power-dependent frequency shift similar to that reported in Ref. [30].",
+      "location": "p.4, Fig. 2d",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Fig. 2d"
+      ],
+      "summary": "Sign and size are similar; the power dependence is not."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The dashed curve shows a fit δωq ∝ √Po, expected when the frequency shift is proportional to QP density and the steady-state QP density is limited by recombination [30].",
+      "location": "Fig. 2 caption, p.3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d and caption"
+      ],
+      "summary": "The plotted curve has a positive offset; the data grow nearly linearly."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The Nb transmon shows no resolvable quasiparticle-induced frequency shift over the same power range.",
+      "location": "Abstract; p.4; Fig. 2d",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shifts stay within a few kHz up to 10 nW."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "consistent with a low QP population near the JJs.",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "Follows from the null shift."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Unlike T1, however, the Nb-transmon T2∗ degrades with optical power already below 10 nW.",
+      "location": "p.4, Fig. 2c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "More than twofold fall in T2*."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Even at zero optical power, the T2∗ of the Nb transmon is approximately five times that of the Al transmon.",
+      "location": "p.4, Table I",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Roughly as tabulated."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "dephasing and state-preparation-and-measurement infidelity increase with optical power",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [],
+      "summary": "Both quantities rise clearly with power."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Dephasing and state-preparation-and-measurement (SPAM) infidelity increase with optical power even while the relaxation rate remains unchanged",
+      "location": "p.5, Conclusion",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 2a, 2c"
+      ],
+      "summary": "Errors outgrow relaxation, but relaxation itself is not unchanged."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The transmitted-signal I quadrature clearly discriminates the prepared |g⟩ and |e⟩ states, with an overlap error of 0.3 %",
+      "location": "p.5, Fig. 3b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in the histograms."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Most events in this tail are also inconsistent with occupation of |f⟩. … Only passive thermalization reliably returns these events to |g⟩.",
+      "location": "p.5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.5"
+      ],
+      "summary": "The test is described without its result."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We therefore interpret the tail as ionization of the transmon induced by the combination of optical illumination and strong microwave readout.",
+      "location": "p.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3c–3e"
+      ],
+      "summary": "Light dependence is shown; identification as higher transmon states at all powers is not."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Two regimes emerge. For Po ≲ 10 nW, the SPAM fidelity decreases gradually with optical power, while above this level it degrades rapidly.",
+      "location": "p.5, Fig. 3d",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Clear crossover."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Below this threshold, preparation and measurement of |g⟩ and |e⟩ degrade similarly despite the absence of measurable excess relaxation.",
+      "location": "p.5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [],
+      "summary": "Relative growth matches; relaxation is not the cause."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "With increasing Po, the resonance shifts toward the bare-resonator frequency while its linewidth broadens.",
+      "location": "p.5, Fig. 3e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shift and broadening are visible."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The bare Nb readout resonator, when measured in the high-power regime where its response is no longer dressed by the transmon, shows no measurable response to optical power.",
+      "location": "p.5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.5"
+      ],
+      "summary": "No data shown."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "The residual excited-state population shows no systematic increase with Po",
+      "location": "p.5, App. G",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "No upward trend in five points."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "The amplitude of the reference signal does not decay appreciably for the longest pulse lengths of 800 ns even at Po = 30 nW, which highlights the resilience of the transmon to QP-induced decay.",
+      "location": "App. G, p.10",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a, Fig. 8f"
+      ],
+      "summary": "The test is insensitive to the relevant decay times."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "As we show in Appendix G, if such a hot phonon bath is present, it does not couple directly to the transmon.",
+      "location": "App. F, p.10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08"
+      ],
+      "basis": [
+        "paper: App. F, App. G"
+      ],
+      "summary": "Excited-state population does not establish absence of coupling."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Previous studies of QPs have found that, although the QP density is not in thermal equilibrium with the environment, the energy distribution can be in thermal equilibrium with the phonon bath of the chip [31, 39, 48].",
+      "location": "App. F, p.9",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-006"
+      ],
+      "summary": "One of three cited works reports a non-thermal distribution."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The calculated QP densities vs. optical power are presented in Table II.",
+      "location": "App. C, p.8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-08"
+      ],
+      "basis": [],
+      "summary": "Recomputes under the stated assumptions."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the bandage resistance required to account for the data is approximately 500 times larger than that inferred for the Al resonator at comparable optical power",
+      "location": "p.3; Eq. D2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Eqs. C10, D1, D2",
+        "paper: Fig. 2a",
+        "paper: Table II"
+      ],
+      "summary": "At the measured transmon Q the paper's equations give a resistance factor near 1200 and a density factor near 1500, not 500."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "We find that the required resistance in the bandages to reproduce the measured quality factor in the transmon at Po = 100 nW is ∼ 400 times higher than what was observed in the Al resonator at the same optical power",
+      "location": "App. E, p.9",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Fig. 2a",
+        "paper: App. E"
+      ],
+      "summary": "Fig. 7 puts the required ratio near 2300 at the measured Q."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The simulation results show that the transmon’s quality factor is not limited by bandage resistance below Rs ∼ 10 µΩ/□.",
+      "location": "App. E, p.9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Read from Fig. 7."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "the absence of a strong frequency shift in the transmon qubit suggests that xqp depends only weakly on optical power below Po = 10 nW.",
+      "location": "App. F, p.10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "Follows for the junction region."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "There is no clear sign that the transmon is more sensitive to Ppulse, τo, or R, consistent with the findings of Ref. [45]",
+      "location": "App. H, p.11",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9a, Fig. 2a"
+      ],
+      "summary": "No strong parameter dependence, but differences up to twofold at equal average power."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The data point to a slow recovery of the Al transmon qubit following a laser pulse.",
+      "location": "App. H, p.11",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9a"
+      ],
+      "summary": "No time-resolved Al measurement shown."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "At values of Pavg for which we begin to observe a degradation of the Al transmon, the Nb transmon remains insensitive to the optical pulse.",
+      "location": "App. H, p.11",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Traces overlay the dark decay."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "We are unable to find any combination of Ppulse, τo, and R that reveals an increased relaxation rate in the readout trace.",
+      "location": "App. H, p.11",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9b"
+      ],
+      "summary": "Holds for weak pulses; strong-pulse traces cannot be interpreted as unchanged relaxation."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "At Pavg ∼ 10 nW, the transmon can no longer fully recover in 1 ms.",
+      "location": "App. H, p.11",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9b"
+      ],
+      "summary": "No data to 1 ms are shown."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "We observed that the optical power required to raise the relaxation rate of the transmon qubit was about 100 times higher than for the reflective copper package used in this study.",
+      "location": "App. I, p.11",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. I"
+      ],
+      "summary": "Reported without data."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "This is a worst-case scenario for a transducer coupled to a transmon qubit.",
+      "location": "App. I, p.11",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007",
+        "paper: App. I"
+      ],
+      "summary": "Local delivery could be more severe than diffuse light."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "our results nonetheless show promise for gap-engineered qubits to be directly connected to such devices.",
+      "location": "App. I, p.11",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. I"
+      ],
+      "summary": "No stated criterion for promise."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "These results suggest that engineering the quasiparticle energy landscape beyond the junction can substantially increase qubit resilience",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Table I, App. A",
+        "C-001"
+      ],
+      "summary": "The material change helps; the landscape design as cause is not isolated."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "Quasiparticles are depicted as yellow spheres and are expected to preferentially relax into the lowest-gap Al regions, here the thick Al bandages away from the tunnel barrier.",
+      "location": "Fig. 1 caption; p.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: App. A thickness model",
+        "paper: Fig. 1"
+      ],
+      "summary": "The expected trapping is shallow and untested."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "not only to radiation-induced error bursts, but also to nearby optical fields.",
+      "location": "Abstract; p.5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "G-01"
+      ],
+      "basis": [
+        "paper: pp.1–5",
+        "C-005"
+      ],
+      "summary": "No radiation-burst measurement was made."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "revealing additional error channels once QP-induced relaxation is suppressed.",
+      "location": "p.2; p.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Figs. 2c, 3e"
+      ],
+      "summary": "Extra errors are seen; their nature and independence from calibration are not."
+    }
+  ]
+}

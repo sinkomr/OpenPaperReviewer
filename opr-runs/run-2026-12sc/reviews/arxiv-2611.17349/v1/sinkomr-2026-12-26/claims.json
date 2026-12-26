@@ -1,0 +1,507 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "In the case of a typical single-mode fiber, with Rfib ≈ 3 µm and NA = 0.14, one obtains ṅb ∼ 10−4 Hz for λ0 = 1064 nm, coinciding with experimental observations [9, 15].",
+      "location": "Sec. II, p.1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Sec. II, Fig. 1",
+        "C-005"
+      ],
+      "summary": "Eq. (1) with the stated n = 3 and 137 nm FWHM gives 8×10⁻² Hz, not 10⁻⁴ Hz."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "For experimentally plausible filter linewidth of ∆λ = 0.5 nm, the fiber-coupled black-body backgrounds could be mitigated down to ∼ 10−8 Hz and ∼ 10−3 Hz ranges for center wavelengths of 1064 nm and 1550 nm",
+      "location": "Sec. II, p.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Fig. 1"
+      ],
+      "summary": "Recalculation reproduces both decades for an ideal 0.5 nm passband."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "While the mitigation of black-body background by applying low temperature bandpass filters has been successfully demonstrated in the existing literature [19–23], it has always come at a cost of significant reduction in detection efficiency (η)",
+      "location": "Sec. II, p.2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "An on-chip filter [22] kept high efficiency, and Fig. 2 mixes detector efficiency with filter loss."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The figure displays the previously achieved NEPs for SSPDs using cryogenic optical filters implemented by Shibata et al. [19–21] and Yang et al. [22].",
+      "location": "Fig. 2 caption, p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "C-004"
+      ],
+      "summary": "The Shibata points match; the Yang point pairs an efficiency and a rate from different bias currents."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The only way to mitigate the resulting misalignment losses is to realign the system in situ in the cryogenic environment.",
+      "location": "Sec. II, p.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-004"
+      ],
+      "summary": "A passively held cold filter bench had already worked at 3 K."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the quantum efficiency of TESs and superconducting nanowires can be close to unity [10, 24–26], and thus we assume that the overall η is (mostly) governed by the transmission coefficient of the applied filter.",
+      "location": "Sec. II, p.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-005"
+      ],
+      "summary": "Detector and event-selection efficiencies of tens of percent or less are left out."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we have integrated cryo-compatible piezo stepper motors to the U-bench, enabling its in situ realignment while cold.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Active and passive cooldowns differ exactly as claimed."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "vibrations originating from the pulse tube or the gas handling system of the cryostat did not have any significant effect on the U-bench performance",
+      "location": "Sec. III, p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, Fig. 4 caption"
+      ],
+      "summary": "No measurement of fluctuation is shown."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "We attribute this to the change of the refractive index of the medium, which alters the focal point of the lens and transmission window of the filter.",
+      "location": "Sec. IV, p.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "The focal-shift part is too small by estimate; other causes are untested."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the transmission coefficient for passive cooldown drops rapidly with temperature, reaching noise floor at around 240 K.",
+      "location": "Sec. IV, p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "The passive trace reaches the floor near the stated temperature."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The transmitted power stabilized considerably below 80 K due to decreasing coefficient of thermal expansion and refrigeration power towards lower temperatures.",
+      "location": "Sec. III, p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Fig. 4 shows a 36 % loss between 55 and 42 K."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "we have managed to realign the system to minimize optical losses within the range of 1.55–2.6 dB (transmission coefficient: T ≈ 55–70%) under ambient environment.",
+      "location": "Sec. IV, p.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "Stated values are self-consistent and conservatively described."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "First results show that our U-bench filter reaches a transmission coefficient of 38% (4.2 dB loss) at 40 K temperature.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract, Fig. 4 and caption, Sec. IV"
+      ],
+      "summary": "The absolute value cannot be reconciled with the figure and the stated warm range, and has no uncertainty."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "around 4.2 dB loss (T = 38%) was measured at base temperature, that is approximately 75% of the maximum transmission observed at room temperature.",
+      "location": "Sec. IV, p.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Sec. IV p.3, Fig. 4 caption"
+      ],
+      "summary": "38 % is 54 % of the stated 70 % maximum, not 75 %."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "cooling them down results in substantial misalignment due to thermal contraction of their components.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Shown for this bench by the passive cooldown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "This suggests that the main temperature dependent loss mechanisms are related to the increased divergence of the emitted beam and blueshift of the filter’s transmission window.",
+      "location": "Sec. IV, p.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "C-001"
+      ],
+      "summary": "The adjustments point to defocus and passband shift but neither quantity is measured."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "this allows us to shift the temperature dependent transmission window of the used filter by rotating it with respect to the beam axis.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, IV"
+      ],
+      "summary": "Rotation tunes the passband; the warm tilt that makes compensation possible is not stated."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "suggesting a fundamental temperature dependent limitation in our U-bench design that is currently out of our control.",
+      "location": "Sec. V, p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "C-001"
+      ],
+      "summary": "The data show a shortfall, not that it is fundamental."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "A plausible explanation for the increased low temperature losses would be the currently existing inability for in situ alignment of positions of the collimating lenses in the plane perpendicular to the beam axis.",
+      "location": "Sec. V, p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, V"
+      ],
+      "summary": "A reasonable hypothesis, stated as one."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We project that the U-bench filter can reduce the black-body background down to 10−8 Hz",
+      "location": "Abstract; Sec. V",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Fig. 1, Sec. V"
+      ],
+      "summary": "As a calculated projection of the in-band black-body component it holds."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "and 10−3 Hz ranges for 1064 nm and 1550 nm wavelengths, respectively.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. II, III, Fig. 1",
+        "C-001"
+      ],
+      "summary": "The number holds for a narrow 1550 nm filter that the described bench does not contain."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We project that the noise-equivalent power for 1550 nm wavelength could be reduced down to 10−20 W Hz−1/2 range if intrinsic background sources can be sufficiently mitigated.",
+      "location": "Abstract; Sec. V",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Eq. (2), Fig. 2",
+        "C-004"
+      ],
+      "summary": "It rests on an untested 1550 nm configuration and on transferring the 1064 nm transmission."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "At this level, intrinsic background sources start to limit the dark count rate corresponding to 1064 nm triggers to ∼ 10−6 Hz range [7].",
+      "location": "Sec. V, p.4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "The cited table gives rates of this order."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "applying the U-bench filter in series with a transition edge sensor shows great potential in increasing the sensitivity of dedicated rare-event searches.",
+      "location": "Abstract; Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. II, V",
+        "C-005"
+      ],
+      "summary": "Hedged as potential, and a simple estimate bears it out."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "we consider the achieved 4.2 dB loss to be rather small for the 260 K change in temperature, particularly considering the improvement achieved compared with previous work (Fig. 2(a)).",
+      "location": "Sec. IV, p.4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-004",
+        "paper: Sec. IV, Fig. 2"
+      ],
+      "summary": "Fig. 2 compares unlike quantities; on filter loss, earlier cold filters were both lower and slightly higher than 4.2 dB."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "High-Transmission Cryogenic Fiber-Optic U-Bench Filter",
+      "location": "Title",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Title, Sec. IV",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The transmission is useful and comparable to earlier cold filter losses, not clearly high."
+    }
+  ]
+}
