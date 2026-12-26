@@ -1,0 +1,606 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Here, a Sequential Precision Quantization Reliability criterion is extended to arbitrarily partitioned, subarray-resolved topologies.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, Eqs. 1-6, SM S6",
+        "C-001"
+      ],
+      "summary": "The extension is a correct change of variables and volume integral; its meaning is judged under A-02."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The SPQR criterion (Φ) indicates a confidence level (percent probability) that a QHARS has not experienced quantization breakdown.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eqs. 1-2",
+        "paper: Sec. IV.B windows"
+      ],
+      "summary": "Φ is a prior-volume figure of merit, not the probability that the array has not broken down."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "By mapping resistance deviations to non-uniform observation windows, two-terminal boundary verification is enabled.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. IV.B, Fig. 4, SM p. 30"
+      ],
+      "summary": "With the measured windows a 1 Ω arm fault goes undetected."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "a Laplace distribution is assumed for the defect scalars ... a conservative upper bound for 𝑃(𝐴).",
+      "location": "Sec. III p. 5; SM p. 23",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM p. 23, p. 31"
+      ],
+      "summary": "Conservative relative to an equal-scale Gaussian only, not a general bound."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "a microscopic breakdown parameter ... represents the longitudinal resistivity exhibited by an element that has experienced a phase transition out of the quantum Hall effect and has been reported as about 1 Ω",
+      "location": "Sec. III, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III",
+        "C-003",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The accessible cited works do not report about 1 Ω; one uses 0.01 Ω as its breakdown criterion."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "This allows the value of 1 ohm to be a conservative representation of the loss of quantization",
+      "location": "SM p. 26",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Eqs. 3-4, p. 5, SM pp. 26, 28",
+        "C-003"
+      ],
+      "summary": "Conservative only if breakdown always exceeds 1 Ω, which is not shown."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Φ ≈ 1 − (1/√det(S^T S)) ε1ε2ε3/µn^3 = 1 − (1/2) ε1ε2ε3/µn^3",
+      "location": "Eq. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "The geometry and prefactor are right."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "Additionally, for the convenient case where all observations windows are equal, Eq. 5 may be reduced to:",
+      "location": "Eq. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Closed forms verified numerically."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "The ratio between Eq. 3 and 4 is thus hypothesized to favor Y-Δ cases by a few orders of magnitude in P(A).",
+      "location": "Sec. III.B, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: Sec. III.B p. 9, Eqs. 3-4, SM p. 31"
+      ],
+      "summary": "True for equal windows in ohms; the paper's own windows are not equal."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "the element-by-element process of verification, which involves confirming the longitudinal resistance of the element (ρxx), becomes infeasible owing to the number of electrical leads required [7].",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I",
+        "C-002"
+      ],
+      "summary": "Reasonable, but the cited guide does not appear to say it."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "two EG-based QHARS devices were fabricated and measured",
+      "location": "Sec. IV, p. 10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Data from two arrays are shown; one SM sentence misnames the instrument."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "a dual source bridge (DSB), or Wheatstone-style bridge, is used at and above MΩ levels, and it can achieve noise levels slightly under 100 nΩ/Ω",
+      "location": "Sec. II.B, p. 4",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "C-007",
+        "C-008",
+        "C-009"
+      ],
+      "summary": "The accessible cited work does not establish the floor, and the data here are far above it."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "yielding a measurement standard deviation of 3564.122 μΩ/Ω ... yielding a combined measurement standard deviation of 8290.45817 μΩ/Ω",
+      "location": "Fig. 3 caption",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Order of magnitude is clear; the exact values cannot be reconstructed."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The relative standard deviations of the time-series measurements for the 40-element, 78-element, and 79-element Y-Δ configuration are about 30.5 μΩ/Ω, 1.257 μΩ/Ω, and 10.7 μΩ/Ω, respectively",
+      "location": "Sec. IV.B, p. 13",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Reproduced from the plotted points."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Ultimately, the SPQR criterion gives weight to the deviation of the measurements (𝜖) as opposed to offsets that may be common to all data (and thus accountable in an uncertainty budget).",
+      "location": "SM p. 26",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: SM p. 26, Fig. 4",
+        "C-002"
+      ],
+      "summary": "A fault is an offset, so window width from scatter cannot exclude it."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "coarse source-measure unit characterization saturates at the uninformative limit (Φ → 0.0 %)",
+      "location": "Sec. V (also IV.A)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3, Eq. 5"
+      ],
+      "summary": "kΩ windows cannot constrain 1 Ω faults."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the exact integration of Eq. 5 yields P(A)sub = 0.5408, (Φsub = 45.92 %)",
+      "location": "Sec. IV.B, p. 15",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "A-08"
+      ],
+      "basis": [
+        "paper: Fig. 4a-b, SM p. 31, p. 41"
+      ],
+      "summary": "Value reproduced, but one of the three inputs was not shown to be measured."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The exact integration is shown in the Supplemental Material and yields ΦY-Δ = 0.927.",
+      "location": "Sec. IV.B, p. 15",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "A-02",
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 4, SM p. 31"
+      ],
+      "summary": "The integral reproduces; its meaning as a confidence is judged under A-02."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "scaling the exact integral by the determinant ratio ... suppresses 𝑃(𝐴)Y-Δ by nearly three orders of magnitude to 7.11 × 10−4 (ΦY-Δ = 99.929 %)",
+      "location": "SM p. 31",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: SM p. 31"
+      ],
+      "summary": "The shortcut is invalid and disagrees with the paper's own integral by a factor of 100."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "at ideal bridge noise floors ... Eq. 4 predicts P(A)Y-Δ = 7.05 × 10−8 (ΦY-Δ = 0.99999993, surpassing the proposed metrological 5σ threshold).",
+      "location": "Sec. IV.B, p. 15",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "A-05",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Eq. 4, SM p. 31"
+      ],
+      "summary": "Correct arithmetic for the assumed floors; the floors and µ are judged elsewhere."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "precision dual source bridge measurements incorporating Y-Δ (star-mesh) configurations amplify internal shunt defect sensitivities",
+      "location": "Sec. V",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Circuit sensitivity verified."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The designs were modeled in LTspice to verify the expected quantized resistances",
+      "location": "Sec. II.A, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.A"
+      ],
+      "summary": "Simulation output is not shown."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "𝑃(𝐴)sub,4 = ... ≈ 7.6765 × 10−11 .",
+      "location": "SM p. 33 (with the other in-text P(A) values, pp. 33-38)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: SM pp. 33-39 against Table S1 p. 40"
+      ],
+      "summary": "Many supplement exponents are wrong by 10^2 to 10^4; Table S1 is right."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "In the first five-partition architecture (Fig. 1 (c)), even though a 2.85× improvement is predicted for star-mesh over subarray-only measurements, all SPQR criteria are predicted to exceed the 5σ proposed confidence level",
+      "location": "Sec. IV.C, p. 16",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 1c, SM pp. 35-37, Table S1, Fig. 1-SM"
+      ],
+      "summary": "Arithmetic reproduces, but the listed protocols need internal nodes that the design does not bring out."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "In the second five-partition topology (Fig. 1 (d)), similar heightened levels of SPQR criterion are attainable merely by measuring a high number of partitions.",
+      "location": "Sec. IV.C, p. 16",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Table S1"
+      ],
+      "summary": "True as a statement about levels, with series-only doing better than star-mesh."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "single-chip devices can simultaneously deliver decadic resistance outputs spanning up to six orders of magnitude while exceeding the proposed 5σ metrological reliability threshold.",
+      "location": "Sec. V",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-06",
+        "B-02"
+      ],
+      "depends_on": [
+        "A-06",
+        "B-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 1b-d, SM pp. 32-40"
+      ],
+      "summary": "Resistance range holds; the 5σ part is conditional on unestablished floors and fault scale."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "star-mesh configurations suppress the probability of undetected breakdown",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "A-02"
+      ],
+      "basis": [
+        "paper: SM p. 31, Table S1"
+      ],
+      "summary": "True for some window sets; reversed for others in the paper."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "suppressed by several orders of magnitude compared to series subarray measurements alone.",
+      "location": "Sec. V; abstract \"by several orders of magnitude\"",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Sec. IV.B p. 15, SM p. 31",
+        "paper: Table S1"
+      ],
+      "summary": "Holds only as a factor of about 7 measured (45 projected), not several orders."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "comfortably approaching or surpassing a proposed 5σ metrological threshold.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "C-03",
+        "C-05"
+      ],
+      "basis": [
+        "paper: SM p. 31, Table S1",
+        "C-010"
+      ],
+      "summary": "Only hypothetical noise floors reach 5σ; measured data give 92.7 %."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "These efforts may also have their topological fault-amplification principles adapted to low-pin-count diagnostic verification in emerging quantum information and nanoelectronic circuits.",
+      "location": "Sec. V (also Sec. I)",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. V"
+      ],
+      "summary": "Speculative outlook with no supporting analysis."
+    }
+  ]
+}
