@@ -15,6 +15,11 @@ for still has to be judged by reading the source.
 Standard library only. Contacts api.crossref.org and export.arxiv.org, and
 sends nothing but the identifiers themselves.
 
+Records are asked for in batches, because both registries limit how often a
+client may ask. An identifier that a batch does not return is looked up on its
+own before it is reported as not found, and a lookup that failed is tried once
+more after all the others.
+
 When many reviews run at once, set OPR_RECORD_CACHE to a shared directory.
 Records found are then cached there, and the pause between requests to each
 registry is kept across all processes that use the same directory (POSIX only).
@@ -23,8 +28,10 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import http.client
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -40,7 +47,14 @@ ARXIV_NEW = re.compile(r"\b(\d{4}\.\d{4,5})(v\d+)?\b")
 ARXIV_OLD = re.compile(r"\b([a-z-]+(?:\.[A-Z]{2})?/\d{7})(v\d+)?\b")
 ATOM = {"atom": "http://www.w3.org/2005/Atom"}
 ARXIV_PAUSE = 3.0
-CROSSREF_PAUSE = 0.2
+CROSSREF_PAUSE = 0.2  # one record per request: 5 a second for anonymous users
+CROSSREF_LIST_PAUSE = 1.1  # several records per request: 1 a second
+CROSSREF_FIELDS = "DOI,title,author,published-print,issued,published-online,published,container-title,updated-by"
+BATCH_SIZE = 50
+BATCH_TIMEOUT = 60.0  # at least this long for a batch: Crossref can take 10 seconds over 50 records
+RETRY_PAUSE = 20.0  # before the second try of the lookups that failed
+MAX_RETRY_AFTER = 60.0
+LOOKUP_ERRORS = (urllib.error.URLError, http.client.HTTPException, OSError, ET.ParseError, ValueError)
 
 
 def fold(text):
@@ -66,6 +80,19 @@ def parse_identifier(*candidates):
     return None, None
 
 
+def _retry_delay(exc, attempt):
+    """Seconds to wait after a 429 or 503: what the registry asks for, or a growing pause.
+
+    The random part keeps parallel sessions that were refused together from
+    coming back together.
+    """
+    try:
+        asked = float((exc.headers or {}).get("Retry-After") or 0)
+    except ValueError:  # an HTTP date
+        asked = 0.0
+    return min(max(asked, 5.0 * (attempt + 1)), MAX_RETRY_AFTER) + random.uniform(0, 5)
+
+
 def fetch(url, timeout, retries=2):
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json, application/atom+xml"})
     for attempt in range(retries + 1):
@@ -76,12 +103,10 @@ def fetch(url, timeout, retries=2):
             # The registries ask clients to slow down with 429 or 503; wait and try again.
             if exc.code not in (429, 503) or attempt == retries:
                 raise
-            time.sleep(5 * (attempt + 1))
+            time.sleep(_retry_delay(exc, attempt))
 
 
-def crossref_record(doi, timeout):
-    url = "https://api.crossref.org/works/" + urllib.parse.quote(doi, safe="/")
-    message = json.loads(fetch(url, timeout)).get("message", {})
+def _crossref_fields(message):
     authors = message.get("author") or []
     # Online-first and print years often differ; a reference may use either.
     years = []
@@ -104,12 +129,20 @@ def crossref_record(doi, timeout):
     }
 
 
-def arxiv_record(arxiv_id, timeout):
-    url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode({"id_list": arxiv_id, "max_results": 1})
-    root = ET.fromstring(fetch(url, timeout))
-    entry = root.find("atom:entry", ATOM)
-    if entry is None or entry.find("atom:published", ATOM) is None:
-        return None
+def crossref_record(doi, timeout):
+    url = "https://api.crossref.org/works/" + urllib.parse.quote(doi, safe="/")
+    return _crossref_fields(json.loads(fetch(url, timeout)).get("message", {}))
+
+
+def crossref_records(dois, timeout):
+    """Records for several DOIs in one request, as {lower-case DOI: record}; a DOI with no record is left out."""
+    query = {"filter": ",".join("doi:" + doi for doi in dois), "rows": len(dois), "select": CROSSREF_FIELDS}
+    url = "https://api.crossref.org/works?" + urllib.parse.urlencode(query)
+    items = json.loads(fetch(url, timeout)).get("message", {}).get("items") or []
+    return {item["DOI"].lower(): _crossref_fields(item) for item in items if item.get("DOI")}
+
+
+def _arxiv_fields(entry):
     names = [node.findtext("atom:name", default="", namespaces=ATOM) for node in entry.findall("atom:author", ATOM)]
     first = names[0].split()[-1] if names and names[0].split() else ""
     return {
@@ -120,6 +153,29 @@ def arxiv_record(arxiv_id, timeout):
         "venue": "arXiv",
         "notices": [],
     }
+
+
+def arxiv_entries(query, timeout):
+    """(identifier without its version, record) for each paper an arXiv API query returns."""
+    root = ET.fromstring(fetch("https://export.arxiv.org/api/query?" + urllib.parse.urlencode(query), timeout))
+    found = []
+    for entry in root.findall("atom:entry", ATOM):
+        if entry.find("atom:published", ATOM) is None:
+            continue
+        identifier = entry.findtext("atom:id", default="", namespaces=ATOM).partition("/abs/")[2]
+        found.append((re.sub(r"v\d+$", "", identifier), _arxiv_fields(entry)))
+    return found
+
+
+def arxiv_record(arxiv_id, timeout):
+    found = arxiv_entries({"id_list": arxiv_id, "max_results": 1}, timeout)
+    return found[0][1] if found else None
+
+
+def arxiv_records(arxiv_ids, timeout):
+    """Records for several arXiv identifiers in one request, as {lower-case identifier: record}."""
+    found = arxiv_entries({"id_list": ",".join(arxiv_ids), "max_results": len(arxiv_ids)}, timeout)
+    return {identifier.lower(): record for identifier, record in found}
 
 
 def title_in_reference(title, reference):
@@ -161,13 +217,27 @@ def _cache_dir():
     return path
 
 
-def _throttled(kind, cache, call):
-    """Run call() after the registry's pause, counted across every process sharing the cache."""
-    pause = ARXIV_PAUSE if kind == "arxiv" else CROSSREF_PAUSE
+_last_request = {}
+
+
+def paced(kind, pause, call):
+    """Run call() once `pause` seconds have passed since the last request to the same registry.
+
+    With a shared cache directory the pause counts across every process using it.
+    """
+    cache = _cache_dir()
     try:
         import fcntl
     except ImportError:
-        return call()
+        cache = None
+    if cache is None:
+        wait = _last_request.get(kind, float("-inf")) + pause - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            return call()
+        finally:
+            _last_request[kind] = time.monotonic()
     with open(os.path.join(cache, f"{kind}.lock"), "a+") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         try:
@@ -188,47 +258,142 @@ def _throttled(kind, cache, call):
             fcntl.flock(lock, fcntl.LOCK_UN)
 
 
-def lookup(kind, value, timeout):
-    """The registry record for one identifier, from the shared cache when one is set."""
-    call = (lambda: crossref_record(value, timeout)) if kind == "doi" else (lambda: arxiv_record(value, timeout))
+def _cache_path(kind, value):
     cache = _cache_dir()
-    if cache is None:
-        return call()
-    name = os.path.join(cache, hashlib.sha256(f"{kind}:{value.lower()}".encode()).hexdigest()[:24] + ".json")
-    if os.path.exists(name):
+    return cache and os.path.join(cache, hashlib.sha256(f"{kind}:{value.lower()}".encode()).hexdigest()[:24] + ".json")
+
+
+def _cached(kind, value):
+    path = _cache_path(kind, value)
+    if path and os.path.exists(path):
         try:
-            return json.load(open(name, encoding="utf-8"))
+            with open(path, encoding="utf-8") as handle:
+                return json.load(handle)
         except (OSError, ValueError):
             pass
-    record = _throttled(kind, cache, call)
-    if record is not None:
-        tmp = name + f".{os.getpid()}.tmp"
+    return None
+
+
+def _store(kind, value, record):
+    path = _cache_path(kind, value)
+    if path and record is not None:
+        tmp = path + f".{os.getpid()}.tmp"
         with open(tmp, "w", encoding="utf-8") as handle:
             json.dump(record, handle)
-        os.replace(tmp, name)
+        os.replace(tmp, path)
+
+
+def lookup(kind, value, timeout):
+    """The registry record for one identifier, or None if the registry holds none."""
+    record = _cached(kind, value)
+    if record is None:
+        try:
+            if kind == "doi":
+                record = paced(kind, CROSSREF_PAUSE, lambda: crossref_record(value, timeout))
+            else:
+                record = paced(kind, ARXIV_PAUSE, lambda: arxiv_record(value, timeout))
+        except urllib.error.HTTPError as exc:
+            if exc.code != 404:
+                raise
+        _store(kind, value, record)
     return record
 
 
-def check_one(entry_id, reference, kind, value, timeout):
+def _batch(kind, values, timeout):
+    """{lower-case identifier: record} for the values a batch request returns."""
+    timeout = max(timeout, BATCH_TIMEOUT)
+    try:
+        if kind == "doi":
+            return paced(kind, CROSSREF_LIST_PAUSE, lambda: crossref_records(values, timeout))
+        return paced(kind, ARXIV_PAUSE, lambda: arxiv_records(values, timeout))
+    except urllib.error.HTTPError as exc:
+        # One malformed identifier makes the registry refuse the whole request, so close in on it.
+        if exc.code != 400:
+            raise
+        if len(values) == 1:
+            return {}
+        half = len(values) // 2
+        return {**_batch(kind, values[:half], timeout), **_batch(kind, values[half:], timeout)}
+
+
+def _resolve_once(kind, values, timeout):
+    outcomes, waiting = {}, []
+    for value in values:
+        record = _cached(kind, value)
+        if record is not None:
+            outcomes[value] = record
+        else:
+            waiting.append(value)
+    # A comma separates filters in a Crossref list request, so such a DOI is looked up alone.
+    batchable = [value for value in waiting if "," not in value]
+    alone = [value for value in waiting if "," in value]
+    if len(batchable) == 1:
+        alone, batchable = waiting, []
+    for start in range(0, len(batchable), BATCH_SIZE):
+        chunk = batchable[start:start + BATCH_SIZE]
+        try:
+            found = _batch(kind, chunk, timeout)
+        except LOOKUP_ERRORS as exc:
+            outcomes.update((value, exc) for value in chunk)
+            continue
+        for value in chunk:
+            record = found.get(value.lower())
+            if record is None:
+                alone.append(value)  # an alias, an odd spelling, or no such record: the single lookup tells
+            else:
+                _store(kind, value, record)
+                outcomes[value] = record
+    for value in alone:
+        try:
+            outcomes[value] = lookup(kind, value, timeout)
+        except LOOKUP_ERRORS as exc:
+            outcomes[value] = exc
+    return outcomes
+
+
+def _worth_retrying(outcome):
+    """True for a failure that may pass: a timeout, a dropped connection, a busy registry; not a refusal such as 400."""
+    if isinstance(outcome, urllib.error.HTTPError):
+        return outcome.code in (408, 429) or outcome.code >= 500
+    return isinstance(outcome, Exception)
+
+
+def resolve(wanted, timeout):
+    """Look up (kind, value) pairs in as few requests as the registries allow.
+
+    Returns {(kind, value): record, None when the registry has no record, or the
+    exception that stopped the lookup}.
+    """
+    outcomes = {}
+    for attempt in range(2):
+        for kind in ("arxiv", "doi"):
+            values = [value for value in dict.fromkeys(v for k, v in wanted if k == kind)
+                      if attempt == 0 or _worth_retrying(outcomes[kind, value])]
+            for value, outcome in _resolve_once(kind, values, timeout).items():
+                outcomes[kind, value] = outcome
+        if attempt == 0:
+            if not any(map(_worth_retrying, outcomes.values())):
+                break
+            time.sleep(RETRY_PAUSE + random.uniform(0, RETRY_PAUSE / 2))
+    return outcomes
+
+
+def report(entry_id, reference, kind, value, outcome):
+    """The result for one entry, given what resolve() returned for its identifier."""
     result = {"id": entry_id, "identifier": f"{kind}:{value}" if kind else None, "reference": reference}
     if not kind:
         result.update(result="no identifier", detail="no DOI or arXiv identifier to look up")
         return result
-    try:
-        record = lookup(kind, value, timeout)
-    except urllib.error.HTTPError as exc:
-        if exc.code == 404:
-            result.update(result="not found", detail="the registry has no record for this identifier")
-        else:
-            result.update(result="lookup failed", detail=f"HTTP {exc.code}")
+    if isinstance(outcome, Exception):
+        detail = f"HTTP {outcome.code}" if isinstance(outcome, urllib.error.HTTPError) else str(outcome)
+        if _worth_retrying(outcome):
+            detail += "; tried again after the other lookups"
+        result.update(result="lookup failed", detail=detail)
         return result
-    except (urllib.error.URLError, TimeoutError, ET.ParseError, json.JSONDecodeError, ValueError) as exc:
-        result.update(result="lookup failed", detail=str(exc))
-        return result
-    if record is None:
+    if outcome is None:
         result.update(result="not found", detail="the registry has no record for this identifier")
         return result
-    result["record"] = record
+    record = result["record"] = outcome
     if not (reference or "").strip():
         result.update(result="found", detail="no reference text was given to compare with")
         return result
@@ -249,12 +414,13 @@ def check_one(entry_id, reference, kind, value, timeout):
 
 
 def run(entries, timeout):
-    results = []
-    for entry_id, reference, kind, value in entries:
-        results.append(check_one(entry_id, reference, kind, value, timeout))
-        if kind and _cache_dir() is None:
-            time.sleep(ARXIV_PAUSE if kind == "arxiv" else CROSSREF_PAUSE)
-    return results
+    outcomes = resolve([(kind, value) for _, _, kind, value in entries if kind], timeout)
+    return [report(entry_id, reference, kind, value, outcomes.get((kind, value)))
+            for entry_id, reference, kind, value in entries]
+
+
+def check_one(entry_id, reference, kind, value, timeout):
+    return run([(entry_id, reference, kind, value)], timeout)[0]
 
 
 def main():

@@ -4,7 +4,7 @@ description: Review a scientific paper claim by claim. Use when the user asks to
 license: MIT
 metadata:
   short-description: Claim-by-claim review of a scientific paper
-  version: "0.2.5"
+  version: "0.2.6"
 ---
 
 # OpenPaperReviewer
@@ -17,7 +17,7 @@ The method lives in this skill's `references/` folder. Paths below are relative 
 
 1. Read `references/rules.md`. Those rules hold in every phase.
 2. Read `references/rubric.json`: every value, limit and rule the method uses.
-3. Locate the paper: a PDF, a text or LaTeX file, or a URL or identifier you can fetch. Many claims rest on what a figure shows, so view the pages or images where your tool can, and do not rely on extracted text alone. Check that the paper actually reached you: a read of a very large PDF can come back empty without an error. If you received no text, or no page images, get a readable copy first (read it in page ranges, render the pages to images, or ask for a smaller file). Never review from the title, the abstract or memory.
+3. Locate the paper: a PDF, a text or LaTeX file, or a URL or identifier you can fetch. Many claims rest on what a figure shows, so view the pages or images where your tool can, and do not rely on extracted text alone. Check that the paper actually reached you: a read of a very large PDF can come back empty without an error. If you received no text, or no page images, get a readable copy first (read it in page ranges, render the pages to images, or ask for a smaller file). Never review from the title, the abstract or memory. Download an arXiv paper with `scripts/open_copies.py pdf` where scripts run.
 4. Choose the output folder: `opr-review-<short-paper-name>/` in the working directory, unless the user names one. If it already holds phase files, this is a resumed run. Continue from the first phase whose output is missing and do not redo finished phases.
 
 ## Phases
@@ -61,7 +61,11 @@ The scripts need only Python 3 and its standard library.
 - `scripts/build_claims.py <output folder> [--paper <text file>] [--write]` does the bookkeeping. It reports claims without a block, values not in the rubric, headline claims whose severity breaks the headline rule, and differences between the blocks and `claims.json`; with `--paper`, a text extraction such as `pdftotext paper.pdf paper.txt` makes, it also lists claim texts it cannot find in the paper, for a hand check. Run it once after each Phase 3 group and once in Phase 7, where `--write` builds `claims.json` from the registry and the blocks, and again only after you change a block. It is a check, not a step to repeat after every edit.
 - In Phase 7, run them in this order before any reading: `verify_citations.py` on `citations.json`, then `build_claims.py <folder> --paper <text file> --write`; finish with `validate_review.py`.
 - `scripts/validate_review.py <output folder>` checks the finished folder against the method's rules. Run it at the end of Phase 7 and fix everything it reports. Add `--posting` for a review that will be posted publicly.
-- `scripts/verify_citations.py <file>` looks up DOIs and arXiv identifiers and reports records that do not match the reference text, and any correction or retraction on them. It needs network access and sends only the identifiers. In Phase 1, run it once on a JSON list of the paper's references that have an identifier, `[{"id": "12", "reference": "Authors, Title, Venue (year)", "identifier": "doi:…"}]`, instead of looking up each record. In Phase 7, run it on `citations.json`. It checks records, not content: whether a source supports a statement still has to be judged by reading it.
+- `scripts/verify_citations.py <file>` looks up DOIs and arXiv identifiers and reports records that do not match the reference text, and any correction or retraction on them. It needs network access and sends only the identifiers. It asks for many records in one request and tries failed lookups again by itself, so give it the whole list at once and do not look up records one at a time. In Phase 1, run it once on a JSON list of the paper's references that have an identifier, `[{"id": "12", "reference": "Authors, Title, Venue (year)", "identifier": "doi:…"}]`, instead of looking up each record. In Phase 7, run it on `citations.json`. It checks records, not content: whether a source supports a statement still has to be judged by reading it.
+- `scripts/open_copies.py find <file>` takes the same kind of list and reports the open copies of each work: those OpenAlex lists, then, for works with none on arXiv, candidates from an arXiv search by title words and first author. In Phase 4, run it once on all the sources whose published full text you could not open, instead of searching for each. It covers the arXiv and index searches of "Finding an open copy"; the rest of that section still applies, including confirming that a candidate is the same work.
+- `scripts/open_copies.py pdf <arXiv id> <folder>` downloads a paper from the public Google Cloud copy of arXiv, and from arxiv.org only if it is not there. Use it for the paper under review and for every source you read on arXiv. Give a version (`2601.00001v2`) only when you know it, as for the paper under review. Otherwise leave it off, do not guess: the script takes the newest version and prints which one it saved.
+
+arXiv allows one request every three seconds, counted over everything one person runs. Use the scripts rather than separate requests, and do not fetch the same arXiv page twice.
 
 If you cannot run scripts, check the same things by hand against `references/templates/claims-and-citations.md`.
 
