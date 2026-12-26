@@ -8,18 +8,18 @@ Work on branch `claude/project-thread-k93ihe` (draft PR 11). Below, `S` stands f
 
 1. `S next --max <step size>` lists rows to start, newest paper first, with each row's branch. It stops at 500 and moves on to reserves by itself when papers are skipped.
 2. For each row, get the prompt with `S brief <row> --parent <your session id>` and start a session with exactly that text and nothing added:
-   - repository `sinkomr/OpenPaperReviewer` at revision `8d82e00e8d8025fc80156177cf5bf4958cec46f4`, output branch as listed
+   - repository `sinkomr/OpenPaperReviewer` at revision `3a4b78a9d69875b0f2e65d4b72c147afee59889f` (v0.2.6; C0001-C0073 ran on 0.2.4, C0074-C0083 on the 0.2.6 test commit `afa2a75d`), output branch as listed
    - sparse checkout of `plugin/skills/open-paper-reviewer` only, if the tool offers it
    - model `claude-sonnet-5-6`, effort `medium`, permission mode auto
    - environment `OpenPaperReviewer` (your own, if you were started there)
-   - title `OPR run-2026-12sc <row> arXiv:<id> (0.2.4)`
+   - title `OPR run-2026-12sc <row> arXiv:<id> (0.2.6)`
 
    Then `S mark <row> running --session <id>`.
 3. Each session messages you when it is done, skipped or failed. Read its cost from `get_session` (`external_metadata.usage.cost_usd`), run `S collect <row> --cost <usd>`, and archive that session once collected. `collect` validates the review and copies it into `reviews/`.
 4. If `collect` reports problems, send that session one message listing them and collect again. A row gets one such repair and one fresh retry, then `S mark <row> failed --note "<reason>"`. Set a row back to `queued` for a retry.
 5. Work in groups to keep the manager's context small: about every 10 minutes, handle everything that has finished since the last check together (steps 3 and 4), refill, run `S status`, and commit `opr-runs/run-2026-12sc/` and push once per group. A finish message alone needs no action until then.
 
-Steps, changed by Michael on 2026-12-26 (07:25 UTC, project chat): one round of 20 on the released 0.2.6, collected and checked in full. If it is clean, go straight to 50 running at once and refill as reviews finish. If it isn't, hold and report what went wrong. Start nothing until v0.2.6 is published. Check for:
+Steps, changed by Michael on 2026-12-26 (07:25 UTC, project chat): one round of 20 on the released 0.2.6, collected and checked in full. If it is clean, go straight to 50 running at once and refill as reviews finish. If it isn't, hold and report what went wrong. v0.2.6 was published on 2026-12-26. Check for:
 
 - sessions stopped or interrupted by a usage limit
 - failed reviews, repairs and retries
