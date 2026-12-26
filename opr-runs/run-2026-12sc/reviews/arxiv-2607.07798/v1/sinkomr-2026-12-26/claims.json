@@ -1,0 +1,681 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "while no two-terminal element couples flux to charge directly.",
+      "location": "Abstract, p. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract",
+        "C-002"
+      ],
+      "summary": "Capacitors and inductors are single-variable elements; no linear two-terminal element mixes the two."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The second term reveals the flux-charge interaction, as shown in Ref. [24]",
+      "location": "Introduction, Eq. (1), p. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1)",
+        "C-001"
+      ],
+      "summary": "First-order expansion of -EJ(V) cos phi gives the stated term."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the coupling constant that scales with the sensitivity of the junction energy to the gate voltage",
+      "location": "p. 2, below Eq. (1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eq. (1)"
+      ],
+      "summary": "Algebraic consequence of Eq. (1)."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Such interaction in conventional superconducting quantum circuits is natively unavailable because capacitive or inductive couplings can separately connect either voltage or current oscillations but not their combination.",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "C-002",
+        "C-001"
+      ],
+      "summary": "Linear capacitive and inductive couplings connect like quadratures; the proposal in [24] needs a gated junction."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the charge operator n̂ has odd parity. Consequently, capacitive driving cannot induce transitions between these states.",
+      "location": "p. 3; Fig. 1e-g",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1e-g"
+      ],
+      "summary": "At half flux n is odd and cos phi is even about the symmetry point."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "we demonstrate a flux-charge coupling by harnessing a voltage-tunable Josephson junction with parametrically modulated critical current",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Figs. 2c,d, 3c, 4b",
+        "C-001"
+      ],
+      "summary": "A gate-line drive produces a transition that only an even-parity operator can drive."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we observe that the |0⟩ → |2⟩ transition sharply disappears at frustration",
+      "location": "p. 4; Fig. 2b,e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 2b,e"
+      ],
+      "summary": "A gap at half flux is visible in both capacitive-drive panels."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "we can detect a signal even at exactly half a flux quantum (red circle in Fig. 2c).",
+      "location": "p. 4; Fig. 2c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c,d"
+      ],
+      "summary": "The band continues through half flux and grows with gate power while the drive-line signal stays near baseline."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This is the signature of transition between states of the same parity through solely flux-charge coupling.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02",
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 2b-f",
+        "C-008"
+      ],
+      "summary": "Parity excludes capacitive and flux drives at half flux, and the drive-line control shows the null."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "we isolate the flux-charge coupling from other parasitic capacitive contributions",
+      "location": "Abstract, p. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "B-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3c,f, 4a,b"
+      ],
+      "summary": "At exact half flux the parasitic capacitive part cannot drive the transition."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "where the junction energy depends less on the gate voltage (∂EJ /∂VG ≈ 0), the spectroscopy signal at frustration fades out because the flux-charge interaction is suppressed",
+      "location": "p. 4; Fig. 2f",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2a,f"
+      ],
+      "summary": "The signal gap at the flat point is real; that dEJ/dVG is near zero there is inferred, not measured."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "at frustration, the signal increases rapidly only for the gate-line excitation due to flux-charge coupling.",
+      "location": "p. 4; Fig. 2d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "Curves coincide at 0.48 flux and separate completely at 0.5."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "emergence of a local minimum at a value labeled EJ∗ , where ∂f02 /∂EJ = 0.",
+      "location": "p. 5; Fig. 3a",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Reproduced numerically."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "protection against charge-noise dephasing, even when the junction has strong voltage sensitivity.",
+      "location": "p. 5; Eq. (4)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eq. (4)"
+      ],
+      "summary": "Where df02/dEJ is zero the linear gate-noise sensitivity vanishes."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "While it is not possible to have a working point where ∂fq /∂EJ = 0 in a gatemon, this requirement can be fulfilled in a gate-tunable fluxonium.",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "Holds for the gatemon qubit transition, which rises monotonically with EJ."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "around the red dashed line, where ∂EJ /∂VG ≈ 76 GHz/V",
+      "location": "p. 5; Fig. 3b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The value is reproduced from Fig. 3b and EC; the method and uncertainty are not stated and other inversions give 65 to 85 GHz/V."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "we observe a local minimum in f02 (Φext = Φ0 /2) at a voltage bias VG∗",
+      "location": "p. 5; Fig. 3b,e",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b,e"
+      ],
+      "summary": "Both sweeps show it directly."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the local minimum arises not because the junction energy is insensitive to the gate voltage (∂EJ /∂VG ̸= 0), but because the transition is insensitive to the junction energy",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3b,e"
+      ],
+      "summary": "f02 is stationary where f01(0) is not, which follows by the chain rule if the gate acts only through EJ."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "there is also a charge-insensitive maximum in the f02 (Φext = Φ0 /2) spectrum at a gate voltage corresponding to a maximum in the f01 (Φext = 0) transition",
+      "location": "p. 5; Fig. 3e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3e"
+      ],
+      "summary": "The maximum itself is not observed: the line disappears around that voltage and the maximum is inferred from the two branches."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the flux-charge signal appears exactly at half flux quantum only when the circuit is driven through the gate line (red circle in Fig. 3c).",
+      "location": "p. 5; Fig. 3c,f",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3c,f"
+      ],
+      "summary": "Fig. 3c is continuous through 0.5; Fig. 3f has a gap."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "The slight deviation between theory and experiment may arise from higher harmonic contributions of the nanowires, nonlinearities in the Josephson junction array, or small gate voltage drifts.",
+      "location": "Fig. 6 caption, p. 10",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6 (right)",
+        "paper: Fig. 3b,e"
+      ],
+      "summary": "The misfit is 60 MHz at the f02 minimum and about 0.2 GHz near the EJ maximum, not slight compared with the measured tuning."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "βR = 0.096, in agreement with the finite-element models.",
+      "location": "Supplementary, p. 11",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supplementary p. 11"
+      ],
+      "summary": "EC and beta_R agree with finite-element values to 1.5% and 13%; the claim does not extend to the control-line couplings."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we now demonstrate that the flux-charge interaction can be used to control a transition coherently.",
+      "location": "p. 5; Fig. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 4a,b"
+      ],
+      "summary": "Amplitude Rabi fringes appear at half flux under gate drive only."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "coherent Rabi oscillations appear through flux-charge coupling but disappear when purely capacitive coupling is used",
+      "location": "Fig. 4 caption, p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a,b"
+      ],
+      "summary": "Seen directly in the two panels."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "which reveals a matching pattern to the measurements",
+      "location": "p. 6; Fig. 4c,d",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Methods 2",
+        "paper: Fig. 2d",
+        "paper: Supplementary p. 11"
+      ],
+      "summary": "The pattern matches, but the fitted eps/r_n and r_n differ from device numbers by factors of about 2 and 5 (the latter assuming equal line transmission)."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "we realize a flux-charge coupling that scales linearly with driving amplitude",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Eq. (1)",
+        "paper: Fig. 4b,d"
+      ],
+      "summary": "A drive linear in amplitude reproduces the fringe positions with one scale factor."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "while keeping the transition energy first-order-insensitive to gate voltage.",
+      "location": "Abstract, p. 1",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3e"
+      ],
+      "summary": "f02 has a stationary point at VG* while the gate drive still couples."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the coherence time of the transition is long compared with the pulse duration used in the experiment.",
+      "location": "Methods 2, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Methods 2"
+      ],
+      "summary": "T2R is three times the pulse length and the expected Rabi decay is about 10%, adequate for comparing fringe positions."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the relaxation and coherence times are comparable to the standard values in the field.",
+      "location": "Supplementary, p. 11; Fig. 7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "T1 is typical of hybrid devices; T2R of 144 ns is several times shorter than reported gatemon values."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "allowing us to reduce the strong critical current noise susceptibility of superconductor-semiconductor hybrid devices.",
+      "location": "Conclusions, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Conclusions",
+        "C-004"
+      ],
+      "summary": "The spectrum is first-order insensitive, but no measurement shows a coherence gain; the one Ramsey time there is 144 ns."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "broadens the toolbox of superconducting circuits with a critical missing component that enables the coherent coupling of conjugate variables.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Conclusions",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "What is shown is a classical parametric drive of cos phi; coupling of two quantum variables is left to future work, as the conclusions say."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "it can facilitate interactions between fixed-frequency modes, grant symmetry-selective control of otherwise dark transitions, and govern the switching between transverse and longitudinal readout methods.",
+      "location": "Conclusions, p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Conclusions",
+        "C-005"
+      ],
+      "summary": "Symmetry-selective control is demonstrated; the other two applications are prospects not shown here."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "with an estimated rate of 100 kHz to 1 MHz for typical device parameters [24].",
+      "location": "Conclusions, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The cited estimates for nanowire and 2DEG junctions fall in about this range."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "A native flux-charge coupling would thus serve as a circuit primitive in its own right, opening direct routes to non-reciprocity, protected modes, and unconventional readout.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Stated as a prospect; [24] works out the non-reciprocal case."
+    }
+  ]
+}
