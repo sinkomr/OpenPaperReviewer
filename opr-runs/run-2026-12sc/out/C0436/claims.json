@@ -1,0 +1,410 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "An 80-nm-thick Ba(Fe0.92Co0.08)2As2 film was grown by pulsed-laser deposition on a single-crystal (La,Sr)(Al,Ta)O3 (LSAT) substrate with a 40-nm-thick epitaxial SrTiO3 (STO) buffer layer.",
+      "location": "Sec. II",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Routine sample description; no characterization shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Laser pulses with 35 fs duration and a central wavelength of λ=800 nm were produced by a regenerative amplifier at a 1 kHz repetition rate.",
+      "location": "Sec. II",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard setup description; probe wavelength and averaging not stated."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The resulting oscillatory component becomes apparent after approximately 20 ps.",
+      "location": "Sec. III; Fig. 1(a,b)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the traces as a description of visibility."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The response contained two coherent acoustic components with frequencies of … f2 = 8.2 GHz.",
+      "location": "Abstract; Sec. III; Fig. 1(b); Table I",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in raw and residual traces; spectrum and refit give about 8 GHz."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The response contained two coherent acoustic components with frequencies of f1 = 33 GHz",
+      "location": "Abstract; Sec. III; Fig. 1(b); Table I",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(a,b), Table I"
+      ],
+      "summary": "A short-lived feature near 25-35 GHz exists; 33 GHz is not fixed by the data."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The acoustic response was analyzed using a modified logistic-function model",
+      "location": "Abstract; Sec. III, Eqs. (1)-(2); Table I; Fig. 1(b)",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, Fig. 1(b)"
+      ],
+      "summary": "Fit is not unique; the 33 GHz term does not improve the overall residual."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The fitted logistic components have characteristic widths F W HML1 = 70.6 ps and F W HML2 = 162.4 ps",
+      "location": "Sec. III; Fig. 1(c)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Table I, Fig. 1(c)"
+      ],
+      "summary": "Arithmetic is right; no uncertainty, and the mode-1 width is undetermined."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the high-frequency f1 mode is noticeably shorter-lived than the low-frequency f2 mode.",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Ordering is visible independently of the fit."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The delayed onset of the lower-frequency mode",
+      "location": "Sec. III; Fig. 1(c)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 1(b,c), Table I"
+      ],
+      "summary": "Some delay is suggested; its size depends on the fit."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The full width at half maximum (FWHM) of Li (t) can be used as an estimate of the phonon-mode lifetime.",
+      "location": "Sec. III, below Eq. (2)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2)"
+      ],
+      "summary": "Signal duration is not shown to equal phonon lifetime."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "suggesting a temporal redistribution of coherent acoustic energy consistent with anharmonic decay of the higher-frequency mode into the lower-frequency mode.",
+      "location": "Abstract (first half of the clause); Sec. III",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 1(b,c), Table I, Sec. II"
+      ],
+      "summary": "Succession of two envelopes is not evidence of energy transfer."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Thus, the obtained temporal profiles L1 (t) and L2 (t) suggest anharmonic decay dynamics of f1 into the lower-frequency f2 mode.",
+      "location": "Abstract; Sec. III",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 1(c), Sec. III"
+      ],
+      "summary": "No test distinguishes decay from independent excitation and damping."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The approximate relation f1 ≃ 4f2 is compatible with a redistribution of coherent acoustic energy between longitudinal thickness modes, possibly mediated by nonlinear internal resonance.",
+      "location": "Sec. III, last paragraph",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "B-02",
+        "D-01",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. III, vs = 4d/TS"
+      ],
+      "summary": "Under the paper's own boundary condition 4f2 is not a thickness mode."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The obtained speed of sound, vs = 2640 m/s",
+      "location": "Sec. III",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "Depends on an untested mode assignment."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "is found to be lower than the reported sound speed in parent BaFe2As2 thin films (3100–3400 m/s [3, 5]).",
+      "location": "Sec. III",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Low",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "Cited values could not be read; a related preprint reports lower ones."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the reduced value of vs may be attributed to elastic softening caused by Co substitution and thin-film strain.",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "Neither the difference nor its cause is established."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The laser pulse excites a longitudinal strain wave with the initial frequency of f1 , associated with the acoustic pulse passing through the film thickness",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "Transit-time match is circular; Brillouin origin not tested."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This coherent longitudinal acoustic thickness mode rapidly loses coherence due to energy transfer to the substrate, dephasing at the substrate/film interface, and possibly anharmonic coupling with other acoustic modes.",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "Listed mechanisms are not tested."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the ∼30 ps propagation time is in good agreement with the onset of excitation of the f2 echo mode shown in Fig. 1(c)",
+      "location": "Sec. III, last paragraph",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "B-06",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 1(c), Table I"
+      ],
+      "summary": "Onset value is model dependent and the transit time not independent."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Recent work has shown that anisotropic strain can strongly suppress the superconducting transition in Co-doped BaFe2 As2",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the cited preprint abstract."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "coherent longitudinal acoustic phonons have recently been used to determine the out-of-plane elastic stiffness and to show that acoustic mode frequencies are sensitive to film thickness, intrinsic strain, and orthorhombicity [5].",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the cited abstract."
+    }
+  ]
+}
