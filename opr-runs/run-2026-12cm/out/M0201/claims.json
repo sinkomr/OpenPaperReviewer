@@ -1,0 +1,526 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The transmitted components Txx and Txy give the circular transmissions T± = Txx ± iTxy and, in the thin-film limit [52], the circular conductivities σ±.",
+      "location": "Experiment, p.2; Eq. S3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. S1–S3"
+      ],
+      "summary": "Standard thin-film analysis; 0.1 T channels agree."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The low-temperature hole density is 10^17 cm−3, consistent with the thickness-independent density reported for films from 300 nm [55] up to 1.6 µm [32].",
+      "location": "Sec. S1 A, p.10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2b and S2, Sec. S5, Table S4",
+        "C-002"
+      ],
+      "summary": "The paper's own conductivity implies at least about 5×10^17 cm^-3, and about 10^18 on a Drude fit."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "We use the mean conductivity over these windows, and their spread measures the processing uncertainty.",
+      "location": "Sec. S1 C, p.11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. S1 C, Fig. S1",
+        "C-001"
+      ],
+      "summary": "Windows differing by ±7% cannot measure the bias common to all of them, which a toy model shows is large."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Fitting νc = eB/(2πmc) gives mc = (0.0645 ± 0.0004) me, in agreement with the mass of the tilted L valleys from transport data [59].",
+      "location": "p.2; Sec. S2 B",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. S2 B"
+      ],
+      "summary": "The value fits the 1.7–3 T range; its systematic spread is ten times the quoted error."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "It appears in σ− because the hole orbits are elliptical.",
+      "location": "Two circular channels, p.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2b, Fig. 2c, Sec. S3"
+      ],
+      "summary": "The σ− resonance at 3–6 T has about 1.6–4.5 times the area that ellipticity allows."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "so for parabolic bands the CR weight of these valleys divides between the channels as f± = R±^2/(R+^2 + R−^2), that is, f+ ≃ 0.86 and f− ≃ 0.14 [51, Sec. S3].",
+      "location": "p.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. S11, S13"
+      ],
+      "summary": "Recomputed: b/a = 0.424, f+ = 0.859, f−/f+ = 0.164."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "In σ+, the CR crosses the phonon at B× = 1.23 ± 0.01 T.",
+      "location": "p.2; abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. S2 B"
+      ],
+      "summary": "The linear CR law crosses at 1.07 T; ±0.01 T omits that model uncertainty."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "At the crossing field of 1.23 T, the phonon that rotates with the holes changes in frequency, linewidth, oscillator strength, and lineshape asymmetry",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-03",
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 3, Sec. S2 A, Sec. S1 C",
+        "C-001"
+      ],
+      "summary": "Fitted parameters vary around 1–1.4 T, but their extrema are spread over 0.9–1.4 T and processing and fit correlations are not excluded."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "whereas the counter-rotating phonon shows a weak replica, with about the relative weight set by the elliptical hole orbits of the tilted L valleys.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. S7 B (Counter-rotating replica)"
+      ],
+      "summary": "Two correlated parameters give about 0.1; the other two exclude 0.16 at 3–5 standard errors."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "First, it is confined to the crossing: described by a narrow effective mode of width γx = 0.100 ± 0.018 THz, 0.29 times the CR half width at B×",
+      "location": "p.2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. S7 B"
+      ],
+      "summary": "A seven-parameter empirical fit; its physical meaning is not established, as the paper partly says."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "In σ− the parameters then change slowly: Γ−p decreases by 34% up to 3 T",
+      "location": "p.2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b, Sec. S1 C"
+      ],
+      "summary": "The fitted width falls, but in a model test a window on an unchanged phonon already gives 20–27% narrowing."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "At 0.1 T the two channels agree in all phonon parameters within two combined standard deviations (Fig. 3)",
+      "location": "p.2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3, Sec. S2"
+      ],
+      "summary": "Centres 0.4706±0.0011 and 0.4720±0.0010 THz agree, as symmetry requires at B≈0."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The splitting of the two dressed phonons, expressed as an effective g factor, peaks at 0.25 ± 0.03, six times the value reported at high field.",
+      "location": "Abstract; Fig. 4a",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. S6, Fig. S4a, Sec. S1 C",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Holds for fitted Fano centres only; line maxima show no such peak, and a model test indicates processing bias could be comparable to the signal."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "At 7 T, g*eff = 0.050 ± 0.001, numerically close to the 0.043 ± 0.006 measured at 50 K between 9 and 25 T on a thicker film [32]",
+      "location": "p.4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 4b, Sec. S1 C",
+        "C-002"
+      ],
+      "summary": "The numbers are close; ±0.001 omits processing systematics."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the c1/B^2 term has the form expected for the tail of a CR far above the phonon, and c0 represents a field-linear part of the splitting [51, Sec. S8].",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. S8"
+      ],
+      "summary": "Sec. S8 says the constant cannot be assigned to a separate lattice term."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the harmonic first-principles phonon magneton, 0.02 µN [16], corresponds to an effective g factor of 1.1 × 10−5",
+      "location": "p.1; Sec. S9",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "paper: Sec. S9"
+      ],
+      "summary": "Source table lists 0.02 µN at 1.4 THz; 0.02/1836 = 1.09×10^-5."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "With the measured carrier conductivity of each channel, one coupling constant describes the broadening of the co-rotating phonon below the crossing and the narrowing of the counter-rotating one",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Table S3, Sec. S7",
+        "C-001"
+      ],
+      "summary": "A single Λ describes the fitted widths; a model test indicates a field-dependent window bias that could account for much of the counter-rotating narrowing."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "attributes (59 ± 8)% of the zero-field linewidth to the carriers",
+      "location": "Abstract; Sec. S4 D",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. S4 D, Table S3, Sec. S1 C, Fig. S1",
+        "C-001"
+      ],
+      "summary": "A carrier-dependent part of the fitted width is indicated, but the 59% share of the linewidth is not shown to be free of window broadening."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "because the cyclotron resonance is as broad as the phonon frequency, this coupling appears in the damping rather than in the splitting of the two circular phonons.",
+      "location": "Abstract; Sec. S7 D",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Eq. S29, Sec. S7 A, S7 D"
+      ],
+      "summary": "The algebra holds for the model; the measured splitting is not explained, as the paper states, and the coupling rests on fitted widths."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "At B×, the same constant predicts ∆Γ = 0.024 THz with no free parameter, as observed.",
+      "location": "p.5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b, Sec. S5"
+      ],
+      "summary": "The number recomputes, but ∆Γ varies from about 0.03 to 0.02 across the crossing, so agreement at one field is weak."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "so the damping and the charge dressing cannot come from one field-like coupling [51, Sec. S7 D].",
+      "location": "p.5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. S23, Sec. S7 D"
+      ],
+      "summary": "Given the fitted values, the implied Λ differ by 10–13 times; note this is the premise of Eq. (1)."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The dimensionless constant λ = 2g+^2/ν0^2 is 0.13 ± 0.01 at 0.6 T and 0.079 ± 0.008 at B× [51, Table S4], similar to λ ≈ 0.09 in Cd3As2 [34].",
+      "location": "p.5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02",
+        "E-05"
+      ],
+      "basis": [
+        "paper: Table S4, Sec. S7 D",
+        "C-003"
+      ],
+      "summary": "λ depends on a vertex the paper's own asymmetry rejects; Table S4 spans −0.008 to 0.2."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The frequency shifts and lineshape changes require contributions beyond this coupling.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Table S3"
+      ],
+      "summary": "The carrier term fails for splitting (χ²/dof 91 and 76) and for widths above the crossing."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "the splitting of Cd3As2 therefore does not measure the coupling to the CR, which would appear mainly in the phonon width",
+      "location": "Sec. S7 D, p.21",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. S7 D",
+        "C-003"
+      ],
+      "summary": "The damped-model arithmetic reproduces; it is a model argument, not a test on Cd3As2 data."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "both can be tuned with the magnetic field and engineered through the carrier density",
+      "location": "Conclusions, p.6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Conclusions"
+      ],
+      "summary": "Only one film and one density are measured."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "The in-phase conductivity explains why one phonon is affected more than the other.",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. S5, Fig. 2b"
+      ],
+      "summary": "The contrast holds near the crossing but σ− contains conductivity the model does not explain."
+    }
+  ]
+}
