@@ -27,7 +27,7 @@ Start with 2 papers. When both collect cleanly with a cost recorded, go up to 20
 - Never commit PDFs or work folders.
 - Nothing goes to the `reviews` branch, and no per-paper branch is deleted, without Michael's yes.
 - If sessions stop on a usage limit, start nothing new, and schedule a message to yourself for just after the reset.
-- Stop and tell Michael if the mean cost passes $4.50, or more than 10% of attempted papers fail. The last batch averaged $3.67.
+- Stop and tell Michael if more than 10% of attempted papers fail. There is no cost limit (Michael, 2026-12-26); still record the cost of every paper.
 - Set a reminder for yourself while sessions run, in case a finish message is lost.
 
 ## At the end
