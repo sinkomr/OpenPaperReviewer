@@ -1,0 +1,583 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "we also include the direct qubit-qubit coupling, the parasitic capacitive coupling of the drive lines to the coupler, and the parasitic capacitive coupling of each drive line to the victim qubit.",
+      "location": "Sec. II, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The listed paths are all present in the circuit and equations."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Equation (17) shows that the dressed drive amplitude Θm is a coherent sum of three contributions … These contributions can therefore interfere constructively or destructively",
+      "location": "Sec. II C, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Reproduced independently, including both null positions."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the drive Vd1 on one floating qubit couples to both the coupler and the other qubit even when no direct stray capacitance connects them.",
+      "location": "App. B, p. 13",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Follows from Eq. B25 and agrees with earlier uncited work."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The analytical and numerical results show very good agreement over the full coupler-frequency range.",
+      "location": "App. K, p. 21",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 15(a)"
+      ],
+      "summary": "For XY1 the numerics exceed the analytic curve by about 10–13 % from 0.6 to 3.5 GHz."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "We estimate Jeff = 0 to occur at a coupler frequency of 3.665 GHz",
+      "location": "Sec. III, p. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed from Eq. 22 and Table II."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the couplings between pairs of the three elements are … gij ≈ −Ec,ij …",
+      "location": "Sec. II A, Eq. 7, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 7, Table II, Eqs. 11, 12, D3"
+      ],
+      "summary": "Table II signs are opposite to Eq. 7; magnitudes agree."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We experimentally demonstrate suppression of crosstalk",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Clear minima in both directions, far larger than the scatter, with self-Rabi rates smooth."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the observed suppression of the cross-Rabi frequency cannot be attributed to the cancellation of the effective qubit-qubit coupling alone.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "The two dips differ from each other and from the Jeff = 0 frequency."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "but also is a result of interference between other coupling paths.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Sec. III, Figs. 3, 10",
+        "paper: checks/"
+      ],
+      "summary": "Interference beyond the coupling-mediated route is required by the data; the physical paths are not identified (see C-01)."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Including both the parasitic drive-to-coupler and drive-to-victim capacitances yields excellent agreement with the measured self- and cross-Rabi frequencies, except for the data in Fig. 3(b)",
+      "location": "Sec. III, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "C-007"
+      ],
+      "summary": "XY2 agrees well; XY1 is offset and the plotted curves carry an unreported 0.96 factor."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "we additionally introduce an amplitude scaling factor, k, to account for variations in attenuation in the cryostat wiring",
+      "location": "Sec. III, p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. A, Table I"
+      ],
+      "summary": "No measurement shows k is attenuation; the two values do not multiply to one."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "This agreement demonstrates that the frequency dependence of the crosstalk, including its pronounced suppression, can be quantitatively captured by the additional drive pathways included in our model.",
+      "location": "Sec. III, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Figs. 3(b), 4"
+      ],
+      "summary": "True for XY2 only; the stated XY1 exception is dropped from the conclusion."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The observed discrepancy in Λ1,2 likely arises from additional microwave-crosstalk contributions not included in the present circuit model.",
+      "location": "Sec. III, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A hedged explanation that a one-term extension of the model bears out."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Overall, the simulated and measured Rabi oscillations show excellent agreement.",
+      "location": "App. L, p. 21",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3(b), 15(a), 16"
+      ],
+      "summary": "Maps look alike; XY1 rates differ by about 19 % at one point."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "The quantities Λ2,1 and Λ1,2 correspond to crosstalk from XY1 to Q2 and from XY2 to Q1 , respectively.",
+      "location": "Fig. 4 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 20, 21, Figs. 3, 4"
+      ],
+      "summary": "The caption's two labels are exchanged relative to Eq. 20 and Fig. 3."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The capacitance values, extracted from the fit, are summarized in Table I",
+      "location": "Sec. III, p. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eqs. 8, B25, Table I",
+        "paper: checks/",
+        "C-007"
+      ],
+      "summary": "For both lines a continuous family of positive capacitance sets gives the same curves as Table I."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "deviations from the design values may be partially attributed to fabrication, although other effects, such as electromagnetic modes in the sample holder may also contribute.",
+      "location": "Sec. III, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "The deviations to be explained are not uniquely determined."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "In contrast, excluding the additional drive pathways does not reproduce the observed frequency dependence",
+      "location": "Sec. III, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Target-only drive cannot produce the dips."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This result demonstrates that the drive paths to the target qubit, coupler, and victim qubit are all required to capture the observed crosstalk.",
+      "location": "App. F, p. 19",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Eqs. 8, B25, Tables I, V",
+        "paper: checks/"
+      ],
+      "summary": "Without a direct coupler capacitance the model reproduces the Table I curves of both lines exactly."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The model in Sec. II, which incorporates parasitic drive capacitances, accurately predicts the experimental crosstalk observed in Sec. III.",
+      "location": "Sec. IV, p. 7",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-01",
+        "B-04"
+      ],
+      "depends_on": [
+        "B-04",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table I, Figs. 3, 4",
+        "paper: checks/"
+      ],
+      "summary": "The model describes the data after fitting; it did not predict them."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we show that drive crosstalk can be suppressed with the right choice of parasitic capacitances",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-05"
+      ],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 5, Table I"
+      ],
+      "summary": "Shown in a model; no measured structure was designed to test it."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "This behavior provides flexibility to bring the two frequencies to coincide to achieve complete cancellation of control crosstalk through suitable choices of drive-to-coupler capacitances.",
+      "location": "Sec. IV A, p. 8",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5(a), Table I",
+        "paper: checks/"
+      ],
+      "summary": "The Fig. 5(a) slopes depend on an arbitrary choice among equivalent fits."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Achieving this control appears easier for floating qubits than for grounded ones.",
+      "location": "Sec. V, p. 10",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. IV A, Fig. 5"
+      ],
+      "summary": "One example each; the paper's own caveat limits generality."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "as ∆Cvictim increases in negative values, the dependence of the crosstalk-null frequency on ∆Cvictim becomes weaker, thus reducing the precision required in fabrication",
+      "location": "Sec. IV A, p. 9",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "Visible in the computed curve for the stated parameters."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "In both cases, the population exhibits a pronounced minimum near the corresponding crosstalk-null frequency, where the unwanted excitation is suppressed by several orders of magnitude.",
+      "location": "Sec. IV B, p. 10",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Figs. 3(b, d), 6"
+      ],
+      "summary": "True of the model curve, not of the measured XY1 floor."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the parasitic drive capacitances could, in principle, be engineered to suppress classical microwave crosstalk at a low-ZZ operating point.",
+      "location": "Sec. V, p. 10",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "A hedged design possibility."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "a design-based approach to mitigating microwave crosstalk, which could complement or replace more cumbersome existing compensation techniques.",
+      "location": "Sec. V, p. 10",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Secs. III-V"
+      ],
+      "summary": "No gate-level evidence for complementing or replacing compensation."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "crosstalk can be mediated by the printed circuit board (PCB) hosting the processor [10, 13], electromagnetic box-modes in the sampleholder [12, 13], and even wirebonds [14].",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard background; the two sources opened support it."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "parasitic capacitances, which are often neglected during the design of superconducting quantum processors, influence crosstalk and can be exploited to mitigate it.",
+      "location": "Sec. I, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Secs. III, IV",
+        "C-001"
+      ],
+      "summary": "Influence is supported; exploitation is not yet demonstrated."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "All relevant data and figures supporting the main conclusions of the document are available on Zenodo [24].",
+      "location": "Data availability, p. 10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "Deposit exists; saved outputs differ from Table I."
+    }
+  ]
+}
