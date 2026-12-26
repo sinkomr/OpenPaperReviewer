@@ -7,7 +7,7 @@
 | Review | standard; 2026-12-26 |
 | Concerns given | none (standard review) |
 | Method | OpenPaperReviewer 0.2.6 |
-| Model | Claude Sonnet 5.6 (claude-sonnet-5-6); effort: medium (phases 0-6), 1.5 (phase 7) |
+| Model | Claude Sonnet 5.6 (claude-sonnet-5-6); effort: medium |
 | Tool | Claude Code 2.1.358 |
 | Citation verification | partial |
 | Human check | none |
