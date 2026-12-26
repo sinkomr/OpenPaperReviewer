@@ -1,0 +1,669 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "A lumped element filter design is suitable not only for achieving a compact footprint but also for suppressing harmonics to reduce band-to-band crosstalk in a multiplexer.",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Standard behaviour, consistent with the paper's simulations."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "microstrip-based bandpass filters require photolithography on both the strip and the ground layers to realize large series capacitances for lumped element filters, or require vias from the strip to the ground for distributed stub filters.",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I",
+        "C-002"
+      ],
+      "summary": "Matches usual microstrip practice."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "350 GHz bandpass filters based on CPW stepped impedance resonators were demonstrated",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "The cited abstract reports this."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "we present the design of on-chip bandpass filters based on coplanar waveguide geometry, which can be easily integrated into large-format multi-band detector arrays.",
+      "location": "Abstract; also Sec. I and Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: Sec. I",
+        "paper: Sec. III-B",
+        "paper: Fig. 6a",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "Single-layer filters shown on paper; array integration and junction ground ties are not addressed."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The derived lumped element values are listed in Table I.",
+      "location": "Sec. II-A, p. 2, Table I",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, Fig. 1"
+      ],
+      "summary": "Recomputed circuit reproduces the ripple and bandwidths; centres sit about 1% low or less."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The properties of the CPW for series inductor and the shunt capacitor are summarized in Table II.",
+      "location": "Sec. II-B, p. 2, Table II",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II, Eqs. (1), (2)"
+      ],
+      "summary": "All entries recompute."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The resulting series capacitances of the 35 µm-long IDCs are about 21 and 9 fF",
+      "location": "Sec. II-B, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II-B"
+      ],
+      "summary": "Values agree with a textbook-type estimate."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "we found that all three BPFs require shunt capacitances that exceed the values available from 35 µm-long CPW lines. In addition, these shunt capacitances cannot be adequately compensated even with the parasitic capacitances",
+      "location": "Sec. II-C, p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Tables I, II, III"
+      ],
+      "summary": "Table values show the shortfall; parasitics of the IDC are not tabulated."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "for 150 GHz BPF, the large fractional bandwidth results in a required series capacitance that is too large to be realized even with a 52 µm-wide IDC.",
+      "location": "Sec. II-C, p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Tables I, III"
+      ],
+      "summary": "Required value is about twice the available one."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "under the constraint of our 2 µm process rule, the CPW structure is unable to meet the requirements for lumped element BPF design.",
+      "location": "Sec. II-C, p. 3; Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "B-05"
+      ],
+      "basis": [
+        "paper: Tables I–III, Sec. II"
+      ],
+      "summary": "Holds within the constraints the paper states."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "we have established a design method for quasi-lumped element filters, in which the maximum element size is relaxed to a quarter wavelength",
+      "location": "Abstract; Sec. II-D",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II-D",
+        "paper: Fig. 5",
+        "paper: Table IV"
+      ],
+      "summary": "The workflow demonstrably yields designs; optimizer details are missing."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "realized center frequency and bandwidth exhibit systematic shifts from the input values.",
+      "location": "Sec. II-D step 3, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II-D step 3"
+      ],
+      "summary": "The shifts are asserted without values."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "An exhaustive parameter search can then be performed simply by cascading scattering matrices, significantly reducing computational cost as compared with full electromagnetic simulations.",
+      "location": "Sec. II-D, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II-D"
+      ],
+      "summary": "Cost saving follows from the method, though unquantified."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "achieving better bandpass performance and reduced crosstalk towards multiplexing.",
+      "location": "Sec. II-D, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II-D"
+      ],
+      "summary": "No comparison is shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We obtained quasi-lumped element design solutions for 8th-order BPFs at 150, 220, and 270 GHz.",
+      "location": "Sec. III-A, p. 4; Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Table IV",
+        "C-001"
+      ],
+      "summary": "Simulated responses meet the targets under the stated lossless model."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The in-band return losses are greater than 9 dB",
+      "location": "Sec. III-A, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Agrees with the plot."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "These nearly equal-ripple responses are consistent with the Chebyshev filter design.",
+      "location": "Sec. III-A, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5, Sec. III-A"
+      ],
+      "summary": "Chebyshev-like zeros, but ripple heights vary widely."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "No higher-order harmonics are observed up to 350 GHz.",
+      "location": "Sec. III-A, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "True over the plotted range; the response turns up at its edge."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The size of each individual element does not exceed ∼ 70 µm, which corresponds to a quarter of the guided wavelength at 350 GHz.",
+      "location": "Sec. III-A, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table IV"
+      ],
+      "summary": "Recomputes."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "a low band-to-band crosstalk of less than −30 dB was achieved.",
+      "location": "Sec. III-B, p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 6b, Sec. III-B"
+      ],
+      "summary": "Holds for the stated lossless circuit model with ideal junctions."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "We showed the feasibility of a triplexer design by interconnecting the 150, 220, and 270 GHz BPFs optimized using the proposed method.",
+      "location": "Sec. V, p. 6; Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06"
+      ],
+      "basis": [
+        "paper: Fig. 6, Sec. III-B, Sec. V",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "Only a circuit model with ideal junctions; CPW junction effects are absent."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "The physical size of the triplexer shown in Fig. 6(a) is 2.4 mm × 1.1 mm, corresponding to 3.9λg × 1.8λg",
+      "location": "Sec. III-B, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6, Table IV"
+      ],
+      "summary": "Recomputes."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "A comparison of the sizes of our triplexer with those reported in previous works is summarized in Table V.",
+      "location": "Sec. III-B, p. 4, Table V",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08"
+      ],
+      "basis": [
+        "paper: Table V footnote"
+      ],
+      "summary": "The two comparison sizes could not be checked."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "The relatively large size reflects the high filter order and the feature of quasilumped element design.",
+      "location": "Sec. III-B, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08"
+      ],
+      "basis": [
+        "paper: Tables IV, V"
+      ],
+      "summary": "Both factors lengthen the filter; their shares are not separated."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We also report on the measurement results of a scaled model of the bandpass filter, demonstrating the validity of our proposed filter design.",
+      "location": "Abstract; Secs. I, IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. IV-A, Sec. III-A, Table IV, Fig. 8",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The tested Nb, 50 Ω filter differs from the reported NbTiN, 90 Ω designs; kinetic inductance is untested."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The bandpass response over 6.5–8.4 GHz and the steep cutoff are in good agreement with the design.",
+      "location": "Sec. IV-C, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05"
+      ],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Edges and steep skirts match the simulation."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "this passband is slightly narrower than that of the ideal 20× scaled design, because the wafer thickness (1 mm) is only 5× the original (200 µm) rather than the ideal 20×, as confirmed by simulations.",
+      "location": "Sec. IV-C, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV-C"
+      ],
+      "summary": "The supporting simulations are not shown."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "our preliminary experiment using a lossless ground instead of a lossy ground showed multiple resonances that disturb the intrinsic bandpass response.",
+      "location": "Sec. IV-A, pp. 4–5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV-A"
+      ],
+      "summary": "Control data are not shown."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "we normalized the transmittance of the BPF by that of the reference line and defined it as the relative transmittance. The reference line was assumed to have smooth and nearly lossless transmission characteristics.",
+      "location": "Sec. IV-C, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV-C, Fig. 8",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Removes gross cable loss, but leaves errors of at least about 2 dB."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Thanks to the β-Ta lossy ground, no significant resonances due to substrate modes were observed.",
+      "location": "Sec. IV-C, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 8, Sec. IV-C"
+      ],
+      "summary": "No disturbing passband resonances; cause and stopband behaviour not established."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The ripple in the passband is larger than expected, which may be caused by impedance mismatches or reflections at discontinuities such as wire bonds or connectors.",
+      "location": "Sec. IV-C, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05"
+      ],
+      "basis": [
+        "paper: Sec. IV-C, Fig. 8"
+      ],
+      "summary": "A plausible but untested explanation."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "This uncertainty does not affect the cutoff frequencies of the BPF.",
+      "location": "Sec. IV-C, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Measured edges agree with simulation."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "While this additional process leads to over-etching of substrate silicon up to ∼ 460 nm, it is expected to have little impact on the performance of the scaled model.",
+      "location": "Sec. IV-B, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV-B"
+      ],
+      "summary": "Small against the scaled features."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "8th-order Chebyshev BPF was experimentally demonstrated using a scaled model at 7.5 GHz. The measurement results show a bandpass response with a steep cutoff as predicted by simulation.",
+      "location": "Sec. V, p. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Figs. 7, 8"
+      ],
+      "summary": "A bandpass with steep, predicted edges was measured."
+    }
+  ]
+}
