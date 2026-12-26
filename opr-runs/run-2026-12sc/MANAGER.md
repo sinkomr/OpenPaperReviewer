@@ -31,6 +31,7 @@ Report the result of each check to Michael. If a check finds a problem, do not g
 Check results:
 
 - Round of 20 (C0053-C0073, 2026-12-26): 20 done, 1 skipped, 0 failed, no usage-limit stops, no repairs, no lost messages. Unverified citations 13.4% (33 of 247), against 10.1% in C0001-C0052. **Problem: arXiv lookups timed out or were rate-limited in 11 of 20 reviews, against 1 of the 52 before.** The sessions recovered by repeating the lookup or using Crossref or the paper itself. Held at 20.
+- Test of 0.2.6 (C0074-C0083, run-2026-12sc-t026, 2026-12-26): 10 done, no repairs, no arXiv or Crossref limits in the scripts, 19.6% of citations unverified (21 of 107). See `../run-2026-12sc-t026/RESULTS.md`. Michael called it a qualified pass, and decided that these 10 count toward the 500 and that the rest continues on 0.2.6 once v0.2.6 is published.
 
 ## Rules
 
