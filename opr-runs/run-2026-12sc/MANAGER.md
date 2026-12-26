@@ -17,16 +17,16 @@ Work on branch `claude/project-thread-k93ihe` (draft PR 11). Below, `S` stands f
    Then `S mark <row> running --session <id>`.
 3. Each session messages you when it is done, skipped or failed. Read its cost from `get_session` (`external_metadata.usage.cost_usd`), run `S collect <row> --cost <usd>`, and archive that session once collected. `collect` validates the review and copies it into `reviews/`.
 4. If `collect` reports problems, send that session one message listing them and collect again. A row gets one such repair and one fresh retry, then `S mark <row> failed --note "<reason>"`. Set a row back to `queued` for a retry.
-5. After each round, run `S status`, commit `opr-runs/run-2026-12sc/` and push.
+5. Work in groups to keep the manager's context small: about every 10 minutes, handle everything that has finished since the last check together (steps 3 and 4), refill, run `S status`, and commit `opr-runs/run-2026-12sc/` and push once per group. A finish message alone needs no action until then.
 
-Steps, set by Michael on 2026-12-26: 2 papers (done), then a round of 20, then 30, then 40, then 50 at a time. Finish and collect each round before starting the next, and check it first for:
+Steps, changed by Michael on 2026-12-26 (07:25 UTC, project chat): one round of 20 on the released 0.2.6, collected and checked in full. If it is clean, go straight to 50 running at once and refill as reviews finish. If it isn't, hold and report what went wrong. Start nothing until v0.2.6 is published. Check for:
 
 - sessions stopped or interrupted by a usage limit
 - failed reviews, repairs and retries
 - citation checking worse than in C0001-C0052 (`review.citation_verification` in `run.json`, and unverified entries in `citations.json`), or sessions reporting refused or throttled requests to arXiv, Crossref or publisher sites
 - lost finish messages, or sessions that would not start
 
-Report the result of each check to Michael. If a check finds a problem, do not go up a step; tell him what it was.
+Report the result of the check to Michael. While 50 are running, repeat it about every 50 finished reviews, and stop refilling if it finds a problem.
 
 Check results:
 
