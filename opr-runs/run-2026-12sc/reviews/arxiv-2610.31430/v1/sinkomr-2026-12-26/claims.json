@@ -1,0 +1,634 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "In the long-wavelength limit, a gravitational wave in a static magnetic field induces an oscillating magnetic-field perturbation proportional to the static magnetic field applied to the resonator and to the gravitational-wave strain.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Proportionality to B0 and h holds; the size of the coefficient is a separate claim (A-02)."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The gravitational-wave-induced flux at the first order in h+,× can therefore be written directly in terms of the scalar detector response",
+      "location": "Sec. II, Eqs. (10), (15)",
+      "type": "model",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. II, Eqs. (10), (15), Table II",
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Coefficient is not derived; cited works give zero or cancelled signal in two limits, and idealized mixed limits give half."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "We show that a superconducting pickup circuit can convert this perturbation into a flux signal read out by a superconducting quantum interference device (SQUID)-based or quantum-limited amplifier chain.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Secs. II-III",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Holds for suitable pickup geometries, not shown for the one proposed."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the magnet and pickup loop are assumed to be mechanically distinct bodies, with their relevant mechanical resonances lying outside the detection bandwidth.",
+      "location": "Sec. II, p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p. 3",
+        "C-001"
+      ],
+      "summary": "The premise is asserted, ambiguous, and doubtful for bodies of this size."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The high quality factor of the pickup circuit enhances the response to the oscillating magnetic field, making it the dominant contribution to the detector response to a gravitational wave [23, 36].",
+      "location": "Sec. II, p. 3",
+      "type": "citation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. II, p. 3",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Neither cited work says pickup Q makes this drive dominant; both restrict the signal for this geometry."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "In the present high-field pickup configuration, however, the leading signal channel is the external flux through the detector coil.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 4",
+        "C-001"
+      ],
+      "summary": "No estimate is given, but the paper states the channel is assumed."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "the detector is blind to waves propagating along the solenoid axis and has maximum response for waves incident perpendicular to the static magnetic field.",
+      "location": "Sec. II, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Follows from axial symmetry at leading long-wavelength order."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we develop a three-loop coupled-circuit model and derive the equivalent strain-noise spectrum, including thermal noise, SQUID backaction, and measurement imprecision.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Circuit algebra and noise referral are correct."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "In the ideal lumped-solenoid approximation, the strain-referred detector thermal floor is independent of turn number and is controlled instead by the magnetic field, quality factor, temperature, frequency, antenna projection, and effective solenoid volume.",
+      "location": "Sec. III, pp. 6-7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Recomputed; N cancels in the ideal lumped model."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "At the target frequency, the value that balances the backaction and additive-noise contributions is",
+      "location": "Sec. III, Eq. (49)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Eqs. (48)-(50)"
+      ],
+      "summary": "Modulus signs are missing; the numbers use them."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "This configuration widened the useful detection bandwidth and achieved a one-sided strain noise below 10−20 Hz−1/2 over approximately 110 Hz around the bar resonance [19].",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "Matches the source."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the inductance of the coil can be estimated as L ≈ 18 mH.",
+      "location": "Sec. IV, p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed two ways."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Prototype measurements demonstrate a quality factor of Q ≃ 5 × 105",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(d), (e)",
+        "C-008",
+        "C-009"
+      ],
+      "summary": "Ring-downs recomputed from the figure agree."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "when the amplifier remained continuously connected to the resonator during a decay, the measured quality factor dropped to Qm ≈ 2.5×105 . This result is in good agreement with theoretical expectations.",
+      "location": "Sec. IV, pp. 8-9",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "Loading estimate agrees with measurement."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "eddy current losses induced in the metallic walls of the liquid helium dewar added to the intrinsic losses, reducing the overall quality factor to approximately 1.0 × 105",
+      "location": "Sec. IV, p. 9",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "Shield in/out contrast supports the attribution."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "To provide an experimental benchmark for the proposed detector concept, a low-loss LC resonator was built",
+      "location": "Sec. IV, p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "C-006"
+      ],
+      "summary": "Benchmarks zero-field LC loss only, not detector conditions."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "intrinsic quality factors on the order of 106 can be achieved for a resonator operating at approximately 1 kHz.",
+      "location": "Sec. IV, p. 7",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008",
+        "C-009"
+      ],
+      "summary": "Abstracts of earlier work report such values."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The resonator quality factor could potentially be improved to Q ∼ 107 .",
+      "location": "Sec. IV, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "C-007",
+        "C-008",
+        "C-009"
+      ],
+      "summary": "Demonstrations cited are at least five times lower and at zero field."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "substantial intrinsic degradation of the NbTi resonator performance at 2 T is not necessarily expected in the kHz regime.",
+      "location": "Sec. IV, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. IV, p. 9",
+        "C-006"
+      ],
+      "summary": "Different frequency, object and field from the proposed detector."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "high-temperature superconducting (HTS) wires may enable Q ∼ 107 operation at 14 T [46], although this remains to be experimentally demonstrated.",
+      "location": "Sec. IV, p. 9",
+      "type": "citation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "C-012"
+      ],
+      "summary": "Cited thesis could not be opened."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Higher-Q superconducting or high-temperature-superconducting implementations, optimized coupling, and feedback-assisted mode cooling then provide possible routes toward a narrow-band, tunable, tabletop detector targeting 10−21 Hz−1/2 strain sensitivity in the kHz band.",
+      "location": "Introduction, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 2",
+        "C-004"
+      ],
+      "summary": "The cited source says feedback cooling does not improve sensitivity."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "it is far below a conventional dilution-refrigerator mixing-chamber benchmark and should be interpreted as an effective temperature of the relevant circuit modes",
+      "location": "Sec. V.B, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. V.B, p. 12",
+        "C-004"
+      ],
+      "summary": "Feedback-type effective temperature cannot be inserted as T at unchanged Q."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "All 39 numerically verified reference solutions for Q = 107 satisfy the optimization bounds, the 3 dB added-noise flatness condition, the equal-minima tolerance",
+      "location": "Sec. V.A, p. 10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. V.A"
+      ],
+      "summary": "Solutions for 39 circuits are not reported."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The two added-noise minima occur at ω − ω0 = −2π × 33.30, +2π × 34.15 rad s−1",
+      "location": "Sec. V.A, Eqs. (72)-(73)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Reproduced by an independent calculation with fitted parameters."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The total center ASD therefore decreases only from 4.36×10−21 Hz−1/2 at 10 mK to 3.45×10−21 Hz−1/2 at 100 µK, a factor of approximately 1.26.",
+      "location": "Sec. V.B, p. 11",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "Recomputed."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Under the assumed flux coupling and an idealized quantum-limited SQUID noise model, optimized circuits yield projected strain sensitivities of order 10−21 Hz−1/2 over 100 Hz bands in the 1–20 kHz range.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Figs. 4-5, Table III",
+        "C-001",
+        "C-002",
+        "C-010"
+      ],
+      "summary": "Stands only as a conditional circuit projection; the assumed coupling is not established."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The same optimized circuit settings are then copied without further adjustment to the 1, 0.1, and 0.01 mK evaluations.",
+      "location": "Sec. V.A, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (62), Sec. V.A, Fig. 5"
+      ],
+      "summary": "Temperature lists differ between sections."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "requires approximately S 1/2 δB/B ≲ 10−23 Hz−1/2 in the analysis band.",
+      "location": "Sec. VI, pp. 12-13",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eq. (79), p. 13"
+      ],
+      "summary": "Target differs from the projections and depends on A-02."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "gives SδB/B ≃ 10−25 / Hz, below a representative optimal-orientation strain-noise target of 10−23 / Hz.",
+      "location": "Sec. VI.A, p. 13",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VI.A",
+        "C-011"
+      ],
+      "summary": "Result is only as good as an unsupported gradient value; limitation stated."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "replacing a 14 T superconducting magnet by a 1.5 T permanent magnet reduces the signal coefficient by approximately a factor of nine.",
+      "location": "Sec. VI.C, p. 14",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Simple ratio."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Increasing the active high-field volume and improving quantum-limited readout could enable further sensitivity gains.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Follows from the scaling in Sec. III."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "This compact, tunable detector concept could complement interferometric gravitational-wave searches and motivate investigations of high-frequency astrophysical sources.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-04"
+      ],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Sec. VII"
+      ],
+      "summary": "Depends on a projection that is not established."
+    }
+  ]
+}
