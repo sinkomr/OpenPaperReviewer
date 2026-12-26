@@ -1,0 +1,699 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "we thus require a per-tone noise level of ≲ −100 dBc Hz−1 when operating with 1000 tones.",
+      "location": "§2, p. 2–3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputes from the stated inputs."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the desired signal band extends to approximately 20 Hz. Nyquist sampling therefore requires a readout rate of ≳ 40 samples s−1.",
+      "location": "§2, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from scan speed and beam width."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Each channel in the readout system is designed for frequency division multiplexing of up to 1024 high quality factor resonances … within a 512 MHz bandwidth.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The design is described; 1000 of 1024 tones are measured."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "we have demonstrated a readout system capable of probing up to 2048 resonances per board.",
+      "location": "§5, p. 13; the Abstract states the same system as a design",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4, Figs. 7–9",
+        "C-002"
+      ],
+      "summary": "No data show two channels or 2048 tones."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The current readout adopts this architecture, significantly alleviating BRAM resource constraints and enabling the simultaneous readout of two detector tiles per RFSoC.",
+      "location": "§3.1, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with the cited design."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Following the approach demonstrated in (Sinclair et al., 2022) for the current dual-channel firmware, the BRAM-based LUT was replaced by two AMD CORDIC IP blocks to perform the down-conversion.",
+      "location": "§3.2, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The cited preprint does not mention CORDIC."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Input data streams are initially routed into a 1024-point (210), four-tap Polyphase Filter Bank (PFB) employing a Finite Impulse Response (FIR) structure with a Blackman-Harris windowing function.",
+      "location": "§3.2, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plain method description."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "a custom intermediate frequency (IF) system to convert the RFSoC band to higher frequencies up to 4 GHz.",
+      "location": "Abstract; §3.4; §5",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.4, §4.3"
+      ],
+      "summary": "Performance is shown only at 400 MHz."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "By utilizing a homodyne mixing technique, phase noise in the LO is largely canceled, significantly improving the end-to-end performance of the readout system",
+      "location": "§3.4, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4.3"
+      ],
+      "summary": "Cancellation is expected; the improvement is not measured."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "In practice, approximately 1 in 104 packets fail to reach the host computer.",
+      "location": "§3.5.3, p. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plain operational figure."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "The offset is not constant and is typically on the order of 10 samples, or approximately 20 ms.",
+      "location": "§3.5.3, p. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Arithmetic agrees."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We developed rfsocinterface, a Python software library, to handle the collection and processing of data from the RFSoC readout.",
+      "location": "§3.5, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Screenshots show the described interface."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "All of these routines are designed to be applied in any order and readily rearranged in the GUI, providing flexibility in how data is processed.",
+      "location": "§3.5.3, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The code is not available to check."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the digitized SNR was measured at 56.2 dB … the spur-free dynamic range was found to be 75.7 dB.",
+      "location": "§4.1, p. 10, Fig. 6 left",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6 left"
+      ],
+      "summary": "Values are shown; the plotted tone frequency disagrees with the label."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Given the sample rate, this corresponds to a digitization noise of −149.2 dBm Hz−1.",
+      "location": "§4.1, p. 10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: §4.1, Fig. 6 (+5 dBm, 56.2 dB, 3.932 GHz)"
+      ],
+      "summary": "The stated inputs give −144 dBm/Hz; −149 is the dBc/Hz value."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "All of these values are in good agreement with the published specifications from Xilinx, and suggest the ADCs are performing as expected.",
+      "location": "§4.1, p. 10; repeated in §5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4.1, reference list"
+      ],
+      "summary": "No specification is quoted or cited."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "this suggests that noise levels as low as −124 dBc Hz−1 are possible, and are well below the requirement of ≲ −100 dBc Hz−1.",
+      "location": "§4.1, p. 10",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: §4.1",
+        "C-002"
+      ],
+      "summary": "The margin holds; −124 does not follow."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "single-tone noise performance near −108 dBc Hz−1 is thus possible from the combination of the DACs when outputting 1000 total tones",
+      "location": "§4.1, p. 10, Fig. 6 right",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6 right"
+      ],
+      "summary": "Arithmetic agrees and any analyzer floor only helps."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "this low-frequency noise is highly correlated between tones, and it can thus be readily subtracted. … The resulting noise PSD is approximately flat over the full bandwidth.",
+      "location": "§4.2, p. 11, Fig. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Figure shows it."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "These data closely match expectations, with a decrease of approximately 10 dBc Hz−1 for each factor of 10 reduction in tone count.",
+      "location": "§4.2, p. 11, Fig. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8 left"
+      ],
+      "summary": "One step is 12.3 dB, not 10."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "we thus expect a noise level of −103 dBc Hz−1, consistent with our average measured value of −102.7 dBc Hz−1.",
+      "location": "§4.2, p. 11",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02",
+        "D-05"
+      ],
+      "basis": [
+        "paper: §4.1, §4.2",
+        "C-002"
+      ],
+      "summary": "The agreement relies on the doubtful dBm value."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "The amplitude of this spectrum is −100.6 dBc Hz−1, indicating that the IF system adds approximately 2 dB of noise relative to the digital system.",
+      "location": "§4.3, p. 11–12",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Figure values agree."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "This suggests that the IF system introduces a noise floor near −110 dBc Hz−1.",
+      "location": "§4.3, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Two tone counts level off near −110."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "We attribute this noise floor to imperfect cancellation of LO phase noise in the homodyne mixing setup of the IF system … suggesting that the homodyne mixing reduces this noise by approximately 25 dB.",
+      "location": "§4.3, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-10"
+      ],
+      "basis": [
+        "paper: §4.3, Fig. 8",
+        "paper: the delay estimate above"
+      ],
+      "summary": "No test; delay mismatch in the box is far too small."
+    },
+    {
+      "id": "D-12",
+      "group": "D",
+      "text": "When operated with the maximum number of readout tones, the achieved noise spectrum of the full system is flat down to at least 100 mHz with an amplitude relative to the carrier tone of −100 dBc Hz−1.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 7–9"
+      ],
+      "summary": "Holds only for cleaned IF-loopback data."
+    },
+    {
+      "id": "D-13",
+      "group": "D",
+      "text": "With a smaller number of readout tones, noise amplitudes as low as −110 dBc Hz−1 are possible.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The stated level is reached."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "we conclude that the measured performance of the cryogenic testbed is more likely limited by the LNA rather than the room-temperature readout system.",
+      "location": "§4.4, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4.4, Fig. 9 left",
+        "C-001"
+      ],
+      "summary": "Their estimate puts the LNA below the room-temperature noise."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The noise associated with the dissipation response is nearly identical to the value measured off-resonance, indicating that it is limited by the cryogenic LNA.",
+      "location": "§4.4, p. 12–13",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 9 left"
+      ],
+      "summary": "Agreement with off resonance does not single out the LNA."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "In contrast, the frequency response, which is far more sensitive to the desired astronomical signals, has noise performance limited by the detector.",
+      "location": "§4.4, p. 13; also Fig. 9 caption",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9 left",
+        "C-004"
+      ],
+      "summary": "Clear at low frequency; marginal at the quoted flat level."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "If we instead used 1000 readout tones, the room-temperature readout would have a flat-spectrum noise amplitude approximately 1–2 dB higher than the detector noise for the KID frequency response.",
+      "location": "§4.4, p. 13",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Figs. 8, 9"
+      ],
+      "summary": "Compares with total noise, not detector noise."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the expected KID noise on-sky due to the random arrival of photons is calculated to be approximately 10 dB higher than in the dark lab-based setup … Therefore, the readout system's performance is sufficient for large arrays of such detectors",
+      "location": "§4.4, p. 13",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The 10 dB is for a 180 K load."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "the expected off-resonance noise is approximately −97 dBc Hz−1, consistent within 1–2 dB of the measured noise value.",
+      "location": "§4.4, p. 13",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputes within the stated 1–2 dB."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "When the tones are centered on the KID resonators, the flat-spectrum noise amplitude increases to approximately −87 dBc Hz−1 … suggesting that the overall performance is detector-noise limited.",
+      "location": "§4.4, p. 13",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9 right",
+        "C-001"
+      ],
+      "summary": "Large on/off margin."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "we find that the performance of the readout system is sufficient for detector-noise-limited operation while also being scalable to the large detector counts in existing and planned imagers.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "E-03",
+        "E-07",
+        "B-02"
+      ],
+      "basis": [
+        "paper: §4.4",
+        "C-004"
+      ],
+      "summary": "Shown for one instrument and channel."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "the full-system noise performance is sufficiently low to have a negligible impact on typical KID-based imagers operating in the millimeter-wavelength regime.",
+      "location": "§5, p. 13–14",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-07"
+      ],
+      "basis": [
+        "paper: §4.4, Fig. 9"
+      ],
+      "summary": "Shown for one on-sky case."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "An Open Source RFSoC-based Readout Electronics System",
+      "location": "Title; §1",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: whole text",
+        "C-005"
+      ],
+      "summary": "Nothing lets a reader obtain the system."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "We present a novel readout electronics system for large arrays of superconducting electromagnetic resonators",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §1, §3",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Novel as an integration, not as an architecture."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "It is also applicable to a wide range of other applications involving high-quality-factor resonators.",
+      "location": "§5, p. 14",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.2, §3.5.3"
+      ],
+      "summary": "Limited by output rate; untested."
+    }
+  ]
+}
