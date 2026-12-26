@@ -1,0 +1,838 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Here, we integrate a chip-scale microwave switch, the tunable inductive bridge, into the readout chain of a fixed-frequency transmon.",
+      "location": "Abstract, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1a",
+        "paper: App. A"
+      ],
+      "summary": "The wiring diagram and measurements show the packaged switch in the output line."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The TIB is a Wheatstone bridge of flux-tunable inductors that reflects signals when all its arms are balanced, and transmits when the arms are unbalanced.",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-001"
+      ],
+      "summary": "The cited device papers describe this principle."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "It has been shown to have wide bandwidth performance of more than 30 dB of on/off contrast across an octave of bandwidth with the 1dB compression point at -98dBm of input power22",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The cited paper reports contrast above 50 dB from 4 to 7.3 GHz and a 1 dB point near -98 dBm."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "so that a single baseband voltage pulse Φg,pulse toggles the switch",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b, 1d"
+      ],
+      "summary": "Fig. 1b shows both points at one Φu and Fig. 1d shows the pulsed transition."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Over 5–8 GHz, the typical band for readout resonators, the on-off ratio is between 20–40 dB, reaching a maximum of 42 dB at 6.17 GHz.",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c"
+      ],
+      "summary": "Fig. 1c reads about 20 to 42 dB over the stated range."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Within a 200 MHz window around the readout resonator studied here at fres = 7.1717 GHz, it is 25–30 dB.",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c"
+      ],
+      "summary": "The inset reads about 24.5 to 29 dB in the shaded window."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The pulsed switch reaches full transmissions within 5 ns and remains flat",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d"
+      ],
+      "summary": "The trace shows a turn-on taking a few tens of ns; 5 ns is not resolved, and the level stays 1.2 dB low."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "1.2 dB below the statically transmitting level, which we attribute to residual miscalibration of the pulse amplitude.",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "No amplitude sweep or other test of the attribution is shown."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "The switch maintains a 25–40 dB on-off ratio across several GHz",
+      "location": "Conclusion, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 1c"
+      ],
+      "summary": "Fig. 1c is mostly at or above about 25 dB from about 5.4 to 7.9 GHz."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The optimal qubit readout parameters are unchanged when switching between either of the switch operational modes",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3"
+      ],
+      "summary": "No optimization data are shown for either mode."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the statistical readout fidelity is measured to be 99.07% (99.82%) in static (pulsed) operation",
+      "location": "p. 3; App. B",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B",
+        "paper: Fig. 6"
+      ],
+      "summary": "Reported as fitted Gaussian overlap, without uncertainties."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "we also verify that the statistical readout error is unchanged between using the switch in either operating mode, and that no new readout calibration is required",
+      "location": "p. 3; Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: p. 3",
+        "paper: App. B",
+        "paper: Fig. 5"
+      ],
+      "summary": "The quoted errors differ fivefold (0.93% vs 0.18%) with no uncertainty; only 'pulsing does not worsen it' is shown."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The π pulse is calibrated for both switch operational modes, as this qubit is being driven through the feedline, whose boundary condition the switch changes",
+      "location": "p. 3; App. A",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 shows the Rabi period differing between modes."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "In static (pulsed) operation, the single-shot readout gives pe = 1 ± 3% (0.5 ± 0.8%)",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B"
+      ],
+      "summary": "Values with uncertainties; they constrain pe only loosely."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Using the e– f amplitude oscillation method, we find that in static (pulsed) operation, pe is 0.18 ± 0.11% (0.25±0.08%).",
+      "location": "p. 3; App. C",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: App. C",
+        "C-008"
+      ],
+      "summary": "Eq. (C3) follows from C1-C2 and the ratios read from Fig. 7 agree."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "with static (pulsed) coherences of T1 = 139 ± 33µs (138 ± 30µs), and T2E = 288 ± 88µs (263 ± 40µs)",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3"
+      ],
+      "summary": "Stated with spreads; the number of repeats and their meaning are not given."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Both methods indicate that pulsing the switch does not increase the qubit temperature.",
+      "location": "p. 3; Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "B-06"
+      ],
+      "basis": [
+        "paper: p. 3",
+        "paper: App. C"
+      ],
+      "summary": "Static and pulsed populations agree within errors by both methods."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "Neither is improvement expected from the switch in these experiments, as the three 20dB circulators used in the setup already suppress amplifier noise to n̄ ∼ 10−5",
+      "location": "p. 3; App. A",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. A"
+      ],
+      "summary": "The Bose-Einstein estimate recomputes (7.9 photons at 2.9 K, 60 dB)."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "The qubit coherences are likewise unchanged",
+      "location": "p. 3; Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: p. 3"
+      ],
+      "summary": "T1 and T2E agree within their spreads."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "indicating that pulsing the switch does not add measurable residual resonator photons",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-10"
+      ],
+      "basis": [
+        "paper: p. 3"
+      ],
+      "summary": "T2E is consistent with 2T1 in both modes."
+    },
+    {
+      "id": "B-12",
+      "group": "B",
+      "text": "corresponds to ∼30 mK, above the measured 15 mK mixing-chamber temperature, and consistent with residual population in other experiments25,27",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "Jin et al. report an effective qubit temperature of 35 mK."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We find a strong linear relationship in this region, with a slope of 0.99 and a R2 coefficient of 0.9996.",
+      "location": "App. D, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8d"
+      ],
+      "summary": "Fig. 8d shows band power tracking LO power from -35 to +10 dBm."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The mixed noise's 100 MHz bandwidth far exceeds the resonator linewidth (κres = 0.11 MHz), making it a good proxy for resonator frequency thermal noise.",
+      "location": "p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007",
+        "C-002"
+      ],
+      "summary": "Broadband noise filtered by a narrow resonator is the usual way to mimic thermal photons."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Γφ follows the convolution of the noise spectrum with the resonator lineshape, symmetric about fres",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "The data are roughly symmetric and fall off beyond 50 MHz."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "For every measured dephasing rate, we compute the resonator photon number",
+      "location": "p. 4, Eq. (1)",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Fig. 3b",
+        "C-002",
+        "C-003",
+        "C-007"
+      ],
+      "summary": "The printed numbers follow only if κ and χ enter without 2π, and the linear formula is used far outside n ≪ 1."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "so readout contrast is preserved even as we reach n̄th∼ 200 photons",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "C-04"
+      ],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "C-003"
+      ],
+      "summary": "The figure of about 200 comes from the invalid conversion; the true value is not determined."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "With the switch transmitting during free evolution, n̄th rises linearly with injected power, when above the detection threshold",
+      "location": "p. 4, Fig. 3b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "C-003",
+        "C-007"
+      ],
+      "summary": "Γφ rises roughly linearly, but that is not a linear rise of photon number, and thermal noise should not give it at high power."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "We verify that doing so does not meaningfully change the measured decoherence rates by performing both experiments at relatively low injected noise photon levels",
+      "location": "App. E, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "paper: Fig. 3b"
+      ],
+      "summary": "The two differ by up to about a factor of two in Fig. 9."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "we can conclude that the minimum Γφ that can be measured is equal to 1.6 × 10−3 MHz.",
+      "location": "App. E, p. 9",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. E"
+      ],
+      "summary": "32/138² per µs recomputes to 1.7e-3."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Given our resonator κ and χ parameters, this is equivalent to a minimum n̄th = 1.7 × 10−2 photons.",
+      "location": "App. E, p. 9",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: App. E",
+        "C-002"
+      ],
+      "summary": "With angular rates the floor is 2.8e-3 photons (about 58 mK), not 1.7e-2 (84 mK)."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "n̄th remains below the detection floor until Pd ≈ −10dBm, at which point photons leaking through the switch become detectable.",
+      "location": "p. 4, Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Points from -10 to -5 dBm scatter about the floor; consistent detection starts near -4 dBm."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "This demonstrates the ∼ 40dB protection provided by the switch, also validating that the noise profile is unchanged regardless of Pd",
+      "location": "Fig. 3a caption, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a, 3b"
+      ],
+      "summary": "Static at -30 dBm and pulsed at +10 dBm nearly coincide."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Both datasets vary linearly with injected noise power here",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The pulsed data rise about 5 to 6 dB per 10 dB of power, not 10."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "averaging the ratio of residual n̄th in this region indicates 32dB of suppression",
+      "location": "p. 4; Fig. 3b caption",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "C-06",
+        "C-10",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The average reproduces, but over floor-level points and an invalid static conversion; other comparisons give 34 to 41 dB."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "we show that the switch suppresses the resulting qubit dephasing by more than 30 dB",
+      "location": "Abstract, p. 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 3a, 3b"
+      ],
+      "summary": "Equal dephasing needs 35 to 41 dB more injected power in pulsed operation, a comparison that needs no photon conversion."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "consistent with its independently measured on-off ratio",
+      "location": "Abstract, p. 1; conclusion",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "A-06"
+      ],
+      "basis": [
+        "paper: Fig. 1c, Fig. 3a caption, Fig. 3b"
+      ],
+      "summary": "Near 7.14-7.17 GHz the on/off ratio is about 25 dB; the dephasing comparisons give 32 to 41 dB."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "we do note that the primary results here regarding the on-off ratio of the switch is not affected by this discrepancy, as this overestimation applies equally to both coherence measurements",
+      "location": "App. E, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. E"
+      ],
+      "summary": "The simulation is not shown, and a bias that depends on delay range need not cancel."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "establishing it as a potential chip-based integrated replacement for readout-chain isolators",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Figs. 1a, 1c, 3",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "Idle-time isolation is shown; isolation during readout, insertion loss and operation without circulators are not."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "These results show that this device could replace ferrite-based circulators and isolators in the qubit readout chain, removing their footprint, thermal load, and magnetic shielding requirements.",
+      "location": "Conclusion, p. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 1a, Fig. 1b, conclusion"
+      ],
+      "summary": "No removal of circulators is tested, and no heat load or shielding requirement of the switch is measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The benefit grows at higher readout frequencies, where thermal occupations are smaller and the switch’s isolation can render residual photons entirely negligible31",
+      "location": "Conclusion, p. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "paper: Fig. 1c"
+      ],
+      "summary": "The cited work concerns high-frequency qubits, not the switch, whose contrast is untested above 8 GHz."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Because switches can be cascaded in series, complex routing networks for multiplexed readout and quantum communication are also possible.",
+      "location": "Conclusion, p. 4",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "A modest outlook; two-TIB code-domain multiplexing of test bit streams has been demonstrated."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "past work has demonstrated the successful integration of the TIB with quantum parametric amplifiers22",
+      "location": "Conclusion, pp. 4-5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Ref. 22 integrates TIBs with a parametric amplifier."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "the amplifiers that are used to provide high signal-to-noise ratio also generate thermal noise that can decohere the qubits",
+      "location": "Abstract, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Standard background on readout-line noise."
+    }
+  ]
+}
