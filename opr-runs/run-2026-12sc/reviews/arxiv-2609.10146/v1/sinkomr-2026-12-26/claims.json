@@ -1,0 +1,671 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The yield of the array P0 is given as [22]",
+      "location": "Sec. II A, Eq. (1), p.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A, definition of σ and Eq. (1)",
+        "C-001"
+      ],
+      "summary": "Eq. (1) uses √2σ where the paper's own definition of σ requires 2σ."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "we need σ < 3.5 × 10−4 for N = 1000 (blue), σ < 1.4 × 10−4 for N = 2000 (orange) and σ < 0.5 × 10−4 for N = 4000",
+      "location": "Sec. II A, p.2; Fig. 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-01"
+      ],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. II A, definition of σ",
+        "paper: Fig. 1"
+      ],
+      "summary": "Limits follow from the mis-scaled Eq. (1); correct values are √2 tighter."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Typical values for frequency scatter in the literature are σ = 1 × 10−3 [15] to σ = 1 × 10−2 [19–21].",
+      "location": "Sec. II A, p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "C-003",
+        "C-009"
+      ],
+      "summary": "Order of magnitude holds; lower end is 1.6e-3 in [15], and [21] reports a spread of about 20 %, not 1e-2."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The lowest value for σ reported without post-fabrication correction of the resonances is σ = 4.7 × 10−4 [17].",
+      "location": "Sec. II A, p.2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The value is in [17]; the priority (\"lowest reported\") is not shown."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Only post-fabrication trimming of the resonators has led to sufficiently low values of σ = 3.5×10−4 [19, 22] and σ = 1.8 × 10−4 [23].",
+      "location": "Sec. II A, p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "One value is a spacing width and another is a within-group width; only 1.8e-4 is a plain array scatter."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the methods that make use of laser scanning [24] or contact lithography [19, 23] are not applicable as these lack the required spatial resolution",
+      "location": "Sec. I, p.1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-008"
+      ],
+      "summary": "Asserted without a resolution budget, and [24] is the wrong reference for laser trimming."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Larger MKID instruments are in development that have 38 kilopixels and a multiplexing factor of 4000 on 2 octaves of bandwidth [18].",
+      "location": "Sec. I, p.1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "The cited source gives more than 1,000 per network, not 4000."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We developed a post-fabrication correction method that is suitable for tightly packed arrays with a pixel pitch of 150 µm.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3–5, Table I"
+      ],
+      "summary": "Demonstrated on device A and reproduced from the deposited data."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "This makes a separate trimming finger needless, reducing the detector footprint, and—more importantly—does not require any new simulations.",
+      "location": "Sec. II E, p.5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown by the method and its outcome."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This frequency allocation places the closest spatial neighbors more than 2.7 mm apart and the closest frequency neighbors at least 88 MHz apart.",
+      "location": "Sec. II B 1, p.3–4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B 1 (array dimensions and allocation)"
+      ],
+      "summary": "The two neighbour types are swapped."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The pixel-to-frequency mapping yielded 1012 out of 1024 resonators before trimming and 1008 after trimming.",
+      "location": "Sec. III A, p.5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Counts agree with Table I."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "an increase in yield from 76 % to 94 %",
+      "location": "Abstract; Fig. 4e; Table I",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4e, Table I"
+      ],
+      "summary": "Reproduced from the deposited data with the same criterion before and after."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The graph shows that for λmin = 4dF = 0.8 × 10−4 the yield improves from 76 % to 95 %.",
+      "location": "Sec. III A, p.7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4e, Table I"
+      ],
+      "summary": "The paper's own figure and table give 94 %."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "show a reduction in frequency scatter from 1.1 × 10−2 to 3.5 × 10−4",
+      "location": "Abstract; Sec. III A; Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Both numbers reproduced from the deposited data."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "This increase in yield is caused by the reduction in frequency scatter of over a factor 30.",
+      "location": "Sec. IV, p.8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-04"
+      ],
+      "basis": [],
+      "summary": "Follows from the definition of the yield used."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The spatial map of ϵtrim plotted in panel f also shows that we have corrected the spatial patterns observed in ϵ.",
+      "location": "Sec. III A, p.7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in Fig. 5c and 5f."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "There is a striping pattern visible in panel f that is caused by the jumps in ϵtrim in panel d. These jumps occur when the cutting of the capacitor fingers transitions from one finger pair to the next",
+      "location": "Sec. III A, p.7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Steps coincide with the transitions in Fig. 5d."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "we then find the lower limit as σlim ≈ std(λtrim M )/√2 = 4.9 × 10−5",
+      "location": "Sec. III A, p.7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III A, Fig. 4d",
+        "C-007"
+      ],
+      "summary": "4.9e-5 is reproduced as a peak width; the standard deviation the formula names is about 1.8e-4."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "This value would enable multiplexing factors of nearly 4000 per octave if λmin = 8.0 × 10−5",
+      "location": "Sec. III A, p.7",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-01",
+        "C-08"
+      ],
+      "depends_on": [
+        "A-01",
+        "A-02",
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. 1, Sec. III A"
+      ],
+      "summary": "Rests on the mis-scaled Eq. (1) and a peak-only width."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "The loaded quality factors after trimming Ql = (4.4 ± 1.8) × 104 show no significant difference with the quality factors from before trimming Ql = (4.4 ± 1.6) × 104.",
+      "location": "Sec. III A, p.7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Population means and spreads agree; the fitted subset should be stated."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "We also compare the average power spectral density of the noise from two random sets of 10 detectors from before and after trimming, each spanning the whole frequency range, and find no significant difference.",
+      "location": "Sec. III A, p.7; Concl.",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III A (assertion, no figure)",
+        "C-007"
+      ],
+      "summary": "The noise data come from another chip than the trimmed array, are not shown, and resolve only changes of a few dB."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Devices B and C are identical except for their pixel pitch … The frequency range, spacing and allocation are approximately the same.",
+      "location": "Fig. 6 caption; Sec. II B 2, p.4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B 2 (C keeps one detector in nine of B)",
+        "paper: Fig. 6a,e"
+      ],
+      "summary": "Spacing differs by about a factor of 4 and necessarily so."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "We find a factor 4 difference in σ for devices B and C: 4.4 × 10−3 and 1.1 × 10−3, respectively.",
+      "location": "Sec. III B, p.7; Fig. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reproduced, and not a sampling-size effect."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "This difference can only be caused by the difference in pixel pitch as the pixel design and fabrication as well as measurement and analysis are exactly the same for both devices.",
+      "location": "Sec. III B, p.7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. II B 2, Fig. 6"
+      ],
+      "summary": "One chip pair; pitch is varied together with resonator number and metal layout."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "So, σ = 1.1 × 10−3 is the lowest value that we can obtain for this pixel design and fabrication method",
+      "location": "Sec. III B, p.7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 6g"
+      ],
+      "summary": "One chip cannot establish a lowest obtainable value."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "We find that the electron-beam lithography process remains a limiting factor to the yield.",
+      "location": "Sec. I, p.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Initial fabrication limits yield; the lithography step is not isolated."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "We identify two distinct spatial patterns in panel d … These spatial patterns must have different causes as they are counteracting and have different spatial correlation lengths.",
+      "location": "Sec. III B, p.7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Both patterns are visible in Fig. 6d."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The radial pattern for the inner pixels is likely related to the electromagnetic (EM) environment of the detector … not caused by EM cross-coupling of the pixels as this was not observed",
+      "location": "Sec. III B, p.7–8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III B"
+      ],
+      "summary": "Mechanism and exclusion are asserted, not shown."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "The offsets at the edges are likely caused by a sudden difference in the magnetic environment experienced by the pixels",
+      "location": "Sec. III B, p.8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III B"
+      ],
+      "summary": "No measurement varies the magnetic environment."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "It is unlikely to be caused by magnetic flux trapping in the NbTiN ground plane outside the array [39] as the holes in the ground plane around the array of device A caused the same offsets but with opposite sign",
+      "location": "Sec. III B, p.8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5c, 6d"
+      ],
+      "summary": "A sign change on altering the ground plane does not exclude that plane."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "The dependence of ϵM on FD is present in both devices and not impacted by the difference in pixel pitch.",
+      "location": "Sec. III B, p.8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b,f"
+      ],
+      "summary": "The slopes differ by nearly a factor of two."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "It must also be caused by the capacitor as this is the only component that changes with FD",
+      "location": "Sec. III B, p.8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-10"
+      ],
+      "basis": [
+        "paper: Sec. II B 1"
+      ],
+      "summary": "The paper describes other components that vary with frequency."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We find that the tight packing of the pixels can add significant frequency scatter as well.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "A dense chip shows structured excess scatter over its sparse copy."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "we show the effect of the pixel pitch on the frequency scatter is static and can be corrected in trimming",
+      "location": "Sec. IV, p.8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [],
+      "summary": "Shown across one cycle on one array."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The trimming method developed here is easily scalable to larger arrays",
+      "location": "Sec. IV, p.8",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "Scalability is not examined."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The raw data and code are made available on Zenodo to reproduce all the results in this work",
+      "location": "p.9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The package exists and reproduces the headline numbers checked."
+    }
+  ]
+}
