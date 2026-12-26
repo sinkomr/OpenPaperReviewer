@@ -24,7 +24,7 @@ Follow `../run-2026-12sc/MANAGER.md` (loop, collection, repairs, checks after ea
 - `S` stands for `python3 -I batch/sessions.py --run run-2026-12cm`.
 - Session titles: `OPR run-2026-12cm <row> arXiv:<id> (0.2.6)`.
 - Check out the commit in this folder's `run.json`, not the one named in that file.
-- Round size: carry on from the size the superconductor batch ended on. Do not start again at 20. Any change to the step-up plan is Michael's.
+- Pace, set by Michael on 2026-12-26 for both batches: one round of 20 on 0.2.6 (in the superconductor batch), then a rolling 50 if that round is clean, handling finished reviews in groups about every 10 minutes. This batch carries on at that pace; it does not start again at 20.
 - **Start no new review after 2026-12-27 09:15 UTC.** Reviews have taken 12 to 32 minutes, and any started later could use next week's limit. This applies to this batch, whatever is left. Let running sessions finish, collect them, leave the other rows queued, and ask Michael whether to carry on.
 
 The list was sorted from titles and abstracts only, so some papers will be skipped as not experimental. That is expected and is not a failure.
