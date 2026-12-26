@@ -2,6 +2,19 @@
 
 Reviews record the method version they were made with in `run.json`. A change to the rubric, the phases or the rules raises the version.
 
+## 0.2.6 (2026-12-26)
+
+Fewer requests to arXiv and Crossref. In a round of 20 reviews of run-2026-12sc that ran at the same time, 11 met arXiv timeouts or rate limits, against 1 of the 52 before it. The citation check sent one request per citation. The 72 finished reviews hold 680 DOIs and 274 arXiv identifiers, so 954 requests; in batches they need about 125.
+
+**Scripts**
+- `verify_citations.py` asks for up to 50 records in one request, keeps to Crossref's separate limit for such requests (one a second), and tries failed lookups, including timeouts, once more at the end. An identifier that a batch does not return is looked up alone before it is reported as not found. The comparison with the reference text is unchanged.
+- New `open_copies.py`. `find` lists open copies of many cited works at once, from OpenAlex and then an arXiv search by title words and first author. `pdf` downloads a paper from the public Google Cloud Storage copy of arXiv, and from arxiv.org only if it is not there.
+
+**Method**
+- Phase 4, "Finding an open copy": the open-access index comes before the arXiv title search, which is still needed where the index lists no arXiv copy. SKILL.md says to use the scripts for these lookups and downloads.
+
+The rubric, the verdicts, the severity tests and the rules are unchanged.
+
 ## 0.2.5 (2026-12-26)
 
 Open copies. The method said to record how much of a source was reached, but not to look for a preprint when the published version was paywalled. In the first 72 reviews of run-2026-12sc, made with 0.2.4, 165 of 625 references examined in depth (26%) were read only as an abstract or not at all. An OpenAlex lookup of 124 of those 165 listed a possible open copy for 51: 22 on arXiv and 29 elsewhere. The copies were not opened, so 51 is approximate. For 21 of the 22 on arXiv, the review's notes on that reference never mention the arXiv version.

@@ -22,7 +22,6 @@ import importlib.util
 import json
 import re
 import sys
-import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -73,7 +72,6 @@ def check(reference, identifier, timeout):
     kind, value = verify.parse_identifier(identifier)
     if kind == "arxiv":
         result = verify.check_one("-", reference, kind, value, timeout)
-        time.sleep(verify.ARXIV_PAUSE)
         return result["result"], result["detail"]
     if kind == "doi":
         result = verify.check_one("-", reference, kind, value, timeout)
@@ -101,7 +99,6 @@ def main():
             key = (reference, identifier)
             if key not in cache:
                 cache[key] = check(reference, identifier, args.timeout)
-                time.sleep(verify.CROSSREF_PAUSE)
             outcome, detail = cache[key]
             if outcome in ("mismatch", "not found", "unreachable", "lookup failed", "no identifier"):
                 bad += 1

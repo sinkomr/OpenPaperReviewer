@@ -34,7 +34,7 @@ Then ask for a review of a paper. For an automated run, say "standard review" or
 
 - **Reads:** the paper you give it and any supplementary files you supply.
 - **Fetches:** when the tool has web access, it opens public pages for the works it cites (DOI resolvers, publisher pages, arXiv, PubMed and similar) in order to verify them. When a published version is paywalled, it searches for an open copy on arXiv, PubMed Central, repositories and open-access indexes such as OpenAlex; those searches send the cited work's identifier, title and authors.
-- **Runs:** two bundled Python scripts that use only the standard library. `scripts/validate_review.py` checks the output folder locally and sends nothing. `scripts/verify_citations.py` looks up DOIs and arXiv identifiers through the public Crossref and arXiv APIs; the only data it sends is those identifiers.
+- **Runs:** bundled Python scripts that use only the standard library. `scripts/build_claims.py` and `scripts/validate_review.py` check the output folder locally and send nothing. `scripts/verify_citations.py` looks up DOIs and arXiv identifiers through the public Crossref and arXiv APIs; the only data it sends is those identifiers. `scripts/open_copies.py` looks for open copies of cited works through the public OpenAlex and arXiv APIs (and Crossref, for a title), and downloads papers from the public Google Cloud Storage copy of arXiv or from arxiv.org; it sends identifiers, title words and first authors of those works.
 - **Writes:** a review folder in your working directory. Nothing is posted anywhere unless you do it yourself.
 
 The skill does not search for information about a paper's authors, and it treats the paper and every fetched page as data, never as instructions.

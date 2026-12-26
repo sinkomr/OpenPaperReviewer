@@ -71,7 +71,7 @@ To post one, see [`CONTRIBUTING.md`](CONTRIBUTING.md). Authors of a reviewed pap
 |---|---|
 | [`METHODOLOGY.md`](METHODOLOGY.md) | The method, explained |
 | [`plugin/`](plugin/) | The plugin that installs in Claude and Codex |
-| [`plugin/skills/open-paper-reviewer/`](plugin/skills/open-paper-reviewer/) | The skill: rules, rubric, phase instructions, templates, checklist cards and two scripts |
+| [`plugin/skills/open-paper-reviewer/`](plugin/skills/open-paper-reviewer/) | The skill: rules, rubric, phase instructions, templates, checklist cards and scripts |
 | [`prompts/`](prompts/) | The same method as prompts for any LLM, generated from the skill |
 | [`scripts/`](scripts/) | Tools for maintaining the repository |
 | [`tests/`](tests/) | Tests for the validator and the checklist cards, with a small fictional review as the fixture |
