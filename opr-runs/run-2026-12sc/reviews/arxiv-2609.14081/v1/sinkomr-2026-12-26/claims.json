@@ -1,0 +1,575 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The filter employs two engineered notches—an intrinsic notch and a bandstop notch—to provide broadband Purcell protection",
+      "location": "Abstract; Sec. II, Fig. 1(c)",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(c)",
+        "paper: Fig. 3",
+        "C-001"
+      ],
+      "summary": "Measured and simulated transmission show two notches, and the extracted Purcell limit peaks between them."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "together with an additional reset stub that creates a reset mode below the protected band",
+      "location": "Abstract; Sec. II, Eq. (1), Figs. 1, 2",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(c)",
+        "paper: Fig. 3"
+      ],
+      "summary": "A transmission band near 4.1 GHz is measured, and the measured T1 collapses on approaching it."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the two transmission zeros at ωint /2π = 5.6 GHz and ωbs /2π = 4.9 GHz correspond to the intrinsic and bandstop notches, respectively.",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(c)",
+        "paper: Fig. 3 and caption",
+        "paper: Figs. 2, 7"
+      ],
+      "summary": "The upper notch is 5.6 GHz in Fig. 1(c) but 5.44 to 5.55 GHz in other figures, unexplained."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The extracted linewidths of the readout and reset bands are 300 MHz and 100 MHz, respectively.",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(c)"
+      ],
+      "summary": "Passbands of this order are visible, but the extraction method is not given."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Adjusting the readout-node position together with the reset-stub length can increase the readout bandwidth to as much as 800 MHz",
+      "location": "Sec. II; App. B, Fig. 7(b)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7(b)"
+      ],
+      "summary": "Fig. 7(b) shows broadening, but no bandwidth is defined or extracted from it."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "with compensation, the readout-mode frequency remains unchanged as the reset-mode frequency is varied from 3.8 to 4.5 GHz.",
+      "location": "App. B, Fig. 7(b)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7(b)",
+        "paper: Eqs. (B2), (B7), (B8)"
+      ],
+      "summary": "The simulated peak stays fixed with compensation; the paper presents this as a calculation."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Here we present a broadband Purcell filter that decouples the reset and readout paths, enabling both operations to be independently optimized without compromising qubit coherence.",
+      "location": "Abstract; also Sec. I and V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: App. B, Figs. 2, 7",
+        "paper: Fig. 3"
+      ],
+      "summary": "Frequencies can be set nearly independently in simulation, but linewidths are coupled and no second design is measured."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The experimentally measured relaxation time T1 of Q1 in the protected band is approximately 35 µs",
+      "location": "Sec. III, Fig. 3, Table I",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Table I"
+      ],
+      "summary": "Fig. 3 scatter is consistent with the quoted 34.2 µs median."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The extracted T1,P agrees well with the theoretical prediction.",
+      "location": "Sec. III, Fig. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Points follow the simulated curve from about 1 µs to above 100 ms with one power calibration."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The drive power P is then obtained from Eq. 3. Subsequently, we measure the Rabi strength through the readout port over a frequency range above the reset mode and extract the corresponding T1,P values.",
+      "location": "Sec. III, Eq. (3)",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, Eq. (3)",
+        "C-001"
+      ],
+      "summary": "The method is established, but the frequency independence of the delivered power is assumed and not shown."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We experimentally demonstrate Purcell-limited relaxation times exceeding 1 ms across a 1.2 GHz bandwidth",
+      "location": "Abstract; Sec. III \"4.7–5.9 GHz\"; Sec. V",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Table I"
+      ],
+      "summary": "Extracted data exceed 1 ms from about 4.71 to 5.63 GHz; the rest of the 1.2 GHz is simulation."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "supporting multiplexed readout with a bandwidth exceeding 300 MHz",
+      "location": "Sec. I",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 1(c)",
+        "paper: Sec. III, first paragraph"
+      ],
+      "summary": "Several resonator dips sit in the passband, but only one qubit is read out."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The oscillatory features exhibit a common modulation period of approximately 110 MHz for both ΩR /2π and T1 . Notably, this periodicity coincides with the free spectral range of a standing wave along the 90-cm-long coaxial drive line",
+      "location": "App. C, Fig. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8",
+        "C-006"
+      ],
+      "summary": "The plotted period is about 124 MHz, not 110 MHz; the anticorrelation is visible."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "These results indicate that the intrinsic T1 of this sample is limited by the drive-line-induced loss.",
+      "location": "App. C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "The drive line explains the modulation and part of the loss, not the whole rate."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "To enable fast reset while suppressing filter-mediated interactions between qubits, we couple each qubit to a dedicated reset resonator.",
+      "location": "Abstract; Sec. IV, V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Sec. III, first paragraph",
+        "C-005"
+      ],
+      "summary": "Each qubit has its own reset resonator and resets fast, but suppression of mediated interactions is not measured or calculated."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The decay envelope of the red curve is dominated by the reset-resonator linewidth, with a decay time constant of approximately 17.6 ns (corresponding to κrst /2π ≈ 18 MHz).",
+      "location": "Fig. 4 caption; Sec. I, IV",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(c)",
+        "paper: Fig. 10"
+      ],
+      "summary": "The measured oscillation maxima decay with 25 to 30 ns and lie two to five times above an exp(-t/17.6 ns) envelope."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Underdamped oscillations are observed because gq,rst > κrst /4.",
+      "location": "Fig. 4 caption; Sec. IV",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(c)"
+      ],
+      "summary": "Oscillations are plainly seen and 32 MHz exceeds 18/4 MHz by a wide margin."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "with κrst /2π ≈ 18 MHz, the qubit excitation decays to the baseline within 100 ns",
+      "location": "Sec. IV, Fig. 4(c)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 10"
+      ],
+      "summary": "Around 90 to 105 ns the trace still reaches 1.7 to 3 percent between minima."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the reset pulse can be shortened to approximately 20 ns by ending it at the first minimum of the qubit excited-state population",
+      "location": "Sec. IV, Fig. 4(c)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(c)"
+      ],
+      "summary": "A minimum near 20 ns of about 2 percent is seen off the nominal resonance, without a single-shot residual."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "100 ns reset with 99.6% efficiency",
+      "location": "Abstract; Sec. IV, V; Fig. 4(d)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(d)",
+        "paper: Sec. IV"
+      ],
+      "summary": "The histograms give this value at the chosen duration; it is one qubit, one cooldown, without a stated uncertainty."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The residual population is primarily due to readout-induced state transitions and the finite thermal occupation of the reset resonator.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Fig. 10"
+      ],
+      "summary": "No measurement separates these sources, and leftover swap oscillation is of the same size."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Without these filters, the residual thermal population rises to 1.87% in a separate cool-down",
+      "location": "Sec. IV; App. E, Fig. 10",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 10"
+      ],
+      "summary": "The difference is measured, but cooldown and pulse tuning changed along with the filters."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "suppresses photon-shot-noise-induced dephasing by a factor of 70 compared to the readout resonator",
+      "location": "Abstract; Sec. IV, V; Fig. 4(e)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(e) and caption",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The plotted slopes differ 69-fold on a separate sample, but the reset slope is about 23 times the standard formula and the photon calibration is not given."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "Even with finite thermal occupation, the intentional κ–χ mismatch ensures that residual photons do not induce significant dephasing.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(e)",
+        "C-002"
+      ],
+      "summary": "Theory and the measured slope both give small dephasing for percent-level thermal occupation."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "eliminating the need to wait for resonator photon depletion and opening a practical route to 10-ns-scale reset.",
+      "location": "Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "C-09"
+      ],
+      "basis": [
+        "paper: Sec. IV, V",
+        "paper: Fig. 4(c)"
+      ],
+      "summary": "A small phase error is expected, but no coherence is measured after reset and 10 ns reset is not shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "500 ns readout without a Josephson parametric amplifier",
+      "location": "Abstract; Sec. V; Fig. 4(d)",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(d)"
+      ],
+      "summary": "Single-shot histograms are shown, with about 96 percent mean assignment fidelity."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Our work provides a scalable hardware solution that resolves the traditional trade-off between fast qubit operations and qubit protection",
+      "location": "Abstract; Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "B-04",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. III",
+        "paper: Fig. 3",
+        "paper: App. C"
+      ],
+      "summary": "One qubit shows protection with fast readout and reset; scaling is not tested."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The readout, protection, and reset bands are independently parameterizable, offering greater design flexibility than previous multi-mode filters [31].",
+      "location": "Sec. V",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: App. B",
+        "C-005"
+      ],
+      "summary": "A separate reset stub adds a degree of freedom, but the bands are not fully independent."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "In contrast to previous multi-purpose architectures that rely on direct qubit-filter coupling and suffer from stray interactions [30, 31]",
+      "location": "Sec. V; Sec. IV",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The preprints couple qubits to shared lines; one names interaction as a concern, neither reports measuring it."
+    }
+  ]
+}
