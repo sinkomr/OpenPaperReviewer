@@ -262,7 +262,9 @@ def cmd_collect(args):
         problems.append(f"models are {ids}, expected {want[0]}")
     if row["arxiv_id"] not in str(paper.get("identifier", "")):
         problems.append(f"paper.identifier {paper.get('identifier')!r}")
-    efforts = {str(m.get("effort", "")) for m in run.get("models", [])}
+    # A helper on another model (a web-fetch sub-agent, say) may have no effort setting to report.
+    efforts = {str(m.get("effort", "")) for i, m in enumerate(run.get("models", []))
+               if i == 0 or want[0] in ids[i] or m.get("effort") != "none exposed"}
     if want[1:] and efforts != {want[1]}:
         problems.append(f"efforts are {sorted(efforts)}, expected {want[1]}")
     if any(p.suffix.lower() == ".pdf" for p in out.rglob("*")):
