@@ -44,6 +44,8 @@ Check results:
 
 ## At the end
 
+Then start the condensed matter batch Michael asked for: follow `../run-2026-12cm/MANAGER.md`.
+
 Report finished, skipped and failed counts and the total cost. Offer copies without `00_extraction.md`, which the posting rules bar.
 
 `manifest_subagents.tsv` and `stats_subagents.tsv` are the records of C0001-C0050 from `batch/run.py`. Don't use `batch/run.py` on this run any more.
