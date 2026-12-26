@@ -1,0 +1,552 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Transitions up to the fifth excited state reveal smoothly evolving channel trajectories",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Five lines are visible and fitted; higher ones are missing at some gates, as the paper says."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "As the gate voltage increases, the qubit frequency f01 evolves nonmonotonically, while the measured anharmonicities evolve from the low- to high-transmission limit",
+      "location": "p. 2, Fig. 2a-b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The plotted trend matches the statement."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Each peak is fitted independently with a Lorentzian line shape to determine its center frequency.",
+      "location": "supp. p. 7, Fig. S2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The stated procedure is shown; drive-power shifts are untested, which is noted under methods."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The relative uncertainty of the extracted transmission … decreases as additional transitions are included, illustrating the information gained from higher excited-state spectroscopy.",
+      "location": "p. 2, Fig. 1e",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reproduced; the gain shown is mostly averaging for a single channel."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Including higher-order transitions generally reduces the reconstruction error, indicating that these additional spectral features provide useful constraints on the channel transmissions",
+      "location": "supp. p. 8, Fig. S2f",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: supp. p. 8, Fig. S2f"
+      ],
+      "summary": "The metric is minimized by the five-transition fit by construction, so it cannot show added constraint."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We select EC/h = 200 MHz and ∆/h = 43 GHz, which minimize the mean fit RMSE.",
+      "location": "p. 2; supp. p. 8, Fig. S3b",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: supp. Fig. S3b",
+        "C-006"
+      ],
+      "summary": "Only three pairs are shown, and an independent design value of EC lies outside them."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "we first consider the low-frequency regime, where two dominant channels are sufficient to reproduce the measured spectrum.",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a inset, Fig. 2c, Fig. 3a inset, supp. Fig. S3b"
+      ],
+      "summary": "Refits work to a few MHz, but the plotted transmissions miss f01 by tens of MHz under the stated inputs."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The reconstruction reveals a strongly nonuniform opening of the weak link: one channel rapidly approaches unit transmission, while the second remains less transparent and evolves more gradually.",
+      "location": "pp. 2-3, Fig. 2c left",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: p. 2, Fig. 2c left, supp. Fig. S3a",
+        "C-005"
+      ],
+      "summary": "The two-channel pattern survives refits and changes of EC, Δ and length; the values carry no uncertainties."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The fits converge to consistent channel trajectories, without imposing explicit smoothness constraints across gate voltage.",
+      "location": "supp. p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Independently reproduced at fixed channel number."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Four or five channels are sufficient at 93 gate voltages, while six-channel configurations are selected at the remaining 17 points.",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 3, Fig. 2b, Fig. 2c, supp. p. 8"
+      ],
+      "summary": "These are minimum numbers under fixed assumptions, and six values are fitted to at most five data."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "we use multilevel spectroscopy of a qubit with a gate-tunable semiconductor weak link to reconstruct individual channel transmissions.",
+      "location": "Abstract; Fig. 2c right (110 of 140 gate voltages)",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b, Fig. 2c, p. 3",
+        "C-001"
+      ],
+      "summary": "Individual values are obtained only under an assumed two-channel model at low frequency; at high frequency they are not determined."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "reveal a predominantly sequential opening of the weak link: four channels are already appreciably transmitting at the beginning of this regime, followed by the increase of a fifth channel toward high transmission and the subsequent opening of a sixth.",
+      "location": "p. 3; abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-06"
+      ],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: p. 3, Fig. 2b, Fig. 2c, p. 4, Fig. 3a-b"
+      ],
+      "summary": "Opening is not collective, but the specific sequence drawn in Fig. 2c is one solution among several."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Despite the variation of EC by about 10%, the extracted channel trajectories remain qualitatively unchanged. … the inferred number of active channels and their qualitative gate evolution are robust.",
+      "location": "supp. p. 8, Fig. S3a; also p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: supp. Fig. S3"
+      ],
+      "summary": "Robust only along the compensated direction and within one solution family."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We further derive analytical relations between the qubit spectrum and the first three transmission power sums",
+      "location": "Abstract; Eqs. 3-9; supp. pp. 2-5",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 3-9, supp. pp. 2-5"
+      ],
+      "summary": "The derivation checks out as a perturbative result."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "For f01 > 3.8 GHz, we estimate EJ/EC ≳ 50, corresponding to an expansion parameter λ = √(EC/8EJ) ≲ 0.05.",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The first moment, S1, is reproduced accurately in both scenarios. The higher moments exhibit larger deviations, particularly for collective opening at low qubit frequencies.",
+      "location": "supp. p. 6, Fig. S1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reproduced in size and sign."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "allowing us to infer the microscopic channel structure without fitting individual transmissions.",
+      "location": "Abstract; p. 3-4",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3, supp. Fig. S1"
+      ],
+      "summary": "Two moments are usable; the third is not, and two moments do not fix a structure."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Although S3 exhibits larger deviations, its overall evolution is consistent with this picture and with the full-spectrum reconstruction in the right panel of Fig. 2(c).",
+      "location": "p. 4, Fig. 3c",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a-c, supp. Fig. S1"
+      ],
+      "summary": "The trend matches, but the plotted S3 values violate an inequality that every set of transmissions obeys."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "In the low-frequency regime, S2 lies between these limits for two channels",
+      "location": "p. 4, Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b inset"
+      ],
+      "summary": "True of the fitted values and of the higher-frequency diamonds, not of those below 3.85 GHz."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "At higher frequencies, S2 approaches the sequential-opening trajectory, indicating a strongly nonuniform transmission distribution dominated by highly transmitting channels.",
+      "location": "p. 4, Fig. 3b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "High transmission is shown; \"nonuniform\" or \"sequential\" is not."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "low-order spectroscopic nonlinearities can distinguish different channel-opening scenarios without explicitly reconstructing the individual transmissions.",
+      "location": "p. 4; conclusions",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 3b-c"
+      ],
+      "summary": "A fixed-number collective opening is rejected over the range, but not at every gate."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Applying the same transmission power-sum analysis to three additional gatemon devices reveals distinct channel-opening patterns",
+      "location": "p. 4; supp. p. 11, Fig. S5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: supp. Fig. S5, p. 4",
+        "C-006"
+      ],
+      "summary": "Inputs are missing and the device count is inconsistent, so the differences cannot be checked."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Q3 [Fig. S5(k)] follows the sequential-opening guide most closely, indicating that highly transmitting channels are added one by one as the gate is tuned, reaching approximately five active channels at the highest frequencies.",
+      "location": "supp. p. 12",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: supp. Fig. S5k"
+      ],
+      "summary": "The plotted S2 exceeds five, so at least six channels would be needed."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "we obtain an effective coherence length ξeff ≃ 5.4 µm and Fermi velocity vF,eff = ∆ξeff/ℏ ≃ 1.5 × 106 m/s.",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5, supp. pp. 9-10",
+        "C-002"
+      ],
+      "summary": "Arithmetic is right; the values are order-of-magnitude only."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "This is comparable to the value reported for highly populated InAs nanowires36, but considerably larger than velocities considered in low-density regimes37.",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Both comparisons agree with the sources read, the second only qualitatively."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "we include finite-length corrections, which do not change the qualitative channel evolution but modify the inferred transmission values.",
+      "location": "Abstract; p. 5, Fig. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 4, p. 5, supp. Fig. S4",
+        "C-002"
+      ],
+      "summary": "The two fits share the broad evolution; the paper states that channel count and values differ."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "We attempted to account for this by allowing independent effective lengths for each channel, including gate-dependent values, but the additional parameters could not be reliably constrained",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "No evidence of the attempted fit is shown."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "However, the lowest transitions provide limited information about the underlying channel distribution.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the expansion."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "These results establish multilevel gatemon spectroscopy as a probe of the microscopic properties of semiconductor–superconductor Josephson junctions, revealing gate-dependent Andreev transport beyond what is accessible from the lowest qubit transitions alone",
+      "location": "Conclusions, pp. 5-6",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-06"
+      ],
+      "depends_on": [
+        "B-06",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs. 2-3"
+      ],
+      "summary": "The higher levels test the model, but the channel information shown comes mainly from the two lowest."
+    }
+  ]
+}
