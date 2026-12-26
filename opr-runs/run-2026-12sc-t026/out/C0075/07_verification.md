@@ -70,3 +70,7 @@ Final sweep: after corrections, a search of every phase file found no remaining 
 Citation verification: partial.
 
 Sources still unverified and the statements that rest on them: C-002 (design jitter and RF budget: B-03, E-01, E-03); C-003 (LCLS-NC jitter: E-03); C-004 (wakefield loss factor: E-08, E-11); C-011 (B-02); C-013 (in-tunnel Q0 remark: B-04); C-015 (B-06); C-021 (E-10); C-010 and C-022 (benchmarks named in the checklist, D-01, D-02). No Contradicted verdict or Critical severity rests on any of them.
+
+## Commit history
+
+The first commit on this branch is labelled "draft before Phase 7 verification". Phase 7 had already finished writing when it was made, so it holds the verified files. This note was added afterwards; no claim, verdict or source changed.
