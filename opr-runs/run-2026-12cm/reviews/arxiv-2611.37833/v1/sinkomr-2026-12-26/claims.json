@@ -1,0 +1,564 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "A gas of 1.6 × 105 atoms at a temperature of 100 nK is prepared by evaporative cooling in a crossed optical dipole trap",
+      "location": "§II, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Routine preparation, shown in Fig. S2."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "This provides an ideal platform for studying light scattering without the complications arising from Raman coupling between internal sublevels and spin exchange collisions",
+      "location": "§II, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the atomic structure."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "our interferometric scheme enhances the detection sensitivity to the scattering field, particularly for dense atomic clouds",
+      "location": "§I, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard property of homodyne detection."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The scattering is precisely encoded in the interference between the reference and scattered fields in the Fourier plane",
+      "location": "abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 2–4",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The homodyne signal measures the mean field set by the density profile, not the scattering from fluctuations."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the difference image between the interference and reference images, Idiff, has a clear fringe pattern, reflecting the photon scattering from atoms",
+      "location": "§II, p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible directly in Fig. 1c."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the detection sensitivity is further improved by an adaptive intensity calibration",
+      "location": "abstract; Supp. I",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supp. I"
+      ],
+      "summary": "The atom-free test shows the quoted noise reduction."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "the system remains within the linear-response regime, as shown in Fig. S3",
+      "location": "Supp. II, p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3, Eqs. 3–4",
+        "C-008"
+      ],
+      "summary": "The figure offered shows a quantity that depends on exposure time although it is defined to be independent of it."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "atomic motion is negligible",
+      "location": "Supp. II, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supp. II, Fig. S4"
+      ],
+      "summary": "Displacement during the pulse is small compared with the cloud."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The scattering intensity Isc is proportional to the structure factor S(q)",
+      "location": "§III, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Textbook relation for intensity."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the scattered field can be expressed as Esc = √Isc in the forward scattering, yielding Esc ∝ √(1 + N g̃(2))",
+      "location": "§III, p. 3, Eq. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Eqs. 2–3",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "The interference term depends on the mean field, not on the square root of the scattered intensity."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This contrast is proportional to the scattering field per atom",
+      "location": "§III, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [],
+      "summary": "Follows from the definition."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "C = (Apeak − Adip)/2 ∝ √(1/N + g̃(2))",
+      "location": "Eq. 4, p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Eqs. 2–4",
+        "C-001"
+      ],
+      "summary": "Rests on Eq. 2, which does not describe the homodyne term."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the simulation is less sensitive to the wavefront at the atomic plane, and the uniform and Bessel beams yield similar results",
+      "location": "§III, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown by Fig. S6."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "limq→0 S(q) ≈ 1 + Dtot /8",
+      "location": "§III, p. 4; Eq. S4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. S3–S4",
+        "C-003",
+        "C-006"
+      ],
+      "summary": "Valid for a thermal gas, but applied below Tc."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The extracted scattering signal (circles) oscillates with angle due to phase modulation from the incident Bessel beam.",
+      "location": "Fig. 2 caption",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plausible and consistent with Fig. 2."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The contrast C increases with decreasing temperature",
+      "location": "§III, p. 3, Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Directly shown with error bars."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the enhancement increases rapidly and becomes almost saturated when T /Tc approaches 0.6, where the condensate fraction is approximately 80%",
+      "location": "§III, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "Consistent with Figs. 3 and S2."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "For thermal atoms T > Tc , C is small which is mainly attributed by the density effect and weak enhancement.",
+      "location": "Fig. 3 caption",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S6",
+        "C-001"
+      ],
+      "summary": "The density part holds; no weak enhancement is visible in the data or model."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The measurement agrees with a theoretical simulation (dashed line) based on the experimental parameters and accounting for the effect of the atomic density profile.",
+      "location": "Fig. 3 caption; §I",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Supp. III, Figs. 3 and S6",
+        "C-003"
+      ],
+      "summary": "The curve is fitted in two steps and misses the points just below Tc."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "in both the thermal regime and the vicinity of the BEC transition, C2 exhibits a linear dependence on the total phase-space density",
+      "location": "§III, p. 4; Fig. 3 inset",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 3 and inset",
+        "paper: §III"
+      ],
+      "summary": "An approximately linear trend with estimated phase-space density holds; the inset's proportional scaling misses the thermal points and mostly reflects atom number."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The inset of Fig. 3 shows the squared contrast, which quantifies the enhancement of photon scattering and probes the normalized structure factor S(q)/N",
+      "location": "§III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Eq. 4",
+        "C-001"
+      ],
+      "summary": "The signal does not contain the incoherent part that S(q) − S_d describes."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Both the measured contrast and effective optical depth exhibit similar trends in the enhancement and suppression of light scattering",
+      "location": "abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "The two plots have the same overall shape."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "resulting in an effective OD close to zero and indicating negligible enhancement of the effective scattering cross section",
+      "location": "§III, p. 4 (thermal atoms)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "True of the background-subtracted quantity."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the increasing thermal de Broglie wavelength leads to greater spatial overlap of the atomic wavefunctions, giving rise to enhanced bosonic scattering",
+      "location": "§III, p. 4 (effective OD)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 5, Figs. 4 and S4",
+        "C-002",
+        "C-008"
+      ],
+      "summary": "Lensing by a cloud with a phase shift of a few radians is not excluded."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We observe enhanced scattering due to bosonic stimulation",
+      "location": "abstract; §IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "A-04",
+        "B-04"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4, S6",
+        "paper: Eqs. 2–5",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The signals are explained by mean-density optics and do not isolate stimulated scattering."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "[enhanced scattering due to bosonic stimulation] and its suppression by repulsive atomic interactions",
+      "location": "abstract; §IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4, S6",
+        "C-003"
+      ],
+      "summary": "Saturation does not identify interaction suppression, and the signal is not sensitive to the correlations."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "As T → 0, scattering is reduced as q → 0 but is nonzero as a consequence of the fluctuation-dissipation theorem",
+      "location": "§III, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "Correct at finite T, not in the T → 0 limit itself."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "forward scattering at small momentum transfers remains largely unexplored",
+      "location": "§I, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-007"
+      ],
+      "summary": "Small-momentum light scattering has prior work."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Our findings establish new opportunities for using forward scattering to probe correlations and characterize the properties of quantum many-body systems.",
+      "location": "abstract; §IV",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-04"
+      ],
+      "depends_on": [
+        "A-04",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Eqs. 2–4",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "The demonstrated signal does not access correlations."
+    }
+  ]
+}
