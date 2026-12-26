@@ -1,0 +1,833 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The mode lies below the substrate sound cone defined by surface and bulk acoustic waves (SAW and BAW), so it cannot phase-match to any propagating substrate mode",
+      "location": "Sec. II",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b",
+        "paper: App. J, Fig. 16c"
+      ],
+      "summary": "Holds for the periodic-structure Bloch mode; the finite cavity has low-k components that radiate, as App. J says."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Across a wide range of initial conditions the optimization returns high-Qi modes, indicating that radiation loss does not limit the release-free architecture",
+      "location": "Sec. II",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 16a",
+        "paper: App. J"
+      ],
+      "summary": "Simulated ideal cavities reach radiation Q about 1e5; no optimisation runs are shown and the statement does not cover fabricated devices."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "simulate an external feedline coupling rate γc/(2π) up to 67 kHz – equivalent to gem/(2π) = 63 MHz if coupled to a 10 fF microwave resonator",
+      "location": "Sec. II",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II",
+        "paper: App. E, App. F",
+        "paper: Table I"
+      ],
+      "summary": "The App. F formula with 10 fF plus the 3.3 fF IDT capacitance gives 63 MHz."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "A longer cavity raises the electrical participation and thus gem, and permits a more gradual defect-to-mirror transition that lowers radiation loss, but it also lowers fabrication yield and crowds the mechanical spectrum",
+      "location": "Sec. II",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. J, Fig. 16"
+      ],
+      "summary": "App. J shows the simulated trends and a fractured coupon; yield and mode density are argued, not counted."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Its high kinetic inductance yields a characteristic impedance Zµ,tot = 2200 Ω in a 133 µm footprint, with a low capacitance Cµ,tot = 13.4 fF",
+      "location": "Sec. III, App. E",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. E, Table I"
+      ],
+      "summary": "sqrt(64.2 nH/13.4 fF) = 2.19 kΩ and 1/(2π sqrt(LC)) = 5.43 GHz agree with App. E; these are model values."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we measure a mechanical frequency covering a range of 1 GHz for fundamental modes of the LNOS EMC",
+      "location": "Sec. IV, Fig. 3d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d"
+      ],
+      "summary": "The Fig. 3d frequency scale spans about 4.1 to 5.3 GHz."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We measure coupling rates of γc/(2π) = 39.0 ± 13.9 for LNOS EMCs and γc/(2π) = 96.3 ± 30.5 for LiSa EMCs, with maximum measured values of γc,max/(2π) = 72.6 kHz and γc,max/(2π) = 198 kHz",
+      "location": "Sec. IV",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Sec. V"
+      ],
+      "summary": "Valid as fit values in one setup; absolute values carry the unexplained factor of 2 to 4 seen between setups, and N is not given."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "These results confirm the strong coupling we simulate in sec. II for LNOS devices",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. II",
+        "paper: Sec. IV"
+      ],
+      "summary": "Measured mean 39 kHz and maximum 73 kHz against a simulated 'up to 67 kHz' agree in order of magnitude only, with uncalibrated values."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "we find mean internal quality factors for LNOS (LiSa) EMC 384±104 (387±88), demonstrating comparable room temperature losses in the two substrate platforms",
+      "location": "Sec. IV",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d,e"
+      ],
+      "summary": "The maps show the stated range and the means agree within their spread."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the highest internal quality factors we observe at room temperature are of Qi = 810 (Qi = 690) for LNOS (LiSa) EMCs",
+      "location": "Sec. IV; App. G; VII",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d,e",
+        "paper: App. H"
+      ],
+      "summary": "No figure or table holds the 810 or 690 device; the Fig. 3 colour scales end near 540."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "There is no clear dependence of the quality factor on geometry changes in the fundamental LNOS mode (Inset in Fig. 3b), suggesting that radiation loss is negligible compared to material loss",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d",
+        "paper: Fig. 4d,e"
+      ],
+      "summary": "The rise of Q to about 1e4 on cooling shows radiation Q is well above 400 for the cooled devices; the pointer to the Fig. 3b inset is wrong (it is Fig. 3d)."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "we expect room-temperature quality factors of Qi = 400 − 800, although the precise value depends on device design and fabrication details (App. G) [28, 29]. The measured loss rates therefore agree well with expected material loss",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. G"
+      ],
+      "summary": "Benchmarks in the paper range from 300 to 940, so agreement is only to a factor of about two."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We find that the cold mechanical resonance frequencies are blue-shifted by 50-100 MHz compared to room temperature measurements",
+      "location": "Sec. V",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. H, Fig. 14a",
+        "C-007"
+      ],
+      "summary": "Fig. 14 gives about 60 MHz; the Fig. 3b and 4b LNOS resonances differ by about 110 MHz, if they are the same device, which is not stated."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "We characterize the EMCs at different powers and find both LiSa and LNOS EMC reaching Qi = 10^4 at high average phonon occupation nph",
+      "location": "Sec. V, Fig. 4d,e",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d,e"
+      ],
+      "summary": "Fig. 4d,e reach 1.02e4 and 1.00e4 at the highest drive; one selected mode per substrate."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "our lithium niobate phononic crystals reach quality factors above 10^4 at millikelvin temperature on both silicon and sapphire substrates",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d,e",
+        "paper: Sec. V",
+        "paper: Table II"
+      ],
+      "summary": "LNOS reaches 1.02e4 but the highest sapphire point is 9.98e3: about 1e4 at high drive, not above it on both substrates."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "we observe time-dependent fluctuations in the resonator response that limit accuracy of the model fit at low powers",
+      "location": "Sec. V, App. G, Fig. 13",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 13",
+        "C-005"
+      ],
+      "summary": "Fig. 13 shows telegraph switching at below one phonon; TLS as the cause agrees with prior work."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "γc/(2π) increasing from 54 kHz (119 kHz) to 117 kHz (509 kHz) for the LNOS (LiSa) devices in Fig. 4",
+      "location": "Sec. V",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b,c"
+      ],
+      "summary": "The LNOS inset (dip −6.1 dB, width about 0.64 MHz) implies γc near 160 to 170 kHz, not 117 kHz; LiSa agrees within reading error."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "we attribute the increased coupling to a difference in the microwave environment between the dilution refrigerator compared to the room-temperature measurement setup",
+      "location": "Sec. V, App. H",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 14c"
+      ],
+      "summary": "Fig. 14c excludes a sharp transition, but no measurement or model of the two environments tests the attribution."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The increased ratio γc/γ results in a strong signal, enabling measurement and operation close to critical coupling",
+      "location": "Sec. V",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "The LiSa dip of about −25 dB shows near-critical coupling; LNOS remains undercoupled."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "From literature we expect material loss to limit internal quality factor to Qmat ≈ 5 · 10^4 at low phonon numbers and Qmat ≈ 2 · 10^5 at high phonon numbers (App. G)",
+      "location": "Sec. V",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. G",
+        "C-002",
+        "C-006"
+      ],
+      "summary": "App. G derives neither number; its own low-power benchmarks are near 1e4, not 5e4, and it names metal loss as a limit."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Our devices are therefore likely limited by radiation loss, either from design or fabrication disorder",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-08"
+      ],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Sec. VII",
+        "paper: App. G",
+        "C-002"
+      ],
+      "summary": "Elimination rests on unsourced material limits; non-saturable electrode or surface loss is not excluded by any control."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "Over the measured temperature range, the external coupling rate γc exhibits a weak temperature dependence",
+      "location": "App. H, Fig. 14c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 14"
+      ],
+      "summary": "Fig. 14c stays between about 200 and 300 kHz from 4 to 100 K on a log axis."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Here, we demonstrate a release-free phononic crystal cavity strongly coupled to a high-impedance microwave resonator",
+      "location": "Abstract; VI, Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "A clear avoided crossing, about twelve linewidths wide, in Fig. 5."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "with an electromechanical coupling rate gem/(2π) ≈ 30 MHz",
+      "location": "Abstract; VI",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Reviewer digitisation and two-mode fit of Fig. 5 gives 30.6 MHz (rms 0.55 MHz)."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "that exceeds both the mechanical and microwave loss rates",
+      "location": "Abstract; VI",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VI",
+        "paper: Table I"
+      ],
+      "summary": "κ/2π = 4.8 MHz and γ/2π = 4.3 MHz from the quoted Q, against g/2π = 30 MHz."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "leading to a cooperativity up to C ≈ 180 on resonance",
+      "location": "Abstract; VI",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Sec. VI"
+      ],
+      "summary": "4 × 30²/(4.8 × 4.3) = 174 to 180; one device, no uncertainty."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This value is in close agreement with the value predicted from the circuit model and independently characterized reference EMCs, confirming the consistency of the fitted electromechanical coupling strength",
+      "location": "App. F",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "C-06"
+      ],
+      "basis": [
+        "paper: App. F",
+        "paper: Sec. V"
+      ],
+      "summary": "The arithmetic gives 33 MHz, but from an unshown, uncalibrated room-temperature γc of a kind the paper finds changes two- to four-fold between setups."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "we fit the transmission at every current to (App. F) S21(ω) = 1 − |κc| / (κ + 2i(ω − ωµ) + 2g²em/(γ + 2i(ω − ωm)))",
+      "location": "Sec. VI; App. F",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. F",
+        "paper: Fig. 5"
+      ],
+      "summary": "Solving the paper's own equations of motion gives 4g², not 2g²; as printed, g = 30 MHz would give a 42 MHz splitting, not the 60 MHz of Fig. 5."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Dotted lines mark the simulated bare microwave (red) and mechanical (green) resonance frequencies",
+      "location": "Fig. 5 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12 caption",
+        "paper: App. E",
+        "paper: Table I"
+      ],
+      "summary": "The lines match the fitted bare frequencies, not App. E's 5.44 GHz simulation; 'simulated' is used loosely, as in Fig. 12."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "its internal quality factor falls to Qµ,i = 1200, from Qµ,i = 75000 for bare high-impedance resonators on the same chip",
+      "location": "Sec. VII",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VII"
+      ],
+      "summary": "No bare-resonator measurement is shown."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "We hypothesize several contributions: a background of parasitic EMC modes that each open a decay channel into the resonator (App. E)",
+      "location": "Sec. VII",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. E, Fig. 11d"
+      ],
+      "summary": "Simulation shows the channel can exist, with an assumed material loss that is not stated; not isolated experimentally."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "a Purcell-like decay κµ,p = γm g²em/Δ² induced by the strong coupling to the main mechanical mode",
+      "location": "Sec. VII",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. F",
+        "paper: Sec. VII"
+      ],
+      "summary": "The main-mode coupling is already in the fit, so it is not part of the bare Qµ,i; no estimate is given."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "and a more disordered superconducting film from the extended fabrication process. The last raises microwave loss but also the kinetic inductance",
+      "location": "Sec. VII",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VII"
+      ],
+      "summary": "No film measurement or comparison of kinetic inductance is shown."
+    },
+    {
+      "id": "D-12",
+      "group": "D",
+      "text": "trimming the electrodes should remove most of it while leaving the coupling intact (App. J)",
+      "location": "Sec. VI",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. J, Fig. 16a"
+      ],
+      "summary": "App. J simulates saturation of γc with electrode periods, not the microwave loss of a trimmed device."
+    },
+    {
+      "id": "D-13",
+      "group": "D",
+      "text": "scaling from the highest external coupling rates γc/(2π) = 198 kHz measured on sapphire projects gem/(2π) above 100 MHz for this architecture",
+      "location": "Sec. VI, VII",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: App. F"
+      ],
+      "summary": "The arithmetic gives 108 MHz, but from an uncalibrated sapphire value and a silicon-chip capacitance."
+    },
+    {
+      "id": "D-14",
+      "group": "D",
+      "text": "Lg 0.2 nH σg 1.9 sq",
+      "location": "Table I",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I",
+        "paper: Fig. 11c"
+      ],
+      "summary": "64 nH with a sheet inductance of order 40 pH per square needs about 1.6e3 squares, not 1.9."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Release-free phononic crystals have emerged as a way to address this challenge – but had yet to be shown compatible with strong electromechanical interactions",
+      "location": "Abstract; VI",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-010",
+        "C-011"
+      ],
+      "summary": "No earlier release-free wavelength-scale crystal cavity with strong coupling was found; release-free SAW Bragg cavities did reach it."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The silicon-optimized geometry transfers to sapphire with comparable coupling and quality factors",
+      "location": "Sec. VII",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Table II"
+      ],
+      "summary": "Q is comparable and γc is higher on sapphire; no electromechanical gem was measured on sapphire."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "a wide sweep of defect geometries consistently yields a well-confined mode – so release-free phononic crystals remain compatible with state-transfer operations between microwave photons and phonons",
+      "location": "Sec. VII",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Fig. 3d,e",
+        "paper: Sec. VI, Fig. 5"
+      ],
+      "summary": "The room-temperature sweep cannot show confinement; compatibility with state transfer stands on the one strongly coupled device."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Our results establish release-free phononic crystals as compact, scalable interfaces between microwaves and gigahertz sound",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: App. C",
+        "paper: App. J"
+      ],
+      "summary": "Compact is shown; scalability rests on one coupled device, an undiscussed Qm of 1200 and transfer printing with fractures and offsets."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The present devices are limited by imperfections rather than design",
+      "location": "Sec. VII",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-09"
+      ],
+      "depends_on": [
+        "C-09"
+      ],
+      "basis": [
+        "paper: Sec. V, VII",
+        "C-002"
+      ],
+      "summary": "Follows from C-09 and simulated ideal radiation Q; material and electrode loss of the design itself are not excluded."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "LNOS EMC (This work) NS-PC 4.7 72.6 kHz 30 MHz 10^4 7.0 × 10^3 2026",
+      "location": "App. G, Table II",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Fig. 4b",
+        "paper: Table I"
+      ],
+      "summary": "The values hold as platform figures, not for one device: room-temperature maximum γc, cryogenic Qi from a 4.94 GHz device, gem from a 5.2 GHz one."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "larger devices with higher IDT capacitance and the favorable low-frequency losses of aluminum and lithium niobate [30, 35] open a route to critical coupling at room temperature",
+      "location": "Sec. VII",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VII"
+      ],
+      "summary": "An outlook with no estimate of γc against γi at any lower frequency."
+    }
+  ]
+}
