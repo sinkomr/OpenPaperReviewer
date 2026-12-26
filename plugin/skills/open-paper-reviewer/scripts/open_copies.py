@@ -29,6 +29,7 @@ import importlib.util
 import json
 import re
 import sys
+import urllib.error
 import urllib.parse
 from pathlib import Path
 
@@ -191,7 +192,12 @@ def get_pdf(identifier, folder, timeout):
     except verify.LOOKUP_ERRORS:
         data = None
     if not (data or b"").startswith(b"%PDF"):
-        data = verify.paced("arxiv", verify.ARXIV_PAUSE, lambda: verify.fetch(f"https://arxiv.org/pdf/{arxiv_id}{version}", timeout))
+        try:
+            data = verify.paced("arxiv", verify.ARXIV_PAUSE, lambda: verify.fetch(f"https://arxiv.org/pdf/{arxiv_id}{version}", timeout))
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404 and version:
+                raise ValueError(f"arXiv has no {arxiv_id}{version}; leave the version off to get the newest one") from exc
+            raise
         source, saved_version = "arxiv.org", version
         if not data.startswith(b"%PDF"):
             raise ValueError("arxiv.org did not return a PDF")

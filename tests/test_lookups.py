@@ -207,6 +207,11 @@ class OpenCopies(LookupCase):
                     path, _ = self.copies.get_pdf(identifier, Path(tmp), 1)
                     self.assertEqual((path.name, path.read_bytes()), (name, content))
 
+    def test_a_wrong_version_is_explained(self):
+        self.use()
+        with tempfile.TemporaryDirectory() as tmp, self.assertRaisesRegex(ValueError, "leave the version off"):
+            self.copies.get_pdf("2001.00001v7", Path(tmp), 1)
+
     def test_pdf_refuses_what_is_not_an_identifier_or_not_a_pdf(self):
         self.use(files={"https://arxiv.org/pdf/2001.00009v1": b"<html>"})
         with tempfile.TemporaryDirectory() as tmp:
