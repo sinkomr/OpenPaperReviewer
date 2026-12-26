@@ -1,0 +1,759 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Both as-purchased films consist of a 200-nm Au/210-nm YBCO/10-nm CeO2/r-plane sapphire stack and have Tc ≈ 87 K and residual resistivity ratios ∼ 3.",
+      "location": "Sec. II, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "Vendor specification of commercial films; nothing in the paper conflicts with it."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Here Qc is a complex number to account for the impedance mismatch to prevent overestimating the extracted Qi [25].",
+      "location": "Sec. II, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1",
+        "C-009"
+      ],
+      "summary": "Complex coupling Q is the standard treatment of asymmetric resonances."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The extracted zero-temperature penetration depths are λab(0) = 232±6 nm for chip 1 and λab(0) = 160 ± 9 nm for chip 2.",
+      "location": "Sec. III, p. 4; Fig. A1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. A, Fig. A1"
+      ],
+      "summary": "The quoted errors are resonator-to-resonator scatter and omit the simulation systematics, which dominate the absolute value."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "despite the different geometries, our approach is able to find a global λab (0) across each chip",
+      "location": "App. A, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: App. A, Fig. A1"
+      ],
+      "summary": "Within each chip the five values agree to a few per cent although two gap widths are used."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "which is dominated by the growth method of the respective film.",
+      "location": "App. A, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. II, App. A"
+      ],
+      "summary": "One chip per film type cannot separate growth chemistry from film-to-film or processing variation."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The resonators exhibit internal quality factors Qi in the range of 4×103to 104at 70 mK",
+      "location": "Abstract; Sec. II",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table A1, Fig. 2(c)"
+      ],
+      "summary": "Table A1 base values span 4765 to 9996 and match the first points of Fig. 2(c)."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "which increase to a maximum of approximately 8 × 103to 1.2 × 104 near 6 K.",
+      "location": "Abstract; Sec. II, p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table A1, Fig. 2(c), Sec. V"
+      ],
+      "summary": "Table A1 and Fig. 2(c) give maxima of 6.8×10³ to 1.66×10⁴ at about 6 to 8 K, not 8×10³ to 1.2×10⁴ near 6 K."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "consistent with devices fabricated with similar films [19, 21, 22].",
+      "location": "Sec. II, p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "C-006",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "The three cited works report Q of similar order, but at 2 to 24 K, not at 70 mK."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the loss exhibits no observable microwave-power dependence.",
+      "location": "Abstract; Sec. II; Fig. 2(a)",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "Chip 1 is flat to within a few per cent, but several chip 2 resonators change Qi by 10 to 20 per cent, far beyond the error bars."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "This indicates that the microwave loss of YBCO samples are likely not dominated by TLS loss in spite of a 10 nm thick CeO2 buffer layer.",
+      "location": "Sec. II, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "The power-independent part of the loss is much larger than any part that changes with drive."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "At low temperatures, both Qi and the fractional shift of the resonance frequency ∆fr/fr increases with temperature",
+      "location": "Abstract; Figs. 2(b,c)",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2(b,c)"
+      ],
+      "summary": "All ten resonators show both rises."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "neither response saturates on the temperature scale set by the resonator frequency",
+      "location": "Abstract; Figs. 3(b), 4(b)",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Figs. 2(b,c), 3(b), 4(b)"
+      ],
+      "summary": "hf/k is about 0.2 to 0.3 K and both responses keep rising to about 6 K."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "it fails to reproduce the low-T features.",
+      "location": "Sec. III, p. 4; Fig. 3(b)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "C-001"
+      ],
+      "summary": "The TLS curve misses the data systematically, and an independent refit with free amplitude does so too."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "For a TLS bath large enough to produce the observed upturn, the accompanying minimum near 100 mK would be clearly resolved in our data.",
+      "location": "Sec. III, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eq. 2, Fig. 3(b)"
+      ],
+      "summary": "Eq. 2 has a minimum near 0.1 K whose depth exceeds the point-to-point scatter."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "their low-temperature trend extends considerably beyond the temperature scale of hfr/kB expected from a TLS bath.",
+      "location": "Sec. VI, p. 5 (also Sec. I)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Eq. 2, Fig. 3",
+        "C-001"
+      ],
+      "summary": "For the frequency shift this is wrong: the paper's own Eq. 2 keeps rising as ln T far above hf/k."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "We show that low-temperature frequency upturn may be better described by an additional paramagnetic response",
+      "location": "Abstract; Sec. III; Fig. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3, Table A1"
+      ],
+      "summary": "The added Curie-Weiss-shaped term fits far better than the TLS form on the resonator shown."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The fits yield β = 2.07 ± 0.06 for chip 1 and β = 2.26 ± 0.04 for chip 2",
+      "location": "Sec. III, p. 4; Table A1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Table A1",
+        "C-006",
+        "C-013"
+      ],
+      "summary": "The means of the tabulated values are 2.08 and 2.26."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We show that the low temperature ∆fr/fr is consistent with a paramagnetic response from dilute magnetic moments or Andreev bound states in the YBCO film [14, 16]",
+      "location": "Sec. VI, p. 5; Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Table A1, Eq. 6",
+        "C-002"
+      ],
+      "summary": "An extra paramagnetic-shaped term fits, but the fitted size excludes dilute moments and the bound-state form is not tested."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "regard the paramagnetic fit as phenomenologically consistent with contributions from either localized magnetic moments",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Table A1, Eq. 6",
+        "C-002"
+      ],
+      "summary": "The fitted c ≈ 0.45 to 1.5 K needs of order 10 to 30 spin-1/2 moments per unit cell, which is not physical."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We therefore do not introduce a separate Andreev bound state fit and instead regard the paramagnetic fit as phenomenologically consistent with contributions from either localized magnetic moments or surface Andreev bound states.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Table A1, Fig. 3(b)",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "A cut-off 1/T term can fit if broadened by several kelvin, but no bound-state expression or broadening scale is tested; the paper says the origins are not distinguished."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "which cancels out the µr dependence.",
+      "location": "Sec. V, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 6"
+      ],
+      "summary": "√µ λ coth(d√µ/λ) tends to λ²/d for d ≪ λ."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "the microwave drive used in the present measurements is many orders of magnitude weaker than the power scale reported to suppress the Andreev bound state response [14, 35].",
+      "location": "Sec. V, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "C-002",
+        "C-005"
+      ],
+      "summary": "The drive is indeed weak, but the cited works give no microwave power at which the bound-state response is suppressed."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "substitution of nonmagnetic ions such as lithium and zinc on Cu sites can induce local magnetic moments that are detectable by nuclear magnetic resonance [15, 32–34].",
+      "location": "Sec. III, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-010",
+        "C-015"
+      ],
+      "summary": "Established NMR result, confirmed from the abstracts of two cited works."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the resulting Qi fit increases and then begins to saturate within the temperature scale of hfr/kB, while the measured Qi continues to increase until ∼ 6 K.",
+      "location": "Sec. IV, p. 5; Fig. 4(b)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Eq. 10, Fig. 4(b)"
+      ],
+      "summary": "The plotted TLS curve includes a constant loss that is not in Eq. 10; Eq. 10 alone rises linearly with T instead of saturating."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the low-temperature loss follows an approximately logarithmic temperature dependence",
+      "location": "Abstract; Sec. IV; Table A1",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(c), Fig. 4(b), Table A1"
+      ],
+      "summary": "All ten resonators follow a logarithm in Qi or in 1/Qi to within a few per cent below 5 K."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Temperature dependence of Qi of a representative resonator at low temperature fitted to Eq. 10 and 11.",
+      "location": "Fig. 4(b) caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 4(b), Eqs. 10, 11, Table A1"
+      ],
+      "summary": "The solid curve is a logarithmic fit of 1/Qi, not Eq. 11, and the dashed curve has a constant term absent from Eq. 10."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "σ1 falls in the range of 106 S/m and increases with temperature, consistent with previous observations [18, 27, 36].",
+      "location": "Sec. IV, p. 4; Fig. 4(a)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Figs. 2(c), 4(a)"
+      ],
+      "summary": "Order of magnitude holds as an effective value, but all loss is assigned to quasiparticles although a non-thermal channel is evidently present."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "previous studies have reported τ in the range of 1 ps for YBCO [18, 36]. This results in ωτ ≪ 1",
+      "location": "Sec. IV, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "Hosseini et al. report about 20 ps below 20 K in pure crystals, giving ωτ near 0.6 at 5 GHz."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Kondo scattering [37], which has been observed in cuprates with heavy impurities [38–40].",
+      "location": "Sec. IV, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-014",
+        "C-016",
+        "C-017"
+      ],
+      "summary": "The cited works concern electron-irradiation defects and underdoped electron-doped films, not heavy impurities."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "We therefore conclude that Kondo scattering is likely not responsible for the observed logarithmic trend.",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05"
+      ],
+      "basis": [
+        "paper: Eqs. 7, 8"
+      ],
+      "summary": "With ωτ below 1, Q scales as 1/τ, so a Kondo rise of scattering on cooling gives the opposite sign."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "is not captured by existing models of either TLS loss or quasiparticle dissipation in d-wave superconductors.",
+      "location": "Sec. I, p. 1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "No d-wave quasiparticle loss model is calculated or fitted to the low-temperature data."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "it is plausible that it is related to the same low-temperature degrees of freedom responsible for the paramagnetic frequency shift.",
+      "location": "Sec. V, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. V"
+      ],
+      "summary": "Only a shared temperature range is offered."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Although the model describes the high-T behavior well",
+      "location": "Sec. III, p. 4; Fig. 3(a)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a), Table A1"
+      ],
+      "summary": "The kinetic-inductance model with a near-quadratic λ(T) follows the data to 40 K."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The high temperature response is consistent with the temperature dependence of λab and τ expected from d-wave superconductors [13, 18, 27].",
+      "location": "Sec. VI, p. 5 (also Sec. I); judged for τ",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Sec. IV, Fig. 4(a)"
+      ],
+      "summary": "No scattering time is extracted and no model of τ(T) is compared with the high-temperature loss."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "the resonators reach maximum internal quality factors of approximately 7 × 103to 1.7 × 104 near 6 to 8 K.",
+      "location": "Sec. V, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table A1, Fig. 2(c)"
+      ],
+      "summary": "Matches Table A1 (6831 to 16564) and Fig. 2(c)."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "These measurements establish the millikelvin performance of patterned YBCO resonators",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2, Table A1",
+        "C-011"
+      ],
+      "summary": "Ten resonators on two films give a consistent millikelvin picture; an earlier 20 mK YBCO study is not cited."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "their low-temperature response cannot be understood within the conventional TLS framework alone.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "C-01",
+        "C-02",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Figs. 3(b), 4(b)"
+      ],
+      "summary": "The frequency line shape and the loss rise to 6 K are both incompatible with a standard resonant TLS bath."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "microwave response from unconventional superconducting films may mimic signatures commonly associated with TLS.",
+      "location": "Sec. VI, p. 5",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-05"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4"
+      ],
+      "summary": "Both observables rise at low T as TLS would, while other features disagree with TLS."
+    }
+  ]
+}
