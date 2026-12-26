@@ -41,7 +41,7 @@ What stands is rough power-law growth; the exponent 1/3 does not. Fig. 7(b), the
 
 ![Fig. 7(b) with a true one-third line added](figures/fig7b_slope.png)
 
-*The red line is the paper's; the blue line, added here, has slope exactly 1/3 and passes near the 1 s point. From Fig. 7(b) of Shimokawa et al., arXiv:2612.09429v1, CC BY-NC-ND 4.0; cropped, with the blue line added for comment.*
+*The red line is the paper's; the blue line, added here, has slope 1/3 on the calibration from the tick labels and passes near the 1 s point. From Fig. 7(b) of Shimokawa et al., arXiv:2612.09429v1, CC BY-NC-ND 4.0; cropped, with the blue line added for comment.*
 
 #### I-2: Fit lines, marked offsets and fit windows do not agree (C-01, C-02)
 
