@@ -1,0 +1,754 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "At microwave frequencies, the normal state contribution is suppressed by a factor of ω 2 τn2 /(1 + ω 2 τn2 ) ≈ 10−7 relative to that of the superconducting condensate.",
+      "location": "Theoretical Framework, p. 2, Eq. (2)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2)",
+        "C-001"
+      ],
+      "summary": "At 5 GHz the factor in Eq. (2) is that small if τn is about 10 fs."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Consequently, supercurrents and magnetic fields permeate the entire film volume.",
+      "location": "Discussion, p. 6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6, λab and d",
+        "paper: p. 6, w = 18 mm on p. 4",
+        "C-002"
+      ],
+      "summary": "Uniform through the thickness, but a 3 µm Pearl length on an 18 mm film means strong lateral screening."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Instead, the motion of these localized magnetic flux tubes generates a longitudinal phase-slip electric field parallel to the bias current [25].",
+      "location": "Transport Signature, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "C-003"
+      ],
+      "summary": "Flux-flow voltage is longitudinal, but the mixed state also has a Hall component and no data are shown."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Therefore, once the radiation-induced optomagnetic field crosses the threshold for vortex entry (Bc1 ), the measured Hall voltage decays rapidly toward zero, even as the total local magnetization of the film remains large [26].",
+      "location": "Transport Signature, p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "C-004"
+      ],
+      "summary": "The quench rests on an unread citation and a missing supplement; the main text gives no estimate."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "To overcome these challenges, we designed a novel, low-noise homodyne transport apparatus to isolate the genuine helicity-dependent response.",
+      "location": "Introduction, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2A",
+        "paper: Methods p. 8"
+      ],
+      "summary": "Helicity is modulated, but a power-independent signal dominates and no bias-reversal or zero-bias test isolates a Hall response."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Modulating the induced magnetic field at an intermediate frequency enables a non-zero Hall voltage measurement",
+      "location": "Transport Signature, p. 4",
+      "type": "method",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (3), p. 3-4",
+        "C-011"
+      ],
+      "summary": "Nothing shows that ohmic contacts can read a Hall voltage in the condensed state, and established contact theory says they cannot in the Meissner state."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "ruling out parasitic contributions from microwave rectification or bolometric heating.",
+      "location": "Observation, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Methods p. 8",
+        "paper: Fig. 2A"
+      ],
+      "summary": "On-off drive shows no power trend from one port; the two-port switching is untested and the control has a non-zero signal of its own."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "exhibits no power-dependent counterpart under linearly polarized excitation.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2A"
+      ],
+      "summary": "No significant trend, but the control shows excursions comparable to the claimed effect and cannot exclude one."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Data points in (A and B) correspond to the means of block-averaged time-series data taken across statistically independent segmentation periods; error bars represent the standard error of the mean (SEM).",
+      "location": "Fig. 2 caption, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods p. 8",
+        "paper: Fig. 2A, 2B"
+      ],
+      "summary": "Fig. 2B omits the baseline error, and the Fig. 2A bars are smaller than the stated preamplifier noise implies."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "sweeping the incident microwave power from −4.5 to −2 dBm reveals a robust, monotonic change in the measured lock-in signal magnitude, establishing a clear trend well outside the standard error of the mean (SEM) of the data (Fig. 2A).",
+      "location": "Observation, p. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2A"
+      ],
+      "summary": "The six points fall monotonically, but only at about 2σ, not well outside the SEM."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "This signal scales in strict accordance with the steady-state magnetization predicted by equation (1).",
+      "location": "Observation, p. 4",
+      "type": "comparison",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2A, 2B",
+        "paper: Eq. (1)"
+      ],
+      "summary": "The measured magnitude falls with power; a rising Hall voltage appears only after an unexplained sign-changing subtraction."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "While the experimental and simulated trends exhibit excellent qualitative agreement (Fig. 2B), the measured Hall voltage exceeds bare two-fluid calculations by a factor of 29.2.",
+      "location": "Observation, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2B and caption"
+      ],
+      "summary": "Both rise within large errors, but the data are baseline-subtracted and the simulation is not, so the plot is not a like-for-like test."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the baseline-referenced signals from −3.5 dBm to −2 dBm possess lower standard error of the mean (SEM) boundaries that remain clearly separated from the upper statistical bound of the −4.5 dBm baseline.",
+      "location": "Observation, p. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2A, 2B"
+      ],
+      "summary": "The intervals barely miss each other; no single point exceeds 2σ on the difference."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "This distinct separation confirms that the low-power signal represents a genuine field-induced transport phenomenon rather than stochastic noise.",
+      "location": "Observation, p. 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 2A, 2B"
+      ],
+      "summary": "Below 2σ, comparable to excursions in the null series, and no test ties it to a magnetic field."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The optomagnetic response emerges exclusively below Tc , vanishes in the normal state",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 2A"
+      ],
+      "summary": "Two temperatures, no Tc, and the difference between them does not depend on power."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "This extinction agrees quantitatively with equation (2), which dictates a 10−7 suppression of the gyration coefficient due to rapid carrier scattering once the dissipationless condensate is destroyed.",
+      "location": "Observation, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 2A",
+        "paper: Eq. (2)"
+      ],
+      "summary": "A null at 0.07 nV cannot test a seven-order suppression."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "We report the first experimental observation of a steady-state, microwave-driven inverse Faraday effect in a high-temperature superconductor.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-02",
+        "C-05",
+        "C-06"
+      ],
+      "depends_on": [
+        "B-02",
+        "C-02",
+        "C-05",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 2A, 2B"
+      ],
+      "summary": "The data do not identify an inverse Faraday signal."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "This corresponds to a local electric field enhancement factor of β = 5.40",
+      "location": "Observation, p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 2B, 2C and captions"
+      ],
+      "summary": "The fit compares subtracted data with an unsubtracted model and has no uncertainty; consistent refits allow β² from near 29 to well above 100."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "This enhancement is primarily attributed to strong geometric field concentration effects inherent to high-aspect-ratio thin films (d = 300 nm, w = 18 mm) under a long-wavelength microwave drive (λ = 6 cm) [27]",
+      "location": "Observation, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 4, Fig. 2 caption",
+        "C-005"
+      ],
+      "summary": "No field calculation is shown and the cited work is about static magnetization."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The effective optomagnetic conversion reaches 1.75 T/(W cm−2 )",
+      "location": "Abstract; p. 6",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: p. 6",
+        "paper: Fig. 2C"
+      ],
+      "summary": "No field was measured; the value divides an assumed threshold field by a free-space intensity."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Factoring out the local geometric intensity enhancement (β 2 = 29.2) isolates an intrinsic material gyration coefficient of γ(ω) = 59.9 mT/(W/cm2 )",
+      "location": "Vortex Breakdown, p. 6",
+      "type": "quantity",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-01",
+        "D-03"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 6"
+      ],
+      "summary": "Quotient of two unestablished numbers."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "surpassing optical benchmarks by several orders of magnitude.",
+      "location": "Abstract; p. 6",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-03"
+      ],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 6",
+        "C-006"
+      ],
+      "summary": "No numbers, a simulation as benchmark, and an unmeasured value being compared."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Above −1 dBm, the data points lose their coherent power dependence and cluster around zero within statistical error, indicating a return to a noise-dominated regime (Fig. 2B).",
+      "location": "Vortex Breakdown, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2A, 2B"
+      ],
+      "summary": "The referenced points are compatible with zero apart from the two named peaks."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "At higher microwave powers, the signal collapses when the self-generated field exceeds Bc1 , marking the onset of a vortex phase-slip regime",
+      "location": "Abstract; p. 6",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-05"
+      ],
+      "depends_on": [
+        "C-05",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2A, 2B",
+        "paper: Methods p. 8",
+        "C-012"
+      ],
+      "summary": "No shielding, an underived Bc1 far below ambient field, and no vortex signature measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "This quantitative alignment confirms that the optomagnetically generated field is sufficiently intense to self-nucleate a vortex lattice.",
+      "location": "Vortex Breakdown, p. 6",
+      "type": "comparison",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2B, 2C"
+      ],
+      "summary": "The crossing depends on a poorly constrained fit and an unsourced threshold."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Notably, this suppressed baseline is interrupted by two statistically distinct, re-emergent peaks at +1 and +3 dBm that rise well above noise and track the unattenuated continuation of the Meissner transport curve (Fig. 2B).",
+      "location": "Vortex Breakdown, p. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2A, 2B"
+      ],
+      "summary": "One 3σ point and one 1.6σ point, with similar excursions elsewhere in the sweep."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "subsequently re-emerges at mode-locked vortex-washboard harmonics.",
+      "location": "Abstract; pp. 6-7, Fig. 2C",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "E-02"
+      ],
+      "depends_on": [
+        "E-02",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 2B, 2C",
+        "paper: Methods p. 7",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "No measured velocity, no locking steps, and a dc drive far too small for the required vortex speed."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Consequently, the n = 5 harmonic (+5.2 dBm) is entirely suppressed, while the n = 6 harmonic at +6.5 dBm exhibits only a weak, attenuated re-emergence.",
+      "location": "Vortex Breakdown, p. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05",
+        "E-08"
+      ],
+      "basis": [
+        "paper: Fig. 2A"
+      ],
+      "summary": "High-power points are far below the model continuation, but no n = 6 re-emergence is resolved from scatter."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "Crucially, the n = 1 and n = 2 washboard harmonics fall strictly below the Bc1 field threshold, explaining their absence",
+      "location": "Vortex Breakdown, p. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2C"
+      ],
+      "summary": "As onset powers in Fig. 2C, both lie below the plotted crossing."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "At higher powers (> +4 dBm), local thermal loading begins to set in, as evidenced by the downward trend in the linear polarization control data (Fig. 2A).",
+      "location": "Vortex Breakdown, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2A"
+      ],
+      "summary": "The cited downward trend is not resolved in the control data."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "At these resonant thresholds, the vortex lattice mode-locks into a highly ordered, synchronously sliding state [33].",
+      "location": "Discussion, p. 7",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05"
+      ],
+      "basis": [
+        "paper: p. 7",
+        "C-010"
+      ],
+      "summary": "No evidence is offered and the cited work concerns a charge-density wave."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "Using the characteristic pinning spacing a0 = 25 nm, determined from the matching field (BΦ ) plateau in critical current measurements (Jc (B)) [32]",
+      "location": "Discussion, p. 7",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7",
+        "C-009"
+      ],
+      "summary": "The source data were not reachable and no plateau is shown."
+    },
+    {
+      "id": "E-11",
+      "group": "E",
+      "text": "the threshold power required for vortex nucleation must shift upward (from −1.25 dBm at 80 K to a predicted +3.25 at 65 K; Fig. 2C).",
+      "location": "Discussion, p. 7",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2C"
+      ],
+      "summary": "It follows from the plotted model but not independently of its unestablished inputs."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "These results establish steady-state microwave optomagnetism as a route to contactless, non-inductive magnetic control and nonequilibrium vortex spectroscopy in superconducting quantum systems.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-08",
+        "D-03",
+        "E-05"
+      ],
+      "depends_on": [
+        "C-08",
+        "D-03",
+        "E-05"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001"
+      ],
+      "summary": "Depends on an observation that is not established."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "our findings establish a scalable pathway toward non-thermal coherent control of superconducting qubits and topological devices.",
+      "location": "Discussion, p. 7",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-08"
+      ],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: p. 7"
+      ],
+      "summary": "No measurement bears on localized, scalable or coherent control."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "yet direct experimental observation of this steady-state regime has remained elusive.",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "No earlier observation was found."
+    }
+  ]
+}
