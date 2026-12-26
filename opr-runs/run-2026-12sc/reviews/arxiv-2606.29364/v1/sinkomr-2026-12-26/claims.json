@@ -1,0 +1,643 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The magnetotransport properties of the layered electron-doped superconductor Nd2-xCexCuO4 with x = 0.145 and superconducting transition temperature Tc = 15.7 K were studied.",
+      "location": "Sec. 3, p.6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3"
+      ],
+      "summary": "Routine sample description; no R(T) or diffraction for this film is shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the magnetic field vector, B, was perpendicular to the substrate plane, directed along the CuO2 planes, and orthogonal to the direction of the electric current",
+      "location": "Sec. 3, p.7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "Geometry is consistent between Fig. 2, the text and Appendix 1."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "With this configuration of the external magnetic field and current in the flux - flow regime (see below), the vortices moved perpendicular to the current and magnetic field along the c axis",
+      "location": "Sec. 3, p.7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3, Fig. 2",
+        "C-001"
+      ],
+      "summary": "Motion along c by itself gives an electric field along x, not along the measured y direction."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the Josephson penetration depth.",
+      "location": "Table 1 and text, p.7 (value 100 ± 5 um in Table 1)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "C-006"
+      ],
+      "summary": "Table 1 gives 100 um; gamma*s from the same table is 11 nm, about 9000 times smaller."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Table 1: Parameters of investigated Nd2-xCexCuO4 film.",
+      "location": "Table 1, p.7 (lambda_ab = 25 nm), used on p.10",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "lambda_ab = 25 nm is about ten times below measured values for this material family, and it sets c0, cN and Neff."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "It is seen that in magnetic fields |B| < 3 T, with electric currents up to j = 0.6 mA, the voltage across the Hall contacts is not fixed.",
+      "location": "Sec. 4.1, p.8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "No curve below 3 T is shown; the evidence is in references that could not be obtained."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "In the current-voltage characteristics on Hall contacts in a constant magnetic field, we observe resonant current jumps, the amplitude of which increases with increasing field B",
+      "location": "Sec. 4.1, p.8",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "In Fig. 3 the jumps at -9 T are smaller than at -5 T and -4.5 T."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "In the flux-flow regime, the dependencies Uy(j) show clearly defined oscillations",
+      "location": "Conclusions, p.14",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4b, A2-A4"
+      ],
+      "summary": "Point-to-point structure is visible, but no periodicity is shown to stand above noise."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "It is important that we observe a very limited set of periods ∆j± (five values)",
+      "location": "Sec. 4.1, p.9",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Table 2, Figs. A4, 5"
+      ],
+      "summary": "The five values are 0.51 mA divided by 4, 6, 8, 10, 12, no peak criterion or noise test is given, and the example spectra do not reproduce the tabulated peak list."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "with a set of periods that are independent on the magnetic field strength.",
+      "location": "Conclusions, p.14",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "B-04"
+      ],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Table 3, Fig. 5"
+      ],
+      "summary": "The values that recur across fields are grid-like numbers without a noise test, and most appear only at some fields and one current sign."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "In Fig.5. the same information is presented in the form of a graph, which shows the values of the periods",
+      "location": "Sec. 4.1, p.11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 3, Fig. 5"
+      ],
+      "summary": "Fig. 5 and Table 3 disagree at 3, 3.5 and 4 T."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "from which the self-consistency of the experimental data processing performed can be seen.",
+      "location": "Appendix 2, p.21",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. A4"
+      ],
+      "summary": "The reconstruction shows computational consistency only; a split spectrum returns its input by construction, so it verifies nothing about the periods."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "asymmetry of the Hall contacts or, most likely, due to random inhomogeneities in the structure or violation of parallelism between layers",
+      "location": "Appendix 1, p.18",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. 1"
+      ],
+      "summary": "A leakage current across the layers from misalignment or inhomogeneity is an ordinary possibility."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "As calculations have shown, the contribution of 𝑈𝑈𝑅𝑅 (~𝑗𝑗𝑦𝑦 ) in our samples amounts to 60% of the total voltage value.",
+      "location": "Sec. 4.2, p.13",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.2, App. 1"
+      ],
+      "summary": "The analysis is in an unavailable reference and the positive-field data needed for it are not identified."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Then the graph 𝑈𝑈𝑦𝑦 vs 𝑗𝑗 in Fig. 3 can be considered as a graph",
+      "location": "Sec. 4.2, p.13 (continues: Josephson current jy against voltage UH)",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eq. (A1), Figs. 3, 4"
+      ],
+      "summary": "The dc voltage across the layers is the measured Uy itself, not only its Hall part, so relabelling j as a voltage axis is not justified."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the Hall resistance in the flux-flow regime, 𝑅𝑅𝑦𝑦𝑦𝑦 = (15.0 ± 2.5) Ω",
+      "location": "Sec. 4.1, p.12, Table 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4a, 4b, Table 4"
+      ],
+      "summary": "One field-independent resistance is incompatible with the plotted voltages at 3 to 4 T."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we find 𝑐𝑐0 = 5.4 × 10−3 𝑐𝑐; 𝑐𝑐𝑁𝑁 = 3.8 × 10−3 𝑐𝑐",
+      "location": "Sec. 4.1, p.10",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-05"
+      ],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: p.10",
+        "C-001"
+      ],
+      "summary": "The arithmetic is right for the stated inputs, but lambda_ab = 25 nm is in doubt, and no uncertainty is given."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "we present estimate of the Swihart velocity, 𝑐𝑐𝑁𝑁 = 0.83 × 10−3 𝑐𝑐",
+      "location": "Sec. 4.1, p.10",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.10",
+        "C-001"
+      ],
+      "summary": "The stated parameters give 0.80e-3 c, close to the quoted value and to an independent Bi-2212 estimate."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "our system exhibits a very limited number of resonant modes (corresponding to Swihart velocities 𝑐𝑐0 , 𝑐𝑐𝑁𝑁 and 𝑐𝑐𝑆𝑆𝑆𝑆 = 1.2𝑐𝑐𝑁𝑁 )",
+      "location": "Conclusions, p.14",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "B-04"
+      ],
+      "depends_on": [
+        "B-04",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Tables 2, 4",
+        "C-001"
+      ],
+      "summary": "The mode labels are fitted to five unverified numbers with free harmonic index and an ad hoc extra mode."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The only \"extra\" thing is the period ∆𝑗𝑗 = 5.1 × 10−5 А, which we on probation attributed to the superluminal (SL) mode",
+      "location": "Sec. 4.1, p.11",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "B-04"
+      ],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: p.11",
+        "C-001"
+      ],
+      "summary": "The attribution is stated as tentative and rests on one unverified period."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "we find an estimate for the effective number of active (phase-locked) intrinsic Josephson junctions in the studied sample: 𝑁𝑁𝑒𝑒𝑒𝑒𝑒𝑒 ~104 .",
+      "location": "Sec. 4.1, p.12; restated in Conclusions",
+      "type": "quantity",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-04",
+        "D-01"
+      ],
+      "depends_on": [
+        "C-04",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Eq. (12), Table 4, Table 1"
+      ],
+      "summary": "Eq. (12) with the stated values gives about 2.4e3, not 1e4."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "An epitaxial film Nd2-xCexCuO4, which is a stack of N (> 104 ) intrinsic Josephson junctions, was investigated.",
+      "location": "Conclusions, p.14",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "A 800 um extent along c with 0.6 nm spacing gives about 1e6 layers, more than 1e4."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "It is argued that the observed Uy(j) oscillations are a set of Fiske steps in a layered superconductor system",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "B-04",
+        "C-03"
+      ],
+      "depends_on": [
+        "B-04",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4b, Tables 3, 4",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "No periodicity is established, the voltage axis is not justified, and no diagnostic of a Fiske step is tested."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "indicating the manifestation of the ac-Josephson effect in a multilayer superconductor Nd2-xCexCuO4 with a significant number of intrinsic Josephson junctions.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Abstract, Secs. 4.1-4.2"
+      ],
+      "summary": "The only evidence offered is the Fiske reading, which is not established."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "which indicates the formation of phase-locked (voltage-locked) state even for a stack with such a large number",
+      "location": "Conclusions, p.14",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "D-03"
+      ],
+      "depends_on": [
+        "D-03",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Conclusions",
+        "C-001"
+      ],
+      "summary": "It is inferred only from the small number of listed modes, which is not established."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "empirical studies have shown that this method is more sensitive than 𝑈𝑈𝑥𝑥 (𝑗𝑗) CVC measurements.",
+      "location": "Appendix 1, p.19",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. 1"
+      ],
+      "summary": "No Ux(j) data or comparison is shown."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "In agreement with theoretical calculations and experiments on mesoscopic structures (mainly on Bi2Sr2CaCu2O8+δ), our system exhibits a very limited number of resonant modes",
+      "location": "Conclusions, p.14",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-03"
+      ],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Conclusions",
+        "C-001"
+      ],
+      "summary": "The comparison rests on a mode set that is not established, and one cited experiment reports a large variety of modes."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "𝑉𝑉𝑛𝑛 = (ℏ𝑐𝑐0 /2𝑒𝑒)𝑛𝑛𝑛𝑛/𝐿𝐿 or 𝑉𝑉𝑛𝑛 = 𝑛𝑛𝑐𝑐0 Φ0 /2𝐿𝐿",
+      "location": "Eq. (5), p.4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (2)-(5)"
+      ],
+      "summary": "Standard result; the two forms are equal."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Each eigen-mode has a distinct propagation velocity",
+      "location": "Sec. 2.2, Eqs. (6)-(8), p.5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Matches the dispersion and step voltages given by Katterwe et al."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Surprisingly, the observed Fiske steps were due to the lowest mode velocity though many excitation modes are expected.",
+      "location": "Sec. 2.2, p.6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "Kim et al. report a velocity matching the lowest mode; [18] and [29] were not read in full."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The general result of all the experimental works listed in Table 5 is the most stable manifestation of the out-of-phase mode with the lowest Swihart velocity.",
+      "location": "Sec. 4.2, p.13",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "One listed work, Katterwe et al., reports a large variety of modes including superluminal ones."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "The list of works where Fiske steps in the flux-flow regime for the stacks of Josephson junctions were observed",
+      "location": "Table 5, p.14",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 5 and reference list"
+      ],
+      "summary": "Reference numbers in the table are offset from the list and [34] does not exist."
+    }
+  ]
+}
