@@ -1,0 +1,647 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Spatiotemporal imaging was performed in a confocal microscope setup (MicroTime 200, PicoQuant) using with a time correlated single photon detector, were the excitation and detection are spatially decoupled via a galvo scanner.",
+      "location": "Sec. II, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Instrument and decoupled detection scheme are described and Fig. 1 shows their output."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The data are smoothed with first-order locally estimated scatterplot smoothing (LOESS) and subsequently binned for quasi distant point spacing on a logarithmic scale for improved visualization; the raw data are available in the data repository.",
+      "location": "Fig. 2 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2 and 3 captions"
+      ],
+      "summary": "No repository, DOI or link is given, so the raw data and the effect of smoothing cannot be checked."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the excitation-corrected standard deviation is a model independent analysis of the distribution and remains valid even when the spatial profile deviates from a Gaussian shape during the diffusion process.",
+      "location": "p. 3, Eq. (1)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Figs. 2b, 3b"
+      ],
+      "summary": "The second moment needs no profile model, but depends on background, window and excitation width, none of which are given, and is not the triplet-density width."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The key result of this work is that the exciton diffusion is highly anisotropic with the crystallographic a-axis as the axis toward which, the exciton transfer is faster and reaching further.",
+      "location": "p. 2, Introduction",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1b-d, 2b, 3b",
+        "C-002"
+      ],
+      "summary": "Images and widths show late-time spreading much further along a than c in both zone types, as earlier rubrene imaging found."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "During the first ∼ 10 nanoseconds after excitation, the photoluminescence kinetics are described by a mono-exponential decay with a characteristic lifetime of ∼ 3.5 ns; this holds for both directions with very similar time constants.",
+      "location": "p. 3; abstract; Fig. 2a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a",
+        "C-005",
+        "C-001"
+      ],
+      "summary": "A decay of a few ns, alike along a and c, is shown, but the curve drawn and labelled 3.5 ns in Fig. 2a decays with about 2.4-2.6 ns; the points give 2-3.7 ns depending on the window."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "zones (bright regions in Figure 1e) where the emission spectra are dominated by the band at 650 nm (as shown in Figure 2d)",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Spectra in Figs. 2d and 3d show the stated band dominance in the two sector types."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "For delay times after 100 ns the exciton dynamics becomes very anisotropic (Figure 2a) and the kinetics are well described by the random-walk recombination model",
+      "location": "p. 4, Fig. 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The two directions diverge after 100 ns and fusion-type curves follow the points."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "values for T0 γ of (0.90 ± 0.01) µs−1 are obtained for various samples along the a-axis and of (3.10 ± 0.05) µs−1 along the c-axis.",
+      "location": "p. 4, Fig. 2a",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 2a, Eq. (3)"
+      ],
+      "summary": "With Eq. (3), 0.90 per microsecond does not reproduce the plotted a-axis points; they need about 1.4-2. The c-axis value is also low. The ordering c above a, and dark below bright, survives."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "the different values obtained for T0 γ at longer (t> 0.1µs) are likely due to the directional dependent annihilation processes, in accordance to the different exciton densities observed in Figure 2a.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "C-004"
+      ],
+      "summary": "The same text says T0 and gamma are identical for both directions, so it gives no worked reason for different products; region geometry and triplet flow are not modelled."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The extracted fitting constants appear largely robust; therefore, we did not apply a dedicated adaptation of the differential equations",
+      "location": "p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "The region-of-interest comparison is mentioned but no numbers or curves are shown."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Interestingly, the diffusion distance L = σ reaches during this time interval of ∼ 10 ns a magnitude of ∼ 0.5 µm simultaneously along both axes, as shown in Figure 2b.",
+      "location": "p. 3, Fig. 2b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "The plotted widths at 10 ns are about 0.70 (a) and 0.61 um (c); 0.5 um matches only the approximate increase from 0.2 um."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Fitting this equation to the diffusion for the first 10 ns, the early time diffusion coefficient DT T is obtained as ∼ (2.1 ± 0.1) ×10−1 cm2 s−1 along a-axis and ∼ (3.3 ± 0.08) ×10−1 cm2 s−1 along c-axis.",
+      "location": "p. 3, Fig. 2b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Fig. 2b shows the 3.3e-1 curve on the a-axis points and 2.1e-1 on c, the reverse of the text; the curves include an unstated offset and miss the data by 10 ns."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the diffusion distance along the a-axis continues to increase and is well described by the Fickian diffusion model introduced above, yielding diffusion coefficients in the range of D=(3.5 ± 0.01)×10−3 cm2 s−1 along the a-axis.",
+      "location": "p. 4, Fig. 2b; Sec. IV",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eq. (2), Fig. 2b",
+        "C-003"
+      ],
+      "summary": "The value follows only from an offset added to sqrt(2Dt), which is not Eq. (2); adding variances gives 5-6e-3, and PL-to-density conversion can change it further. The order of magnitude stands."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the diffusion in the non-geminate regime is strongly anisotropic, with diffusion coefficients differing by orders of magnitude, depending on the crystallographic direction.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 4, p. 5, Figs. 2b, 3b"
+      ],
+      "summary": "Anisotropy is clear, but the quoted ratios are 29 and 5.6, and variance-additive fits give about 11 and 25: roughly one order of magnitude, model dependent."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "A triplet diffusion constant of 3.5 ×10−3 cm2 s−1 is reported for the fast axis [17, 31] of rubrene, which matches the value extracted in the present work.",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Eq. (2), Fig. 2b",
+        "C-011",
+        "C-012"
+      ],
+      "summary": "The cited full texts were not reached, and the match depends on the offset fit form; the order of magnitude agrees."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Alternatively, triplet exciton hopping times of 3 ps, 250 ps, and 2.6 µs along the three axes in rubrene, as reported in [5, 32], can be transformed to diffusion constants",
+      "location": "p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-007",
+        "C-013"
+      ],
+      "summary": "Reference [32] (preprint) gives about 3 ps, 2.6 us and only a few ns for the intermediate time; [5] could not be read for 250 ps."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "A diffusion length LT T = √Dτ of ≈ 118 nm is obtained.",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "sqrt(0.26 cm2/s x 3.5 ns) is 302 nm, not 118 nm."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "no initial mono-exponential decay is observed, due to the ultrafast decay of the initially excited singlet state",
+      "location": "p. 5, Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "The dark-zone decay is straight on log-log axes before 3 ns, not exponential."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "This is indicative of continuous time random walk based on Montroll-Weiss [35, 36].",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a",
+        "C-001"
+      ],
+      "summary": "The second exponent depends on unstated background removal, and a transit-current result is applied to PL without a model; the authors earlier read the -1.5 slope as geminate fusion."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "In this sector with dominant 564 nm and 600 nm emission the singlet-like diffusion is almost fully suppressed",
+      "location": "p. 5, Fig. 3b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Early broadening is much smaller than in bright zones but not absent: about 0.2 to 0.33 um, then back to 0.2-0.3 um."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "diffusion remains extremely weak along the c-axis with a diffusion constant of D=(0.67 ± 0.002)×10−3 cm2 s−1",
+      "location": "p. 5, Fig. 3b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The drawn c-axis curve and points correspond to about 0.7e-4, ten times smaller than stated."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Both types of zones experience identical long-time triplet exciton diffusion suggesting that despite their distinct initial dynamics, triplet exciton diffusion results in the same population of mobile triplet excitons",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "D-04"
+      ],
+      "basis": [
+        "paper: p. 4, p. 5, Figs. 2b, 3b"
+      ],
+      "summary": "a-axis values are similar; c-axis values differ by 5.6 as stated, or about 2-3 as plotted, so the diffusion is comparable, not identical."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "This is consistent with our previously reported values [10], indicating that the parameter T0 γ is smaller in the zone with dominant 564 nm and 600 nm bands, compared to zones with 650 nm bands.",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The ordering agrees with the earlier work (1.25 against 1.9 per us), but the values differ, especially along a in dark zones (0.37)."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We show that the geminate recombination is associated with the lifetime of 3.5 ns and the dominant emission band centred at 650 nm.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 2d, 4a",
+        "C-001",
+        "C-008",
+        "C-009"
+      ],
+      "summary": "No spectrally resolved kinetics or test against defect emission is shown; spatial co-occurrence and a similar lifetime do not identify the 650 nm emitter as the triplet pair."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Regions dominated by the 650 nm band exhibit excitons with an isotropic and high mobility with a diffusion constant of D∼ 2.5 × 10−1 cm2 s−1 along both a- and c-axis)",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2b, Sec. II",
+        "C-010"
+      ],
+      "summary": "Similar early growth of the PL width along a and c is shown, but not that it is exciton transport with one D: no fluence is given and the width saturates near 6 ns."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "This entangled triplet pair behaves like a singlet species, which can diffuse via hops mediated by a mechanism similar to Förster energy transfer.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: p. 3, p. 5"
+      ],
+      "summary": "No rate, spectral overlap or test is given for Förster-like hopping of a triplet pair."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This might be related that the linear thermal expansion coefficient is about four times larger along c, i.e., very little temperature differences due to laser illumination will considerably alter the orbital overlap.",
+      "location": "pp. 4-5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: pp. 4-5"
+      ],
+      "summary": "No temperature estimate or coupling calculation is given for this explanation."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "These results introduce the 650 nm band as a fingerprint of geminate triplet-pair recombination",
+      "location": "Sec. IV; abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. III",
+        "C-001",
+        "C-005",
+        "C-008",
+        "C-009"
+      ],
+      "summary": "A marker must be specific and necessary; neither is shown, and published work sees the ns decay without the band and the band from disorder."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Occasionally, we observe quantum beats, without external magnetic fields.",
+      "location": "p. 6, Fig. 4; Sec. IV",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "One occasional trace with no noise level, control or repeat; the FFT peak is one of several low-frequency bars, and prior work found no zero-field beats."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Predicted fundamental beating frequencies for rubrene are 0.48 GHz without Zeeman splitting and 0.6 GHz with external magnetic field [41, 42].",
+      "location": "p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-007"
+      ],
+      "summary": "0.48 GHz is one of three zero-field frequencies in the slow-hopping limit, not a fundamental value; other limits give others. The 0.6 GHz figure is supported."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "This is compatible with Monte-Carlo simulations [42].",
+      "location": "p. 6",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "The cited simulations allow zero-field beats only in limits with other frequencies, and predict none or sub-ns decay near the estimated hopping times."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Quantum beating in areas nearby but outside laser excitation is observable, suggesting diffusion is key to preserve decent coherence.",
+      "location": "Sec. IV; abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "F-01"
+      ],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 4, p. 6",
+        "C-006"
+      ],
+      "summary": "No on-spot comparison or offset dependence is shown, and the cited theory says hopping between inequivalent sites destroys coherence in much of parameter space."
+    }
+  ]
+}
