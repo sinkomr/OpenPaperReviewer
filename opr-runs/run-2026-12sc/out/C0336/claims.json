@@ -1,0 +1,759 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "a deterministic, non-parametric computer-vision framework (2d-cv) that achieves two-dimensional spectral localization by exploiting the temporal persistence of coherent population suppression",
+      "location": "Abstract, p. 1; Sec. III B",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III B",
+        "paper: Figs. 7, 8"
+      ],
+      "summary": "The algorithm as described is deterministic and fit-free in its localization step."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "are mapped identically to zero, establishing scale invariance against device-level gain shifts and baseline contrast variations",
+      "location": "Sec. III B 2, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 9-11"
+      ],
+      "summary": "The mask is gain invariant because of the percentile; rectification alone is not."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "a per-column threshold would force an identical fraction of active pixels across every frequency slice, artificially generating false-positive detections in flat, defect-free baseline regions",
+      "location": "Sec. III B 3, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 10-12"
+      ],
+      "summary": "Follows directly from the definitions."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the fraction of the measurement timeline during which a given frequency channel exhibits statistically significant population suppression",
+      "location": "Sec. III B 3, p. 4 (rho(f), used with rho_th = 0.14 in Sec. III B 4)",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 10-12",
+        "paper: Sec. III B",
+        "paper: Table I"
+      ],
+      "summary": "No significance is defined; the threshold sits at the map-average occupancy."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "A statistical significance boundary is defined as: Γbg 1 (fi ) = baselinei + 1.5 σi",
+      "location": "Sec. III A, p. 3, Eq. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 5-7, 18",
+        "paper: Fig. 6"
+      ],
+      "summary": "For Gaussian noise about a third of channels pass the stated boundary."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "all algorithmic hyperparameters and detection thresholds were fixed prior to multi-qubit processing and held strictly constant across all 52 transmon devices",
+      "location": "Appendix D, p. 11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "One set of values is tabulated."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "the weak-coupling limit of the open-system dynamics gives ITLS = π2 v⊥ 2 , proving that ITLS scales strictly with the square of the transverse coupling strength",
+      "location": "Sec. III D, p. 5; Eqs. A9-A15",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. A9-A11",
+        "C-004"
+      ],
+      "summary": "A factor of 2 pi is lost in the unit conversion; the v^2 scaling is unaffected."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "is fundamentally invariant to variations in intrinsic defect decoherence or dephasing linewidths",
+      "location": "Sec. III D, p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: Sec. III D",
+        "paper: Appendix A",
+        "C-011"
+      ],
+      "summary": "Holds for the ideal weak-coupling line, not for the thresholded or strongly coupled data."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "eliminating the convergence failures and parameter biases inherent in uncoupled 1D single-exponential fitting",
+      "location": "Sec. VI, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III B 4",
+        "paper: Sec. III D, p. 5"
+      ],
+      "summary": "True of localization only; 2D-CV losses and lifetimes come from 1D single-exponential fits."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "The open-source implementation of both pipelines, matching algorithms, and synthetic map generators is available in Ref. [32]",
+      "location": "Sec. III C, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III C",
+        "paper: Ref. [32]"
+      ],
+      "summary": "The repository was not inspected."
+    },
+    {
+      "id": "A-11",
+      "group": "A",
+      "text": "Existing characterization routines typically reduce these rich two-dimensional measurement maps into isolated one-dimensional decay-rate slices Γ1 (ωq ), discarding the spatial coherence and temporal persistence",
+      "location": "Sec. I, pp. 1-2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "C-001",
+        "C-012"
+      ],
+      "summary": "One of the three cited works does not do what is described."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "both pipelines converge on a consistent global characterization of the defect landscape",
+      "location": "Abstract, p. 1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 10, 11",
+        "paper: Sec. III D"
+      ],
+      "summary": "Mean counts agree; loss agreement is not independent and unmatched candidates are not reported."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "For consensus defects (n = 597 matched pairs within δf = 25 MHz), both independent pipelines exhibit near-unity correlation (r = 0.88)",
+      "location": "Sec. V, p. 8; Fig. 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "The quoted r and n match the figure."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "cross-validating 2d-cv against standard 1d-drf establishes both rigorous quantitative consistency and physical complementarity across distinct loss regimes",
+      "location": "Sec. V, p. 8; also Sec. VI and Sec. I",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. III D, p. 5",
+        "paper: Sec. III C, Eq. 15",
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "Mean counts agree; loss strengths share data and fit, and 25 MHz matching happens largely by chance."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "demonstrating the enhanced sensitivity of 2D computer vision to coherent, low-dissipation defect structures",
+      "location": "Sec. VI, p. 8; also Abstract, Sec. V, Appendix E",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "paper: Secs. III B, III C",
+        "paper: Appendix E"
+      ],
+      "summary": "Longer T1 at detections does not distinguish weak defects from false positives."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "As a consequence, 2d-cv successfully captures weakly dissipative fluctuators and coherent avoided crossings whose lifetimes remain close to the background baseline (T1TLS /T1bg ≈ 0.85–0.95), yielding higher median peak lifetimes (78 µs untrimmed, 83 µs trimmed)",
+      "location": "Appendix E, pp. 11-12",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "The medians are shown; the capture of real weak fluctuators is not."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "For 1d-drf, the mean defect count shifts from 38.7 ± 17.7 (Untrimmed) to 37.9 ± 11.3 (trimmed). Similarly, 2d-cv yields a mean count of 40.8 ± 17.2 (untrimmed) versus 40.1 ± 16.2 (trimmed)",
+      "location": "Sec. IV B, p. 6; Fig. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Means and p values are reproducible; a table reference and a figure annotation are confusing."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the total detectable TLS defect density remains statistically unchanged",
+      "location": "Abstract, p. 1; Secs. IV B, VI",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Eqs. 5-12",
+        "C-002"
+      ],
+      "summary": "Non-significance with a 20% wide interval on a threshold-set count."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This demonstrates that non-ergodic, device-to-device spatial heterogeneity dominates the total defect count variance",
+      "location": "Sec. IV B, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. IV B",
+        "paper: Fig. 3"
+      ],
+      "summary": "No decomposition of variance is made."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "corroborates the established understanding that the macroscopic density of tunneling states is an inherent feature of amorphous disorder [4–6, 12, 21]",
+      "location": "Sec. V, p. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "C-009",
+        "C-002"
+      ],
+      "summary": "Compatible at best; contrary evidence is not discussed and one citation record is wrong."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "large-scale lateral studies across multi-qubit processors show that the global defect density remains strictly conserved [12]",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The source supports an approximate, regime-limited statement."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "reduces the ensemble-averaged span loss L by more than a factor of two, dropping from 6.9 kHz in untreated devices to 3.1 kHz in treated devices",
+      "location": "Sec. IV C, p. 7; Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "The means match the figure; Eq. 19 lacks a division by span."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the frequency-integrated TLS-induced relaxation loss over the measured tuning span decreases by approximately a factor of two",
+      "location": "Abstract, p. 1; Secs. IV C, VI",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Sec. IV C footnote"
+      ],
+      "summary": "Difference of means not significant and medians nearly equal, on values read from Fig. 5."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Excluding this single outlier yields a baseline mean of ≈ 4.5 kHz, maintaining a statistically significant loss reduction of over 30%",
+      "location": "Footnote 1, p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: footnote 1"
+      ],
+      "summary": "Per-qubit values read from Fig. 5 give no significant difference."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "both methods independently reveal a count–loss decoupling under moderate annealing",
+      "location": "Abstract, p. 1; Sec. I",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. III D",
+        "paper: Fig. 5 caption",
+        "paper: Eq. 19"
+      ],
+      "summary": "Only 1D-DRF gives a span loss, and 2D-CV fits reuse its spectrum."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "the high-energy tail of the distribution (ITLS > 1011 Hz2 ) undergoes systematic depletion, shifting the defect ensemble toward lower coupling regimes",
+      "location": "Sec. IV C, p. 6; Figs. 4, 11",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4, 11"
+      ],
+      "summary": "Visible in one decade of the pooled data; untested, and Figs. 4 and 11 disagree."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "demonstrating selective suppression of the most strongly dissipative defect channels",
+      "location": "Abstract, p. 1; Secs. IV C, VI",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Figs. 5, 11",
+        "C-001"
+      ],
+      "summary": "A between-sample difference in a sparse tail does not show suppression."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "preferentially suppresses the coupling strength (v⊥ ) of the most strongly dissipative defects rather than physically eliminating the microscopic defect states from the dielectric tunnel barrier",
+      "location": "Sec. IV C, p. 7",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "C-02",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Figs. 3, 5",
+        "C-004",
+        "C-008"
+      ],
+      "summary": "Neither v nor defect identity is measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "this suppression represents an intrinsic physical attenuation of the microscopic interaction matrix element v⊥ rather than a superficial artifact of defect linewidth broadening or thermal scrambling",
+      "location": "Sec. V, p. 8",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "A-07",
+        "A-08",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Appendix A",
+        "paper: Sec. V",
+        "C-001"
+      ],
+      "summary": "A model identity cannot exclude sampling or thermal rearrangement."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "strongly dissipative defect channels—which typically reside in regions of high local strain or elevated electric field concentration—exhibit a lower activation barrier for bias-induced structural reconfiguration",
+      "location": "Sec. V, p. 8",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. V"
+      ],
+      "summary": "Speculation stated as indicated by the data."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "these sub-3% dimensional offsets arise purely from the non-uniform allocation of test devices across design targets rather than from the annealing process itself",
+      "location": "Appendix F, pp. 12-13",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Appendix F",
+        "paper: Fig. 10",
+        "C-002"
+      ],
+      "summary": "Consistent with the design mix and with how ABAA acts."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "defect loss distributions remain stationary across design categories, exhibiting no systematic correlation with SQUID area (r = −0.01 for 1d-drf, r = −0.06 for 2d-cv)",
+      "location": "Appendix F, p. 13; Fig. 10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 10"
+      ],
+      "summary": "Printed correlations match and are small."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The systematic depletion of high-dissipation defects (ITLS > 1011 Hz2 , negative differential ratio) is consistently reproduced within isolated junction geometries",
+      "location": "Fig. 11 caption, p. 13; also Secs. IV C, V, Appendix F",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 11 lower panels",
+        "paper: Fig. 10"
+      ],
+      "summary": "Two of three matched designs show a deficit of strong fits; the third shows an excess."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "By ruling out fabricated junction geometry as a confound, we prove that this loss reduction is driven by annealing-induced weakening of the most strongly coupled defect channels",
+      "location": "Sec. I, p. 2",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "D-02",
+        "E-07"
+      ],
+      "depends_on": [
+        "D-02",
+        "E-07"
+      ],
+      "basis": [
+        "paper: Secs. II-IV",
+        "paper: Appendix F"
+      ],
+      "summary": "No design feature isolates annealing, and the supporting steps fail."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "does not degrade the intrinsic transmon coherence",
+      "location": "Appendix E, p. 11; Fig. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "C-002"
+      ],
+      "summary": "Medians are no lower in the trimmed set."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "provides the first large-scale statistical evidence of post-fabrication defect engineering",
+      "location": "Sec. VI, p. 8",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. VI",
+        "C-002"
+      ],
+      "summary": "The evidence of engineering it refers to is not established."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "These results establish an automated, non-parametric analysis framework for high-throughput hardware diagnostics and provide a statistical baseline for post-fabrication defect engineering",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "C-02",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Secs. III, IV"
+      ],
+      "summary": "Automation is shown; validation and a threshold-independent baseline are not."
+    }
+  ]
+}
