@@ -15,6 +15,8 @@ Notices on the source: none found | correction | expression of concern | retract
 ## 2. Access
 
 Level reached: full text | abstract | metadata only | none. Read at: URL.
+Version read: published version | arXiv:0000.00000v2, published version not opened | accepted manuscript in a repository, published version not opened
+Open copies searched for (when the published full text was not opened): each place tried and what it gave
 
 ## 3. What the source reports
 

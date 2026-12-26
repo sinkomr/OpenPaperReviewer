@@ -28,6 +28,7 @@ The method is neutral. It does not presume that a paper is right or that it is w
 9. **Record how the review was made.** The model, reasoning effort, tool and prompt go in the run record. Take them from the tool or from the user. Never infer them.
 10. **Finish verification before delivering.** The synthesis is a draft until Phase 7 is complete.
 11. **Show the figure when the finding is about the figure.** A review may include a figure, or part of one, from the paper or a source: reproducing it to comment on it is generally fair use, and an open licence may allow more. Use the part the point needs, credit the source in the caption, and say what was changed, such as cropping, an overlay or a redrawn plot.
+12. **A paywall is not the end of the search.** When the published full text of a source that matters cannot be opened, look for a preprint or another open copy before settling for the abstract, following "Finding an open copy" in Phase 4. Record which version you read.
 <!-- END GENERATED: rules -->
 
 ## The phases
@@ -82,6 +83,8 @@ For any verdict other than Supported, the reviewer names the one experiment, ana
 For the references a paper's argument leans on most, the reviewer reads the cited work and compares what it reports with how the paper uses it: the same system, the same regime, the same quantity, experiment or theory.
 
 References are chosen for this by how much the argument leans on them and by the state of their record, such as a retraction notice. Who wrote them plays no part.
+
+When the published version is paywalled, the reviewer looks for the same work on arXiv, in PubMed Central and in repositories before settling for the abstract, and records which version was read. A preprint can differ from the published paper, so a statement missing from it is not by itself evidence that a citation is wrong.
 
 ### Verification
 

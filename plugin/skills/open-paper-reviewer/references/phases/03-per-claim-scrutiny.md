@@ -11,7 +11,7 @@ Work through the groups in order, foundations first, writing one file per group 
 3. **Alternatives.** List the ordinary explanations that would produce the same observation (instrumental, statistical, artefactual, or simply a better-known mechanism), and for each say what in the paper rules it out, or that nothing does. For a claim of interpretation this is the check that matters most.
 4. **Standard practice.** What a careful demonstration of this kind of claim normally includes (controls, calibration, statistics, replication) against what was done. Use the Phase 1 checklist items that apply and cite them by number. Separate what the claim needs from what would merely be good to have: a missing optional control is a note, not a reason to lower a verdict.
 
-If a verdict turns on what a reference on the reading list says, read that reference now, following Phase 4, and write its file before you give the verdict.
+If a verdict turns on what a reference on the reading list says, read that reference now, following Phase 4 (including its search for an open copy when the published version is paywalled), and write its file before you give the verdict.
 
 ## Before the verdict
 

@@ -82,6 +82,7 @@ Rules:
 
 - `used_for` lists claim ids and any of the labels `checklist`, `references`, `methods`, `synthesis`.
 - `access` is the level actually reached in this run: `full_text`, `abstract`, `metadata` or `none`.
+- `note` says which version was read when it was not the published one, for example "Read as arXiv:0000.00000v2; published version not opened". For a source the Phase 4 search for an open copy applies to, and whose full text was not reached, it lists what was tried.
 - `status` is `confirmed`, `corrected`, `removed` or `unverified`. Confirmed and corrected both require access of `full_text` or `abstract`, a `quote` within the rubric's limit, and an identifier or URL.
 - `error` is null for a confirmed source. For a corrected one it says what was wrong: `misattributed`, `unsupported`, `nonexistent` or `other`. The note says what was changed.
 - A source that was cited and then dropped keeps its entry with status `removed`, so the record shows what the review got wrong along the way.

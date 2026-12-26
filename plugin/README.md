@@ -33,7 +33,7 @@ Then ask for a review of a paper. For an automated run, say "standard review" or
 ## What the skill reads, runs and sends
 
 - **Reads:** the paper you give it and any supplementary files you supply.
-- **Fetches:** when the tool has web access, it opens public pages for the works it cites (DOI resolvers, publisher pages, arXiv, PubMed and similar) in order to verify them.
+- **Fetches:** when the tool has web access, it opens public pages for the works it cites (DOI resolvers, publisher pages, arXiv, PubMed and similar) in order to verify them. When a published version is paywalled, it searches for an open copy on arXiv, PubMed Central, repositories and open-access indexes such as OpenAlex; those searches send the cited work's identifier, title and authors.
 - **Runs:** two bundled Python scripts that use only the standard library. `scripts/validate_review.py` checks the output folder locally and sends nothing. `scripts/verify_citations.py` looks up DOIs and arXiv identifiers through the public Crossref and arXiv APIs; the only data it sends is those identifiers.
 - **Writes:** a review folder in your working directory. Nothing is posted anywhere unless you do it yourself.
 

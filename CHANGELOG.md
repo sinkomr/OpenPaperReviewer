@@ -2,6 +2,18 @@
 
 Reviews record the method version they were made with in `run.json`. A change to the rubric, the phases or the rules raises the version.
 
+## 0.2.5 (2026-12-26)
+
+Open copies. The method said to record how much of a source was reached, but not to look for a preprint when the published version was paywalled. In the first 72 reviews of run-2026-12sc, made with 0.2.4, 165 of 625 references examined in depth (26%) were read only as an abstract or not at all. An OpenAlex lookup of 124 of those 165 listed a possible open copy for 51: 22 on arXiv and 29 elsewhere. The copies were not opened, so 51 is approximate. For 21 of the 22 on arXiv, the review's notes on that reference never mention the arXiv version.
+
+**Method**
+- New rule 12 and a new section in Phase 4, "Finding an open copy": for a source on the reading list, or one that a Critical or Major severity or a Contradicted verdict rests on, look on arXiv, then PubMed Central and repositories, before settling for the abstract. Confirm it is the same work, and record the version read.
+- A citation is not called wrong only because a number or statement is missing from the preprint.
+- "Could not access" for want of a readable copy needs those searches first, with a list of what was tried. A lookup that timed out or was rate-limited does not count as done.
+- Phases 3 and 7 and the deep-dive, citations and synthesis templates follow the same rule. The version read goes in the citation's note, so the format of `citations.json` is unchanged.
+
+The rubric, the verdicts and the severity tests are unchanged. The effect on cost has not been measured; reading more full papers will raise it.
+
 ## 0.2.4 (2026-12-24)
 
 Figures. Some findings, such as two panels that show the same data, are quicker to see than to describe, and the method gave no way to show them.
