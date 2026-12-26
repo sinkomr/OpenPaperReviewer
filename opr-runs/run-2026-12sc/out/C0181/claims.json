@@ -1,0 +1,785 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Fitting the longitudinal and Hall conductivities to a compensated two-band model (ne = nh ) yields a total carrier density n = 3.6 × 1021 cm−3 and a temperature-independent mobility ratio µh /µe = 0.68",
+      "location": "Sec. main text, p. 2; Fig. 1(b); Fig. S1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1",
+        "paper: Fig. 1(b)"
+      ],
+      "summary": "Recomputed Hall resistivity and magnetoresistance at 10 K match Fig. S1; compensation is an imposed, stated assumption."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the low-temperature recovery of the Wiedemann–Franz law (Lxx → L0 ) determines the total normal-state electronic thermal conductivity κel = L0 σxx T directly from the 9 T electrical conductivity",
+      "location": "p. 2; Fig. 1(c), Fig. S3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(c)",
+        "paper: Fig. S3"
+      ],
+      "summary": "Lxx/L0 approaches 1 near 2 K at 9 T."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "In the normal state, κxy /(µ0 HT ) = −λ0 is field- and temperature-independent [34], with λ0 ≈ 1.6 × 10−3 W K−2 m−1 T−1 , and the transverse Lorenz ratio remains close to L0",
+      "location": "p. 3; Fig. 1(c), Fig. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(c)",
+        "paper: Fig. S3"
+      ],
+      "summary": "λ0 has the stated size, but the transverse Lorenz ratio ranges from 0.70 to 0.95 and varies with temperature."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "predicts λ0 ≈ 1.7 × 10−3 W K−2 m−1 T−1 , in excellent agreement with the value λ0 ≈ 1.6 × 10−3 W K−2 m−1 T−1 measured directly from κxy(n)",
+      "location": "SM item 3, Eq. (10)",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eq. (10)",
+        "paper: Fig. 1(c)"
+      ],
+      "summary": "Agreement depends on taking the lowest Lorenz ratio; other values in the quoted range give up to 2.1e-3."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "This confirms that the electron sheets (which carry predominantly Ce 4f character near Γ) are nearly five times heavier than the hole sheets in an effective two-band model.",
+      "location": "SM item 2, Eqs. (8), (9)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "F-03"
+      ],
+      "basis": [
+        "paper: Table S1",
+        "paper: Eq. (8)",
+        "C-007"
+      ],
+      "summary": "The specific-heat weights are assigned to electron and hole bands by assumption, so the mass ratio confirms nothing independently."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Both carrier sheets therefore operate in the moderately dirty limit (ℓi ≤ ξ0 ), consistent with the residual resistivity ratio RRR = 5–8.",
+      "location": "SM item 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: SM item 2 (n, mobilities, Hc2)",
+        "paper: main text p. 3"
+      ],
+      "summary": "The printed density and mobilities give mean free paths of 63 and 42 nm, ten times the printed values and well above ξ0."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "elastic impurity scattering dominates the normal-state relaxation rate, pinning τi below Tc so that the temperature evolution of κxy /T at fixed field is governed by the BQP freeze-out Ri (T ).",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: SM item 2",
+        "C-010",
+        "C-011"
+      ],
+      "summary": "Elastic scattering plausibly dominates above Tc, but the dirty-limit argument is wrong and no lifetime below Tc, in the vortex state, is measured."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Subtracting the lattice contribution from the 0 T data (teal curve, see SM for more details) isolates the electronic specific heat, which exhibits clear low-temperature deviations from an isotropic single-gap BCS description",
+      "location": "p. 2; Fig. 1(a) inset",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(a)",
+        "paper: Table S1"
+      ],
+      "summary": "The deviation exists but is much smaller if the single-gap fit is given the same free residual term."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "a two-gap BCS model [25] accurately captures the data across the full temperature range",
+      "location": "p. 2; Fig. 1(a)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(a)",
+        "C-016"
+      ],
+      "summary": "The curve follows the data, and recomputing the model from Table S1 reproduces it."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "yielding a dominant gap ∆e /kB = (13.0±0.1) K and a smaller gap ∆h /kB = (8.1±0.2) K",
+      "location": "p. 2; abstract; Fig. 1(a); Table S1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S1",
+        "C-002",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "A two-gap isotropic fit yields these values, but an anisotropic single gap, favoured by earlier work, is not tested."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the extracted weights satisfy (ae + ah )γn + γres ≈ γn , confirming entropy conservation and full thermodynamic consistency with the normal-state Sommerfeld coefficient extracted at 7 T.",
+      "location": "SM, specific heat analysis",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S1"
+      ],
+      "summary": "The left side is 29.1 against 28.1 ± 0.3, and a weight sum is not an entropy-balance test."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "prior studies typically characterized the order parameter using an anisotropic single-band model, and because the modest gap ratio (∆e /∆h ≈ 1.6) produces subtle thermodynamic inflection points that are easily obscured without high-resolution low-temperature data.",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "No analysis shows this, and earlier heat capacity reached far lower temperature than Fig. 1(a)."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "In zero field, κxx /T exhibits a pronounced enhancement below Tc",
+      "location": "p. 2; Fig. 1(d)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(d)"
+      ],
+      "summary": "κxx/T triples between Tc and 2 K."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The fit yields a boundary mean free path ℓb = (0.9±0.1) mm, comparable to the physical cross-sectional dimensions of the crystal.",
+      "location": "SM, Debye–Callaway model",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Eq. (23)",
+        "paper: SM synthesis (bar dimensions)"
+      ],
+      "summary": "The fit reproduces the data, but ℓb is twice the Casimir length and the printed prefactor differs from the standard Debye one."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "our normal-state transport and specific heat measurements completely determine the electronic thermal conductivity below Tc without free parameters.",
+      "location": "p. 3; SM Eq. (18)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "B-03",
+        "A-07"
+      ],
+      "basis": [
+        "paper: Eq. (18)",
+        "paper: Fig. 1(d)",
+        "C-001"
+      ],
+      "summary": "It is parameter-free only inside a model whose band-gap pairing and constant lifetimes are assumed."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "if ch is instead left as an unconstrained fitting parameter in Eq. (18), fitting the zero-field thermal conductivity independently converges to the same hole weight",
+      "location": "SM, BRT model",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: SM",
+        "paper: Fig. 1(d)"
+      ],
+      "summary": "No value, uncertainty or fit is shown, and phonons dominate where the two bands differ."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "attributing the low-temperature thermal conductivity to a two-band BQP channel rather than an unphysically large phonon background is independently corroborated by the rapid recovery of κxx (H) in the mixed state below 0.75Hc2",
+      "location": "p. 3; Fig. S4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 1(d)",
+        "paper: Fig. S4"
+      ],
+      "summary": "The recovery shows an electronic part that grows with field, while the zero-field low-temperature signal is still about 95% phonons in the paper's own model."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "this field-dependent constraint independently corroborates our zero-field two-band decomposition (ch = 0.4).",
+      "location": "SM, BRT model in the mixed state; Fig. S4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. S4",
+        "paper: Eq. (19)"
+      ],
+      "summary": "The curve uses weight 0.5 not 0.4, a 12.1 K comparison gap not 13.0 K, a fitted phonon parameter and a stated phenomenological gap suppression."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "resolving a prominent sign inversion below 1 T on cooling [Fig. 2(a)]. With increasing field, this sign reversal is rapidly suppressed",
+      "location": "p. 3; Fig. 2(a)",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "At 0.5 T κxy is positive below about 4 K and negative above; the positive part disappears by 1-2 T."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "accompanied at 2.1 K by a sharp low-field peak below 1 T [Fig. 2(b), inset]",
+      "location": "p. 3; Fig. 2(b)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)",
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "The field sweep is about five times larger at 0.5 T than the temperature sweep at 2.23 K, and is not zero at zero field."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the exponential freeze-out of both signed channels as T → 0 [Fig. 3(b)]—in stark contrast to the large phonon peak in κph [Fig. 1(d)]—rules out any anomalous phonon skew-scattering contribution in the vortex state.",
+      "location": "p. 3; Fig. 3(b)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "Fig. 3(b) is the two-band model itself, not data, so it cannot exclude a contribution the model omits."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "where Re,h (T ) ≤ 1 are the parameter-free BRT suppression factors fixed by specific heat for the electron and hole gaps.",
+      "location": "p. 3, Eq. (1); Fig. 3(a) caption",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)",
+        "paper: Eq. (1)",
+        "paper: SM, BRT model in the mixed state"
+      ],
+      "summary": "The drawn curves apply the supplement's sqrt(1 - H/Hc2(T)) gap scaling, which Eq. (1) and its description omit."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Fitting Eq. (1) over 2.3 K < T < 5.8 K under the normal-state boundary condition be (H)−bh (H) = µ0 H accurately captures the low-field temperature evolution and sign reversal",
+      "location": "p. 3; Fig. 3(a)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 3(a)",
+        "paper: Fig. 3(d)"
+      ],
+      "summary": "Sign and trend are followed with one free coefficient per field, but the 0.5 T curve misses data by up to 0.6e-3."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the extracted coefficients be (H) and bh (H) reveal a crossover near 1 T from compensated two-carrier transport to an electron-dominated regime [Fig. 3(d)]",
+      "location": "p. 3; Fig. 3(d)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 3(d)"
+      ],
+      "summary": "The break depends on the fit model and on dashed guides, and be exceeds bh on both sides."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "directly accounting for the low-field peak observed at base temperature in Fig. 2(b).",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 2(b)",
+        "paper: Fig. 3(d)",
+        "paper: Eq. (1)"
+      ],
+      "summary": "Eq. (1) with the fitted coefficients gives 0.26-0.46e-3 at 2.1 K and 0.25-1 T, rising with field; the data peak at 2.2e-3 near 0.2 T."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the quadratic-in-field recovery of κxy seen in Fig. 2(b) translates to a linear variation of the normalized response κxy /κxy(n) with field",
+      "location": "p. 3; Fig. 3(c)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "Above about 0.3 Hc2 the data follow straight lines up to Hc2."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "its sign reversal below 3.5 K is a direct signature of the smaller superconducting gap on the hole band: in a single-band superconductor, a linear mixed-state recovery of κxy /H should simply vanish as H, T → 0 without changing sign.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "A-07"
+      ],
+      "basis": [
+        "paper: Fig. 3(c)",
+        "paper: SM item 2"
+      ],
+      "summary": "The intercept is an extrapolation across fields where the data depart from the line, and the single-band expectation is asserted."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the simple substitution of a mean-field gap suppression ∆i (H) ∝ √(1 − |H|/Hc2) into the standard BRT integral yields 1 − Ri ∝ (1 − |H|/Hc2 )3/2 near Hc2",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (16)"
+      ],
+      "summary": "Differentiating Eq. (16) gives dR/dy = -y^2 e^y/(1+e^y)^2, so 1 - R goes as y^3."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "At intermediate fields, vortex-state transport gives way to a linear Caroli–Cyrot recovery of κxy /κxy(n) toward the normal state",
+      "location": "p. 4, conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06",
+        "E-01"
+      ],
+      "basis": [
+        "paper: SM item 2",
+        "C-012"
+      ],
+      "summary": "The cited theory is for dirty alloys and the paper's numbers put the crystals on the clean side."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "whose sharp diamagnetic onset confirms bulk superconductivity. The ZFC susceptibility 4πχ exceeds the ideal diamagnetic value of −1 due to the demagnetization factor",
+      "location": "SM, magnetometry; Fig. S2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S2",
+        "paper: Fig. 1(a)"
+      ],
+      "summary": "Sharp transition, specific-heat jump, and a demagnetizing enhancement of the expected size."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Standard bulk probes of multiband superconductors cannot assign pairing gaps to specific electron or hole Fermi surfaces.",
+      "location": "Abstract, sentence 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-014",
+        "C-016"
+      ],
+      "summary": "Sum-over-sheet probes do not fix carrier sign, but a cited κ study did assign gaps to sheets with help from band structure."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Here we show that thermal Hall transport (κxy ), constrained by specific heat and normal-state magnetotransport, resolves this ambiguity in the compensated heavy-fermion superconductor CeRu2 .",
+      "location": "Abstract, sentence 2",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "D-01",
+        "D-04",
+        "A-07"
+      ],
+      "basis": [
+        "paper: Fig. 2(a)",
+        "paper: Fig. 3(a)",
+        "paper: SM item 2"
+      ],
+      "summary": "It supports an assignment within an assumed two-isotropic-gap, constant-lifetime model, not an unambiguous resolution."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "A low-field sign reversal in κxy places the larger gap on the heavy Ce 4f electron sheets and the smaller on the hole sheets.",
+      "location": "Abstract, sentence 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02",
+        "F-04",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2(a)",
+        "paper: Eq. (1)",
+        "C-015",
+        "C-007"
+      ],
+      "summary": "The data suggest the larger gap on electron-like carriers within the model; the heavy 4f character of those sheets is not measured."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "with the electron sheets near Γ carrying predominantly 4f character and the heaviest effective masses",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007",
+        "C-015"
+      ],
+      "summary": "The cited calculation could be read only as an abstract, which does not say this."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "This approach presents a general blueprint for assigning carrier bands to superconducting gaps and disentangling multiband quasiparticle dynamics across compensated, flat-band, and heavy-fermion superconductors.",
+      "location": "p. 4, last sentence",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3",
+        "C-011"
+      ],
+      "summary": "One material, analysed with assumptions specific to this case, does not show generality."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "we became aware of a related preprint on the thermal Hall effect in elemental Nb [38], which similarly observes a low-field sign reversal of κxy below Tc arising from two-gap pairing on electron- and hole-like bands.",
+      "location": "Note added, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-013"
+      ],
+      "summary": "The preprint reports a carrier-type crossover below Tc and a second gap of 11% of the first."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "While ∆e lies near the upper bound of previously reported gap scales in CeRu2 (8.1–12.8 K and 2.3–5.8 K), ∆h exceeds earlier estimates [27–30].",
+      "location": "p. 2",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "C-002",
+        "C-003",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The numerical comparison roughly holds, but the earlier figures are largely extrema of one anisotropic gap, not two gaps to compare one by one."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "photoemission, muon spin-rotation (µSR) spectroscopy, and thermodynamic studies have long pointed to a nonuniform gap structure [27–30], yet whether this reflects single-band anisotropy or distinct gaps on separate sheets has remained unresolved",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The cited studies report an anisotropic gap; none resolves sheets."
+    }
+  ]
+}
