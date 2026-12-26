@@ -1,0 +1,677 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "shorter SNAIL arrays are expected to provide lower added noise than longer arrays [7].",
+      "location": "Background, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "The cited work supports loss-induced noise, not a shorter-versus-longer SNAIL comparison."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The shorter metamaterial array indeed exhibits superior performance in dissipation-sensitive applications, such as single-mode or two-mode squeezing operations [26].",
+      "location": "Background, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: reference [26], p. 15–16"
+      ],
+      "summary": "The supporting reference is a placeholder."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The quantum noise at 6 GHz equals 10 pVrms / √Hz which over 4 GHz band yields rms-voltage noise of ∼ 1 µVrms , which corresponds to -107 dBm of power.",
+      "location": "Experimental Techniques, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3 (the stated density and bandwidth)"
+      ],
+      "summary": "The stated inputs give 0.63 µV and −111 dBm."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Hence, in such naive series configuration, even a modest gain of 10 dB in the first stage is sufficient to saturate the second stage.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "C-001",
+        "C-003"
+      ],
+      "summary": "The order of magnitude survives the arithmetic error in A-03."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Filtering the idler band can restore this condition and suppress the resulting nonlinear noise transfer to the signal band, reducing the added noise relative to the unfiltered case by an amount that depends on the gain of the S-TWPA [32].",
+      "location": "p. 4",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "The mechanism is in the source; the cascade-specific magnitude is not."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the filter can be chosen so that the half-pump frequency of the L-TWPA lies outside its passband. This suppresses the thermally populated (“hot”) idler spectrum generated around the half-pump frequency…",
+      "location": "p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Filter curve and pump frequency agree with the statement."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Similarly, strong idlers are completely filtered out, which prevents complication of the spectrum and avoids unwanted intermodulations in the system.",
+      "location": "p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1 and caption (pump 11 GHz, filter 5–6 GHz), p. 5",
+        "paper: Fig. 2 window 5.25–5.65 GHz"
+      ],
+      "summary": "First-stage idlers fall inside the filter passband."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "This significantly mitigated the ripples in the working bandwidth, even though they still remain noticeable, particularly at L-TWPA gain exceeding 15 dB.",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "Asserted without the comparison."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The resulting amplifier cascade achieves nearly 30 dB of total gain…",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "\"Nearly 30 dB\" is a fair rounding of the measured gain, with the ripple noted."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "…over a tunable bandwidth of approximately 1 GHz…",
+      "location": "Abstract; p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1b, 2a, 3"
+      ],
+      "summary": "Only 0.4 GHz of gain is shown and no tuning."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Our work demonstrates that it is possible to combine two TWPA amplifiers in series and operate them near quantum limit with a large gain of over 30 dB.",
+      "location": "Conclusion, p. 11",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a, Fig. 2c, Abstract"
+      ],
+      "summary": "The band gain is about 27.5 dB; over 30 dB occurs only at a ripple crest."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "On average, in the measured frequency range, the total observed gain overlaps with the linear combination with a precision of 0.1 dB.",
+      "location": "Results, p. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "The plotted mean difference is 0.17 dB."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The gain of the first amplifier, S-TWPA was set at 12 dB on average with maximum excursions of ±2 dB over the frequency range 5.25 . . . 5.65 GHz.",
+      "location": "p. 6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2a, 3b"
+      ],
+      "summary": "The mean is about 11 dB and the excursion larger than stated."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The substantial standing-wave-like variation in the S-TWPA gain is attributed to impedance mismatch due to the presence of the bandpass filter and diplexer in between the TWPA amplifiers.",
+      "location": "p. 6–7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6–7, Fig. 2a"
+      ],
+      "summary": "Attribution is not tested."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "A similar variation is observed in the gain of the L-TWPA GL = 17 ± 3 dB. In regular operation, similar devices display a gain variation of ±3 dB for 15 − 20 dB gain [8].",
+      "location": "p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a",
+        "C-001"
+      ],
+      "summary": "Matches the figure apart from the band edge."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "such a high gain could not be used in cascade operation because the amplified broadband noise from the first stage pushed the second amplifier, L-TWPA to its compression regime.",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b, p. 8",
+        "C-001"
+      ],
+      "summary": "Plausible by estimate but not isolated."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "The difference stays below 0.1 dB up to -70 dBm pump power and below 1 dB up to -66 dBm pump power, which corresponds to the S-TWPA gain of 10 and 15 dB, respectively.",
+      "location": "p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Agrees with Fig. 2b within reading uncertainty."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "…a 1 dB compression point of -101 dBm…",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2a, 2c",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "The curve gives the number, but the absolute power scale is undocumented and sits awkwardly with the second stage's expected compression."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Such a small initial increase of gain with probe power is commonly observed in the characteristics of TWPAs and in our case remains relatively low (less than 0.5 dB) compared to fully aluminum devices (∼1 dB [40]).",
+      "location": "p. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c",
+        "C-008"
+      ],
+      "summary": "The rise is as stated."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Up to probe powers around 3 dB above the power at which the gain has already begun to decrease, SNR still improves relative to the gain. The power-induced enhancement in the SNR amounts to ≃ 1 dB…",
+      "location": "p. 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Read directly from Fig. 2c."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "we hypothesize non-reciprocal noise power transfer around the probe frequency against the noise around the pump frequency, which leads to apparent improvement in TSSys…",
+      "location": "p. 8–9",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: p. 8–9"
+      ],
+      "summary": "Too vague to test as written; offered as a hypothesis."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Partially, this improvement can also be assigned to the saturation of the two-level systems present in the device medium at the strong applied monochromatic tone frequencies [42].",
+      "location": "p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: p. 9",
+        "C-008"
+      ],
+      "summary": "No measurement isolates it."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Fig. 2 d), which shows how the system noise approaches the quantum limit close to Pprobe = −103 dBm.",
+      "location": "p. 9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 2c, 2d, p. 8–9"
+      ],
+      "summary": "Fig. 2d cannot be obtained from Fig. 2c."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "…we identify a bias point for the second amplifier, L-TWPA that provides a relatively flat gain profile (±2 dB) and a reasonably low noise temperature (TLSys ≃ 1 K).",
+      "location": "p. 6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2a, 3a"
+      ],
+      "summary": "The band mean is 1.5 K."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "…ensuring that the calibration reference plane coincides as closely as possible with the input of the S-TWPA.",
+      "location": "p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1a, p. 6, Eq. 2",
+        "C-001",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "The unpumped device loss is outside the calibration and not corrected."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Using these two quantities, the added noise of S-TWPA TSAdd is calculated from Eq. 2, the result of which is shown in the top part of Fig. 3 c)…",
+      "location": "p. 9, Eq. 2, Fig. 3c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Eq. 2, Fig. 3",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "Arithmetic reproduces; the value is a lower limit."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "…while maintaining added noise close to the quantum limit.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 3c, Fig. 1a"
+      ],
+      "summary": "Noise is within a factor of a few of the limit, and the numbers are lower limits."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This high gain is achieved while maintaining an added noise temperature of ∼ ½ℏω…",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 3c, p. 10"
+      ],
+      "summary": "The paper's own noise data are 1.6 to 2.4 times the stated value."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "…the noise contribution of the 2nd, long TWPA array remains relatively small, although its noise is not completely negligible (mean value of 115 mK)).",
+      "location": "Conclusion, p. 11",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reproduced from the plotted inputs."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "we demonstrate a cascaded TWPA architecture that combines the advantages of both approaches by employing a short (736-element), low-dissipation … (SNAIL)-based TWPA as the first amplification stage, followed by a conventional long (1632-element) TWPA…",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "The architecture is shown; its advantage over a single amplifier at its own input is not measured."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Our results establish a cascade of TWPAs as a practical approach for high-gain, broadband, quantum amplification with applications in quantum information processing…",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02",
+        "D-04"
+      ],
+      "depends_on": [
+        "B-01",
+        "B-02",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 3c"
+      ],
+      "summary": "Holds for gain; breadth and quantum-level noise are narrower than stated."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "…which are in line with the best key performance characteristics of TWPAs with significantly less gain, around 20 dB [12, 29].",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "C-01",
+        "D-05"
+      ],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Compression may be comparable; the noise comparison relies on a value the data do not show."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The cascade configuration, with one short and one long TWPA array of SNAILs, allows us to optimize the first stage for ultra low noise…",
+      "location": "Conclusion, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "A low-noise first-stage operating point is measured; no optimisation is shown."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the parametric pumps are placed in such a way that the noise and mixing products from the idler side of the first TWPA amplifier become completely eliminated by the inserted inter-amplifier bandpass filter.",
+      "location": "Conclusion, p. 11",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-07"
+      ],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: Fig. 1 and caption",
+        "paper: Fig. 2a band"
+      ],
+      "summary": "First-stage idlers pass the filter."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "…while the second stage yields a stronger 20 dB boost in gain.",
+      "location": "Conclusion, p. 11",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a, p. 7"
+      ],
+      "summary": "20 dB is the peak, not the typical value."
+    }
+  ]
+}
