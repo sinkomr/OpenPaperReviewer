@@ -1,0 +1,492 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "In the limit of large prestretch and loss of tension in the actuated disk, the response of the circumferential passive annulus coincides with a previously published solution of a plane-stress problem of a membrane with a hole.",
+      "location": "Abstract; Sec. 2, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2, Eq. (6)",
+        "C-001"
+      ],
+      "summary": "Zero disk stress gives a traction-free inner edge; Eq. (6) matches the cited solution."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Matching (6) to the homogeneous disk at R = Re gives the electrode stretch ... and the actuation ratio",
+      "location": "Sec. 2, Eqs. (7)-(8), p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eqs. (7)-(8)"
+      ],
+      "summary": "Algebra follows from Eq. (6)."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Its maximum with respect to the coverage ratio is ... √5−2 ≈ 0.49, ... Δmax = (√5−1)/2 (√5−2) ≈ 0.30",
+      "location": "Sec. 2, Eq. (9), p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eq. (9)"
+      ],
+      "summary": "The printed closed forms evaluate to 0.236 and 0.146, not the quoted 0.49 and 0.30; a square root is missing."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "This provides an estimate for the electrode coverage ratio that maximizes the actuation ratio.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eqs. (8)-(9)",
+        "C-001"
+      ],
+      "summary": "Correct as a large-prestretch estimate; finite-prestretch numerics by the review agree within 7% at λo = 2.5."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "This result agrees with the experimentally verified findings of Koenigsdorff et al. (2024).",
+      "location": "Sec. 2, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "C-002",
+        "paper: Eq. (9)"
+      ],
+      "summary": "The numbers agree, but the source maximizes fixed-voltage displacement in silicone, not the loss-of-tension actuation ratio."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the infinite stretch solution is already accurate for λo ≳ 2.5, and the intermediate-to-large transition at the optimal coverage is λτo ≈ 2.1",
+      "location": "Sec. 2, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Both statements match the cited work."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The same solution is modified so that it can be used at finite prestretch, with the electrode stretch retained as a measured input.",
+      "location": "Abstract; Sec. 2, Eqs. (10)-(11), p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eqs. (10)-(11)"
+      ],
+      "summary": "Eq. (10) is accurate to 0.24% against the exact neo-Hookean solution; it coincides with the linear Lamé form."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "These tests demonstrated that the marker did not cause changes in the membrane response, dielectric strength, and even breakdown field.",
+      "location": "Sec. 3.1, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1"
+      ],
+      "summary": "No data are shown for the marker verification tests."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The voltages used in the experiments lie below the dielectric breakdown and below the loss of in-plane tension in the coated section.",
+      "location": "Sec. 3.2, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2, Fig. 6"
+      ],
+      "summary": "Data and a stress estimate agree with the statement."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The measured displacement is essentially radial",
+      "location": "Abstract; Sec. 4, Fig. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Tangential component is small over the interior."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the deformation inside the coated disk is nearly homogeneous.",
+      "location": "Abstract; Sec. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5, 6"
+      ],
+      "summary": "Deviations from a uniform stretch are about 6% of peak displacement; an unexplained near-centre offset remains."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "In the region r0 < 2/3re0 for the 7000 V experiment the measured stretch ratio is λe ≈ 1.121.",
+      "location": "Sec. 4, p. 8; Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 5, Sec. 4"
+      ],
+      "summary": "The value depends on an undescribed fit with a non-zero intercept (slope 0.124 free, 0.135 through origin)."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Only in the outer passive ring, as r0 → ro and ur itself becomes small, do the relative variations become large.",
+      "location": "Sec. 4, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 shows 57% and 28% relative scatter in the innermost bins, not only in the outer ring."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Means obtained with N > 20 differ only negligibly from those with N = 50",
+      "location": "Sec. 4, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4"
+      ],
+      "summary": "Asserted without showing the comparison."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "The clouds recorded at the other voltages have the same shape as the 7000 V field, scaled with the applied voltage.",
+      "location": "Sec. 4, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Similar shape, but the amplitude is not proportional to voltage (factor 4.3 from 4 to 7 kV)."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The electrode stretch extracted from the inner slope, inserted into the finite-prestretch estimate, reproduces the measured radial displacement throughout the passive ring.",
+      "location": "Abstract; Sec. 4-5, Fig. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "B-05"
+      ],
+      "basis": [
+        "paper: Figs. 5, 6"
+      ],
+      "summary": "The estimate lies within about one SD of the annular means; relative errors are large only near the frame."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "we observe the ability of Eq. (11) with (10) to accurately predict the measured displacement in the outer section even at relatively lower hoop stretches.",
+      "location": "Sec. 4, p. 9, Fig. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Annulus curves follow the means at all four voltages."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the measured fields are consistent with the ideal-dielectric description of the coated disk",
+      "location": "Sec. 5, p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table 1, Fig. 7a"
+      ],
+      "summary": "The voltage dependence over 4-7 kV is consistent with constant parameters; no other law is tested."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The proposed estimation for the displacement field does not rely on estimates for either the shear modulus or the permittivity of the membrane.",
+      "location": "Sec. 4, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (10)-(11)"
+      ],
+      "summary": "True by inspection."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The agreement with the ideal-dielectric description of the disk then yields an upper bound on the ratio of the shear modulus to the relative permittivity, restricting the admissible range of either parameter once the other is known.",
+      "location": "Abstract; Sec. 4, Eq. (14)",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Eqs. (13)-(14), Table 1",
+        "C-003"
+      ],
+      "summary": "The inequality holds under the stated model; it is loose and carries no uncertainty or time scale."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "At strains smaller than 0.03 (V0 < 4000V), the bound drops from about 13 to 8 kPa. At larger strains and electric excitations, its value is almost fixed at 8 kPa",
+      "location": "Sec. 4, p. 9, Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Table 1, Eq. (14)"
+      ],
+      "summary": "Table 1 reproduces from Eq. (14)."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the acceptable range for the shear modulus, between 30–50 kPa",
+      "location": "Sec. 4, p. 9, Fig. 7b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Eq. (14), Fig. 7b"
+      ],
+      "summary": "The analysis gives only an upper limit (24-56 kPa for εr 3-7), not a 30-50 kPa range."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "is in agreement with some published values ... but lower than other commonly used ones",
+      "location": "Sec. 4, p. 9-10",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "C-003",
+        "paper: Fig. 7b"
+      ],
+      "summary": "Only compatibility with an upper limit can be shown; published values depend strongly on time scale."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "a range of dielectric constants between 3 and 7",
+      "location": "Sec. 4, p. 9",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Opened sources fall within the stated range."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "both constitutive parameters, µ and εr, depend on the stretch level and the intensity of the electric field",
+      "location": "Sec. 4, p. 10",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-005",
+        "C-006",
+        "C-008"
+      ],
+      "summary": "Stretch dependence of permittivity is supported; no opened source shows that the shear modulus depends on field intensity."
+    }
+  ]
+}
