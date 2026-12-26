@@ -87,5 +87,5 @@ A recommendation in a journal's terms (accept, revise, reject) appears here only
 
 ## Appendix C: Limits of this review
 
-What could not be read, checked or accessed: missing supplementary material, references not reached, data not available, phases run without web access.
+What could not be read, checked or accessed: missing supplementary material, references not reached (after which searches), references read only as a preprint where a finding rests on them, data not available, phases run without web access.
 ```
