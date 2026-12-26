@@ -1,0 +1,873 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "quantifying the ion-induced performance loss requires a method to approximate the PCE of the equivalent device without ions",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1",
+        "C-002"
+      ],
+      "summary": "Follows from the definition of ionic loss."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "In PSCs, 𝑉IF is not necessarily equal to the built-in voltage 𝑉BI , due to the electrostatic potential drop",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Simulations show V_IF moves at fixed V_BI."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Nor is it equivalent to the illuminated open-circuit voltage 𝑉OC applied in the dark, as often used in literature to approximate this condition.",
+      "location": "p. 2",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3e, 4a",
+        "C-002"
+      ],
+      "summary": "V_IF and V_OC differ by about 0.2 V in the reference stack."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The method previously reported identifies 𝑉IF , or 𝑉flat , from pulsed 𝐽–𝑉 curves by analysing their slope at open circuit",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "Matches the method section of Hart et al."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "since this approach relies on ionic modulation of surface recombination, it may not be equally reliable across different device architectures (such as well-passivated devices)",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "A hedged and physically sound caveat."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Thus in practical PSCs with TLs, Eq. 1 and its differential form below (based on the slope of 𝐽initial ) yield only an apparent ionic conductivity 𝜎app",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1e",
+        "C-005"
+      ],
+      "summary": "Shown in simulation and consistent with prior analysis."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the extraction of 𝑉IF can be performed independently of the true 𝜎ion",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3"
+      ],
+      "summary": "A constant conductivity factor cancels in a half-height estimator."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The change of slope happens around 𝑉IF , beyond which the response is no longer linear.",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1d, 1e",
+        "C-006"
+      ],
+      "summary": "Knee lies around V_IF in the simulated stacks, though broad."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "In such cases, 𝑉50% becomes less accurate to identify 𝑉IF , as seen in Fig. 1e.",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1e"
+      ],
+      "summary": "A stated limitation that the figure shows."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Since the slope change arises from charge accumulation at the TL/PSK interface, it increases with the injection barrier height from the TL into the perovskite layer.",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Monotonic trend visible in the simulated sweep."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The 𝑉50% value is shown to remain relatively close to 𝑉IF",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "V50% stays within about 0.11 V of V_IF in the sweeps; rank order is not preserved (see E-02)."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "For the random samples, 𝑉IF extracted through 𝑉50% remains within 100 mV of the true value for most cases, validating the extraction approach.",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "Holds as a statement about the simulated space; typical error about 80 mV."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "This simple method yields comparable accuracy, with most samples within 100 mV of the true 𝑉IF",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. S1b"
+      ],
+      "summary": "Recomputed from the figure; 70 % within 100 mV."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "𝑉IF can be identified from the change in slope of the initial TIC signal as a function of preconditioning voltage, which marks the switch in polarity of the ionic accumulation, as demonstrated in drift-diffusion simulations.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Figs. 1, 2, S1"
+      ],
+      "summary": "Demonstrated in simulation to about 0.1 V when the knee is pronounced."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The preconditioning time was selected to maximize 𝐽initial (100 ms) while avoiding prolonged biasing",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S2c"
+      ],
+      "summary": "The figure shows the stated selection rule."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Based on the observed TIC timescales this preconditioning duration should be sufficient for complete ion redistribution and field screening.",
+      "location": "p. 5; restated p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. S2c"
+      ],
+      "summary": "A peak between a rise and a fivefold fall does not show equilibration."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "confirming that hysteresis was small and that preconditioning for 100 ms induced only minor changes in the device.",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3b, p. 12"
+      ],
+      "summary": "A 0.05 V shift in one device, and the scan order is stated two ways."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "In agreement with the simulations, an obvious change of slope can be seen in experiment",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3a-d"
+      ],
+      "summary": "Knee is visible in the raw points."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "indicative of the ionic accumulation polarity switch.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs. S2, S4",
+        "C-006"
+      ],
+      "summary": "Consistent with a polarity switch, but no independent measurement tests the assignment on devices."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The linear intersection 𝑉pre (Fig. S5) yields comparable estimates for 𝑉IF .",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. S5"
+      ],
+      "summary": "Shown for four of the devices only."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The reference device provides the highest 𝑉IF .",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3e"
+      ],
+      "summary": "Highest mean V50% of the four stacks."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "The device without the SAM shows a slight reduction in 𝑉IF",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 3e, Fig. S4b"
+      ],
+      "summary": "A 67 ± 38 mV difference whose sign reverses under a global-peak rule."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "which decreases further for the case without BCP",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Figs. 3e, 2b"
+      ],
+      "summary": "Lower than reference, but the ordering against no-SAM is not established."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "and drops remarkably when both interfacial layers are omitted",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3, Fig. S4d"
+      ],
+      "summary": "Drop of about 0.5 V, well beyond scatter."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "indicating a strongly reduced 𝑉BI .",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-10",
+        "A-02"
+      ],
+      "basis": [
+        "paper: Figs. 2b, 2c"
+      ],
+      "summary": "V_IF mixes offsets and V_BI, so the V_BI change is not quantified."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "This suggests that the unmodified metal contacts alone provide only a small WF difference, while the interfacial surface modifiers play a key role in establishing more favourable contact energetics",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-11"
+      ],
+      "basis": [
+        "paper: p. 5, p. 12",
+        "C-008"
+      ],
+      "summary": "Modifiers matter for the knee; electrode work functions were not measured."
+    },
+    {
+      "id": "C-13",
+      "group": "C",
+      "text": "the potential drop in PSK can far exceed the electrode WF difference, since it is set by the Fermi-level positions of the SAM-modified TLs.",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008"
+      ],
+      "summary": "The source states this for its device series."
+    },
+    {
+      "id": "C-14",
+      "group": "C",
+      "text": "The small 𝑉BI provided by the bare metal contacts may also explain why efficient PSCs can be fabricated in both n-i-p and p-i-n architectures with the same electrode ordering on ITO glass substrates.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-12"
+      ],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "A hedged explanation with no test in this paper."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Equilibrating the device at 𝑉IF and measuring fast before ions can respond provides an experimental route to quantify ionic PCE losses, or gains, relative to the condition at which the net ionic space charge is minimised.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-09",
+        "C-02",
+        "C-05",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Figs. 4, S2",
+        "C-003"
+      ],
+      "summary": "A workable estimate, with unverified timing conditions and no V_IF uncertainty."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Pulsed 𝐽𝑉 curves measured fast after stabilizing at different 𝑉pre are shown in Fig. 4a-d, for all devices.",
+      "location": "p. 5; SI p. 16",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S2b, p. 16",
+        "C-003"
+      ],
+      "summary": "Curves retain a strong V_pre memory, but a 5 ms pulse is comparable to the measured ionic transient, so frozen ions are not shown."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "for the reference devices ionic losses are mostly negligible",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4e"
+      ],
+      "summary": "No loss above 0.2 % within the protocol used."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "when the SAM is removed, the QSS PCE drops dramatically",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4a, 4b"
+      ],
+      "summary": "Large drop in the curves shown."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "as the bare ITO/PSK contact likely introduces a high rate of surface recombination.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "Plausible and hedged; not tested."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The ionic loss in this case becomes considerably high, dominated by a strong short-circuit current density (𝐽SC ) loss relative to the 𝑉IF -precondition.",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "J_sc is the largest of three sizeable terms."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "in this case only a small relative gain in PCE due to ionic accumulation can be observed",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 4c, 4e"
+      ],
+      "summary": "Gain of about 1 %, with sign robust to about 0.1 V."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "dominated by the higher open-circuit voltage (𝑉OC ) provided by ionic field screening.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "In the plotted device FF, not V_oc, is the largest contribution."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "the PCE becomes extremely low, and similarly poor for both the QSS and 𝑉IF -preconditioned 𝐽𝑉s.",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4d, 4e"
+      ],
+      "summary": "Both low; difference not resolved from zero."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "In most cases, the effect of ionic accumulation tends to reduce 𝐽SC but increase 𝑉OC .",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4a-d"
+      ],
+      "summary": "Holds for three or four of the four representative devices."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "The direction of ion-induced changes in PCE is governed by whether ion-induced current losses or photovoltage gains dominate",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08",
+        "D-10"
+      ],
+      "basis": [
+        "paper: Figs. 4b, 4c, p. 7"
+      ],
+      "summary": "A two-term balance leaves out the fill factor."
+    },
+    {
+      "id": "D-12",
+      "group": "D",
+      "text": "In the devices studied here, removing the SAM or the BCP interfacial layer produced opposite trends in the ionic PCE change.",
+      "location": "p. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4e"
+      ],
+      "summary": "Opposite signs well separated in the devices studied."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "As demonstrated here, precondition-dependent TIC measurements can provide 𝑉IF simply and reliably.",
+      "location": "Conclusion, p. 7",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07",
+        "B-09",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Figs. 2b, S2, S4b"
+      ],
+      "summary": "Simple, but experimental reliability is not established."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The analysis also offers a straightforward way to compare contact properties across device modifications independently of recombination",
+      "location": "Conclusion, p. 7",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "C-08",
+        "C-11"
+      ],
+      "basis": [
+        "paper: Figs. 2b, 3e"
+      ],
+      "summary": "Can flag large contact changes, not rank small ones."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The analysis is used to evaluate the influence of thin interfacial layers, such as self-assembled monolayers (SAMs) and bathocuproine (BCP), on the built-in potential and 𝑉IF of PSCs.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08",
+        "C-09",
+        "C-10",
+        "C-11"
+      ],
+      "basis": [
+        "paper: Figs. 2b, 3e"
+      ],
+      "summary": "V_IF effects partly resolved; V_BI not measured."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "ions can amplify or mitigate recombination losses and can thus be either detrimental or beneficial",
+      "location": "p. 6-7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-12"
+      ],
+      "basis": [
+        "paper: Fig. 4e",
+        "C-002"
+      ],
+      "summary": "Both signs observed and predicted before."
+    }
+  ]
+}
