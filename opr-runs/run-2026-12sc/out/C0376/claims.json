@@ -1,0 +1,758 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "obtain a NbTiN thin film with a uniform thickness of h = 142 nm (determined by X-ray reflectometry",
+      "location": "p. 2; S1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: S1, Fig. S1"
+      ],
+      "summary": "XRR on a co-sputtered chip gives 141.5 nm; uniformity across the wafer is not mapped, which affects no result."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "we find a film thickness of h = (141.5 ± 0.2) nm, a surface roughness of R = (1.2 ± 0.1) nm and a material density of ρ = (7.60 ± 0.05) g/cm3",
+      "location": "S1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1"
+      ],
+      "summary": "Values are plausible, but the model overstates the fringe contrast, so the tight fit errors are not established."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "For this study, we use the same thin film batch as in Ref. 51, which shows Tc = 16.3 K measured resistively using an unreleased transmission line.",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2, Ar:N2 = 34:6, h = 142 nm",
+        "C-002"
+      ],
+      "summary": "Ref. 51 states a different gas ratio (36.2/3.8) and thickness (150 nm) from those given here."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The higher Tc compared to Ref. 54, where Tc = 14.2 K, might be attributable to a difference in the deposition conditions resulting in larger grain sizes for our films.",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "C-002",
+        "C-001"
+      ],
+      "summary": "No grain-size data for either film is compared."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "We expect that, at all temperatures investigated, the NbTiN nanostring remains in the normal conducting state owing to the optical readout concept.",
+      "location": "p. 3; abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2-3",
+        "C-003"
+      ],
+      "summary": "13 K is below the quoted Tc and neither the string temperature nor its superconducting state was measured."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we obtain a tensile stress of σ = (0.56 ± 0.03) GPa at room temperature.",
+      "location": "p. 3, Fig. 2b; conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b, Eq. (2), Fig. S2b",
+        "paper: Zenodo data",
+        "C-004"
+      ],
+      "summary": "The value needs a free negative intercept that the model lacks; every individual length gives less."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the tensile stress obtained here is an average over all lengths, whereas the actual stress is larger for shorter strings and smaller for longer strings",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. S2b"
+      ],
+      "summary": "0.56 GPa exceeds the stress of every length, including the shortest, so it is not their average."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "we confirm our previous assumption of high tensile stress as 0.56 GPa = σ ≫ EIπ2 /Al2 = 0.008 GPa.",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2)"
+      ],
+      "summary": "Bending stiffness is two orders below the stress for any of the candidate stress values."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We observe a 45 % increase of the tensile stress from 0.56 GPa at room temperature to 0.81 GPa at 13 K.",
+      "location": "p. 3, Fig. 3a; abstract: up to 0.81 GPa",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a, Fig. S2b",
+        "paper: Zenodo data"
+      ],
+      "summary": "No length in the paper's data reaches 0.81 GPa; per-length rises are 51-85 %. The absolute increase of about 0.25 GPa holds."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Most of the increase, specifically 81 %, already occurs in the temperature range between 293 K and 140 K.",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a, Fig. S2b"
+      ],
+      "summary": "Recomputed 81 % from Fig. 3a and about 80 % from per-length values."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "We attribute this increase to a difference between the thermal expansion coefficients of the NbTiN and the Si substrate.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a-b"
+      ],
+      "summary": "Differential contraction is the ordinary mechanism; E shows no resolvable change."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "the usage of only a single harmonic for the tensile stress determination is prone to error and underestimates the actual value, thus creating the apparent discontinuity from 50 µm to 70 µm.",
+      "location": "S2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: S2, Fig. S2a-b",
+        "paper: Zenodo data"
+      ],
+      "summary": "A single-mode underestimate is shown only as 0-4 % on the long strings; no clear 50-70 µm step is visible, and the gap to 0.56 GPa remains."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "All temperatures display qualitatively the same trend that was already discussed for room temperature above. First, the tensile stress increases for shorter strings",
+      "location": "S2, Fig. S2b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S2b",
+        "C-004"
+      ],
+      "summary": "Monotonic at all six temperatures and in line with Ref. 59."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "we extract an average Young’s modulus of E = (188 ± 18) GPa at room temperature by averaging the mean values of all sufficiently large ∆ ≥ 5",
+      "location": "p. 3, Fig. 2c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c",
+        "paper: Zenodo data",
+        "C-005"
+      ],
+      "summary": "Recomputed 187.9 ± 17.8 GPa; strings agree with each other to a few per cent."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the Young’s modulus is effectively temperature independent within the error bars. The average value over all temperatures is E = (181 ± 23) GPa",
+      "location": "p. 3, Fig. 3b; abstract, conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: Zenodo data"
+      ],
+      "summary": "Values span 175-188 GPa, inside errors of 13-34 GPa; no dependence is resolved."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "At the highest Tmean = 257 K, we find a thermal expansion coefficient of 14 × 10−6 K−1 .",
+      "location": "p. 4, Fig. 3c; abstract, conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 3c, Fig. S2b",
+        "paper: Zenodo data"
+      ],
+      "summary": "Per-length stresses give about 10-12 ×10⁻⁶/K; 14 rests on the free-intercept stress."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This is comparable to the thermal expansion coefficients of niobium (αNb = 7.1 × 10−6 K−1 ) and titanium-niobium",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "Same order as metals; the reference values were not checked."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Within these, our data agree with Ref. 54, which inferred αNbTiN = (5.5 – 7.0) × 10−9 K−1 at 14.2 K.",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c",
+        "C-001"
+      ],
+      "summary": "The error bar is about a thousand times the compared value, so the agreement tests nothing."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "In the case of our NbTiN, the silicon does not play a large role. Instead, the stress increase is generally dominated by the thermal contraction of the NbTiN itself.",
+      "location": "S3, Fig. S3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3",
+        "paper: Zenodo data"
+      ],
+      "summary": "Dropping αSi moves α by at most 1.7×10⁻⁶/K, inside the errors."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The mechanical quality factor of this mode is Q(1)m = Ω(1)m /Γ(1)m = (18.7 ± 0.3) × 103 .",
+      "location": "p. 2, Fig. 2a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Arithmetic checks."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "For all temperatures, we observe a decrease of Γ(1)m for longer strings.",
+      "location": "p. 4-5, Fig. 4a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a",
+        "paper: Zenodo data"
+      ],
+      "summary": "Overall trend holds at each temperature, with small reversals inside the scatter."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Q(1)m shows the characteristic signature of a roughly linear increase with the string length l expected from Eq. (5)",
+      "location": "p. 5, Fig. 4b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b, Eq. (5)",
+        "paper: Zenodo data",
+        "C-006"
+      ],
+      "summary": "Holds at most temperatures within the spreads, not at 293 K, where Q rises 1.5-fold against about 5-fold predicted."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "It reaches values from 10 000 up to 60 000.",
+      "location": "p. 5, Fig. 4b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b",
+        "paper: Zenodo data"
+      ],
+      "summary": "The plotted means go down to 5 700."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "determine the intrinsic mechanical quality factor reaching values up to 0.86×103",
+      "location": "abstract; p. 5, Fig. 4c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 4 below Eq. (5), p. 5, Fig. 4b-c",
+        "paper: Zenodo data",
+        "C-006"
+      ],
+      "summary": "Reproduced, robust at 140 K to dropping the outlying 20 µm point, and stated by the paper to be a lower bound."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The data suggest an increase of Q(1)intr from room temperature to 140 K, where it reaches its maximum of (0.86 ± 0.06) × 103 , followed by a gradual decrease for lower temperatures.",
+      "location": "p. 5, Fig. 4c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 4c",
+        "paper: Zenodo data"
+      ],
+      "summary": "The 140 K maximum appears for five of the six lengths; the wording is suitably cautious."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Using the length-resolved tensile stress σ(l) (see supplementary material S2) instead of its length-averaged value increases Q(1)intr by 17 % to 30 %",
+      "location": "p. 5, Fig. 4c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c",
+        "paper: Zenodo data"
+      ],
+      "summary": "Archived values give 17-30 %."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "additional length-dependent loss channels are absorbed into the extracted Q(1)intr , which should thus be regarded as a lower bound",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (5)"
+      ],
+      "summary": "Extra losses can only lower Q·D, so the fitted value underestimates the material value if Eq. (5) dilution holds."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "we consider them, together with bulk defects, the most likely candidates in our case.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5",
+        "C-006"
+      ],
+      "summary": "No thickness, surface or mode dependence is measured for NbTiN."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "thinner films directly increase Qm through dissipation dilution since λ ∝ h/l.",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (5)",
+        "C-006"
+      ],
+      "summary": "Holds only if Qintr does not fall with thickness; under the paper's own surface-loss hypothesis it does."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "our Q(1)intr is consistent with the values we infer for the NbTiN membranes in Ref. 54 (Q(1)intr ≈ (0.3 – 2.1) × 103",
+      "location": "p. 5; S4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: S4",
+        "C-001"
+      ],
+      "summary": "Recomputed 0.27-2.1 ×10³; the range is wide and the paper states the caveats."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "our NbTiN exhibits a more than two times higher tensile stress and Young’s modulus.",
+      "location": "p. 5, Table I",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "B-04"
+      ],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Table I, Fig. S2b",
+        "C-007"
+      ],
+      "summary": "E is 2.6 times that of Al; the stress factor is 1.6-2.1 with per-length values."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the Q(1)intr of our NbTiN remains about one to more than two orders of magnitude below that of insulating counterparts",
+      "location": "p. 5, Table I",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I",
+        "C-008",
+        "C-009",
+        "C-010"
+      ],
+      "summary": "Table ratios of about 13 to 350 support the statement."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "TiN membranes reach 11×103 at 2.2 K, and fabrication advances have pushed Al drums to 400 × 103 at 10 mK.",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-011",
+        "C-007"
+      ],
+      "summary": "Both sources give these values, as estimates."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "lumped-element superconducting resonators fabricated from the same tensile-stressed film reach internal microwave quality factors of up to 0.2 × 106 at the single-photon level",
+      "location": "p. 5-6 (with the following sentence on 130 mT)",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "0.2×10⁶ is in Ref. 51, but its field robustness was measured at 2.2 K and about 10⁷ photons."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "it can also be deposited in an insulating, nitrogen-rich phase.",
+      "location": "p. 6, Refs. 85, 86",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-012",
+        "C-013"
+      ],
+      "summary": "Refs. 85 and 86 report disorder- and thickness-driven insulation in thin films, not a nitrogen-rich phase."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "our NbTiN, which has previously been investigated in the context of superconducting planar microwave resonators,51 shows a high tensile stress and a Young’s modulus comparable to other nitride systems.",
+      "location": "p. 2",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "E is of the same order as other nitrides; the stress is high for a metal film, though below Si3N4, AlN and TiN."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "With these favorable mechanical properties, NbTiN constitutes a promising material platform for future applications in cavity electro- and nanomechanics.",
+      "location": "abstract; conclusion",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3, Table I",
+        "C-002"
+      ],
+      "summary": "Tensile films that survive release into strings, plus good microwave resonators, justify 'promising'."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "Its large tensile stress makes it well-suited for dissipation dilution schemes targeting ultra-high mechanical quality factors and compatible with methods like soft clamping and clamp tapering.",
+      "location": "p. 6, conclusion",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: conclusion"
+      ],
+      "summary": "No clamped-design device or simulation is shown, and the stress and intrinsic Q are modest."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "Processed data representing all the data in the published figures, both from the main text and the supplementary material, are openly available in Zenodo",
+      "location": "p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-014"
+      ],
+      "summary": "The archive was opened and holds CSV files for Figs. 2-4 and S1-S3."
+    }
+  ]
+}
