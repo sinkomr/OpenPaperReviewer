@@ -1,0 +1,583 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "when both ports are present, i.e., in a two-port system, the coupling coefficients used to estimate 𝑄0 from Equation (1) are no longer independent",
+      "location": "Sec. 2, p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2, p. 2"
+      ],
+      "summary": "What becomes interdependent is the reflection-inferred β*, not the true β_i = P_i/P0 entering Eq. 1."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "𝛽in = 𝛽*in (1 + 𝛽*out) / (1 − 𝛽*in 𝛽*out), 𝛽out = 𝛽*out (1 + 𝛽*in) / (1 − 𝛽*in 𝛽*out)",
+      "location": "Eq. 3, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 3",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "Re-derived: with a = β_in/(1+β_out) and b = β_out/(1+β_in), solving gives a(1+b)/(1−ab)."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Equation (3) is valid when 𝛽*in 𝛽*out < 1, a condition satisfied by the conventional coupling configuration used in accelerators",
+      "location": "Sec. 2, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 3",
+        "C-007"
+      ],
+      "summary": "The condition holds; in fact it holds for any non-negative physical couplings."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "which yields 𝑃0 𝑄0 = 𝑃𝑖 𝑄𝑖",
+      "location": "Eq. 4, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from Q_k = ω0U/P_k; the Rsh convention is not stated."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "measuring 𝑃in is more challenging overall than measuring 𝑃out; consequently, 𝑃out measurements are generally used to obtain the accelerating gradient",
+      "location": "Sec. 2, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Matches established vertical-test practice."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the RF signal frequency is adjusted to minimize the phase difference by the feedback loop, thereby automatically aligning the two frequencies",
+      "location": "Sec. 2.1, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1, p. 3"
+      ],
+      "summary": "The loop servoes the detector to a set point set by the offset and phase shifter, not to a minimum phase difference."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The network analyzer … was used both to provide the PLL with an initial seed frequency for the cavity’s resonant mode and to measure cavity scattering parameters … at temperatures as low as the critical temperature.",
+      "location": "Sec. 2.1, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1, p. 3"
+      ],
+      "summary": "No cavity or cryogenic data are shown, and the only test states the cryogenic system was not yet implemented."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The PLL mode offers high stability and precise control of the power and phase of the output from the solid-state power amplifier (SSPA), making it well-suited for accurate measurements of conduction-cooled SRF cavities.",
+      "location": "Sec. 2.1, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1, Fig. 5",
+        "C-001"
+      ],
+      "summary": "No SSPA, power or phase stability, resonator or cavity measurement is presented."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "spurious components and spectral noise became apparent around the carrier, limiting the test to an FM deviation setting of approximately 450 kHz",
+      "location": "Sec. 2.1, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1, p. 3"
+      ],
+      "summary": "No spectra are shown, so the onset of oscillation cannot be judged."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "We achieved a maximum stable PLL operating range of slightly above 300 kHz",
+      "location": "Sec. 4, p. 6; Fig. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5, Fig. 6, Sec. 2.1"
+      ],
+      "summary": "Shown for a generator-to-generator bench loop, one-sided, without resonator, method or uncertainty."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "more than sufficient to accommodate typical frequency fluctuations due to microphonics in conduction-cooling systems",
+      "location": "Sec. 4, p. 6; Sec. 2.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Sec. 2.1, Fig. 6",
+        "C-005"
+      ],
+      "summary": "300 kHz far exceeds 23 Hz as a hold-in range; locking quality on a narrow resonance is untested."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "the FM input voltage ranged from approximately −0.9 to +0.8 V, which is directly reflected in the asymmetric tracking range",
+      "location": "Sec. 2.1, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 6 implies swings of 0.80 and 0.88 V, close to the stated +0.8 and −0.9 V."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "a reported frequency fluctuation of 23 Hz due to microphonics in a conduction-cooling system",
+      "location": "Sec. 2.1, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The source reports a 23 Hz peak frequency shift."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "|Γin| = √(𝑃pm / 𝑃pm^off)",
+      "location": "Eq. 5-6, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 5-6",
+        "C-003"
+      ],
+      "summary": "Correct for ideal components; circulator leakage and mismatch terms are omitted."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "(1 + |Γin|)/(1 − |Γin|) … > 1 for the overcoupling … (1 − |Γin|)/(1 + |Γin|) … < 1 for the undercoupling",
+      "location": "Eq. 7, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 7",
+        "C-001"
+      ],
+      "summary": "The two branches are correct, but no method to choose between them is given."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "we assumed that the gain 𝐺 and line attenuation 𝐿in were the same at on- and off-resonance frequencies, an assumption that is likely valid",
+      "location": "Sec. 2.2, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "A sound assumption for a nearby detuned point; standard detuned calibration."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This design now allows remote in situ |Γout| measurement without disconnecting, connecting, or reconnecting the relevant components.",
+      "location": "Sec. 2.2, p. 4; Fig. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1, Fig. 2, Sec. 2.2",
+        "C-001"
+      ],
+      "summary": "The topology gives a path for the measurement; no measurement or validation is shown."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The resulting 𝛽*out value is crucial for correctly estimating 𝛽out and, subsequently, 𝑄0 in conduction-cooling systems",
+      "location": "Sec. 2.2, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1, Eq. 2",
+        "C-001"
+      ],
+      "summary": "For a weak pickup, β_out matters strongly for Qout and Eacc but hardly for Q0."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "By adjusting 𝐿var to match 𝐿hot, we can obtain 𝑃out from the relation 𝑃out = 𝑃out^uncal |Γout| √(𝑃sg/𝑃pm)",
+      "location": "Sec. 2.3, Eq. 9-10, p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 8-10, Fig. 1",
+        "C-001"
+      ],
+      "summary": "No way of knowing L_hot is given, and no calibration result or check is shown."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "in situ 𝑃out measurements in conduction-cooling systems are particularly necessary and desirable because they effectively correspond to in situ 𝐿cold calibrations",
+      "location": "Sec. 2.3, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 8-9",
+        "C-001"
+      ],
+      "summary": "A round-trip reading tracks changes in Lcold only if the other losses are stable or known."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we developed an LLRF system enabling fully remote in situ SRF cavity measurements … This design also enables remote in situ calibrations.",
+      "location": "Abstract; Sec. 4; Fig. 1 caption",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1, Fig. 2, Sec. 3"
+      ],
+      "summary": "Remote instrument control and a re-cabling-free RF path stand; 'fully remote' does not, given a manual phase shifter and front-panel controls."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "we developed a new LLRF system design enabling fully remote in situ measurements and calibrations for the first time",
+      "location": "Sec. 4; Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. 4",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "No comparison with earlier calibration schemes is made, and close antecedents exist; a particular, possibly new, arrangement is what remains."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "enhances measurement precision through in situ calibrations",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Abstract, Sec. 2.1 (cryogenic system not yet implemented), Sec. 2.3"
+      ],
+      "summary": "No calibration, measurement, uncertainty or before/after comparison is presented."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "our LLRF system improves safety through fully remote operation",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 1, Sec. 2.3, Sec. 3",
+        "C-002"
+      ],
+      "summary": "Remote instrument control reduces the need to be near the cavity, but full remoteness and a gain over practice are not shown."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "temperature stability and uniformity in these systems are poorer than those in convection-cooling systems using costly liquid helium and can vary over time and with environmental conditions",
+      "location": "Abstract; Sec. 1",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract",
+        "C-005"
+      ],
+      "summary": "Gradients in conduction cooling are documented; the effect on these cables is not measured."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "it can be used for any other SRF cavity measurement",
+      "location": "Sec. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3 footnote 1"
+      ],
+      "summary": "The paper limits the hardware to about 1.3–1.6 GHz."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "We developed an LLRF system for SRF cavity measurements in a conduction-cooling system.",
+      "location": "Sec. 4; Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2, Fig. 4, Fig. 6, Fig. 7"
+      ],
+      "summary": "Block diagram, photographs, software screenshots and a bench lock test show a built system."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the device layer represents each instrument in Figure 1 … through a dedicated Python module",
+      "location": "Sec. 3, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Screenshots show the listed instruments under one interface; code is not available."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the same modular approach has already been reused across 10 instrument types in this and related setups at our institute",
+      "location": "Sec. 3, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3, p. 6"
+      ],
+      "summary": "No list or code is supplied."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "This decoupling keeps the remote monitor operational and the measurement history intact even if the desktop application is restarted, the operator is away, or the control PC is power-cycled",
+      "location": "Sec. 3, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3, p. 6"
+      ],
+      "summary": "With a local SQLite database, nothing shows the monitor stays up while the control PC is off."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The same database also supports long-term recording to track temperature stability and uniformity across the conduction-cooling chain.",
+      "location": "Sec. 3, p. 6; Fig. 7b",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7b, Sec. 2.1"
+      ],
+      "summary": "Logging is shown; no conduction-cooling chain was recorded."
+    }
+  ]
+}
