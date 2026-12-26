@@ -1,0 +1,25 @@
+import numpy as np
+T2eV2=195.35; L2eV=1.3015e17; eV2W=2.434e-4; kB=1.380649e-23
+rho=3.458e-6                      # 0.45 GeV/cm^3 in eV^4
+def gksvz(f):                     # eV^-1
+    ma=4.135667e-15*f; fa=5.70e12*1e-6/ma  # GeV
+    return 0.97/137.036/(np.pi*fa)*1e-9, ma
+def lim(f=3.75e9,B=7.3,V=1.678,C=0.56,Q0=2.0e5,beta=2.0,Ts=0.38,t=780,step=20e3,dfa=4.5e3,eta=0.76,snr=5.0):
+    g,ma=gksvz(f); QL=Q0/(1+beta)
+    P=beta/(1+beta)*g**2*rho/ma*(B*T2eV2)**2*V*L2eV*C*QL*eV2W
+    teff=t*(np.pi/4)*(f/QL)/step
+    S=eta*P/(kB*Ts)*np.sqrt(teff/dfa)
+    return np.sqrt(snr/S), P, S, teff
+r,P,S,te=lim()
+print("nominal g/gKSVZ=%.2f P=%.2e W SNR_KSVZ=%.2f teff=%.0f"%(r,P,S,te))
+for kw in [dict(B=8.0),dict(B=6.9),dict(C=0.45),dict(C=0.65),dict(dfa=3.2e3),dict(dfa=6e3),dict(Ts=0.37,f=3.82e9,C=0.57),dict(Ts=0.42,f=3.71e9,C=0.54),dict(Q0=1e5),dict(Q0=6e4)]:
+    print(kw, "%.2f"%lim(**kw)[0])
+n=133e6/20e3; print("steps",n,"int days",n*780/86400,"elapsed days",(31-25)+31+28+31+8, "rate", 133/((31-25)+31+28+31+8), "pure rate", 20e-3/780*86400)
+h=6.62607e-34
+for f,T in [(3.88e9,.28),(3.88e9,.4),(3.75e9,.4)]: print(f,T, T/(h*f/kB),"quanta")
+print("syst", np.sqrt(2.2**2+.5**2+5.4**2+2**2), "half", np.sqrt(2.2**2+.5**2+5.4**2+2**2)/2)
+for x in [3.700,3.77,3.833]: print(x, 4.135667e-15*x*1e9*1e6)
+print("15.63ueV in GHz", 15.63e-6/4.135667e-15/1e9)
+
+# Output, re-run in Phase 7: nominal g/gKSVZ = 1.57; B 8.0/6.9 T: 1.44/1.66; C 0.45/0.65: 1.75/1.46;
+# axion linewidth 3.2/6 kHz: 1.44/1.69; band ends: 1.52-1.70; Q0 = 1e5/6e4: 1.87/2.13.

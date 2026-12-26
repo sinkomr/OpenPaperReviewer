@@ -1,0 +1,797 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Flux jumps occur in the readout electronics of Transition Edge Sensor (TES) detectors coupled to Superconducting Quantum Interference Devices (SQUIDs), as a consequence of the periodic transfer function of SQUIDs",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard mechanism, consistent with the observed quantized steps."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "these flux jumps manifest as discontinuities in the TOD and, if not properly corrected, propagate into the calibration and map-making pipelines",
+      "location": "Sec. 1, p3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the step size relative to the noise."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Current observations constrain this parameter to r < 0.036 at 95% confidence level [4, 5].",
+      "location": "Sec. 1, p2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Number is right but the cited works report 0.037 and 0.032."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "LiteBIRD [11], Simons Observatory [12], and CMB-S4 [13] aiming to reach sensitivities corresponding to σ (r) ∼ 10−3 or better.",
+      "location": "Sec. 1, p3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "Simons Observatory targets 0.003, not 0.001 or better."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Stable operating points occur where dVsq /dϕtot > 0; points with negative slope are unstable",
+      "location": "Sec. 2.3, p5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Agrees with a linearized loop analysis."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the finite loop gain and the non-horizontal feedback load line can make the flux jump slightly lower than one flux quantum",
+      "location": "Sec. 2.3, p6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from a linearized loop model."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "yields a conversion factor of ∼ 4.36 × 105 ADU.",
+      "location": "Sec. 2.3, Eq. 2, p6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Arithmetic reproduces 4.36×10^5 ADU."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "In EBEX [28], the flux jump effect was mitigated by continuously monitoring the SQUID DC output voltage and automatically adjusting the flux bias to restore the original operating point [29].",
+      "location": "Sec. 2.3, p6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited paper describes this."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "their exact methods are computationally expensive, whereas their approximate implementations are not optimized for the characteristics of our data.",
+      "location": "Sec. 1, p3–4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "No comparison is shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "for QUBIC, this threshold is ±4, 194, 176 ADU.",
+      "location": "Sec. 3.1, p7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with Eq. 2 and Fig. 3."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "jumps occurring near the saturation limit may appear with an artificially reduced amplitude and are excluded from the analysis when the corresponding detector is flagged as saturated.",
+      "location": "Sec. 3.1, p7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the selection rule."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "25 detectors are excluded from the 2025 observations",
+      "location": "Sec. 3.1, p7; Appendix A",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches Fig. A1 under an unstated 10-of-10 rule."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "while 43 detectors are excluded from the 2023 observations.",
+      "location": "Sec. 3.1, p7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1",
+        "paper: Fig. A1"
+      ],
+      "summary": "No 2023 data shown."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The difference between successive median values is then calculated, producing a filter response analogous to that of a Haar filter.",
+      "location": "Sec. 3.2, p8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2",
+        "paper: Figs. 4, 6"
+      ],
+      "summary": "Filter as worded may not reproduce full-height peaks."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The detection algorithm is designed to identify potential flux jumps while minimizing false negatives.",
+      "location": "Sec. 3.2, p8",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2",
+        "paper: Sec. 4"
+      ],
+      "summary": "No false-negative measurement."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "These values were determined empirically and provide good performance across a wide range of detectors.",
+      "location": "Sec. 3.2, p9–10",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2"
+      ],
+      "summary": "No measure of performance."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "After analyzing multiple datasets, we have determined values that perform robustly across a wide range of detectors",
+      "location": "Sec. 3.3, p12; Appendix B",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Appendix B"
+      ],
+      "summary": "Robustness asserted, not shown."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "This two-stage approach (Haar filter detection followed by decision-tree baseline modeling) allows the identification of genuine flux jumps while rejecting false positives.",
+      "location": "Sec. 3.3, p13; restated in Sec. 5 (\"more reliable discrimination between true flux jumps and spurious detections\")",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: Figs. 7, 8"
+      ],
+      "summary": "Removal of intermediate segments is shown; rejection of false detections is not measured."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "It also yields precise onset and termination times, which are essential for subsequent correction.",
+      "location": "Sec. 3.3, p13",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.3",
+        "paper: Table 2"
+      ],
+      "summary": "Precision is not quantified and the stated tolerance looks too tight."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "We set max depth equal to the number of candidate jumps identified by the Haar filter, with a minimum value of 3.",
+      "location": "Sec. 3.3, p11–12",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A stated setting, illustrated in Fig. 6."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "most events fall within the gray region spanning 3.5 × 105 to 5.5 × 105 ADUs.",
+      "location": "Sec. 4.1, p13; Fig. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "83 % of 2023 events are in the band."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Two prominent clusters are visible around 4.5 × 105 ADUs and 9 × 105 ADUs",
+      "location": "Sec. 4.1, p13; Figs. 7, 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Clusters at one and two times a common step."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The resulting flux jump amplitude distributions are consistent with the expected values derived from the SQUID and FLL configuration, with a main population centered between 4.5 × 105 and 5 × 105 ADUs.",
+      "location": "Sec. 5, p21; Sec. 4.1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: Eq. 2",
+        "paper: Figs. 7, 8"
+      ],
+      "summary": "Centre is 8–9 % above nominal with no stated tolerance."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "This offset may arise from uncertainties and channel-to-channel variations in the effective readout parameters ... The finite loop gain and the non-horizontal feedback load line may also introduce a small deviation",
+      "location": "Sec. 4.1, p15",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Sec. 2.3",
+        "paper: Sec. 4.1"
+      ],
+      "summary": "Loop gain lowers the step, so it cannot produce an excess."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The amplitude distribution is remarkably similar to that observed in 2023",
+      "location": "Sec. 4.1, p14",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 7, 8"
+      ],
+      "summary": "Same peaks, wider distribution and larger tail in 2025."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "A smaller, but clearly identifiable, cluster is also present near 1.4 × 106 ADUs, corresponding to approximately three times the nominal flux quantum.",
+      "location": "Sec. 4.1, p14–15",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A small group sits near three times the step."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The absence of a substantial population below the nominal single quantum peak should therefore be interpreted in light of the saturation cut.",
+      "location": "Sec. 4.1, p15",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Fig. 8 itself shows 13 % of 2025 events well below the peak."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "This consistency across independent observing campaigns supports the robustness of the detection pipeline.",
+      "location": "Sec. 4.1, p15",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Figs. 7, 8"
+      ],
+      "summary": "Repeatability, not accuracy, is shown."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "the amplitude is determined from the local baseline levels before and after each discontinuity, allowing the correction to account for possible event-to-event variations arising from the FLL operating point and the readout chain.",
+      "location": "Sec. 4.1, p13",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.1"
+      ],
+      "summary": "No real event-to-event variation is demonstrated."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "The vertical dashed red lines indicate the expected amplitude range around the theoretical value.",
+      "location": "Fig. 12 caption, p19",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: Fig. 12",
+        "paper: Eq. 2",
+        "paper: Figs. 7, 8 captions"
+      ],
+      "summary": "The 'theoretical' range excludes the theoretical value."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Our correction procedure shifts all samples following a detected flux jump by the estimated jump amplitude, thereby restoring continuity with the baseline level preceding the event.",
+      "location": "Sec. 4.2, p15; Figs. 9, 10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown in the example timestreams."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "This procedure avoids the introduction of artificial features in subsequent Fourier analyses, since flagged samples are excluded from the sky projection.",
+      "location": "Sec. 4.2, p17",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.2",
+        "paper: Fig. 10"
+      ],
+      "summary": "No spectral test is shown."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "In both observing campaigns, the DT-based estimates are more strongly concentrated around the expected amplitude corresponding to a single flux quantum.",
+      "location": "Sec. 4.2, p18; Fig. 12",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12"
+      ],
+      "summary": "Holds for 2023; in 2025 only the peak bin is higher, and wider windows are not more concentrated."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This refinement significantly improves the robustness of amplitude estimation",
+      "location": "Sec. 5, p21; Sec. 4.2",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03",
+        "E-05"
+      ],
+      "basis": [
+        "paper: Table 2",
+        "paper: Figs. 11, 12"
+      ],
+      "summary": "Gain shown on nine jumps against a weak baseline; 2025 histogram does not show it."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "In all cases, the DT-based correction reduces the z-score associated with the flux jump correction",
+      "location": "Sec. 4.2, p20; Table 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Table 2 shows it."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The similarity between σnoDT and σDT indicates that the DT stage does not artificially reduce the signal fluctuations.",
+      "location": "Sec. 4.2, p20",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "True by construction."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "a window of 4000 samples provides a sufficiently broad interval to capture the local trend of the signal around the flux jumps.",
+      "location": "Sec. 4.2, p20",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.2",
+        "paper: Table 2"
+      ],
+      "summary": "Adequacy of the window is not tested."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "we present an automated pipeline to identify and correct flux jumps in the calibration data of the QUBIC ... instrument",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The pipeline is described and applied."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The proposed pipeline successfully corrects these events, allowing the recovery of affected data and enabling their use in subsequent CMB analysis.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. 4.2",
+        "paper: Table 2"
+      ],
+      "summary": "Success is shown for examples, not measured; CMB usability is untested."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "the method provides a robust and scalable solution for flux jump mitigation in TES-based CMB experiments, improving both the accuracy of amplitude reconstruction and the reliability of event identification.",
+      "location": "Sec. 5, p21",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Appendix B",
+        "paper: Appendix C",
+        "paper: Sec. 4"
+      ],
+      "summary": "Scalability holds; robustness and reliability are not measured."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Beyond QUBIC, the pipeline is directly applicable to other experiments employing SQUID-based readout systems.",
+      "location": "Sec. 5, p21",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5"
+      ],
+      "summary": "Not tested elsewhere."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "decision trees maintain a very low computational cost, even in extreme cases where up to 13 flux jumps are detected.",
+      "location": "Appendix C, p23",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Table C2 shows seconds per detector."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "on average, flux jumps affect approximately 15 out of the 256 TES, with each affected detector exhibiting around 5 flux jumps.",
+      "location": "Appendix C, p23",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Appendix C",
+        "paper: Figs. 7, 8"
+      ],
+      "summary": "Implies 2.5–3 times more events than Figs. 7 and 8 contain."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "The flux jump detection and correction pipeline described in this work is implemented in Python and publicly available in the QUBIC software repository",
+      "location": "Sec. 3.2 of Declarations, p24",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p24"
+      ],
+      "summary": "The code was not inspected."
+    }
+  ]
+}

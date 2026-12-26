@@ -1,0 +1,646 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Recent measurements in existing BA receivers suggest that unexpectedly high loop gain in the titanium (Ti) transition edge sensors (TESs) produces excess high-frequency noise that is consequently aliased down into the science band through the time-division multiplexed readout.",
+      "location": "Abstract; Sec. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1",
+        "C-001"
+      ],
+      "summary": "No data here; the cited preprint has no loop-gain result and the published version could not be opened."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The BA TES’s have an α design target of ∼100, but recent measurements measure α at around a factor of five times greater.",
+      "location": "Sec. 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "The α1 control median, 541, is 5.4 times 100 under this paper's method."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "In this case, decreasing loop gain reduces the excess aliased noise and thus the NETs. This can be done by decreasing the α parameter or Pelectrical , or a combination of the two.",
+      "location": "Sec. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eq. 1",
+        "C-002"
+      ],
+      "summary": "Follows from Eq. 1 given the A-01 hypothesis; the same relation is used in [12]."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "a steep transition corresponds to a higher α, producing stronger electrothermal feedback to destabilize the detector, thus leading to excess high-frequency noise, which gets aliased into the signal band.",
+      "location": "Sec. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 1-2",
+        "C-002"
+      ],
+      "summary": "Higher α raises loop gain and speeds the electrical response, a known stability and bandwidth concern."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "BA4-90/150 is central to achieving the program’s goal of σ(r) on the order of 0.001 by 2034, in collaboration with the South Pole Telescope (SPT) for delensing.",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-004"
+      ],
+      "summary": "The cited work projects about 0.006 falling by about 2.5 with delensing, and gives no 2034 goal."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The BICEP experiments currently have the best constraint on r, and have ruled out inflation models that were previously favored",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "[5] reports r < 0.036 (95%); whether it is still the best was not searched beyond that."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "a dichroic 90/150 GHz instrument targeting the frequency space where sensitivity to the CMB polarization is maximized.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "Recall only: 90-150 GHz lies near the CMB-to-foreground optimum; no source opened."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we fabricated and tested prototype Ti TES wafers containing 16 modified detector architectures designed to broaden the superconducting transition and reduce the transition steepness (α).",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1",
+        "paper: Table 1 caption"
+      ],
+      "summary": "Sixteen architectures were tested, of which α1 is the unmodified control, so 15 are modified."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Because measuring α does not require released detectors, this approach shortens the fabrication process.",
+      "location": "Sec. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1",
+        "paper: Sec. 5"
+      ],
+      "summary": "R(T) can be measured unreleased, but transfer to released, voltage-biased detectors is not shown."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "uniform Ti contribution lessens while the fixed contact contribution makes up an increasing share of the total change in resistance.",
+      "location": "Sec. 2.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1",
+        "C-005"
+      ],
+      "summary": "The size trend in α is measured, but no data separate contact share from length-dependent proximity effects."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "In α5 and α6, the Ti geometry is preserved, keeping Gint high, whilst reducing the contact gap by a factor of around two.",
+      "location": "Sec. 2.1",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1"
+      ],
+      "summary": "No G_int is measured; the geometry change is described but its thermal effect is not tested."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "This directly broadens the resistance-temperature R(T ) transition, and softens α.",
+      "location": "Sec. 2.1 (α7-α9)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 10",
+        "C-002"
+      ],
+      "summary": "All three Au-on-top flavors have median α above the control: 670, 651, 591 against 541."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "This mechanical modification introduces an inhomogeneity in Tc , broadening R(T ), and lowering α.",
+      "location": "Sec. 2.2 (α10, α11)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "paper: Sec. 2.2"
+      ],
+      "summary": "There is no step-free Al-first control, and six steps gave higher α (658) than two (502)."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "These TES flavors isolate whether the stack order itself affects the strength of the proximity-driven α reduction.",
+      "location": "Sec. 2.2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Sec. 2.2",
+        "paper: Fig. 9"
+      ],
+      "summary": "Moving Au under the Ti also adds a step, changes the deposition order and changes wafer."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "A higher loop gain causes a smaller separation between the thermal and electrical time constants of the detector.",
+      "location": "Sec. 2.1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The stability condition in [12] (effective thermal time above 5.8 electrical) tightens with loop gain."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "~310 mm",
+      "location": "Fig. 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1",
+        "C-001"
+      ],
+      "summary": "A single TES cannot be 310 mm long on a tile with 324 pixels; µm is evidently meant."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "For each flavor, α was extracted from fitting a sigmoid to the R(T ) transition.",
+      "location": "Sec. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3",
+        "paper: Fig. 10"
+      ],
+      "summary": "The evaluation point, fit form, curves and exclusion rules are not given, so the α values cannot be checked."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The two temperature sweep directions agree to within 17%.",
+      "location": "Sec. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3"
+      ],
+      "summary": "Only down-sweep results are given, and the compared quantity is not named."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The larger discrepancy is understood and exists because at the start of the sweep, the detectors are in different states.",
+      "location": "Sec. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. 3"
+      ],
+      "summary": "No test is shown that separates initial-state effects from thermometer lag or self-heating."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Tc was measured across all flavors and ranged 504–515 mK. The narrow band indicates that the softening mechanisms did not vary the bulk transition temperature significantly.",
+      "location": "Sec. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4"
+      ],
+      "summary": "The range is stated without per-flavor values or uncertainty; an 11 mK spread is not small beside transition widths of a few mK."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Through isolation and analysis of each architecture, we were able to characterize their α value, as well as other properties such as critical temperature (Tc ), and normal resistance (Rn Ti).",
+      "location": "Sec. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2",
+        "paper: Sec. 4"
+      ],
+      "summary": "α and a T_c range are reported; no R_n value appears anywhere."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Across 16 flavors, α ranges from ∼26 to ∼670, confirming that the fabricated designs spanned a wide range in transition steepness.",
+      "location": "Sec. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 10"
+      ],
+      "summary": "Median α runs from 26.4 to 670; individual detectors spread further."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "α12 and α13 show systematically the lowest α values (∼57 and ∼26 respectively) of any grouping",
+      "location": "Sec. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 10",
+        "paper: Table 1"
+      ],
+      "summary": "All 27 and 28 detectors lie in the lowest histogram bin of their wafer."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "which suggests that the dual attack of proximity effect and strain with the Al-first stack order proved most effective at reducing α.",
+      "location": "Sec. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "B-07",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: Sec. 2.2"
+      ],
+      "summary": "No Al-first control; strain-only flavors show no clear reduction, and adding steps to bars raised α."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The flavor with an α closest to the prescribed target value of 100 is α4 at 105.6.",
+      "location": "Sec. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 10"
+      ],
+      "summary": "|105.6-100| = 5.6, smaller than for α16 (45) and α12 (43)."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "While a lower α was desired, a ‘too low’ α would also not be viable since the bandwidth over which we could bias would be too small.",
+      "location": "Sec. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4"
+      ],
+      "summary": "No lower limit, calculation or definition of the bias bandwidth is given."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "An α ∼193 offers a robust factor of three reduction from the α1 control",
+      "location": "Sec. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 10"
+      ],
+      "summary": "The ratio of medians is 2.8, from 9 devices with a wide spread; \"robust\" is not shown."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "would not pose the same fabrication difficulties as α4.",
+      "location": "Sec. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4"
+      ],
+      "summary": "No yield, tolerance or process data for α3 or α4 are given."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "it is possible to tune α over more than an order of magnitude using TES fabrication recipe modifications.",
+      "location": "Sec. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "Within wafer 2 alone, median α runs from 26.4 to 658, a factor of 25."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The previously defined strict factor of five reduction may be loosened, and α3 could satisfy requirements whilst yielding a more manufacturable and reproducible TES compared to α4.",
+      "location": "Sec. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06",
+        "D-07",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Sec. 5",
+        "paper: Table 1"
+      ],
+      "summary": "α3 is a supported candidate to test; that it could meet requirements has no budget, bath-temperature data or released-device result behind it."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "This method lowers the Pelectrical required to push the TES into transition, and further decreases the loop gain.",
+      "location": "Sec. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. 5",
+        "paper: Eq. 1"
+      ],
+      "summary": "Raising T_b lowers the power to reach T_c, and so L in Eq. 1; the size of the effect is not given."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "In parallel, we have experimented with decreasing Pelectrical through elevating our focal plane temperature.",
+      "location": "Sec. 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1"
+      ],
+      "summary": "No result of these experiments is shown."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Full detector arrays of both α3 and α4 released detectors are currently being fabricated.",
+      "location": "Sec. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5"
+      ],
+      "summary": "A statement of work in progress that nothing in the paper can test."
+    }
+  ]
+}

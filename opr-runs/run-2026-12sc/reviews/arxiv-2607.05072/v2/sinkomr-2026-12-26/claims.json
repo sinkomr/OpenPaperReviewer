@@ -1,0 +1,870 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "α = √Φ0/2πJcR2 is the damping constant",
+      "location": "Sec. II, after Eq. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 2-3"
+      ],
+      "summary": "The printed expression is not dimensionless; the junction capacitance is missing."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "These three requirements are verified by WRSpice (WRS) simulation",
+      "location": "Sec. II",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "The windows 0.3 < β < 0.9 and βload > 1.2 are stated without the simulations that give them."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "a drive current that only exceeds the soliton injection threshold by 1% can result in trapping of the soliton in the middle of the JTL",
+      "location": "Sec. II",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "Monte Carlo result stated without disorder width, sample number or data."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "our DACs did not show trapping, latching, or other hysteretic complications during test",
+      "location": "Sec. II",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Every above-threshold amplitude in Fig. 5a shows accumulation with N, as expected for repeatable injection and removal."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The soliton DACs that we fabricated had Icrit = 340µA, with a 6 pH input mutual.",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "6 pH × 340 µA = 2.04e-15 Wb = 0.99 Φ0, the expected scale for injecting one fluxon."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the total flux δΦ thrown by the DAC results in a 90◦ phase",
+      "location": "Sec. IV",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1, 4, 6a"
+      ],
+      "summary": "Design values agree: about 4.8 µA × 4.6 pH = 0.0107 Φ0 against the 0.0112 Φ0 needed."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "R > 10 Ω bulk shunts introduce a negligible, picosecond delay between the input and output waveforms.",
+      "location": "Sec. III",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "No simulated waveform is shown, and it is stated for β = 0.5 while the device has β = 0.60."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "The flux thrown by the DAC, however, decreases slowly as the drive amplitude increases above threshold.",
+      "location": "Fig. 4 caption",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Fig. 4 shows the rising edge moving earlier with amplitude while the falling edge stays fixed."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The 10-spoke, 100 Ω shunted design shows -60 dB or better attenuation across 300 GHz of bandwidth.",
+      "location": "Sec. III",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "The green curve stays below about -63 dB; it is a design with bulk shunts that was not the one tested."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Transmon f01 frequencies are typically 5-12 GHz, where the attenuation is better than -80 dB.",
+      "location": "Sec. III",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "Both 10-spoke curves are near -90 to -100 dB at 5-12 GHz in simulation."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The resonances can be damped out by including 100 Ω shunts on every JJ in the middle of the DAC (green).",
+      "location": "Fig. 2 caption",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "The green curve lacks the resonance peaks of the blue one."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We observed no measurable degradation of T ∗2 until the control noise amplitude, Inoise, exceeded the soliton injection threshold, Icrit.",
+      "location": "Sec. III; abstract \"filters control noise\"; conclusion",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 and caption"
+      ],
+      "summary": "Protection is shown at one below-threshold noise level and 9 MHz bandwidth, without a noise-off trace; the onset is not located."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "any noisy drive with a reasonable signal-to-noise ratio that’s greater than ∼ 10 would be capable of driving the DAC without degrading transmon T ∗2 .",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. III, Fig. 3"
+      ],
+      "summary": "No noisy pulse driving a gate was tested and the figure of about 10 has no derivation."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "we see complete T ∗2 degradation (when the qubit is not protected by the DAC) for even small Inoise ≪ Icrit",
+      "location": "Sec. III",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 and caption"
+      ],
+      "summary": "One level, 1 V, on an ancilla; that is about 0.4 of threshold rather than much less, and no noise-off trace is shown."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "demonstrated that a single noisy control line can be used to drive many DACs on a single chip without degradation in the passive T1 and T ∗2 times of the qubits they control",
+      "location": "Sec. I",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. I, Fig. 3"
+      ],
+      "summary": "No T1 data with and without noise or DAC are shown, and T2* is shown for one qubit."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "The DAC rejected the input trapezoidal pulse when its amplitude was below the soliton injection threshold, resulting in zero measurable DAC-induced relaxation after 800 pulses",
+      "location": "Sec. IV",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Below about 2.35 V P(1) stays at its baseline for all N; \"relaxation\" here means excitation from |0⟩."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "We introduce a superconducting digital-to-analog converter (DAC) that filters control noise, provides native multiplexing",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-08"
+      ],
+      "basis": [
+        "paper: Sec. III-IV, Fig. 5a"
+      ],
+      "summary": "Below-threshold rejection is shown; selective addressing of one DAC among several was not done."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Our initial demonstration shows that the DAC can successfully perform 5.6 ns S-gates on transmons.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Fig. 6a",
+        "C-002"
+      ],
+      "summary": "Interleaved decays show an error of order 1-2% per gate, far from the 1/3 an identity would give; data are for one transmon."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Quantum simulations show qualitative agreement with the measured data",
+      "location": "Abstract; Sec. IV; Fig. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Both panels show a threshold and fringes against amplitude; magnitudes and fringe positions differ."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "yielding an average excitation probability per gate of 0.05% over the first 100 gates at the peak (maximal destructive interference)",
+      "location": "Sec. IV; abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Reading Fig. 5a gives about 0.045-0.05% per gate at the strongest amplitude; no uncertainty, one qubit, excitation from |0⟩ into |1⟩ only."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the data in Fig. 5 demonstrates that the injected soliton is removed each time the DAC input drive is turned off.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Excitation that keeps growing with pulse number needs the flux to change on each pulse."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "find that the DAC-induced relaxation rate from the qubit |1⟩ state is below the intrinsic T1 rate limit of the transmon.",
+      "location": "Abstract; Sec. IV",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV (no figure, table or rate for |1⟩ preparation)"
+      ],
+      "summary": "The measurement is described in one sentence; no data, rate, uncertainty or bound is given."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The DAC-induced excitation rate, γ↑, in Fig. 5a, was 36 times smaller than the DAC gate errors, so this was also a minor contribution.",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 5a, 6a"
+      ],
+      "summary": "1.8%/0.05% = 36 (38 with the 1.9% S value); excitation is small beside the total."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "the simulated excitation probability is lower, in part due to the fact that the physical layout contained 30 soliton DACs which are simultaneously triggered",
+      "location": "Fig. 5 caption",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5, 6b"
+      ],
+      "summary": "No excitation measurement varies the number of firing DACs, and ancilla excitation is not shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "reveal that, when scaling to many qubits, the DAC’s performance may be limited by a non-local, DAC-induced phase error of 1.6% per gate",
+      "location": "Abstract; Sec. IV; Fig. 6b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV, Fig. 6b",
+        "C-002"
+      ],
+      "summary": "An ancilla idle error rises above threshold by about 1.4%; that it is phase error, caused by DAC firing, of 1.6% magnitude, is not isolated."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Compared to the DAC S-gate IRB infidelity of 1.9±0.4%",
+      "location": "Sec. IV; Fig. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The estimator is not stated, and the standard single-qubit formula applied to the plotted decays does not return 1.9%."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "most of the error associated with pulsing the DACs was observed to come from triggering DACs that are not directly connected to the measured qubit.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. IV, Fig. 6"
+      ],
+      "summary": "Ancilla and connected-qubit errors are comparable, but they are different qubits and other DACs were never switched off."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "showing that the gate errors were independent of the DAC hold time.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "The S and T values cannot distinguish no dependence from error proportional to hold time."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "the data indicates that they are generated from the rising and falling edges of the DAC.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "It follows only from hold-time independence, which is not established."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "we determined that phase noise dominated our gate errors.",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "C-05",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. IV-V"
+      ],
+      "summary": "Excitation is small, but relaxation data are not shown, leakage is not measured and coherent angle error is not separated from noise."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "we measured a DAC T-gate infidelity of 1.8±0.7%",
+      "location": "Sec. IV",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "The value is estimated from Ramsey and excitation/relaxation experiments; neither the data nor the analysis is shown."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "In simulation, we identified the likely culprit of this noise as JJ superconducting phase oscillations within the middle of the DACs.",
+      "location": "Sec. V",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV-V, Fig. 2"
+      ],
+      "summary": "No simulation couples mid-DAC oscillations to a qubit, and Sec. IV says modelling the EMI was beyond scope."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "As these non-local EMI are mitigated, the gate fidelity is expected to approach the simulated single-DAC fidelity.",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Figs. 5, 6, 8"
+      ],
+      "summary": "The single-DAC model underestimates measured excitation and leaves out most error sources, so agreement after mitigation is not shown."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "predict that the DAC excitation rate can be lowered 10 times further by overdamping the Josephson junction (JJ) in the DAC load loop.",
+      "location": "Abstract; Fig. 8",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 5, 8"
+      ],
+      "summary": "Fig. 8 shows more than tenfold lower simulated excitation; the single-DAC model already gives about ten times less than measured, so hardware benefit is untested."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the average soliton DAC-induced leakage error is minimized when the slew rate is 175 ps or slower",
+      "location": "Sec. IV",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "In Fig. 8 leakage reaches its floor near 110-120 ps, not 175 ps."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the average gate infidelity is minimized for DAC slew rates in the range of 60-115 ps, to around 4 × 10−6",
+      "location": "Sec. IV; Fig. 8",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "The moving average is flat at about 3-4e-6 over that range within its scatter."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This is well below the surface code threshold, before accounting for separate effects such as intrinsic qubit noise and non-local DAC-induced errors.",
+      "location": "Sec. V",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "4e-6 is far below percent-level thresholds (recalled; [37] not opened); the sentence states what is left out."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "During the quasiparticle relaxation process, lower, GHzfrequency photons can be emitted which directly drive qubit transitions[35].",
+      "location": "Sec. IV",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The cited work treats quasiparticle relaxation by phonon emission; it does not report photon emission driving qubits."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "which would result in a lower bound for the S-gate phase error of approximately 0.1%.",
+      "location": "Sec. IV",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "About 0.08% is what a full 200 ps timing error would give, an upper-type figure, not a lower bound."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The device we designed had a simulated DAC slew rate of 10 ps and simulated DAC-induced excitation probability per gate of 5 × 10−5",
+      "location": "Sec. IV",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "Fig. 5b peak 0.042 at 800 gates is 5.3e-5 per gate."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "we demonstrate the design, test, and simulation of a proof-of-principle CMOS-controlled superconducting soliton DAC",
+      "location": "Sec. I; abstract \"can be controlled by CMOS\"",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV-V"
+      ],
+      "summary": "The drive was a room-temperature AWG; no cryo-CMOS or integrated CMOS source was used."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "allowing the DAC to perform a fixed-time, high-fidelity gate that’s robust to fabrication variance or flux offsets in the quantum circuit.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV (\"In design, a DC-controlled tunable coupler would replace the fixed mutual\")"
+      ],
+      "summary": "No tunable coupler was built or simulated, and no robustness to variance was tested."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "The analog flux output by the DAC can be easily controlled by varying the soliton hold time",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "Hold time sets accumulated phase by construction, but no calibration curve is shown and the AWG steps were 200 ps."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "This approach can be scaled to large numbers of individually-tunable quantum gates by including a DCbiased tunable coupler",
+      "location": "Sec. I",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02",
+        "B-09"
+      ],
+      "basis": [
+        "paper: Sec. I, IV"
+      ],
+      "summary": "A proposal whose coupler, memory and addressing were not demonstrated, with a measured non-local error that the paper says may limit scaling."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "The three-shunt design had slightly higher gate fidelity",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "No numbers for the single-shunt design are given."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "this demonstrates that the DAC turns a noisy classical control pulse at its input into an analog-tunable, smooth, low-excitation, high signal-to-noise waveform",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Sec. V, Fig. 3"
+      ],
+      "summary": "The output waveform and its noise were not measured, and no noisy gate pulse was applied."
+    }
+  ]
+}

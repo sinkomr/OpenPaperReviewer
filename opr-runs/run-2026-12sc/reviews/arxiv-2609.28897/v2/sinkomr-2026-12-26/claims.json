@@ -1,0 +1,764 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "demonstrating saturated internal detection efficiency (IDE) at wavelengths up to 1550 nm, evidenced by the distinct plateau in the photon count rate.",
+      "location": "p. 3, Fig. 1a; abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "All four wavelengths reach flat plateaus over more than 100 µA."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "In this saturated regime, every photon absorbed by the superconducting strip triggers a detection pulse.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 1a"
+      ],
+      "summary": "A plateau indicates saturation; it does not measure that IDE equals one."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "slew-rate-corrected timing jitter of 13.2 ps at 532 nm and 20.4 ps at 1550 nm",
+      "location": "abstract; p. 4; Fig. 1b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b, pp. 4, 14"
+      ],
+      "summary": "Figure shows these widths, but the correction that defines them is not described."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Despite its increased width and use of only room-temperature amplifiers, the slew-rate-corrected jitter remains sub-30 ps, rivaling the performance of much narrower devices.",
+      "location": "Fig. 1b caption",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 1b",
+        "C-004"
+      ],
+      "summary": "Sub-30 ps follows from Fig. 1b; no narrower device is named for the comparison."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the inherently large hundreds of microamp operational bias currents yield a high signal-to-noise ratio (SNR), and simplify the required readout architecture.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Pulses of about 0.3 V with room-temperature amplification."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The peaks centered at approximately −10 µm and 10 µm correspond to relatively faster slew rates, indicating edge detection events, whereas the center detections (0 µm) exhibit noticeably slower slew rates.",
+      "location": "p. 4, Fig. 1c,d",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d"
+      ],
+      "summary": "The map shows fast slew near ±10 µm and slow slew near 0 µm."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "we demonstrated that the transverse coordinate of photon incidence dictates the slew rate of the output pulse.",
+      "location": "p. 12, Conclusion; p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 1d, 2d, 3c"
+      ],
+      "summary": "A population-level dependence is shown; a one-to-one, resolved mapping is not."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "shifting the threshold further from the signal onset alters the jitter distribution from a nearly Gaussian to a bimodal shape.",
+      "location": "p. 4, Fig. 2b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Bimodality appears at −100 mV, but the −20 mV histogram is not nearly Gaussian."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The two peaks in this bimodal structure correspond to the edge (faster slew) and the center (slower slew) of the device.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 2c, 2d"
+      ],
+      "summary": "Delay, slew and spot position move together as the assignment requires."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "translating the illumination spot toward the strip edge causes proportional growth in the counts associated with the earlier edge peak.",
+      "location": "p. 4, Fig. 2c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Growth is monotonic over three unquantified positions; proportionality is not shown."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "we reveal that detector timing jitter is strongly influenced by a spatially dependent slew rate between edge and center absorption events.",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Figs. 2b–d"
+      ],
+      "summary": "At high thresholds the slew difference accounts for the observed peak separation."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "if the readout electronics can threshold close to the signal onset, the transverse jitter effects arising from slew rate dependence can be mitigated.",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The −20 mV threshold reduces width from about 59 to 35 ps."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "this transverse coordinate effect introduces a distinct, additional spatial contribution",
+      "location": "pp. 6–7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [],
+      "summary": "Its correlation with slew distinguishes it from propagation delay."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "a spatially dependent single-photon slew rate originating at the strip edge could easily mimic or mask multi-photon signatures.",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "A hedged caution consistent with a 30% single-photon slew spread."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "This spatial discrepancy is the primary mechanism driving the emergence of macroscopic bimodal jitter in micrometer-scale geometries.",
+      "location": "p. 12, Conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "Shown in one 20 µm device at high threshold, not for micrometre geometries generally."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the bimodal edge and center peak structure is suppressed, leaving a primarily Gaussian distribution with a reduced full-width at half-maximum (FWHM)",
+      "location": "p. 7, Fig. 3b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a,b"
+      ],
+      "summary": "The 14.4 mA histograms are single-peaked and narrower at all three positions."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "This in-situ tuning minimizes the latency mismatch",
+      "location": "abstract; p. 8 \"converges\", Fig. 3d",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3c,d"
+      ],
+      "summary": "Histograms merge, but the slew clusters show the delay reversed at similar size."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "leading to a reduction in the FWHM going from 48.8 ps to 28.4 ps.",
+      "location": "Fig. 3b caption",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "Read widths agree within reading error."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the rail can be utilized to actively tune the timing dynamics of the SSPD, effectively counteracting the location-dependent slew rate",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3c,d"
+      ],
+      "summary": "The rail changes delays; the two slew values do not move."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "This shift correlates with a reduction in the local bias current at the edges, a direct consequence of the field induced by the rail.",
+      "location": "p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3d",
+        "C-002",
+        "C-004"
+      ],
+      "summary": "The delay shift is seen; the local current is inferred from theory, not measured."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "when current is supplied to the rail in the opposite direction, the location-dependent slew rate amplifies, and we observe an increased temporal separation in the edge jitter.",
+      "location": "pp. 8–9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 8–9"
+      ],
+      "summary": "No reversed-current data are shown."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "Beyond improving the switching current, we demonstrate that the rail can be utilized to actively tune the timing dynamics of the SSPD",
+      "location": "p. 7",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Rail jitter reduction on 20 µm WSi was already in ref. 14; the position-resolved view is the addition."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "The rail reduces the self-field density at the edges of the SSPD, pushing the bias current inward and away from edge defects that typically cause premature switching.",
+      "location": "p. 7",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Both cited works support it by calculation."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the device exhibits a distinct plateau in the 1064 nm subtracted photon count rate, with intrinsic dark counts remaining negligible until the bias current closely approaches the critical switching current",
+      "location": "p. 11, Fig. 5a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plateau and late dark-count upturn are visible."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "when the temperature is elevated to 1.625 K (∼ 0.5Tc )(Fig. 5b) with no active current redistribution, the intrinsic dark count rate (DCR) increases sharply at lower bias currents.",
+      "location": "p. 11, Fig. 5b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Upturn moves to about 368 µA and the plateau shrinks to about 10 µA."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "By applying an active rail current, we mitigate localized current crowding at the edges where these premature vortices preferentially enter, systematically shifting the onset of the DCR to higher bias currents and restoring a viable detection plateau at 1.625 K.",
+      "location": "p. 11, Fig. 5b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 5b",
+        "C-001"
+      ],
+      "summary": "The plateau widens from about 9 to 25 µA and the dark-count onset moves up with rail current."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "mitigates thermally activated intrinsic dark counts, extending the device's ability to operate at higher temperatures.",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "At 1.625 K the rail clearly widens the usable bias range."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The localized heating introduced by the active rail remains well within the thermal budget of the cryogenic stage",
+      "location": "p. 11",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 11",
+        "C-001"
+      ],
+      "summary": "No temperature or power data for the rail."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "also establishes a clear pathway for operating higher-Tc materials, such as NbTiN, at elevated temperatures accessible by compact 4 K cryocoolers.",
+      "location": "p. 3; repeated p. 12",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 3, Fig. 5"
+      ],
+      "summary": "No data or estimate for NbTiN; it is a prospect."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "without sacrificing the spatiotemporal tuning enabled by the rail.",
+      "location": "p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Figs. 3, 5"
+      ],
+      "summary": "No timing data at elevated temperature are shown."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The detection event near the edge of the wire features both a shorter latency between absorption and the onset of the voltage transient and a faster initial increase in voltage compared to detection events in the center",
+      "location": "p. 9, Fig. 4d",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The simulated traces show both features."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "For detection events that begin near the edge of the wire, this expansion takes place over more of the wire's width as the vortex front traverses the wire, leading to the formation of a wider normal domain and a more rapid increase in electric potential",
+      "location": "p. 9, Fig. 4a–c",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [],
+      "summary": "Snapshots are consistent with the described expansion."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "comparing these dynamics with time-dependent Ginzburg-Landau (TDGL) modeling elucidates the physical origins of the position-dependent photoresponse",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4, p. 14"
+      ],
+      "summary": "The model gives a plausible qualitative mechanism; no quantitative comparison tests it."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the normal domain formation and current redistribution are anticipated to exhibit the same qualitative behavior.",
+      "location": "p. 10",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [],
+      "summary": "A hedged expectation that the paper states as such."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The model also helps explain how the application of superconducting rail current reduces the timing jitter of these devices.",
+      "location": "p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: pp. 9–10, 14, Fig. 4"
+      ],
+      "summary": "No simulation includes a rail or a modified current profile."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "the fundamental detection physics governing these micro-scale geometries remains largely unexplored.",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Ref. 14 also says the timing dynamics are not understood."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "This combination of geometry- and Meissner-induced current crowding restricts the operational switching current and lowers the energy barrier for vortex entry at the edges",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Supported by both sources opened."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "as the active width scales, the bias supercurrent distribution across the strip becomes non-uniform [22].",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "Ref. 22 is about position-dependent efficiency in one narrow nanowire, not width scaling."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "This spatial discrepancy generates a latency mismatch between edge and center absorption events, broadening the timing jitter of wide SSPDs [26].",
+      "location": "pp. 2–3",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "Ref. 26 predicts it by calculation; its measured jitter was instrument limited."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "it enables the potential for single-strip 2D spatial mapping when combined with established longitudinal time-of-flight techniques [27].",
+      "location": "p. 3",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 1d"
+      ],
+      "summary": "Both edges give the same slew, so the transverse coordinate is ambiguous in sign."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "By setting voltage thresholds near the pulse onset or using a two-threshold system to simultaneously extract the slew rate, researchers can minimize the influence of transverse spatial delays.",
+      "location": "p. 12",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [],
+      "summary": "Low threshold and slew correction both narrow the histograms."
+    }
+  ]
+}

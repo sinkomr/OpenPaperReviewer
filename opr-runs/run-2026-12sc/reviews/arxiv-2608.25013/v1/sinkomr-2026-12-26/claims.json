@@ -1,0 +1,594 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Maps from the BICEP collaboration have reached a sensitivity at which readout-induced systematics are beginning to rise above the noise floor, including crosstalk artifacts and bandwidth limitations.",
+      "location": "Sec. 1, p. 2; Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1"
+      ],
+      "summary": "No map, null test or citation shows the systematic; the material to judge it is not in the paper."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "These systematics are successfully addressed at the data analysis stage",
+      "location": "Sec. 1, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. 1"
+      ],
+      "summary": "No analysis or citation is given."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the most recent joint analysis yields r0.05 < 0.036 at 95% confidence with σ(r) = 0.009",
+      "location": "Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "Matches the BK18 abstract."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the BICEP collaboration has set the current world-leading constraint on the tensor-to-scalar ratio r",
+      "location": "Sec. 1, p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "C-006",
+        "C-007"
+      ],
+      "summary": "A later reanalysis using the BICEP/Keck 2018 data reports a tighter limit, r < 0.032."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "has produced the deepest polarization measurements of the CMB at 95 GHz",
+      "location": "Sec. 1, p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The BICEP3 paper reports the deepest 95 GHz polarization map at its date."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Both the detector and readout technology have been successfully proven by multiple CMB experiments over the past decade.",
+      "location": "Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-009",
+        "C-010",
+        "C-011"
+      ],
+      "summary": "The cited instrument papers describe TES arrays read out by SQUID time-division multiplexing."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Improvements include faster, fully differential SQUID designs",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "paper: Sec. 2"
+      ],
+      "summary": "Differential design is documented for mux21; the speed part is judged under C-03."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "improved RF rejection through the implementation of fully differential signal paths",
+      "location": "Sec. 2, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "paper: Sec. 2.3"
+      ],
+      "summary": "The cited work reports lower EMI susceptibility with differential input coils; the paper says it has not yet shown this itself."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "for 50 rows with a row select subgroup of 10, the required number of wire pairs with mux21 is 15 as opposed to 50 in traditional TDM systems",
+      "location": "Sec. 2, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2",
+        "C-005"
+      ],
+      "summary": "10 row selects plus 50/10 = 5 group switches gives 15 pairs."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "This reduces the heat load on the lowest temperature stages of the cryogenic system, as well as the integration cost and complexity of these TDM chips.",
+      "location": "Sec. 2, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Sec. 2"
+      ],
+      "summary": "Fewer wires lowers wiring load and integration effort; cost and complexity of the chips themselves are not assessed."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "higher TES signal amplification",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5, Sec. 2.3"
+      ],
+      "summary": "Only one of two candidate SSAs has higher gain than the single-ended one, none is selected, and SQ1 gain is not measured."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The row dwelling time is set primarily by the cryogenic SQUID components",
+      "location": "Sec. 2.1, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1, Sec. 3",
+        "C-002"
+      ],
+      "summary": "No test separates cryogenic from warm-electronics limits, and the paper expects the time to improve with new warm electronics."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "a significant aliased noise penalty, which scales with the square root of the multiplexing factor",
+      "location": "Sec. 2.1, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1"
+      ],
+      "summary": "Follows from noise bandwidth against per-channel sampling rate."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "a transient current is present in the readout column from the previous row that persists with a time constant set by the self-inductance of the SQ1 input coil and readout circuit resistance",
+      "location": "Sec. 2.2, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2",
+        "C-002"
+      ],
+      "summary": "The switched loop is the SQ1 output into the SSA input coil; the SQ1 input coil sits in the TES bias circuit."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Raw traces of a representative channel of mux21 readout sampled at 50 MHz (gray) and the median across all traces (red).",
+      "location": "Fig. 1, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1, Fig. 2"
+      ],
+      "summary": "The trace settles at 0.8 µs, well below the chip medians of 0.98–1.10 µs, and the settling criterion is not stated."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "We find a 10% reduction in median settling times for mux21 cryogenic chips compared to current systems.",
+      "location": "Sec. 2.1, p. 4; Sec. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2, Fig. 4 caption"
+      ],
+      "summary": "Every chip median lies below the current-system median, by 8–18 %; the criterion and the comparison hardware are not described."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "demonstrating the increase in bandwidth through faster SQUID designs",
+      "location": "Sec. 3, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2, Sec. 2.1"
+      ],
+      "summary": "Shorter settling is shown; bandwidth is not measured and the SQUID design is not isolated as the cause."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This is expected to improve when implementing the upgraded warm TDM electronics and faster, fully differential SSAs.",
+      "location": "Sec. 2.1, p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Sec. 2.1, Sec. 2.3"
+      ],
+      "summary": "No estimate is given, and one of the two differential SSAs is described as having lower bandwidth."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We measure time-forward crosstalk in the mux21 readout module by shorting the TES input coil of one row in a given chip.",
+      "location": "Sec. 2.2, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2, Fig. 3"
+      ],
+      "summary": "The design gives open rows as built-in nulls and Fig. 3 shows a detectable response."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "For trow > 2 µs, we measure a mean crosstalk amplitude of ∼0.02%.",
+      "location": "Sec. 2.2, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Fig. 4 points above 2 µs are 0.020 % and 0.014 %."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We interpolate the crosstalk percent amplitude at the minimal trow of 1.24 µs",
+      "location": "Sec. 2.2, p. 5 (value 0.14 %)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Log-linear interpolation between 1.18 and 1.38 µs gives 0.141 %; the spread is wide."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The minimal trow shown by the vertical black dashed line is determined by the median settling time from Fig. 2, with 0.2 µs added",
+      "location": "Fig. 4 caption, p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2, Fig. 4"
+      ],
+      "summary": "A median leaves about half of the components unsettled at that dwell time."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "We measure an order of magnitude reduction in the percent amplitude crosstalk for equivalent BICEP3 trow.",
+      "location": "Sec. 2.2, p. 5; Sec. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "C-001"
+      ],
+      "summary": "At BICEP3’s 1.8 µs the factor is about 6–8, and the two numbers come from different measurements on different systems."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the 3x2 has the greatest modulation depth of 9.9 mV",
+      "location": "Sec. 2.3, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 peak-to-trough values match the legend."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The 3x2 SSAs (purple) showcase increased gain at the cost of a reduction in bandwidth, while the 2x3 SSAs (red) have increased bandwidth with reduced gain.",
+      "location": "Fig. 5 caption, p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5, Sec. 2.3"
+      ],
+      "summary": "Fig. 5 is a static transfer curve and carries no bandwidth information."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "This increase in SSA gain reduces the readout noise contribution referred to the TES input.",
+      "location": "Sec. 2.3, p. 6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.3"
+      ],
+      "summary": "Holds for the room-temperature amplifier term at otherwise equal conditions; no noise is measured."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Finally, we demonstrate the first operation of fully differential SSAs that will enable improvements in the RF rejection of the readout chain.",
+      "location": "Sec. 3, p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5",
+        "C-003"
+      ],
+      "summary": "Modulation curves are shown, but priority is not established: reference [10] already reports measurements with differential-input SSA arrays."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Measurements made through legacy single-ended warm readout electronics show the upgraded cryogenic readout chain performs as well as or better than the TDM system currently fielded",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Sec. 2.1–2.3, Sec. 3"
+      ],
+      "summary": "Only settling time and crosstalk are compared; noise, yield, dynamic range and linearity are not."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "This new TDM system mitigates readout-induced systematics that are beginning to emerge above the noise floor",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "C-02",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Sec. 2, Sec. 3"
+      ],
+      "summary": "Bench results reduce two contributing quantities; no effect on maps or with detectors is shown."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "New warm electronics currently in development at SLAC National Accelerator Laboratory will provide matched fully differential circuits and higher bandwidth, reducing RF susceptibility and aliased noise contributions.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1, Sec. 2"
+      ],
+      "summary": "Describes hardware that does not yet exist."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "On-sky demonstration of this technology will establish a new low-noise, high-bandwidth TDM architecture for future CMB observatories.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "An outlook that depends on a future demonstration."
+    }
+  ]
+}

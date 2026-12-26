@@ -1,0 +1,732 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The detector, when dry, exhibits a sub-photon energy resolution of 0.622 eV, enabling a direct calibration to the photon energy absorbed into the silicon.",
+      "location": "III B, p. 3; Fig. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Resolved photon peaks give a direct calibration."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "In the dry state, the measured ECE is 19.2%",
+      "location": "III B, p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Table I"
+      ],
+      "summary": "Measured from the photon-peak calibration."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "in line with previous measurements of similar PPDs given additional losses into the mounting glue and additional inert metal [7]",
+      "location": "III B, p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: III B",
+        "C-009"
+      ],
+      "summary": "The cited paper shows no ECE to compare with."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Sensor linearity was confirmed by stability of OF’s χ2 goodness-of-fit metric over the range of amplitudes.",
+      "location": "III B, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: III B"
+      ],
+      "summary": "χ² tests shape invariance, not amplitude linearity."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "We have developed calorimeters with energy resolutions as low as 253 meV [7, 8].",
+      "location": "I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-009",
+        "C-008"
+      ],
+      "summary": "The figure appears in [7]."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The device’s bias power in transition has a measured increase of 12 fW in the film state, with an additional 4 fW gained in the bulk state.",
+      "location": "III A, p. 3; Figs. 2, 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 3",
+        "paper: Table I"
+      ],
+      "summary": "Repeatable steps coincide with the fills."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Figure 3 also demonstrates that the change is due to the helium, and not a gradual trend in bias power over the course of the run.",
+      "location": "IV A, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Steps, not a drift."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Since we have shown that the superfluid significantly hinders phonon collection, a corresponding reduction in this parasitic power is expected and may explain all of the measured change in bias power.",
+      "location": "IV A, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Table I",
+        "paper: Fig. 6",
+        "paper: Eq. A1"
+      ],
+      "summary": "The unchanged fitted Tc excludes a constant parasitic power as the whole cause."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "No trend in fits of Tc is observed, implying that the cooling is conductive.",
+      "location": "App. A, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "Fits favour a coupling change over a constant load."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "However, the magnitude of increase in P0 is larger than would be expected from excess conductive cooling alone.",
+      "location": "App. A, p. 7",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: App. A"
+      ],
+      "summary": "No estimate of the expected conductive term is shown."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The dry PPD is well-fit to Eq. B1 and consistent with β = 5.",
+      "location": "App. B, p. 7; Fig. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Within 1.4 standard errors of 5."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "implying that the superfluid either increases thermal conduction or removes a source of parasitic power",
+      "location": "V, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3",
+        "paper: Table I"
+      ],
+      "summary": "The disjunction follows from the measured rise."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "we compute ECEs of 0.164% and 0.158% for the film and bulk states respectively",
+      "location": "III B, p. 3; Fig. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: III B",
+        "paper: Fig. 4"
+      ],
+      "summary": "Follows from the measured response if the photon number is unchanged, which the optics make likely."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "we show that the superfluid suppresses the collection of the phonon signal by over 99%",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: III B",
+        "C-003"
+      ],
+      "summary": "Recomputes from Fig. 4; rests on the stated and plausible equal-photon assumption."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "we measured resolutions of (69.8 ± 0.5) and (75.5 ± 0.6) eV for the film and bulk cases, considerably poorer than the dry analog of (0.622 ± 0.005) eV",
+      "location": "III B, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Shown directly by the histograms."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the TES impulse response pulse shape is a weak function of the fill state, while energy arrives to the tungsten TES much faster on average when wet",
+      "location": "III B, p. 4; Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Visible directly in Fig. 5."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "efficient transmission of athermal phonons into the superfluid is the only credible loss mechanism",
+      "location": "IV B, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs. 4, 5",
+        "paper: IV B",
+        "C-012",
+        "C-002"
+      ],
+      "summary": "Signal, timing and impulse response together point to a surface sink due to helium."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "superfluid has been demonstrated not to perturb quasiparticle diffusion in aluminum films [31]",
+      "location": "IV B, p. 4",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: IV B",
+        "C-017"
+      ],
+      "summary": "The thesis was not accessed."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the faster energy arrival to the tungsten TES when wet are consistent with preferential collection of phonons that take a near straight-line path to an aluminum film",
+      "location": "IV B, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: III B"
+      ],
+      "summary": "Consistent with a shortened phonon lifetime; the slow tail is unexplained."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the observed signal losses are too large to be explained by standard phonon-roton transmission as described in [32]",
+      "location": "IV B, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: IV B",
+        "C-007",
+        "C-013"
+      ],
+      "summary": "Even a generous 1 % input falls far short."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Our estimate of a 3× reduction in collection efficiency due to helium is therefore a worstcase scenario, and in substantial tension with our observations.",
+      "location": "IV B, p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: IV B",
+        "C-005"
+      ],
+      "summary": "The arithmetic reproduces and the conclusion survives the coverage choice."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "If the loss indeed occurs from ballistic phonons, our results suggest that phonons with energies below 5 meV, including a substantial population greater than 1.49 meV [36], have transmission probabilities significantly greater than 1%.",
+      "location": "IV B, p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: IV B",
+        "C-011"
+      ],
+      "summary": "The conditional inference follows from the toy model."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "we expect the loss to manifest primarily through phonons with energies greater than 1.49 meV",
+      "location": "IV B, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06"
+      ],
+      "basis": [
+        "paper: IV B",
+        "C-011"
+      ],
+      "summary": "A reasonable expectation, worded as one."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "including a substantial population greater than 1.49 meV [36]",
+      "location": "IV B, p. 5",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "[36] measures the density of states, not the athermal population."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Our measurement is the first probe of solid-to-superfluid phonon transmission at energies higher than those stably supportable by the superfluid.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The probe stands; the priority does not, since earlier heat-pulse and calorimeter experiments probed such transmission."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "to our knowledge, no experimental or theoretical studies have probed energies greater than 1.49 meV",
+      "location": "IV B, p. 5; also I, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Heat-pulse studies with higher-energy phonons exist."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "We conclude that submerged sensors will not benefit TESSERACT’s superfluid helium dark matter target",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: IV B",
+        "paper: IV C 1"
+      ],
+      "summary": "Shown for the tested design only."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "superfluid helium may be useful to superconducting qubits as a sink for athermal phonons generated by radiation and other spontaneous sources",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: IV C 2",
+        "C-010"
+      ],
+      "summary": "A hedged possibility that the data motivate."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Based on our results, we believe that superconducting qubit chips may see as much as a 99% reduction of excess phonons caused by the impacts of ionizing radiation",
+      "location": "IV C 2, p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "F-02"
+      ],
+      "basis": [
+        "paper: IV C 2",
+        "paper: II"
+      ],
+      "summary": "The 1.5 %-coverage result does not transfer to a metallized chip."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Experiments that use a submerged array of detectors to sense downward-traveling ∼ 16 eV photons must either develop sensors less prone to phonon leakage, or pivot to relying on a non-wetted top array only [3].",
+      "location": "IV C 1, p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: IV C 1"
+      ],
+      "summary": "Follows from the measured wet resolution."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "The linear fits shown in Fig. 8 imply a resolution of (5.75 ± 0.09) eV in the film state and (2.80±0.05) eV in the bulk state, in substantial tension with the results of Sec. III B.",
+      "location": "App. C, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Fit values reproduce; the secondary axes are off by about 9 %."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "We interpret this tension as resulting from the wet PPD’s unusually high position dependence and low phonon collection",
+      "location": "App. C, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "G-01",
+        "C-01"
+      ],
+      "basis": [
+        "paper: App. C",
+        "paper: Fig. 8",
+        "C-004"
+      ],
+      "summary": "Plausible but not isolated from other causes."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "we measure δ = 9.2 ± 0.1 for the film state and δ = 20.3 ± 0.2 for the bulk state",
+      "location": "App. C, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "G-01",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Figs. 4, 8"
+      ],
+      "summary": "Ratios reproduce, but the noise levels behind the two methods disagree."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "it serves as an unambiguous demonstration of the limits of Poisson-based calibration",
+      "location": "App. C, p. 8",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "G-02"
+      ],
+      "depends_on": [
+        "G-02",
+        "G-03"
+      ],
+      "basis": [
+        "paper: III B",
+        "paper: App. C"
+      ],
+      "summary": "A clear disagreement, not an independently verified failure."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "This demonstration of increased position dependence is thus another potential advantage of immersing superconducting qubits in superfluid helium.",
+      "location": "App. C, p. 8",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "G-02"
+      ],
+      "depends_on": [
+        "G-02"
+      ],
+      "basis": [
+        "paper: App. C"
+      ],
+      "summary": "Rests on an unmeasured property carried to another system."
+    }
+  ]
+}

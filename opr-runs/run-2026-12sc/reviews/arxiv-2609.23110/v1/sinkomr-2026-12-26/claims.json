@@ -1,0 +1,719 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Here we introduce a cryogenic HPGe detector architecture that achieves single electron-hole pair sensitivity by calorimetrically measuring ionization at temperatures near 20 mK.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Fig. 3(b)",
+        "paper: Fig. 5(d)",
+        "C-002"
+      ],
+      "summary": "Resolved Poisson-distributed laser peaks and an independent pulse-integral check establish single-pair response."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Owing to the point-contact geometry, most of the athermal phonon energy is deposited within approximately 1 mm of the TES",
+      "location": "Sec. II, p. 2; Fig. 1(c)",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(c)"
+      ],
+      "summary": "The simulated potential distribution supports it; real-field departures appear modest."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This localization enables scaling of the Ge absorber to larger volumes while preserving the TES signal amplitude.",
+      "location": "Sec. II, p. 2; also Sec. VI (kilogram-scale)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. II",
+        "paper: Fig. 7(a)",
+        "paper: App. D"
+      ],
+      "summary": "Electrostatics supports concentration of the field, but no data or simulation beyond one 40 g crystal shows amplitude and performance preserved."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the point-contact geometry efficiently concentrates a substantial fraction of the energy released during charge drift onto a millimeter-scale TES layer, enhancing its sensitivity by more than two orders of magnitude.",
+      "location": "Sec. VI, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. VI",
+        "paper: Fig. 6",
+        "paper: App. D"
+      ],
+      "summary": "Fig. 6 implies about 100 times more than bulk-emitted phonons in the same sensor; the baseline is not stated and no conventional design is compared."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The measured TES time response of approximately 10 µs supports counting rates up to ∼10 kHz when readout of the additional NTD-Ge thermal-phonon sensor is not required.",
+      "location": "Sec. VI, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. C",
+        "paper: Fig. 5(d)"
+      ],
+      "summary": "10 kHz is an estimate from pulse width; pile-up would be about a quarter of events."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "enabling eV-scale sensitivity ultimately set by the semiconductor band gap.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-002"
+      ],
+      "summary": "One-pair signals from near-gap photons are resolved, so the floor is one pair."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "With this architecture, we demonstrate single e-h pair sensitivity in a 40-g Ge crystal",
+      "location": "Sec. I, p. 2; Sec. VI",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: App. A"
+      ],
+      "summary": "Demonstrated; the stated mass and dimensions differ by about 8%."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the first demonstration of an HPGe detector achieving single e-h pair sensitivity with a baseline resolution below 0.1 e-h pairs (rms).",
+      "location": "Sec. III, p. 4 (resolution part)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Eq. (2)"
+      ],
+      "summary": "Pedestal width read from Fig. 2 confirms 0.07 pair rms."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "To our knowledge, this represents the first demonstration of an HPGe detector achieving single e-h pair sensitivity",
+      "location": "Sec. III, p. 4",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "C-001",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "No earlier resolved single-pair spectrum in HPGe was found; SELENDIS reported unresolved single pairs."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "No excess noise is observed as the NTL voltage increases from 0 to 90 V, leading to a monotonic improvement in signal-to-noise ratio and a baseline resolution of 0.06 e-h pairs at 90 V.",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Eq. (1)",
+        "paper: App. D"
+      ],
+      "summary": "About 0.06 pair follows from Eq. (1) and the efficiency; bias-independent noise and the 90 V data are not shown."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "For bias voltages VNTL ≳ 50 V, the Gaussian component of the e-h peaks exhibits an rms width that depends only on the phonon energy transmitted to the TES, ETES , and is well described by",
+      "location": "Sec. III, p. 4, Eqs. (1)-(2)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Eqs. (1)-(2)"
+      ],
+      "summary": "Consistent with Fig. 2 at 50 V; bias-independence and the linear form are not shown."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "with individual e-h peaks no longer resolvable above approximately 20 e-h pairs in the present device.",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Eq. (2)",
+        "paper: Figs. 2, 3(c)"
+      ],
+      "summary": "The limit is extrapolated from the width law; data stop near 8 pairs."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "We attribute the observed peak asymmetry primarily to the reduced sensitivity of the TES to events in which charge is collected on the bonding pads rather than directly on the TES.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III",
+        "paper: App. A"
+      ],
+      "summary": "No test or calculation supports the pad explanation, and the cited appendix does not discuss it."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "the fraction of events populating the low-energy tail remains essentially unchanged.",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 7(b)"
+      ],
+      "summary": "No multi-bias data or numbers are shown."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "The 160 eV M-shell line has an rms energy resolution of (8.5 ± 1.7) eV, consistent with statistical fluctuations in e-h pair creation corresponding to a Fano factor of 0.15 ± 0.07",
+      "location": "Sec. III, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)",
+        "C-001"
+      ],
+      "summary": "Arithmetic and the EDELWEISS comparison agree."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "The rms resolutions of the 1.30 keV and 10.37 keV lines are approximately 120 eV and 1.1 keV, respectively, substantially exceeding the Fano limit.",
+      "location": "Sec. III, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)"
+      ],
+      "summary": "Quoted widths are 5 to 16 times the Fano estimate."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "This low-energy background, on the order of 500 Hz, shows no dependence on the applied Ge bias for VNTL ≲ 70 V",
+      "location": "Sec. IV, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "The rate fits the figures; bias independence is stated but not shown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "is primarily attributed to far-infrared photons producing single-charge excitations in the Ge absorber",
+      "location": "Sec. IV, p. 5; Sec. VI",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "Plausible hypothesis with no test in this set-up."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Additional detector-intrinsic background contributions become apparent at NTL voltages ≳ 70 V. These include electric-field-assisted tunnel ionization of Ge impurities [42], as well as charge injection associated with leakage currents",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "Neither the onset data nor a test separating the mechanisms is shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Beyond single-charge detection, the device rejects the low-energy excess background that limits existing cryogenic low-threshold technologies",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Eq. (C3)",
+        "paper: Fig. 4",
+        "C-004",
+        "C-005",
+        "C-001"
+      ],
+      "summary": "Two-channel rejection is shown for heat-only events above about 3 keV phonon energy; suppression of the eV-scale excess is not demonstrated."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "At an NTL bias of 70 V, phonon amplification during charge drift provides sufficient gain to reject the low-energy excess down to approximately 120 eVee .",
+      "location": "Sec. V, p. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Sec. V"
+      ],
+      "summary": "Matches a 5 sigma NTD threshold and the visible separation in Fig. 4."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "an intermediate population between the electron-recoil and non-ionizing bands, attributed to charge trapping.",
+      "location": "Fig. 4 caption; Sec. V",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7(a)",
+        "paper: Sec. V"
+      ],
+      "summary": "Trapping is plausible and partly supported; its share is not determined."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Achieving robust separation between charge-injection and electron-recoil events, however, would require sub-eV phonon-sensor resolution",
+      "location": "Sec. V, p. 7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (C3)"
+      ],
+      "summary": "Follows from the energy balance."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "establishing a pathway towards discrimination between electron- and nuclear-recoil events below 100 eV.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Abstract",
+        "C-001",
+        "C-009"
+      ],
+      "summary": "Supported as a proposed route with its conditions stated in Secs. V and VI; no nuclear-recoil data, and about 100 times better heat resolution is needed."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Achieving single e-h sensitivity together with effective background discrimination represents a significant advance for sub-100-eV spectroscopy",
+      "location": "Sec. VI, p. 8",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Fig. 4"
+      ],
+      "summary": "Discrimination starts near 120 eVee, so active discrimination is not shown below 100 eV."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "this enables simultaneous reconstruction of the recoil energy and ionization yield, allowing efficient separation of distinct event populations.",
+      "location": "Sec. VI, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "C-001"
+      ],
+      "summary": "Holds above the heat-channel threshold."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We find εR ≈ 0.2 for events occurring within 1 mm of the TES",
+      "location": "App. D, p. 12; Fig. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: App. D"
+      ],
+      "summary": "The value within 1 mm rests on a handful of events at most, under an assumed amplitude-distance ordering."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "These values enable the TES to reach a 5σ single e-h threshold for Ge biases above approximately 20 V.",
+      "location": "App. D, p. 12",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. D",
+        "paper: Eq. (1)",
+        "paper: Fig. 5(d)"
+      ],
+      "summary": "Consistent arithmetic from the stated efficiency and noise."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The observed decrease of εNTL with bias is attributed to charge accumulation beneath the SU-8 sub-layer of the field-shaping electrode",
+      "location": "App. D, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. D"
+      ],
+      "summary": "Mechanism is proposed without a test."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the recoil-energy contribution to the TES signal is significantly smaller than the NTL component for ionizing events and can generally be neglected.",
+      "location": "App. D, p. 12",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (D2)",
+        "paper: Fig. 6"
+      ],
+      "summary": "Ratio arithmetic is correct and the position caveat is small."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Despite the progressive degradation of the 71 Ge X-ray emission lines, the positions of the single e-h laser peaks remain stable throughout the run.",
+      "location": "App. E, p. 13; Fig. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7(b)"
+      ],
+      "summary": "Fig. 7(b) shows unchanged positions; occupancies recompute."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "their performance at very low energies has long been limited by electronic noise, restricting detection thresholds to above approximately 30 electron-hole pairs (∼100 eV).",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I",
+        "C-001"
+      ],
+      "summary": "Holds for charge-amplifier readout, not for all HPGe detectors."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "These advances open a route towards next-generation detectors for direct dark matter searches, coherent elastic neutrino-nucleus scattering, and nuclear reactor monitoring for non-proliferation applications.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Sec. VI"
+      ],
+      "summary": "Too general to test as written; no projection is offered."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Ge detectors with crystal mass similar to our device have demonstrated phonon-energy resolutions more than an order of magnitude better using NTD-Ge thermistors [18]",
+      "location": "Sec. V, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Source reports 17.7 eV for 33.4 g Ge."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Only a handful of experiments have measured the Ge ionization efficiency for nuclear recoils below 1 keV, and no data exist below 250 eV [44].",
+      "location": "Sec. VI, p. 8",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-010"
+      ],
+      "summary": "The cited review's preprint does not state the floor, and no exhaustive search was made."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "the detector design presented here is expected to yield similarly outstanding performance when implemented in high-purity silicon crystals.",
+      "location": "Sec. VI, p. 8",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VI"
+      ],
+      "summary": "Offered as an expectation with no estimate."
+    }
+  ]
+}

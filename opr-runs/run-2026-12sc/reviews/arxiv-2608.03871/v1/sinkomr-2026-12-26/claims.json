@@ -1,0 +1,605 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Our device is a superconducting coplanar waveguide resonator with an embedded Josephson junction",
+      "location": "p.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(a)"
+      ],
+      "summary": "Plain device description, consistent with the measured Duffing response."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "K/2π ≈ −523 kHz sets the Kerr nonlinearity [41]. The mode couples to a feedline with an external rate κe/2π ≈ 275 kHz alongside an intrinsic loss κi/2π ≈ 49 kHz",
+      "location": "p.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.2"
+      ],
+      "summary": "Extraction of K and the rates is not shown and the supplement is absent."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Cooled to 10 mK, the system dynamics follow the master equation ρ̂˙ = −i[Hˆ0, ρˆ]/ℏ + κD[ˆa]ˆρ",
+      "location": "p.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.2",
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "The simulations also use thermal occupation 0.01, and the single-mode runs use two-photon loss κ/10; neither is stated."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "There, the AC Stark effect renormalizes the linear response, producing frequency-shifted signal and idler side-peaks that bend away from resonance [51–53].",
+      "location": "p.2, Fig. 2(a)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "The bending features are plainly visible at the two tone crossings."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "At intermediate power, an additional signature emerges near ∆¯ ∼ 0, see Fig. 2(b).",
+      "location": "p.2, Fig. 2(b)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "A feature at the midpoint is visible and absent at the lower power."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the response retains the qualitative semiclassical Kerr parametric oscillator structure, including its instability lobe",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(c)",
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "A bounded parametric window with sidebands is plainly present and resembles the model qualitatively."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "including its instability lobe and bistable phase-space topology.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2(c)",
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "Transmission shows features consistent with coexistence, but no phase-space measurement or hysteresis test is made."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the system response now rests upon an enhanced AC Stark shift background, as evidenced by the horizontal baseline stabilizing near ∆p/2π ∼ −8 MHz.",
+      "location": "p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(c)"
+      ],
+      "summary": "The unbroken resonance lies between about -7 and -7.7 MHz."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "whereas the measured transmission reveals a 6.8 MHz shift, cf. Fig. 2(c).",
+      "location": "p.4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(c)",
+        "C-008"
+      ],
+      "summary": "The data give about 7.1 to 7.6 MHz depending on detuning; no method or uncertainty is stated."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Displacing the field by this background yields an effective single-mode KPO for the midpoint tone [40]",
+      "location": "p.3, Eq. (5)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (4), (5)",
+        "C-001"
+      ],
+      "summary": "Eq. (5) follows from Eq. (4) by replacing the pump operators with amplitudes."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "In region II, the vacuum undergoes a Z2 spontaneous symmetry breaking into bright parametric phase states (|β| > 0) [1]. In regions III and Γ, both vacuum and bright solutions coexist.",
+      "location": "p.3, Fig. 3(a)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(a)"
+      ],
+      "summary": "Standard mean-field structure of a detuned parametric Kerr oscillator."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This precisely matches the analytical dissipative phase transition boundary evaluated at (∆eff,Geff) [40, 55].",
+      "location": "p.3, Fig. 3(b)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "C-004"
+      ],
+      "summary": "The overlay agrees by eye, but the simulation includes two-photon loss that the analytic boundary's model does not."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The numerical results show excellent agreement with the experiment (albeit at reduced detuning)",
+      "location": "p.4, Fig. 3(c)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2(c)",
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "The agreement is qualitative: the resonance baseline and the window are displaced by about 4 MHz, some 12 linewidths."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "When probed exactly at the drive midpoint (ωpr = ω¯ ), the probe breaks the balance between the two symmetry-related bright states, producing a coherent midpoint response",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: p.4"
+      ],
+      "summary": "The derivation and checks are in the missing supplement."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The effective detuning ∆eff predicts a 3 MHz shift along the trajectory",
+      "location": "p.4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eq. (5), p.3"
+      ],
+      "summary": "4|K|(|α1|²+|α2|²) with |α| ≈ 175/200 is 3.2 MHz."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The mean-field reduction yields identical results to the single-mode KPO prediction, directly ruling out classical back-action.",
+      "location": "p.4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)",
+        "C-008"
+      ],
+      "summary": "The two mean-field curves coincide."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we demonstrate that a conventional single-mode reduction fails to capture the system quantitatively: the predicted AC Stark shift is severely underestimated",
+      "location": "Abstract; p.4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 2(b), Fig. 2(c)",
+        "C-008"
+      ],
+      "summary": "The model as run does not match the data, but the shift deficit depends on an uncalibrated drive amplitude and the data's lower-power panel implies a much larger one."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "This failure stems from a strict physical boundary: the reduced model discards the drive-tones’ quantum fluctuations, thereby underestimating the AC Stark shift and missing the saturation of the parametric population.",
+      "location": "p.2; p.4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Eqs. (1), (2)",
+        "paper: Fig. 2(c)",
+        "paper: Fig. 4(b)",
+        "C-008"
+      ],
+      "summary": "An exact solution of the paper's own one-oscillator, two-drive model agrees with the single-mode reduction, not with the three-mode one."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Instead, we show that a full three-tone quantum description accurately reproduces the experimental observables.",
+      "location": "Abstract; p.2",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 2(c)",
+        "paper: Fig. 4(b)",
+        "paper: p.5",
+        "C-008"
+      ],
+      "summary": "No three-tone spectrum or measured quantity is compared with data, and the implied resonance position falls well short of the measured one."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "This successfully recovers both the additional AC Stark shift and the photon-number saturation, see Fig. 4(b).",
+      "location": "p.4",
+      "type": "model",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)",
+        "paper: Eqs. (3), (4)",
+        "C-008"
+      ],
+      "summary": "The saturation is absent from the exact solution of the same physics, and the stored curve includes a detuning term not in Eqs. (3)-(4)."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Crucially, the bright parametric window simultaneously shifts toward lower detunings, successfully recovering the enhanced AC Stark effect, cf. Figs. 2(c) and 4(b).",
+      "location": "p.4",
+      "type": "model",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 2(c)",
+        "paper: Fig. 4(b)",
+        "C-006"
+      ],
+      "summary": "The TWA curve is built on the same three independent vacua and disagrees with both the exact solution and the measured window."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the ratio K/κ ≈ 1.6 in our device dictates that single-photon fluctuations exceed the cavity linewidth. This invalidates the mean-field reduction.",
+      "location": "p.4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (1), (2)",
+        "C-007"
+      ],
+      "summary": "The ratio is right, but it does not invalidate the reduction: the exact solution agrees with the single-mode model."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "all three interacting tones operate in a deep few-photon limit, i.e., the quantum variance of the drives becomes dynamically dominant over dissipation.",
+      "location": "p.2; Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)",
+        "paper: Eq. (5)"
+      ],
+      "summary": "The tones hold few photons, but dominance of drive fluctuations over dissipation is not established."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "A corresponding discrepancy emerges in the output-field power spectral density [40].",
+      "location": "p.4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.4"
+      ],
+      "summary": "The analysis is in the missing supplement."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "within this truncated space, we conclusively demonstrate that the quantum variance of the pump occupations fundamentally dictates the experimental steady state.",
+      "location": "p.5",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)",
+        "paper: Eqs. (1), (2)",
+        "C-008"
+      ],
+      "summary": "The experimental steady state was not measured in this quantity, and the variance effect is absent from the exact model."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "the reported distributions might not be fully physical when the single-photon Kerr shift K exceeds the cavity linewidth κ.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "It is not said which distributions or what is unphysical, and no result in the body shows it."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "each flux line adds to the cryogenic heat load and directly competes with the cooling budget [32, 33].",
+      "location": "p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-009",
+        "C-010"
+      ],
+      "summary": "The cited works concern heat load from amplifier pump power and microwave pump lines, not flux-bias lines."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "a two-tone drive can act as an effective degenerate parametric drive at the midpoint frequency via four-wave mixing [37–39].",
+      "location": "p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-003"
+      ],
+      "summary": "The double-pump parametric amplifier is established in the cited work."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Our results establish two-tone-driven Kerr oscillators as potential parametric amplifiers",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-003"
+      ],
+      "summary": "Claimed only as a potential use; the observed two-tone parametric instability and established two-pump amplification support that, with no gain measured."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "our results establish two-tone driving as a robust tool to engineer and probe fluctuation-stabilized nonclassical stationary states.",
+      "location": "p.5",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "C-008"
+      ],
+      "summary": "Two-tone driving prepares parametric stationary states; nonclassicality is not measured and fluctuation stabilization rests on the three-mode model."
+    }
+  ]
+}

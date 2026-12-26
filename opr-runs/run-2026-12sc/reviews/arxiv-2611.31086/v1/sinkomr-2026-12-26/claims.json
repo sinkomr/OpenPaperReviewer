@@ -1,0 +1,495 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Piezo actuators, critical to this system, require high-voltage (up to 100 V) and high-current (up to 1 A) driving signals for effective LFD compensation.",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the DESY driver paper; 2π·300·5 µF·100 V = 0.94 A."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "they are vulnerable to overvoltage, overcurrent, and overheating, and their protection is crucial since replacing damaged piezos in fully assembled modules is infeasible.",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Stated in the group's earlier driver paper."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The excitation frequency is fixed at approximately 300 Hz, corresponding to the mechanical resonance frequency of the cavity.",
+      "location": "Introduction, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with resonances reported at 200-300 Hz."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "An automated tuning procedure, based on this algorithm, has been implemented to achieve near-zero detuning during the RF flattop.",
+      "location": "Introduction, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 2 shows the residual within about 10 Hz for one cavity."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The effectiveness of this method is demonstrated in Fig. 1, which shows the detuning waveform with active piezo compensation.",
+      "location": "Introduction, p. 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Figs. 1 and 2"
+      ],
+      "summary": "Fig. 1 is a voltage plot; the detuning waveform is Fig. 2."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Three sample single-period piezo pulses (A, B, and C) from the parameter search space.",
+      "location": "Fig. 1 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1",
+        "paper: Fig. 4",
+        "paper: Introduction, p. 1"
+      ],
+      "summary": "Fig. 1's pulses have a period of 1.25 ms (800 Hz), outside the 200-400 Hz search range."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "In the cryogenic environment of the EuXFEL, temperature and humidity can be assumed constant, leaving excitation voltage as the primary factor affecting long-term reliability.",
+      "location": "Introduction, p. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "Humidity is fixed; piezo temperature depends on the drive, which the paper's own reference [2] treats as a limit."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "As the lifetime of piezo actuators decreases exponentially with increasing operating voltage, minimizing the excitation voltage is essential for maximizing durability.",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 2"
+      ],
+      "summary": "The cited lifetime sources could not be read."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "operational experience indicates that reducing the current slope at the onset of the piezo pulse helps to prevent localized inrush currents and reduces the risk of thermal runaway caused by positive electrothermal feedback mechanisms.",
+      "location": "Introduction, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 2"
+      ],
+      "summary": "The operational experience is not shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we performed a systematic characterization of various piezo drive waveforms across all 32 cavities powered by a single RF station (A23.L3 at EuXFEL).",
+      "location": "Optimization, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Table 1"
+      ],
+      "summary": "Fig. 5 shows 30 of the 32 cavities."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the optimization was considered complete once the absolute values of all three detuning parameters fell below 10 Hz.",
+      "location": "Optimization, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2 legend",
+        "paper: Optimization, p. 2"
+      ],
+      "summary": "Three quantities with different units share one threshold in Hz."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "These requirements form nc = 7 constraints that require the use of nc − d = 4 interconnected splines, where d = 3 is the order of the polynomial.",
+      "location": "Smoothing, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Counting n + 3 = 7 gives four cubic segments."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The optimized piezo voltage signal was considered a trade-off between transition time and maximum inrush value, and the weighting coefficient chosen to be w = 0.5.",
+      "location": "Smoothing, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2)",
+        "paper: Introduction, p. 2"
+      ],
+      "summary": "The weight has no unit-independent meaning and the penalised quantity is current, not current slope."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Different pulse configurations can significantly affect the required piezo pulse amplitude, with variations reaching several tens of percent.",
+      "location": "Results, p. 2-3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Fig. 4 shows differences from tens of percent to a factor of two."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "While the optimal excitation frequency may vary depending on the pulse shape and timing, it shows minimal dependence on the specific characteristics of individual piezos.",
+      "location": "Results, p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4 and 5",
+        "C-002"
+      ],
+      "summary": "No data on optimal frequency per cavity are shown."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "a representative frequency of 275 Hz has been selected as the default excitation frequency.",
+      "location": "Results, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "The chosen value matches the double-pulse minimum in Fig. 4."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Among the tested strategies, double-period sinusoidal pulses were found to be the most effective.",
+      "location": "Results, p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Optimization, p. 2"
+      ],
+      "summary": "Double-period pulses need the lowest amplitude; only C2, not B2, also saves energy over every single pulse."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "They enable a reduction in the required piezo amplitude by approximately a factor of two.",
+      "location": "Results, p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Introduction, p. 1",
+        "paper: Conclusion"
+      ],
+      "summary": "C2 halves the amplitude (1.8-2.1) against single pulses at 275 or 300 Hz; 1.6 against B retuned to 230 Hz."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Taking into account the doubled duration of the pulse, the net energy reduction is approximately a factor of two.",
+      "location": "Results, p. 3; Conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Conclusion",
+        "paper: Fig. 4"
+      ],
+      "summary": "Measured station total falls by about 2.2 over 30 cavities; the single-pulse setting and energy definition are not stated."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "substituting the default sine signal with the smooth signal caused a reduction of the inrush by about 80%, as listed in Table 1.",
+      "location": "Results, p. 3; Conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: Eq. (1)",
+        "C-001"
+      ],
+      "summary": "A sixfold drop is tabulated, but the quantity's unit is inconsistent with the load and only the onset is changed."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Settling time and energy consumption are almost the same.",
+      "location": "Results, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Table 1 values agree within their quoted spread."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "effectively lowering electrical stress and enhancing system stability and sustainability.",
+      "location": "Conclusion, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Conclusion",
+        "paper: Table 1"
+      ],
+      "summary": "Lower electrical load is shown; stability and sustainability are not measured."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Importantly, the change requires no hardware modification, no modification of the existing PI control parameters, and the closed-loop settling time remains unaffected.",
+      "location": "Conclusion, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [],
+      "summary": "Settling time is tabulated; the rest is a procedural statement."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "This approach has already been successfully implemented at EuXFEL, where it demonstrated no negative impact on machine performance while halving the energy required for piezo excitation.",
+      "location": "Conclusion, p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Conclusion"
+      ],
+      "summary": "The operational data are not shown."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Optimizing piezo excitation—by reducing voltage, current, and current slope while ensuring effective LFD compensation—improves equally efficiency, reliability and machine stability.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-08",
+        "C-06",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Figs. 4 and 5"
+      ],
+      "summary": "Energy efficiency improves; reliability and stability are inferred, not measured."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "detailing methods and results applicable to other facilities with superconducting cavities as well.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Optimization, p. 2"
+      ],
+      "summary": "The procedure transfers; the numerical results are shown for one station."
+    }
+  ]
+}

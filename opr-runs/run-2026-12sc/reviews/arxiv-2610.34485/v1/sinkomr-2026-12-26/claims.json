@@ -1,0 +1,411 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "In the interleaved measurement protocol, only dynamics faster than millisecond timescales disproportionately affect either the T1 or T2E measurement",
+      "location": "Sec. II, p. 2; App. B",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shot-level interleaving follows from the sequence and time budget shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "temporal fluctuations in T1 as in Fig. 1(a) preclude single-qubit gate fidelities from reaching the 99.999% fidelity milestone 45.5% of the time",
+      "location": "Sec. I, p. 2; Fig. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Arithmetic agrees with the stated T1-only model."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the distribution of T1 is non-Gaussian (Appendix C 1), and that it corresponds to a high average value with excursions to lower values that persist for minutes to hours",
+      "location": "Sec. I, p. 2; App. C",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Excursions are visible directly in the time series."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The integrated autocorrelation time of the T1 data is 34 minutes",
+      "location": "Sec. II, p. 2; App. C2, Table IV",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Table and method are consistent with the value."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We observe correlated increases in qubit relaxation and dephasing rates that last for minutes to hours",
+      "location": "Abstract; Sec. II; Fig. 2d,e",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Joint excursions are visible in several datasets from an interleaved measurement."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the relaxation and dephasing rates are correlated with a Spearman correlation coefficient of 0.51 and fitted linear slope of Γϕ/Γ1 = 0.89 ± 0.02",
+      "location": "Sec. II, p. 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. II",
+        "paper: App. C2",
+        "paper: Table IV"
+      ],
+      "summary": "Slope uncertainty appears to treat autocorrelated points as independent."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "relaxation and dephasing are uncorrelated in the high-T1 regime where T1 > 683 μs, while relaxation and dephasing are correlated in the low-T1 regime",
+      "location": "Sec. II, p. 2; Fig. 2f; App. D2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Eq. (D3), Fig. 2f, Fig. S8 panel 1"
+      ],
+      "summary": "The flat segment is imposed by the fit function; dataset 1 points below the break show a weaker upward trend, not a demonstrated absence."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We have performed interleaved T1 and T2E measurements on multiple qubits, which show similar correlated dynamics for qubits where the average T1 and T2E are comparable",
+      "location": "Sec. II, p. 2; App. D3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Positive trends appear in three of the five qubits, those meeting the stated condition."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Outside of an excursion, we observe a flat spectral noise density",
+      "location": "Sec. III, p. 3; Fig. 3d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Flat over two decades in the plotted spectrum."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Inside an excursion, the noise amplitude in the kHz range increases. The excess noise exhibits a roll-off frequency around 365 kHz",
+      "location": "Sec. III, p. 3; Fig. 3d,e",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The rise and the fitted corner are visible for this excursion."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Other excursions exhibit excess noise different roll-off frequencies (Appendix E 4), indicating that they arise from a noise source with variable correlation times.",
+      "location": "Sec. III, p. 3; App. E4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 3e, S9, S10"
+      ],
+      "summary": "Shapes differ; one source with a variable correlation time is not shown."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "we observe non-Gaussian or non-stationary effects in the qubit noise environment [26] (Appendix F). This suggests that the added noise during an excursion is caused by a small number of individual fluctuators",
+      "location": "Sec. III, p. 4; App. F",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. S10-S12, App. F"
+      ],
+      "summary": "The authors' one-fluctuator model does not give n < 1 without an added unexplained variation."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Correlating noise spectroscopy measurements with lifetime and coherence measurements allows us to rule out other possible physical mechanisms that may be responsible for T1 and T2E excursions.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. III, Figs. 3e, 4b, App. E4",
+        "C-001",
+        "C-008"
+      ],
+      "summary": "Resonator photons are not excluded for the Fig. 3 excursion, and common disturbances are not tested."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "with a roll-off corresponding to the readout resonator bandwidth, indicating that noise is dominated by thermal photons in the readout resonator",
+      "location": "Sec. III, p. 3; Fig. 3d",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3d, App. E4",
+        "C-001"
+      ],
+      "summary": "No fit or linewidth is shown for this qubit."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Repeated TLS spectroscopy measurements over time reveal that the TLS resonant frequencies exhibit diffusive drifts and abrupt jumps (Fig. 4(b))",
+      "location": "Sec. IV, p. 4; Fig. 4b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Jumps and drifts are plainly visible and well established."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "excursions in T1 occur when a single TLS spectrally diffuses to be on resonance with the qubit frequency (Fig. 4(a)–(b))",
+      "location": "Sec. IV, p. 4; abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a-d, Table I",
+        "C-006"
+      ],
+      "summary": "One event, with no resonance fitted during it and a simultaneous broadband rise."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "we find that these excursions are caused by single or few strongly-coupled TLS defects that spectrally diffuse into resonance with the qubit frequency",
+      "location": "Abstract; Secs. III, IV; Conclusion (judged here as it applies to the dephasing, T2E, excursions)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-02",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Table I, Fig. 4, Fig. S3 panels 7 and 8, Sec. III"
+      ],
+      "summary": "No dephasing excursion is shown with spectroscopy, and the one spectroscopic event shows no resolved excess dephasing."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "We find good agreement between Γ̂1(f = 0, t) and Γ1(t) with rc = 0.831",
+      "location": "Sec. IV, p. 5; Fig. 4c, S20",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The quoted agreement is reproduced from the scatter plot, within the limits noted."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Together these show that the temporal fluctuations in qubit Γ1 are dominated by the spectral diffusion of individual strongly-coupled TLSs.",
+      "location": "Sec. IV, p. 6; Conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Sec. IV, App. H, Figs. 4, S20"
+      ],
+      "summary": "Shown for one qubit, leveraged by one event, with an untested decomposition."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the strongly-coupled TLSs that cause T1 excursions likely reside in the amorphous oxides along the Josephson junction leads or the surfaces near the junction",
+      "location": "Sec. IV, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "C-005"
+      ],
+      "summary": "Hedged inference from general arguments and a different device."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Our observations are consistent with a model wherein the TLSs in the capacitor pads and bulk substrate limit the average qubit T1, while TLSs near the junction limit the stability of qubit T1",
+      "location": "Sec. IV, p. 6; Sec. I, p. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Secs. I, IV",
+        "C-001"
+      ],
+      "summary": "Compatible with the data and partly backed by earlier work, but not tested here."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Our measurement protocol provides a powerful tool for understanding the noise sources that cause temporal fluctuations in superconducting qubit performance.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The protocol delivers the co-timed data it promises."
+    }
+  ]
+}
