@@ -1,0 +1,631 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "A larger α increases detector responsivity and strengthens the electrothermal feedback, but also increases the loop gain.",
+      "location": "§2, p. 3, Eq. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1"
+      ],
+      "summary": "Follows from Eq. 1."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Electrothermal feedback reduces the effective thermal response time, τeff ≃ τ/(1+L)",
+      "location": "§2, p. 3, Eq. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 6"
+      ],
+      "summary": "Standard limiting form."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "For a two-body thermal model (Fig.1), the stability criterion is approximately … L < γ + 1",
+      "location": "§2, p. 4, Eq. 7",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 7",
+        "C-002"
+      ],
+      "summary": "Matches the cited criterion."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "In practice, however, TES devices often exhibit excess electrical noise beyond these ideal contributions.",
+      "location": "§2, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2",
+        "C-005"
+      ],
+      "summary": "True, though ref. [6] only mentions it."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Previous studies have shown that this excess noise is correlated with the sharpness of the superconducting transition and can be reduced through TES transition engineering",
+      "location": "§2, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: C-003 full text"
+      ],
+      "summary": "Ref. [7] shows α reduction, not the noise correlation."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "an inverted TES fabrication process introduced to reduce magnetic pickup and improve fabrication robustness relative to earlier BICEP receivers",
+      "location": "§1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §1",
+        "paper: C-007 not accessible"
+      ],
+      "summary": "Only source not accessible."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "detector noise equivalent temperatures (NETs) higher than expected, together with substantial detector-to-detector and module-to-module scatter",
+      "location": "abstract; §1, p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: abstract, §1"
+      ],
+      "summary": "Motivating NET excess is not quantified."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "A pronounced excess of high-frequency detector noise is observed, with the largest contribution occurring at lower in-transition bias points",
+      "location": "§3, p. 5, Fig. 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Visible in Fig. 2a for the one detector shown."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "lower in-transition bias points, where the TES transition is steepest",
+      "location": "§3, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: §3, §4"
+      ],
+      "summary": "Steepness against bias is never shown."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the predicted aliased spectrum closely reproduces the measured multiplexing-on spectrum within the science band",
+      "location": "§3, p. 6; Fig. 2b caption",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b",
+        "C-005"
+      ],
+      "summary": "Agreement shown only from about 2 to 500 Hz for one detector."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "this excess originates from elevated high-frequency detector noise that aliases into the science band during time-division multiplexing",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Figs. 2b, 3",
+        "C-001"
+      ],
+      "summary": "Main part shown for one detector; not all of the excess."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "demonstrated that the elevated detector noise-equivalent temperatures (NETs) are dominated by aliased high-frequency detector noise",
+      "location": "§6, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: §6, Figs. 2b, 4",
+        "C-001"
+      ],
+      "summary": "No receiver-level noise budget."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "the aliased noise reaches its maximum at different points within the superconducting transition for different detectors",
+      "location": "§3, p. 6, Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Visible in Fig. 3."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "This detector-to-detector variation suggests that the excess high-frequency noise is governed by intrinsic TES properties rather than the readout system alone",
+      "location": "§3, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 3",
+        "C-005"
+      ],
+      "summary": "Bias dependence supports the hedged inference."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Measurements of α indicate values substantially larger than expected",
+      "location": "abstract; §4, p. 7; §6",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4, p. 7",
+        "C-004"
+      ],
+      "summary": "Result absent from the paper; companion preprint backs it on test devices."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "consistent with the sharper superconducting transitions introduced by the inverted TES fabrication process",
+      "location": "abstract; §4, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: abstract, §4",
+        "paper: C-007 not accessible"
+      ],
+      "summary": "Evidence for the attribution is not available."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the excess high-frequency noise is correlated with anomalously large logarithmic TES transition slopes, α",
+      "location": "abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: abstract, §3-4, Figs. 2-3 (no α with noise)"
+      ],
+      "summary": "No correlation is shown anywhere."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "resulting in elevated electrothermal loop gain and operation near the detector stability boundary",
+      "location": "abstract; §2, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2a",
+        "C-002",
+        "C-004"
+      ],
+      "summary": "High L plausible; proximity to instability not measured."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Together with the observed dependence of the aliased noise on detector operating point, these measurements provide strong experimental support for the interpretation",
+      "location": "§6, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: §4, §6",
+        "C-004"
+      ],
+      "summary": "Consistent with, not strong support for, the mechanism."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "These results establish elevated loop gain as the primary physical origin of the excess aliased noise in the BICEP Array high-frequency receivers",
+      "location": "§6, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "C-04"
+      ],
+      "basis": [
+        "paper: §6",
+        "C-002",
+        "C-004"
+      ],
+      "summary": "Leading hypothesis, not established primary origin."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Faster multiplexing reduces aliasing",
+      "location": "abstract; §5; §6",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001"
+      ],
+      "summary": "Follows from folding and earlier 150 GHz data."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "by shifting the multiplexing Nyquist frequency beyond the excess noise roll-off",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 2b",
+        "C-001"
+      ],
+      "summary": "The achievable Nyquist stays inside the excess noise."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "SQUID settling-time measurements were performed and used to establish the minimum row length that could be reliably employed",
+      "location": "§5, p. 7; §1, p. 3 (\"We present … direct SQUID settling-time measurements\")",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §1, §5",
+        "C-001"
+      ],
+      "summary": "Announced data are not in the paper."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Two operational mitigation strategies were demonstrated.",
+      "location": "§6, p. 8",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "E-04"
+      ],
+      "basis": [
+        "paper: §5-6",
+        "C-001"
+      ],
+      "summary": "Rate strategy not demonstrated in this paper."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "elevated bath temperatures reduce TES electrical power and loop gain",
+      "location": "abstract; §5",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1",
+        "C-002"
+      ],
+      "summary": "Follows from the power balance."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Measurements performed at elevated bath temperatures show improved detector stability, reduced detector-to-detector scatter",
+      "location": "§5, p. 7; abstract (\"improving detector stability\")",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §5, Fig. 4"
+      ],
+      "summary": "Neither stability nor scatter data are shown."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The receiver NET reaches a minimum near 400 mK and increases at higher temperatures as an increasing fraction of detectors saturate",
+      "location": "Fig. 4 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Optimum coarsely sampled; saturation not shown."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "reducing NET by approximately 10%",
+      "location": "abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "7% at 220 GHz; no uncertainty on either."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "with improvements of approximately 10% for both the BA2-150 and BA3-220/270 receivers",
+      "location": "§5, p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4 legend and caption"
+      ],
+      "summary": "The figure shows 6.9% for BA3."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Together, these approaches improve detector stability and reduce the receiver NET by approximately 10%.",
+      "location": "§6, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 4, §6",
+        "C-001"
+      ],
+      "summary": "No combined measurement exists in the paper."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The improvement is smaller for the BA3-220/270 receiver because the higher optical loading results in a larger photon-noise contribution",
+      "location": "Fig. 4 caption",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4 caption"
+      ],
+      "summary": "Explanation given without numbers."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "provide both operational and fabrication-level pathways for improving the performance of future TES detector arrays",
+      "location": "§6, p. 8; abstract, last sentence",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "E-04"
+      ],
+      "basis": [
+        "paper: §6",
+        "C-004"
+      ],
+      "summary": "Fabrication route not yet tested for noise."
+    }
+  ]
+}
