@@ -1,0 +1,621 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "At this volume fraction, interactions among the silica nanoparticles were expected to be negligible, and the contribution of the structure factor to 𝐼 (𝑞) was therefore considered to be small15, 16.",
+      "location": "Results, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a, c",
+        "C-005"
+      ],
+      "summary": "No evidence that S(q) is 1 for salt-free charged silica; the paper's own low-q downturns suggest it is not."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The fact that 𝑅̄ =106.5 Å (Fig. 1b, top, left) consistent with the manufacturer-specified particle size (radius) of 110 Å.",
+      "location": "Results, p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 1a, b"
+      ],
+      "summary": "The fitted radius agrees with the nominal value to about 3%."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "These results support the adequacy of the selected hyperparameters, including the inverse-temperature setting",
+      "location": "Results, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d, e"
+      ],
+      "summary": "Trace and exchange rates are consistent with a well-mixed sampler."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Bayesian inference provides a systematic framework for estimating particle-size distributions and quantitatively comparing models with different numbers of particle populations.",
+      "location": "Introduction, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "An established method, correctly described in general terms."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "a previous study has pointed out that these fitting procedures are heuristic in nature or tend to converge to local minima in the parameter space10, 11.",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Ref. 10 says what it is cited for."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the Bayesian inference program used in this study will be made publicly available on GitHub.",
+      "location": "Introduction, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: ref. 14",
+        "paper: Data availability"
+      ],
+      "summary": "No repository exists to check in this version."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The two curves overlap in the range of 𝑞 > 10⁻² , which corresponds to the size of individual silica particles (110 Å), whereas a clear difference is observed in the low-𝑞 region (the yellow area in Fig. 2a).",
+      "location": "Results, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Fig. 2a shows a 15-20% difference where the text says the curves overlap."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Model 1, which assumes a unimodal particle-size distribution, did not adequately fit the experimental data, particularly in the low-𝑞 region, whereas Models 2 and 3, which assume bimodal distributions, generally reproduced the data well in this region.",
+      "location": "Results, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "The figure shows the stated difference in fit."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Model 2 was selected, as it had the lowest Bayesian free energy and the highest marginal likelihood (Fig. 2b, bottom).",
+      "location": "Results, p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Among the three models tried, Model 2 has the highest evidence as plotted."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "This observation suggests that the scattering intensity observed for the sample containing 100 mM NaCl in Fig. 2a can be interpreted as arising from the emergence of a second effective radius (an orange arrow depicted in Fig. 2c) due to aggregation, in addition to the dispersed silica particles at a dilute concentration.",
+      "location": "Results, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2a-c",
+        "C-005",
+        "C-004"
+      ],
+      "summary": "Electrostatic screening and pre-existing large species were not excluded; aggregation is not shown."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The first peak in the particle-size distribution was located at nearly the same radius as that of the silica particles (blue) in the absence of NaCl shown in Fig. 1a.",
+      "location": "Results, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Position differs by about 8% and the width by about a third."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "As indicated by the arrow in Fig. 2c, even when clusters formed by aggregation accounted for only a few percent of the sample, SANS measurements of 𝐼 (𝑞) may have sensitively detected these larger structures.",
+      "location": "Results, p. 4-5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-04"
+      ],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "The clusters are inferred from the model alone, whose interpretation is not established."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Since 𝐼 (0) is proportional to the sixth power of the particle radius, 𝐼(𝑞) is highly sensitive to the presence of even a small population of larger particles.",
+      "location": "Results, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1)"
+      ],
+      "summary": "True per particle; per unit volume the weighting is R^3."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "By applying Bayesian inference, SANS data exhibiting bimodal size distributions, as reported in previous studies, could be analyzed more quantitatively and accurately12.",
+      "location": "Introduction, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Introduction, p. 2"
+      ],
+      "summary": "Asserted; no comparison is made in the paper."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Under increased ionic strength, electrostatic screening alters the interactions between particles, and the contribution of nanoparticle aggregation may become non-negligible13.",
+      "location": "Introduction, p. 2-3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "Ref. 13 reports that small silica particles can be unusually stable."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Unlike the 𝐼 (𝑞) profiles (Fig. 2a), DLS was found to detect the aggregation of silica nanoparticles at 100 mM NaCl primarily as an increase in the average particle size",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2d",
+        "C-005"
+      ],
+      "summary": "An apparent size increase on adding salt is expected from screening alone."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The DLS results did not clearly reveal the emergence of a distinct aggregated population in addition to the original monodisperse silica nanoparticle population, as observed in the particle-size distribution 𝑃(𝑅) (Fig. 2c).",
+      "location": "Results, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "The plotted distributions are single-peaked."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "First, Bayesian fitting was performed separately for each nanoparticle type (black lines in Fig. 3a), yielding estimated radii of 79 Å and 139 Å for NP1 and NP2, respectively",
+      "location": "Results, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a, e"
+      ],
+      "summary": "Visibly poor fits and 13-26% offsets from nominal radii."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Compared with the NP1-only sample (Fig. 3b, blue), the addition of 10 % NP2 resulted in a pronounced change in the SAXS intensity profile in the low-𝑞 region (Fig. 3b, red).",
+      "location": "Results, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The low-q rise is visible and of the expected size."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "From these results, we estimated the radii of NP1 and NP2 and their mixing ratio, as 79 Å, 121 Å and 9:1.",
+      "location": "Results, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3c, d"
+      ],
+      "summary": "Radii are reproduced only to 10-13% and differ from the single-sample fit of NP2."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "These estimates were consistent with the known particle radii and mixing ratio of the prepared sample, confirming the validity of our Bayesian analysis.",
+      "location": "Results, p. 5-6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 3c, d",
+        "paper: Eqs. (1), (9)-(11)",
+        "paper: p. 5"
+      ],
+      "summary": "The plotted P(R) corresponds to about 23% large particles by volume against 10% prepared."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The Bayesian analysis successfully captured the contribution of the larger-particle population, supporting the validity of the inferred size distribution.",
+      "location": "Introduction, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 3c, d",
+        "C-002"
+      ],
+      "summary": "The check recovers an approximate radius, not the fraction, and lacks a null and model selection."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "In the DLS measurements of the NP1–NP2 mixture (Fig. 3e, right), the larger NP2 particles dominated the correlation function 𝑔(C) (𝜏) − 1 despite the smaller NP1 particles accounting for 90% of the total particle volume.",
+      "location": "Results, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3e"
+      ],
+      "summary": "The plotted curves show it."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "This is because DLS is strongly biased toward larger particles due to their greater scattering intensity, making it difficult to resolve the sizes and relative proportions of the two particle populations.",
+      "location": "Results, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 3e, Fig. 4a, Eq. (2)"
+      ],
+      "summary": "Eq. (2) predicts far less NP2 dominance than measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Similarly, the hydrodynamic radius distribution (Fig. 3e, left) only indicates an increase in the average particle size of the mixture",
+      "location": "Results, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3e"
+      ],
+      "summary": "No second main peak is resolved."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "These features are consistent with those observed in the SANS/SAXS and DLS measurements shown in Figs. 2 and 3.",
+      "location": "Discussion, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3e, Fig. 4a"
+      ],
+      "summary": "I(q) agrees qualitatively; the measured mixture DLS follows NP2 far more than calculated."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "When particles twice as large are included in the mixture, the differences in 𝐼 (𝑞) become even more pronounced. In contrast, 𝑔(C) (𝜏) − 1 appears to be dominated by the contribution from larger particles",
+      "location": "Discussion, p. 7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "The calculated curves show it; 'twice' is loose wording."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "they can sensitively resolve two distinct particle sizes even when a small fraction (< 10%) of larger particles is mixed with smaller particles.",
+      "location": "Abstract, p. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 3b-d",
+        "C-002"
+      ],
+      "summary": "Only a signal at 10% is shown; no detection below 10% on known samples."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "We construct multimodal particle-size distribution models within a Bayesian framework and demonstrate the importance of model selection for accurately estimating heterogeneous particle-size distributions.",
+      "location": "Abstract, p. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2b, Fig. 3",
+        "C-002"
+      ],
+      "summary": "Accuracy from model selection is not tested against any known sample."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "A key advantage of Bayesian analysis of SANS and SAXS intensity profiles over conventional DLS analysis is its ability to resolve heterogeneous particle-size distributions.",
+      "location": "Discussion, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "The comparison is not like for like and the SAS fraction is wrong."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "the scattering data obtained at 100 mM NaCl could not be fully reproduced by the selected fitting model.",
+      "location": "Discussion, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Discussion, p. 7"
+      ],
+      "summary": "Supplementary figure not available."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "This approach should be broadly applicable to nanoparticle characterization across a wide range of applications.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "G-01",
+        "G-02"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Discussion, p. 6"
+      ],
+      "summary": "An outlook statement with no test beyond silica."
+    }
+  ]
+}
