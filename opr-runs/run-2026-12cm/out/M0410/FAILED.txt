@@ -1,0 +1,13 @@
+M0410 (arXiv:2611.34259v1) is incomplete: Phase 7 (verification) was not done.
+
+What happened: the first Phase 7 sub-agent was stopped by a tool-use interrupt. After a message from the
+batch session that the pause was over, the Claude Code auto mode classifier denied starting a fresh one
+(reason: "Destructive or Unwanted Actions"). Verification was not done in the writing context instead,
+because the request asks for a fresh sub-agent.
+
+What is here: Phases 0 to 6, claims.json (built by build_claims.py) and citations.json, all unverified.
+Missing: 07_verification.md. validate_review.py therefore fails.
+
+To finish: someone with permission to do so approves the Phase 7 sub-agent (run in the foreground on this
+folder), then validate_review.py is run and FAILED.txt and the banner in 06_synthesis.md are removed,
+and run.json gets review.finished, review.verification_context and phase "7".
