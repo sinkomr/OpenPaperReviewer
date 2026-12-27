@@ -45,7 +45,7 @@
 
 **Claim (verbatim).** "Time-scales for structural equilibration from USANS perspective were shorter than the rheological gelation time for both gels." (Abstract)
 
-**Check.** The only gel time in the main text is 65 min, for the 10 % enzyme gel. The first enzyme USANS window is 1-2 h, already after it. At q = 1e-4 Å^-1 the enzyme intensity rises from about 4500 (1-2 h) to 6500 (3-4 h) and 9300 cm^-1 (> 7 h); the acid > 22 h curve lies well above the 17-19 h curve. The text itself says the data stabilise 'when reaching 4 h', which is also longer than 65 min, and calls the > 7 h and > 22 h curves the equilibrium ones. The low-q power law appearing early is not equilibration. No narrower form of the sentence is shown: nothing is measured before the gel time.
+**Check.** The only gel time in the main text is 65 min, for the 10 % enzyme gel. The first enzyme USANS window is 1-2 h, already after it. At q = 1e-4 Å^-1 the enzyme intensity rises from about 4500 (1-2 h) to 6500 (3-4 h) and 9300 cm^-1 (> 7 h); the acid > 22 h curve lies above the 17-19 h curve. The text itself says the data stabilise 'when reaching 4 h' (Sec. 3.2.2.2), that the USANS value is visible around 30 min but 'fully established at longer time 240 min' (Sec. 3.2.1), and that stabilization is recorded after a few hours (Sec. 6). The best reply, that the local power law appears early, does not help: its first observation (1-2 h) is also after 65 min, and no earlier curve is shown. No narrower form of the sentence is established.
 
 - **Headline:** yes
 - **Verdict:** Contradicted

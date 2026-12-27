@@ -45,7 +45,7 @@
 
 **Claim (verbatim).** "the Muthukumar relation29 (Eqn. 6) provides 𝑑𝑑𝑓𝑓−𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐 = 2 at t cross(6.28 rad/s)" (Sec. 3.2.2.2)
 
-**Check.** Eq. 5 and 6 hold where tan δ is independent of frequency. At the 6.28 rad/s crossover the three tan δ values differ widely (about 0.6, 1 and 3), so n is not defined; choosing that frequency fixes tan δ = 1, hence d_f = 2, whatever the gel is like. At 31.4 rad/s the same recipe would apply at a different time.
+**Check.** Eq. 5 and 6 hold where tan δ is independent of frequency. At the 6.28 rad/s crossover the three tan δ values differ widely (about 0.5, 1 and 2), so n is not defined; choosing that frequency fixes tan δ = 1, hence d_f = 2, whatever the gel is like. At 31.4 rad/s the same recipe would apply at a different time.
 
 - **Headline:** no
 - **Verdict:** Unsupported
@@ -59,16 +59,16 @@
 
 **Claim (verbatim).** "This indicates that the system has several successive evolutions, a signature typical of aging kinetics." (Sec. 3.2.2.2)
 
-**Check.** The first value is not valid (D-04); the second and third come from different techniques and relations, and USANS D_F is uncertain by a few tenths (C-02). The continued rise of G' after the gel point (Fig. 5B) does show that the gel keeps developing; that narrower fact does not need d_f.
+**Check.** The first value is not valid (D-04); the second and third come from different techniques and relations, and USANS D_F is model-dependent (C-02). So the sequence of dimensions shows nothing. The continued rise of G' after the gel point (Sec. 3.2.2.2; Fig. 5B) and the further fall of tan δ (Fig. 6A) do show that the gel keeps evolving; that narrower statement holds without d_f.
 
 - **Headline:** no
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
 - **Blocked by:** D-04
 - **Basis:** paper: Sec. 3.2.2.2; paper: Fig. 5A
 - **Would settle it:** D_F from one technique against time across the gel point.
-- **Summary:** The sequence 2 to 2.35 to 2.5 combines an invalid point and two different model-dependent estimates.
+- **Summary:** The gel keeps evolving after the gel point, but the sequence 2 to 2.35 to 2.5 does not show distinct structural stages.
 
 ### D-06: Master curve in reduced time
 
@@ -130,18 +130,18 @@
 
 **Claim (verbatim).** "In order to ensure that the longer time rheological characterization of the mature gels in our work is not perturbed by aging effects" (Sec. 3.2.3)
 
-**Check.** G'FS (frequency sweep, 6.28 rad/s) and G'AS (amplitude sweep, 6.28 rad/s, 1 % strain) measure the same quantity one after the other. Read from Fig. 9A: 0.22 against 0.6 Pa (5 %), 1.8 against 7 Pa (7.5 %), 15.5 against 31 Pa (10 %), 265 against 900 Pa (25 %). Fig. 5B shows G' still rising steeply at 3 h for the dilute gels. A single-point time shorter than the mutation time does not make the sweep sequence free of ageing; and with 5-10 cycles at 0.0628 rad/s one point takes 500-1000 s, comparable with the stated >1000 s mutation time.
+**Check.** G'FS (frequency sweep, 6.28 rad/s) and G'AS (amplitude sweep, 6.28 rad/s, 1 % strain) measure the same quantity one after the other. Read from Fig. 9A: 0.22 against 0.6 Pa (5 %), 1.8 against 7 Pa (7.5 %), 15.5 against 31 Pa (10 %), 265 against 900 Pa (25 %); at 15 % the order is reversed (85 against 62). A single point shorter than the mutation time does not make the sweep sequence free of ageing. The paper's reply is that G'FS, G'AS and G0 give the same exponents (Table 4 and the sentence before it; Fig. 9), and they do, so the drift changes absolute moduli but not the scaling result or the acid-enzyme ranking.
 
 - **Headline:** no
 - **Verdict:** Contradicted
-- **Severity:** Major
+- **Severity:** Minor
 - **Confidence:** High
 - **Basis:** paper: Fig. 9A; paper: Fig. 5B; paper: Fig. 7A; paper: Fig. 8A
 - **Would settle it:** A time sweep continued through the sweep sequence, or repeated frequency points at start and end.
-- **Summary:** Moduli at the same frequency and strain change by up to about fourfold between the frequency and amplitude sweeps.
+- **Summary:** Moduli at the same frequency and strain differ by up to about fourfold between sweeps; the fitted exponents still agree.
 
 ## Group D summary
 
-- Verdicts: 1 Supported, 3 Partially Supported, 2 Unsupported, 4 Contradicted, 0 Cannot Evaluate
+- Verdicts: 1 Supported, 4 Partially Supported, 1 Unsupported, 4 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: D-08, D-10
 - Registry changes made in this phase: none

@@ -4,7 +4,7 @@
 
 **Claim (verbatim).** "A first fractal dimension 2.3 +/- 0.1 is shown by USANS from 30 min to establish in agreement with RLCA-like fractal scaling, until gels are mature" (Sec. 6)
 
-**Check.** Not marked headline: the abstract's dimension claims are C-02 and F-03, which give 2.5. The earliest windows are 1-2 h (enzyme) and 2-4 h (acid); USANS D_F is given only for final curves, as 2.503 and 2.480. The value near 2.3 matches the slit slope plus 1, or the rheological 2.35 at 65 min. What stands: the I_slit slope of about -1.2 to -1.3 in the gel curves corresponds, by the simple rule, to 2.2-2.3.
+**Check.** Not marked headline: the abstract's dimension claims are C-02 and F-03. The earliest windows are 1-2 h (enzyme) and 2-4 h (acid); USANS D_F is given only for final curves, as 2.503 and 2.480. Sec. 3.2.1 also speaks of the USANS value being visible around 30 min, but no such curve is shown. The value 2.3 matches the -1.3 'fractal line' of Fig. 3 plus 1; that slope depends on the q window (C-02) and is not the reported fit result.
 
 - **Headline:** no
 - **Verdict:** Contradicted
@@ -18,15 +18,15 @@
 
 **Claim (verbatim).** "Enzyme coagulation has faster structural kinetics (from USANS) but slower aging kinetics (from rheology), while the opposite is observed for gelation via acid coagulation." (Sec. 6)
 
-**Check.** At φ = 0.109 the quoted power laws give τ ≈ 745 s (enzyme) and 131 s (acid); the plotted enzyme point is nearer 960 s. The structural ordering rests on B-03. Doses of the two coagulants are arbitrary, so the ranking applies to these recipes only.
+**Check.** At φ = 0.109 the quoted power laws give τ ≈ 745 s (enzyme) and 131 s (acid); the plotted enzyme point is nearer 960 s. So the rheological half follows. The structural half rests on B-03: Sec. 3.1 reports the power law down to 2e-4 Å^-1 within 1-2 h for enzyme and within 2-4 h for acid, and the acid series goes on changing longer, but the windows are unequal and there is one gel of each. Doses of the two coagulants are arbitrary, so the ranking applies to these recipes only. With those caveats the conclusion stands.
 
 - **Headline:** no
 - **Verdict:** Partially Supported
-- **Severity:** Major
+- **Severity:** Minor
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 3; paper: Sec. 3.2.2.1; paper: Fig. 6B inset
 - **Would settle it:** Matched-window USANS and replicates.
-- **Summary:** The rheological τ values support faster acid ageing; the structural ordering rests on unmatched time windows.
+- **Summary:** The τ values support faster acid ageing; the structural ordering needs the caveat of unequal time windows.
 
 ### G-03: Ductile versus brittle linked to correlation lengths
 

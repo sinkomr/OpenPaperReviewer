@@ -44,7 +44,7 @@
 
 **Claim (verbatim).** "using the inputs and outputs of modelling Islit(q) from the reconstituted skim milk" (Sec. 3.1, before Eq. 4; second Table 3)
 
-**Check.** R = 494.86 Å is given; the width PD, a fit parameter, is not. I recomputed the model (polydisperse spheres each with its own Teixeira S(q), slit height 0.0586 Å^-1, published D_F and ξ, free scale) against the plotted curves of Fig. 4. With R as the median and σ of ln r as the width, the acid curve is reproduced with σ ≈ 0.42 (rms in ln I 0.02) and the enzyme curve with σ ≈ 0.34 (0.02); with R as the mean the values are 0.50 and 0.40. The Fig. 2 inset (mode ≈ 390 Å, half-maximum at ≈ 200 and 720 Å) corresponds to σ ≈ 0.53. These rest on my reconstruction of the model; the paper does not give its implementation.
+**Check.** R = 494.86 Å is given; the width PD, a fit parameter, is not. I recomputed the model (polydisperse spheres each with its own Teixeira S(q), slit height 0.0586 Å^-1, published D_F and ξ) against the plotted curves of Fig. 4. With shared R, width, volume fraction and contrast, the two gel curves should coincide to within 1 % at q ≥ 1e-3 Å^-1; the plotted fits differ there by factors of 1.65 (1e-3), 1.15 (4e-3) and 1.24 (1e-2). Reproducing them needs different widths (σ of ln r, R as median: acid ≈ 0.42, enzyme ≈ 0.34; rms in ln I 0.02) and scale factors in a ratio of about 1.5. A background difference cannot explain the gap at 1e-3. The Fig. 2 inset corresponds to σ ≈ 0.53. These rest on my reconstruction of the model; the paper does not give its implementation.
 
 - **Headline:** no
 - **Verdict:** Partially Supported
@@ -52,7 +52,7 @@
 - **Confidence:** Medium
 - **Basis:** paper: Fig. 2 inset; paper: Fig. 4; paper: second Table 3
 - **Would settle it:** Report the width and every fixed and fitted parameter for all three fits, and the SasView model file.
-- **Summary:** R is shared, but the polydispersity is not reported and the two plotted fit curves imply different widths.
+- **Summary:** The width is not reported, and the two plotted gel fits cannot both follow from the shared sol parameters as stated.
 
 ## Group A summary
 

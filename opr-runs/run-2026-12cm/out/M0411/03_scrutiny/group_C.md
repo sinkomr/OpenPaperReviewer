@@ -1,24 +1,23 @@
 # Group C: USANS modelling of the gels
 
-### C-01: Fractal model describes the equilibrated gels
+### C-01: Fractal model describes the low-q scattering
 
 **Claim (verbatim).** "the fractal scaling at low-q (scattering vectors), due to aggregation of CM, extracted from the USANS at the longest timescales is described by a power-law density-density correlation function" (Abstract; Fig. 4)
 
-**Check.** Digitized from Fig. 4: the acid fit tracks the data closely over most of the range. The enzyme fit has a steeper slope than the data between 1e-4 and 1e-3 Å^-1 (-1.35 against -1.22 ± 0.02) and falls below the data by factors of about 1.6 near 6e-3 and 2.4 near 0.011 Å^-1. No residuals or goodness of fit are given. The narrower statement that holds: a Teixeira-type mass-fractal form describes the low-q part of the latest curves measured.
+**Check.** Digitized from Fig. 4: both fits follow the data closely at low q. For q ≤ 4e-3 Å^-1 data and fit agree to within about 12 %, over more than two decades of intensity. The enzyme fit is somewhat steeper than the data between 1e-4 and 1e-3 Å^-1 (-1.35 against -1.22) and falls below them at high q, by a factor of about 2.4 at 0.011 Å^-1; that is outside the low-q range the sentence speaks of. The sentence concerns the longest timescales measured, so it does not itself require equilibrium (see B-04). No residuals or goodness of fit are given, and the parameter values are judged under A-04 and C-02.
 
 - **Headline:** yes
-- **Verdict:** Partially Supported
-- **Severity:** Major
-- **Confidence:** High
-- **Basis:** paper: Fig. 4; paper: Fig. 3
-- **Would settle it:** Residuals, reduced chi-square and fit range for each fit; a later curve showing stationarity.
-- **Summary:** The model follows the low-q power law and roll-off, but the enzyme fit is poor at high q and the curves are not shown to be equilibrated.
+- **Verdict:** Supported
+- **Severity:** none
+- **Confidence:** Medium
+- **Basis:** paper: Fig. 4; paper: Sec. 3.1
+- **Summary:** The Teixeira form follows the low-q power law and roll-off of the latest curves; fit statistics are not given.
 
 ### C-02: Fitted fractal dimensions near 2.5
 
 **Claim (verbatim).** "Please note that the 𝐷𝐷𝐹𝐹 values are ~ 2.5" (Sec. 3.1; second Table 3)
 
-**Check.** The sentence goes on to say the log I slope is the I_slit slope plus 1; with the plotted slope of -1.3 that gives 2.3, not 2.5. A full model can give a D_F above that simple estimate because of the roll-offs, so I refitted the digitized points. With R = 495 Å median and the width fixed, fits over q < 2e-3 Å^-1 give acid D_F = 2.53, 2.50, 2.40 and enzyme 2.40, 2.36, 2.24 for σ = 0.38, 0.45, 0.53; over the whole range they give 2.54, 2.39, 2.11 and 2.29, 2.10, 1.76, with worse residuals. So 2.5 is reachable, but the defensible statement is D_F ≈ 2.2-2.6 for these curves. The refit is my reconstruction, unweighted, from 33-34 digitized points per curve.
+**Check.** The sentence goes on to say the log I slope is the I_slit slope plus 1. The fitted slope depends on the window: -1.32 (acid) and -1.22 (enzyme) over 1e-4 to 1e-3 Å^-1, -1.51 and -1.38 over 2e-4 to 2e-3, so the rule gives 2.2 to 2.5 and does not settle the value. I refitted the digitized points with R = 495 Å median, free scale and the width fixed. Over q < 2e-3 Å^-1, σ = 0.38, 0.45, 0.53 give acid D_F = 2.53, 2.50, 2.40 and enzyme 2.40, 2.36, 2.24; over the whole range 2.54, 2.39, 2.11 and 2.29, 2.10, 1.76, with worse residuals. So 2.5 is reachable, but the defensible statement is D_F ≈ 2.2-2.5 for these curves. The refit is my reconstruction, unweighted, without background, from digitized points.
 
 - **Headline:** yes
 - **Verdict:** Partially Supported
@@ -26,7 +25,7 @@
 - **Confidence:** Medium
 - **Basis:** paper: second Table 3; paper: Fig. 4
 - **Would settle it:** Joint fit with width and R constrained by the sol data, covariance reported, and a sensitivity scan over width and q range.
-- **Summary:** The value depends strongly on the unreported size width; the quoted ±0.01 is not a realistic uncertainty.
+- **Summary:** The value depends on the unreported size width; the quoted ±0.01 is not a realistic uncertainty.
 
 ### C-03: RLCA-like kinetics from D_F > 2
 
@@ -60,7 +59,7 @@
 
 **Claim (verbatim).** "Within the error bars 𝜉𝜉 for the acid gel is slightly larger than that of the enzyme gel." (Sec. 3.1; second Table 3)
 
-**Check.** 9622 ± 270 minus 8102 ± 207 Å is 1520 Å with combined error 341 Å, 4.5σ. But ξ is at the edge of the q range (1/ξ ≈ 1e-4 Å^-1, lowest q 4e-5) and depends on the width assumption (7600-10300 Å for acid in my refits with σ 0.38-0.45), and there is one gel of each type.
+**Check.** 9622 ± 270 minus 8102 ± 207 Å is 1520 Å with combined error 341 Å, 4.5σ. But ξ is at the edge of the q range (1/ξ ≈ 1e-4 Å^-1, lowest q 4e-5) and depends on the width assumption (about 8100-10300 Å for acid in my refits with σ 0.38-0.45), and there is one gel of each type.
 
 - **Headline:** no
 - **Verdict:** Partially Supported
@@ -86,6 +85,6 @@
 
 ## Group C summary
 
-- Verdicts: 0 Supported, 3 Partially Supported, 3 Unsupported, 0 Contradicted, 0 Cannot Evaluate
+- Verdicts: 1 Supported, 2 Partially Supported, 3 Unsupported, 0 Contradicted, 0 Cannot Evaluate
 - Claims that other groups depend on: C-02, C-05
 - Registry changes made in this phase: none

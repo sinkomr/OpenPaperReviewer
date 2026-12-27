@@ -4,7 +4,7 @@
 
 **Claim (verbatim).** "The mature enzyme gels and acid gels show 𝑑𝑑𝑓𝑓 −𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓 ~ 2.51" (Sec. 3.2.3.3, Table 4)
 
-**Check.** From d_f = D - 2/(n_G + n_γ) with the plotted exponents I get enzyme 2.52, 2.52, 2.50 (as Table 4) and acid 2.45, 2.42, 2.48, against 2.43, 2.40, 2.47 in Table 4, so the acid entries do not follow from the plotted -0.918 (difference 0.015, inside the error). The inputs are moduli at 3 h of clock time: the gels differ in age relative to their gel times (D-08), were still stiffening (D-10) and, for acid, probably differ in pH (E-06). Exponents near 4.5 therefore mix concentration and kinetics. Wu and Morbidelli's model is as described [C-003].
+**Check.** From d_f = D - 2/(n_G + n_γ), n_γ negative, with the plotted exponents I get enzyme 2.52, 2.52, 2.50 (as Table 4) and acid 2.45, 2.42, 2.48, against 2.43, 2.40, 2.47 in Table 4 (within the errors). The inputs are moduli at 3 h of clock time. From the Fig. 6B inset, (t - ts)/τ at 3 h runs from about 5 (7.5 %) to about 180 (30 %), so the gels are at very different states, and G' is still rising (Fig. 5B); acid pH may also differ (E-06). That three moduli give the same exponents (Table 4) does not remove this, since all were taken at the same clock time, and a tan δ plateau (Sec. 3.2.2.2) is not a modulus plateau. Wu and Morbidelli's model is as described [C-003].
 
 - **Headline:** no
 - **Verdict:** Partially Supported
@@ -32,21 +32,20 @@
 
 **Claim (verbatim).** "There are similar values of fractal dimensions from both techniques" (Abstract; Table 5)
 
-**Check.** Table 5 averages reproduce (2.511, 2.431). The USANS value moves by a few tenths with the size width (C-02), and the rheology value rests on moduli from unsettled gels (F-01). The narrower statement that holds: both analyses give dimensions between about 2.2 and 2.6. Agreement at the 0.01-0.05 level is not shown.
+**Check.** Table 5 averages reproduce (2.511, 2.431) and lie close to the USANS values. The claim is only that the values are similar, and Sec. 4.1 says they do not differ beyond the error bars. The quoted errors are too small on the USANS side (C-02) and the rheology inputs are from unmatched states (F-01), but with wider uncertainties both routes still give about 2.2-2.5. That supports 'similar' and no more: agreement at the hundredth level, or as an independent confirmation of one structure, is not shown.
 
 - **Headline:** yes
-- **Verdict:** Partially Supported
-- **Severity:** Major
+- **Verdict:** Supported
+- **Severity:** none
 - **Confidence:** Medium
 - **Basis:** paper: Table 5; paper: Fig. 4
-- **Would settle it:** Uncertainty budgets including model assumptions for both routes.
-- **Summary:** The numbers agree, but both are model-dependent and their real uncertainties are much larger than quoted.
+- **Summary:** Both analyses give dimensions of roughly 2.2-2.5; closer agreement than that is not shown.
 
 ### F-04: Rheology flocs larger than USANS correlation length
 
 **Claim (verbatim).** "that suggests that connective units for the elastic properties of the network are not the same as the density fluctuations which are related to USANS curves." (Sec. 5.2, Fig. 11; abstract 'different sizes')
 
-**Check.** Eq. 10 with a_eff = R = 495 Å, φ = 0.109 and Table 5 gives ξ_floc ≈ 4.6 µm (enzyme) and 2.4 µm (acid); with φ = 0.101, as printed on p. 41, 5.4 and 2.8 µm. Propagating the error on d_f gives factors of about 1.5 (enzyme) and 2 (acid). Teixeira's ξ is the cutoff of an exponential correlation, not a diameter: for g(r) ∝ r^(D-3) exp(-r/ξ) the radius of gyration is ξ sqrt(D(D+1)/2) ≈ 2.1 ξ, i.e. 1.7-2.0 µm, a diameter of 4-5 µm in the range of ξ_floc. Eq. 10 is also a proportionality whose prefactor (R or 2R) changes the result twofold. What stands: the Shih estimate with a_eff = R gives numbers 3-6 times Teixeira's ξ.
+**Check.** Eq. 10 with a_eff = R = 495 Å, φ = 0.109 and Table 5 gives ξ_floc ≈ 4.6 µm (enzyme) and 2.4 µm (acid); with φ = 0.101, as printed on p. 41, 5.4 and 2.8 µm. Propagating the error on d_f gives factors of about 1.5 (enzyme) and 2 (acid). Teixeira's ξ is the cutoff of an exponential correlation, not a diameter: for g(r) ∝ r^(D-3) exp(-r/ξ) the radius of gyration is ξ sqrt(D(D+1)/2) ≈ 2.1 ξ, i.e. 1.7-2.0 µm, a diameter of 4-5 µm in the range of ξ_floc. Eq. 10 is also a proportionality with an unfixed prefactor. Sec. 6 itself says ξ_floc 'spans from close to ξ_USANS to higher values' depending on the unit chosen, but Sec. 5.2 and the abstract state different sizes without that condition. What stands: with a_eff = R the Shih estimate is about 2.5-6 times Teixeira's ξ, which would suggest a second level only under that choice.
 
 - **Headline:** yes
 - **Verdict:** Partially Supported
@@ -115,19 +114,19 @@
 
 **Claim (verbatim).** "a fractal arrangement of larger objects with an upper size limit of size ξ 𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹 , not observed directly but inferred from rheology in the mature state" (Sec. 5.2 bullets; Sec. 6)
 
-**Check.** Not marked headline: it is hedged and is not stated in the abstract, which F-04 covers. The paper words it as 'may' and says it was not observed. It rests on F-04. The USANS curves roll off below ξ rather than continuing as a second power law, down to 4e-5 Å^-1. A narrower statement stands: rheology does not exclude structure above the USANS cutoff.
+**Check.** Not marked headline: it is hedged and is not stated in the abstract, which F-04 covers. The paper words it as 'may' and says it was not observed. It rests on F-04. Because the paper says 'may' (Sec. 5.2) and 'would suggest' (Sec. 6) and states it was not observed, the finding calls for keeping it a hypothesis; uses of it as fact are judged under G-03. The USANS curves roll off below ξ rather than continuing as a second power law, down to 4e-5 Å^-1. A narrower statement stands: rheology does not exclude structure above the USANS cutoff.
 
 - **Headline:** no
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Minor
 - **Confidence:** Medium
 - **Blocked by:** F-04
 - **Basis:** paper: Sec. 5.2; paper: Fig. 11
 - **Would settle it:** Lower-q scattering or large-field imaging of the gels.
-- **Summary:** The second level rests only on the size mismatch, which definitions and prefactors can explain.
+- **Summary:** A second level is only a hypothesis: it rests on a size mismatch that definitions and prefactors can explain.
 
 ## Group F summary
 
-- Verdicts: 1 Supported, 4 Partially Supported, 3 Unsupported, 0 Contradicted, 1 Cannot Evaluate
+- Verdicts: 2 Supported, 3 Partially Supported, 3 Unsupported, 0 Contradicted, 1 Cannot Evaluate
 - Claims that other groups depend on: F-04
 - Registry changes made in this phase: none

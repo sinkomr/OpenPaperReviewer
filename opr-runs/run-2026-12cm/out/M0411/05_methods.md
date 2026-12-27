@@ -6,7 +6,7 @@
 
 **What standard practice requires.** All fixed and fitted parameters, fit range and goodness of fit reported [C-013].
 
-**Assessment.** Sound: in-situ absolute-scale data, smearing applied to the model and not by desmearing, sol measured as a baseline, R from the sol fit. Gap: width, scale, background, fit range and chi-square are absent; the quoted errors (±0.009 to ±0.011 in D_F) are fit errors at fixed assumptions. My recomputation shows the plotted curves imply widths that differ between the two gels and from the sol inset, and D_F moves by a few tenths across that range.
+**Assessment.** Sound: in-situ absolute-scale data, smearing applied to the model and not by desmearing, sol measured as a baseline, R from the sol fit. Gap: width, scale, background, fit range and chi-square are absent; the quoted errors (±0.009 to ±0.011 in D_F) are fit errors at fixed assumptions. My recomputation shows the two plotted gel curves cannot share the stated width and scale, and D_F moves by 0.13-0.16 (low-q fits) to about 0.5 (full range) for widths of 0.38 to 0.53.
 
 **Claims affected.** A-04, C-01, C-02, F-03.
 
