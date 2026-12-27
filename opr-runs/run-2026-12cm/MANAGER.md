@@ -25,6 +25,7 @@ Follow `../run-2026-12sc/MANAGER.md` (loop, collection, repairs, checks after ea
 - Session titles: `OPR run-2026-12cm <row> arXiv:<id> (0.2.6)`.
 - Check out the commit in this folder's `run.json`, not the one named in that file.
 - Pace, set by Michael on 2026-12-26 for both batches: one round of 20 on 0.2.6 (in the superconductor batch), then a rolling 50 if that round is clean, handling finished reviews in groups about every 10 minutes. This batch carries on at that pace; it does not start again at 20.
+- **Status, 2026-12-27: 500 reviews done; start no more.** 28 skipped, 0 failed, 52 not started. Eight reviews (M0426, M0429 to M0435) are paused and not needed for the 500; what to do with them, and publishing, wait for Michael.
 - Carry on until 500 reviews are done (Michael, 2026-12-27, after the weekly limit reset). This replaces the earlier rule to start nothing after 2026-12-27 09:15 UTC. Keep 5 reviews running at a time.
 
 The list was sorted from titles and abstracts only, so some papers will be skipped as not experimental. That is expected and is not a failure.
