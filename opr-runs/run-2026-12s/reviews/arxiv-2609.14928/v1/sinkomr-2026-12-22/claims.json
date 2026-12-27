@@ -1,0 +1,723 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "we constructed a simple, easy-to-deploy automated experimentation platform that focuses not on full autonomy but on the reliable automation and quantitative recording of experimental processes.",
+      "location": "Abstract; Sec. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. 2, 3",
+        "paper: Figs. 1-5"
+      ],
+      "summary": "A working two-pipette mixing rig is shown; reliability, ease of deployment and the recording of process data are not measured or displayed."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "it automatically generates device control code according to the experimental objective (Figure 1(a)).",
+      "location": "Sec. 2.1, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1",
+        "paper: Fig. 1"
+      ],
+      "summary": "A screenshot shows a two-robot workflow from a sentence; no code, test set or error rate is shown."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Constraining the output of the LLM to a structured JSON format suppresses variability in generation and enables programmatic validation before execution [27].",
+      "location": "Sec. 2.1, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1",
+        "C-001"
+      ],
+      "summary": "The cited work guarantees output structure; its abstract does not report reduced run-to-run variability."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the platform also supports voice input (Figure 2).",
+      "location": "Sec. 2.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "The interface with a transcription step is shown."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The environmental and motion data obtained from these sensors are recorded as time-series data with timestamps, which facilitates their association with each experimental operation and subsequent analysis.",
+      "location": "Sec. 2.3, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.3",
+        "paper: Fig. 3a"
+      ],
+      "summary": "The sensor hardware is shown, but no recorded trace appears anywhere."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the robot arms and electric pipettes are detected by YOLOv8 [28] fine-tuned on images of these devices, and the state of the experiment is recorded as image data (Figure 3(b)).",
+      "location": "Sec. 2.3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "One frame shows one arm detected; pipette detection and accuracy are not shown."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The temperature of the hot-plate stirrers can be set from room temperature to 400 ◦ C.",
+      "location": "Sec. 2.5, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008"
+      ],
+      "summary": "Search results for the maker datasheet give 340 C for this model, but no datasheet was opened."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "One robot arm and one electric pipette are assigned to each of solutions 1 and 2, which prevents cross-contamination between the solutions.",
+      "location": "Sec. 2.5, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. 2.5, 3.1",
+        "paper: Fig. 7"
+      ],
+      "summary": "Separate pipettes remove direct sharing, but tip 2 delivers into a vial already holding solution 1."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "The platform lowers the programming barrier through the automatic generation of control code by an AI agent, and the CAD-design barrier by sharing a design bank",
+      "location": "Sec. 1, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Secs. 1, 2.4"
+      ],
+      "summary": "Depends on repository contents and user experience, neither of which was available."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "All control code, CAD models, and documentation are made publicly available",
+      "location": "Abstract; Data and code availability",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 13"
+      ],
+      "summary": "The repository named in the paper was not opened in this run."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "In ten repeated experiments, the dispensed masses of solutions 1 and 2 were measured to be 4.80 ± 0.14 g and 4.51 ± 0.12 g, respectively",
+      "location": "Sec. 3.1, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1"
+      ],
+      "summary": "Means and standard deviations are stated; which ten runs they are is not."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The difference between the mean dispensed masses of solutions 1 and 2 arises from the difference in the density between the two solutions",
+      "location": "Sec. 3.1, p. 8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. 3.1",
+        "paper: Fig. 7"
+      ],
+      "summary": "The mass ratio matches an estimate of the density ratio from the recipe."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "A white suspension phase was observed in all synthesis experiments performed in this study.",
+      "location": "Sec. 3.1; Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 6, 8"
+      ],
+      "summary": "Nine vials and the imaged example are white suspensions."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "X-ray diffraction measurements confirmed that it was ZIF-8.",
+      "location": "Abstract; Sec. 3.2; Fig. 9a",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 9a"
+      ],
+      "summary": "Peak positions match the ZIF-8 cubic cell."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The white suspension phase of ZIF-8 was concentrated in the lower part of the vial, with a supernatant above it. This distribution was also clearly captured in the depth profile",
+      "location": "Sec. 3.1, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b, d"
+      ],
+      "summary": "Image and depth profile both show it."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "because the present samples were white, no contrast difference due to the illumination color was observed (Figure 6(c)).",
+      "location": "Sec. 3.1, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6c, d"
+      ],
+      "summary": "The interface is at a similar depth in all colours, but the profiles below it differ."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "comparing transmitted-light intensity profiles along the depth direction (Figure 6(d)) enable intuitive and quantitative evaluation of, for example, interface positions and concentration fluctuations.",
+      "location": "Sec. 2.6, p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.6",
+        "paper: Fig. 6b, d"
+      ],
+      "summary": "Profiles are plotted, but no length scale, normalisation or concentration calibration is given."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "nominal average dispensing speeds of approximately 1, 3.5, and 11 mL/s; for the 5 mL dispensed in this study, the estimated dispensing times are approximately 5, 1.5, and 0.5 s.",
+      "location": "Sec. 3.2, p. 9",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2",
+        "C-007"
+      ],
+      "summary": "The arithmetic is right but the data sheet was not opened and times were not measured."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the position of the interface between the suspension phase and the supernatant depended strongly on the dispensing speed.",
+      "location": "Sec. 3.2, p. 9; Fig. 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8",
+        "paper: Sec. 3.2"
+      ],
+      "summary": "Fig. 8 shows the interface rising with speed over three alternating rounds, clearest where the solid meets the glass."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the variation within each condition was much smaller than the differences between the conditions.",
+      "location": "Sec. 3.2, p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "True for 1 versus 11 mL/s; \"much smaller\" for neighbouring speeds depends on where on the curved surface the height is read."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This result suggests that the observed differences among the suspensions originate mainly from the dispensing speed of solution 2 rather than from random run-to-run variability or temporal changes in the solutions.",
+      "location": "Sec. 3.2, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Sec. 3.2",
+        "paper: Fig. 8"
+      ],
+      "summary": "Three alternating rounds reproduce the ordering by speed, which answers drift and random scatter; delivered mass per setting is not reported."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "its particle size distribution depends strongly on the solution dispensing speed of the electric pipette",
+      "location": "Abstract; Sec. 3.2; Fig. 9b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9b",
+        "paper: Sec. 3.2",
+        "C-002"
+      ],
+      "summary": "One number-weighted DLS curve per speed shows a threefold mode shift; replication and other weightings are not shown."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This dependence was reproduced in repeated runs, confirming the repeatability of the automated synthesis.",
+      "location": "Abstract; Sec. 3.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 8",
+        "paper: Sec. 3.2"
+      ],
+      "summary": "The second DLS series is asserted but not shown; the repeated photographs reproduce a sediment effect, not a size measurement."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The apparent Scherrer crystallite size, estimated from Gaussian fits to the (011) reflection (K = 0.9) without correction for instrumental broadening, was 25–36 nm for all samples and showed no systematic dependence",
+      "location": "Sec. 3.2, p. 9-10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2",
+        "paper: Fig. 9a"
+      ],
+      "summary": "Only a range is given; per-sample widths that would show no speed trend are absent."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "These results demonstrate that the dispensing speed of solution 2 is an important parameter governing the particle formation of ZIF-8.",
+      "location": "Sec. 3.2, p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Figs. 8, 9"
+      ],
+      "summary": "A speed-setting effect on measured DLS size is indicated in one series; its action on particle formation itself is not isolated."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "this tendency can be attributed to the effect of the dispensing speed on the balance between nucleation and crystal growth in the initial stage of the reaction [34–36].",
+      "location": "Sec. 4, p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Sec. 4",
+        "C-004"
+      ],
+      "summary": "A textbook scenario with no time-resolved or number-density measurement; the paper itself says the mechanism was not resolved."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the apparent crystallite size was much smaller than the hydrodynamic size measured by DLS",
+      "location": "Sec. 4, p. 10",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Sec. 3.2",
+        "paper: Fig. 9b"
+      ],
+      "summary": "True at 1 and 3.5 mL/s, not at 11 mL/s where the DLS mode is about 38 nm."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the observed dependence of the particle size on the dispensing speed mainly reflects the assembly or aggregation of crystallites rather than the growth of individual crystallites.",
+      "location": "Sec. 4, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Sec. 4"
+      ],
+      "summary": "Scherrer width and DLS alone cannot tell polycrystals, aggregates and strain apart."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This tendency was reproduced in two independent syntheses for each condition and is consistent with the observations of the suspensions (Figure 8).",
+      "location": "Sec. 3.2, p. 10",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Figs. 8, 9b"
+      ],
+      "summary": "The second DLS series is not shown; photographs follow speed, but sediment height is not a calibrated particle-size measure."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the opposite trend, smaller particles at longer addition times, has been reported for a surfactant-free aqueous synthesis with the reverse addition order [22]",
+      "location": "Sec. 4, p. 11",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Kim et al. report smaller particles at longer pouring time with the reverse addition order."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "both decreasing and increasing particle size with faster addition have been observed within a single automated study depending on the precursor concentration and addition order [21].",
+      "location": "Sec. 4, p. 11",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4",
+        "C-006"
+      ],
+      "summary": "The preprint text was not read."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Full autonomy of materials experiments is anticipated, but its technical hurdles are high and its adoption remains limited.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1",
+        "C-015"
+      ],
+      "summary": "A widely held view, stated as background."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "which is a parameter that is difficult to control or record in manual operation.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4"
+      ],
+      "summary": "Manual pipetting speed is rarely set or logged numerically."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "In the previous report on ZIF-8 synthesis referenced in this study [32], the mixing operation is described as “solution 2 was slowly added to solution 1,” but no specific values are given",
+      "location": "Sec. 4, p. 11",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The cited article could not be read, so neither the quoted wording nor the recipe was checked."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the control and recording of process parameters that are rarely quantified in manual work can govern the quality of materials data.",
+      "location": "Abstract; Sec. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Sec. 3.2",
+        "paper: Fig. 8",
+        "paper: Sec. 4",
+        "C-002"
+      ],
+      "summary": "A set speed reproducibly changes the suspension, enough for a \"can\" claim; manual variability and data quality are not measured."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "It can also record, in an integrated manner, liquid-addition conditions, temperature, stirring conditions, mass changes, sensor data, and image data.",
+      "location": "Sec. 4, p. 11",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "A-06"
+      ],
+      "basis": [
+        "paper: Sec. 4",
+        "paper: Sec. 3.1"
+      ],
+      "summary": "Speeds, masses and images are shown; temperature, stirring, sensor records and their integration are not."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The automated experimentation platform presented in this study is simple yet highly versatile and reproducible, and can be deployed relatively easily.",
+      "location": "Sec. 4, p. 11",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. 4"
+      ],
+      "summary": "One recipe on one rig in one laboratory cannot show versatility or cross-laboratory reproducibility."
+    }
+  ]
+}

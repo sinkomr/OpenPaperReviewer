@@ -1,0 +1,567 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "in a recent experiment reporting record-high single qubit gate fidelities (F > 99.999%), the exchange coupling was kept below 10 kHz to minimize its impact",
+      "location": "p. 1, introduction",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited preprint says what is attributed to it."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "in prior experiments [18, 19], heating and off-resonant excitations from microwave pulses were the dominant sources of qubit frequency shifts",
+      "location": "p. 1, introduction",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "[19] supports heating; [18] reports excitation-induced shifts but says heating was ruled out for its crosstalk."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the influence of exchange coupling on simultaneously driven spins has not been thoroughly investigated",
+      "location": "p. 1, introduction",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-007"
+      ],
+      "summary": "Directly relevant theory with mitigation proposals is not cited."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "For each exchange pulse amplitude, we adjust the microwave drive frequencies to drive both qubits on resonance.",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2, no calibration data",
+        "paper: Fig. 1b",
+        "paper: Fig. 2a"
+      ],
+      "summary": "No data show the resonance condition that the model comparison assumes."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "By fitting the Rabi oscillations to a damped sinusoid we extract ΩQ2 = 1.1 MHz",
+      "location": "p. 1, Fig. 1b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with the plotted traces."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "we observe a beating pattern in P2↑ (τ ), with the first node located at τ ≈ 6 µs",
+      "location": "p. 1, Fig. 1b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "The beat is visible against a single-drive control."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The node occurs on a timescale ∼ h/J, where h is Planck’s constant and J/h ≈ 160 kHz",
+      "location": "p. 1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Recomputed and consistent."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "we observe a more rapid decay of the Rabi oscillations due to the increased power of the combined microwave pulses heating the device",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "The cause of the extra decay is not tested."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Since the Rabi frequency remains unchanged, we can exclude a scenario where heating shifts the qubit resonance frequencies",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b",
+        "C-003"
+      ],
+      "summary": "An unchanged Rabi frequency is second-order insensitive to shifts of the size that matter."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "as J increases, the first node shifts to smaller τ",
+      "location": "p. 2, Fig. 2a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a, 2b"
+      ],
+      "summary": "Clear monotonic trend."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "when exchange is much less than the Rabi frequencies, a beating pattern emerges in the Rabi oscillations, with a beat frequency proportional to exchange",
+      "location": "p. 1, introduction; Fig. 2b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Approximately proportional at weak coupling; the coefficient is treated in C-03."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "when J/h ≪ ΩQ1 ≈ ΩQ2, τnode^−1 is closely approximated by J/h",
+      "location": "p. 2, Fig. 2b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "A systematic shortfall of about 10% is present."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "We analyze the data by fitting P2↑ (τ ) to a damped sinusoidal oscillation modulated by a low-frequency sinusoidal envelope",
+      "location": "p. 2, Eq. (1)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "The fit assumes a full node; node positions change little with a freer fit."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "when J/h ≳ ΩQ1 ≈ ΩQ2, τnode^−1 deviates from the linear dependence",
+      "location": "p. 2, Fig. 2b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 2b",
+        "paper: Fig. 2a caption"
+      ],
+      "summary": "The departure grows as J approaches Ω; no point reaches J/h = Ω."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "suggesting that more complex dynamics emerge at increased coupling",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 2b",
+        "paper: Eq. (2)"
+      ],
+      "summary": "The cause of the departure is suggested, not demonstrated."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The overall chevron pattern is similar to Fig. 3(a), except for the damping of the oscillations at τ ≈ 6 µs",
+      "location": "p. 2-3, Fig. 3b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in the two maps."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "We set J/h ≫ ΩQ1 ≈ ΩQ2 by applying an exchange pulse",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3",
+        "paper: Fig. 3c"
+      ],
+      "summary": "The ratio is 1.6, not much greater than one."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "In the opposite limit, two exchange-split patterns emerge in the Rabi chevrons.",
+      "location": "abstract; Fig. 3c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c",
+        "C-004"
+      ],
+      "summary": "Two patterns are visible and expected from the level scheme."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The separation in frequency of these two patterns corresponds to J/h.",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "The quoted and visible separations do not establish equality with J."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "One resonance occurs when the two qubits are driven at the |↓↓⟩ ↔ |↑↓⟩ and |↓↓⟩ ↔ |↓↑⟩ transitions, with each drive frequency J/2h below the uncoupled resonance frequency",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Correct for the stated Hamiltonian."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "we simulate the Rabi chevrons in the strong coupling regime and confirm good agreement with the experimental data",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4, reference [30]"
+      ],
+      "summary": "The simulation was not available."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "When |Ω−| is large, corresponding to small and large values of ΩQ1, we observe Rabi oscillations similar to those obtained during single qubit driving. The node and beating pattern are absent",
+      "location": "p. 3, Fig. 4a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Visible in the map on both sides."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "these exchange-induced effects are suppressed when the difference in the Rabi frequencies exceeds the exchange coupling",
+      "location": "abstract; Fig. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a, 4b"
+      ],
+      "summary": "Data and model agree for continuous drive at the measured J."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the spins can undergo independent rotations when the Rabi frequency difference exceeds exchange",
+      "location": "p. 1; p. 4 summary",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Independence of the pair is inferred from one qubit."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "In the rotating frame, the Hamiltonian in the {|Φ+⟩,|Ψ+⟩,|Φ−⟩,|Ψ−⟩} basis takes the form",
+      "location": "p. 3, Eq. (2)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Algebra checks."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "For the simple case of Ω− = 0, a maximally entangled state forms, which manifests as a node in the Rabi oscillations at τ = h/J",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [],
+      "summary": "Reproduced."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "we define dimensionless parameters hΩ+/J and |hΩ−/J| that determine three distinct regimes of simultaneous driving",
+      "location": "p. 3, Fig. 4d",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [],
+      "summary": "Follows from the model as a qualitative classification."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "A theoretical model is developed that reproduces the main features in our data.",
+      "location": "abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Fig. 4"
+      ],
+      "summary": "The main qualitative features follow from the model; no quantitative comparison is shown."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "As long as gate operations are carried out much faster than h/J, the influence of entangling dynamics on gate performance is negligible.",
+      "location": "p. 4, conclusions",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: conclusions",
+        "paper: Eq. (2)"
+      ],
+      "summary": "Holds as a limit in the model; no gate is measured and no scale is given."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "With |Ω−| > J/h, unwanted exchange-induced dynamics that degrade parallel gate operations can be suppressed even when the qubits have appreciable coupling strength.",
+      "location": "p. 4, conclusions",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Eq. (2)"
+      ],
+      "summary": "Removal of a beat in continuous driving does not carry over to short gates."
+    }
+  ]
+}

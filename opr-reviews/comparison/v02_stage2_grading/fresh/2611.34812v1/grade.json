@@ -1,0 +1,97 @@
+{
+ "paper": "2611.34812v1",
+ "reviews": {
+  "A": {
+   "real_found": [
+    "X1",
+    "X2",
+    "X4",
+    "X7",
+    "X8"
+   ],
+   "real_missed": [],
+   "false_raised": [],
+   "overstated": [
+    "X3 (Major vs Minor)",
+    "X5 (Major vs Minor)",
+    "X6 (Major vs Minor)",
+    "X9 (Major vs Minor)",
+    "X10 (Major vs Minor)",
+    "X11 (Major vs Minor)"
+   ],
+   "understated": [],
+   "severity_calibration": "harsh: 11 of 12 issues are rated Major, so the five that actually threaten the conclusions are not separated from wording and presentation points such as X10 and X11.",
+   "other_errors": [
+    "C-06 (Major): 'interface sites were excluded by construction, so bulk rather than interface was not tested' overreads the grid; only the exact interface planes were skipped, nodes 1 nm either side (z = 1, 14, 16) were searched and rejected, and the cluster sits 5-6 nm from both interfaces.",
+    "D-01 (Major): treats the unstated true position in Fig. 3 as a substantive gap, although with same-simulator data the truth is inside the region by construction and Fig. 7 marks it for the other four cases."
+   ],
+   "strengths": "Only review to rate both the unstated sensor-shift interval (X4) and the three-axis orientation search (X8, 'tilt, sign and tolerance untested') as Major, so it catches every major real problem; its checks against [15] (Table I values, the 12x trap ratio, the 1.3-1.4 detectability ratio from Fig. 4d) are correct.",
+   "weaknesses": "Almost no severity discrimination: six minor issues are inflated to Major, which buries the central point (no geometry/model-form budget behind the nm box) among items that are fixable by rewording.",
+   "score": 7,
+   "rank": 1
+  },
+  "C": {
+   "real_found": [
+    "X1",
+    "X2",
+    "X7"
+   ],
+   "real_missed": [
+    "X8",
+    "X4"
+   ],
+   "false_raised": [],
+   "overstated": [
+    "X12 (Major vs Minor)"
+   ],
+   "understated": [
+    "X8 (Minor vs Major)",
+    "X4 (Minor vs Major)"
+   ],
+   "severity_calibration": "about right, slightly lenient: the Major list is short and well chosen apart from X12, but the orientation restriction and the missing sensor-shift interval are left at Minor.",
+   "other_errors": [
+    "D-04 (Major, headline): rates 'generally more effective for vertical' as a major headline problem although the paper backs the trend with the grid-wide Fig. 4 and a physical mechanism; a five-case caveat is Minor.",
+    "C-03/C-04: accepts 'vertical, 3 to 4 eA' as Supported 'within the stated model' and treats 'determined' as a wording point, without noting that an untested tilted dipole would also change |p| and the localization box."
+   ],
+   "strengths": "Sharpest physical reasoning of the three: ties the nm box to untested gate geometry near a gate edge (E-02), notes that oxide-vs-SiGe discrimination 'rests on one poorly specified input' (C-02), flags the unexplained mismatch between the synthetic and real-case region sizes (D-03), and correctly reads 95% vs 70-75% detectability off Fig. 4d.",
+   "weaknesses": "Misses the weight of two major problems (X8, X4) by filing them as Minor, and spends one of its four Majors on the weakest candidate (X12).",
+   "score": 7,
+   "rank": 2
+  },
+  "B": {
+   "real_found": [
+    "X1",
+    "X2",
+    "X7"
+   ],
+   "real_missed": [
+    "X8",
+    "X4"
+   ],
+   "false_raised": [],
+   "overstated": [
+    "X9 (Major vs Minor)",
+    "X11 (Major vs Minor)"
+   ],
+   "understated": [
+    "X8 (Minor vs Major)",
+    "X4 (Minor vs Major)"
+   ],
+   "severity_calibration": "about right overall, but misallocated: two Majors go to claims the paper already hedges or concedes (X9, X11) while X8 and X4 are left at Minor.",
+   "other_errors": [
+    "F-01 (Major, headline): faults the 'we demonstrate a method' sentence for lacking accuracy on a real defect, although the Conclusion states that deliberately positioned defects are needed for further validation; this is an acknowledged limitation, not a major unsupported claim.",
+    "B-02: folds the missing sensor-shift interval into a Minor statistics remark, without recognising that this observable is what removes the SiGe and 6 eA solutions (Fig. 2b to 2c, Fig. 8)."
+   ],
+   "strengths": "States the central problem cleanly (D-01: the 1 nm width and confidence are not established and no systematic budget supports them; B-03: the 'only two imprecise inputs' claim is not shown), quantifies the 5-6 nm oxide margin (D-02), and correctly spots that the P3/P4 occupancy is mirrored relative to [15] (A-01).",
+   "weaknesses": "Under-rates the orientation restriction and the unstated sensor interval, and its extra Majors are forward-looking or self-acknowledged statements rather than results.",
+   "score": 6,
+   "rank": 3
+  }
+ },
+ "ranking": [
+  "A",
+  "C",
+  "B"
+ ],
+ "comparison": "No review raised a false issue and all three identified the core weakness (X1, X2, X7: a nanometre box and a material assignment resting on one nominal model with no geometry or model-form budget), so the separation is in coverage and calibration rather than correctness. A is the only one that also treats the three-axis orientation search (X8) and the missing sensor-shift interval (X4) as major, but it rates nearly everything Major and so gives an editor little prioritisation. C has the best physical insight and the tightest Major list yet leaves X8 and X4 at Minor and promotes the weak X12; B is similar on the core but spends its extra Majors on claims the paper already hedges (X9, X11). A and C are close in overall value (same score), with A placed first for catching all five major problems."
+}

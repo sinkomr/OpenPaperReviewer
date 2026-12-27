@@ -1,0 +1,21 @@
+Stage 2 of your task: grade the three automated reviews that produced these issues. Same paper, same isolation rules, same work folder.
+
+Files (read only these, plus what you already used):
+- /tmp/claude-0/s/800968566322/scratchpad/ab/fgrade/2611.34812v1/review_map.json — for each review A–C, every issue X1… with its status (raised = at Major or Critical; raised_lower = covered but rated Minor/Cosmetic/none; absent = not raised), the review's severity and verdict, and the review's claim ids.
+- /tmp/claude-0/s/800968566322/scratchpad/ab/fgrade/2611.34812v1/reviews.json — each review's full claim list (id, quoted text, location, tier, headline, verdict, severity, one-line summary).
+You are not told which model or setting produced which review; do not try to infer it.
+
+Use your stage-1 assessments as the reference answers ("real" = valid, valid_overstated or partly_valid). For each review give:
+- real_found: ids of issues you rated Major or Critical and judged real, that the review raised at Major or above;
+- real_missed: ids of such issues it did not raise at Major or above, most important first;
+- false_raised: ids it raised at Major or above that you judged not_valid;
+- overstated: ids where its severity is above yours by one step or more (with "Critical vs Major" style notes);
+- understated: ids you rated Major or Critical that it rated Minor or below or left out;
+- severity_calibration: "harsh", "about right" or "lenient", plus one line;
+- other_errors: claims in its own list that misread the paper, if you notice any while checking (do not do a full re-review);
+- strengths and weaknesses: one line each;
+- score: 1–10 as a referee report on this paper; rank: 1–3.
+
+Write ONLY /tmp/claude-0/s/800968566322/scratchpad/ab/fgrade/2611.34812v1/grade.json:
+{"paper": "...", "reviews": {"A": {...}, ...}, "ranking": ["A", ...], "comparison": "three or four sentences on what separates the best reviews from the worst"}
+Check it parses with python3 -c "import json;json.load(open('<that path>'))". Report back in under 100 words: the ranking with scores.

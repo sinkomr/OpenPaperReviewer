@@ -1,0 +1,224 @@
+{
+ "paper": "arXiv:2610.20249v1 Bulk superconductivity in quintuple-layer square-planar nickelate La6Ni5O12",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The superconducting phase is not shown to be stoichiometric La6Ni5O12 (Ni +1.2): the superconducting 320 C powder averages O12.7 by TGA, the sample nearest O12 (330 C, O12.2) is insulating, only ~25% superconducts, and the 'slightly higher than intrinsic' explanation is untested.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-07",
+     "D-02",
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02",
+     "F-01",
+     "C-04",
+     "A-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "TGA O12.7 gives Ni +1.48, not +1.2, and O12.2 (Ni +1.28) is the insulating sample; with a ~25% superconducting fraction and an admitted second phase, the title attribution of superconductivity to La6Ni5O12 at nominal +1.2 is not established, though superconductivity in the reduced n=5 material is.",
+   "evidence": "p.5 TGA paragraph; Methods p.15-16; p.4 'nominal Ni valence of +1.2'; Fig. 2a inset; Fig. 4c",
+   "checked_figure": true,
+   "recomputed": "La6Ni5Ox: v=(2x-18)/5 -> x=12: +1.20; 12.2: +1.28; 12.7: +1.48; 13.1: +1.64. If excess 0.7 O were all unreduced O16: 0.7/4 = 17.5% O16-equivalent, not obviously a 'small fraction'."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The amount of the coexisting partially reduced second phase in the 320 C powder is given only in Extended Data Table 3, which is not in the supplied manuscript, so the phase purity of the powder used for XRD, TGA and specific heat cannot be checked.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim, Cannot Evaluate at Minor"
+   },
+   "assessment": "cannot_determine",
+   "true_severity": "Minor",
+   "reason": "The text says only 'a small fraction' and defers to Extended Data Tables 2-3, which are absent from the PDF; this is a reviewer-access gap, not a demonstrated flaw, and its substantive consequence is already covered by I1.",
+   "evidence": "p.4 lines on Fig. 1g; Fig. 1g caption p.10; PDF has 22 pages with no Extended Data",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The ~26% shielding fraction from Fig. 3a is quoted without demagnetization correction, crystal orientation, density used, or treatment of the positive normal-state background, so the number could be substantially lower (or differently defined).",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same claim; notes convention not stated, range 22-30%"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 3a shows 4pi*chi(ZFC, 2 K) about -0.27 on a +0.06 background for seven platelets (0.2x0.2x0.06 mm) with no demagnetization treatment, so 26% is not a calibrated volume number; but ZFC shielding is only supporting evidence and the bulk claim rests on Cp, so the conclusion survives.",
+   "evidence": "Fig. 3a (p.12); p.6; Methods p.17 (no demag or density stated); crystal size Methods p.14",
+   "checked_figure": true,
+   "recomputed": "Platelet aspect 0.06/0.2 -> N~0.6 for H||c: full shielding would read 4pi*chi = -1/(1-N) = -2.5, so -0.27 -> ~11%; N=1/3 (sphere-like/random): -0.27*(2/3) = 18%; measured from the +0.06 background the drop is 0.33. Range ~11-33% depending on convention."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "Torque magnetometry in arbitrary units (and the common Tc of the magnetic probes) is said to 'verify bulk superconductivity' in the single crystals, but it cannot measure a superconducting volume; no volume-calibrated or thermodynamic measurement exists on the crystals themselves.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-10",
+     "C-12"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-08",
+     "D-11"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same point made at Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 3c,d are in a.u. and show flux pinning and Tc in crystal S3, not volume fraction, so 'verify bulk' is a wording overclaim; the paper's bulk argument is carried by the specific heat (on a pellet), so this needs rewording rather than a new conclusion.",
+   "evidence": "p.6 torque paragraph; Fig. 3c,d (p.12); Methods p.16-17",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The ~25% specific-heat superconducting fraction depends on gamma_n from a single gamma*T+beta*T^3 fit over 14-20 K (about theta_D/20, where T^3 is not expected to hold), with no alternative lattice model and no uncertainty on the fraction.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-03",
+     "D-04",
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05",
+     "E-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "baseline over-precision noted at Minor (E-05); the 25% itself judged Supported with +/-6% (E-03)"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The window objection is correct (theta_D ~329 K from beta, so 14-20 K is theta_D/23-theta_D/16 and gamma is only 15-26% of Cp/T there), but the same curve tracks the data to 25 K, entropy balances at 17.8 K, and the jump height in Fig. 4c independently gives ~24%, so A's 10-40% range is too wide; an error bar (roughly +/-10%) is needed, the bulk conclusion stands.",
+   "evidence": "Fig. 4b,c and caption (p.13); Methods p.17-18",
+   "checked_figure": true,
+   "recomputed": "theta_D=(12*pi^4*R*23/(5*1.26e-3))^(1/3)=329 K; beta*T^2 = 247 (14 K) and 504 (20 K) mJ/mol/K^2 vs gamma_n=86.6; gamma_0~0.75*86.6=65: fraction=1-65/gamma_n -> 13% (gamma_n=75), 25% (86.6), 35% (100); jump (1.6-1.0)=0.6 of gamma_n*Tc vs ~2.5 expected for alpha=2.4 -> ~24%; entropy check: mean of Ce/gamma_n T over 0-17.5 K from Fig. 4c ~0.96."
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The 'first realization of bulk superconductivity in nickelates at ambient pressure' claim omits earlier ambient-pressure bulk-crystal reports of low-fraction/filamentary nickelate superconductivity, so priority holds only for a substantial volume fraction.",
+   "kind": "citation/prior-work",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-04",
+     "F-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "trace-level prior reports noted at Minor (F-04); the 'first' claim itself judged Supported (F-02)"
+   },
+   "assessment": "partly_valid",
+   "true_severity": "Minor",
+   "reason": "The introduction's 'all nickelate superconductivity has been restricted to thin films or high pressure' is too absolute if trace/filamentary ambient-pressure crystal reports exist, but a specific-heat anomaly with ~25% fraction is a qualitatively new level of evidence, so this is a citation/wording fix; I could not identify the specific earlier preprint.",
+   "evidence": "p.2-3 Introduction; reference list (no ambient-pressure bulk-crystal report cited); arXiv query returned nothing usable",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The claim to 'establish an unprecedented bulk sample platform' (with sufficient volume for neutron/NMR and cleavable surfaces for STM/ARPES) is not supported for ~0.2 mm, cracked, ~25%-superconducting, mixed-phase crystals.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-09",
+     "E-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-08",
+     "F-09",
+     "F-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Crystals are 0.2x0.2x0.06 mm with 'massive cracks' and often non-zero residual resistance, so the neutron/NMR/cleaving statements are unsupported; but this is promotional outlook wording that does not bear on any measured result, so Major is too high.",
+   "evidence": "abstract; p.8 Discussion; Methods p.14 crystal size; p.5 'massive cracks'; Fig. 1g inset caption",
+   "checked_figure": false,
+   "recomputed": "Crystal volume 0.2*0.2*0.06 mm^3 = 2.4e-3 mm^3 (~17 ug at ~7 g/cm^3; consistent with 7 crystals = 0.287 mg being larger pieces) - orders of magnitude below typical inelastic neutron needs."
+  }
+ ],
+ "compare": {
+  "A": "Seven Major issues, all pointing at real weaknesses: one holds at Major (phase/stoichiometry attribution, I1), one cannot be judged without the Extended Data, and five are real but Minor in my rating (shielding calibration, torque as 'bulk', Cp background, priority, platform wording). Coverage is complete: it missed no real Major problem that B found, and its quantitative checks (demagnetization, gamma_n dependence of the fraction) are the ones a referee would ask for. Calibration is its weakness: it systematically rates rewording or error-bar requests as Major, and its 10-40% range for the Cp fraction is wider than the entropy balance and jump height allow.",
+  "B": "Two Major issues (phase attribution, platform overclaim): the first holds at Major, the second is real but Minor. It missed no real Major problem; every additional issue A raised at Major is present in B at Minor, which matches my rating in four of five cases, so its severity calibration is clearly better. It is somewhat lenient on the Cp fraction (Supported at 25 +/- 6% from a 14-20 K T^3 fit) and on the shielding number (22-30% without demagnetization).",
+  "better": "B",
+  "why": "Both reports find the one genuinely Major problem and the same set of secondary ones, but B's severities match the true weight of the issues, whereas A's seven Majors would misdirect an editor towards a harsher decision than the evidence warrants."
+ },
+ "notes": "Extended Data (tables 1-3, figures 1-7) are not in the supplied PDF, so I2 and anything depending on the second-phase fraction could not be checked. The earlier preprint behind I6 could not be identified (arXiv API query returned nothing), so I6 was judged on the paper's own wording. Only issues rated Major/Critical by at least one review were graded; neither review rated at Major two points I noticed: the visible torque hysteresis at 25 K, above Tc (Fig. 3d; A flags the caption contradiction at Minor), and the tension between a Cp anomaly 'almost suppressed' at 14 T and mu0Hc2 of 34-42 T (GL form gives Tc(14 T) ~12.7 K for H||c). Severity ratings for I3-I5 are borderline Minor/Major and a stricter referee could side with A on I5."
+}

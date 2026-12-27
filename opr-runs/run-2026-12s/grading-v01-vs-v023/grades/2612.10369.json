@@ -1,0 +1,333 @@
+{
+ "paper": "arXiv:2612.10369v1, Ultrafast X-ray tracking of terahertz-driven phonon-polaritons",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The field-following Bragg-peak shift is read as a sub-picosecond c-axis lattice strain (and as 'coherent lattice deformation on subcycle timescales'), although strain in a bulk crystal can only develop at the sound velocity; the delay of the Fig. 2 rocking curves and the X-ray probed depth are not stated.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "B-03 and B-04 (strain from Bragg law, lattice deformation) judged Supported; C-08 only remarks that no delayed expansion is expected in bulk"
+   },
+   "B": {
+    "claims": [
+     "B-03",
+     "C-14"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "A change of lattice spacing needs material displacement that propagates from the surface at ~7 km/s, i.e. ~7 nm per ps, far less than any plausible 10-keV probe depth (micrometres), and a piezoelectric stress travelling at the polariton phase velocity drives a bulk strain suppressed by (v_s/v_ph)^2; the paper neither discusses clamping nor gives the delay at which Fig. 2b,c were taken, so the conversion of the 5e-4 deg shift into a 1.4e-5 strain and into d33 is not justified as written.",
+   "evidence": "Main text p. 5-6 (Bragg-law strain, d33), Fig. 2b,c and caption ('fixed delay time', value not given), Fig. 3a (response follows E(t) within <1 ps), p. 10 contrast with acoustic strain in films",
+   "checked_figure": true,
+   "recomputed": "Sound path in 1 ps: 7e3 m/s x 1e-12 s = 7 nm. Driven bulk strain at (omega,k): s = dE/(1-(v_ph/v_s)^2) ~ -dE (v_s/v_ph)^2 with v_ph = c/5.1 = 5.9e7 m/s, v_s = 7e3 m/s -> factor 1.4e-8. Darwin width 0.00047 deg vs measured 0.007 deg (Suppl. Note 2) means a mosaic crystal probed over micrometres."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The effective d33 of ~1 pm/V, and the statement that it is smaller than the static 6-16 pm/V, divide the strain by the free-space THz field measured by EO sampling rather than by the c-axis field inside the z-cut crystal at oblique p-polarised incidence, which is roughly 20 times smaller.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-05",
+     "B-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-04",
+     "B-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The 1 pm/V value reproduces only with the incident field 0.14 MV/cm; with the internal c-axis field (dielectric screening, eps33 ~ 26-30 at THz, incidence 58.6 deg from c) the same strain gives ~20 pm/V, at or above the static range, so the 'smaller than static' comparison does not hold. A's factor (~22) matches my estimate better than B's (0.06-0.10, i.e. 10-17 pm/V), but both make the same correct point.",
+   "evidence": "p. 5-6; Fig. 2b inset and 2c; Methods (EO sampling at sample position); Suppl. Note 5 (58.6 deg propagation angle)",
+   "checked_figure": true,
+   "recomputed": "dphi0 = 5e-4 deg = 8.73e-6 rad; cot(31.37 deg) = 1.640; dc/c = 1.43e-5; /1.4e7 V/m = 1.02 pm/V (matches paper). Internal field, uniaxial slab, eps_o = 44, eps_e = 26, theta = 58.6 deg: kz/k0 = (6.63/5.10)*sqrt(26-0.729) = 6.54; surface impedance 6.54/44 = 0.149; H_t/H_i = 2*0.521/(0.521+0.149) = 1.556; E_z,in/E_i = 0.854*1.556/26 = 0.051. d33(internal) = 1.02/0.051 = 20 pm/V."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The 1.7 THz damped oscillation (frequency and 1.6 ps decay) is extracted as a residual after subtracting a E and b E^2 terms, but it sits exactly at the pump spectral peak, the measured drive field itself keeps ringing out to 8 ps, and no fit uncertainties, residuals or parameter values are given, so its separation from the driven response and its lifetime are not demonstrated.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "In Fig. 3a the green E_THz(t) trace shows repeated bursts between 1 and 8 ps of amplitude comparable to the residual, the residual (purple circles) is noisy with scatter comparable to the fitted amplitude after ~3 ps, and the paper itself attributes late-time misfit to re-excitation by later features of the drive; a 1.6 ps intrinsic decay cannot be separated from the drive's own envelope with this analysis.",
+   "evidence": "Fig. 3a-c (page 26), Eq. (1), p. 7-8",
+   "checked_figure": true,
+   "recomputed": "Linewidth implied by tau = 1.6 ps: FWHM = 1/(pi*tau) = 0.20 THz, comparable to the frequency resolution of an ~8 ps window (0.125 THz), so the FFT in Fig. 3b cannot test the decay time."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The phonon-polariton dispersion of Fig. 3d below ~5 THz is not measured: it is generated by inserting oscillators at 1.3, 2.4, 3.4 and 4.1 THz (all with gamma = 1 THz) taken from pump-probe literature into the dielectric-function model, yet it is presented as determined from the measured reflectivity and used as a basis for the attribution.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same problem identified, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "C-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Table S1 and Suppl. Note 4 confirm the low-frequency oscillators are inserted, with identical round-number damping, so the anticrossings in Fig. 3d are model input rather than data; but the paper discloses this ('and the reported data', Note 4), and the figure is only used to place 1.7 THz on the lower branch and estimate k, so 'Contradicted' at Major overstates it (the weakness of the attribution itself is I5). I did not verify B's statement about the cited ellipsometry paper.",
+   "evidence": "Fig. 3d (page 26), Suppl. Note 4, Table S1, p. 9",
+   "checked_figure": true,
+   "recomputed": "Peak eps2 of an inserted mode from Eq. S3 at resonance = d_eps*w0/(2*gamma): 1.13*1.3/2 = 0.73 (1.3 THz), 1.42*2.4/2 = 1.70 (2.4 THz); Fig. 3d shows eps2 peaks of order 10 at 2.4-3.4 THz, so the plotted curve does not obviously match Table S1 either (could not resolve without Fig. S3)."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The attribution of the 1.7 THz component to a coherently driven A1 phonon-polariton with its own resonance and 1.6 ps decay is not established: there is no A1 resonance at 1.7 THz, any THz field inside LiNbO3 is trivially a lower-branch polariton, and nothing distinguishes a polariton mode from the lattice simply following the drive, whose spectrum peaks at 1.7 THz.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-04",
+     "F-02",
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The oscillation frequency coincides with the pump spectral maximum (Fig. 3b vs 3c, which the paper itself notes), the lowest A1 TO mode is near 7.5 THz, and field-odd sign reversal plus (0012) symmetry selectivity are equally satisfied by a forced non-resonant response; the title-level claim of tracking a phonon-polariton mode therefore needs a control (different pump spectrum, or a fit of the full driven-oscillator response).",
+   "evidence": "p. 8-9; Fig. 3b,c,d; Suppl. Note 3-5",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The transmission changes of -3% (800 nm) and -3.5% (400 nm) are attributed wholly to a uniform refractive-index change through a Fresnel-only formula and then converted, using the free-space field, into r33 of 374 and 483 pm/V; the attribution is untested, requires an implausible dn of about 0.09 (about 14 times the Pockels value), and so the headline claim of electro-optic coefficients more than ten times the static value is not established.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05",
+     "D-03",
+     "D-04",
+     "D-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-02",
+     "D-03",
+     "D-04",
+     "D-05",
+     "D-06"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "Suppl. Note 6 justifies the attribution only by transparency and polarity reversal; Fresnel loss is second order in dn so a 3% change needs dn/n = 4%, which the known r33 ~ 31 pm/V cannot give even with the free-space field, and no control (crystal thickness, detector aperture or band-pass filter, pointing, internal field 2/(1+n_THz)) excludes deflection, lensing or spectral-shift artefacts. Fig. 4b also departs from E(t) after the first half cycle. The abstract's order-of-magnitude enhancement rests entirely on this conversion.",
+   "evidence": "p. 10-11; Suppl. Notes 6-8; Fig. 4b,c,e,f (page 27)",
+   "checked_figure": true,
+   "recomputed": "800 nm: 2(n-1)/(n+1) = 2*1.1755/3.1755 = 0.740; 0.03/0.740 = 4.05% (ok); dn = 0.0405*2.1755 = 0.088. 400 nm: 2*1.3321/3.3321 = 0.800; 0.035/0.800 = 4.38% (paper 4.34%). Pockels with r33 = 31 pm/V, E = 0.4 MV/cm: dn = 0.5*2.1755^3*31e-12*4e7 = 6.4e-3, i.e. 0.088/0.0064 = 14 times smaller. r33 from paper's formula: 2*0.0405/(2.1755^2*4e7) = 428 pm/V (paper 374, +14%); 2*0.0434/(2.3321^2*3e7) = 532 pm/V (paper 483, +10%). Sign: negative dT gives positive dn in the stated formula, the paper quotes negative dn."
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The proposed explanation of the electro-optic enhancement by resonant enhancement at a 'phonon-polariton resonance at 1.7 THz' has no quantitative estimate and no supporting resonance: the ionic contribution to r33 is governed by the A1 TO mode near 7.5 THz, which gives only a few per cent dispersion at 1.7 THz.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07",
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The driven-oscillator formula on p. 12 only enhances r33 if omega_pp = 1.7 THz is a genuine lattice resonance with large oscillator strength, which neither the paper's own Table S1 (d_eps ~ 1 of ~26) nor the known A1 spectrum supports; the claim is hedged ('may contribute', 'suggest') so Major rather than Critical is the right level, and B's Critical is somewhat high.",
+   "evidence": "p. 11-12; Table S1; abstract",
+   "checked_figure": false,
+   "recomputed": "Enhancement from the 7.6 THz mode at 1.7 THz: 1/(1-(1.7/7.6)^2) = 1.053, i.e. ~5%. Share of Table S1 oscillators at 1.3-4.1 THz in the static eps: (1.13+1.42+0.79+0.25)/(7+21.6) = 12.6%."
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The electrostriction estimate assumes that the relative SH change equals the relative change of the spontaneous polarization (dP3/Ps ~ dP_NL/P0), which is untested; electric-field-induced SH of electronic origin and other contributions are not excluded, and the paper itself lists non-polar materials showing the same effect.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Suppl. Note 9 describes the modulation through a generic g_zzzz tensor and cites EFISH in liquids, BBO, GaP, SrTiO3 and KTaO3; the only support for the polarization reading is that 1.5% is 'comparable' to an expected 1.1% computed with the free-space field, which drops to about 0.37% with the internal field.",
+   "evidence": "p. 12-13; Suppl. Note 9; Fig. 4h,i",
+   "checked_figure": true,
+   "recomputed": "dP/Ps = eps0*(eps33-1)*E/Ps = 8.854e-12*29*3e7/0.7 = 1.10% (paper value, free-space field); with internal field 2/(1+n_THz) = 2/6.1 = 0.33: 0.36%."
+  },
+  {
+   "issue_id": "I9",
+   "issue": "The -3% SH change is of the same size, sign and time profile as the linear transmission changes measured on the same crystal at 800 nm and 400 nm, so it could arise from linear-optical modulation of the fundamental and SH beams rather than from the nonlinear polarization, and this is not excluded.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "low",
+   "A": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [],
+    "severity": "none",
+    "status": "absent",
+    "note": "E-03 (dP_NL/P0 = -1.5%) judged Supported; E-05 mentions phase-mismatch modulation but not the transmission confound"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4b,e,h show nearly identical traces: dT/T is -3% at 0.4 MV/cm (800 nm) and -3.5% at 0.3 MV/cm (400 nm), while dI_SH/I0 is -3% at 0.3 MV/cm; since I_SH scales as the square of the 800-nm intensity and is detected at 400 nm, whatever causes the linear changes can account for the whole SH signal, so the 1.5% polarization change entering Q33 is confounded by the paper's own data.",
+   "evidence": "Fig. 4b,e,h (page 27); Suppl. Notes 6 and 9",
+   "checked_figure": true,
+   "recomputed": "800-nm change scaled to 0.3 MV/cm: -3%*0.3/0.4 = -2.25%; squared dependence gives -4.5% in SH, already larger than the observed -3%; the 400-nm change alone is -3.5%."
+  },
+  {
+   "issue_id": "I10",
+   "issue": "The 'marked departure' of the effective electrostriction coefficient (Q33 = 2.03e-3 vs static 1.65e-2 m^4/C^2, eight times smaller) is largely an artefact: the strain (z-cut, oblique incidence) and the polarization change (x-cut, normal incidence) are both normalised to free-space fields whose internal counterparts differ by a factor of about 6-7, the static comparator itself varies by 2.7 times with the choice of d33, and no mechanism is given for a polariton-induced modification.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-04",
+     "E-06"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-06",
+     "E-07",
+     "E-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Critical",
+   "reason": "The numbers recompute, but the ratio of internal-field factors between the two geometries (0.33 for the x-cut SH measurement, 0.05 for the c-axis component in the z-cut XRD measurement) is about 6.4, which with the 6 vs 16 pm/V spread of static d33 removes the eightfold departure; this is an abstract-level conclusion that does not stand, so Critical is justified (B's Major is slightly low).",
+   "evidence": "p. 12-13; Suppl. Note 10; Methods (sample cuts and geometries)",
+   "checked_figure": false,
+   "recomputed": "Strain at 0.3 MV/cm: 1.43e-5*0.3/0.14 = 3.06e-5; dP3 = 0.015*0.71 = 1.065e-2 C/m^2; Q33 = 3.06e-5/(2*0.71*1.065e-2) = 2.02e-3 (ok). Static: 6e-12/(2*0.71*8.854e-12*29) = 1.65e-2 (ok); ratio 8.1. Geometry factor: 0.33/0.051 = 6.4. With d33 = 16 pm/V the static value would be 4.4e-2."
+  },
+  {
+   "issue_id": "I11",
+   "issue": "The concluding and abstract claims that the work 'establishes a quantitative link' between microscopic lattice deformation and macroscopic responses and shows the importance of phonon-polaritons are not supported, because each of the three coefficients (d33, r33, Q33) that would form the link is unreliable.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Follows directly from I2, I6 and I10: field-linear responses are shown in each technique, but the quantitative coefficients and the polariton mechanism connecting them are not; it is a derivative issue rather than an independent finding.",
+   "evidence": "p. 13 final paragraph; abstract",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "Accuracy is high: all 10 issues it raised at Major or Critical hold up on checking (none overstated), and its internal-field factor (~22) and geometry factor (~7) agree with my recomputation (20 and 6.4). Coverage: it alone caught that the SH modulation is matched by the linear transmission changes in Fig. 4 (I9), but it missed the acoustic-clamping objection to reading the Bragg shift as sub-ps strain (I1) and marked those claims Supported. Calibration is restrained and mostly right; it under-rates the electro-optic conversion (Major, with the Fresnel-only step itself only Minor) where the headline number does not stand, and correctly rates the Q33 departure Critical.",
+  "B": "Accuracy is also high: 10 of its 11 raised issues are valid and one (the modelled dispersion, I4, called 'Contradicted') is real but overstated since the paper discloses the borrowed oscillators. Coverage: it alone raised the sound-velocity objection to sub-ps strain (I1), a physically deep point that undercuts the d33 analysis, but it missed the linear-optical confound of the SH signal (I9) and accepted that step as Supported. Calibration runs hot and repetitive: one underlying electro-optic problem yields five Critical/Major verdicts and the hedged polariton explanation is rated Critical, while the Q33 departure, which is an abstract claim that fails, is only Major.",
+  "better": "tie",
+  "why": "Both reports identify the same core failures (field normalisation, undemonstrated 1.7 THz mode, untested Fresnel conversion, artefactual Q33 departure) correctly, and each adds exactly one real Major issue the other lacks; B's unique point (I1) is somewhat more fundamental and its EO severity is better, A's numbers and overall calibration are slightly better, so an editor would be about equally well served."
+ },
+ "notes": "Supplementary notes are included in the PDF text and were read; Figs. 2, 3 and 4 were rendered and inspected, Supplementary Figs. S1-S7 were not. I4's reference to what the cited ellipsometry paper found and the literature values used in I7 (A1 TO mode near 7.5 THz, r33 ~ 31 pm/V, THz permittivities eps_o ~ 44, eps_e ~ 26) are from my own knowledge, not checked online. Internal-field estimates assume the quoted fields are incident free-space amplitudes, as the Methods imply. Splitting I8/I9 and I3/I5 is a judgement call; merging them would not change the comparison. The true-severity choice between Major and Critical for I6 and I10 is a judgement on whether a headline number 'does not stand' or is merely 'not established'."
+}

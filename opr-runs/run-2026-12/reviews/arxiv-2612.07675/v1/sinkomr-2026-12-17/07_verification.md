@@ -1,0 +1,90 @@
+# Verification log
+
+Done in a fresh context: yes (a separate agent that had the paper, the skill folder and the files of phases 0 to 6, but not the reasoning behind them; it runs on the same model and effort as the first agent, recorded in `run.json`)
+Web access: yes
+
+Figure readings were checked by re-rendering the panels at 300 dpi (Figs. 1(b), 2, 4, 5, S2, S4) and reading them again; the arXiv full texts of C-003 to C-010 were downloaded again and the quoted passages located in them; the abstracts of the other sources were opened through the OpenAlex record.
+
+## 1. Sources
+
+List only sources whose result is error or could not open; `citations.json` holds the rest.
+
+| Citation id | Source | Access reached | Result | Error type | Decision |
+|---|---|---|---|---|---|
+| (none listed in the review) | A 2026 Advanced Materials study of rare-earth half-Heusler thermoelectrics that names DyPtSb (Miao et al.), found by a new OpenAlex search for DyPtSb, was missing from the novelty check G-02 | abstract | omitted source (now C-019) | other | added; G-02 text rewritten; verdict kept (Supported, Low): the abstract does not say whether the samples were single crystals and says nothing on magnetotransport |
+| C-016 | Dwight, Haschke, Eick, Crystal structure of DyNiSb, DyPtSb and related compounds (1974) | metadata | could not open (record only; landing page blocked) | n/a | stays unverified; used only for G-02 as "a 1974 structure report exists" |
+| C-020 | JCGM 100:2008 (GUM), named in checklist item P-25 and absent from the citations table | none | could not open (host blocked) | n/a | added as unverified; no claim rests on it |
+| C-004, C-006, C-008 | arXiv versions read; `verify_citations.py` reported a year mismatch for C-004 (arXiv 2015, published 2016) and rate-limit failures for C-006 and C-008 | full_text | valid | n/a | identifiers changed to the DOIs of the published records, which then match |
+| C-013, C-014, C-015, C-018 | abstracts of Joshi (2019), Mansur (2025), the HoPtSb study (2020) and Hikami, Larkin, Nagaoka (1980) | abstract | valid for what the review says the abstract reports | n/a | statuses were unverified, now confirmed at abstract level (C-018 and C-015 were only recorded, not opened, in the first draft); the review still gives no credit to C-013 and C-014 for the paper's optical comparison, which an abstract cannot settle |
+
+Valid: C-001, C-002, C-003, C-004, C-005, C-006, C-007, C-008, C-009, C-010, C-011, C-012, C-013, C-014, C-015, C-017, C-018, C-019 (18 sources). Quotations in `citations.json` were matched mechanically against the downloaded texts or the OpenAlex abstracts (line-break and symbol differences only). What the review says each source supports was checked against the passages: C-003 (linear σ1 only if µ is at the node; ν_pl ≈ 300 cm⁻¹ at 10 K, ε∞ ≈ 70-100), C-004 (the T² law is for the Drude width 1/τ), C-006 (Eq. 22, weight ∝ µ² + π²T²/3), C-007 (T² "at low temperature and/or small chemical potential"), C-008 (quadratic Drude weight, E_F 109-126 meV), C-009 and C-010 (Fermi-surface rearrangement proposed, not tested) all agree with the review. C-011 is confirmed at abstract level only; its full text was not reached, so F-06 stays Cannot Evaluate.
+
+## 2. Numbers
+
+| Where in the review | Value stated | Recomputed | Calculation | Agrees? |
+|---|---|---|---|---|
+| A-04 | line slope 0.085, C = 11.8, µeff ≈ 9.7 µB | 9.70 µB | C = 1/0.085 = 11.76; µeff = √(8C) = 9.70; re-read of Fig. 1(b): χ⁻¹ ≈ 26.8 at 300 K, ≈ 10 at 100 K, intercept ≈ 1.1, slope 0.084-0.086 | yes |
+| A-04 | µeff = 10.41 needs C = 13.55 and χ⁻¹(300 K) = 23.2 | 13.55; 23.18 | 10.41²/8; (300 + 14)/13.55 | yes |
+| A-05 | free-ion g√(J(J+1)) = 10.65 µB; gJ = 10 µB | 10.646; 10.0 | (4/3)√(7.5 × 8.5); (4/3)(7.5) | yes |
+| A-01 | deviations −2.0, +1.7, +0.4 at.% | −2.03, +1.67, +0.37 | 31.3, 35, 33.7 minus 33.33 | yes |
+| B-01 | ρ rises by a factor 1.8 | 1.84 | 8.35/4.55 | yes |
+| C-03 | σxx(0) = 1.54 × 10⁵ S m⁻¹, ρ(0) = 0.65 mΩ cm | 1.536 × 10⁵ S m⁻¹; 0.651 mΩ cm | e Σ n_i µ_i with the S3 parameters | yes |
+| C-03 | σxy(9 T) = 10.1 kS m⁻¹; ρxy(9 T) = 2.08 mΩ cm; TMR +520% | 10.10 kS m⁻¹; 2.077 mΩ cm; +519% | three-band Drude expressions, ρxx(9 T) = 4.03 mΩ cm | yes |
+| C-03 | factor 6.8 against ρ(2 K) ≈ 4.4 mΩ cm | 6.76 | 4.4/0.651 | yes |
+| C-04 | σ(0) at 4 K ≈ 2.8 × 10² S cm⁻¹ | 277.6 S cm⁻¹ | e (1.1 × 10¹⁸ × 1200 + 7.5 × 10¹⁶ × 5500) | yes |
+| C-06 | Hall n ≈ 1.4 × 10¹⁸ cm⁻³ from 0.45 mΩ cm T⁻¹ | 1.39 × 10¹⁸ cm⁻³ | 1/(e R_H), R_H = 0.45 × 10⁻⁵ Ω m T⁻¹ | yes |
+| C-06 / E-09 | n/m* = 2.3 × 10¹⁹ cm⁻³ m_e⁻¹; n ≈ 3 × 10¹⁸ for m* = 0.14 m_e | 2.35 × 10¹⁹; 3.3 × 10¹⁸ | ε0 ω_p²/e², ω_p = 180 meV | yes |
+| E-09 | optical mobility ≈ 250 cm² V⁻¹ s⁻¹ (3 to 18 times smaller than Hall) | 257; 2.7 to 17.8 | e/(γ m*), γ = 2πc × 260 cm⁻¹, m* = 0.14 m_e; 691/257 and 4571/257 | yes |
+| E-01 | Eq. (3) gives 135 S cm⁻¹ at 5 K | 135.2 | ε0 ω_p²/γ with 180 meV, 260 cm⁻¹ | yes |
+| E-01 | optical against transport "11%, 8% and 26% lower" | 11% lower, 8% higher, 26% lower | 133/149 = 0.893; 129/119 = 1.084; 162/220 = 0.736 (Fig. 5(a) re-read) | **no** at 35 K: optical is above transport; corrected |
+| E-01 | optical varies by 25%, transport by 85% | 25.6%; 84.5% | 162/129; 220/119 | yes |
+| E-02 | loss maximum 11% (5 K) and 5% (295 K) below ω_p^scr | 247 cm⁻¹ (−10.9%); 218 cm⁻¹ (−5.3%) | max of −Im(1/ε), ε = ε∞ − ω_p²/(ω² + iγω), ε∞ = 27 | yes |
+| E-02 / E-07 | ε∞ ≈ 27; 29 and 34.5 meV = 234 and 278 cm⁻¹ | 27.2 and 26.8; 233.9 and 278.3 | (180/34.5)²; (150/29)²; × 8.0655 | yes |
+| E-03 | ω_p 4-5 times, weight 16-23 times, ω_p^scr 7-9 times GdPtBi | 4.1-4.9; 17-24; 6.5-9.3 | 150-180 meV against 37 meV (300 cm⁻¹); squares; 234-278 against 30-36 cm⁻¹ | yes |
+| B-05 | e²/(2π²ħ) = 1.23 × 10⁻⁵ S; bracket 0.48, 0.89, 1.19, 1.42; |α| ≈ 3 × 10⁷ m⁻¹; scale 120 Ω⁻¹ m⁻¹ | 1.233 × 10⁻⁵; 0.480, 0.891, 1.187, 1.417; 3.4 × 10⁷; 123 | 595/(1.233 × 10⁻⁵ × 1.417); 1.233 × 10⁻⁵/10⁻⁷ | yes (the sign argument built on these numbers was wrong; see section 6) |
+| D-03 | C₄ zero crossing ≈ 4.1 T | 4.09 T | linear interpolation between (4 T, −0.005) and (5 T, +0.05) mΩ cm, Fig. S4(c) re-read | yes |
+| D-01 | ρ(0°) against ρ(90°) at 2 K (4.48/4.66 at 2 T; 4.23/4.65 at 9 T; 3.7/3.95 at 4 T; 3.85/4.18 at 5 T) | same within ± 0.03 | Fig. S4(a) re-read | yes |
+
+## 3. Quotations
+
+All 50 claim texts were matched mechanically against `paper.txt` (45 exact, 5 matching only when numbers and symbols are ignored, none missing); the five (A-05, A-07, C-01, C-06, E-08) were then compared by hand and differ from the paper only in extraction artefacts (lost superscripts in "10¹⁸", "10³", a line break in "λ-type", spacing in "ρxy (B)") and, for E-08, an ellipsis for "massless-Dirac". Claims that use an ellipsis (B-06, F-04, G-02) were compared piece by piece. Locations were checked by page for a sample (A-01, A-05, B-03, B-07, C-01, D-05, E-02, E-06, E-10, F-06, G-03): all agree with the PDF page numbering stated in `00_extraction.md`. No quotation was found not verbatim or mislocated. Figure readings quoted in the review (Figs. 1(b), 2(b),(c),(d), 4, 5, S2, S4(a),(c),(d)) were re-read and agree within the stated reading uncertainties. The axis label of Fig. S2 prints "Ω m⁻¹" (a conductivity should read Ω⁻¹ m⁻¹); the review reads it as the latter. Fig. 4(a) lists "200 K" twice in its legend (one is presumably 250 K).
+
+## 4. Consistency
+
+`claims.json` was built from the registry and the blocks with `build_claims.py --write` after the corrections below; the verdict, severity, confidence and tier of every one of the 50 claims in the Appendix A table of `06_synthesis.md` were then compared by program with `claims.json`: no difference. Before the corrections, the synthesis table and the blocks agreed (the first agent had built both from the blocks). The per-group verdict counts in the group files were updated for group B. Counts after this pass: 19 Supported, 19 Partially Supported, 8 Unsupported, 3 Contradicted, 1 Cannot Evaluate; severities 8 Major, 23 Minor, 19 none (before: 18 Partially Supported, 9 Unsupported, 10 Major, 21 Minor).
+
+## 5. Defence pass
+
+| Finding | Strongest reply for the authors | Answered in the review? | Action | Passage that answers the objection |
+|---|---|---|---|---|
+| B-07 (Unsupported, Major) | The paper says only "somewhat unexpected" and "suggests"; at 4 T M is 4.8 µB, about 80% of the 6 µB reached at 7 T, so moments are "becoming polarized" and the paper's wording is fair; refs. [43], [44] treat a similar MR rise as unexplained by the Lorentz term | yes, in the block: M(4 T) is still rising by ≈ 0.3 µB T⁻¹, a saturating negative term plus a positive orbital or anisotropic term has a minimum, and the 4 K data (above T_N) show the same crossover; [43] and [44] state the hypothesis as untested | none; the paper does not state the caveat itself, so the "paper already states it" test for Minor does not apply, and if the premise fails D-07 must be given evidence it lacks | not applicable |
+| C-02 (Partially Supported, Major, headline) | A Hall sign change from negative to positive with a high-field slope of 10¹⁸ cm⁻³ is the usual two-carrier signature; the paper analyses σxy with a Drude model and the text calls the pockets "possible" only where it concerns the Fermi surface | yes: the anomalous Hall alternative (minimum at the 0.8 T metamagnetic field, a minimum still present at 30 and 50 K, C-001, C-002) and the failure of the fit to reproduce ρxx and the MR (C-03) | none; the headline rule fixes Major for a Partially Supported headline claim and the narrower form (nonlinear Hall, hole-like carriers of order 10¹⁸ cm⁻³) is stated | not applicable |
+| C-03 (Unsupported, Major) | The fit is to σxy only and mobilities are field independent; with strong magnetic scattering the parameters are effective; the paper calls the model "best described", not unique | yes: the block already says the parameters "cannot be read as pocket densities and mobilities" and gives the recomputation (ρ(0) = 0.65 against 4.4 mΩ cm; MR +520% against −2.5%); verified in section 2 | none | not applicable |
+| C-05 (Unsupported, Major) | The paper words it as "possible" reconstruction and states in Sec. IV (p. 9) that a Fermi-surface calculation is beyond its scope | yes, in the block; but the final summary and abstract go on to state a "field-induced evolution of the electronic states" (G-01), so the limitation is not kept in the conclusions | none; the rubric's "limitation the paper states is at most Minor unless the conclusions go on to ignore it" does not apply because G-01 ignores it | not applicable |
+| D-04 (Contradicted, Major) | Fig. S4(c) plots the amplitude C₂ with the phase φ₂ left out; Sec. III.C says "a change in the phase of the different symmetry contributions", so "sign change" means a phase change of π, which the plot of the amplitude alone cannot show | partly: the block notes that C₂ is plotted with a fixed sign and the sign depends on the phase convention, which is not stated | severity lowered, Major to Minor (verdict kept: the plotted C₂ never changes sign and no φ₂ is shown) | Fig. S4(c) (C₄ crosses zero at ≈ 4.1 T) and Fig. 3(n),(o) (the symmetry change), Sec. III.C p. 5, and Sec. V p. 10 ("the angular magnetoresistance changes its symmetry"): the conclusion that the AMR changes character at ≈ 4 T, shared with the TMR minimum, stands once the abstract sentence is corrected to C₄ |
+| D-05 (Partially Supported, Major) | The AMR was measured with B ⊥ I, so the like-for-like comparison is the transverse MR, whose minimum (4.2 T) coincides with the C₄ zero crossing (4.1 T); the LMR minimum is irrelevant to that geometry; the two measurements were separate runs | no: the block compares with LMR and C₂ and calls the data one dataset | severity lowered, Major to Minor (verdict kept) | Sec. III.C p. 5 ("magnetic field remains perpendicular to the direction of current"), Fig. 2(b) (TMR minimum 4.2 ± 0.3 T) and Fig. S4(c) (C₄ zero at ≈ 4.1 T); the caveats (LMR, C₂, one sample, "independent") need a clarification, not a change of the conclusion; the meaning of the scale is judged in D-07 |
+| D-07 (Partially Supported, Major, headline) | The abstract says "suggesting"; the paper discusses the alternatives (multiband, magnetic scattering, field-induced changes) in Sec. V and concludes that a Fermi-surface reconstruction is "likely" the extra mechanism | yes: the block gives the alternatives (crystal-field anisotropy of Dy³⁺, spin-orbit AMR, misalignment), the 4 K crossover above T_N and the lack of any Fermi-surface probe | none (headline rule) | not applicable |
+| F-02 (Partially Supported, Major, headline) | The body states the dependence on functional and lattice parameter (Secs. IV, V); the abstract is a summary of the MBJGGA result | yes: the abstract states none of that and no gap is measured | none (headline rule) | not applicable |
+| F-04 (Unsupported, Major) | The text says "a possible explanation" and "beyond the scope of the present work" (p. 9), and Sec. V says the calculations "do not explicitly follow" the Fermi-surface evolution, so the limitation is stated | yes: the block notes the hedge and that the section ends with an unhedged "consistent framework" and that the abstract and conclusion (G-01) carry the inference forward | none: the limitation is stated, but the conclusions go on to use the calculation as support, so the "at most Minor" rule does not apply; a close call, recorded here | not applicable |
+| G-01 (Partially Supported, Major, headline) | The conclusion rests on both the Hall and the 4 T results and on the calculations; "closely tied" in the abstract is loose wording | yes: the block separates what is shown (several carrier contributions, a 3-5 T magnetic crossover) from what is inferred | none (headline rule) | not applicable |
+
+No Critical finding exists to defend. The rubric's headline rule (a Partially Supported headline claim is Major) was applied by the validator and not used to justify any change.
+
+## 6. Corrections made
+
+| # | What was wrong | Correction | Files changed | Claims affected | Verdict changed? |
+|---|---|---|---|---|---|
+| 1 | B-05 said that a negative, cusp-like Δσ has the sign of weak localization and that weak antilocalization gives a positive magnetoconductivity. That is backwards: weak antilocalization gives a negative magnetoconductivity (the field suppresses the correction), and in the printed HLN formula a negative Δσ means a negative α, the usual α = −1/2 per channel; a classical orbital MR has the same sign | block, summary line, strongest reading and the Minor bullet in the synthesis rewritten; the remaining objections (α given as 10⁶ with no sign or units, amplitude about five times the 3D scale, four points per curve, field range below the metamagnetic field, classical MR) kept | `03_scrutiny/group_B.md`, `06_synthesis.md`, `claims.json` | B-05 | yes: Unsupported to Partially Supported (the shape and sign are those expected; the amplitude and parameters are not credible as a bulk correction); severity stays Minor, confidence Medium |
+| 2 | E-01 said the optical σdc is lower than the transport σdc at all three temperatures; at 35 K it is higher (129 against 119 S cm⁻¹) | the sentence corrected; the conclusion ("within 8-26%", "varies by 25% against 85%") is unchanged | `03_scrutiny/group_E.md` | E-01 | no |
+| 3 | D-04 and D-05 rated Major although the conclusions stand as written once the abstract sentence and the comparison are narrowed (defence pass, section 5) | severity lowered to Minor with the passages named in the blocks; synthesis section 3 (issue I-2 removed, I-3 and I-4 renumbered I-2 and I-3, D-05 dropped from the heading of I-1), section 4, section 8 and Appendix A changed; Major claims are now 8 | `03_scrutiny/group_D.md`, `06_synthesis.md`, `claims.json` | D-04, D-05 | no (severity only) |
+| 4 | A-05 was listed as blocked by A-04, although its Partially Supported verdict rests on the unsaturated magnetisation and the untested crystal-field attribution, not on the Curie-Weiss moment | "Blocked by" line removed; the dependency stays in the registry | `03_scrutiny/group_A.md`, `claims.json` | A-05 | no |
+| 5 | G-02 said that an index search found no study of DyPtSb apart from this paper and a 1974 report; a 2026 thermoelectric study that includes DyPtSb exists (C-019) | text rewritten and C-019 added; the claim is about single-crystal electronic and magnetotransport properties, which the abstract does not address | `03_scrutiny/group_G.md`, `citations.json`, `06_synthesis.md` (Appendices B, C and section 6) | G-02 | no (Supported, Low) |
+| 6 | Source table: statuses of C-013, C-014, C-015, C-018 did not match the access reached; C-020 (JCGM) cited in the checklist was missing; three arXiv identifiers gave a false mismatch or a rate-limit failure | see section 1 | `citations.json`, `06_synthesis.md` (Appendix B) | none | no |
+| 7 | The header, the opening paragraph and Appendix C of the synthesis still described Phase 7 as not run | updated; citation verification set to `partial` | `06_synthesis.md`, `run.json` | none | no |
+
+Final sweep: after corrections, a search of every phase file found no remaining use of a source marked as an error (none was marked as one), and no remaining statement that a negative magnetoconductivity indicates weak localization.
+
+## 7. Outcome
+
+Citation verification: partial.
+Sources still unverified and the statements that rest on them: C-016 (a 1974 structure report, record only) and C-020 (JCGM 100:2008, not opened); only the novelty statement G-02, which is marked Low confidence and rests also on C-015 and C-019, relies on C-016, and no claim relies on C-020. Sources confirmed at abstract level only (the full text was not reached): C-001, C-002, C-011, C-012, C-013, C-014, C-015, C-017, C-018, C-019; the statements that depend on them (C-02's alternative, F-02's functional dependence, G-03, G-04 and the unjudged status of F-06) are limited to what the abstracts say, as the synthesis states.

@@ -1,0 +1,580 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Pr2 Zr2 O7 single crystals were grown using the floating zone method [34]. The crystals were aligned using X-ray diffraction and cut to enable Raman scattering measurements from surfaces parallel to the [100] and [111] crystallographic planes.",
+      "location": "Sec. IV, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "a stated, standard procedure, uncontradicted; the alignment accuracy that matters for the β sites is not given."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "magnetic fields up to 14 T applied along the [100] and [111] crystallographic directions at 2 K.",
+      "location": "Abstract; Sec. II; Sec. IV, p. 1, 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "set point, low power and the 5 K thermal-population match make 2 K plausible; no direct thermometry at the sample is shown."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "In the absence of the magnetic field, six CEF transitions from the CEF ground state to the excited CEF states and vibronic states are assigned based on the previous work [17].",
+      "location": "Sec. II, p. 2; Table I; Table II; Fig. 1b,c",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Table I reproduces the six observed zero-field transitions to about 1 meV in my own diagonalization; [17] not opened."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Samples used for Raman scattering measurements were characterized by magnetization measurements at 2 K in magnetic field up to 7 T (see Fig. 4) performed using a Quantum Design MPMS.",
+      "location": "Sec. IV, p. 8; Fig. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "magnetization curves at 2 K to 7 T are shown; scale and uncertainty are not described."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "For B ∥ [100], the field evolution of the Raman active crystal field modes is quantitatively described by conventional Zeeman splitting of the Pr3+ ground state doublet, including the thermally populated upper Zeeman branch at elevated temperature.",
+      "location": "Abstract; Sec. II.A, p. 2–4; Figs. 1–2, Table II",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: p. 3–4",
+        "C-002"
+      ],
+      "summary": "the Zeeman picture holds to about 10 % over 2–8 T; \"quantitatively\" is not backed by uncertainties or residuals, and the high-field deviations are unexplained."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The simulation, which takes into account the Zeeman splitting (Eq. 1), thermal population N (B,T) for 5 K reproduces the spectra well (compare Fig. 2 d and c).",
+      "location": "Sec. II.A, p. 3; Fig. 2c,d",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "simulation and data show the same G1/G2 line evolution at 5 K; linewidth is fixed by hand."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This decrease of about 0.3 meV is in agreement with the broadening which would be introduced by the disorder in a sample, estimated in Ref. [10].",
+      "location": "Sec. II.A, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3–4",
+        "C-002"
+      ],
+      "summary": "the two numbers are close, but they are different quantities and no calculation links them."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the CEF excitations of Pr3+ on the triangular lattice exhibit the expected Zeeman shift consistent with full moments polarization.",
+      "location": "Abstract; Sec. II.B, p. 4; Fig. 3c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "the shifted line sits within 0.2 meV of the independent single-ion Zeeman calculation; positions are given only as an overlay."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "In contrast, the CEF excitations of Pr3+ on the kagome lattice do not split as expected and instead broaden strongly with increasing field.",
+      "location": "Abstract; Sec. II.B, p. 4; Fig. 3c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3c, p. 4",
+        "paper: Table I"
+      ],
+      "summary": "the dominant β line stays at 9.2 meV and broadens while the static single-ion position is 10.1 meV; one crystal and one temperature, no fits."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "For B ∥ [111], the spectra separate into responses from the triangular and kagome sublattices",
+      "location": "Abstract; Sec. II.B, p. 4; Fig. 3a–c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3a–c",
+        "paper: p. 4"
+      ],
+      "summary": "by symmetry the non-α weight belongs to β ions barring minority domains; the weight ratio that would confirm it is not available."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This estimation suggests that at least 70% of the signal from the sample is produced by the exactly oriented domains without accounting for structural disorder [10].",
+      "location": "Sec. II.B, p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: p. 4, supporting information not supplied"
+      ],
+      "summary": "the ratio's arithmetic is consistent, but its evidence is in supporting information that was not supplied."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Such disorder cannot explain the substantial deviation of the experimental response of Pr3+ … spins from Zeeman splitting.",
+      "location": "Sec. II.B, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "C-002",
+        "paper: Topic 2 of `05_methods.md`"
+      ],
+      "summary": "both disorder sources named push the β line up, not to the zero-field energy; the paper asserts this without calculation."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "This behavior is inconsistent with a static polarized configuration",
+      "location": "Abstract; Sec. II.B, p. 4–5; Fig. 3b,c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b,c",
+        "paper: Table I",
+        "paper: C-02"
+      ],
+      "summary": "the data sit about 0.9 meV below the static single-ion β position, which my calculation reproduces; the claim is worded narrowly enough to stand."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Here we demonstrate a detection of magnetic moments fluctuating in kagome planes in Pr2 Zr2 O7 under [111] magnetic field at 2 K using Raman scattering spectroscopy.",
+      "location": "Sec. I, p. 2; Title; Sec. III, p. 6–7",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3c,e",
+        "paper: p. 6–7",
+        "C-003",
+        "paper: Topic 2 of `05_methods.md`"
+      ],
+      "summary": "the anomalous β line is established; its assignment to fluctuating moments rests on a model with the problems in D-05, without a test that separates it from static alternatives."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "is captured phenomenologically by a motional-narrowing description in which the kagome plane moments fluctuate between Zeeman-split levels on a meV timescale.",
+      "location": "Abstract; Sec. II.C, p. 5–6; Fig. 3d,e; Eq. 3",
+      "type": "model",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Eq. 3, Fig. 3d,e, p. 6"
+      ],
+      "summary": "the model reproduces the qualitative line form with a rate of order meV; inputs are unstated, the rate is not fitted and the model's physics is questioned in D-05."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The broad, asymmetric line shape of the Gβ1,2 → E(1) excitation is well reproduced with ωf = 2 meV (see Fig. 3e).",
+      "location": "Sec. II.C, p. 6; Fig. 3c,e",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [],
+      "summary": "the model reproduces the broad asymmetric form qualitatively; \"well\" is by eye and the paper itself notes a 0.3 meV peak drift the data lack."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This simplified model neglects the possible collective nature of kagome ice excitations; however, it remains valid for crystal-field excitations, which are inherently local in character.",
+      "location": "Sec. II.C, p. 6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Eq. 3, p. 5–7",
+        "paper: Topic 2 of `05_methods.md`"
+      ],
+      "summary": "in my reconstruction the 14 T, 2 K broadening of Eq. 3 comes from symmetric exchange rates, and vanishes when rates obey detailed balance."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the spectroscopic evidence of the fluctuations of Pr3+ magnetic moments in kagome planes up to the highest measured field of 14 T is robust.",
+      "location": "Sec. III, p. 7",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03",
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 6–7",
+        "paper: Fig. 3c"
+      ],
+      "summary": "the anomaly is robust against disorder and calibration errors; one series at one temperature, a model with acknowledged mismatches and untested alternatives do not make the evidence for fluctuations robust."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Importantly, the observed high frequency fluctuations are present only for the moments in kagome planes in B ∥ [111]. In the configuration with B ∥ [100], transitions from the thermally populated levels, as well as those between the levels in a Zeeman-split doublet, are understood well in a static ωf =0 regime.",
+      "location": "Sec. III, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "B-01",
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Table II",
+        "paper: Figs. 1–3"
+      ],
+      "summary": "only the β line is anomalous, and the [100] and α lines are static to the Zeeman calculation; calling the anomaly \"fluctuations\" inherits D-02."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Previous measurements of Pr2 Zr2 O7 at 0.09 K and above [16] revealed that the magnetic moment in a [111] magnetic field up to 8 T is lower than expected for the fully polarized state, in agreement with Ref. [11] and our own magnetization data.",
+      "location": "Sec. III, p. 6; Fig. 4",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "C-001",
+        "paper: Topic 2 of `05_methods.md`"
+      ],
+      "summary": "[16] confirms the statement at 90 mK; at 2 K the paper's data are low in both directions, and in [100] by more."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "This result offers a natural explanation for the reduced magnetization observed in B ∥ [111]",
+      "location": "Abstract; Sec. I, p. 2; Sec. III, p. 7; Conclusion, p. 7",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: p. 6–7",
+        "C-001",
+        "paper: Topic 2 of `05_methods.md`"
+      ],
+      "summary": "no estimate links the Raman model to the missing magnetization; the paper's own numbers give either no reduction or half the measured M, and the data are low in [100] too."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "provides further evidence of the dipole-quadrupole properties of magnetic moments.",
+      "location": "Abstract; Sec. III, p. 7; Conclusion, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: p. 7",
+        "C-001"
+      ],
+      "summary": "the link to quadrupolar interactions is a stated candidate with no test; the needed energy scale is about 20 times the interaction scale the paper quotes."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "a rough linear extrapolation of the crossover line to higher temperatures would place the crossover at magnetic fields above 10 T, suggesting that magnetic moment fluctuations persist at magnetic fields comparable to the highest fields in our measurements.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6",
+        "paper: C-004 not opened"
+      ],
+      "summary": "the extrapolation rests on a source that was not opened."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The frequency is much higher than the characteristic time scale of neutron diffraction, thus it is natural that neutron diffraction did not produce a definite result [16].",
+      "location": "Sec. III, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "E-06"
+      ],
+      "basis": [
+        "paper: p. 7",
+        "C-001"
+      ],
+      "summary": "the cited refinement is non-unique for model-degeneracy reasons at 90 mK; the paper's explanation is conjecture."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Neutron diffraction data obtained in B ∥ [111] could not be uniquely refined, and the authors consequently suggested that magnetic moment for both triangular and kagome planes increases with field while preserving different amplitudes [16].",
+      "location": "Sec. III, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "matches the full text of [16]."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "It highlights Raman scattering as a sensitive probe of exotic spin-orbital dynamics in frustrated magnets.",
+      "location": "Abstract; Conclusion, p. 7",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "D-02"
+      ],
+      "basis": [],
+      "summary": "sensitivity to sublattice-resolved Zeeman response is shown; sensitivity to dynamics is not separated from static effects."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "In magnetic field B∥ [111] a transition between a spin-orbital liquid and fully magnetically polarized state was demonstrated at around 2 T at cryogenic temperatures [11].",
+      "location": "Sec. I, p. 1; Sec. III, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the cited proceeding was not opened; only its record was confirmed."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Such dynamic kagome ice was observed at magnetic fields below those inducing a fully polarized state in Nd2 Zr2 O7 where Nd3+ is a Kramers doublet, using neutron scattering in <111> magnetic field [14].",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "[14] reports dynamic kagome ice in Nd2Zr2O7 under a [111] field by neutron scattering, below full polarization."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "However, neutron scattering under [111] field, expected to effectively isolate kagome planes, have not yielded any conclusive evidence [16].",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "[16] did not obtain a unique [111] refinement and claims no kagome-dynamics identification."
+    }
+  ]
+}

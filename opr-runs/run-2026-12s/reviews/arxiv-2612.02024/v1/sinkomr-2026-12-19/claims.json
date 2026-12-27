@@ -1,0 +1,883 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Our samples include 233 nm and 355 nm a-Si:H films on fused silica substrates, which exhibit distinct standing wave patterns.",
+      "location": "Methods A, p.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Two films with different fringe patterns are shown, though the 355 nm steady state is not."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "In agreement with commonly reported values, a-Si:H exhibits a bandgap of Eg = 1.72 eV and an Urbach tail of Eu = 0.05 eV",
+      "location": "Sec. III A, p.4; Table I",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Values follow from the CL fit and are typical for a-Si:H; no uncertainties or source opened for \"commonly reported\"."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The validity of our εr determination (Fig. 2(b)) was confirmed by comparing the steady-state R and T measurements to TMM calculations (Fig. 2(a)).",
+      "location": "Sec. III A, p.4; Fig. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 2a shows the calculated R, T, A overlaying the data for the 233 nm film."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "We find that the mobility edge is located 0.04 eV above Eg (Fig. 1(b)).",
+      "location": "Sec. III A, p.4; Fig. 1b; Table I (E_t)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "E_t is a fitted switching energy of the CL expression, not a measured mobility edge; it is not used in the model."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "However, the absorptance of the sample, defined as A = 1 − R − T , is negligible for wavelengths longer than 620 nm.",
+      "location": "Sec. III A, p.4; Fig. 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A is about 0.2 at 620 nm; it is negligible only beyond about 660 nm."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "photoexcitation will generate a highly non-uniform charge distribution along the depth of the film",
+      "location": "Sec. III A, p.4; Fig. 2c,d",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [],
+      "summary": "TMM profile with the surface ≈ 6.5× the minimum near 146 nm and ≈ 18× the minimum near 204 nm; recomputed mean N₀ agrees with the stated 3.3×10¹⁸ cm⁻³."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The ∆Abs signal is positive over the measured temporal window, indicating increased absorption in the excited state relative to the ground state.",
+      "location": "Sec. III B, p.5; Fig. 3c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 3c and SM spectra show positive ΔAbs at all delays and wavelengths."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The ∆R/R spectra exhibit dispersive-type lineshapes while the ∆T /T spectra exhibit negative signals, indicating that the samples become more opaque after photoexcitation.",
+      "location": "Sec. III B, p.5; Fig. 3a,b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 3a,b display the described line shapes and signs."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The ∆Abs spectrum is modulated at the spectral positions of the steady-state Fabry–Pérot fringes, which supports the assignment that these peaks originate in part from photonic effects.",
+      "location": "Sec. III B, p.5; Figs. 3c, 5e",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "A-05"
+      ],
+      "basis": [],
+      "summary": "ΔAbs has bumps at the fringe wavelengths, consistent with partial photonic origin."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The positions of these features are relatively constant over the first 10 ps but then systematically blueshift on longer timescales.",
+      "location": "Sec. III B, p.5; Fig. 3a,b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 3a,b and Fig. 5e,f show the late-time shift of the lobes."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "In Eq. (4), we use previously reported parameters [19, 23, 44–58] except for the recombination coefficients B and C.",
+      "location": "Sec. III C, p.6; SM Secs. II–III",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM II.A–C, SM p.2–3",
+        "paper: p.6, 8",
+        "C-003"
+      ],
+      "summary": "The SM and p.6 show C_e, a, C_p and A are assumed, and C_BF, C_S, dE_g/dT fitted or prescribed, not previously reported."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "we determine B and C using a set of transient optical measurements over which the fluence is varied from 12.5 to 50 µJ · cm−2.",
+      "location": "Sec. III C, p.6; Methods D, p.4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.4, 6",
+        "paper: SM Figs. S2–S7",
+        "C-001"
+      ],
+      "summary": "The fluence series said to fix B and C is not shown; only one fluence per film appears."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "carrier diffusion lengths are significantly smaller than the spot size of the probe [34, 35, 39]",
+      "location": "Sec. III C, p.6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The pump is uniform to 0.5% over the probe and all diffusion lengths are ≪ the spot, so 1-D is adequate."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The first-order recombination coefficient, while negligible at the injected carrier densities presented here, was set to 1 × 105 s−1 , corresponding to a trapped carrier lifetime of 10 µs.",
+      "location": "Sec. III C, p.6; Table II",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.6, Table II, SM III.A",
+        "C-001"
+      ],
+      "summary": "A = 10⁵ s⁻¹ is assumed without source while the literature reports ps trapping at these densities."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The hot carrier thermalization was captured through the electron-optical phonon coupling term Gep (Te − Tp ), with the hot electron lifetime τep = Ce /Gep ≈ 0.3 ps [2] correlated to the electron-phonon coupling factor of 1.44 · 1017 W m−3 K−1 [3].",
+      "location": "SM II.A, SM p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM II.A p.2, Fig. 4b, 6a",
+        "C-003",
+        "C-009"
+      ],
+      "summary": "τ_ep is supported, but C_e is 130–300× a carrier gas and G_ep is a simulation value for another material form, so T_e is an effective variable."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The anharmonic optical to acoustic phonon decay was captured using the optical-acoustic phonon coupling term Gpl (Tp −Tl ), with an effective optical phonon lifetime of τpl = Cp /Gpl ≈ 10 ps [4, 5].",
+      "location": "SM II.B, SM p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "10 ps is the upper end of a theoretical 1–10 ps range for Si nanocrystals; the a-Si:H source gives 51–92 ps for Si–H stretch modes."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The value of the extended state mobility has been reported as µe > 5 cm2 V−1 s−1 , while the reported drift mobility of localized charge carriers is µd ∼ 0.1–1 cm2 V−1 s−1 [11, 12, 59].",
+      "location": "Sec. III C, p.6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Electron mobilities of ≈ 1 and ≈ 10 cm² V⁻¹ s⁻¹ are confirmed by the abstracts."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "The dynamics of charge-carrier cooling, as shown in Fig. 4(b), are directly linked to the decrease in carrier mobility (Fig. 1(b))… Hence, we observe a time-dependent diffusion coefficient (D), directly linked to the carrier mobility.",
+      "location": "Sec. III C, p.6; Fig. 6b; SM II.C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: SM II.C p.2, S3 p.4",
+        "paper: Fig. 6b"
+      ],
+      "summary": "D(t) is produced by an assumed linear mobility law; \"we observe\" overstates a model input."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "We find that after a delay time of approximately 5 ps the data can be fit with a constant Smith parameter (CS ∼ −0.4), consistent with carrier relaxation into the tail states (Fig. 1(b)).",
+      "location": "Sec. III D, p.7; SM III.A",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.7",
+        "paper: SM III.A p.3",
+        "paper: Fig. 6a",
+        "C-007"
+      ],
+      "summary": "Main text says C_S ≈ −0.4 constant after 5 ps; the SM prescription gives ≈ 0 at 5 ps, −0.4 only near 100 ps."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "At carrier densities of ∼ 1018 cm−3 , we extract recombination coefficients of B = (1.3 ± 0.5) × 10−9 cm3 s−1 and C = (1.5 ± 0.5) × 10−27 cm6 s−1",
+      "location": "Conclusions, p.9; Table II",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-04",
+        "C-01",
+        "A-06"
+      ],
+      "basis": [
+        "paper: p.6, Table II, Fig. 5f, SM Fig. S6",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "B and C are of the right order within the model, but ranges, fluence scale and degeneracies are unquantified."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the effective charge carrier lifetime (τc−1 = A + BN + CN 2 ) is approximately 10 ps near the surface for a fluence of 50 µJ · cm−2 in a 233 nm film (Fig. 4(a))",
+      "location": "Sec. III C, p.6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "With Table II and N = 7.0–8.0×10¹⁸ cm⁻³, τ_c = 9–12 ps."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "second-order free carrier recombination with B = (1.3 ± 0.5) × 10−9 cm3 s−1 contributes comparably to third-order Auger recombination, and it dominates the decay kinetics once the carrier density falls below N ∗ = B/C ≈ 9 × 1017 cm−3 .",
+      "location": "Sec. III E, p.9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "N* and the stated ratios follow from Table II; they inherit its uncertainties."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "shows that, in the density range studied here, the dominant recombination order depends on the injected carrier density.",
+      "location": "Sec. III E, p.9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [
+        "paper: p.9, Table II",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "A crossover near 10¹⁸ cm⁻³ follows from B and C; the need for both terms is not tested."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Our value of B is lower than the reported value by Esser et al. of (6 ± 0.5) × 10−9 cm3 s−1 [21, 31, 32], whose fit was constrained to early delay times of less than ∼ 20 ps.",
+      "location": "Sec. III E, p.9",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p.9",
+        "C-001"
+      ],
+      "summary": "B is 4.6× below Esser's value; the stated reason is untested and unverified."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Scholz et al. concluded that third-order recombination was the dominant mechanism, with a rate constant of (2.3 ± 0.6) × 10−29 cm6 s−1 at carrier densities of 1019 –1020 cm−3 , approximately 65 times lower than ours.",
+      "location": "Sec. III E, p.9",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "Ratio and k₃ are confirmed; the cited density and delay ranges are not in the abstract."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "This addresses long-standing uncertainties concerning the dominant order and rate of recombination in a-Si:H films.",
+      "location": "Abstract, last sentence",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-04",
+        "D-05",
+        "D-06"
+      ],
+      "basis": [
+        "paper: p.9, Table II",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "A new model-dependent estimate that differs from both earlier reports; its C is 65× Scholz's k₃ and the difference is not explained."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Our results demonstrate that interpreting single-wavelength decay kinetics to infer carrier dynamics without explicit consideration of a temporally evolving effective carrier mobility and temperature-dependent changes near the absorption edge can lead to erroneous conclusions.",
+      "location": "Sec. III E, p.8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09",
+        "E-02"
+      ],
+      "basis": [
+        "paper: p.8, absence of single-wavelength analysis"
+      ],
+      "summary": "The bias of single-wavelength analyses is asserted; no such analysis of these data is shown."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "we are able to separate the electronic, thermal, and photonic contributions to the transient optical response.",
+      "location": "Conclusions, p.9; abstract; Sec. III D, Fig. 5a,b",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09",
+        "E-02",
+        "E-03",
+        "E-04",
+        "A-06"
+      ],
+      "basis": [
+        "paper: Eq. (7), (8), Fig. 5a,b,e,f",
+        "paper: SM III.A p.3, S6",
+        "C-010"
+      ],
+      "summary": "A model-defined split that fits the 233 nm film; uniqueness, term amplitudes and the 355 nm fit are not tested."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "our functional form for ∆εr reproduces the experimentally measured ∆R/R, ∆T /T , and ∆Abs as the dominant terms evolve from early (Fig. 5(e)) to late times (Fig. 5(f)) without additional adjustment.",
+      "location": "Sec. III E, p.8; Fig. 5e,f; SM Figs. S3, S6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 5e,f",
+        "paper: SM Figs. S3, S6"
+      ],
+      "summary": "Good for 233 nm, 30–100% amplitude errors for 355 nm; some parameters were tuned and no fit statistics are given."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We verified that this approximation had minimal effect on the accuracy of our model.",
+      "location": "Sec. III D, p.8 (band-filling term at constant E_F and temperature)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "\"We verified\" is asserted; no comparison is shown."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "We determine the bandgap temperature coefficient dEg /dT = −(8 ± 1) × 10−4 eV K−1 by adjusting the magnitude of ∆EBG … at late times for several values of Tp . Our result is consistent with previous findings on the temperature dependence of the optical absorption edge of a-Si [36].",
+      "location": "Sec. III D, p.8; Conclusions p.9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: p.8, Fig. 6a, SM p.3",
+        "C-006",
+        "C-002"
+      ],
+      "summary": "The value lies at the top of the reported 4–8×10⁻⁴ range; its ±1 is not derived and depends on the temperature scale."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the thermal contributions that shift the band edge are concentrated close to the surface (Fig. 5(d)) where absorption is highest.",
+      "location": "Sec. III E, p.8; Fig. 5d",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [],
+      "summary": "Heat diffusion over 2 ns (≈ 80 nm) is shorter than the film, so the thermal term stays near the surface."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "lattice heating effects dominate on timescales longer than 100 ps (Fig. 4(d)).",
+      "location": "Sec. III C, p.6; Figs. 4d, 6a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "In the model all temperatures equal ≈ 1 K from 100 ps and the thermal term dominates Fig. 5b."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "both higher-order recombination … lead to homogenization of carrier density within 100 ps",
+      "location": "Abstract; Conclusions p.9. Judged here for the recombination part (\"higher-order recombination … homogenization of carrier density within 100 ps\"); the diffusion part is F-02.",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "Reproduction with D = 0: contrast falls 16.6 → 3.8 by 100 ps from the nonlinear loss alone."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "carrier diffusion lead to homogenization of carrier density within 100 ps",
+      "location": "Abstract; Conclusions p.9. Judged here for the diffusion part.",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08",
+        "C-07",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 6b,c, SM II.C, S3",
+        "C-008",
+        "C-011"
+      ],
+      "summary": "In the model diffusion halves the residual contrast, but D is assumed (electron mobility, no ambipolar treatment) and untested."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Importantly, the electronic temperature remains elevated over a timescale of 100 ps due to the relatively slow rate of decay of the optical phonon population [63].",
+      "location": "Sec. III E, p.9; Fig. 6a",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 6a,b",
+        "C-005"
+      ],
+      "summary": "Holds loosely inside the model; the cited source concerns perovskites."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "the calculated carrier-density-dependent diffusion length LD = √Dτc [33, 35] exhibits a rapid initial decay due to carrier cooling over the first picosecond, then increases in time as the carrier density and the effective recombination rate decrease (Fig. 6(b)).",
+      "location": "Sec. III E, p.9; Fig. 6b",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08",
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "Recomputed L_D (88 nm at 2 ns, ≈ 8–11 nm at 1 ps) agrees with Fig. 6b given its inputs."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "after a delay time of 100 ps, the carrier density near the surface has decayed by a factor of ∼ 4, even though the spatially integrated carrier density decays by a smaller factor of 2.4.",
+      "location": "Sec. III E, p.9; Fig. 6c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "A-06"
+      ],
+      "basis": [],
+      "summary": "Fig. 6c gives ≈ 4.5 at the surface; the text says ∼4; the integrated factor 2.4 is plausible."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "At a depth of 200 nm, the initial carrier density is more than an order of magnitude lower than near the surface, resulting in a much longer effective τc . As a consequence, we observe that the local carrier density in this region instead exhibits a net rise after 100 ps.",
+      "location": "Sec. III E, p.9; Fig. 6c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Fig. 6c, p.9",
+        "paper: Fig. 2d"
+      ],
+      "summary": "Fig. 6c shows ≈ 12× lower density at 205 nm at 1 ps and a rise of ≈ 1.8× by 100 ps; a reproduction agrees."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "our model accounts for progressive carrier localization in time and thermally driven changes to electronic structure near the absorption edge, allowing us to properly extract the temporal and depth-resolved evolution of charge carriers.",
+      "location": "Abstract; Sec. III E",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09",
+        "E-01",
+        "E-02",
+        "D-01",
+        "F-02"
+      ],
+      "basis": [
+        "paper: Figs. 4a, 6c, p.9",
+        "paper: SM II.C, III.A"
+      ],
+      "summary": "N(z, t) is a model output whose depth dependence and inputs are not independently tested."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "amorphous semiconductors in the thin film limit pose several challenges that preclude a straightforward interpretation of transient data since they exhibit enhanced thermal effects due to non-radiative decay of charge carriers and electromagnetic interference effects that modulate the initial carrier distribution.",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Interference and heating are shown for a-Si:H; \"enhanced\" relative to other materials is not compared."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "develop a transferable model capable of separating electronic, thermal, and photonic contributions to the ultrafast optical response of amorphous semiconductor films.",
+      "location": "Abstract; Introduction p.2 (\"applicable to various thin films of different thickness and grown under different conditions\")",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "D-01"
+      ],
+      "basis": [
+        "paper: p.2, SM Figs. S5–S7"
+      ],
+      "summary": "Applied to two thicknesses of one a-Si:H recipe; other conditions and materials are not tested."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "However, these aspects have not been integrated into a unified model or validated on a set of device-relevant thin-film structures.",
+      "location": "Introduction, p.2",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The unified model may be new; separation of thermal and electronic parts was done before, and no device structure is tested."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "Furthermore, this methodology can be extended to treat more complex photonic systems such as nanoresonators and multilayer heterostructures.",
+      "location": "Conclusions, p.9; Introduction p.2",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "An untested possibility, and the 1-D lateral-uniformity assumption excludes resonator arrays."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "This allows us to quantify essential optoelectronic properties of amorphous semiconductors relevant to thin-film PV and PEC devices.",
+      "location": "Conclusions, p.9",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "F-04"
+      ],
+      "basis": [],
+      "summary": "The extracted quantities are model-dependent transient parameters not related to device-level diffusion lengths."
+    },
+    {
+      "id": "G-06",
+      "group": "G",
+      "text": "Time-resolved optical methods can provide high-throughput, contactless probing of charge carrier relaxation and transport by detecting transient changes in a material’s optical constants.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Generic and well established."
+    }
+  ]
+}

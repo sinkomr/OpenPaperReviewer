@@ -1,0 +1,636 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The thickness of the superconducting layer is ... 40 nm, while the thickness of the aluminium layer is ... 30 nm, as confirmed by X-ray reflectometry (XRR).",
+      "location": "App. A, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "thicknesses are stated and consistent with the model inputs; the XRR data are not shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "A single NbN layer has a critical temperature ... 10 K and a resistivity ... 230 µΩ · cm at T = 20 K. The resistivity of aluminium is ... 4.6 µΩ · cm at T = 20 K. This gives us the desired large ratio ... = 50.",
+      "location": "App. A, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "arithmetic checks; the film data behind the values are not shown."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The value Lg = 2.4 ± 0.1 nH for this sample was determined by comparing (i) the temperature dependence of Lk(T) obtained from mutual inductance measurements ... and (ii) the temperature-dependent impedance of the superconducting strip",
+      "location": "p. 2; App. A, C; Fig. 4; Table I",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2 (±0.1 nH) vs Table I (±0.2 nH), Fig. 4"
+      ],
+      "summary": "Lg is fitted and its quoted uncertainty differs between text and table; it sets the denominator of the 50-fold ratio."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "We verified that, in the frequency and voltage range used, Zim is proportional to f and that it does not depend on the amplitude of the excitation signal.",
+      "location": "App. A, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. A p. 5",
+        "paper: Fig. 3a (peak width)"
+      ],
+      "summary": "amplitude independence is asserted, not shown, and the excitation is a large fraction (0.6) of the peak width."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we observe a 50-fold change in Lk",
+      "location": "Abstract; p. 3, Fig. 3a",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2a, Fig. 3a, Table I, Fig. 4",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "a roughly 50-fold change is shown in Fig. 3a and survives the Lg and baseline uncertainty, which the paper does not propagate."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "as the temperature decreases, the amplitude of the peak in L(I) monotonically decreases and disappears at T ∼ 2.1 K.",
+      "location": "p. 2, Fig. 2a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [],
+      "summary": "Fig. 2a shows the monotonic decrease and the absence of a peak at 2.1 K."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "We highlight with a red line a region with a nearly linear dependence where Lk,sq changes threefold from 30 to 90 pH in a small current range",
+      "location": "p. 3, Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Fig. 3a shows it."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "there is also a region where Lk,sq decreases with increasing current, and over a fairly wide range the decrease is close to linear (see the green line in Fig. 3(a)).",
+      "location": "p. 3, Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Fig. 3a shows an approximately linear falling branch."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "To the best of our knowledge, such a type of Lk,sq(I) dependence has not been discussed in the literature before.",
+      "location": "p. 3",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 1b",
+        "C-001"
+      ],
+      "summary": "peaked Lk(I) was already discussed in [20] and reported for MoN/Cu, so the novelty is narrower than stated."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "It can be seen that below 2 K, Ic increases sharply.",
+      "location": "p. 3, Fig. 2a inset",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the upturn is in the Fig. 2a inset."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "That is, such a dependence is a fingerprint of an I(q) with two maxima.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 2a inset, Fig. 5 inset"
+      ],
+      "summary": "the upturn is consistent with two maxima, but uniqueness is not shown and the cited prediction was not read."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Physically, this effect is connected with the proximity-induced superconductivity in the Al layer and the specific choice of parameters for which the dependence of the superconducting current I on the Cooper pair momentum ħq exhibits a plateau at a current I∗ well below the depairing current.",
+      "location": "Abstract; pp. 1 to 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 2a, Fig. 2b, p. 2 to 3 (T* 3 K vs 4.2 K",
+        "paper: qmax ξc 0.22 vs 0.7 to 0.8)",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "the peak, its trends and the q position and shape of the plateau agree with the model, but the cause is inferred from a model with unmeasured inputs, with vortex-related alternatives untested."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Formally, this leads to Lk ∼ dq/dI → ∞ as I → I∗.",
+      "location": "Abstract; p. 1; Eq. B5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "a result of the cited model, checked against [C-001]."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "In our work we confirm this theoretical prediction experimentally.",
+      "location": "p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02",
+        "C-02",
+        "C-04",
+        "C-05"
+      ],
+      "basis": [
+        "paper: p. 2 to 3 (own statements of T*, qmax, two-valued Lk)",
+        "paper: Fig. 1, Fig. 2",
+        "C-001"
+      ],
+      "summary": "qualitative confirmation only; the paper itself states the T*, qmax and two-valued discrepancies next to the word \"confirm\", so the claim needs only that caveat."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Note that the value qξc = 0.06 at which the plateau in the I(q) dependence appears at T = 3K is close to the theoretically predicted value qξc ≃ 0.08",
+      "location": "p. 2 to 3, Fig. 1a, Fig. 2b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. 1a, Fig. 2b"
+      ],
+      "summary": "the plateau onset (0.06 against 0.08) and the flat point (0.12 against 0.12 to 0.13) agree within the reading and fit uncertainty."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "At higher temperatures, the evolution of L(I) qualitatively follows that of the Usadel model",
+      "location": "p. 2, Figs. 1b, 2a",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 1b, Fig. 2a"
+      ],
+      "summary": "the evolution of peak position and height with T is qualitatively that of the model, as stated."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "We attribute this discrepancy to the influence of edge defects, which leads to vortex entry and motion across the strip",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: p. 3 (no image or simulation)"
+      ],
+      "summary": "the explanation is asserted with only a roughness value, no image or calculation."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The smooth decrease in the width and height of the L(I) peak with decreasing temperature below 3K may be related to variations in the strip width along its length.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 3a (FWHM), p. 3"
+      ],
+      "summary": "the scale is right (5.8% FWHM vs 6% spread), but no calculation was done and a second explanation is given."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Knowing Lg and Lk(I) = L(I) − Lg, the dependence ... and, hence, I(q) can be calculated (see Fig. 2(b)).",
+      "location": "p. 2; Eq. B5, B7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "the formula is standard and the recomputed qξc = 0.22 agrees with the stated 0.22."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We found that ... scales linearly with the strip width, in agreement with theoretical predictions.",
+      "location": "Conclusion, p. 4; App. D",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 5, 6, p. 6 (Λ)"
+      ],
+      "summary": "the scaling is shown for three strips but is not specific to the proposed mechanism."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Variation in width leads to a small variation (within 0.1 K) in the temperature T∗",
+      "location": "p. 4; App. D",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2a, 5, 6"
+      ],
+      "summary": "the spread between the three strips is about 0.2 to 0.3 K, not within 0.1 K."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "For sample Swide, the maximum change in Lk is about of 40 at T = 3.1 K.",
+      "location": "App. D, p. 6; Fig. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [],
+      "summary": "the recomputed ratio is 33 to 44 depending on the baseline, consistent with \"about 40\"."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The demonstrated change in kinetic inductance is record-breaking",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 1, p. 3",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "exceeds the comparators that were read; a universal record is not established."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "In contrast to ordinary superconductors, where the maximum observed current-induced variation of Lk does not exceed tens of percent",
+      "location": "Abstract; p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003",
+        "C-005"
+      ],
+      "summary": "the three sources opened give 10 to 31% for single-layer films; the other cited papers were not opened."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We stress that the maximal nonlinearity of Lk is reached at a current I = I∗ that is well below the critical current.",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 2a (inset), Fig. 2b, Fig. 5, Fig. 6"
+      ],
+      "summary": "I* is 4 to 17% below Ic; \"well below\" is not shown and the paper itself says edge quality limits Ic."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "For example, for the green line, a temperature increase of 0.1 K leads to a twofold decrease in inductance.",
+      "location": "p. 3, Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [],
+      "summary": "the line from the figure gives a factor 1.9 over 0.1 K."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "we would measure a change in the temperature of our NbN/Al strip of 2 mK",
+      "location": "p. 3 to 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 3b, p. 3 to 4"
+      ],
+      "summary": "the arithmetic is right but covers lock-in noise only."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "We believe that our results open a new route for creating the next generation of highly sensitive detectors of electromagnetic radiation, calorimeters, parametric amplifiers, and magnetometers.",
+      "location": "Abstract; Conclusion",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "E-05",
+        "E-07",
+        "E-08"
+      ],
+      "basis": [
+        "paper: Fig. 3, pp. 3 to 4 (no device data)",
+        "C-001"
+      ],
+      "summary": "the large low-frequency inductance change is shown; device performance, GHz loss and stability are untested."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "can be used, for example, to significantly (by two orders of magnitude) reduce the length of a travelling wave parametric amplifier, in present versions of which the change in Lk with current is only a few percent.",
+      "location": "p. 3",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 3 (no derivation)"
+      ],
+      "summary": "the factor of 100 is asserted and not derived; no GHz data."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "This makes it plausible that the quality factor of resonators made of a current-biased SN strip (or bridge) will be reasonably large.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "C-001"
+      ],
+      "summary": "a prediction about an unmade device, and the cited source says Q should be small relative to ordinary resonators."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "The only necessary condition for their existence is the ratio ρS/ρN ≫ 1.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "C-001",
+        "paper: Abstract, Fig. 1 inset"
+      ],
+      "summary": "a large resistivity ratio is necessary; thickness and interface conditions are too, per the cited theory."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "This result indicates that a current-biased hybrid strip can serve as a calorimeter/thermometer or electromagnetic radiation detector.",
+      "location": "p. 3",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "steep thermometry response is shown; calorimeter or detector function is not."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+ "paper": "arXiv:2611.08239 - Experimental Evidence for Type-I Superconductivity in OsB2",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The positive chi' peak in Fig. 1 is read as a DPE proving the Type-I intermediate state, but its size is not compared with the intermediate-state expectation and the reversible mixed-state magnetization of a weakly pinned low-kappa Type-II superconductor is not excluded.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 1 peaks are +0.7 to +1.3e-3 cm3/g against a shielding plateau of -6.2e-3, i.e. about 0.1-0.2 of full screening; the Abrikosov slope near Hc2 gives the same size for kappa of about 1.6-2, inside the kappa = 1-2 the paper itself quotes from [3-5], and no M(H), demagnetization analysis or imaging is given to separate the two.",
+   "evidence": "p. 2, Fig. 1 and Sec. III.A; Sec. I (kappa = 1-2)",
+   "checked_figure": true,
+   "recomputed": "Peak/shielding = 1.3/6.2 = 0.21 (largest), 0.7/6.2 = 0.11 (smallest). Reversible Type-II slope near Hc2: 4*pi*dM/dH = 1/(1.16(2k^2-1)); setting 0.21 gives 2k^2-1 = 4.1, k = 1.6; setting 0.11 gives k = 2.1."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The in-field specific-heat peak of Fig. 2 is said to 'confirm latent heat' and a 'divergent' first-order transition, but no latent heat is extracted, the relaxation-calorimetry analysis across the transition is not described, the peaks are finite and defined by a few points, and the abstract says C/T while C is plotted.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-04",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2 shows finite peaks (10.8 vs 9.2 mJ/mol K in Xtal1, 16.6 vs 11.2 in Xtal2) with 2-4 points each and no latent-heat number, so 'confirms' and 'divergent' are not shown; the peak area is however of the right order for a Type-I latent heat (B says this), and A's alternative of a second-order jump at kappa near 1 reproduces the height ratio but not obviously the narrow peak shape, so A's 'Unsupported' on D-05 is slightly strong.",
+   "evidence": "p. 3, Fig. 2(a),(b) and caption; p. 2 Sec. III.B; abstract item (ii)",
+   "checked_figure": true,
+   "recomputed": "In-field/zero-field anomaly height above normal state: Xtal1 (10.8-4.5)/(9.2-4.7) = 1.4; Xtal2 (16.6-4.3)/(11.2-4.3) = 1.8. Second-order Type-II ratio 2k^2/(1.16(2k^2-1)) = 1.72 at k = 1, 1.07 at k = 1.6. Clausius-Clapeyron latent heat at 10 Oe: L = T*Hc*|dHc/dT|*Vm/(4 pi) = 2.0*10*150*16.4/12.57 = 3.9e3 erg/mol = 0.39 mJ/mol (dHc/dT about 10 Oe per 0.07 K from Fig. 2a; Vm = 211.9/12.9 = 16.4 cm3/mol); excess peak area in Fig. 2a about 2 mJ/mol K * 0.08 K = 0.16 mJ/mol, same order."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The roughly 8 Oe shift between field-up and field-down C(H) sweeps in Fig. 3 is attributed to supercooling, but both sweeps are centred at negative nominal field, so an uncorrected magnet offset exists and a sweep-direction-dependent offset (magnet remanence) of the same size would give the identical pattern.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02",
+     "E-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02",
+     "E-03"
+    ],
+    "severity": "Critical",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3 superconducting windows are about [-14,+9] Oe (up) and [-23,+4] Oe (down) at 2.00 K, centred at -2.5 and -9.5 Oe; supercooling with a fixed offset and a direction-dependent offset with no supercooling both predict equal-width shifted windows, so the data cannot separate them and 'confirms' fails, but the data fit supercooling self-consistently, so 'Partially Supported / Major' (A) is the right call and 'Unsupported / Critical' (B) overstates.",
+   "evidence": "p. 3, Fig. 3(a),(b); p. 2 Sec. III.C",
+   "checked_figure": true,
+   "recomputed": "2.00 K: up window -14 to +9 (width 23, centre -2.5); down window +4 to -23 (width 27, centre -9.5); shift 7 Oe, mean centre -6 Oe. Supercooling model: exits give H0 = (9-23)/2 = -7, Hc = 16; entries give H0 = (4-14)/2 = -5, Hsc = 9. 1.90 K: up -28 to +22, down +16 to -38; shift 8 Oe; Hc = 30, Hsc = 22, H0 = -6 to -8. Point spacing 2.5-5 Oe, comparable to the 4 Oe width difference."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The headline conclusion that the three measurements 'establish' and 'confirm' Type-I superconductivity and an intermediate state is stronger than the evidence, since each signature is also compatible with a Type-II superconductor near kappa = 1 and no kappa, M(H), demagnetization-corrected Hc or flux imaging is reported.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01",
+     "F-02",
+     "F-03",
+     "F-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "F-01",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper gives three qualitative signatures (Figs. 1-3) and no thermodynamic Hc, kappa or M(H), while its own introduction quotes measured kappa = 1-2; the evidence is suggestive of Type-I or boundary behaviour but 'establishing' is not earned.",
+   "evidence": "Abstract; Sec. I; Sec. IV (p. 2); Figs. 1-3",
+   "checked_figure": true,
+   "recomputed": null
+  }
+ ],
+ "compare": {
+  "A": "All four of A's Major issues hold up (4 valid); nothing real at Major level is missed relative to B. Calibration is good: the hysteresis is rated Partially Supported/Major, which matches what Fig. 3 can and cannot show, and it adds a correct quantitative Type-II alternative for the heat-capacity peak and notes the traversal is named the wrong way round; mild weaknesses are 'Unsupported' on the latent-heat sentence and the same overclaim repeated across four F-claims.",
+  "B": "All four of B's Major/Critical issues are real (4 valid), and it misses nothing A found at Major level. It over-rates the hysteresis as Unsupported/Critical although the Fig. 3 windows fit supercooling with a fixed offset self-consistently (Hc 16 Oe, Hsc 9 Oe at 2 K); its useful extras are the DPE peak-to-shielding ratio, the remark that the peak area is of latent-heat size, and the C versus C/T and Fig. 2(b) axis-label errors.",
+  "better": "A",
+  "why": "The two reports find the same four problems, and A is marginally preferable because its severity on the supercooling claim is correctly calibrated where B's Critical/Unsupported is overstated; the margin is small."
+ },
+ "notes": "Figure values were read by eye from 110 dpi renders (about +/-0.2 mJ/mol K and +/-2 Oe). Literature claims (refs [3],[4],[10]) were not re-checked because no Major issue depends on them beyond the kappa = 1-2 the paper itself quotes. All four issues are raised by both reviews, so the comparison rests on calibration and supporting detail rather than coverage."
+}

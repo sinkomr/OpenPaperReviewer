@@ -1,0 +1,1375 @@
+{
+  "paper": "2609.30047v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The SOM does not establish that the observed responses populate a continuous manifold between the seven operational regimes.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "A-05",
+          "A-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Accepts continuity, questions concentration without node counts"
+      },
+      "C": {
+        "claims": [
+          "A-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "A-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "A-02",
+          "A-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figures 4a and S1 show intermediate prototypes as well as high-distance ridges, but Gaussian neighbourhood training can interpolate across sparsely populated regions. C correctly asks for occupancy or a null comparison, while A's statement about alternatives needs qualification because p. 21 names three unsuccessful methods without showing their results.",
+      "evidence": "Abstract p. 2, Figs. 4a–b and S1 (pp. 7, 39), pp. 8, 21–22",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I2",
+      "issue": "The centroid deviations do not validate the robustness or physical specificity of the seven-class taxonomy.",
+      "kind": "statistics/replication",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "A-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions metric and uniqueness at Minor"
+      },
+      "C": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags missing baseline and chosen simulation match"
+      },
+      "D": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "A-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags undefined deviation and limited coverage"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 4c supports qualitative shape similarity, with appreciable spread and noisy capacitive traces. The 16.5% and 17.1% deviations lack a definition, between-class comparison and stability test of the feature-guided aggregation, and the CIC sets were chosen to reproduce those responses.",
+      "evidence": "Fig. 4c and text pp. 7–8, preprocessing and aggregation pp. 21–22, CIC p. 25",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I3",
+      "issue": "The spread at fixed nominal settings does not identify how much switching variability is intrinsically stochastic.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-02",
+          "B-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "B-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions stochastic origin of within-wafer variation"
+      },
+      "C": {
+        "claims": [
+          "B-04",
+          "B-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags protocol, labels and wafer effects"
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "B-05 targets the cascade, not sources of residual spread"
+      },
+      "E": {
+        "claims": [
+          "B-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags local fabrication and protocol variation"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure S2a and c differ markedly even at 125 W and 50 s, and neighbouring devices can differ, so the stated settings have limited predictive power. Cu deposition time is missing from the eight KDE inputs, ageing and protocols are marginalized, and no repeated-measurement analysis separates stochastic switching from fixed local differences or measurement effects.",
+      "evidence": "pp. 8–9, 19–20, 23–25, Table II, Figs. 5 and S2 (pp. 9, 40)",
+      "checked_figure": true,
+      "recomputed": "Cu time varies by (1.9/1.3 − 1) × 100 ≈ 46% relative to the minimum. This can confound wafer comparisons but cannot alone explain interleaving on a single wafer."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "The KDE density ratio does not remove process confounding or establish reliable yields in poorly sampled regions.",
+      "kind": "statistics/replication",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "A-01",
+          "B-05"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Notes wafer units and possible recentering bias"
+      },
+      "B": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions uncertainty and wafer counts for Fig. 5"
+      },
+      "C": {
+        "claims": [
+          "B-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-01"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Notes the interpretation of Fig. 9 bars only"
+      },
+      "E": {
+        "claims": [
+          "B-01",
+          "B-09"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions smoothing and effective sample size at Minor"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "With proper class weighting the ratio corrects local sampling frequency, but 50 wafers from three years of optimization give limited independent coverage, and sweep range depends partly on behaviour. Cross-validation is reported without specifying a wafer-level split, local sample counts or uncertainty bands, and Fig. 9 bars summarize variation across classes.",
+      "evidence": "pp. 19–20, Table II and KDE description pp. 23–25, Figs. 5, 9 and S2, SI pp. 39–40",
+      "checked_figure": true,
+      "recomputed": "More than 50,000 devices / 50 wafers gives over 1,000 devices per wafer on average, with at most 50 independent wafer settings. For normalized class KDEs the conditional fraction is π_k f(x|k)/f(x), requiring class priors π_k or equivalent joint normalization."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "The claimed inversion of deposition-time trends between 125 and 200 W does not extend across the wafer.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Finds increasing capacitive share at both powers"
+      },
+      "B": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Limits inversion to inner wafer"
+      },
+      "C": {
+        "claims": [
+          "B-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Identifies the 200 W edge exception"
+      },
+      "D": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Rejects the inversion more broadly at Minor"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "At 200 W the combined hysteretic and switching share grows at intermediate radii but falls slightly at the edge as the capacitive share rises. B, C and D capture the spatial qualification best, A describes the broad trend, and E's blanket denial misses the inner increase.",
+      "evidence": "pp. 8–9, Fig. 5, both rows from 50 to 100 s",
+      "checked_figure": true,
+      "recomputed": "At 200 W and r ≈ 25 mm, summing green, red, purple and brown gives about 42% → 52%, versus 37% → 36% at 125 W. Near 50 mm at 200 W the same sum goes from about 63% to 59%, blue from 7% to 21% and red plus purple alone from 41% to 37%."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "Seven electrical shape classes by themselves do not imply a low-dimensional defect state.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "low",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate objection on this point"
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate objection on this point"
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate objection on this point"
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate objection on this point"
+      },
+      "E": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "Figure 4b is an aggregation of normalized curves on a chosen two-dimensional map, so it cannot determine the dimension or chemical identity of the underlying state. On p. 8 the authors say the classes ‘suggest’ this hypothesis, a reasonable starting point distinct from the later identification claim.",
+      "evidence": "Fig. 4, p. 8 opening of II B, pp. 21–22",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I7",
+      "issue": "The CIC reconstruction does not identify vacancy density as a descriptor of disorder and defect topology.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-01",
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-02",
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "Sections II B and V B assign plausible transport parameter sets to classes without showing that alternative sets fail or that the assigned coordinate tracks independently known structure. The effective-variable caveat on pp. 25–26 allows a proxy in principle, but the model omits topology and never calibrates that proxy to disorder or compliance, irrespective of B's and E's unverified counts of co-varying parameters.",
+      "evidence": "Abstract p. 2, Figs. 4c and 6a, pp. 9, 17, 25–26, ref. [32] listed p. 34",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I8",
+      "issue": "The electrical ordering of the chosen CIC parameter sets does not isolate a vacancy effect on the real devices.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Electrical coupling bundled into C-04 under Cu redistribution"
+      },
+      "C": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Electrical coupling bundled into C-05 under Cu redistribution"
+      },
+      "E": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 4c compares shapes after independent log-current normalization, which discards absolute conductance, and the CIC response includes barrier modulation, vacancy drift and field redistribution. A, C and E correctly distinguish model dependence from a measured material link, though A's conductance ordering cannot itself be checked from normalized shapes.",
+      "evidence": "Figs. 4c and 6a, p. 17, preprocessing p. 21 and transport model pp. 25–26",
+      "checked_figure": true,
+      "recomputed": "Min–max scaling of log|aI| cancels the additive log a for a > 0, so identical normalized shapes can have different current scales."
+    },
+    {
+      "issue_id": "I9",
+      "issue": "The seven CIC parameter pairs do not independently establish a common Cu–vacancy trajectory.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-02",
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 6a does show a monotone relation, as C distinguishes, but Eq. (1) fits assigned coordinates from the same class representations without a test of independent Cu and vacancy variation. The plotted degeneracy is verifiable here, while I could not verify the accounts in A–E of how [32] chose those values.",
+      "evidence": "pp. 9–10, Eq. (1), Fig. 6a, pp. 25–26 and ref. [32]",
+      "checked_figure": true,
+      "recomputed": "Cu is about 0.08, 0.30, 0.40, 0.50, 0.50, 0.50 and 0.50 nm⁻³. The last four points span approximately 6/0.3 = 20 in vacancy coordinate while Cu stays fixed."
+    },
+    {
+      "issue_id": "I10",
+      "issue": "The paper does not establish that growth-induced defect states govern physical Cu redistribution in these devices.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-07",
+          "E-03"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "The MD omits Cu islands, the CIC model represents Cu through Schottky barriers and Fig. S3 derives from the class description. Prior observations of Cu morphology in [31] support plausibility but supply no paired Cu and defect measurements for this process series, so the abstract's strong coupling claim fails.",
+      "evidence": "Abstract p. 2, pp. 4, 17, 25–26, 28, Figs. 6a, S3 and S6, SI pp. 40–41",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I11",
+      "issue": "The plateau in effective Cu density does not identify a self-limiting uptake or redistribution mechanism.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "C-03 covers the input plateau without separately judging uptake"
+      },
+      "D": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions the fixed plateau as uptake evidence"
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "Four identical high-Cu values in Fig. 6a support a descriptive plateau, but no measured uptake versus dose or transport data distinguish finite uptake from a parameter choice. The discussion says ‘suggests’ and acknowledges unresolved transport, so the objection concerns the support for that suggestion.",
+      "evidence": "Fig. 6a, Eq. (1) pp. 9–10 and discussion p. 17",
+      "checked_figure": true,
+      "recomputed": "At n_VO = 0.30 nm⁻³, Eq. (1) gives 0.50[1 − exp(−32.7 × 0.28)] ≈ 0.49995 nm⁻³, already indistinguishable from the assigned plateau."
+    },
+    {
+      "issue_id": "I12",
+      "issue": "Figure 6b appears to plot a yield-weighted geometric mean while the text specifies the expectation of density.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Identifies log averaging, accepts the low central values"
+      },
+      "C": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Identifies the mislabeled mean at Minor"
+      },
+      "D": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes geometric averaging at Minor"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Reading the Fig. 5 areas against the Fig. 6a coordinates reproduces Fig. 6b in log space and excludes the arithmetic expectation even allowing for plot resolution. A and D correctly quantify the change in magnitude despite the surviving radial trend, while B recognizes the log mean without challenging the label.",
+      "evidence": "Fig. 5 p. 9, Fig. 6a–b and ensemble description pp. 9–11",
+      "checked_figure": true,
+      "recomputed": "In Fig. 5 stack order from blue upward, n ≈ (0.03,0.05,0.08,0.30,0.80,3,6) nm⁻³. At 200 W, 50 s, centre weights in % ≈ (51,14.5,7.2,2.9,7.7,6.8,9.9) give Σwᵢnᵢ = 0.897 and exp(Σwᵢ ln nᵢ) = 0.110 using fractions, a factor 8.1. Edge (7,12,8,17,23.5,13.5,19) gives 1.80 and 0.562, hence 2.0× versus 5.1×. At 125 W and 50 s the analogous estimates are 0.81 → 2.56 (3.2×) and 0.117 → 1.06 (9.1×). Fig. 6b bands are about 0.1 centrally and 0.5–0.6 or 0.9–1.1 at the edge."
+    },
+    {
+      "issue_id": "I13",
+      "issue": "Agreement of the reconstructed vacancy map with switching yields cannot independently validate a favourable vacancy window.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-10"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Explicitly notes construction, accepts descriptive consistency"
+      },
+      "D": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-08",
+          "C-11"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Explicitly flags circular consistency at Minor"
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "The paper explicitly constructs Fig. 6b from Fig. 5, so consistency is legitimate as a description but supplies no independent support for the physical window inferred on p. 11. D pinpoints that inference, while A's additional circularity allegation about [32] cannot be verified here.",
+      "evidence": "Figs. 5 and 6, pp. 9–11, Table II and pp. 25–26",
+      "checked_figure": true,
+      "recomputed": "At fixed other weights, moving 10 percentage points from the capacitive class to the resistive class multiplies the geometric statistic by (6/0.03)^0.1 ≈ 1.70 by construction."
+    },
+    {
+      "issue_id": "I14",
+      "issue": "Deposition-time effects on the response are interpreted as edge defect suppression without separating thickness changes.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-06 discusses thickness for power only"
+      },
+      "B": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate objection on this point"
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate objection on this point"
+      },
+      "E": {
+        "claims": [
+          "C-10"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Accepts the time trend on the constructed map"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Page 20 explicitly varies deposition duration to change oxide thickness, and Fig. 6b infers any vacancy change entirely from response classes. A thickness change alters field and transport at a given bias even for unchanged defect density, so a thickness measurement or sensitivity analysis is material.",
+      "evidence": "pp. 11, 20, 25, Figs. 5 and 6b",
+      "checked_figure": true,
+      "recomputed": "At fixed growth rate d ∝ t, taking 50 to 100 s doubles d and halves nominal V/d at fixed V. This is a confounding scenario, not a measured rate."
+    },
+    {
+      "issue_id": "I15",
+      "issue": "The robustness of simulated stoichiometry to the order-of-magnitude deposition-rate discrepancy is unverified.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-03 flags missing rates only, without testing sensitivity of x"
+      },
+      "E": {
+        "claims": [
+          "D-02",
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The surface balance on p. 12 pits oxidation against reduction by arriving Si, and the growth-rate correction on p. 13 adjusts the ion-to-Si ratio without recalculating x. A, B, C and E correctly question sensitivity, though A and E in particular treat a net growth error too readily as an equal error in arriving Si.",
+      "evidence": "Fig. 7a–b, pp. 12–13, surface model pp. 26–27, Fig. S4",
+      "checked_figure": true,
+      "recomputed": "If ΓSi alone is increased tenfold at fixed reactive oxygen flux, ΓO,eff/ΓSi falls to 0.1 of its simulated value. Nonlinear coverage and sticking preclude deducing a tenfold change in x."
+    },
+    {
+      "issue_id": "I16",
+      "issue": "The radial yield dependence does not establish that stoichiometry and ion-to-Si flux gradients cause it.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-01",
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "D-01",
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figures 5, 9 and S2 support the radial association, but Fig. 7 gives one simulated condition without measured radial x, Si flux, thickness or Cu loading to discriminate mechanisms. B, C and E give too much weight to weak oxygen-flow sensitivity as contrary evidence because p. 25 discusses the restricted poisoned regime and a gas sweep differs from a spatial flux gradient.",
+      "evidence": "Figs. 5, 7, 9, S2 and S4, pp. 12–13, 16, 18, 24–27, SI pp. 39–40",
+      "checked_figure": true,
+      "recomputed": "Fig. 9 mean maximum yield changes are about 15% for radius versus 6% for time and 5.5% for power, a lead of 15/6 ≈ 2.5 among recorded inputs. Fig. 7a simulates x ≈ 1.72 → 1.26."
+    },
+    {
+      "issue_id": "I17",
+      "issue": "The claim that power shifts the physical defect transition lacks a power-dependent forward calculation or corresponding film data.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-08"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Explicitly notes the single plasma condition at Minor"
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-09 includes missing power variation in the radial comparison"
+      },
+      "D": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags unmodelled power causation at Minor"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 6b does change between 125 and 200 W, but the one 250 V RF simulation is not mapped to either power or used to simulate their difference. A also points out plausible thickness confounding, though higher power need not guarantee a thicker reactive film without measured rates.",
+      "evidence": "pp. 11, 16, 18, 20, 27, Figs. 6b, 7 and 10",
+      "checked_figure": true,
+      "recomputed": "200/125 = 1.60 in applied power. The reported onset difference 35 − 20 ≈ 15 mm is a reading of a smoothed map without a defined onset criterion."
+    },
+    {
+      "issue_id": "I18",
+      "issue": "The bond-ratio map does not locate a distinct topological transition at x ≈ 1.7.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Distinguishes slope changes from a contour threshold"
+      },
+      "C": {
+        "claims": [
+          "D-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Describes the ratio as continuous"
+      },
+      "D": {
+        "claims": [
+          "D-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-09"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes grid and smoothing dependence"
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "Figure 8b shows a smooth sequence of contours, with the first boundary at approximately 0.1, and p. 30 reports smoothing over one composition step. A's ideal count illustrates why this threshold alone is weak evidence, although the changes of slope in Fig. 8a and stress response in S7 support a broad crossover and the authors need not mean a thermodynamic singularity.",
+      "evidence": "pp. 14–16, Fig. 8a–c, pp. 28–30, SI pp. 43–45 and Fig. S7",
+      "checked_figure": true,
+      "recomputed": "With fourfold Si and bridging O, Si–O bonds per Si = 2x and distinct Si–Si bonds per Si = (4 − 2x)/2. Setting (2 − x)/(2x) = 0.1 gives x = 2/1.2 = 1.67. This idealization ignores coordination defects and is not a fit to the MD data (Δx = σx ≈ 0.1)."
+    },
+    {
+      "issue_id": "I19",
+      "issue": "The MD density trend on oxygen removal runs opposite to the experimental trend invoked as consistent with it.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Reports the sign conflict at Minor"
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate objection on this point"
+      },
+      "D": {
+        "claims": [
+          "D-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "No separate objection on this point"
+      },
+      "assessment": "valid",
+      "true_severity": "Minor",
+      "reason": "Figure 8c shows a net density increase into the Si-rich region at fixed ion ratio, also stated explicitly on SI p. 42, while p. 15 cites a decrease. This invalidates that comparison as written but leaves the simulated composition dependence intact.",
+      "evidence": "Fig. 8c pp. 14–15, SI pp. 42, 44 Fig. S6a,g, atom count p. 28, ref. [40] as described on p. 15",
+      "checked_figure": true,
+      "recomputed": "At ΓAr⁺/ΓSi ≈ 0.1 the colours give roughly 2.27 → 2.41 g/cm³ from x = 2 to 1. Independently, the zero-dose S6 boxes give 1150(28.085 + 16x) × 0.00166054 / V_nm³ ≈ 2.24 for V = 3.65 × 3.75² and 2.29 for V = 3.27 × 3.34 × 3.36."
+    },
+    {
+      "issue_id": "I20",
+      "issue": "Overlap of density ranges offers little validation of the two vacancy measures at corresponding conditions.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "E-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Estimates a sixfold centre discrepancy"
+      },
+      "D": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-08",
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "The centre discrepancy reported by A and C is reproducible assuming an ion ratio near unity, but p. 14 only claims qualitative range consistency and pp. 25–26 explicitly disavow literal concentrations. B and D also check spatial variation, while E correctly distinguishes the measures but exaggerates their plotted spans and loosely associates the onset with the edge, where Fig. 7a gives x ≈ 1.25.",
+      "evidence": "Fig. 6b p. 10, Figs. 7–8 pp. 12–14, pp. 25–26, 29–30",
+      "checked_figure": true,
+      "recomputed": "At x ≈ 1.7 and ion ratio ≈ 1, Fig. 8a gives about 0.61–0.74 nm⁻³ versus ≈ 0.10–0.12 in Fig. 6b, or 0.67/0.11 ≈ 6.1. The arithmetic estimate of ≈ 0.8–0.9 would change even the sign of this difference. The occupied bands span about 0.1–1.1 in Fig. 6b and roughly 0.04–0.9 in the vacancy panel of Fig. 8a, factors of about 11 and 23 rather than 100."
+    },
+    {
+      "issue_id": "I21",
+      "issue": "The forward calculations do not account for the size of the reconstructed radial vacancy gradient.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "F-03 challenges comparability without checking the radial contrast"
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "A, B and D find little variation along a plausible radial path through Figs. 7 and 8a, and C's <2× is defensible for the plasma-relevant x interval at comparable dose but fails over the full MD grid. D's 1.25× is conditional on the radial Si flux, but the central claim of a demonstrated physical origin still lacks either a matching gradient or a transfer relation from MD defects to the CIC coordinate.",
+      "evidence": "pp. 13–16, 18, 25–30, Figs. 6b, 7a–c and 8a, SI p. 47",
+      "checked_figure": true,
+      "recomputed": "Taking central ΓAr⁺/ΓSi ≈ 1 and uniform ΓSi for illustration, Fig. 7b gives an edge ratio ≈ 0.09/1.2 = 0.075. In Fig. 8a (x,ratio) ≈ (1.7,1) → (1.25,0.075) yields ≈ 0.67 → 0.54 nm⁻³, or 0.8×. Even keeping the edge ratio at 1 gives ≈ 0.82/0.67 = 1.22×. Fig. 6b at 50 s gives ≈ 0.54/0.11 = 4.9× and 1.0/0.12 = 8.3×. The MD uses 35 eV throughout versus ≈ 27 → 17 eV in Fig. 7c."
+    },
+    {
+      "issue_id": "I22",
+      "issue": "The paper presents two modelling pathways without validating an end-to-end link from deposition to functionality.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figure 3 joins both branches at ‘defect state’, yet the MD geometric count and the CIC transport coordinate have no calibrated mapping or independent common observable. The workflow is substantial, so B's description of separate analyses should allow for real links within each branch, including the yield-weighted reconstruction.",
+      "evidence": "Abstract p. 2, Fig. 3 p. 6, pp. 13–14, 18–19, 25–30, Figs. 6–8",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I23",
+      "issue": "Conditional regime frequencies do not demonstrate a probabilistic cascade through defect formation and evolution.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "Figures 5 and S2 support process-dependent class probabilities, but Fig. 6b collapses those probabilities to a single inferred value per setting and Fig. 8 gives smoothed structural maps. Random oxygen removal and ion impacts in MD do not establish the intermediate conditional distributions or their propagation to switching, which the abstract claims to show.",
+      "evidence": "Abstract p. 2, Figs. 3, 5, 6b, 8 and S2, pp. 16–19, 23–25, 28–30",
+      "checked_figure": true,
+      "recomputed": "Seven class probabilities have six independent components. Their single weighted log mean supplies at most one scalar constraint and cannot determine separate formation and evolution distributions."
+    },
+    {
+      "issue_id": "I24",
+      "issue": "Spatial integration over many local domains is not established as the operating mechanism across switching classes.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "F-03",
+          "F-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "B-09"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions the inference of a correlation scale from area"
+      },
+      "C": {
+        "claims": [
+          "E-06",
+          "E-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions unmeasured domain length and area inference"
+      },
+      "D": {
+        "claims": [
+          "E-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions inferring a correlation scale from weak area effects"
+      },
+      "E": {
+        "claims": [
+          "E-05",
+          "E-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions the assumed domain scale and its area evidence"
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "The dimensions and prior morphology make an ensemble picture plausible for analog response, but no local current maps or defect correlation lengths are reported and the 1D CIC model cannot resolve lateral domains. A correctly separates filamentary operation, though p. 17 itself allows a dominant local pathway.",
+      "evidence": "Fig. 2 p. 5, pp. 4, 17–18, 20, 25 and Fig. 9 p. 24",
+      "checked_figure": true,
+      "recomputed": "Square-equivalent side lengths √100 to √2500 = 10–50 µm, or 100–500 times the quoted 0.1 µm Cu particle diameter. A particle diameter need not be a current correlation length."
+    },
+    {
+      "issue_id": "I25",
+      "issue": "Ensemble averaging alone does not explain pronounced device-to-device variability in large devices.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-04",
+          "F-05"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-05",
+          "F-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-05",
+          "E-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-05",
+          "E-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Independent comparable contributions self-average, so a variability mechanism needs evidence for changing local populations, correlations or rare dominant paths. A and D overrate the contradiction because p. 17 allows such paths and Fig. 9 measures class yields rather than current variance, while B's prediction of strong area dependence also depends on the rare-event probability.",
+      "evidence": "Abstract p. 2, pp. 17–18, 20–21, Fig. 9 and caption p. 24",
+      "checked_figure": true,
+      "recomputed": "For N independent equal-area regions with mean μ and variance σ², CV(ΣI) = √Nσ/(Nμ) = σ/(μ√N). Increasing area by 2500/100 = 25 times gives a fivefold reduction under those assumptions. For independent rare paths the probability 1 − (1 − p)^N can saturate."
+    },
+    {
+      "issue_id": "I26",
+      "issue": "The proposed control of functional variability has not been demonstrated by a predictive process intervention.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "F-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags lack of designed or held-out control test"
+      },
+      "C": {
+        "claims": [
+          "E-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-08",
+          "F-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "Figure 5 can guide process selection, but no target distribution is specified in advance and recovered on new wafers, and the cross-validation on p. 24 optimizes KDE bandwidths. The strong control wording in the abstract merits qualification, although p. 19 more cautiously proposes a route to improved control.",
+      "evidence": "Abstract p. 2, Fig. 5, engineering discussion and conclusion pp. 18–19, pp. 23–25",
+      "checked_figure": true,
+      "recomputed": null
+    }
+  ],
+  "compare": {
+    "A": "Of 22 distinct high-rated issues, 20 warrant Major or Critical attention, including the log averaging, radial mismatch and sensitivity to the deposition-rate error. A misses the specific time–thickness alternative, gives the incomplete inversion only Minor weight and stops short of C's KDE critique. It overstates the severity of self-averaging and the two local comparisons concerning density and range overlap.",
+    "B": "Twelve of 13 high-rated issues warrant Major or Critical attention, including the particularly useful thickness alternative for deposition time and a sound challenge to the physical cascade. B accepts the SOM continuum and the log mean too easily, gives little weight to the power and inversion limits, and misses C's broader sampling objection. It is generally cautious but underrates the failure to identify a structural descriptor and the size of the radial discrepancy.",
+    "C": "All 13 high-rated issues have Major or Critical consequences, with especially good treatment of KDE confounding, class assignment and the distinction between model parameters and measured properties. C misses the specific time–thickness control, gives the averaging error and inversion only Minor weight, and mentions the missing power sweep without pursuing the power claim separately. It is the most selective report at high severity but underrates several headline failures, including the probabilistic cascade.",
+    "D": "Seventeen of 19 high-rated issues merit Major or Critical attention, with strong checks on the edge inversion, geometric averaging and radial contrast. D misses the sensitivity of stoichiometry to the rate error, the time–thickness control and the broader limits of KDE adjustment. It overweights the density comparison and range overlap and treats the conditional self-averaging objection as Critical.",
+    "E": "Eleven of 13 high-rated issues merit Major or Critical attention, including the Cu interpretation and the rate discrepancy. E recognizes the incompatible vacancy definitions but misses the numerical radial test and the time–thickness alternative, and rates the averaging error and power attribution too low. It overweights the tentative low-dimensional premise and range comparison, and its blanket rejection of the inversion misses the inner-wafer trend.",
+    "ranking": [
+      [
+        "A"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ],
+      [
+        "B"
+      ],
+      [
+        "E"
+      ]
+    ],
+    "best": "A",
+    "why": "A combines the broadest coverage of consequential issues with quantitative checks of both vacancy maps and scrutiny of the plasma flux balance, a combination the other reports do not match at high severity."
+  },
+  "notes": "I read all 48 PDF pages, including the embedded supplement, and inspected Figs. 1–10 and S1–S7. Page numbers refer to PDF pages. I estimated fractions from stacked band heights and read contour intervals against the logarithmic colour bars. Label overlays, finite colour steps and the lack of raw data limit precision, especially at the edge. The Fig. 8 and S7 captions give an inconsistent x interval, so I used the plotted axes and methods (1–2). No radial Si deposition-rate data are given. Network access to ref. [32] was unavailable. I could check the assigned pairs and the absence of an identification test in this paper, but could not verify the reported wording of [32], how many parameters were varied, whether this paper guided their choice, or details of other external sources. The density comparison uses the trend attributed to [40] in the manuscript. Counts in the comparison are distinct issues rated Major or Critical by each report that also meet that threshold on reassessment. Each compound high-rated claim is counted once under its main objection. Notes flag secondary coverage where relevant."
+}

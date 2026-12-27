@@ -1,0 +1,610 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "For FM systems with m local spins in a unit cell, a one-magnon Bloch state at each k point has m components … This leads to zero magnon QGT and hence trivial quantum geometry.",
+      "location": "pp. 2-3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A one-component Bloch state has no quantum geometry."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "|u_n(k)⟩ = e^{ik·r}|ψ_n(k)⟩ is the periodic part of the nth Bloch wavefunction",
+      "location": "p. 2, after Eq. (1)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: text after Eq. (1), p. 2"
+      ],
+      "summary": "The periodic part is e^{-ik·r}ψ, not e^{ik·r}ψ."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Following Eq. (1), the magnonic QGT can be expressed in terms of the d̂(k)-vector as: g^{ij}_±(k) = ¼∂_{k_i}d̂(k) ⋅ ∂_{k_j}d̂(k)",
+      "location": "p. 3, Eqs. (3)-(4)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Eqs. (3)-(4) are the correct two-band expressions."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "for a two-band FM magnon system, the INS intensity can be written as … I(Q,ω) = C(Q) ∑_{n=±}[1 + n sin(θ_k) cos(φ_k + φ_G)] δ(ω − ω_{n,k})",
+      "location": "p. 3, Eq. (5)",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eq. (5)",
+        "C-002",
+        "C-004"
+      ],
+      "summary": "Eq. (5) follows from the stated spinors for an equivalent-sublattice two-band ferromagnet."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Significantly, J(Q) is solely determined by geometric parameters of the wavefunction and independent on material properties.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [],
+      "summary": "Given Eq. (5), the normalised difference depends only on the spinor angles."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the d̂_x(k) and d̂_y(k) can be fully determined by measuring J(k+G_1) and J(k+G_2) as long as sin(φ_{G1} − φ_{G2}) ≠ 0",
+      "location": "p. 4; Eq. (M.1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [],
+      "summary": "Eq. (M.1) is the correct inversion."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The sign of Ω^{ij}_±(k) can be determined at high-symmetry points based on symmetries (see Method).",
+      "location": "p. 4; Method 1",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Eq. (5)",
+        "paper: Method 1"
+      ],
+      "summary": "The intensities are blind to the sign of d̂z and no method for fixing it is given."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "The y-component is obtained by combining J(k + G) and J(k + G′) with G′=(0,-1,2) r.l.u.: d̂_y(k) = (1/√3) J(k + G) + (2/√3) J(k + G′)",
+      "location": "p. 7, Method 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Eq. (7-1)",
+        "paper: Eq. (M.1)",
+        "paper: Fig. 2 caption",
+        "paper: Method 2"
+      ],
+      "summary": "The printed d̂y formula has the sign opposite to Eq. (M.1) with the paper's phases."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "Following this framework, the QGT can be entirely constructed from experimental measurement without prior knowledge of microscopic magnetic interactions.",
+      "location": "p. 4; also abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04",
+        "A-06",
+        "A-07"
+      ],
+      "basis": [
+        "paper: Eqs. (3)-(7)",
+        "paper: Method 1",
+        "C-001"
+      ],
+      "summary": "Holds for the metric in a two-band ferromagnet, not for the sign of the Berry curvature."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The data presented in the manuscript are from recent INS studies of Dirac magnons in Gd.",
+      "location": "p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited works are the measurements described."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "an individual data set may predominantly resolve only one of the two branches, whereas their combination provides access to both modes over the whole momentum space",
+      "location": "p. 7, Method 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Method 2",
+        "paper: Fig. 2"
+      ],
+      "summary": "Mixing intensities from two Q needs a correction and a statement that are not given."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The corresponding spectral intensities, I_+(Q) and I_−(Q), were then obtained by integrating the intensity over the energy window of ±FWHM (~1.5 meV) about the respective peak energies.",
+      "location": "p. 7, Method 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Method 2",
+        "paper: Fig. 2"
+      ],
+      "summary": "Fixed windows cannot separate the branches near K and no treatment is stated."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Theoretically, the d̂-vector around the K point lays on the great circle … resulting in non-trivial QGT and winding number n=1. This prediction is remarkably consistent with the INS measurement shown in Fig. 2b and c.",
+      "location": "p. 5, Fig. 2b,c",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Fig. 2b,c",
+        "C-002"
+      ],
+      "summary": "The maps show a unit-length in-plane vector winding once around K."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The experimentally determined d̂(k)-vector follows d̂_x(k) = ±cos(φ) and d̂_y(k) = ±sin(φ) at L=2 (+) and L=1 (-), consistent with theoretical prediction.",
+      "location": "Fig. 2 caption, p. 12",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b,c and caption"
+      ],
+      "summary": "The plotted maps have the L=1 and L=2 signs opposite to the caption."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This L-dependent “dichroism” comes from the extra spinless glide symmetry along (H, H, 0), which further enforce d̂_y(k) = 0 and thus d̂_x(k) = ±1.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "One branch per L along (H,H) is seen and expected."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the u+(k) (blue) and u−(k) (red) modes can only be observed at even (red) and odd (blue) integer L, respectively",
+      "location": "p. 5, Fig. 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: p. 3 definitions",
+        "paper: Fig. 2a"
+      ],
+      "summary": "At even L the branch seen near Γ is the lower one, not u+."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "shows d̂_x(k) = J(k+G_1) near the Γ point with d̂_x(k)=1 at L=2 (bottom) and -1 at L=1 (top)",
+      "location": "Fig. 2d and caption, p. 12",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Eq. (7-1)",
+        "paper: p. 3",
+        "paper: Fig. 2a,d"
+      ],
+      "summary": "The signs of J in Fig. 2 are opposite to what Fig. 2a and the definitions give."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "In contrast, the Γ point features geometrically trivial d̂-vectors that is pinned to opposite ends of the Bloch sphere.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "d̂ is constant around Γ, as expected."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "For a gapless Dirac magnon, the QGT take the simple form with: g_n^{xx}(k) = [d̂_x(k)/|q|]², g_n^{yy}(k) = [d̂_y(k)/|q|]², and g_n^{xy}(k) = d̂_x(k)d̂_y(k)/|q|²",
+      "location": "p. 5; Fig. 3 caption",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eq. (3)",
+        "paper: Fig. 2b,c",
+        "paper: Fig. 3c",
+        "C-001"
+      ],
+      "summary": "Eq. (3) gives a factor 1/4 the printed formulas lack, and their xy sign disagrees with Fig. 3c."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Figure 3a-c show the experimentally determined g_+^{xx}(k), g_+^{yy}(k), and g_+^{xy}(k), respectively.",
+      "location": "p. 6, Fig. 3a-c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eq. (3)",
+        "paper: Fig. 2b,c",
+        "paper: Fig. 3a-c"
+      ],
+      "summary": "Only the angular dependence comes from data; the 1/q² law is inserted and no units or errors are given."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The g_n(k) can also be derived without the knowledge of Dirac-magnon by applying the generic derivative operations described by Eqs. (3) and (4).",
+      "location": "p. 5; Fig. 3 insets; Method 3",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3 insets",
+        "paper: Method 3"
+      ],
+      "summary": "The derivative route works on these maps; the insets lack axes and a scale."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The overall agreement between different experimental approach and numerical simulation firmly establishes our experimental protocol to measure QGT.",
+      "location": "p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "The comparison is by eye and largely tests the angular texture already assumed to be a Dirac cone."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The remarkable agreements, including the azimuthal dependence and absence of y-mirror symmetry of g_+^{ij}, firmly establish a model independent measurement of magnonic quantum geometry.",
+      "location": "Fig. 3 caption, p. 13",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 3 and caption"
+      ],
+      "summary": "The maps shown assume a model, and the mirror asymmetry is not quantified."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "we construct the magnonic QGT and reveal pronounced nontrivial quantum metric around the K point and trivial QGT near the G point",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Eq. (3)"
+      ],
+      "summary": "It follows from the measured winding and the constant texture at Γ."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Here, we establish an experimental framework for characterizing the quantum geometry of magnons",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04",
+        "A-09"
+      ],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-004",
+        "paper: p. 2"
+      ],
+      "summary": "The framework was proposed before; the new element is its application to measured data."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "To date, complete measurements have only been realized in engineered two-level quantum systems",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "An uncited work reports reconstructing the tensor in a crystalline solid."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "our method works remarkably well to massive Dirac magnon systems (see Supplementary Materials S6 and S7)",
+      "location": "p. 6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: p. 6",
+        "paper: supplement absent"
+      ],
+      "summary": "The only evidence is in supplementary sections that were not supplied."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This generic approach can hence be applied to various quantum magnets including the recently identified Dirac, Weyl, and Chern magnon materials, such as CrI3 and CoTiO3.",
+      "location": "p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Eq. (5)",
+        "C-005"
+      ],
+      "summary": "The derivation covers a narrower class than the materials named."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Our measurements thus provide direct experimental access to a quantity that lies at the heart of quantum metrology and quantum information science.",
+      "location": "p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: p. 6"
+      ],
+      "summary": "It is a property of the one-magnon spinor, not of the material's many-body state."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Gd has negligible spin-orbit coupling, the ferromagnetic Gd has spinless time-reversal and inversion symmetry, which make d̂_z(k) vanish in the whole Brillouin zone",
+      "location": "p. 5; S4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Established by the symmetry argument in the source study."
+    }
+  ]
+}

@@ -1,0 +1,874 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The doping levels were cross-verified with the electron probe microanalysis (EPMA) across different regions of the crystals. The results show a consistent doping level with EDX and homogeneous elemental distributions throughout the samples.",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5",
+        "paper: Fig. 1e",
+        "paper: Fig. 3f"
+      ],
+      "summary": "EDX maps are shown, but the EPMA cross-check and the uncertainty on x are not."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "These results indicate that the crystal structure of Rh17-xFexS15 is essentially retained upon Fe substitution, with no impurity phases formed.",
+      "location": "p. 6; Fig. 1g; Fig. S2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1g",
+        "paper: Fig. S2",
+        "paper: p. 6",
+        "C-008"
+      ],
+      "summary": "XRD shows the structure is retained but cannot exclude ppm-level magnetic phases, which are the ones that matter here."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Flat band regions near EF, highlighted along the R-X-M-R path, give rise to sharp van Hove singularities (vHs) at approximately +0.01 eV and -0.03 eV in the density of states",
+      "location": "p. 5; Figs. 1b, 1c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The calculated bands and density of states show the features described."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the experimental specific coefficient is 3 times larger than the calculated value, indicating strong electron correlations in this material",
+      "location": "p. 5; p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "The ratio is 3.2 and exceeds what the paper's own electron-phonon coupling can account for."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Our calculations reveal that the system is in a strong topological phase characterized by Z2 indices (1; 011), where v0 = 1 indicates nontrivial bulk topology.",
+      "location": "p. 5; Fig. 1d; Fig. S1",
+      "type": "model",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4 (space group Pm-3m)",
+        "paper: p. 5 (indices",
+        "paper: enforced semimetal)",
+        "C-005"
+      ],
+      "summary": "Weak indices (011) are forbidden by cubic symmetry, and a Z2 index is undefined for the enforced semimetal the paper describes."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "characterized by an enhanced Sommerfeld coefficient γ arising from the flat topological band and many-body correlations",
+      "location": "Abstract, p. 2; also pp. 5, 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "A-04",
+        "A-05"
+      ],
+      "basis": [
+        "paper: p. 2",
+        "paper: p. 5",
+        "paper: Figs. 1b-c",
+        "C-005"
+      ],
+      "summary": "The threefold enhancement holds; assigning it to a flat topological band does not follow, since DFT already includes the band and its topology is not established."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "a non-zero Rh magnetic moment only begins to emerge when a substantial Coulomb interaction U is included (U ≥ 5 eV)",
+      "location": "p. 12; Fig. S18",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. S18 shows the stated onset."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "This finding strongly supports the notion that the local magnetic moments in Rh17S15 indeed originate from strong e-e correlations.",
+      "location": "p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: p. 12",
+        "paper: Fig. S18",
+        "paper: SI text before Fig. S18",
+        "C-009"
+      ],
+      "summary": "The moment needs U near 6 eV, about twice the calculated value for a rhodium oxide; no justification is given."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The fitting yields γ = 113 mJ mol−1 K−2 for Rh17S15, consistent with previously reported values",
+      "location": "p. 8; Fig. S4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Agrees with earlier values within 8%."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "At a doping level of x = 0.67 in Rh17-xFexS15, γ reaches 312 mJ mol-1K-2",
+      "location": "Abstract, p. 2; p. 8; Figs. 2g, 2h; Fig. S14g",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. S14g (C/T falls to about 143 at 2 K)",
+        "paper: Fig. 2g",
+        "paper: SI caption of Fig. S14",
+        "C-002",
+        "C-007"
+      ],
+      "summary": "Measured C/T at 2 K is about 143, less than half of 312, which is an extrapolation from 8 to 15 K across the spin-glass transition."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "second only to the well-documented d-electron heavy-fermion material LiV2O4",
+      "location": "Abstract, p. 2; p. 8",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. S14g",
+        "paper: p. 8",
+        "C-003",
+        "C-004",
+        "C-013"
+      ],
+      "summary": "The ranking rests on 312; with the measured C/T, and on any per-ion or per-volume measure, several d-electron metals in its own references are heavier."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Fe doping results in a further enhancement of both the γ and electron effective masses.",
+      "location": "Abstract, p. 2; pp. 4, 8; Fig. 2h",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02",
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2h",
+        "paper: Figs. S7h, S10, S12, S14g",
+        "C-002",
+        "C-007"
+      ],
+      "summary": "C/T at 2 K does rise for x = 0.27 to 0.48, but the spin-glass part is not separated and the electronic share is unknown."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "At x = 0.67, m* is enhanced to 45 m0",
+      "location": "p. 8; Fig. 2h",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: p. 8",
+        "paper: Fig. 2h",
+        "paper: Fig. S4e",
+        "paper: Fig. S14g",
+        "C-001",
+        "C-010",
+        "C-012"
+      ],
+      "summary": "The mass uses the failed γ of 312 and a one-band Hall density in a multiband metal whose Hall sign changes with temperature."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "revealing a clear-cut logarithmic increase in resistivity with decreasing temperature, which is consistent with a Kondo-like scattering scenario",
+      "location": "p. 7; Fig. S7c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S7c",
+        "paper: Fig. S7d",
+        "C-002"
+      ],
+      "summary": "The upturn is real but only 1.7% over half a decade, and a square root fits the plotted data at least as well."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "However, these mechanisms are unlikely to be the dominant origin for the present upturn behavior because they are not consistent with our temperature-dependent transport data.",
+      "location": "p. 7; SI text after Fig. S7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: SI text after Fig. S7",
+        "paper: Figs. S7c, S7d",
+        "C-002"
+      ],
+      "summary": "The cited figure shows no √T test, √T fits equally well, and nonmagnetic dopants gave the same minima in earlier uncited work."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Furthermore, Magnetoresistance (MR) measurements provide additional support for this interpretation.",
+      "location": "p. 7; Fig. 2d",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 2d",
+        "paper: Fig. S12",
+        "paper: Fig. S14",
+        "paper: p. 7"
+      ],
+      "summary": "The negative MR is largest in the samples without an upturn and follows from field-aligned Fe moments."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "We therefore identify 𝑇 ∗ = 7 K as the coherence temperature for x = 0.27 sample, which is substantially lower than 𝑇 ∗ = 60 K observed in the parent compound (Fig. S4).",
+      "location": "p. 7; Figs. 2e, 2f, S3, S4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 2e",
+        "paper: Fig. S4",
+        "paper: p. 7",
+        "C-006"
+      ],
+      "summary": "A sub-2% maximum above Tf is what RKKY interactions give in dilute spin-glass alloys; no evidence specific to lattice coherence is shown."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "As x increases, λe-p decreases gradually, mirroring the suppression trend of Tc (Fig. 2c).",
+      "location": "p. 8; Fig. 2i; Eq. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 3",
+        "paper: Fig. 2i",
+        "paper: p. 8"
+      ],
+      "summary": "λ is computed from Tc, so it mirrors Tc by construction and carries no independent information."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "Notably, it is found that Rh17-xFexS15 samples with x ≤ 0.67 fall well within the unconventional superconductivity regime",
+      "location": "pp. 8-9; Fig. 2j; Eq. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: p. 6 (no superconductivity to 0.4 K for x = 0.67)",
+        "paper: Fig. 2j"
+      ],
+      "summary": "The x = 0.67 sample has no ambient-pressure Tc, so the statement as written is wrong; the remaining points rest on a one-band estimate."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "A clear hysteresis loop is seen for Rh17S15 at 300 K, with Hc = 75 Oe",
+      "location": "p. 9; Fig. 3e; Fig. S5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The loop is shown directly."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Here we report the emergence of novel ferromagnetism in the d-electron rhodium sulfide Rh17S15 superconductor",
+      "location": "Abstract, p. 2; p. 9; Figs. 3e-g",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. S4h",
+        "paper: Fig. S5",
+        "paper: Fig. 3e",
+        "paper: SI methods (99.99% elements)",
+        "C-001",
+        "C-008"
+      ],
+      "summary": "A 300 K signal is measured, but it equals 1.4 ppm of iron and was already reported in ref. 19; intrinsic ferromagnetism is not shown."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The presence of WFM is further corroborated by the magneto-optical Kerr effect (MOKE) measurements",
+      "location": "p. 9; Fig. 3g",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3g",
+        "paper: p. 9",
+        "paper: Fig. S4h"
+      ],
+      "summary": "A magnetic signal is present at the surface, but uncalibrated MOKE does not distinguish bulk ferromagnetism from surface iron."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "With increasing x, the room-temperature WFM gradually weakens and eventually disappears for x = 0.67, where the M-H curve becomes linear, typical of a paramagnetic response",
+      "location": "p. 9; Fig. 3f",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. S4h, S6h, S8c, S11c, S13c, S15c",
+        "paper: Fig. 3f",
+        "paper: p. 9"
+      ],
+      "summary": "In absolute units every doped crystal has a larger 300 K step than the parent, including x = 0.67; the fading appears only after normalisation."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "We further demonstrate that the ferromagnetism can be tuned via Fe substitution at the Rh sites",
+      "location": "Abstract, p. 2; pp. 4, 9; Figs. 3a-f",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs. 3a-f",
+        "paper: Figs. S4h, S6h, S8c, S11c, S13c, S15c",
+        "C-002"
+      ],
+      "summary": "Fe adds moments that freeze at low temperature, but the ferromagnetic signal itself varies irregularly with x and shows no control."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This observation also confirms that the WFM in Rh17S15 is intrinsic rather than arising from magnetic impurities.",
+      "location": "p. 9; also p. 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-04"
+      ],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: p. 9",
+        "paper: Figs. S4h, S6h, S8c, S15c",
+        "C-001",
+        "C-008"
+      ],
+      "summary": "The premise that the signal fades with Fe content fails, and ppm-level iron is not excluded."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "leading to a spin glass ground state",
+      "location": "Abstract, p. 2; p. 9; Figs. 3a, 3b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3a, 3b",
+        "paper: Fig. 2g",
+        "C-002"
+      ],
+      "summary": "ZFC/FC splitting and a frequency-dependent ac cusp are shown, and an independent earlier study of Fe-doped Rh17S15 agrees."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "induced by the competing ferromagnetic and antiferromagnetic exchange interactions",
+      "location": "Abstract, p. 2; p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: p. 2",
+        "paper: p. 4",
+        "C-007"
+      ],
+      "summary": "A sound general expectation for a dilute metallic spin glass, but no exchange interaction is measured."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "In distinct contrast to these triangular lattice materials, Rh17S15 possesses a highly symmetric cubic structure, disfavoring any geometric frustration.",
+      "location": "p. 12; also Abstract (\"frustration-free\")",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 12",
+        "paper: p. 5",
+        "paper: Fig. 1a",
+        "C-003"
+      ],
+      "summary": "Cubic symmetry does not exclude frustration: the pyrochlore examples the paper contrasts it with are cubic too."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "What is not evident from previous studies is whether the weak ferromagnetism and superconductivity observed in pristine Rh17S15 retain their robustness when the system is intentionally doped with certain (ferro)magnetic elements.",
+      "location": "p. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "paper: reference list, pp. 18-21",
+        "C-002"
+      ],
+      "summary": "True for the weak ferromagnetism, but a 2011 study, not cited, already reported loss of superconductivity, spin-glass freezing and a raised γ with Fe."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "the pronounced Curie-Weiss-like increase in susceptibility with decreasing temperature strongly indicates the formation of local magnetic moments in Rh17S15",
+      "location": "p. 12; Fig. S5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S5b",
+        "paper: Fig. S5c",
+        "paper: p. 12",
+        "C-001"
+      ],
+      "summary": "The small moment can also come from itinerant spin fluctuations or thermal smearing of the sharp density of states."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "For x = 0.67, no superconductivity is observed down to 0.4 K.",
+      "location": "p. 6; Fig. S14b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S14b",
+        "C-002"
+      ],
+      "summary": "The resistance curve shows no transition to 0.4 K."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "upon applying pressure, superconductivity is first suppressed; under high pressures, however, we observe the reentrant superconductivity in both pristine and Fe-doped samples",
+      "location": "Abstract, p. 2; p. 10; Figs. 4b-f, 4k; Fig. S9",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4b, 4c, 4f, 4k",
+        "paper: Fig. S9",
+        "C-001"
+      ],
+      "summary": "Resistance data show loss and return of superconductivity at x = 0.27 and onset above 85 GPa at x = 0.67; the parent result is from ref. 19."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "At higher pressures, zero-resistance superconductivity is observed, with the superconducting Tc continuously rising to 4.5 K with pressure up to 130.90 GPa.",
+      "location": "p. 10; Fig. 4f",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 4f shows zero resistance and a monotonic rise of the onset."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The bulk nature of the observed superconductivity for x = 0.67 was confirmed by its upper critical field and the characteristic I-V curves at 121.92 GPa",
+      "location": "p. 10; Figs. 4g, 4h",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 10",
+        "paper: Figs. 4g, 4h"
+      ],
+      "summary": "Upper critical field and I-V curves are transport measurements that one connected path would satisfy; no volume fraction is measured."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This value is marginally higher than the weak-coupling Pauli paramagnetic limit 1.84Tc (= 8.3 T), signifying unusual superconductivity.",
+      "location": "p. 10; Fig. 4g inset",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4g",
+        "paper: p. 10",
+        "C-017"
+      ],
+      "summary": "The excess exists only in one extrapolation from data that stop at 6 T; a standard alternative gives 7.6 T, below the limit."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "where a structural transition as the origin of … superconducting phase can be ruled out by synchrotron XRD measurements (Fig. S17)",
+      "location": "p. 10; Fig. S17",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S17",
+        "paper: p. 10",
+        "paper: Figs. 4b, 4e",
+        "C-001"
+      ],
+      "summary": "Three patterns of the parent show no new phase up to 87 GPa; no diffraction was done on the doped crystals."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Between P1 and P2, the curves switch to insulating behavior, i.e., it increases with decreasing temperature.",
+      "location": "p. 10; Figs. 4d, 4e, 4k",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4d, 4e, 4k",
+        "paper: pp. 10-11",
+        "paper: Fig. S16"
+      ],
+      "summary": "dR/dT does change sign, but R rises by at most about 15% down to 10 K, which is a poor metal and not an insulator."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "suggest that the superconductivity in this system is likely mediated by the intrinsic spin fluctuations and may thus be unconventional",
+      "location": "Abstract, p. 2; also pp. 4, 9",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-11",
+        "C-02",
+        "C-06",
+        "D-05"
+      ],
+      "basis": [
+        "paper: p. 2",
+        "paper: pp. 8-10",
+        "paper: Eq. 3 and Fig. 2i",
+        "paper: Fig. 2c",
+        "C-010",
+        "C-011"
+      ],
+      "summary": "No measurement here probes pairing or spin fluctuations; the indirect arguments fail or are neutral, and added moments suppress superconductivity."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Our results not only demonstrate the unusual magnetic states and possible heavy-fermion features in these frustration-free, d-based superconductors",
+      "location": "Abstract, p. 2; also pp. 7, 11-13",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04",
+        "B-02",
+        "B-04",
+        "B-05",
+        "B-09",
+        "C-07",
+        "C-09"
+      ],
+      "basis": [
+        "paper: p. 2",
+        "paper: p. 13",
+        "paper: Figs. 2e, 2h",
+        "paper: Fig. S14g",
+        "C-013"
+      ],
+      "summary": "A spin glass and a threefold γ enhancement in the parent hold; the doped-crystal evidence for heavy fermions does not separate electrons from spins."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Consequently, our study could set a new paradigm for investigating the interplay between strong correlation effects, topological flat states and unconventional superconductivity.",
+      "location": "p. 13",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "A-05",
+        "E-01"
+      ],
+      "depends_on": [
+        "A-05",
+        "B-02",
+        "E-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: p. 13",
+        "paper: p. 5",
+        "C-001",
+        "C-011"
+      ],
+      "summary": "The outlook joins three elements of which one is contradicted and one is not shown; no interplay is measured."
+    }
+  ]
+}

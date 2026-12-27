@@ -1,0 +1,1013 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Here we introduce Quantum Agent (QUANTA), an agentic artificial intelligence (AI) framework for autonomous quantum-materials characterization.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: p. 2 (Overview), SI 1.2 p. 2, Fig. 3 step 3"
+      ],
+      "summary": "autonomy is real but bounded, and the paper says so; its degree is unquantified."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "QUANTA combines retrieval augmentation using scientific literature, experimental protocols and prior measurements with specialized agents for experimental planning, troubleshooting, and data interpretation.",
+      "location": "Abstract; Intro p. 2; SI 1.2, 2.1, 6, 7",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the components are described in enough detail; their effect on any decision is not tested."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "A separate deterministic control layer validates instrument actions.",
+      "location": "Abstract; Overview p. 2; Methods p. 9; SI 1.2, 4.1",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the layer is described concretely, with its envelopes; its code is not available to check."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Importantly, it also enforces deterministic safety constraints learned from instrument manuals, including hard limits on allowed set points, sweep ranges and instrument actions, so that the agent cannot directly issue commands outside a predefined safe operating envelope.",
+      "location": "Overview, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: SI p. 13 (three boundaries), SI Table 3, SI Fig. 2 note"
+      ],
+      "summary": "enforcement is designed and bounded; \"learned from instrument manuals\" and \"cannot\" are broader than shown."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Throughout the whole process, human confirmation remains required for high-risk actions and physical interventions, including changes to wiring and sample connections.",
+      "location": "Overview, p. 2; Discussion p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the human steps in the demonstrations match the stated policy; no count is given."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "QUANTA can autonomously navigate measurement workflows while keeping every action bounded, interpretable and traceable.",
+      "location": "Overview, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "A-04"
+      ],
+      "basis": [
+        "paper: SI 1.2 p. 2, SI 2.3 p. 8, SI Fig. 3"
+      ],
+      "summary": "bounded and logged by design; \"interpretable\" rests on summaries, and no record is shown."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Guided by incoming data, QUANTA evaluates measurement quality, revises experimental plans and selects subsequent measurements.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "B-06",
+        "C-03",
+        "D-11"
+      ],
+      "basis": [
+        "paper: Fig. 2a, SI Fig. 4a, Fig. 4"
+      ],
+      "summary": "each capability appears in at least one documented instance; the number of instances is small."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "The main agent retains the scientific decision of what to measure next to maximize information gain, resolve ambiguity and advance the experimental objective.",
+      "location": "Overview, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: Fig. 3 step 4, Fig. 4 Q1–Q4"
+      ],
+      "summary": "sequencing is sensible and ambiguity-driven; no information-gain measure is shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The TaP sample was prepared according to Ref.34",
+      "location": "Methods, \"Sample fabrication\", p. 10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the cited work describes the preparation route; the sample's own geometry is unstated."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The 30nm Co2 MnGa sample was deposited by magnetron sputtering on MgO(001) and capped with 10 nm of sputtered MgO, followed by hall bar patterning with a lithography process.",
+      "location": "Methods, \"Sample fabrication\", p. 10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "a plain statement of method; the film is uncharacterized in the paper."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "At 300 K and zero field, a transport measurement with a 100 µA root mean square (RMS) excitation produced an overload (Fig. 2a)",
+      "location": "p. 3; Fig. 2a; SI Table 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the overload is reported identically in text, figure and SI."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "…produced an overload (Fig. 2a), indicating that the signal exceeded the selected input configuration.",
+      "location": "p. 3; Fig. 2a",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3 zero-field panel, Fig. 2a, SI p. 8"
+      ],
+      "summary": "an input-range event occurred; calling it \"the signal\" is unsupported, as the SI also says."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The repeated measurement returned 12 readable values, which were reported back to the main agent and confirmed successful recovery of the acquisition process.",
+      "location": "p. 3; Fig. 2a",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2a, SI Table 2"
+      ],
+      "summary": "readability was restored; validity of the readings is not shown."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "the 3-mA run differed from the subsequent 1-mA return by 4.157 µΩ, exceeding the 3.126 µΩ comparison threshold calculated under the recorded uncertainty criterion",
+      "location": "p. 4; Fig. 2b; SI Eqs. S3–S5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the arithmetic and the figure agree; the quantity is Y/I and the gate is a screen."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "In this way, the agent automatically selects an excitation that preserves a consistent current–voltage response and therefore supports a reliable resistance estimate.",
+      "location": "p. 4; Fig. 2b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 2b axis label, Fig. 3 zero-field panel, SI p. 7"
+      ],
+      "summary": "the gate tests the quadrature component, so \"reliable resistance estimate\" is not shown."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "This yields a signal-to-noise ratio of 6.81 below the acceptance threshold of 10, which is heuristically set by the QUANTA agent",
+      "location": "p. 4; Fig. 2c; SI Eqs. S7–S8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the number recomputes; who chose the cutoff is described inconsistently."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "QUANTA therefore retained the 1 mA setting, which provided a more reliably detectable signal.",
+      "location": "p. 4; Fig. 2c",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-08"
+      ],
+      "basis": [
+        "paper: SI Eq. S8, Fig. 3 zero-field panel"
+      ],
+      "summary": "the choice is safe, but the gate measures the quadrature offset, not the sample signal."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "The shorter setting did not reach the required precision in any of the 30 tested windows",
+      "location": "p. 4; Fig. 2d; SI Sec. 2.2 (SI p. 8)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d, SI p. 8"
+      ],
+      "summary": "true for the 18 windows at 1 s; the count of 30 includes 12 at 3 s."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "This test allows the system to balance measurement speed against data quality, selecting an acquisition time that is sufficiently long for reliable statistics without unnecessarily prolonging the experiment.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-10"
+      ],
+      "basis": [
+        "paper: SI p. 8, SI Table 2 p. 9, Fig. 2d"
+      ],
+      "summary": "the main text says a sufficiently long time was selected; Fig. 2d and the SI say no setting or time saving was qualified."
+    },
+    {
+      "id": "B-12",
+      "group": "B",
+      "text": "In the non-magnetic Weyl semimetal TaP, QUANTA qualifies measurement conditions, recovers from instrument faults and evaluates trade-offs between signal quality and acquisition time.",
+      "location": "Intro, p. 2; Fig. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "B-05",
+        "B-06",
+        "B-07",
+        "B-09",
+        "B-11"
+      ],
+      "basis": [
+        "paper: Fig. 2b–d, SI Table 2 p. 9, SI p. 7–8"
+      ],
+      "summary": "four screens were run; fault recovery, current choice and the time trade-off are narrower than stated."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The measurements reveal three immediate features (Fig. 3, right panels): a metallic temperature dependence of the zero-field resistance, a nonlinear transverse response and a strong longitudinal magnetoresistive response to magnetic field.",
+      "location": "p. 4; Fig. 3 (right panels)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the three features are visible in the raw curves and the magnetoresistance is of the published size."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The transverse response contains a substantial field-even contribution, so its curvature alone does not establish multi-carrier transport; field-symmetry and offset analysis are needed before interpreting the intrinsic Hall response.",
+      "location": "p. 4; Fig. 3 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the large field-even part is visible, and the caution drawn from it is right; its origin is unstated."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The agent therefore selects field-symmetry and offset analysis from human-defined options (step 3).",
+      "location": "p. 4; Fig. 3 step 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "the selection is shown as stated, from a short human-defined menu."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "QUANTA selects a refined field sequence (step 4) to better resolve the field-dependent response, while retaining current checks, repeat measurements and additional temperatures as alternative follow-ups if needed.",
+      "location": "p. 4; Fig. 3 step 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3 step 4, SI Sec. 3 (Co2MnGa only)"
+      ],
+      "summary": "the refined sequence and its data are not shown."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The final response therefore identifies a semimetallic, potentially multicarrier picture as a candidate",
+      "location": "p. 4; Fig. 3 step 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "a hedged candidate picture, in line with the cited literature and the data."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the apparent low-temperature upturn depends on the zero-field extraction",
+      "location": "p. 4; Fig. 3 step 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3 zero-field panel, Fig. 3 step 6"
+      ],
+      "summary": "the upturn and the extraction dependence are not shown anywhere."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "In this way, QUANTA progressively narrows an open-ended scientific question into increasingly constrained hypotheses through iterative measurement, analysis and follow-up, while operating autonomously.",
+      "location": "p. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "C-04",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3 step 6, p. 4"
+      ],
+      "summary": "the open-ended question is restated as open; no narrowing by data is shown."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Fig. 3 illustrates how QUANTA converts a scientific question into an adaptive measurement-and-analysis workflow, using our in-house transport measurements of TaP, a Weyl semimetal13, as an example.",
+      "location": "p. 4; Fig. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-04"
+      ],
+      "depends_on": [
+        "C-01",
+        "C-03",
+        "C-04",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3 steps 3–6, Methods p. 9, SI Sec. 3 (Co2MnGa only)"
+      ],
+      "summary": "the survey data are shown; the adaptive half of the workflow is shown only as quotations."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "using our in-house transport measurements of TaP, a Weyl semimetal13",
+      "location": "p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the cited work identifies TaP as a Weyl semimetal."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Co2 MnGa exhibits a large anomalous Nernst response from the thermal effects25",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the cited work reports a large ANE in Co2MnGa (bulk)."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Current sweeps over the measured range show near-quadratic scaling at both field polarities, and independent power-law fits at low and high temperatures give exponents close to two.",
+      "location": "pp. 5–6; Fig. 4 M1/A1; SI Sec. 2.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the exponents and slopes agree between figure and SI; the current range is labelled inconsistently."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The field-odd transverse component likewise follows approximately … This confirms a robust second-order response but does not identify its origin",
+      "location": "p. 6; Fig. 4 A1 (the exponent is I², typeset as a superscript)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [],
+      "summary": "the I² law is shown and its limited meaning is stated."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the imaginary component of the transverse second-harmonic voltage varies strongly and reverses sign",
+      "location": "p. 6; Fig. 4 M2/A2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the sign reversal is visible in the +1 T data; the −1 T drift check failed."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "QUANTA therefore treats the temperature dependence as evidence against the simplest transport-scaling picture, but not as sufficient for a unique microscopic assignment.",
+      "location": "pp. 6–7; Fig. 4 Q2/A4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 4 M2, M4, A4"
+      ],
+      "summary": "a fixed-coefficient V_xx² scaling is excluded by M2 and M4; no origin is assigned."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "after normalization at a common reference frequency, the spectra do not collapse onto a single curve. Instead, their shapes change substantially with temperature.",
+      "location": "p. 7; Fig. 4 D3/A3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4 D3 and A3, M2"
+      ],
+      "summary": "shape changes are plotted, but without uncertainty and strongest next to a zero crossing."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "This rules out a simple picture in which temperature merely rescales a fixed frequency response, while remaining consistent with either multiple contributions or a single process with temperature-dependent dynamics.",
+      "location": "p. 7; Fig. 4 Q3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-06"
+      ],
+      "depends_on": [
+        "D-06"
+      ],
+      "basis": [
+        "paper: Fig. 4 D3"
+      ],
+      "summary": "\"rules out\" is stronger than an uncertainty-free plot allows."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Rxx changes by only a few percent over the measured temperature range, so g and g2 vary almost identically. The resulting fit is therefore strongly ill-conditioned",
+      "location": "p. 7; Fig. 4 M4/A4 and caption",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the span and condition number reproduce."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "…retains both electronic and thermoelectric origins as plausible, leaving the microscopic attribution inconclusive.",
+      "location": "p. 7; Fig. 4 caption (p. 8) and agent conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-04",
+        "D-07",
+        "D-08"
+      ],
+      "basis": [
+        "paper: Fig. 4 caption and Q1–Q4, SI p. 8–9",
+        "C-002"
+      ],
+      "summary": "each test leaves both origins open, and a size estimate agrees."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "Each step rules out progressively simpler explanations, while the remaining evidence is still insufficient to distinguish uniquely between electronic and thermal origins.",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03",
+        "D-05",
+        "D-07",
+        "D-08"
+      ],
+      "basis": [
+        "paper: p. 6–7, Fig. 4 caption (Q1, Q4)"
+      ],
+      "summary": "\"each step\" overstates; the paper's own Q1 and Q4 rule out nothing."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "After reviewing an initial 300 K survey with 85 points per field branch, the agent revised the sampling strategy to 25 points with six repeats per point, preserving the full field span while redistributing acquisition effort toward repeated measurements.",
+      "location": "SI Sec. 3.1, p. 10; SI Fig. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the revision is shown; its benefit is not assessed."
+    },
+    {
+      "id": "D-12",
+      "group": "D",
+      "text": "With the reference resistor connected by a human operator, a comparable response was observed using the 20-µA current-source range. Repeating the test with the narrower 2-µA range reduced the observed variation to within the displayed ±1% comparison margin.",
+      "location": "SI Sec. 3.2, p. 10; SI Fig. 5c–d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "the resistor shows the same 4 % shift on the same source range."
+    },
+    {
+      "id": "D-13",
+      "group": "D",
+      "text": "The resulting evidence supported retaining 100 nA excitation, whereas 200 nA was not qualified for subsequent measurements.",
+      "location": "SI Sec. 3.2, p. 10; SI Fig. 5e",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-12"
+      ],
+      "basis": [
+        "paper: SI Fig. 5e"
+      ],
+      "summary": "200 nA lies inside the displayed ±1 % margin on the 2 µA range."
+    },
+    {
+      "id": "D-14",
+      "group": "D",
+      "text": "In magnetic topological material Co2 MnGa, it adapts field-sweep protocols, investigates unexpected responses through reference measurements and examines nonlinear Hall signals without assuming their microscopic origin.",
+      "location": "Intro, p. 2; Fig. 4; SI Sec. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-09",
+        "D-11",
+        "D-12"
+      ],
+      "basis": [
+        "paper: SI Figs 4–5, Fig. 4"
+      ],
+      "summary": "the three activities are documented for one device, with human steps marked."
+    },
+    {
+      "id": "D-15",
+      "group": "D",
+      "text": "QUANTA therefore carries this uncertainty into its final conclusion and identifies the additional controls needed for a more definitive assignment.",
+      "location": "p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-09"
+      ],
+      "basis": [
+        "paper: p. 7, Fig. 4 A4"
+      ],
+      "summary": "the controls are asserted and not listed."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "These results establish QUANTA as a generalizable framework",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "B-12",
+        "C-08",
+        "D-14",
+        "E-06"
+      ],
+      "basis": [
+        "paper: SI Sec. 6 p. 13, SI Sec. 7.1 p. 16, Methods p. 10"
+      ],
+      "summary": "the paper's own leakage audit says the two cases cannot show generalization."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "…for evidence-driven, safeguarded and closed-loop quantum-materials characterization.",
+      "location": "Abstract (the end of the final sentence)",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-03",
+        "A-04",
+        "A-07"
+      ],
+      "basis": [
+        "paper: Fig. 1, SI 1.2, Figs 2–4"
+      ],
+      "summary": "the three properties are shown for this platform, with limits stated in the SI."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "These demonstrations show how agentic AI can advance quantum-materials characterization beyond predefined measurement routines, combining scientific reasoning, evidence-guided adaptive measurements and safeguarded experimental control to enable more systematic exploration of complex quantum phenomena.",
+      "location": "Intro, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "B-12",
+        "C-08",
+        "D-14"
+      ],
+      "basis": [
+        "paper: Methods p. 10, Figs 2–4"
+      ],
+      "summary": "adaptive behaviour is shown; an advance over predefined routines is not measured."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This combination of agentic reasoning, automated experimentation and safeguarded control extends self-driving laboratory concepts17, 20, 26 toward open-ended scientific reasoning",
+      "location": "Discussion, p. 7 (pointing to SI Sec. 4)",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "E-03"
+      ],
+      "basis": [
+        "paper: SI Sec. 4, Fig. 3 step 3"
+      ],
+      "summary": "the extension to an LLM coordinator is real; \"open-ended\" and the SI pointer are not borne out."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "A quantitative comparison defines the same starting information, sample access and stopping criterion for agent-guided and human-operated campaigns.",
+      "location": "Methods, \"Evaluation of autonomous decisions\", p. 10",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods p. 10, SI Sec. 6 p. 13"
+      ],
+      "summary": "the paragraph describes a comparison for which no result is given."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Case-insensitive path-name matching finds 52 TaP sequences and 8 Co2 MnGa sequences (Supplementary Fig. 7c).",
+      "location": "SI Sec. 6, p. 13; SI Fig. 7 (p. 16)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "figure and text agree, and the sum of the contributor counts is 333."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The same architecture of QUANTA could extend far beyond PPMS-based transport.",
+      "location": "Discussion, p. 7",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7, SI Sec. 1"
+      ],
+      "summary": "a labelled prospect with no evidence offered."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "The recorded usage totaled approximately 2.75 billion tokens, of which 97.5% were cached input, 2.3% uncached input and 0.2% output.",
+      "location": "SI Sec. 7.2, p. 16; SI Fig. 8 (p. 17)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Fig. 8, SI p. 16"
+      ],
+      "summary": "the shares are right; the total should read about 2.82 billion, not 2.75."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "Quantum materials exhibit diverse electronic and functional phenomena, but their characterization requires extensive experimental expertise, iterative decision-making and accumulated laboratory knowledge that is difficult to document and transfer.",
+      "location": "Abstract; Intro p. 1",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "a reasonable framing, backed by the examples given."
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We introduce STEM-Bank-26, a 929 GB open dataset of 37,921 STEM images",
+      "location": "Abstract; Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3",
+        "paper: Table 1",
+        "paper: Fig. 2b"
+      ],
+      "summary": "The count agrees across text, Table 1 and Fig. 2b; size is stated only, and some files may not be micrographs."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "spans 1,095 material samples across 1,499 sessions",
+      "location": "Abstract; Sec. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: A.3",
+        "paper: A.4",
+        "paper: Sec. 3"
+      ],
+      "summary": "The counts are pipeline output from file and folder names; sample identity is never audited and the example shows a group folder as sample."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "includes energy-dispersive spectroscopy (EDS) or electron-energy loss spectroscopy (EELS) data for 65.5% of sessions",
+      "location": "Abstract; Table 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table 3"
+      ],
+      "summary": "Table 3 recomputes: (341+161+480)/1499 = 65.5%."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The dataset is comprised of 37,921 STEM images, 4,996 EDS spectrum images and 7,707 EELS spectrum images",
+      "location": "Sec. 3; Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2",
+        "paper: Table 1",
+        "paper: Table 2",
+        "paper: Fig. 2f"
+      ],
+      "summary": "Consistent if cubes are counted; Table 2's roughly 6,940 acquisitions are a different unit, and the mapping is not stated."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The full dataset and codebase is available at https://huggingface.co/buckets/ghollyer/STEM-Bank-26 and at the Materials Data Facility",
+      "location": "Sec. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5"
+      ],
+      "summary": "Neither host nor the code repository could be opened; no DOI or record identifier is given."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "provide tools for building similar datasets from archival data",
+      "location": "Abstract; Sec. 1; Sec. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5",
+        "paper: A.3"
+      ],
+      "summary": "The scripts were not opened; the paper gives a flow chart for sessions but no code-level description of trajectory building."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Files retain the metadata available at time of acquisition including stage position, timestamp, magnification, dwell time, camera length, calibrated intensity and spectroscopy parameters.",
+      "location": "Sec. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: A.4",
+        "paper: Sec. 3"
+      ],
+      "summary": "The only example entry, an ADF image, has empty dwell time and camera length; magnification appears only as formatted text."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "40 randomly sampled ADF-STEM images",
+      "location": "Fig. A.1 caption, p.8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. A.1"
+      ],
+      "summary": "The panel contains a frequency-domain pattern, a blank frame and an aborted scan, which are not ADF-STEM images of a specimen."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "STEM images are predominantly of dimension 1024x1024 (90.8%) with 512x512 (6.1%) and 2048x2048 (0.97%)",
+      "location": "Sec. 3, p.4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. A.1"
+      ],
+      "summary": "No distribution is shown, and the 40 random images have 22.5% at 512x512."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "63.9% of spectrum images contain between 10^3 and 10^4 pixels.",
+      "location": "Sec. 3, p.4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "The share reproduces from Fig. 2d, but its population is about 7,070, not the 12,703 spectrum images."
+    },
+    {
+      "id": "A-11",
+      "group": "A",
+      "text": "For all SI, a survey STEM image used to specify the collection area is saved.",
+      "location": "Sec. 3, p.4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3"
+      ],
+      "summary": "Stated without a count; the files were not accessible."
+    },
+    {
+      "id": "A-12",
+      "group": "A",
+      "text": "Building databases for the full 929 GB dataset took approximately 45 minutes on a consumer laptop.",
+      "location": "Sec. 3, p.5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3"
+      ],
+      "summary": "Run time with no hardware description; code not run."
+    },
+    {
+      "id": "A-13",
+      "group": "A",
+      "text": "a large dataset of STEM images and spectra collected on an aberration-corrected analytical STEM over a period of five years",
+      "location": "Sec. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Sec. 2 names one NEOARM; example dates run from 2019 to 2024."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Sessions are determined based on unique sample-day pairs.",
+      "location": "Sec. 2, p.3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The rule is stated and drawn out in Fig. A.3."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We extract microscope control trajectories by comparing metadata between sequential images",
+      "location": "Abstract; Sec. 2; Sec. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. 2",
+        "paper: Table 2",
+        "paper: Fig. 2e"
+      ],
+      "summary": "The procedure and thresholds are stated and trajectory statistics are shown."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "A set of 100 randomly chosen samples with 214 inferred element labels was audited and the element label F1 score was calculated at 93.3%",
+      "location": "Sec. 3; Table A.1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table A.1"
+      ],
+      "summary": "The element-level numbers are reproduced by integer counts 203/214 and 203/221."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Recall, precision and F1 scores were computed at both the element label and sample level.",
+      "location": "Appendix A.2, p.9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Table A.1"
+      ],
+      "summary": "Sample-level F1 89.7% lies below both precision 93.3% and recall 94.1%, and no definition is given."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Images per session 1499 0 27.85 13 516",
+      "location": "Table 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2",
+        "paper: Sec. 3",
+        "paper: Fig. 2b"
+      ],
+      "summary": "27.85 x 1499 = 41,747 images against 37,921 stated; survey images, excluded from the total, may explain it."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "39.43% of sessions having <10 images, 57.57% between 10 and 100 images and 3.00% having >100 images",
+      "location": "Sec. 3, p.4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The shares correspond to 591, 863 and 45 sessions, which sum to 1,499."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "their contribution to the dataset is minor with just 80 such sessions (5.34%)",
+      "location": "Sec. 3, p.4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "80/1499 = 5.34%."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Transitions per trajectory 3191 0 13.12 6 515",
+      "location": "Table 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2",
+        "paper: Fig. 2e"
+      ],
+      "summary": "Fig. 2e is compatible, but the node total implied (45,057) is about 190 above images plus SI acquisitions."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "The dataset is predominantly comprised of heterogeneous catalyst and lithium ion battery samples",
+      "location": "Sec. 3, p.4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. A.2"
+      ],
+      "summary": "Element counts suit catalysts, but no count by application is given."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "trajectories are \"snapshots\" of microscope state and do not capture the live search scans or full operator inputs between them",
+      "location": "Sec. 3, p.4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from using only saved files."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "lens parameters for the microscope and aberration corrector are not present in metadata from this period",
+      "location": "Sec. 3, p.4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The example entry has empty lens, focus and stigmator fields."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "These trajectories contain the context for choosing to acquire an SI in a particular area and the settings used for acquisition.",
+      "location": "Sec. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. 3 limitations",
+        "paper: A.4"
+      ],
+      "summary": "Trajectories hold only saved frames and incomplete settings; no test shows SI choices can be predicted from them."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "reconstructing partial trajectories from these datasets is the only feasible way of building a large trajectory corpus in the near term",
+      "location": "Sec. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1"
+      ],
+      "summary": "Cost of instrument time is given as the reason; other routes are not examined."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Metadata analysis shows wide coverage of samples, elements, magnification, session length and target energy-loss.",
+      "location": "Sec. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 2 and Fig. A.2 show broad ranges, with catalyst elements dominating."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "EDS and EELS data are used to map copper and platinum morphology, analyze the oxidation state of copper and estimate the elemental composition.",
+      "location": "Fig. 1 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1"
+      ],
+      "summary": "Maps are shown, but no oxidation-state analysis or composition estimate; the orbital graphic is not data."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "To our knowledge, this is the largest openly available dataset that integrates experimental STEM, EDS and EELS data across a broad distribution of samples and sessions.",
+      "location": "Abstract; Sec. 1.1; Sec. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-04",
+        "A-05"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "C-001",
+        "C-002",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "The compared sets lack combined modalities and a search here found no larger one; openness itself was not checked."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Despite its utility, few datasets spanning multiple years of data have been published.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "paper: Sec. 1"
+      ],
+      "summary": "A cited study shows most microscope images go unpublished; it does not count multi-year datasets."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "These collections demonstrate the utility of large-scale experimental microscopy data for machine learning but do not contain spectroscopic data.",
+      "location": "Sec. 1.1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The three source papers describe image data only."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Comparable session/sample/trajectory counts for these datasets cannot be calculated due to their partial metadata.",
+      "location": "Sec. 1.1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Channing et al. report more than 130 material samples, so a sample count does exist for one set."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "For EDS and EELS the number of spectrum images and unique samples exceeds that of current public databases but has a narrower elemental coverage",
+      "location": "Sec. 3, p.4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "C-004",
+        "paper: Sec. 3",
+        "paper: Fig. A.2"
+      ],
+      "summary": "Spectrum numbers exceed EELSDB; unique samples per modality and spectral element coverage are not reported, and no EDS database is cited."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Existing automation efforts have focused on purpose-trained models for a specific task or are confined to text-only assistants rather than creating generalist models with vision capabilities",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The cited TEM Agent is an instrument-controlling LLM framework that did try image input, so 'text-only assistants' describes it poorly."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Several recent commentaries have identified a tendency to only publish small subsets of collected microscopy data",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Ivanova et al.'s abstract reports just over 2% of images published."
+    }
+  ]
+}

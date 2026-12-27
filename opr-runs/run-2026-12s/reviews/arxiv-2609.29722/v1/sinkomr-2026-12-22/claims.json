@@ -1,0 +1,741 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The interaction strength g between the cavity mode and the waveguide mode is then extracted directly from the frequency splitting at this anticrossing point",
+      "location": "Sec. II.C, Eq. (1)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.B and II.C",
+        "paper: Eq. (1)",
+        "paper: App. C"
+      ],
+      "summary": "The splitting is valid for an 11a supercell but scales with its length, and no convergence test is shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The largest cavity (L2) supports 23 localized modes, while the L1 and L0 designs support 14 and 7 modes, respectively.",
+      "location": "Sec. III.A",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "Fig. 2(a) lists 13 L1 frequencies, not 14."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The effective masses range from approximately 17 to 169 fg, with zero-point motion amplitudes reaching approximately 13 fm.",
+      "location": "App. B; Sec. III.A",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table III, App. B"
+      ],
+      "summary": "Table III follows from Eq. (B2) on spot checks."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The SS branch exhibits the steepest dispersion for large wavenumbers (k approaching π/a), corresponding to the highest group velocity, which reaches approximately 4.5 km/s",
+      "location": "Sec. III.A, Fig. 2(c)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(c)"
+      ],
+      "summary": "Fig. 2(c) shows the quoted maximum."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The values span two orders of magnitude, ranging from below 0.05 MHz to several MHz.",
+      "location": "Sec. III.B",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "Table I spans 0.042 to 7.702 MHz."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The ratio 2gAA/2gAS therefore closely follows the ratio ηAA/ηAS.",
+      "location": "Sec. III.B",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "The two ratios are 2.03 and 1.94."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the group velocities and Bloch wavenumbers are comparable in this case",
+      "location": "Sec. III.B",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "The two crossings differ by 34% in group velocity and 70% in wavenumber."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The ASA mode lies at the edge of the phononic band gap and is therefore strongly delocalized",
+      "location": "Sec. III.B",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 10(g)",
+        "paper: Table III",
+        "paper: App. B"
+      ],
+      "summary": "ASA is delocalized, but the exclusion rule is not stated and two other modes are also called broadly distributed."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "exhibit strong linear correlations, with Pearson correlation coefficients of 0.93 and 0.99, respectively.",
+      "location": "Sec. III.B, Fig. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-03",
+        "B-04"
+      ],
+      "basis": [
+        "paper: Table I",
+        "paper: Table III",
+        "paper: Fig. 4"
+      ],
+      "summary": "The quoted coefficients reproduce only for 13 of 16 anticrossings; with all 16, r is 0.11, and the prefactor varies 6–18 times within a panel."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "We show that the coupling strength is primarily governed by the spatial overlap between the displacement fields of the corresponding isolated cavity and waveguide modes.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Table I",
+        "paper: Sec. III.B",
+        "paper: Fig. 4"
+      ],
+      "summary": "Raw overlap correlates only after an ad hoc rescaling and an exclusion, and for one cavity at one separation."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "increases the corresponding ratio to (η/√vg)AA/(η/√vg)AS = 2.86, bringing it closer to the observed coupling ratio of 3.06.",
+      "location": "Sec. III.C",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "2.48 × sqrt(2867/2153) = 2.86."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Deviations from this leading-order behavior are associated with ... variations in waveguide group velocity",
+      "location": "Abstract; Secs. III.C, V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "B-06"
+      ],
+      "basis": [
+        "paper: Table I",
+        "paper: Sec. III.C",
+        "paper: Eq. (7)"
+      ],
+      "summary": "The velocity factor helps one pair and worsens another, and a discrete splitting does not depend on the slope at first order."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the Bloch wavelength is much larger than the separation between the two successive islands (λB = 2π/k ≈ 32a), so that their Bloch phases remain nearly identical.",
+      "location": "Sec. III.C",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I",
+        "paper: Fig. 1(c)"
+      ],
+      "summary": "2/0.063 = 31.7 lattice constants."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the much shorter Bloch wavelength λB ≈ 3.5a produces a rapid phase variation and a nearly π-phase shift between the two islands in adjacent periods.",
+      "location": "Sec. III.C",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I (k = 0.579 π/a)",
+        "paper: Fig. 1(c)"
+      ],
+      "summary": "The phase step between islands one period apart is 104°, not nearly 180°."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The different Bloch-phase structure may therefore contribute to the significantly weaker coupling observed at the larger wavevector.",
+      "location": "Sec. III.C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "B-06"
+      ],
+      "basis": [
+        "paper: Sec. III.C",
+        "paper: Table I",
+        "paper: Eqs. (2), (6)"
+      ],
+      "summary": "The phase is already inside η, no test isolates it, and the phase figure quoted is wrong."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the two branches progressively exchange their spatial mode profiles, directly demonstrating the hybridization of the waveguide modes.",
+      "location": "Sec. III.C, Fig. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5(b) shows the exchange across the AS anticrossing."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "intrinsic waveguide hybridization constitutes a distinct secondary mechanism that breaks the simple overlap scaling.",
+      "location": "Sec. III.C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "B-06"
+      ],
+      "basis": [
+        "paper: Table I (ASS rows)",
+        "paper: Fig. 5"
+      ],
+      "summary": "Hybridization is shown; that it causes the ASS–AS mismatch is inferred from two points."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the observed dependence is well described by single-exponential fits of the form 2g(d) = A exp(−d/(aλ))",
+      "location": "Sec. III.D, Fig. 6(a)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 6(a)",
+        "paper: Table II"
+      ],
+      "summary": "The AAS point at M3 lies about 70 times above its fit; ASA and AAA miss by about 4 and 2.4."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The extracted parameters A and λ show an overall inverse tendency.",
+      "location": "Sec. III.D, Fig. 6(b); Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table II",
+        "paper: Fig. 6(b)",
+        "paper: Table I"
+      ],
+      "summary": "A is the extrapolation to d = 0, so it is fixed by λ and the M1 value; the tendency is largely that identity."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "multimode hybridization generally prevents the reliable extraction of individual coupling strengths from isolated avoided crossings.",
+      "location": "Sec. V; Sec. III.E",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7(a)"
+      ],
+      "summary": "Fig. 7(a) shows overlapping crossings."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "allowing reliable extraction of the coupling strength 2g ≈ 22 MHz. This value is substantially larger than the coupling extracted for the ASA mode of the smaller L0 cavity.",
+      "location": "Sec. III.E",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 7(b)",
+        "paper: Table I"
+      ],
+      "summary": "22.05 MHz exceeds the L0 ASA values of 0.9–1.8 MHz."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "These parameters yield phononic band gaps of approximately 361–605 MHz and 338–406 MHz for modes symmetric and antisymmetric with respect to σz",
+      "location": "Sec. IV",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8(a)"
+      ],
+      "summary": "Fig. 8(a) shows a guided-mode window consistent with the common gap."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Since such a response is not observed experimentally, the contribution of AS modes is strongly suppressed.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Fig. 8(c)",
+        "C-001"
+      ],
+      "summary": "Symmetry supports weak AS coupling at mid-plane; the absent response is asserted without a line-shape analysis."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the excitation predominantly addresses modes whose second symmetry label is S",
+      "location": "Sec. IV",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "Mirror symmetry of the drive supports it."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "observing a clear resonance in the spectral broadening of the photoluminescence emission from an embedded quantum dot",
+      "location": "Abstract; Sec. IV, Fig. 8(c,d)",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8(c,d)"
+      ],
+      "summary": "The peak near 397.7 MHz is clear in both the raw map and the extracted width."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The resulting resonance curve yields a mechanical quality factor of Q = 620",
+      "location": "Sec. IV, Fig. 8(d)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 8(d)",
+        "paper: App. E",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "620 is the width of the measured response, not an established mechanical Q."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "consistent with literature values for similar GaAs phononic structures",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05"
+      ],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The cited work reports loaded Q of 600–1474 and up to 4200 in thicker membranes at room temperature."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "These control measurements confirm the suppression of mechanical-wave propagation through the surrounding PhC within the band gap",
+      "location": "Sec. IV; App. F, Fig. 12(c)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12(c)"
+      ],
+      "summary": "The PhC map shows modulation below the gap and none inside it."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "In the frequency regions corresponding to the PhC bands, no pronounced waveguide-related QD modulations are observed.",
+      "location": "App. F",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12(c,d)",
+        "paper: App. F"
+      ],
+      "summary": "Modulation below the gap is strong at the waveguide point; it is at most not specific to the waveguide, since the PhC point shows it too."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "The linewidth-broadening features observed within the band gap occur in the frequency range supported by the SS guided mode and are therefore attributed to the waveguide response.",
+      "location": "App. F",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 12(b,d)",
+        "C-001"
+      ],
+      "summary": "The features fall in the SS range and other branches are suppressed by symmetry."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "we provide experimental evidence for cavity–waveguide coupling in a GaAs phononic crystal membrane",
+      "location": "Abstract; Secs. IV, V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04",
+        "E-07",
+        "E-09"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Fig. 8",
+        "paper: Fig. 12",
+        "C-002"
+      ],
+      "summary": "A cavity resonance is seen, consistent with excitation through the waveguide, but no measurement depends on the coupling."
+    },
+    {
+      "id": "E-11",
+      "group": "E",
+      "text": "Among the cavity modes, the SSS mode is the only one located in the vicinity of the experimentally observed resonance at 398 MHz.",
+      "location": "Sec. IV",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "paper: Fig. 9",
+        "paper: Fig. 2(a)",
+        "C-002"
+      ],
+      "summary": "No mode list for the fabricated design is given."
+    },
+    {
+      "id": "E-12",
+      "group": "E",
+      "text": "The observed resonance at approximately 398 MHz is in good agreement with the corresponding cavity resonance near 395 MHz predicted by finite-element simulations.",
+      "location": "Abstract; Secs. IV, V",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-11"
+      ],
+      "depends_on": [
+        "E-04",
+        "E-11"
+      ],
+      "basis": [
+        "paper: Fig. 8(d)",
+        "paper: Fig. 9",
+        "paper: Sec. IV"
+      ],
+      "summary": "The frequencies differ by 0.8%, but without a mode list or uncertainty the closeness does not identify the mode."
+    },
+    {
+      "id": "E-13",
+      "group": "E",
+      "text": "the experimentally observed response is expected to be dominated by the SS branch.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 9",
+        "paper: Sec. IV"
+      ],
+      "summary": "SS has the larger splitting and SA is weakly driven."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Our results identify spatial mode overlap as a leading-order design parameter for cavity-waveguide coupling and provide practical guidelines",
+      "location": "Abstract; Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 6",
+        "paper: Sec. V"
+      ],
+      "summary": "Overlap is a qualitative guide for the simulated L0 design; predictive use is not shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "two complementary strategies for obtaining well-defined cavity–waveguide coupling: reducing the number of available waveguide modes ... or reducing the interaction strength by increasing the cavity–waveguide separation.",
+      "location": "Sec. V",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Figs. 6, 7"
+      ],
+      "summary": "Fewer waveguide modes and larger separation both reduce overlapping crossings."
+    }
+  ]
+}

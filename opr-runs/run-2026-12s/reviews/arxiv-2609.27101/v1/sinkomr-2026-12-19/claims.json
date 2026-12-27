@@ -1,0 +1,570 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The Co film, with a thickness of 60 nm and lateral dimensions of 4 × 4 mm2, was deposited by DC magnetron sputtering at a substrate temperature of 600 K under a base pressure of 3 × 10-7 Torr.",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Ordinary deposition conditions, stated; nothing in the paper contradicts them."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The delay line length was 4.2 mm, with the Co film positioned at its center and separated from the nearest IDTs by approximately 1 mm",
+      "location": "p. 3 (Fig. 1a labels 4.2 mm)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: p. 3 (4 × 4 mm²",
+        "paper: 4.2 mm, 1 mm), Fig. 1a"
+      ],
+      "summary": "Film size, 4.2 mm line length and 1 mm gaps cannot all be true (6 mm needed)."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "resulting in an effective surface acoustic wavelength of λSAW = 16 μm, determined by λ SAW = 2(w+g)",
+      "location": "p. 3; Fig. 1b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b, p. 3",
+        "C-001"
+      ],
+      "summary": "Harmonics at n × 0.3205 GHz imply 5.1 km/s at λ = 16 μm, against about 3.9 km/s for Rayleigh waves on this cut."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The experiments were performed using a 128° Y-cut, X-propagating LiNbO3 substrate, chosen because of its high electromechanical coupling coefficient, low acoustic attenuation, and excellent efficiency for generating Rayleigh-type surface acoustic waves.",
+      "location": "p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A conventional Rayleigh-wave substrate, used the same way in the opened prior work C-001."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "A temporal gate centered at 145 ns with a width of 45 ns was employed to suppress unwanted electromagnetic crosstalk and isolate the acoustic signal propagating through the delay line.",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03"
+      ],
+      "basis": [
+        "paper: p. 3 (gate, delay line), Fig. 1b",
+        "C-001"
+      ],
+      "summary": "A gate at 145 ± 22 ns cannot contain an acoustic pulse that needs 0.43-1.07 μs for the stated geometry."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the differential transmission map shown in Fig. 3(c) was obtained by subtracting the linear transmission coefficients measured for the reference substrate from those measured for the Co/LiNbO₃ bilayer.",
+      "location": "p. 7; Fig. 3c",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: p. 6-7, Figs. 1b, 3a-c, 4"
+      ],
+      "summary": "Subtraction in linear units is described, but ΔS21 in dB is undefined and its peak differs between figures (1.8 vs 3.8 dB)."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "A single, well-defined resonance peak is observed, indicating a homogeneous magnetic response with negligible evidence of secondary resonance modes.",
+      "location": "p. 4; Fig. 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "One noisy dip at one frequency is shown; \"homogeneous magnetic response\" with \"negligible evidence of secondary resonance modes\" is not tested at that resolution."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the gyromagnetic ratio was fixed at γ = 2.8 GHz/kOe, yielding an effective magnetization of 4πM eff = 6900 G [27-30]",
+      "location": "p. 5; Fig. 2b caption",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b, p. 5",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The curve reproduces the five plotted points, but the parameter values have no uncertainties and cite sources that do not measure Co."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The excellent agreement between the experimental data and the theoretical fit confirms that the measured resonance corresponds to the uniform precessional mode of the Co film.",
+      "location": "p. 5; Fig. 2b",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Consistent with a Kittel mode, but \"confirms that the measured resonance corresponds to the uniform precessional mode\" is stronger than five points allow."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The relatively narrow linewidth further confirms the good structural and magnetic quality of the sputtered Co film",
+      "location": "p. 4-5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "\"Narrow\" and \"good quality\" are asserted with no number or comparison; Fig. 2a's width is about 120 Oe."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The Kittel dispersion constitutes the fundamental reference for the remainder of this work because it establishes the magnetic-field values at which the propagating surface acoustic waves are expected to resonantly excite magnetization dynamics.",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [],
+      "summary": "Kittel field is measured at 3.5 GHz but extrapolated below it to the 7th and 9th harmonics."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "A pronounced magnetic-field-dependent modulation is observed near the resonance frequency",
+      "location": "p. 6; Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 3a shows a localised rise on the ridge near the resonance condition."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "In contrast to the Co/LiNbO3 bilayer, no measurable magnetic-field dependence is observed over the investigated frequency range.",
+      "location": "p. 6; Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 3b is flat in field and frequency over the window shown."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "A highly localized enhancement of the transmitted acoustic signal appears only within a narrow magnetic-field and frequency window centered at the ferromagnetic resonance condition.",
+      "location": "p. 7; Fig. 3c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "A-06"
+      ],
+      "basis": [],
+      "summary": "A localised 3-4 dB rise is shown in one device; frequency localisation and the acoustic origin are not."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "For the seventh harmonic, the differential transmission remains essentially constant throughout the investigated magnetic-field range. ... A similar behavior is observed for the ninth harmonic",
+      "location": "p. 8; Fig. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [],
+      "summary": "Fig. 4 shows flat ΔS21 for both lower harmonics within their windows."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the eleventh harmonic displays a pronounced and highly localized transmission enhancement centered at the magnetic field predicted by the Kittel dispersion.",
+      "location": "p. 8; Fig. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06",
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Peak position 220 ± 3 Oe matches the computed 222 ± 2 Oe; the width and mechanism are treated in D."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Surface acoustic waves (SAWs) generated in a 128° Y-cut LiNbO3 delay-line device resonantly excite magnetization dynamics in an adjacent Co film through magnetoelastic coupling.",
+      "location": "Abstract; p. 6-7, 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "C-03",
+        "C-05"
+      ],
+      "basis": [
+        "paper: pp. 3, 7-9, Figs. 2a, 3, 4",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The feature is compatible with SAW-driven FMR at one frequency, but no direct sign of magnetoelastic driving is shown and it is 10 times narrower than the film's FMR."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The enhancement of the transmitted acoustic signal occurs exclusively when the SAW frequency satisfies the ferromagnetic resonance (FMR) condition predicted by the Kittel dispersion",
+      "location": "Abstract; p. 6-9; Figs. 3c, 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "C-03",
+        "C-04",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Figs. 1b, 3c, 4, p. 5 (parameters)"
+      ],
+      "summary": "The peak is at the Kittel field at one frequency only; the two other harmonics show none, and \"exclusively\" is untested."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "providing a direct experimental fingerprint of resonant magnon–phonon coupling",
+      "location": "Abstract; p. 7, 10",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03",
+        "C-05",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2a, Fig. 4",
+        "C-001"
+      ],
+      "summary": "Only a one-frequency position coincidence (about 5% chance level) holds; the feature is 10 times narrower than the FMR line."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "A systematic comparison between the Co/LiNbO3 bilayer and the bare LiNbO3 substrate demonstrates that the observed transmission enhancement originates solely from the dynamic interaction between propagating phonons and coherent magnetization precession.",
+      "location": "Abstract; p. 7, 10; Fig. 3",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "A-06",
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3a-b, p. 6-7"
+      ],
+      "summary": "The bare control shows the feature needs the Co-covered device; \"solely\" needs a Co-present control."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "measurements performed at different SAW harmonics reveal that only the harmonic satisfying the FMR condition produces a measurable enhancement, confirming the frequency-selective nature of the phenomenon.",
+      "location": "Abstract; p. 8-9; Fig. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "C-04",
+        "C-05",
+        "D-06"
+      ],
+      "basis": [
+        "paper: Fig. 4 (windows, arrows), Fig. 1b, p. 5 (parameters), p. 9"
+      ],
+      "summary": "The 7th and 9th harmonics also meet the paper's Kittel condition inside the scanned window and show no peak."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Within the experimentally accessible magnetic-field window, only the eleventh harmonic intersects the resonance curve, whereas the lower-order harmonics remain outside the resonance condition.",
+      "location": "p. 9; Fig. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-05"
+      ],
+      "basis": [
+        "paper: p. 5 (formula and parameters), Fig. 1b, Fig. 2b (curve), Fig. 4"
+      ],
+      "summary": "The formula on p. 5 gives 92, 150 and 222 Oe, all inside the plotted windows."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "These findings establish an efficient mechanism for transferring energy from magnons to propagating phonons",
+      "location": "Abstract; p. 10",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Abstract versus pp. 6-9 (only ΔS21 is measured)",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Only an S21 difference is measured; no energy-transfer or efficiency measurement or model supports \"an efficient mechanism for transferring energy\"."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "The comparison between Figs. 3(a) and 3(b) therefore demonstrates that the observed transmission enhancement cannot be attributed to instrumental artifacts, electromagnetic crosstalk, or intrinsic properties of the LiNbO₃ substrate.",
+      "location": "p. 7; Fig. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 3, p. 3, 7",
+        "C-002"
+      ],
+      "summary": "A film-free control cannot exclude crosstalk or direct coupling mediated by the Co."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We report the first experimental observation of resonantly enhanced propagating phonon transport induced by magnon pumping in a ferromagnetic/piezoelectric bilayer.",
+      "location": "Abstract; p. 2",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-07"
+      ],
+      "basis": [
+        "C-001",
+        "paper: p. 2, reference [12]"
+      ],
+      "summary": "Reference [12] already reports increased SAW transmission near FMR in Ni/LiNbO3."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "direct experimental evidence demonstrating resonantly enhanced transport of propagating phonons mediated by magnetization dynamics remains elusive. In particular, the influence of SAW-driven ferromagnetic resonance on coherent phonon transport in ferromagnetic/piezoelectric heterostructures has not yet been experimentally established.",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002",
+        "paper: p. 1-2"
+      ],
+      "summary": "C-001, C-002, C-003 (in the paper's list) study how SAW-driven FMR changes SAW transmission."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "This capability introduces a new paradigm for manipulating phononic energy flow through magnetization dynamics",
+      "location": "p. 10",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-07",
+        "E-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-07",
+        "E-01"
+      ],
+      "basis": [
+        "paper: p. 10 versus pp. 6-9",
+        "C-001"
+      ],
+      "summary": "Significance claim with no evidence beyond a single S21 feature; blocked by D-07 and E-01."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The ability to control propagating phonons through resonant magnetization dynamics may enable new functionalities in quantum acoustic technologies",
+      "location": "p. 10",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [],
+      "summary": "Hedged applications statement with no supporting measurement."
+    }
+  ]
+}

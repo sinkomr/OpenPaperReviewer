@@ -1,0 +1,245 @@
+{
+ "paper": "arXiv:2612.10985v1 - Disentangling geometric contributions to critical current oscillations in ring-shaped Josephson junction arrays",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The concentric-ring effective hole size (Eq. 1, Neff = 29.63 for M = 20) is contradicted by the paper's own hole-only RCSJ simulations of the same multi-ring geometries, which give a period set by the bare hole area.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. S11b (N=66, M=46, 10 rings) puts n_hole=33 at f~0.015 and shows ~40 periods in f=0-0.018, i.e. an area of ~2200 plaquettes = 47^2, whereas Eq. 1 gives Neff~56 (area ~3150); Fig. S1 likewise gives df~0.9/M^2 for N=M+10. The simulations already contain all rings, so Eq. 1 cannot be the origin of the missing area, and Fig. 3b needed an x-axis rescale for the same reason.",
+   "evidence": "Suppl. Fig. S1 (p. S4), Fig. S10a (p. S20), Fig. S11b (p. S22), Eq. 1 / Eq. S31, main p. 5",
+   "checked_figure": true,
+   "recomputed": "Eq.1, sides 48..66: Neff=56.13 -> 3151 plaquettes; S11b: 33/0.015=2200 ~ 47^2=2209; ratio 1.43. S10: n=5 at f=0.0098 -> 510, n=8 at 0.0144 -> 556 vs Eq.1 29.36^2=862 (ratio 1.6-1.7). S1 (N=M+10), M=22: Eq.1 Neff=27.57 -> 760 vs sim ~1.1*484=532 (ratio 1.4). Also Eq.1 with sides 22..40 gives 29.36, not the printed 29.63."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The quoted theoretical period of 0.42 G (vs 0.44 G measured) cannot be reproduced because the flux-focusing area Aff (L, W, alpha of Eq. S3) is never given per device, and it rests on Eq. 1.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-04",
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Aeff alone gives 0.59 G; getting 0.42 G needs Aff ~ 14 um^2, comparable to the 16 um^2 hole itself, yet no L, W, alpha or Aff value is tabulated for any device, so the 5% agreement is unverifiable.",
+   "evidence": "Main p. 5; Suppl. Sec. E.2, Eqs. S1-S3, Fig. S5",
+   "checked_figure": false,
+   "recomputed": "Phi0/0.42 G = 2.068e-15/0.42e-4 = 49.2 um^2; Aeff=(29.63*0.2 um)^2=35.1 um^2 -> 0.589 G; Aff needed = 49.2-35.1 = 14.1 um^2; hole (20*0.2)^2 = 16 um^2 -> 1.29 G."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The measured periods plotted in Fig. 3c disagree with the per-device periods printed in Suppl. Fig. S7 for several devices, so the claim that all devices but one outlier match theory is not supported by the paper's own data.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07",
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3c plots 0.60 and 0.30 G at M=18, 0.30 G at M=24 and 0.12 G at M=50, while Fig. S7 prints 0.46 G (M=18), 0.42 G (M=24, vs theory ~0.33) and states no oscillations for M=50; the M=16 device (0.36 G) is not plotted at all. A is slightly wrong in implying an M=16 point exists in Fig. 3c.",
+   "evidence": "Fig. 3c (p. 4, zoomed at 400 dpi); Suppl. Fig. S7 panels a,b,d,g (p. S17); Fig. S6 titles",
+   "checked_figure": true,
+   "recomputed": "M=24: S7d 0.42 G vs Fig. 3c 0.30 G vs theory square ~0.33 G: 0.42/0.33 = 1.27 (27% off, not a match)."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The statement that beta_L > 1 (a 'significant' beta_L for Au devices) is consistent with Suppl. Sec. I is contradicted by the paper's own inductance and critical currents, which give beta_L of order 0.02-0.2.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-03",
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-08",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "With L=1.9 pH (Sec. I) and per-junction Ic from the array Ic divided by ~20 parallel rows in the arms, beta_L is 0.17 for the Fig. 3b device and ~0.02 for the N=66 device of Fig. S11a that the beta_L>1 statement is made for; no beta_L is actually estimated anywhere despite the main text saying so.",
+   "evidence": "Suppl. Sec. I (1.9 pH), Sec. K and Fig. S11a (Ic ~60 uA), Fig. 3b (Ic ~600 uA), main p. 6",
+   "checked_figure": true,
+   "recomputed": "beta_L = 2*pi*1.9e-12*30e-6/2.068e-15 = 0.173 (600 uA/20 rows); = 0.017 for 60 uA/20 = 3 uA."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The headline claims that the oscillations are 'attributed to the different geometric areas' and that the results 'provide a framework' outrun the evidence: only the plaquette (high-field) area is established quantitatively, the low-field area model is unvalidated and the intermediate-field period matches no area.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "D-12",
+     "F-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-08",
+     "E-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "B0=51.7 mT for a=200 nm checks out and the hole origin of the low-field ripple is qualitatively sound, but the quantitative low-field decomposition fails I1-I3 and the paper itself says the intermediate period 'does not match any particular area'. This is a roll-up of I1-I3 rather than an independent defect.",
+   "evidence": "Abstract; Sec. VI p. 6; Sec. VII",
+   "checked_figure": false,
+   "recomputed": "Phi0/a^2 = 2.068e-15/(200e-9)^2 = 51.7 mT."
+  },
+  {
+   "issue_id": "I6",
+   "issue": "The abstract's statement that the devices show no signs of topological signals is made without defining the expected signature, a sensitivity or a detection limit.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The point is fair, but the paper makes only a modest null statement and says openly in Sec. VII that its analysis 'focuses on geometrical effects ... instead of topological effects' because plaquette vortices hamper detection; no positive conclusion depends on it, so a clarifying sentence suffices.",
+   "evidence": "Abstract; Sec. VII p. 7; Fig. 4, Fig. S7 (TI vs Au same period 0.19 G at M=34)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I7",
+   "issue": "The conclusion that the paper 'showed how' plaquette vortices cause multiple switching transitions, most prominent for large inductance parameter or heavy disorder, rests on a mechanism the body only suspects, an unsupported beta_L and a single disordered device.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-09",
+     "E-07",
+     "E-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-07",
+     "D-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same overclaim identified, rated Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Real mismatch between 'showed how' (Sec. VII) and 'we suspect'/'we therefore think' (Sec. VI), but the conclusion sentence is itself hedged ('seem most prominent'), the paper notes the TI counter-example, and the substantive defect (beta_L) is already counted in I4; this is a wording fix.",
+   "evidence": "Sec. VI p. 6; Sec. VII pp. 6-7; Fig. 4; Fig. S8",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "I8",
+   "issue": "The conclusion that the low-field period 'requires' an effective hole size plus flux focusing (Atot = Aff + Aeff) is not established by a device series with fixed R = 10, which cannot separate the ring model from a simpler added-area (flux focusing only) description.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "low",
+   "A": {
+    "claims": [
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": "rated Major on different grounds (rests on Eq. 1 and unstated Aff); does not state the simpler-offset alternative"
+   },
+   "B": {
+    "claims": [
+     "C-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "With R fixed and Aff undisclosed, Fig. 3c only shows the period falls with M; since the simulations give the bare hole area (I1), the whole excess (47 vs 16-18 um^2 at M=20) could equally be a flux-focusing offset, and no device with a different R tests the ring term.",
+   "evidence": "Fig. 3c and caption (R = 10 for all devices); Sec. V p. 5-6; Sec. VII",
+   "checked_figure": true,
+   "recomputed": "M=20: Atot(exp)=Phi0/0.44 G=47.0 um^2; bare hole (21*0.2)^2=17.6 um^2; an offset of ~29 um^2 with no ring term reproduces 0.44 G as well as Aeff 35.1 + Aff ~12-14 does."
+  }
+ ],
+ "compare": {
+  "A": "Raised 8 issues at Major; 6 hold as stated and 2 are real but over-rated (the 'no topological signals' null statement and the intermediate-regime 'showed how' wording, both Minor in my view). It caught every real Major problem B found (Eq. 1 vs the simulations, unreproducible 0.42 G, Fig. 3c vs S7, beta_L), plus the 29.36 vs 29.63 slip, but it does not state the fixed-R / simpler-offset alternative explicitly and wrongly implies an M=16 point in Fig. 3c. Calibration is slightly high.",
+  "B": "Raised 7 issues at Major; 6 hold as stated and 1 is over-rated (the topological null statement). It missed nothing Major that A found, rated the intermediate-regime overclaim Minor (which I agree with), and added the sharpest methodological point: a fixed-R series cannot distinguish the ring model from a plain area offset. Its beta_L range (0.03-0.2) and Eq. 1 mismatch range (1.2-1.8) match my recomputation.",
+  "better": "B",
+  "why": "The two reports find the same core defects with equally correct arithmetic, but B is marginally better calibrated and gives the editor the one actionable alternative-model/missing-control argument that A leaves implicit; the margin is small."
+ },
+ "notes": "Supplement is included in the PDF, so all issues could be checked. Figures checked by rendering pp. 4, 12, 25, 28, 30; peak counts in Figs. S10/S11b and point values in Fig. 3c are read by eye (roughly +-10%). Aff could not be recomputed because the lead dimensions are not given. I8 is a low-confidence match: A's D-03 covers the same claim on different grounds, and I assigned A's D-03 only to I8 (its substance also overlaps I1/I2). I5 is a roll-up of I1-I3 in both reviews, not independent evidence. No web lookups were needed."
+}

@@ -1,0 +1,979 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We report the implementation of time resolution in soft-X-ray ptychography magnetic imaging at the HERMES beamline of synchrotron SOLEIL.",
+      "location": "Abstract, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "A-04",
+        "C-01",
+        "D-02",
+        "E-01",
+        "F-03"
+      ],
+      "basis": [
+        "paper: Figs. 3a, 4, 5, 6",
+        "paper: Sec. 2.3",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Delay-ordered, excitation-locked XMCD contrast changes in Figs. 3–6 show the implementation works."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The measured resistivity was approximately 15 µΩ · cm.",
+      "location": "Sec. 2.2, p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A routine material value with no sign of a problem; the 5 Ω in Fig. 2c is treated under A-07."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The full width at half maximum of the X-ray bunches is 47 ps (18 ps root-mean-square, RMS) in the full filling mode.",
+      "location": "Sec. 2.3, p. 9; Table 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A facility figure, internally consistent to 10 %; the table frequency is a typo (Cosmetic)."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The pulse-to-pulse arrival-time jitter is on the order of a few ps RMS, so the effective time resolution is essentially set by the pulse width itself, in total on the order of 50 ps.",
+      "location": "Sec. 2.3, p. 9",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. 2.3, Table 1",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The 50 ps is the probe pulse in full filling; electrical timing is not measured and the 8-bunch mode is 89 ps."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "We demonstrated the monitoring of domain-wall dynamics and magnetization switching with sub-100 ps resolution",
+      "location": "Abstract, p. 2; Sec. 3.2, 3.3; Table 1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "A-04",
+        "C-02",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Table 1, Sec. 2.3, Figs. 3, 4",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "The probe pulse widths of the modes used (47 and 89 ps) are below 100 ps, which is the usual definition of resolution here."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "From the missing voltage (reflected and transmitted versus incoming) we evaluate the losses, which are in general a few percent at most.",
+      "location": "Sec. 2.3, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A routine electrical characterization with one example trace."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The voltage of the transmitted signal, converted through the 50 Ω input of the oscilloscope, is used as a probe of the current flowing in the wire during an experiment.",
+      "location": "Sec. 2.3, p. 9; Eq. (1)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Fig. 2c caption, Sec. 2.2, Sec. 3.5 p. 17",
+        "C-005"
+      ],
+      "summary": "The monitor works for ns pulses; it was not available above 2 GHz and Fig. 2c shows a 5 Ω sample that is not one of the wires."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "The decrease of transmitted (or increase of reflected) current allows to estimate the rise of temperature of the sample, based on the temperature-dependent resistance of the wire.",
+      "location": "Sec. 2.3, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [],
+      "summary": "A routine method stated as a capability; no values are reported."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "For this diameter, the wires display a vortex state, consisting of longitudinal magnetization on the axis and an azimuthal tilt of magnetization at its periphery",
+      "location": "Sec. 2.2, p. 7",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 1a, Fig. 5a and the cited companion paper agree with the statement."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "The energy was set about 1 eV below the Fe L3 (707 eV) edge, as a balance between the dichroic response and transmission",
+      "location": "Sec. 2.1, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A routine operating-point choice consistent with the cited pre-edge approach (abstract-level)."
+    },
+    {
+      "id": "A-11",
+      "group": "A",
+      "text": "The distance between consecutive positions is chosen to provide sufficient X-ray beam overlap (30-50%) between neighboring illuminated areas, which is essential for a reliable ptychographic reconstruction.",
+      "location": "Sec. 2.1, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The reconstructions evidently worked; the overlap definition and the reference were not available to check."
+    },
+    {
+      "id": "A-12",
+      "group": "A",
+      "text": "Note that, as it is based on a 2D detector, ptychography cannot be combined with register-based fast-counting electronics to implement time resolution with arbitrary periods of patterns",
+      "location": "Sec. 1.4, pp. 5–6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Confirmed by two opened sources."
+    },
+    {
+      "id": "A-13",
+      "group": "A",
+      "text": "including a few with ptychography(Butcher et al., 2025b)",
+      "location": "Sec. 1.4, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Confirmed by the opened source."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "First, the spatial resolution has been proven to be 10 nm, and is expected to further improve thanks to higher coherence at fourth-generation synchrotrons, and cameras with a larger number of pixels.",
+      "location": "Sec. 1.4, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established in the literature by the opened review; the sentence lacks its own citation."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Unlike conventional lens-based microscopy, the spatial resolution is not directly limited by the imaging optics, but is primarily determined by the maximum scattering angle collected by the detector, together with the coherence and stability of the experimental system",
+      "location": "Sec. 1.4, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A standard property of the method, consistent with the opened reviews."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Owing to the capability of ptychography to reach or exceed 10 nm spatial resolution, of acute relevance for nanomagnetism as comparable with the dipolar exchange length",
+      "location": "Abstract, p. 2; Sec. 1.2, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. 1.2 p. 3",
+        "C-002",
+        "C-007"
+      ],
+      "summary": "Soft X-ray ptychography reaching below 10 nm is confirmed by an opened review; Δd = 3–6 nm recomputed."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "This opens opportunities for addressing unexplored aspects of magnetization dynamics at the 10 nm length scale.",
+      "location": "Synopsis, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.1 p. 6",
+        "paper: Fig. 4",
+        "paper: Sec. 4.2 p. 19",
+        "C-002"
+      ],
+      "summary": "No resolution is estimated for the dynamic images; the finest feature measured is about 50 nm, and the outlook says 10 nm becomes practical with newer sources."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "As seen in the images, the DW moves following the oscillatory excitation, consistent with the effect of the Œrsted field.",
+      "location": "Sec. 3.2, p. 12; Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Visible in Fig. 3a; direction and period match the excitation."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "From this series, the maximum velocity is determined to be v = 640 m/s, reached during around 500 ps when the DW is in its central position.",
+      "location": "Sec. 3.2, p. 12; Fig. 3a",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a, Sec. 3.2 p. 12",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "About 560 ± 100 m/s is read as a two-frame average; the quoted 640 m/s is not a measured maximum and has no position rule or uncertainty."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Consistent with the expected effect of the Œrsted field, two consecutive DWs move along opposite directions.",
+      "location": "Sec. 3.2, p. 12; Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Visible in Fig. 3b with the expected symmetry; the guides are the authors'."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "We believe that the unusually-high speed for field-driven DW motion under these two protocols arises from an exchange-spring effect between the DW at the wire periphery, and magnetization robustly lying along the longitudinal direction on the wire axis.",
+      "location": "Sec. 3.2, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. 3.1 p. 11, Sec. 3.2 p. 12",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "The mechanism is modelled in the companion paper for static pulses; Fig. 3 does not test it and no speed is given for Fig. 3b."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Time-resolved imaging opens the possibility to directly track DW motion, unraveling the intimate features of the dynamics and providing a more reliable determination of DW speed.",
+      "location": "Sec. 3.2, p. 12",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "Direct tracking is shown and the bias argument is supported by C-007."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The high spatial resolution of ptychography may help identifying fine changes in the internal structure of the DW during its dynamics, such as distortion and change of width.",
+      "location": "Sec. 3.2, p. 12",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. 3.2 p. 12, Figs. 3, 4"
+      ],
+      "summary": "A hedged possibility with no analysis of DW structure shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we have determined that the threshold for switching circulation in large-magnetization modulations of these particular wires is 3 × 10^11 A/m².",
+      "location": "Sec. 3.3, p. 14",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.3 p. 14"
+      ],
+      "summary": "The threshold comes from static data not shown and from a paper not opened."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "This series shows that switching of circulation at the modulation is achieved in a few hundreds of picoseconds (Figure 4).",
+      "location": "Sec. 3.3, p. 14; Fig. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04",
+        "A-05",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4, Sec. 3.3 p. 14",
+        "C-005",
+        "C-007"
+      ],
+      "summary": "The spot-pair polarity reverses between 200 and 500 ps in Fig. 4; time zero and the edge shape are not defined."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "For instance, the width (measured along the wire axis) and magnitude of the contrast appear smaller during 200 ps, providing hints about the detailed switching mechanism.",
+      "location": "Sec. 3.3, p. 14; Fig. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4, Sec. 3.3 p. 14, Sec. 3.2 p. 12"
+      ],
+      "summary": "The low-contrast interval is visible; its origin (intrinsic state or timing jitter) is not separated, and the sentence is hedged as hints."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Although switching has been reported for current pulses down to the nanosecond time scale, their real-time dynamics has not been reported so far.",
+      "location": "Sec. 3.3, p. 14",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.3 p. 14",
+        "C-007",
+        "C-006",
+        "C-014"
+      ],
+      "summary": "True for modulation switching in the sources opened; the companion paper shows real-time circulation reversal in a plain wire."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "In this particular case, the 8-bunch mode provides a 30 : 1 advantage.",
+      "location": "Sec. 3.3, p. 14; Table 1",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed 147.64/5 = 29.5, matching 30 : 1."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "spin-wave emission and propagation",
+      "location": "Abstract, p. 2; Sec. 3.4, Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 5, Sec. 3.4 p. 16",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "Fig. 5c,d show a periodic dynamic contrast whose maxima move with delay away from the DW; a noise estimate and control are missing."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Longitudinal cross-sections of the latter (Figure 5d) clearly show that the wave moves away from the DW by one wavelength 170 nm over one period, as expected for the emission of spin waves.",
+      "location": "Sec. 3.4, p. 16; Fig. 5d",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 5d, Sec. 3.4 p. 16"
+      ],
+      "summary": "The 170 nm per period is consistent with the guides drawn on Fig. 5d; no objective extraction or uncertainty is given."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "SWs are seen on either sides of the DW, which can be understood as the Damon-Eshbach conditions are the same: both k and the circulation of azimuthal magnetization are switched to their opposite.",
+      "location": "Sec. 3.4, p. 16",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "A sound symmetry argument consistent with Fig. 5; the cited theory sources were not opened."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "We believe that we are instead imaging the SWs arising from the neighboring DWs (say, labeled n − 2, n and n + 2), outside the field of view, and that no SW is emitted from one of two DWs.",
+      "location": "Sec. 3.4, p. 16",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-05"
+      ],
+      "depends_on": [
+        "E-02",
+        "E-05"
+      ],
+      "basis": [
+        "paper: Sec. 3.4 p. 16, Fig. 5a",
+        "C-003"
+      ],
+      "summary": "No image of the neighbouring DW; the argument about phase velocity does not exclude backward waves."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "We have confirmed with micromagnetic simulations using the TetraX software(Körber et al., 2021a) that a band gap is indeed open for one direction of propagation for a given set of magnetization circulation around the DW",
+      "location": "Sec. 3.4, p. 16",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.4 p. 16",
+        "paper: Sec. 3.1 p. 11"
+      ],
+      "summary": "The simulations are not shown and the cited analysis is not yet published."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Only a few experimental reports have followed these predictions, all conducted on nanotubes with a hexagonal cross-section and magnetization at least partially azimuthal.",
+      "location": "Sec. 3.4, p. 16",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Both cited works read; the exclusivity of \"only a few\" is not tested."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "First, it should allow to detect spin waves with wavelength down to 25 nm or so, which is comparable to that of SWs created by moving DWs in tubes in the so-called magnonic regime",
+      "location": "Sec. 3.4, p. 17",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. 3.4 p. 17",
+        "paper: Fig. 5d, Fig. 4"
+      ],
+      "summary": "No resolution or modulation-transfer measurement shows sensitivity to a 25 nm wavelength."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "magnetic resonances, up to several GHz",
+      "location": "Abstract, p. 2; Sec. 3.5, Fig. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-03"
+      ],
+      "basis": [
+        "paper: Sec. 3.5 pp. 17–18, Fig. 6",
+        "C-013"
+      ],
+      "summary": "The paper itself says the phase was not tracked and the response cannot be related to the resonance; the abstract says resonances were monitored."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "We worked in the full-filling mode, feeding an ac current at a harmonic of fRF with a density of 2.2 × 10^10 A/m², which translates in an exciting Œrsted field of 1 mT at the periphery of the wire.",
+      "location": "Sec. 3.5, p. 17",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [],
+      "summary": "Recomputed 0.93 mT."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "For each frequency the wire displays a black-white contrast across its width (Figure 6), reverting every half period or so, consistent with the expected response to the ac Œrsted field.",
+      "location": "Sec. 3.5, pp. 17–18; Fig. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [],
+      "summary": "Visible in Fig. 6 qualitatively; amplitude and the choice of frequencies shown are not documented."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Nevertheless, we investigated dynamically up to the eleventh harmonic of the cavity radio-frequency, i.e., from 352.202 MHz to 3885.222 MHz.",
+      "location": "Sec. 3.5, p. 17",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.5 p. 17 against Sec. 2.3 p. 9"
+      ],
+      "summary": "11 × 352.202 MHz = 3874.222 MHz, not the printed 3885.222 MHz."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "the resonance frequency, expected to be around 3.7 GHz for this mode, based on micromagnetic simulations using TetraX.",
+      "location": "Sec. 3.5, p. 18",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.5 p. 18",
+        "C-013"
+      ],
+      "summary": "The 3.7 GHz value comes from simulations not shown; the cited measurement is for a 115 nm wire."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "The application of time-resolved ptychography to ferromagnetic resonance get its limits with the intrinsic time resolution of the technique, limited to 50 ps at most, largely related to the FWHM of the electron bunch (Table 1).",
+      "location": "Sec. 3.5, p. 18; Table 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Table 1, Sec. 3.5 p. 18"
+      ],
+      "summary": "The 50 ps holds for full filling; in partial filling modes Table 1 gives 89–98 ps, which the paper's own next sentence needs."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "Partial filling modes of synchrotrons are particularly relevant for the physical and heat-management time scales of spintronics.",
+      "location": "Abstract, p. 2; Sec. 4.1, p. 18",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-05",
+        "A-08"
+      ],
+      "basis": [
+        "paper: Sec. 3.3 p. 14, Sec. 4.1 pp. 18–19",
+        "paper: Table 1",
+        "C-005"
+      ],
+      "summary": "A reasoned significance statement backed by the 8-bunch experiments and arithmetic; no temperature is reported."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "meaning a reduction of S/N ratio of only slightly above 2.",
+      "location": "Sec. 4.1, p. 19",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed √5 = 2.24."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "Hybrid filling modes are not suitable for ptychography, due to the present inability to gate the pixels of cameras at the microsecond time scale.",
+      "location": "Sec. 4.1, pp. 18–19",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with the opened review, which allows future gated detectors."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "Projections suggest that MBA designs can deliver a two to three order of magnitude increase in average spectral brightness over legacy sources",
+      "location": "Sec. 4.2, p. 19",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.2 p. 19",
+        "C-024",
+        "C-025"
+      ],
+      "summary": "The two-to-three-orders figure is in the abstract of Borland et al. 2014, which the paper cites."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "The SOLEIL II reference design, for instance, targets a natural bunch length of roughly 9 ps RMS, translating to a Gaussian profile of about 21 ps FWHM under baseline operating conditions",
+      "location": "Sec. 4.2, p. 20",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.2 p. 20",
+        "C-012"
+      ],
+      "summary": "The 9 ps RMS could not be checked; 9 ps RMS gives 21 ps FWHM."
+    },
+    {
+      "id": "G-06",
+      "group": "G",
+      "text": "has successfully demonstrated single-photon counting down to roughly 550 eV, enabling ptychographic imaging at the Fe L3 edge (707 eV)",
+      "location": "Sec. 4.2, p. 21",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Confirmed by the opened source."
+    },
+    {
+      "id": "G-07",
+      "group": "G",
+      "text": "A raw, uncompressed stream from a 2048×2048 pixel detector operating at 1 kHz with 16-bit depth generates about 67 Gbit/s",
+      "location": "Sec. 4.2, p. 21",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed 67.1 Gbit/s."
+    },
+    {
+      "id": "G-08",
+      "group": "G",
+      "text": "pioneered continuous image acquisition and data streaming at rates up to 7.7 Gbit/s to a dedicated backend server",
+      "location": "Sec. 4.2, p. 21",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-009",
+        "paper: Sec. 4.2 p. 21"
+      ],
+      "summary": "The source says 7.7 GB/s, the paper 7.7 Gbit/s: a factor 8."
+    },
+    {
+      "id": "G-09",
+      "group": "G",
+      "text": "deliver high-speed frame modes reaching 40000 frames per second alongside event-driven detection capable of nanosecond-precision photon time-stamping",
+      "location": "Sec. 4.2, p. 21",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Confirmed by the abstract of the source."
+    },
+    {
+      "id": "G-10",
+      "group": "G",
+      "text": "we believe that time-resolved ptychography magnetic imaging will prove to be very valuable in the coming years.",
+      "location": "Abstract, p. 2",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Abstract p. 2"
+      ],
+      "summary": "A marked forecast is not testable at present."
+    }
+  ]
+}

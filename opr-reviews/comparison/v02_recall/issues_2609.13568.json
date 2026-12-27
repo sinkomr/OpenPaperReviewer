@@ -1,0 +1,55 @@
+{
+ "paper": "2609.13568v1",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "issue": "3D Mott VRH is not established for 15-50 K: fitted T0 (~6e-5 to 0.7 K) lies far below the fit temperatures so (T0/T)^1/4<1 fails the Mott hopping criterion, and R changes only a few to ~15% over the window.",
+   "grader_reason": "Fig. 7 T0 values run from ~6e-5 to ~0.65 K while the fits are at 5-50 K, so (T0/T)^1/4 < 1 everywhere and the Mott conditions (hop length > localization length, hop energy > kT) fail; the 'VRH' fit only parametrises a weak (~15 %) resistance rise (Fig. 5), so the abstract's hopping/insulating-regime identification does not stand."
+  },
+  {
+   "issue_id": "X2",
+   "issue": "Fig. 5 discrimination of Mott T^-1/4 from Efros-Shklovskii T^-1/2 (and other weak laws) is by eye for a single film, with no quantitative test or residuals.",
+   "grader_reason": "The Mott/ES/Arrhenius ranking rests on one film's linearisation judged by eye, with no residuals or exponent analysis; T^-1/4 is indeed straighter than T^-1/2 and 1/T as the paper says, but an untested ln T (weak power-law) form fits the same curve better, so the mechanism assignment needs a quantitative comparison. Caption says 15-50 K but the axes span 5-50 K."
+  },
+  {
+   "issue_id": "X3",
+   "issue": "The T0-R_sq scaling (Fig. 7, conclusion) is claimed to show/confirm disorder-driven localization, but T0 and R_sq come from the same R(T) curves and T0 is not a valid Mott localization parameter here (four decades of T0 is the fourth power of a small slope change).",
+   "grader_reason": "Fig. 7 shows only that films with larger sheet resistance have a steeper low-T upturn; both quantities are transport summaries of the same films, T0 = slope^4 turns a ~10x slope change into four decades, and with T0 << T it is not a Mott localization scale, so 'confirms disorder-driven localization as the governing mechanism' is not supported. The empirical correlation itself is real (with scatter, not strictly monotonic)."
+  },
+  {
+   "issue_id": "X5",
+   "issue": "Disorder is inferred from R_sq alone with no independent measure, while N2 flow changes composition (N/Zr unmeasured), so disorder is not separated from stoichiometry/phase changes (incl. 'without chemical substitution').",
+   "grader_reason": "Disorder is never measured independently of resistance, and the main knob (N2 flow through the ion source) changes N/Zr, which the paper itself acknowledges gives nitrogen-rich ZrNx (refs 19-22, 29) and whose (111) shift to larger lattice spacing fits a composition change; no XPS/RBS/EDS, Hall or density data are given, so 'disorder-driven' and 'without chemical substitution' are not separated from stoichiometry/phase evolution."
+  },
+  {
+   "issue_id": "X10",
+   "issue": "Claimed departure of Hc2(T) from WHH dirty-limit theory: only orbital-limit WHH was fitted; Pauli/spin-orbit terms (Pauli limit ~5.7 T) were not tried, and the text elsewhere calls the curvature dirty-limit/WHH-consistent.",
+   "grader_reason": "Only the orbital-limit WHH expression (Eq. 2) is fitted, although the measured Hc2(2 K)=5 T already approaches the weak-coupling Pauli field and the orbital extrapolation is nearly twice it, so the spin-paramagnetic and spin-orbit terms of the very WHH paper cited (ref. 26) are the obvious untested explanation for the extra curvature; the text also calls the data 'consistent with dirty-limit orbital pair breaking' while the abstract says WHH does not describe them."
+  },
+  {
+   "issue_id": "X15",
+   "issue": "The explanation of Tc-T0 decoupling (pairing set inside columns, T0 by intercolumnar boundaries via the xi/column-width ratio) is untested and conflicts with the paper's own statement that the resistive transition marks inter-column phase coherence.",
+   "grader_reason": "The interior-versus-boundary explanation offered in the Results and repeated as a conclusion is not tested by any measurement (no local probe, no variation of xi/width), and it is undercut by the paper's own next sentence, which says the resistive transition marks phase coherence across the columnar array, i.e. the measured Tc depends on the same intercolumnar boundaries said to set T0."
+  },
+  {
+   "issue_id": "X16",
+   "issue": "Fig. 8 'no clear dependence of Tc on T0' rests on a truncated subset (~17 films with Tc 2.1-3.8 K; low-Tc and non-superconducting films absent) and Tc clusters by sputtering power, a confound.",
+   "grader_reason": "Fig. 8 contains about 17 films, all with Tc between ~2.1 and 3.8 K (none of the low-Tc or non-superconducting films of Fig. 1), and Tc separates by sputtering power (2.41 W/cm2 high, '4.39 W/cm2' low), so a pooled null trend in this truncated, confounded subset cannot establish absence of dependence; Fig. 8 also does not match Fig. 7 (more 3.29 W/cm2 points, triangles at T0~0.1 K absent from Fig. 7, 4.39 vs 4.82 W/cm2)."
+  },
+  {
+   "issue_id": "X17",
+   "issue": "Headline inference that superconductivity is not strongly coupled to electronic localization rests on the selected Fig. 8 subset and an invalid T0, and conflicts with Fig. 1, where Tc falls as resistance upturns grow.",
+   "grader_reason": "The decoupling claim in the abstract needs T0 to measure localization (it does not, X1), a complete and unconfounded sample (Fig. 8 is neither, X16), and it contradicts the paper's own first result: in Fig. 1 Tc falls from ~2.9 K to ~0.1 K and then vanishes exactly as the low-T resistance upturn grows. Only the narrow statement that Tc does not track the fitted T0 among Tc>2 K films survives."
+  },
+  {
+   "issue_id": "X18",
+   "issue": "Fig. 6 does not support the claimed narrowing of the VRH range with deposition temperature (RT to ~15 K, 250 C below ~8 K): panels are unlabelled by temperature, and on some readings the data follow the Mott line at low T and depart at high T, the reverse of the text.",
+   "grader_reason": "Fig. 6 panels carry no deposition-temperature labels, and in the top and middle panels the data lie on the Mott line at the low-temperature end and leave it at the high-temperature end, the reverse of the text ('agreement down to ~15 K', 'deviate below ~8 K'); the fitted segments are therefore at ~3-16 K, outside the 15-50 K window said to be used for T0 (Fig. 7 caption says 5-50 K). Table I (300-500 C) also disagrees with the RT/250/500 C in the text."
+  },
+  {
+   "issue_id": "X19",
+   "issue": "The Hc2(T) points in Fig. 4b do not correspond to the 50% resistance crossings of the Fig. 4a curves (lie 0.15-0.4 K above), so the stated criterion is not followed.",
+   "grader_reason": "Confirmed by pixel measurement: the Fig. 4b points sit at ~82 % (0.25 T) to ~66 % (5 T) of the normal resistance on the Fig. 4a curves, not at the stated midpoint, and the criterion drifts with field; since the transitions are ~1 K wide, the curvature (n and the WHH comparison) depends on this, while Hc2(0) and xi(0) change only modestly."
+  }
+ ]
+}

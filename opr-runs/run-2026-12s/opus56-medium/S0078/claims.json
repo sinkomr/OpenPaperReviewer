@@ -1,0 +1,906 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "By combining large-scale statistical analysis of more than 50,000 experimentally characterized devices with physics-based plasma and atomistic simulations",
+      "location": "Abstract; Sec. V A, p. 19",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. V A and V B",
+        "C-001"
+      ],
+      "summary": "The device and wafer counts are stated consistently; note that wafers (50), not devices, are the independent units for process effects."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The final model converged to … consistent with the commonly used heuristic",
+      "location": "Sec. V B, p. 22, Table I",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "5√50,000 = 1118, close to the 34 × 34 = 1156 neurons used."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "produced equivalent clustering results, indicating convergence of the trained representation",
+      "location": "Sec. V B, p. 22",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, p. 22",
+        "paper: Sec. V B, p. 22"
+      ],
+      "summary": "Equivalence is asserted, not shown, and the chosen learning rate and iteration count both sit on the edges of the search range."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Data-driven clustering reveals a continuous functional state space composed of operational switching types",
+      "location": "Abstract; Secs. II A and III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a, 4b",
+        "paper: Sec. V B, pp. 21–22"
+      ],
+      "summary": "Seven useful shape classes are shown, but contiguity is built into a SOM, the seven are hand-aggregated, and no null or alternative clustering is reported."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "supporting both the statistical robustness and physical interpretability of the derived regime taxonomy",
+      "location": "Sec. II A, pp. 7–8, Fig. 4c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 4c",
+        "paper: Sec. V B, p. 21",
+        "C-001"
+      ],
+      "summary": "Within-class deviations of about 17 % with no reference value do not test robustness, and three other clustering methods are said to have failed."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "capacitive-like switching remains strongly segregated by pronounced topological boundaries",
+      "location": "Sec. II A, p. 8, Fig. 4a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The high-distance ridges of Fig. 4a follow much of the capacitive region's boundary in Fig. 4b."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "substantial device variability persists both within and across wafers at identical nominal process settings",
+      "location": "Sec. II B, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [],
+      "summary": "Fig. S2 a and c share power and time but differ strongly, and Fig. 5 shows mixed regimes at every setting."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "device behavior does not emerge from deterministic process-to-performance mappings",
+      "location": "Abstract; Secs. II B, III, IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 5 and S2",
+        "paper: Sec. V A, p. 20",
+        "paper: Sec. V B, pp. 23–25",
+        "C-002"
+      ],
+      "summary": "Recorded settings do not fix the regime, but unrecorded or marginalised variables (Cu time, ageing, drift) could produce the same spread and are not tested."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Resistive device fractions decrease systematically with increasing deposition time across all conditions.",
+      "location": "Sec. II B, p. 8, Fig. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Clear at 125 W away from the centre; flat near 9 % in the centre and flat within reading error at 200 W above 75 s."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "toward memristive regimes at 200 W, revealing a power induced inversion of dominant switching pathways",
+      "location": "Sec. II B, pp. 8–9, Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "The memristive share does change direction with power, but the capacitive share rises with time at both powers, so the \"inversion\" is overstated."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "wafer position emerges as the dominant source of systematic variability",
+      "location": "Sec. IV, p. 18; Fig. 9",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5, 9",
+        "paper: Fig. S2, SI p. 2"
+      ],
+      "summary": "Radius changes yields more than twice as much as any other recorded variable, and raw wafer maps show it; re-centring may enlarge the effect but does not create it."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Prior studies have shown that substantially lower oxygen fractions … enable strong tuning of",
+      "location": "Sec. V B, p. 25",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. V B, p. 25",
+        "C-012"
+      ],
+      "summary": "Neither cited source could be read, so the 0–1.25 % O2 range is unchecked."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "which identifies the three most influential variables governing device variability",
+      "location": "Sec. II B, p. 8; Fig. 9",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "paper: Sec. V A, p. 20",
+        "C-002"
+      ],
+      "summary": "True among the eight variables analysed, but Cu deposition time was varied by up to 46 % and is not among them."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "indicating that both quantities are not independent descriptors but instead arise from a shared underlying defect state trajectory",
+      "location": "Sec. II B, p. 9, Fig. 6a",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "C-001",
+        "paper: Fig. 6a and caption"
+      ],
+      "summary": "The companion paper that supplies the seven points says the rise and plateau of Cu density are an assumption, so the correlation is an input, not a finding."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "With a relative error of … the coefficients were determined to equal",
+      "location": "Sec. II B, p. 9, Eq. (1)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eq. (1) and Fig. 6a"
+      ],
+      "summary": "The curve fits, but the rounded nVO,min = 0.02 misses the capacitive point by 74 %; three points determine two of the three coefficients."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "ensemble averaged defect state expectation value is obtained for each process condition",
+      "location": "Sec. II B, p. 10, Fig. 6b",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5, 6a, 6b",
+        "paper: Sec. II B, pp. 9–10"
+      ],
+      "summary": "Fig. 6b matches a geometric, not the stated ensemble, average; the arithmetic mean gives a 2–3-fold radial rise instead of 5–9-fold."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This radial defect-density trend is consistent with the observed distribution of switching types and agrees with previous studies on memristive devices",
+      "location": "Sec. II B, p. 11",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Sec. II B, pp. 9–11",
+        "C-001",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "The vacancy map is computed from the switching-type yields, so its consistency with them is automatic, and the density scale is shared circularly with ref. [32]."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the radial defect increase emerges earlier (approximately 20 mm), exhibits a steeper nonlinear rise, and reaches substantially higher edge defect densities than at 200 W",
+      "location": "Sec. II B, p. 11, Fig. 6b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "Fig. 6b shows the earlier onset and higher edge values at 125 W, with either way of averaging."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "inverse modeling identifies the reconstructed oxygen-vacancy density as an effective latent descriptor capturing the combined influence of structural disorder and defect topology",
+      "location": "Abstract; Secs. II B, III",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "A-05",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. V B, pp. 25–26",
+        "paper: Fig. 6a",
+        "C-001"
+      ],
+      "summary": "The vacancy values were chosen per regime along with other parameters tied to them by assumption, not inferred; the model contains no disorder or topology for the descriptor to capture."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "This latent descriptor is strongly coupled to both Cu redistribution",
+      "location": "Abstract; Sec. III, p. 17",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 6a",
+        "paper: SI p. 3",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "No Cu distribution is measured or simulated; the coupling is a curve through input values that the companion paper describes as an assumption."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "and electrical response, linking otherwise hidden material properties to observable device characteristics",
+      "location": "Abstract; Secs. II B, III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Figs. 4c, 6a",
+        "C-001",
+        "C-008"
+      ],
+      "summary": "In the model, parameter sets with more vacancies give more conductive curves, but several other parameters change with them and no film property is measured."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "suggests a defect-enabled but self-limiting redistribution process, in which increasing defect accessibility promotes copper incorporation",
+      "location": "Sec. III, p. 17",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 6a",
+        "C-001",
+        "C-006"
+      ],
+      "summary": "The saturation interpreted as self-limiting uptake is four parameter values set equal by assumption."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "consistent with the strong dependence of copper transport and clustering on the local structure and trapping environment",
+      "location": "Sec. III, p. 17",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited calculation reports broad distributions of Cu formation and migration energies set by the local amorphous structure."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "beyond which oxygen content decreases progressively toward the wafer edge to 1.25",
+      "location": "Sec. II C, p. 12, Fig. 7a",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 7a shows x falling from about 1.7 to about 1.27, as the text says, for the one simulated condition."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "represent more direct or relative quantities and are therefore expected to be substantially less sensitive to such cumulative uncertainty propagation",
+      "location": "Sec. II C, p. 13",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Sec. II C, pp. 12–13"
+      ],
+      "summary": "In the paper's own surface balance x depends on the ratio of oxygen to Si flux, so a tenfold error in the Si flux directly affects it; no test is given."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the plasma simulations were found to underestimate the absolute … deposition by approximately one order of magnitude",
+      "location": "Sec. II C, p. 13",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The tenfold shortfall in simulated deposition is disclosed, with likely causes; the measured rates are not listed."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "through plasma-induced gradients in … stoichiometry and the ion-to-deposited-particle ratio",
+      "location": "Sec. IV, p. 18; Sec. III, p. 16",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Figs. 5, 7, 9",
+        "paper: Sec. II C, p. 13",
+        "C-002"
+      ],
+      "summary": "One simulation predicts gradients in composition and ion flux, but nothing is measured on the films and the obvious rival, a radial thickness gradient, is not mentioned."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "These electron processes are unlikely to constitute the primary origin of the observed structural modifications",
+      "location": "Sec. II C, p. 13; SI p. S5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S5, SI p. S5",
+        "C-014",
+        "C-015"
+      ],
+      "summary": "The estimate rules out electron heating, not electronic defect creation, which the paper's own references describe."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "power regulates where and how strongly the defect-state transition develops, with lower power enabling earlier and more pronounced radial defect amplification",
+      "location": "Sec. III, p. 16",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 5, 6b, 7",
+        "paper: Sec. V C, pp. 27, 29"
+      ],
+      "summary": "Yields do depend on power, but only one plasma condition was simulated, and higher power at equal time also means a thicker film."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "stoichiometry driven topological transition near x ≈ 1.7, separating two distinct atomistic defect formation regimes",
+      "location": "Sec. II C, p. 14, Fig. 8b",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8a, 8b",
+        "paper: SI pp. S6–S7",
+        "C-005"
+      ],
+      "summary": "A gradual crossover is shown, not a transition at 1.7: that value is where the 0.1 contour falls, which simple bond counting puts at 1.67."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "mass density becomes increasingly governed by composition itself, consistent with experimentally observed reductions in density and increasing open volume with increasing oxygen deficiency",
+      "location": "Sec. II C, p. 15, Fig. 8c",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8c",
+        "paper: SI p. S5",
+        "paper: Table S1",
+        "C-004"
+      ],
+      "summary": "Fig. 8c and the SI show density rising as oxygen is removed, the opposite of the experimental trend the text says it is consistent with."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "remain within experimentally reported ranges for ion-assisted sputtered silica",
+      "location": "Sec. II C, p. 15, Figs. 8c and S7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II C, p. 15",
+        "paper: Fig. 8c",
+        "C-010",
+        "C-009"
+      ],
+      "summary": "Density fits the quoted range; the largest stress, −456 MPa, lies slightly outside the quoted −440 MPa limit."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "occupy systematically distinct density scales, approximately separated by one order of magnitude each",
+      "location": "Sec. II C, pp. 13–14, Fig. 8a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8a"
+      ],
+      "summary": "The order holds, but the typical spacing read from Fig. 8a is a factor of about 4, not 10."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the comparable range of oxygen vacancy densities obtained from MD and effectively derived from the device simulation ensembles in the previous Section II B provides qualitative cross-scale consistency",
+      "location": "Sec. II C, p. 14",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 6b, 7, 8a",
+        "paper: Sec. V B, p. 26",
+        "C-001"
+      ],
+      "summary": "The total ranges overlap, but at the wafer centre MD gives a vacancy density about five to seven times the reconstructed one; the paper does not compare by position."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "providing a physical origin for the reconstructed defect-state landscape",
+      "location": "Sec. IV, p. 18; Sec. II C, p. 15",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "D-01",
+        "E-01",
+        "E-05"
+      ],
+      "basis": [
+        "paper: Figs. 6b, 7, 8a",
+        "paper: Sec. II C, p. 13",
+        "paper: Sec. V C, p. 29"
+      ],
+      "summary": "Following the paper's own Fig. 7 through Fig. 8a gives a nearly flat vacancy density from centre to edge, against the 5- to 8-fold rise it is said to explain."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The resulting structural properties remained largely unaffected, whereas larger deviations were observed for stress-related quantities",
+      "location": "Sec. V C, p. 30; SI pp. S9–S10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Structural deviations on further equilibration are 0.01–3 %, and 19 % for vacancies; stress changes far more, as the text says."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "close to previously reported composition-driven transitions in the electronic and network characteristics of amorphous",
+      "location": "Sec. III, p. 16",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "C-005",
+        "paper: Sec. III, p. 16"
+      ],
+      "summary": "The source reports an abrupt electronic change at x = 1.5 but gradual, near-random bonding statistics."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "we establish a multiscale framework connecting plasma-defined deposition conditions to macroscopic device functionality",
+      "location": "Abstract; Sec. IV",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-06",
+        "E-06"
+      ],
+      "depends_on": [
+        "C-06",
+        "D-04",
+        "E-06"
+      ],
+      "basis": [
+        "paper: Figs. 3, 6b, 7, 8",
+        "paper: Sec. II C, p. 14",
+        "C-001"
+      ],
+      "summary": "The components are built, but the forward and reverse chains meet only in overlapping density ranges and no device property is predicted from a plasma condition."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "but from a probabilistic cascade spanning defect formation, defect-state evolution, and functional-regime emergence",
+      "location": "Abstract; Secs. III, IV",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-06",
+        "E-06"
+      ],
+      "depends_on": [
+        "B-02",
+        "C-06",
+        "E-06"
+      ],
+      "basis": [
+        "paper: Figs. 5 to 8",
+        "paper: Sec. II B, pp. 9–10"
+      ],
+      "summary": "Process settings shift regime probabilities, but the intermediate defect stages are deterministic maps or are computed back from the yields."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "macroscopic switching behavior is argued to arise from ensemble integration across spatially heterogeneous subdomains",
+      "location": "Abstract; Sec. III, p. 17",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, p. 17",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "A reasonable picture for interface-type regimes, backed by ref. [31], but untested here and doubtful for the filament-type regimes."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "providing a physical explanation for the pronounced variability of large-area devices",
+      "location": "Abstract; Sec. III, pp. 17–18",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "F-03"
+      ],
+      "basis": [
+        "paper: Sec. III, pp. 17–18",
+        "paper: Figs. 9, S2",
+        "C-001"
+      ],
+      "summary": "Summing over many independent subdomains reduces device-to-device spread as 1/√N, so it cannot by itself explain large variability; the data show no area dependence either."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "scaling toward smaller active volumes is expected to reduce ensemble averaging and promote more deterministic functional specialization",
+      "location": "Sec. III, p. 18",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-03"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 18"
+      ],
+      "summary": "Less averaging gives purer individual devices at best, and a larger spread between them, which is not more deterministic function."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "suggests that even the smallest studied geometries remain above characteristic defect-correlation scales",
+      "location": "Sec. III, p. 18; Fig. 9",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Weak area dependence (about 1 % in Fig. 9) is compatible with the hedged inference, though it does not single it out."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "establish a physically grounded framework for understanding and controlling functional variability",
+      "location": "Abstract; Secs. III, IV",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "F-01"
+      ],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Sec. III, p. 18",
+        "paper: Sec. IV"
+      ],
+      "summary": "The yield maps can guide process choices empirically, but control is not demonstrated and the physical grounding is not established."
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+ "paper": "2612.07065v1",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "SI Fig. 6 shows linearity only at two fixed XFEL delays (+15 ps for (009), 150 fs for the superlattice) and SI Fig. 7 only out to 3 ps; SI Note 4 extends this to the ns synchrotron data merely because the fluence was the same, which is a non sequitur (the -0.65 response at 1 ns cannot stay linear much above 3.7 mJ/cm2).",
+   "evidence": "Main text p.12; SI Note 4 last paragraph; SI Figs. 6a,b and 7",
+   "checked_figure": true,
+   "recomputed": "Linear extrapolation of the 1-ns response: -0.65 x (5.1/3.7) = -0.90, i.e. near-total extinction at the top of the 'linear' range; no ns fluence series is shown."
+  },
+  {
+   "issue_id": "X2",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "SHG intensity (prop. to |chi(2)|^2) is the accepted proxy for polar order in this field and 'directly probes' is conventional wording; the genuine gap is the absence of a transient linear-optics (reflectivity at omega/2omega) control, which a 25-35% change is unlikely to be explained by entirely.",
+   "evidence": "Abstract; Results p.14; Methods 'Time-resolved SHG' p.27; Fig. 2c",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X3",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Both drops are partial (superlattice minimum about -0.10 with plateau -0.07; SHG minimum about -0.35 with plateau -0.25; the paper itself says 'partial melting'), and the ~100 fs for the superlattice is not a reported parameter (tau_bg is never given) but comes from the step-plus-oscillation decomposition, while the raw trace falls to its first minimum at ~0.25-0.3 ps. The ordering relative to the 15-ps strain survives either way.",
+   "evidence": "Fig. 2b,c; Fig. 3a (background fit); Methods 'Coherent-oscillation analysis'; SI Fig. 6c (-0.26 at 0.4 ps)",
+   "checked_figure": true,
+   "recomputed": "Fig. 3a model at t=0+: step about -0.065 plus oscillation about +0.04 gives about -0.025, so most of the 'abrupt' step is cancelled by the fitted positive lobe; raw minimum/plateau = 0.10/0.07 = 1.4, the same as a pure displaced-oscillator response 1+exp(-358/412) = 1.42."
+  },
+  {
+   "issue_id": "X4",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The identification of the SHG drop with the same eta as the superlattice drop is asserted only: the fractional drops differ about threefold although both should scale as eta^2, and SHG saturates at -0.26 above ~3 mJ/cm2 while the superlattice response stays linear to 4 mJ/cm2 (SI Fig. 6b,c). Different probe depths could reconcile this but the paper offers no such analysis, and no linear-optics control is given.",
+   "evidence": "Results p.14; Fig. 2b,c; SI Note 4 and SI Fig. 6b,c",
+   "checked_figure": true,
+   "recomputed": "Plateau ratio: -0.25 (SHG) / -0.07 (XRD) = 3.6; at 0.15-0.4 ps: -0.26 / -0.09 = 2.9."
+  },
+  {
+   "issue_id": "X5",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The three measurements are indeed separate set-ups (SACLA 10 keV at 3.7 mJ/cm2, PF-AR 15 keV with 15 deg pump angle, table-top SHG at 3.2 mJ/cm2) with separate time zeros, and SHG stops at 50 ps, so 'single self-consistent time frame' is loose wording; but the comparison of ~0.1 ps, ~15 ps and ~1 ns scales does not need a common t0 or exactly matched absorbed fluence.",
+   "evidence": "Introduction p.9; Methods pp.25-27; Fig. 2 caption",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X6",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The only positive evidence for an intra-W-layer anti-phase Fe-sheet shear is numerical proximity to van der Waals interlayer shear modes (graphite 1.29 THz, MoS2 0.96 THz), which is a poor analogue for two Fe-O sheets bonded through shared oxygens inside one bilayer; no Raman/IR data or phonon calculation for YbFe2O4 is given, and the 0.85-1.15 THz charge-density mode of ref. 46 is cited as supporting rather than treated as a rival assignment.",
+   "evidence": "Results pp.16-18; Fig. 3c; refs 43-46",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X7",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The (009) null is never turned into an upper limit: its intensity channel has 2-3% per-point uncertainty (SI Note 3), while a c-axis sheet displacement large enough to give the ~3-4% superlattice modulation would change (009) by well under that, and the paper itself notes the l = 14.5 reflection is intrinsically more sensitive to breathing. 'Excludes breathing and identifies shear' therefore does not follow.",
+   "evidence": "Results p.17; SI Note 3; SI Fig. 4b,d",
+   "checked_figure": true,
+   "recomputed": "Phase sensitivity per Angstrom: breathing at L=14.5 is 2*pi*14.5/25.11 = 3.6 rad/A versus (009) 2*pi*9/25.11 = 2.25 rad/A and in-plane (1/3,1/3) about 2*pi*(2/3)/3.44 = 1.2 rad/A; a ~0.002 A anti-phase c-axis motion gives a first-order (009) intensity change of order 0.1-0.5%, below the 2-3% error band."
+  },
+  {
+   "issue_id": "X8",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "SI Fig. 4b,d show the (009) intensity and width at ~1 ps spacing up to 10 ps and ~2 ps beyond, which cannot resolve a 0.716-ps period (needs < 0.36 ps); only the position trace of Fig. 2a is sampled at ~0.1 ps in the first 3 ps. The intensity channel, the one a breathing mode would modulate, is therefore not shown at adequate sampling, although the data presumably exist.",
+   "evidence": "SI Fig. 4b-d; Fig. 2a; SI Note 3 'Summary'",
+   "checked_figure": true,
+   "recomputed": "Nyquist: T/2 = 716/2 = 358 fs; shown spacing 1000-2000 fs."
+  },
+  {
+   "issue_id": "X9",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The claim that eta does not oscillate rests on the SHG trace, which was never fitted for the oscillation and in fact shows an overshoot and rebound at the same delays and of the same relative size as the superlattice trace (minimum at ~0.22 ps, recovery by ~0.6-0.9 ps); the paper dismisses this as 'a partial recovery within ~1 ps'.",
+   "evidence": "Results p.18; Fig. 2b vs 2c",
+   "checked_figure": true,
+   "recomputed": "Overshoot relative to plateau: SHG 0.35/0.25 = 1.4; superlattice 0.10/0.07 = 1.4; both minima at ~0.2-0.25 ps."
+  },
+  {
+   "issue_id": "X10",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The 'asymmetry' between SHG and the superlattice reflection is asserted rather than demonstrated (see the matching dip-and-rebound in Fig. 2c), and even a flat SHG would only show that the oscillating part does not modulate SHG, not that the prompt step is non-ionic. The paper does not explicitly state that the in-plane polarization is set by delta, so that part of the objection is the reviewers' inference, but a relative displacement of differently charged sheets should in principle couple to chi(2).",
+   "evidence": "Discussion pp.20-21; Fig. 2b,c",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X11",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The phase is defined relative to a time zero whose determination is not described and to a step-like background whose tau_bg is unreported; 26.6 deg corresponds to only ~53 fs, so a modest t0 or background-shape change moves it substantially, and a near-cosine phase does not separate DECP from resonant impulsive excitation in an absorbing solid. It is supporting, not 'independent', evidence.",
+   "evidence": "Results p.19; Methods 'Coherent-oscillation analysis'; Fig. 3a",
+   "checked_figure": true,
+   "recomputed": "26.6/360 x 715.9 fs = 52.9 fs; the quoted +/-4.6 deg is +/-9 fs, purely statistical."
+  },
+  {
+   "issue_id": "X12",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The abstract wording is hedged ('consistent with a phonon mode that follows, not drives'), and a prompt cosine-like oscillation launched at t0 is reasonable grounds for 'follows'; what is not shown is the lattice (as opposed to charge-density) character of the mode, which is the substance already raised under the mode-assignment issues.",
+   "evidence": "Abstract; Results pp.15-19; Fig. 3",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X13",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "No correlation analysis is made, and in the synchrotron data both signals recover together over 1-100 ns (as expected for common cooling into the substrate), so 'not correlated with one another' is too strong; the different build-up times in Fig. 2 are real.",
+   "evidence": "Results p.15; Fig. 2d,e; SI Fig. 5b,c",
+   "checked_figure": true,
+   "recomputed": "Recovery 1 ns to ~80-100 ns: dq from -1.15e-3 to about -0.3e-3 (about 75%); dI/I from -0.60 to about -0.25 (about 58%)."
+  },
+  {
+   "issue_id": "X14",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The numbers in Fig. 2 do not support 'reaches its maximum and begins to relax within ~15 ps' as a statement about the lattice at later times: the XFEL shift is -1.1e-3 A^-1 at 16 ps and about -0.73e-3 at 50 ps, but the synchrotron shift is -1.3e-3 at ~0.15-0.2 ns and still about -1.15e-3 at 1 ns. A 100-ps response function cannot make a relaxing signal larger, so the lattice is at or near maximum expansion throughout the window in which the superlattice intensity decays, and the separation of the two extrema within the synchrotron data is a factor of a few, not more than ten.",
+   "evidence": "Discussion p.23; Results pp.14-15; Fig. 2a,d; SI Fig. 4c; SI Fig. 5c; SI Note 3 (-1.1e-3 and -1.3e-3)",
+   "checked_figure": true,
+   "recomputed": "1.3e-3/0.73e-3 = 1.8 (SR extremum vs XFEL at 50 ps); 1.3/1.1 = 1.18 vs XFEL maximum; SR extrema ~0.15-0.2 ns (lattice) vs ~0.5-1 ns (superlattice) gives a ratio of 2.5-7; dq/q = 1.1e-3/2.252 = 0.049%, dc = 0.012 A (paper's value reproduced)."
+  },
+  {
+   "issue_id": "X15",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Heating of a few tens of K is expected at this fluence and is consistent with the measured c-axis expansion, and on the paper's own static curve (SI Fig. 2b, steep between 300 and 390 K) a rise of about 45 K reproduces the -0.65 suppression; the joint 1-100 ns recovery fits cooling. No fluence or base-temperature series on the ns response tests this, so 'independently' is unsupported.",
+   "evidence": "Abstract; Results p.15; Fig. 2e; SI Fig. 2b; SI Fig. 5b",
+   "checked_figure": true,
+   "recomputed": "Static: I(300 K) about 11.5, 0.35 x 11.5 = 4.0 which is reached at about 345 K, i.e. +45 K. Energy: 3.7 mJ/cm2 over 100 nm = 370 J/cm3; C about 7 x 3R / (85.8 A^3 x N_A = 51.7 cm3/mol) = 3.4 J/cm3/K, so +110 K if fully absorbed and +33-55 K for 30-50% absorption."
+  },
+  {
+   "issue_id": "X16",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The only lattice coordinate measured is the c-axis spacing via (009); the argument therefore excludes pacing by the acoustic strain wave but not by lattice temperature or other structural coordinates, and its premise ('well after the lattice distortion has begun to relax') is not borne out by Fig. 2d, where the shift is still near maximum at 1 ns.",
+   "evidence": "Discussion p.23; Fig. 2d,e",
+   "checked_figure": true,
+   "recomputed": "SR dq(1 ns)/dq(max) = 1.15/1.3 = 0.88, i.e. only ~12% relaxed when the superlattice suppression is complete."
+  },
+  {
+   "issue_id": "X17",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "Correct that hopping is inferred by elimination with no valence- or hopping-sensitive probe, but the paper words it as 'suggesting'/'consistent with', states outright that the intensity cannot distinguish disorder from a homogeneous Fe2.5+ state and names the measurements needed; the unaddressed part is the thermal alternative.",
+   "evidence": "Abstract; Discussion pp.21-23; Fig. 4c,d",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X18",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "'Must therefore' is not derived: SHG is flat only out to 50 ps (while the superlattice goes from -0.07 to -0.16), and that is equally compatible with a surface-weighted, already saturated SHG signal versus a bulk-averaged X-ray signal, or with heating; the paper also cites ref. 25 for SHG scaling with charge-order correlation length, which sits awkwardly with SHG being blind to loss of c-axis correlation. The paper softens the claim elsewhere ('we consider ... more likely').",
+   "evidence": "Discussion p.21-22; Fig. 2b,c; SI Fig. 6c",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X19",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Only the in-plane d11 SHG channel was measured, so both the rotation and the 'largely unchanged' magnitude are untested inferences resting on the assumption that the interlayer valence imbalance is untouched; the paper does label them 'infer'/'inferred' in text and in Fig. 4.",
+   "evidence": "Discussion p.21; Fig. 4b caption; Methods SHG geometry",
+   "checked_figure": false,
+   "recomputed": "Geometry is self-consistent: with a 16.5 deg tilt the in-plane part is sin(16.5) = 0.28 P, so removing it entirely changes |P| by only 1 - cos(16.5) = 4%."
+  },
+  {
+   "issue_id": "X20",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "What is shown is that in-plane SHG and the superlattice intensity change within <= 0.3 ps, long before the c-axis acoustic strain (~15 ps), in one film; 'lattice' is represented only by the (009) position, so sub-ps internal ionic motion (which the paper itself detects at 1.4 THz and which is entangled with the fast superlattice drop) is not excluded, and generalising to 'an electronic ferroelectric' goes beyond one sample. The weaker statement survives; 'establish ... driven by electronic processes' does not follow as written.",
+   "evidence": "Abstract; Introduction p.9; Discussion pp.23-24; Fig. 2a-c; Fig. 3a",
+   "checked_figure": true,
+   "recomputed": "Quarter period of the 1.4-THz mode = 716/4 = 179 fs, comparable to the observed ~0.25-ps descent, so timing alone does not separate electronic from optical-phonon ionic response."
+  },
+  {
+   "issue_id": "X21",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "No switching, reversal or head-to-head speed comparison is measured, and the paper's own introduction (ref. 8) notes that above-gap excitation of conventional ferroelectrics also reduces polarization faster than the ions move, so a prompt partial SHG reduction is not by itself evidence of circumventing a speed limit. It is an outlook-level overstatement ('More broadly ...').",
+   "evidence": "Discussion p.23; Introduction p.4 (ref. 8)",
+   "checked_figure": false,
+   "recomputed": null
+  }
+ ],
+ "overall": "The issue set is reliable: every issue points at something real in the manuscript, and only four are overstated (wording-level objections or caveats the paper already states). The most important real problems are the slow-regime cluster (the synchrotron lattice shift is larger at 0.2-1 ns than the XFEL value and has not relaxed, and a ~45 K temperature rise on the paper's own static curve accounts for the -0.65 superlattice suppression, so 'independent' ns charge-order melting and 'the lattice cannot rate-limit' are not secured), and the 1.4-THz mode cluster (shear assignment by frequency analogy plus an unquantified (009) null, and an SHG trace that shows the same dip and rebound it is said to lack). The basic observation that SHG and the superlattice reflection respond within a few hundred femtoseconds, well before the ~15-ps strain, stands."
+}

@@ -1,0 +1,390 @@
+{
+ "paper": "arXiv:2611.20170v1 - Stabilization of LaH10 with Thorium: Superconductivity in (La,Th)H10 up to 232 K near 1 Mbar",
+ "issues": [
+  {
+   "issue": "The claim that Th substitution stabilises the LaH10 clathrate near 1 Mbar has no control: the Th content of the fcc phase is unmeasured and binary fcc ThH10 is itself stable to ~85 GPa.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The title/abstract causal claim rests on one decompression run (DAC S0, Fig. 1e, fcc lost at 93-95 GPa) with no La-only comparison and no composition of the fcc phase; a Th-rich or ThH10-like phase would persist to this pressure anyway.",
+   "evidence": "Abstract; Sec. 2.1 p.3; Fig. 1e; Table S1 (compositions only 'according to XRD')",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I1"
+  },
+  {
+   "issue": "The mixed (La,Th) solid-solution metal sublattice of the hydride phases is asserted, not shown: no composition measurement of the products, and unit-cell volumes cannot discriminate La from Th.",
+   "kind": "missing-data/SI",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "A-02",
+     "F-06"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "A-03",
+     "A-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "EDX (Fig. S2) is only on the starting La2Th film and is called semi-quantitative; the paper itself says the XH10/XH9 volumes are 'very close to those of LaH10, ThH10 and ThH9', so XRD gives no La:Th ratio for any hydride phase.",
+   "evidence": "Sec. 2.1 p.3; SI Sec. 2 and Fig. S2; Table S2 (fcc a=5.11 A, V=33.3 A^3 at 173 GPa)",
+   "checked_figure": false,
+   "recomputed": null,
+   "issue_id": "I2"
+  },
+  {
+   "issue": "The hP13 (La,Th)13H75, cF80 (La,Th)4H25 and A15 (La,Th)4H23 identifications at 70 GPa rest on a multiphase Le Bail fit with an unrefined profile and unexplained peaks, with compositions assumed from Y-H/La-Ce-H prototypes.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same problem raised, rated Minor"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. S18 caption states 'profile was not refined' and marks an unexplained peak; three large-cell phases plus distorted fcc are fitted to one powder pattern, and Table S2 volumes are not self-consistent with the assumed H contents, so 'identified' in the abstract is too strong.",
+   "evidence": "Sec. 2.2 p.5; Fig. 2d; Fig. S18 and S19 captions; Table S2 row 70 GPa; Fig. 5d",
+   "checked_figure": true,
+   "recomputed": "Table S2 at 70 GPa: hP13 XH5.77 V=33.68, A15 XH5.75 V=30.91 A^3/metal: same H content, volumes differ by 2.77 A^3 (9%); cF80 XH6.25 V=35.5, i.e. +4.6 A^3 over A15 for +0.5 H, about 4x the usual ~2 A^3 per H.",
+   "issue_id": "I3"
+  },
+  {
+   "issue": "The headline onset Tc = 232 K at 134 GPa comes from a single cell (DAC S1) with no magnetic-field series at that pressure, and its assignment to the cubic XH10 phase is inferred.",
+   "kind": "statistics/replication",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-01",
+     "B-02"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claims extracted, judged Supported with the single-sample/no-field caveat in the summary"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 5a shows a clean kink at 232 K and a full drop to zero for the 134 GPa curve, and XRD of DAC S1 at 126 and 133 GPa (Figs. S14, S15) does show fcc XH10 + hcp XH9, so the review's 'no XRD at 134 GPa' is wrong within the stated +-3 GPa; what remains is single-sample onset with no field data, normal for this field but worth stating.",
+   "evidence": "Fig. 5a p.10; Figs. S14, S15; Fig. S21b; Table S1",
+   "checked_figure": true,
+   "recomputed": "Other cells: 216 K (123 GPa), 205 K (140 GPa), 209 K (132 GPa, pulsed-field DAC): 232 K is 16-27 K above every other cell.",
+   "issue_id": "I4"
+  },
+  {
+   "issue": "'Superconductivity verified by two independent methods' overstates: the RF data are from a different cell (DAC SM, Ga-containing, 113-123 GPa) than the transport data, with no RF control run, so the two methods never probe the same transition.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-04",
+     "D-02",
+     "D-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-01",
+     "C-04",
+     "C-02"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "headline claim judged Supported; different-sample caveat rated Minor"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The caveat is real (Fig. S26 0 T point at another frequency, no empty-cell background), but zero resistance with a 16 T field series (Fig. 3b) already establishes superconductivity and an RF anomaly at 195-214 K with a downward field shift in a second cell is fair corroboration.",
+   "evidence": "Sec. 2.4 p.9; Fig. 3b; Fig. 4d,g; Fig. S26 caption",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I5"
+  },
+  {
+   "issue": "The RF feature near 253 K is presented as a second superconducting phase and attributed to (La,Th)H16 without a field-shift series, a control, or a resistive transition.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-05",
+     "C-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-05"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "judged Unsupported but rated Minor because the paper calls it preliminary"
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4d shows irregular spikes at 245-258 K rather than a step, plus one 2nd-harmonic step (Fig. 4f); the text hedges, but the Fig. 4d caption says 'two superconducting phases (~203 K and ~253 K)', the Discussion says 'even higher in some phases' and the Conclusions call XH16 'responsible', on a cell with 6-13 at.% Ga and an XH16 indexing that is itself only 'possible'.",
+   "evidence": "Fig. 4d,f p.8; Sec. 2.4 p.9; Conclusions p.11; Fig. S22 (about 1% deviation from BG fit)",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I6"
+  },
+  {
+   "issue": "Tc ~ 83 K for the XH5.75-6.25 phases at 81 GPa rests on one small RF reflection anomaly after polynomial background subtraction, with no field dependence, no resistance and no way to assign it to a phase in a four-phase sample.",
+   "kind": "missing-control/alternative",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "D-07",
+     "F-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "E-03",
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 4e shows a step of order 0.01-0.02 mV at 83 K in background-subtracted traces at 1.55-4.95 MHz; nothing shows it is superconducting, and the abstract quotes it as Tc at '70-80 GPa' while it was measured at 81 GPa.",
+   "evidence": "Fig. 4e p.8; Sec. 2.4 p.9; Fig. S27 caption; Abstract",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I7"
+  },
+  {
+   "issue": "The gap Delta(0) = 37 +- 4.5 meV and 2Delta/kTc = 4.9 +- 0.6 are fit parameters of the self-field Jc(T) model applied to a granular, degrading, multiphase bridge of uncertain cross-section, outside the weak-link-free conditions the method requires.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-03",
+     "E-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-03",
+     "D-05"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The paper itself says Jc 'is always underestimated due to intergranular barriers' and Fig. S24d shows degradation during the measurement; the cross-section is 2x7 um^2 in Fig. 3d but 'less than 1.5x7 um^2' in the SI, and neither reproduces the plotted Jc, so the 'experimental determination' of a gap is a model-dependent fit.",
+   "evidence": "Sec. 2.3 p.6; Fig. 3c,d; SI Methods p.S3; Fig. S24d; Table S3",
+   "checked_figure": true,
+   "recomputed": "Ic(10 K)=0.38 A: /14 um^2 = 2.7e10 A/m^2; /10.5 um^2 = 3.6e10; plotted and tabulated Jc = 1.95e10 implies 19.5 um^2. Tc implied by 2*37 meV/(4.9*0.08617 meV/K) = 175 K (matches offset). Eq. S1 with lambda=220 nm, kappa=80, 7x2 um: 6.0e10*(0.063+0.220) = 1.7e10 A/m^2, i.e. lambda follows from Jc magnitude assuming no weak links.",
+   "issue_id": "I8"
+  },
+  {
+   "issue": "'Only minimally suppressing superconductivity' holds for the best cell only: the Tc deficit relative to LaH10 is about 10-15 K at 134 GPa but 25-45 K in the other cells, and the Th content of the phase is unknown.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-01"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "B-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Fig. 5c places La-Th-H points at 190-232 K against LaH10 at about 240-250 K; the wording should be qualified, but a 5-18% reduction is still a high Tc and the conclusion survives with rewording (the composition part is issue I2).",
+   "evidence": "Abstract; Fig. 5a,c p.10; Table S3 (225 K onset at 173 GPa)",
+   "checked_figure": true,
+   "recomputed": "LaH10 ~245 K: 245-232 = 13 K (134 GPa); 245-205 = 40 K (140 GPa); ~250-225 = 25 K (173 GPa); 13/245 = 5%, 40/245 = 16%.",
+   "issue_id": "I9"
+  },
+  {
+   "issue": "The statement that replacing Ce with Th raises onset Tc by 20-40 K compares different samples, phases, La fractions and laboratories at nominal pressure, so the substitution effect is not isolated and the lower end is nearer 10-15 K.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-03"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same problem raised, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "B-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 5c shows every La-Th-H point above the (La,Ce)H9-10 points at 100-140 GPa, which is what the sentence says; cross-paper comparison at matched pressure is standard practice, and only the lower bound of the range is slightly generous.",
+   "evidence": "Sec. 2.3 p.7; Fig. 5c; Introduction (La-Ce-H Tc 176-190 K at 95-130 GPa)",
+   "checked_figure": true,
+   "recomputed": "La-Th: ~195 K (102 GPa), 216 K (123 GPa), 232 K (134 GPa); La-Ce ~178-190 K: differences about 15, 28, 42 K.",
+   "issue_id": "I10"
+  },
+  {
+   "issue": "The critical current, and hence the gap, is assigned to hexagonal (La,Th)H9 bridges between XH10 grains without any measurement tying the current-limiting path to that phase.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "E-02",
+     "C-09"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same problem raised, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "The bridge picture (Fig. 3d inset) is a proposal; it is supported only by the 190 K step in Fig. 3b and by XRD of XH9 in DAC S3, which also contains XH6, but it is the most plausible reading and is secondary to the method problem in I8.",
+   "evidence": "Fig. 3b,d p.6; Sec. 2.3 p.6; Table S1 (S3: XH10 + XH9 + XH6)",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I11"
+  },
+  {
+   "issue": "The abstract and conclusions state a single s-wave gap although the paper's own two-gap fit describes Jc(T) better and the data cannot separate the two.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "medium",
+   "A": {
+    "claims": [
+     "E-07"
+    ],
+    "severity": "none",
+    "status": "raised_lower",
+    "note": "claim extracted, judged Supported because the paper hedges the two-gap fit with sample degradation"
+   },
+   "B": {
+    "claims": [
+     "D-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "Fig. 3d does show the two-gap curve tracking the 60-120 K data better, but the paper says so, offers degradation (Fig. S24d) as the cause and words the claim as 'within s-wave model'; 'Unsupported' is too strong and the point is a corollary of I8.",
+   "evidence": "Fig. 3d; Sec. 2.3 p.7 (two-gap parameters); Abstract; Conclusions",
+   "checked_figure": true,
+   "recomputed": null,
+   "issue_id": "I12"
+  },
+  {
+   "issue": "The Discussion concludes from the empirical envelope Tc <= 2P that superhydrides 'cannot be stabilized' below 70 GPa with Tc well above 140 K, an extrapolation presented as an impossibility.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "F-08"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "judged Unsupported, rated Minor"
+   },
+   "B": {
+    "claims": [
+     "F-02",
+     "F-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Minor",
+   "reason": "Eq. 3 with b=0 gives 140 K at 70 GPa but with the paper's own b = 40 K gives 180 K, and an observed envelope cannot prove a bound; however this is a speculative closing remark, not a result of the paper.",
+   "evidence": "Discussion p.11, eq. 3; Fig. 5c",
+   "checked_figure": true,
+   "recomputed": "2 K/GPa * 70 GPa = 140 K; with b = 40 K: 180 K.",
+   "issue_id": "I13"
+  }
+ ],
+ "compare": {
+  "A": "All 9 of A's Major issues are real (7 valid, 2 valid_overstated); 6 are Major on my rating. It is the only review to rate as Major the weak hP13/cF80/A15 phase identification and the 253 K 'XH16 superconductivity' claim, both of which deserve it, and it missed no true Major that B found. It over-rates the single-cell 232 K onset (with a factual slip: XRD of DAC S1 at 133 GPa exists, Fig. S15), the 'two independent methods' caveat, and 'minimal suppression'.",
+  "B": "All 9 of B's Major issues are real (7 valid, 2 valid_overstated), but only 4 are Major on my rating: it promotes four secondary points (Ce-vs-Th 20-40 K, XH9 bridge attribution, single vs two gap, the 70 GPa/140 K extrapolation) to Major, and also over-rates 'minimal suppression'. It covers the 253 K claim and the low-pressure phase identification but rates both Minor, which under-weights two real Major problems. Its handling of the 232 K onset and the two-method claim (Supported with caveats) is better calibrated than A's.",
+  "better": "A",
+  "why": "Both reports catch the four core problems (stabilisation control, composition, 83 K RF anomaly, gap from Jc fit), but A's Major list additionally contains the two other real Major problems while B's extra Majors are secondary points, so an editor relying on A gets the more accurate priority list."
+ },
+ "notes": "The Supporting Information is included in the PDF and was read as text; figures checked visually: Fig. 3, Fig. 4, Fig. 5 (pages 6, 8, 10). Figs. S18, S26, S27 were judged from captions and text only. LaH10 reference Tc values (~240-250 K at 135-170 GPa) and the ThH10 stability limit (~85 GPa) were taken from Fig. 5c and from memory of the cited literature, not re-checked online. The I3 and I9 severities are borderline (Major/Minor) and a different call on either would not change the ranking."
+}

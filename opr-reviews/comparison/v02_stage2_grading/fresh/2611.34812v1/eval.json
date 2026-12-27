@@ -1,0 +1,114 @@
+{
+ "paper": "2611.34812v1",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The 1 x 31 x 4 nm box is exactly the set of surviving nodes of a 1 nm grid under one nominal planar-gate model (x = -157 and -156 are two adjacent grid planes), sitting ~3 nm from the SS2/P gate edge; no geometry or model-form systematic is budgeted, so nm-scale physical precision is not established. The real-data box is also tighter in z (4 nm) than the paper's own 'tight' synthetic case (22 nm at 0.1 ueV/mV, 20 uV) although the real lever-arm intervals are mostly wider, which points to a marginal intersection rather than genuine precision.",
+   "evidence": "Results p.4 (x=-157..-156, y=230..261, z=6..10); grid definition p.2; acceptance rule p.3; Fig. 2(c),(d); App. B; Fig. 3(c) text p.4",
+   "checked_figure": true,
+   "recomputed": "x: 2 grid planes (1 nm = one grid step); y: 261-230 = 31 nm (32 nodes); z: 10-6 = 4 nm (5 nodes) -> at most 320 grid nodes. Synthetic tight case: x 2 nm, y 5 nm, z 38-16 = 22 nm. Real 95% half-widths: P 0.4-0.6, T2 0.18-0.27, T1 0.60-0.85, S 0.43-0.75, SS2 ~0.05 ueV/mV vs 0.1 assumed in Fig. 3(c)."
+  },
+  {
+   "issue_id": "X2",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Appendix B varies only eps_r (10 -> 8) and sensor occupancy (16/18/20) plus one mesh test, evaluated on a single linecut through the sensor-dot centre and only for the P lever arm, then applied as a max relative deviation everywhere; gate geometry (the real device of [15] has four overlapping Al gate layers), layer thicknesses and other inputs are not varied, and the statement that only two inputs are imprecise is asserted, not shown.",
+   "evidence": "App. B p.7; Fig. 6(a),(b); ref. [15] Supplemental 'Device fabrication' (four layers of overlapping Al gates with thermally formed inter-layer oxide)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X3",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "'Exact device' is an overstatement: the stack (8 nm well, 2 nm cap, 15 nm Al2O3) matches [15], but the model shows a single planar gate layout at the oxide surface (Fig. 2d) whereas [15] reports four overlapping Al gate layers and only an SEM of a 'nominally identical' device; no simulated-vs-measured check (e.g. alpha_P = 0.053 eV/V) is given, and the stated P3/P4 occupancy (1,0) is the reverse of [15] (0 in dot 3, 1 in dot 4). The wording itself is minor; its consequence is the geometry systematic counted under X1/X2.",
+   "evidence": "Simulation Framework p.2; Fig. 1(a), Fig. 2(d); ref. [15] (arXiv:2401.14541v2) Sec. II, Fig. 1 caption and Supplemental 'Device fabrication'",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X4",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The sensor shift is the constraint that removes the 6 eA solution and the SiGe candidates (Fig. 2b -> 2c, last two rows of Fig. 8), yet its value appears only as '200 uV' in App. A and no interval is given anywhere; [15] itself quotes only 'approximately 200 uV' and reports significant sweep-to-sweep variation of the inferred dipole. The paper's own synthetic test shows the result is very sensitive to this tolerance (50 uV vs 20 uV).",
+   "evidence": "p.3 ('match this to an experimentally determined Delta mu'); App. A p.7; Fig. 8; Fig. 3(b) vs (c); ref. [15] Supplemental 'TLF dipole'",
+   "checked_figure": true,
+   "recomputed": "200 uV x 0.053 eV/V = 10.6 ueV sensor chemical-potential shift; no +/- stated."
+  },
+  {
+   "issue_id": "X5",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Acceptance is by per-observable overlap with each 95% interval, so the intersected region has no stated joint coverage; with five lever arms (plus an unquantified sensor interval) nominal joint coverage is well below 95%. A real statistical gap, but secondary to the unbudgeted model systematics.",
+   "evidence": "Acceptance rule p.3; Results p.4 first sentence",
+   "checked_figure": false,
+   "recomputed": "If independent: 0.95^5 = 0.774 (five lever arms), 0.95^6 = 0.735 (with sensor); Bonferroni lower bound 1 - 6 x 0.05 = 0.70."
+  },
+  {
+   "issue_id": "X6",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "App. C only asserts that spline interpolation retains 'the accuracy needed'; no interpolation error is given, and the mesh-refinement figures (3% on the dot chemical potential, 0.1% on the excluded potential) are quoted for the plane 1 nm above the well (z ~ 66 nm), not for z = 6-10 nm in the oxide next to a gate edge where the result lies. Since the lever arm is a small difference of ~1 V potentials, error cancellation needs to be shown; likely fixable with a convergence table.",
+   "evidence": "App. B last sentence p.7; App. C pp.7-8; Fig. 6(b) inset (phi_exc ~ -1 V near the surface)",
+   "checked_figure": true,
+   "recomputed": "0.1% of phi_exc ~ 1 V is ~1 mV, versus a signal of 5.6 ueV per mV of gate voltage obtained from differences of phi over 3-4 A; accuracy therefore relies on undemonstrated cancellation of correlated errors."
+  },
+  {
+   "issue_id": "X7",
+   "assessment": "partly_valid",
+   "severity": "Major",
+   "reason": "Right that the oxide assignment is conditional on the nominal model: lever arms alone allow 'the oxide and top of the SiGe spacer' (Fig. 2b) and only the sensor shift, whose tolerance is unstated, removes SiGe; the margin to either interface is just 5-6 nm with no geometry robustness test, and gate-side native oxide between the overlapping gate layers of the real device is outside the search. Wrong/weak on the interface point: only the exact interface planes were skipped, nodes 1 nm either side (z = 1, 14, 16) were searched and rejected, so 'bulk vs interface was not tested' is overstated.",
+   "evidence": "Search grid p.2 (z = 0-79 nm, interfaces excluded); Results p.4; Fig. 2(b),(c) captions; Fig. 8; ref. [15] Supplemental (overlapping gates)",
+   "checked_figure": true,
+   "recomputed": "Surviving z = 6-10 nm in a 0-15 nm oxide: 6 nm from the gate plane, 15 - 10 = 5 nm from the oxide/Si-cap interface."
+  },
+  {
+   "issue_id": "X8",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "Only x, y and z orientations were searched (p.2), so 'determined to be vertically oriented' and '3 to 4 eA' really say that, among axis-aligned dipoles, only z at 3-4 eA survives. For angstrom displacements the observables are linear in the dipole vector, so a tilted dipole with p_z ~ 3-4 eA plus a horizontal component is not excluded and would change both |p| and the localization box; the abstract's 'consistent with' wording is fine, the Results wording is not.",
+   "evidence": "p.2 ('3 TLF orientations ... along the x, y and z directions'); Results p.4; Fig. 8 bottom row; abstract",
+   "checked_figure": true,
+   "recomputed": "Plate-capacitor check of the vertical case: field in oxide per volt on P = 1/(eps_ox x sum t_i/eps_i) = 1/(10 x (15/10 + 2/11.7 + 50/13) nm) = 1/55 nm; d = 5.6e-3 x 55 nm = 0.31 nm, i.e. ~3 eA, consistent with Fig. 8 for a vertical dipole (in SiGe the same estimate gives ~4 A)."
+  },
+  {
+   "issue_id": "X9",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "True that the only validation is same-simulator synthetic data (Fig. 3, Fig. 7), which cannot reveal model error; but the paper says it 'demonstrates' a method and states in the Conclusion that devices with deliberately positioned defects would be needed for further validation, so this is an acknowledged limitation rather than a hidden one, and demanding a known physical source is beyond the scope of a re-analysis of published data. The substantive part (no model-mismatch test) is the same gap as X1/X2.",
+   "evidence": "Fig. 3 caption p.3; Results p.4 ('To assess the robustness...'); Conclusion p.5 ('experiments involving deliberately positioned defects, could provide further validation'); App. D, Fig. 7",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X10",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "Fig. 3(b),(c) do show one vertical 6 eA case and do not mark the true position, and the text does not give it; but four further cases with the true location marked by a yellow cross are in Fig. 7, and with same-simulator data and intervals centred on the true values the true configuration is inside the region by construction (recovered |p| = 6 eA, z = 16-38 nm matches the circled arrow in Fig. 3a). A presentation fix: mark the truth in Fig. 3.",
+   "evidence": "Results p.4; Fig. 3(a)-(c); App. D and Fig. 7(a)-(d)",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X11",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The sentence is a forward-looking 'provides a route' statement, which the single application does support for layers; the fair residue is that 'interfaces' is not backed, since interface planes were not candidate sites and even the tight synthetic case leaves a 22 nm z range, so few-nm depth accuracy is unshown. Wording should be tempered; no result depends on it.",
+   "evidence": "Abstract last sentence; Conclusion p.5; search grid p.2; Fig. 3(c) text p.4 (z = 16-38 nm)",
+   "checked_figure": false,
+   "recomputed": "Synthetic tight-case z extent: 38 - 16 = 22 nm, larger than the 2 nm Si cap and comparable to the 15 nm oxide."
+  },
+  {
+   "issue_id": "X12",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "The count is right (z: 6 and 2 eA; horizontal: y 7, x 9, y 4 eA, at different depths and magnitudes, no statistic), so 'generally' is not established by the five cases alone; but the paper also gives a grid-wide argument (Fig. 4: horizontal dipoles of every magnitude can fall below the 20 uV threshold) and the expected physics of image-charge screening between gate and 2DEG, so the trend is better supported than the issue allows.",
+   "evidence": "Results p.4; App. D p.8; Fig. 3(a), Fig. 7, Fig. 4(a)-(d)",
+   "checked_figure": true,
+   "recomputed": "Synthetic set: 2 vertical (6, 2 eA) vs 3 horizontal (7, 9, 4 eA) = 5 cases."
+  }
+ ],
+ "overall": "The issue set is largely reliable: every item points at something real in the paper and none is simply wrong, though five (X9-X12 and part of X7) overstate caveats the paper already concedes or that are settled by construction. The important real problems are that the nanometre localization box and the 'bulk ALD oxide' assignment are the surviving nodes of one nominal planar-gate model with no geometry/model-form systematic budget (X1, X2, X7), that the decisive sensor-shift constraint has no stated interval (X4), and that restricting the search to three axis-aligned orientations makes 'vertically oriented, 3-4 eA' and the box size conditional (X8). The qualitative picture (a roughly 3 eA vertical dipole component near the P gate) is plausible and agrees with a simple capacitor estimate and with ref. [15]."
+}

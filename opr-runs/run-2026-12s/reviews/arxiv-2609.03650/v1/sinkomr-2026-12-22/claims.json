@@ -1,0 +1,650 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "This flank method is widely used to extract electrochemical-potential fluctuations in semiconductor QDs",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1",
+        "C-012"
+      ],
+      "summary": "The flank method is established; Connors et al. use it on Si/SiGe dots."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "This quantity does not require the noise to follow a strict 1/f γ spectrum, since it integrates over the measured PSD Sµ (f ), and hence accounts for nonlinearities in the spectrum. This makes σµ a robust metric for comparison.",
+      "location": "p. 2, Eq. (1)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Fig. 3"
+      ],
+      "summary": "σµ avoids assuming 1/f but depends on unstated cut-offs and on any noise floor in the PSD."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Across an ensemble of measurements covering various tuning configurations, we extract a median charge-noise amplitude at 1 Hz",
+      "location": "p. 2; abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "The 85 plotted operating points give 1.17 µeV/√Hz, matching 1.16."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Our value for S1 places bilayer graphene well within the reported range.",
+      "location": "p. 3; abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-006"
+      ],
+      "summary": "1.16 lies inside the 0.1-10 µeV/√Hz range that the cited review states."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The observed agreement indicates that low-frequency electrostatic fluctuations are not elevated in BLG despite its distinct fabrication process",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "At the factor-of-a-few level the BLG value is not higher than typical literature values."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "bilayer graphene quantum dots represent a largely unexplored system.",
+      "location": "p. 1",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Ref. [52], the other recent BLG noise study, says the same of BLG charge noise."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Across variations in charge occupation, confinement, source-drain bias, and charge-sensor operating conditions, neither the noise amplitude nor the spectral dependence shows a reproducible trend in electrostatic tuning",
+      "location": "abstract; Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(n-p)",
+        "paper: Fig. 3(b-d,f-h,j-l)"
+      ],
+      "summary": "Holds for occupation, position and bias within scatter; fails for charge-sensor regime, where σµ rises about twofold."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Neither S1 , γ nor σµ shows systematic evolution with carrier number",
+      "location": "p. 3, Fig. 3(b-d)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b-d)"
+      ],
+      "summary": "19 plotted points show no monotonic trend beyond their scatter."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "We interpret the measured absence of charge-noise screening at high occupation numbers as an indication that the charge traps are either located in direct vicinity to the QD and with a narrow TLF separation",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 3(b-d)",
+        "C-009",
+        "C-010"
+      ],
+      "summary": "An unresolved trend with factor-of-several scatter does not locate traps."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "no systematic trend with respect to the effective dot position is observed",
+      "location": "p. 3, Fig. 3(f-h)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(f-h)"
+      ],
+      "summary": "No trend is visible across the plotted position range."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "these variations are not reproducible between repeated measurements (light vs dark blue points), indicating that they do not only arise from local differences in the material environment, but instead also from electrostatic changes that occur over time.",
+      "location": "p. 3, Fig. 3(f)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(f)"
+      ],
+      "summary": "The two repeats differ clearly in S1, so the noise is not fixed by gate position alone."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "all three quantities S1 , γ and σµ remain unchanged within the statistical uncertainty.",
+      "location": "p. 3, Fig. 3(j-l)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(j-l)",
+        "C-011"
+      ],
+      "summary": "No trend is resolved, but no statistical uncertainty is given to test \"unchanged within\" it."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "no systematic dependence of the extracted noise parameters is observed (Fig. 3(n–p)), indicating negligible sensor-induced activation of the TLF environment.",
+      "location": "p. 4, Fig. 3(n-p)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(n)",
+        "paper: Fig. 3(p)"
+      ],
+      "summary": "The plotted σµ rises with sensor power and its blockade and onset values do not overlap."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "this finding might suggest that the charge traps are not located primarily in the BLG layer itself",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-07"
+      ],
+      "depends_on": [
+        "B-06",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 3(n-p)"
+      ],
+      "summary": "Its premise of no enhancement fails for the sensor, and no energy-flow estimate is given."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "we do not find a significant rise in charge noise amplitude, frequency exponent or integrated charge noise between an electron temperature of 20 mK and 265 mK (see Sec. S5).",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "The data are only in the unavailable supplement."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "Together, these observations suggest that low-frequency charge noise in BLG quantum dots is governed by stochastic fluctuations of the local environment, largely decoupled from the electrostatic and current operating conditions",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-04",
+        "B-06",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Large uncontrolled scatter is shown; decoupling from sensor conditions is not."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "indicating that we extracted the intrinsic semiconductor noise.",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: abstract, pp. 3, 7",
+        "paper: Fig. 3(n-p)"
+      ],
+      "summary": "Weak tuning dependence does not place the source in the semiconductor, and the paper itself allows oxide or metal gates."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Consistent noise levels are further observed in double QDs",
+      "location": "abstract; p. 5, Fig. 4(a,b)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)"
+      ],
+      "summary": "The one DQD spectrum (0.87 µeV/√Hz) lies inside the single-dot distribution."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "confirmed using an independent superconducting resonator-based dispersive readout.",
+      "location": "abstract; p. 5, Fig. 4(b-d)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)",
+        "C-014"
+      ],
+      "summary": "A second device and readout give a value of the same order, inside the single-dot spread."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "agree well with those obtained from single and DQD transport measurements within experimental uncertainty",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "paper: Fig. 4(b)",
+        "paper: Fig. 2"
+      ],
+      "summary": "No uncertainties are given, γ differs (1.15 against 0.73), and the plotted resonator point disagrees with the text value."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The similarity in charge-noise amplitude of the DQD and the single QDs could indicate that the two individual QDs see only weakly correlated noise",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 5, Fig. 4(b)"
+      ],
+      "summary": "Uncorrelated dots of median noise would double the detuning power; the measured value is about half the single-dot median."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "reveals no measurable charge noise increase in weakly proximitized QDs.",
+      "location": "abstract; p. 5, Fig. 4(f)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 4(f)",
+        "paper: Fig. 2"
+      ],
+      "summary": "The TMD median is about 2 to 2.6 times the pristine value in power; the data exclude only larger changes."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "These measurements indicate that introducing a TMD layer does not inherently degrade the low-frequency charge stability of BLG quantum dots. The weakly proximitized BLG layer appears effectively decoupled from additional electrostatic disorder",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 4(f)"
+      ],
+      "summary": "One device shows no order-of-magnitude penalty; decoupling is not tested."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "our median charge-noise level predicts a charge qubit relaxation time at zero detuning of T1 = 410 ps.",
+      "location": "p. 6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: pp. 2, 6",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The golden rule with the stated S1 and Δ gives about 5 ns, not 410 ps."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the qubit is dephased by fluctuations of the electrochemical potential of each dot, resulting in Tφ = 140 ps.",
+      "location": "p. 6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: p. 6, Eq. (1)"
+      ],
+      "summary": "√2ħ/σ with a 1/f extrapolation from 1 mHz to 5 GHz gives 148 ps."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Here, we predict a dephasing time of Tφ = 720 ps",
+      "location": "p. 6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: p. 6"
+      ],
+      "summary": "The second-order prefactor and criterion are only in the supplement."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "This has been confirmed in Si QDs [28, 36] (Si/SiGe and SiMOS, respectively), but not yet verified for BLG.",
+      "location": "p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007",
+        "C-008"
+      ],
+      "summary": "Both find power-law noise over many decades, but [28] with exponent near 0.7, and the materials are listed in reverse."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "predict a charge-qubit coherence time of T2∗ = 390 ps, which agrees well with the measured range of T2∗ = 400−500 ps [6]. The agreement suggests that at this qubit frequency, coherence is primarily limited by charge noise.",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 6",
+        "C-003",
+        "C-002"
+      ],
+      "summary": "The agreement rests on the T1 that does not follow from the inputs, and compares with what Ref. [6] calls lower bounds."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "A recent study on high frequency noise sources in bilayer graphene [52] found a noise spectral density of 0.5 neV/ Hz between 4 and 10 GHz that was consistent with white-noise characteristics.",
+      "location": "p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Ref. [52] reports this."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "our estimate for BLG is consistent with T2∗ reported for charge qubits in GaAs quantum dots (250 ps [22], 400 ps [53]), reflecting the comparable charge-noise amplitudes between the two materials (Fig. 2), supporting a direct link",
+      "location": "p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The quoted GaAs values are a far-detuned linewidth value and a stated lower bound; [22] reports about 7 ns at degeneracy."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "These results validate BLG as a viable platform for coherent quantum information processing.",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04",
+        "B-01",
+        "C-05",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: pp. 6-7"
+      ],
+      "summary": "The data show noise amplitude is not an outlier; they do not by themselves validate coherent operation."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "We find that, from a charge-noise perspective, there are no obstacles for coherent control of spin, valley or spin–valley qubits in BLG.",
+      "location": "p. 7",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08"
+      ],
+      "basis": [
+        "paper: pp. 6-7"
+      ],
+      "summary": "The paper says it cannot predict spin or valley coherence because the mixing strength is unknown."
+    }
+  ]
+}

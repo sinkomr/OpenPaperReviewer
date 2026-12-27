@@ -1,0 +1,42 @@
+{
+ "paper": "2611.21593v1",
+ "issues": [
+  {
+   "issue_id": "U1",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "No control interferometer (no-EuS target, or two nonmagnetic arms under the same axial sweeps) is reported; the only acknowledgement of alternatives is one sentence that stray-field orbital effects 'may also contribute'. The paper's own Josephson model gives |phi_0| = 0.12 pi at alpha = 25 meV nm and ~0.002-0.006 pi at the simulated alpha = 7-10 meV nm (Fig. 7c, W = 100 nm), versus a measured excursion of 2.1-2.6 pi (Figs. 2c, 3a), and the magnitudes are never compared. The strong back-gate dependence (Fig. 3a) argues against a purely geometric loop flux, so the observation stands but the SOC-exchange phi_0 attribution is not established.",
+   "evidence": "Abstract; p.2 Fig. 2(c); p.3 text ('Orbital effects arising from stray magnetic fields may also contribute'); Fig. 3(a); End Matter App. C and Fig. 7(b,c); Fig. 4(a) alpha range 7.1-10.3 meV nm; Supplement 'Measurements' (1 deg cross-talk correction).",
+   "checked_figure": true,
+   "recomputed": "Model: reversal of magnetisation gives at most 2*0.12 pi = 0.24 pi at alpha=25 meV nm; measured delta phi_0 = 2.15 pi (Fig. 3a) to 2.45-2.64 pi (Fig. 2c) -> factor ~9-11 too small; at alpha~10 meV nm Fig. 7c reads |phi_0| ~5e-3 pi -> factor ~200. Cross-talk correction: 40 mT * sin(1 deg) = 0.70 mT = 1.5 periods of 0.46 mT = 3.0 pi, i.e. ~6 pi between -40 and +40 mT, about 2.5x the reported signal."
+  },
+  {
+   "issue_id": "U2",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Read off the figures, the zero-field separation of the two sweep branches in Fig. 2(c) is ~0.77 pi, whereas the remanent difference in Fig. 5(b) plateaus at ~0.42 pi for 40-60 mT excursions, at the same gate settings (VBG = 10 V, VPG = 5 V) and with no explanation. The paper's remanence claims are qualitative (persists, programmable), so they survive, but the discrepancy should be explained.",
+   "evidence": "p.2 Fig. 2(c) at mu0H_par = 0; End Matter Fig. 5(b) at mu0H_D = 40-60 mT; captions give identical gate voltages.",
+   "checked_figure": true,
+   "recomputed": "Fig. 2c at H=0: red +0.38 pi, blue -0.39 pi -> separation 0.77 pi. Fig. 5b: points at 40, 50, 60 mT = 0.42, 0.39, 0.42 pi. Ratio 0.77/0.42 = 1.8."
+  },
+  {
+   "issue_id": "U3",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "At the nominally identical setting (VBG = 10 V, VPG = 5 V) Fig. 3(a) and Fig. 3(b) both give delta phi_0 ~2.13-2.15 pi, while Fig. 2(c) gives 2.45 pi (up sweep) or 2.64 pi (down sweep) for phi_0(-40 mT) - phi_0(40 mT); the 0.3-0.5 pi gap far exceeds the Fig. 3 error bars and is not discussed. The factor-of-four back-gate suppression survives, but the gap is larger than the whole 0.2 pi plunger-gate trend in Fig. 3(b), so reproducibility needs to be quantified.",
+   "evidence": "p.2 Fig. 2(c) at +-40 mT; p.3 Fig. 3(a) point at VBG = 10 V and Fig. 3(b) point at VPG = 5 V; text 'Starting from the configuration used in Fig. 2'.",
+   "checked_figure": true,
+   "recomputed": "Fig. 2c: blue 1.13 pi - (-1.51 pi) = 2.64 pi; red 1.25 pi - (-1.20 pi) = 2.45 pi. Fig. 3a at 10 V: 2.15 pi; Fig. 3b at 5 V: 2.13 pi. Differences 0.30 pi and 0.49-0.51 pi. Fig. 3b total span 2.13 -> 2.34 pi = 0.21 pi."
+  },
+  {
+   "issue_id": "U4",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The diode efficiency is measured at a single gate setting and a single, unspecified magnetic history (Fig. 6); no sign reversal of eta under magnetisation reversal, no gate dependence and no nonmagnetic control junction are shown, so extrinsic time-reversal breaking (trapped flux, magnet remanence) is not excluded. Nonreciprocity in a lone junction does imply some symmetry breaking and the number itself is consistent, so this weakens a supporting, end-matter argument rather than a headline result.",
+   "evidence": "p.3 ('providing independent evidence for intrinsic symmetry breaking'); End Matter App. B and Fig. 6(a,b); Conclusion.",
+   "checked_figure": true,
+   "recomputed": "(5 - 8)/(5 + 8) = -23% with the rounded values in the text; histogram centres ~5.15 and ~7.8 nA give (5.15 - 7.8)/12.95 = -20.5%, consistent with the quoted (-21 +- 2)%."
+  }
+ ],
+ "overall": "All four issues are factually accurate; the figure read-offs behind U2 and U3 reproduce (0.77 pi vs 0.42 pi; 2.45-2.64 pi vs 2.15 pi). The most important is U1: the hysteretic, gate-tunable interference shift is real, but its attribution to a spin-orbit/exchange anomalous phase lacks a control and the paper's own model falls short of the measured excursion by one to two orders of magnitude. U2-U4 are internal-consistency and missing-test points that leave the qualitative conclusions standing, though the U3 discrepancy is larger than the entire plunger-gate effect."
+}

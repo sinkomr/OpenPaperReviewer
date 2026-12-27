@@ -1,0 +1,666 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The broadband THz pump spectrum spans the MnO AFMR frequency.",
+      "location": "p. 2, Fig. 1(c,d)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(d)"
+      ],
+      "summary": "The measured EOS spectrum covers 0.84 THz."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "all scans are referenced to a common delay-stage origin, preserving the relative timing between the incident THz field and the coherent magnon response across all temperatures",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2a, 4a",
+        "C-003"
+      ],
+      "summary": "Time zero at the sample is undocumented, walk-off is ignored, and two figures disagree in phase."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Direct linear electric-dipole excitation of the zone-center single-magnon mode is therefore forbidden by parity.",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3",
+        "C-011"
+      ],
+      "summary": "Standard selection rule for the average centrosymmetric structure; one cited refinement deserves a sentence."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Time-resolved birefringence measurements reveal long-lived coherent spin oscillations in the AFM phase.",
+      "location": "abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001"
+      ],
+      "summary": "Spectral peak is clear and follows the known mode."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the signal exhibits a clear, long-lived coherent oscillation that is well described by a single exponentially damped sinusoid",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "A single mode fits to within the noise; the noise would hide weaker components."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The observed mode is identified as the high-frequency AFMR branch of MnO from its resonance frequency and temperature dependence.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "C-001",
+        "paper: Fig. 2b"
+      ],
+      "summary": "Frequency and trend match the established mode."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "At base temperature, the AFMR occurs at f = 0.83 THz, in close agreement with previous far-infrared and THz-TDS measurements",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Within 0.01–0.02 THz of earlier values."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The AFMR softens from 0.83 THz at low temperature to 0.68 THz at 93 K",
+      "location": "p. 5, summary",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001"
+      ],
+      "summary": "Reproduced from the plotted data."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "This temperature dependence deviates from the simple mean-field form",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "The data lie well above mean field."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "with a temperature dependence that deviates from simple mean-field behavior and is well described by a molecular-field model including biquadratic exchange.",
+      "location": "p. 5, summary",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Agreement holds only to about 60–70 K; at 80–93 K the data lie systematically above the model."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "This behavior closely parallels that of the corresponding AFMR mode in NiO",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Qualitative softening is shared, though Ref. 9 is not shown to be its source."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the fitted amplitude remains approximately constant over most of the measured temperature range",
+      "location": "p. 3, Fig. 3(b)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "No trend, but the scatter is larger than the quoted intervals."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Below 70 K, the coherent oscillation persists beyond the measured time window, yielding a lower bound of τ ≳ 80 ps for the lifetime.",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "The bound has no stated uncertainty and the plotted data allow much shorter lifetimes."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The decay becomes resolvable near 86 K, where τ = 76 ps, and increases rapidly upon further warming, with the lifetime decreasing to τ = 20 ps at 93 K.",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 3c"
+      ],
+      "summary": "A shorter lifetime at 93 K is suggested; the two numbers are not determined."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The resonance softens and becomes strongly damped upon warming toward the Néel temperature.",
+      "location": "abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 3c"
+      ],
+      "summary": "Disappearance is shown; broadening and strong damping are not."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "is no longer resolved near T/TN ≈ 0.86.",
+      "location": "p. 5, summary",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "The 101 K data show no resolved mode."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "At 10 K, the fitted oscillation yields φ ≈ 29° (Fig. 4(a)), placing the response closer to the sine-like impulsive limit than to the cosine-like displacive limit",
+      "location": "p. 4, Fig. 4(a)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 4a, 4b",
+        "paper: p. 3 fit formula"
+      ],
+      "summary": "The Fig. 2a fits at the same temperature are near −cosine, the opposite class from the sine-like phase claimed from Fig. 4a."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The measured phase relative to the THz excitation closely resemble the response associated with Zeeman driving in NiO",
+      "location": "p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 2",
+        "C-005"
+      ],
+      "summary": "No NiO phase is presented."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Its sine-like excitation phase is consistent with a predominantly linear Zeeman torque from the THz magnetic field.",
+      "location": "p. 5, summary",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "A-03"
+      ],
+      "basis": [
+        "paper: pp. 3–5",
+        "C-005"
+      ],
+      "summary": "The assignment rests on analogy and symmetry; the phase evidence offered for it fails."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "these mechanisms do not constitute a direct linear electric-dipole coupling to the zone-center AFMR and cannot be quantitatively excluded by the present measurements.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "Correct as written."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the detected birefringence in MnO is markedly weaker than in NiO.",
+      "location": "abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: abstract, Fig. 2a"
+      ],
+      "summary": "The signal is weak; the comparison with NiO is not shown."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the small optical signal does not necessarily imply a small spin-precession amplitude.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3"
+      ],
+      "summary": "Correct as a caution."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We associate this suppressed optical visibility with the weak spin–orbit-mediated magneto-optical coupling of orbital-singlet, high-spin Mn2+.",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: abstract, p. 3",
+        "C-003"
+      ],
+      "summary": "Plausible but untested against domain and propagation effects."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "These results demonstrate that coherent magnon excitation and its optical detection are governed by distinct microscopic interactions.",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-03",
+        "E-03"
+      ],
+      "depends_on": [
+        "D-03",
+        "E-03"
+      ],
+      "basis": [
+        "paper: abstract",
+        "C-005"
+      ],
+      "summary": "A known general distinction, not a demonstrated result."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "One-magnon Raman excitation is also symmetry allowed through the antisymmetric, spin–orbit-mediated Raman tensor, but is expected to be weak for orbital-singlet Mn2+",
+      "location": "p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-010"
+      ],
+      "summary": "Cited support could not be read."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "yielding first-nearest-neighbor couplings of J1+ = −0.971 meV and J1− = −0.647 meV",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "paper: p. 5"
+      ],
+      "summary": "As labelled, the ordering contradicts earlier work and the paper's own mode energy."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "a next-nearest-neighbor coupling of J2 = −0.892 meV.",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-006"
+      ],
+      "summary": "Agrees with earlier determinations."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Noncollinear spin–orbit coupling calculations identify the (111) plane as the easy magnetization plane, yielding a magnetocrystalline anisotropy energy of 19.6 μeV/Mn.",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5",
+        "C-013"
+      ],
+      "summary": "Method not documented."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "a converged lattice sum of the full magnetic dipole–dipole tensor gives an interaction energy of 0.267 meV/Mn",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-007"
+      ],
+      "summary": "Consistent with established work."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "yields two zone-center modes at 0.122 and 0.866 THz. The upper mode is 99.6% polarized along [111], and its calculated energy of 3.58 meV agrees within ∼ 4% with the observed 3.45 meV",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01",
+        "F-03",
+        "F-04"
+      ],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "The upper mode is reproduced from the quoted parameters with the J1 labels exchanged."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "the gap of the observed resonance is governed primarily by long-range dipolar interactions rather than spin–orbit coupling alone.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-05"
+      ],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Matches established understanding."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "its eigenvector contains a small, in-phase transverse component of the two Mn sublattices, it produces a finite oscillating net magnetization that provides a magnetic-dipole coupling channel",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-05"
+      ],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Standard AFMR physics."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "we demonstrate, to our knowledge, the first phase-resolved strong-field THz excitation and optical time-domain readout of the MnO AFMR.",
+      "location": "pp. 1–2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "No counterexample found; the phase part is subject to D-01."
+    }
+  ]
+}

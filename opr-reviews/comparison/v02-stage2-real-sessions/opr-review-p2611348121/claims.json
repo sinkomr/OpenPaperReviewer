@@ -1,0 +1,670 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We simulated the exact device used in recent experimental characterization of a single TLF [15] using self-consistent Schrodinger-Poisson simulations.",
+      "location": "Simulation framework, p. 2; Fig. 1a",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 2, Fig. 1a",
+        "C-001"
+      ],
+      "summary": "stack matches [15]; geometry is of a nominally identical device and the P3/P4 occupancy is mirrored relative to [15]"
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The plunger-gate lever arm, αp was experimentally determined to be 0.053 eV/V.",
+      "location": "Simulation framework, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 3",
+        "C-001"
+      ],
+      "summary": "the value is plausible but is not traceable to a printed value or uncertainty"
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The detuning lever arms for P, T2, T1, S and SS2 are measured to be … µeV/mV respectively (95% confidence interval bounds)[15].",
+      "location": "p. 3 (values: P −5.6 +0.6/−0.4; T2 1.33 +0.27/−0.18; T1 0.24 +0.85/−0.60; S −0.03 +0.75/−0.43; SS2 0.005 +0.048/−0.052)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "numbers and level match Table I of [15]; the intervals are model-conditional and three include zero"
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "From this relation, ϵ was inferred at each applied gate voltage, and a linear fit of ϵ versus gate voltage offset provided the detuning lever arm",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 3",
+        "C-001"
+      ],
+      "summary": "the procedure in [15] is a joint model fit with fitted temperature, not a per-voltage ε and a linear fit"
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "While the change in charge configurations may not physically correspond to a single charge moving, the calculated multipole moment of the changing charge configuration is approximated to that of a monopole moving between two locations, consistent with the treatment adopted in similar prior work [16, 17].",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 2",
+        "C-003",
+        "C-006"
+      ],
+      "summary": "[16] uses the same two-site charge model; [17] gives only the dipole-as-tunnelling-charge equivalence"
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "On the simulation side, locally adaptive meshing and interpolation of the smoothly varying simulated observables enabled an efficient search over TLF configurations while maintaining the numerical accuracy required (Appendix C)",
+      "location": "Intro, p. 2; App. B, App. C, pp. 7 to 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: App. B, App. C",
+        "paper: Fig. 2d"
+      ],
+      "summary": "mesh error is quantified at one plane; interpolation error and the numerical accuracy required are not"
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "the magnitude of the monopole displacements varied from 1 Å to 10 Å. This is a proxy for the electric dipole moment of the defect and is a range consistent with what has been measured experimentally [18].",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 2",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "measured TLS dipoles in alumina reach about 3.3 eÅ, not 10 eÅ"
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "A candidate fluctuator configuration was deemed consistent with experiment only if, for every measured observable, the simulation interval defined by the estimated numerical uncertainty overlapped the corresponding experimental confidence interval.",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "the rule is stated clearly and Fig. 8 is consistent with it; its code cannot be inspected"
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We varied the location, orientation and magnitude of displacement of the monopole and determined the configurations consistent with each dataset within 95 % confidence.",
+      "location": "Results, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 3 (intervals), p. 4, App. A (200 µV with no uncertainty)"
+      ],
+      "summary": "95 % holds per lever arm; the shift's interval and the combined confidence are not given"
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "On the modeling side, two inputs are not precisely known: the dielectric constant of the ALD aluminum oxide and the number of electrons in the sensing dot.",
+      "location": "App. B, p. 7; Fig. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: App. B, Fig. 6",
+        "paper: p. 2 (stack parameters, \"exact device\"), p. 3"
+      ],
+      "summary": "two inputs were varied, at one linecut; others, notably geometry, were not, and the claim that only two are imprecise is not shown"
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We considered candidate defect locations in proximity to the P gate, to which the TLF is most strongly coupled.",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "the largest lever arm is P's and the box covers the neighbouring gates, with the result interior to it"
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We demonstrate that just using the chemical potential shift leads to an underconstrained problem and that multiple TLF locations, orientations and dipole moments are consistent with the same chemical potential shift.",
+      "location": "Intro, p. 2; Fig. 2a, Fig. 8 (row \"Sensor\")",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "one observable against five unknowns leaves a shell of solutions, as Figs. 2a and 8 show"
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "These additional measurements provide independent constraints on the TLF response, enabling spatial triangulation rather than localization based on a single experimental signature.",
+      "location": "Intro, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 3, Fig. 8",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "the lever arms add constraints, but they share an extraction and three are consistent with zero"
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Incorporating the gate-TLF detuning lever arms was critical to localizing the TLF, as shown in Fig. 2(b) and Fig. 8.",
+      "location": "Results, p. 4; Fig. 2b, Fig. 8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "Figs. 2b and 8 show the lever arms do the localizing"
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The TLF was localized to a region bounded by x = -157 nm and x = -156 nm, y = 230 nm and y = 261 nm, and z = 6 nm and z = 10 nm, as shown in Fig. 2(c).",
+      "location": "Results, p. 4; Abstract 4; Fig. 2c, 2d; Conclusion",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 3 to 4, App. B, Fig. 2c, 2d, Fig. 6",
+        "C-001",
+        "C-012"
+      ],
+      "summary": "a nominal-model region exists, but its 1 nm width and its confidence are not established and no systematic budget supports them"
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Based on the overlap of the configurations consistent with the various experimental measurements, we determine that the TLF is located in the ALD aluminum oxide.",
+      "location": "Results, p. 4; Fig. 2c",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 4, Fig. 2b, 2c, Fig. 1a"
+      ],
+      "summary": "in the oxide in the nominal model, with a 5 to 6 nm margin whose robustness is untested"
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The measurements are consistent with a vertically oriented TLF with a magnitude of 3 to 4 eÅ.",
+      "location": "Abstract 5; Fig. 8; Fig. 2b caption",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 8, Fig. 2b",
+        "C-001"
+      ],
+      "summary": "the abstract's hedged statement is what Fig. 8 shows; a rough plate-capacitor estimate gives the same order, about 3 eÅ, for a vertical dipole"
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "within the bulk of the atomic layer deposited aluminum oxide, identifying the material hosting this individual charge-noise source.",
+      "location": "Abstract 4; Intro, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 2 (search domain), p. 5 (Conclusion)",
+        "paper: Fig. 2c",
+        "C-001",
+        "C-007"
+      ],
+      "summary": "the oxide is the model-best location; \"identifying the material\" is stronger than a model-conditional position, with no validation"
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Based on the detuning lever arm data alone, the TLF is localized to the oxide and top of the SiGe spacer.",
+      "location": "Fig. 2 caption (b), p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "Fig. 2b shows the set spanning oxide and top of the spacer"
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The measurements also rule out the charge-trap model considered in Appendix A.",
+      "location": "Intro, p. 1; App. A, p. 7; Fig. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: App. A, Fig. 5",
+        "C-001"
+      ],
+      "summary": "full-charge traps at the sampled planes are excluded by a factor 12 in the model; other trap configurations were not mapped"
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "We determined that the simulations rule out charge traps at any of these locations because the gate-referred voltage shift of the charge trap is found to be at least 2.4 mV, which is an order of magnitude higher than the experimentally measured value of 200 µV[15]",
+      "location": "App. A, p. 7; Fig. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "Fig. 5 shows a trap shift of at least 2.4 mV, 12 times the measured 200 µV, in the paper's own simulation"
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "The TLF was determined to be vertically oriented, with an electric dipole moment consistent with charge displacements of both 3 Å and 4 Å.",
+      "location": "Results, p. 4; Fig. 8 (split from D-03 in Phase 3: the Results sentence is stronger than the hedged Abstract sentence, so the two are judged separately)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 2 (3 axes, 1 Å steps), Fig. 8",
+        "C-001"
+      ],
+      "summary": "vertical is the only axis-aligned orientation that passes; \"determined\" is stronger than the search supports"
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The tighter uncertainty bounds substantially improve the localization. Only vertically oriented TLF configurations remain consistent with the simulated measurements, all with a dipole moment magnitude of 6 eÅ except for one with a magnitude of 5 eÅ.",
+      "location": "Results, p. 4; Fig. 3c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "Fig. 3c shows what the text states, for one synthetic TLF generated with the same model"
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the localization volume contracts significantly, with the vertical range reducing to z = 16 nm to z = 38 nm and and the lateral extent in the xy plane reducing to x = -160 nm to x = -158 nm and y = 195 nm to y = 200 nm.",
+      "location": "Results, p. 4; Fig. 3c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "the printed extents follow from the text and figure for the single synthetic TLF"
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "This method is generally more effective at more precisely localizing vertically oriented fluctuators.",
+      "location": "Results, p. 4; App. D, p. 8; Fig. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Figs. 3, 7, App. D"
+      ],
+      "summary": "the five cases show the trend; \"generally\" is not supported by a statistic"
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Additionally, among the synthetic TLFs tested, vertically oriented fluctuators exhibit, on average, larger gate-TLF detuning lever arms than their horizontally oriented counterparts.",
+      "location": "Results, p. 4; App. D, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: p. 4, App. D",
+        "paper: Fig. 6b"
+      ],
+      "summary": "plausible, but no lever arms of the synthetic TLFs are shown"
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "This indicates that it is much more likely that a vertically oriented fluctuator is measured because they result in a stronger shift to the chemical potential of the sensing dot compared to horizontally oriented fluctuators of the same electric dipole moment.",
+      "location": "Results, p. 4; Fig. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Fig. 4, p. 4",
+        "C-001"
+      ],
+      "summary": "Fig. 4 shows lower detectability for horizontal dipoles; \"much more likely\" needs a threshold and a prior"
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "We further demonstrate the applicability of this approach across a range of fluctuator positions, electric dipole moments, and orientations",
+      "location": "Conclusion, p. 5; App. D",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Figs. 3, 7, App. D",
+        "C-012"
+      ],
+      "summary": "five self-generated cases are recovered; precision is poor for horizontal dipoles and no coverage is quantified"
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "Within these uncertainty bounds, the synthetic fluctuator is confined to a relatively large volume.",
+      "location": "Results, p. 4; Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "Fig. 3b and the text agree"
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "In this work, we demonstrate a spatial triangulation method for locating individual charge fluctuators in three dimensions in semiconductor spin qubit devices.",
+      "location": "Intro, p. 1; Abstract 2",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: pp. 4 to 5, Figs. 3, 7, Conclusion",
+        "C-001",
+        "C-002",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "the procedure is demonstrated in self-generated cases; accuracy on a real defect and generality to horizontal dipoles are not shown"
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "We have developed a methodology for spatially localizing individual charge fluctuators in semiconductor quantum dot devices using measurements readily accessible in existing architectures.",
+      "location": "Conclusion, p. 4 to 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [
+        "paper: Conclusion",
+        "C-001"
+      ],
+      "summary": "the measurements are standard in kind but demanding, needing a slow isolated TLF and a heating model"
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "This approach provides a route to determining which materials and interfaces host active charge fluctuators in semiconductor spin qubit devices.",
+      "location": "Abstract 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: p. 2 (search domain), Figs. 2, 7",
+        "paper: Abstract"
+      ],
+      "summary": "a model-based route, shown once and not validated; it separates a layer from its interfaces only if the model's z accuracy, untested, is a few nm or better"
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Noise correlations provide spatial constraints on individual TLFs, but quantitative location estimates depend on assumptions about the TLF's dipole orientation, magnitude and depth [3].",
+      "location": "Intro, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "[3] says the extracted positions depend on dipole and screening assumptions"
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Related electrostatic triangulation methods have also been used to locate individual donors in silicon [14].",
+      "location": "Intro, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "[14] triangulates a donor from gate couplings with electrostatic simulation"
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "Earlier attempts to locate TLFs or compare simulated TLFs with experimentally measured noise spectra have focused on correlations between noise spectra measured at different quantum dots or on changes in a quantum dot's chemical potential induced by the TLF [3, 16].",
+      "location": "Intro, p. 2",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "[3] uses correlations and [16] a dot-energy shift, as the sentence groups them"
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "More broadly, our results establish a framework for using semiconductor quantum dots as local probes of their electrostatic environment, offering a pathway toward identifying microscopic sources of charge noise and understanding their impact on qubit performance.",
+      "location": "Conclusion, p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "a framework in outline; \"establish\" outruns one unvalidated application"
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "Measurements of charge noise spectra in Si/SiGe quantum dots have revealed that low-frequency charge noise can be dominated by a small number of nearby two-level fluctuators (TLFs), with each qubit experiencing a distinct ensemble of fluctuators despite some degree of spatial correlation [2–4].",
+      "location": "Intro, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "[3] supports few TLFs, distinct per qubit and correlated; [2] supports part of it; [4] is a SiMOS device and supports only the few-TLFs clause in part"
+    },
+    {
+      "id": "F-09",
+      "group": "F",
+      "text": "Measurements across devices have linked reduced charge noise to thinner gate dielectrics [2], improved semiconductor-dielectric interfaces and improved structural quality achieved by reducing the silicon quantum well thickness [9].",
+      "location": "Intro, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "[2] shows noise rising with dielectric thickness and [9] links thin wells and interface quality to lower noise"
+    },
+    {
+      "id": "F-10",
+      "group": "F",
+      "text": "Charge noise remains one of the central obstacles to achieving high-fidelity gate operations in semiconductor spin qubits [1].",
+      "location": "Intro, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "basis": [],
+      "summary": "[1] reports charge-noise-limited coherence in a spin qubit"
+    }
+  ]
+}

@@ -1,0 +1,738 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "delay line length (±1900 ps) and duration of the laser pulses (300 fs) are the limiting factors for time resolution, allowing broadband detection of magnetization dynamics between 0.52 GHz and 1.6 THz.",
+      "location": "p2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Bandwidth follows from delay range and pulse length."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "With appropriate calibration [23], FemNoC directly probes the magnetization correlation function",
+      "location": "p2, Eq. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, SM Fig. 3",
+        "C-001"
+      ],
+      "summary": "Calibration for this film is not shown and the raw signal is comb-filtered, so access is not direct."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The probe spot radius (1/e2 ) is R0 = 1.2(1) µm in focus and can be increased by moving the sample in z dir. out of focus",
+      "location": "p2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Value is consistent with the measured z dependence."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the correction factor ψf is independent of frequency, as it is only determined by the laser repetition rate and the applied demodulation settings.",
+      "location": "SM, p12",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM Fig. 3",
+        "C-002"
+      ],
+      "summary": "The duty fraction of the detection comb follows from the demodulation and was measured."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "while there is a small influence of local heating, the results shown in the main text are not significantly altered from the true thermal magnon background.",
+      "location": "SM, p11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM Fig. 2"
+      ],
+      "summary": "Heating is a roughly 10 % effect that the uncertainty budget omits."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "C(∆t) peaks at zero delay and shows an oscillatory decay for increasing delay times.",
+      "location": "p2, Fig. 1a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown directly in Fig. 1a."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "At low fields, C(∆t) has a high amplitude and low oscillation frequency, while at high fields, the amplitude is significantly lower and the frequency higher.",
+      "location": "p2, Fig. 1a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown directly in Fig. 1a."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The absolute frequency values in the incoherent thermal spectrum are shifted to lower frequencies by about 1.5 GHz compared to the data for finite Pdr .",
+      "location": "p5, Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Both fields give a shift near 1.5 GHz."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the FMR line is significantly narrower than the width of the incoherent background.",
+      "location": "p5, Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Qualitatively visible in Fig. 3."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the microwave field excites magnon modes with k ≈ 0, which are at about 1.5 GHz higher frequencies than the minimum of the dispersion relation at finite ⃗k-vectors the FemNoC experiment is sensitive to",
+      "location": "p5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "1.5 GHz describes the signal centre; the simulated minimum is about 2.5 GHz below k = 0."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "To simulate C(∆t), for our specific sample, we calculate f⃗k at a given external magnetic field using the TetraX software package",
+      "location": "p4, Fig. 2b",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b, SM Kittel fit"
+      ],
+      "summary": "Inputs unstated; k = 0 frequency is 0.3 GHz off the paper's own Kittel fit."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "for each ⃗k we determine the additional factor ψp by summing over all modes j",
+      "location": "p8, Eqs. 12-13",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 7, 8, 12, 13",
+        "C-007"
+      ],
+      "summary": "Unnormalised sine modes give ψp = 1/2; normalised ones give 1, doubling the predicted signal."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This value fits well to the remaining systematic deviation Ψ = 0.86(25), we observe between the simulated and measured correlation amplitude.",
+      "location": "p9, Eq. 17",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-02"
+      ],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Eqs. 16-17, Table I"
+      ],
+      "summary": "Kittel-mode ellipticity and a wide Ψ interval cannot account for the deviation."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "As Ψ is in agreement with unity within the uncertainty, we conclude that our model faithfully predicts the thermal magnon correlation amplitude.",
+      "location": "p4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-02"
+      ],
+      "depends_on": [
+        "C-02",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Eqs. 3, 13, Table I, Fig. 2c"
+      ],
+      "summary": "Agreement depends on ψp = 1/2; with ψp = 1 the measured signal is about half the prediction."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "By performing Gaussian propagation of uncertainty we obtain a systematic amplitude uncertainty of 25 %",
+      "location": "Table I caption, p9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, Eq. 3, p2"
+      ],
+      "summary": "Spot radius, entering as R0 squared, is missing from the budget."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the simulation [Eq. (3)] is plotted as a red line, in excellent agreement with the experimental data",
+      "location": "p4, Fig. 2c",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2c-e, p4, p9"
+      ],
+      "summary": "Shape agrees; amplitude is set by the empirical factor Ψ."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The experimental data almost perfectly match the theoretical prediction in shape and amplitude.",
+      "location": "p4, Fig. 2d,e",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2c-e, p4, p9"
+      ],
+      "summary": "Shape agrees; amplitude is set by the empirical factor Ψ."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "fiducially reproduces the waveform and amplitude of the magneto-optical correlation signal for different experimental conditions.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "C-06",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Figs. 1a, 1d, 2c-f, p4, p9",
+        "paper: C-04"
+      ],
+      "summary": "Waveform and spot-size dependence shown at one field; amplitude not predicted independently."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "we extract the outline of the dispersion relation from the data measured in Fig. 2 d, proving the backwards compatibility of our model",
+      "location": "p4, Fig. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "A loose consistency check, not proof; one point lies outside the dispersion band."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "We also show that the k sensitivity of FemNoC can be systematically tuned by changing the laser spot size.",
+      "location": "p5, Fig. 2a-e",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown by the z scan."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "For Pdr = −20 dBm, only a small increase in C(∆t) in the same order of magnitude as the combined thermal magnon noise Cth (measured at Pdr = 0, Fig. 1 c) is evident.",
+      "location": "pp2-3, Fig. 1b,c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Read directly from Fig. 1."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The full correlation function (b) can be decomposed into thermal magnons Cth (c) measured at Pdr = 0 and excited magnons Cdr (d).",
+      "location": "Fig. 1 caption",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Residual after subtraction is a pure cosine."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "In the linear response regime, we find that the incoherent magnon background remains unaffected by the coherent drive",
+      "location": "Conclusion, p5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 1e, p3"
+      ],
+      "summary": "Constraint is tight only at low power; the conclusion drops the detectability caveat."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the coherent magnon population scales linearly with the applied microwave power.",
+      "location": "Conclusion, p5",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [],
+      "summary": "Shown over several decades."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "At higher driving powers, the amplitude of the coherent contribution scales sublinearly with roughly Pdr0.4",
+      "location": "p3, Fig. 1e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Exponent read from Fig. 1e agrees."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "four-magnon scattering is the likely process at work.",
+      "location": "p3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-11"
+      ],
+      "depends_on": [
+        "D-05",
+        "D-11"
+      ],
+      "basis": [
+        "paper: p3, Fig. 1e",
+        "C-003"
+      ],
+      "summary": "No test of the mechanism, and the angle is far below an estimated four-magnon threshold."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the corresponding magnon number per sample volume n (right axis).",
+      "location": "Fig. 1 caption",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Eq. 4, Table I, Fig. 1e, Eq. 13"
+      ],
+      "summary": "Plotted n axis disagrees with Eq. 4, and one conversion is applied to thermal and driven data."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "we quantify the onset of non-linear scattering at higher microwave powers when a magnon population of n ≈ 1022 m−3 is reached.",
+      "location": "Conclusion, p5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-06"
+      ],
+      "depends_on": [
+        "D-05",
+        "D-06",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 1e, Eq. 4"
+      ],
+      "summary": "Onset observed; its nonlinear-scattering origin is not shown and the density is uncertain by up to two."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "to extract the absolute magnon number density generated by the microwave excitation.",
+      "location": "Conclusion, p5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-07"
+      ],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 1e, Eq. 4, Table I"
+      ],
+      "summary": "Order of magnitude obtained; conversion inconsistent and no uncertainty given."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "C(0) can be converted to the precession cone angle θc",
+      "location": "Fig. 1 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p3, Fig. 1e"
+      ],
+      "summary": "Angle axis agrees with the stated formula, within the circular-precession approximation."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "three-magnon scattering from the Kittel mode is prevented by absence of compatible modes",
+      "location": "p3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: p3, Figs. 2b, 3c"
+      ],
+      "summary": "No dispersion at the drive field; estimates put modes at half the drive frequency."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "a single microwave absorption peak in |S21 | (Fig. 3 a) coincides with a strong increase in the magnetization correlation amplitude C(0)",
+      "location": "p5, Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in both maps."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "We attribute this resonance to the uniform precession mode of the magnetization at ⃗k ≈ 0",
+      "location": "p5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [],
+      "summary": "Kittel dependence identifies the mode."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We find γ = 28.1(1) GHz T−1 and Meff = 60.9(5) kA m−1",
+      "location": "SM, p10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "Values reproduce the measured resonance."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "femtosecond noise correlation spectroscopy enables a fully quantitative, time-domain measurement of both thermal and coherently excited magnon modes",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-04",
+        "D-09"
+      ],
+      "depends_on": [
+        "C-04",
+        "D-09"
+      ],
+      "basis": [
+        "paper: Figs. 1, 2",
+        "paper: C-02",
+        "paper: D-07"
+      ],
+      "summary": "Both signals measured; 'fully quantitative' is not yet established."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "So far, a direct, quantitative, time-domain measurement of the magnon population is lacking.",
+      "location": "p1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "No prior equivalent found in a limited search."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "These results open a new pathway towards the optical tomography of magnon modes in non-linear or non-equilibrium conditions and can be readily extended to study ultrafast incoherent dynamics",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: p5, p9"
+      ],
+      "summary": "Extension to ultrafast non-equilibrium study is not demonstrated."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The data shown in the figures of this study are made available on the scientific data repository KONDATA",
+      "location": "Data availability, p5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Data availability"
+      ],
+      "summary": "Repository identifier is a placeholder."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "We model the experimental data and extract the magnon number by simulating the magnon band structure of the sample, the magneto-optical response function, and the optical spot size",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 2-4, appendix"
+      ],
+      "summary": "Magneto-optical response is calibrated, not simulated."
+    }
+  ]
+}

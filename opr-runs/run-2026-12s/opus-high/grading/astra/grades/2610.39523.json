@@ -1,0 +1,1122 @@
+{
+  "paper": "2610.39523v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The Mo loop in the CCR at 4.5 K does not resolve different switching magnitudes for the two current polarities.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "B-02",
+          "B-03"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-01",
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-02"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "B-02",
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "B-03"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "In Fig. 1b the increasing and decreasing sweeps map onto one another under simultaneous current and voltage reversal to plot resolution, while Fig. 2b shows only the increasing sweep. C and D correctly bracket the switches despite C's overly literal claim of pointwise identity, whereas B and F give more decimal precision than the plotted sampling warrants and E assumes the nominal 1 mA step despite the 2 mA spacing of the plotted vertices.",
+      "evidence": "Abstract, §2 p. 3, §3.1 and Fig. 1b p. 4, Fig. 2b p. 5, Fig. 4a p. 7",
+      "checked_figure": true,
+      "recomputed": "Fig. 1b vector paths leave the zero-voltage plateau from +12 to +14 and −12 to −14 mA, returning from |I| = 4 to 2 mA. Using the last plateau points gives (12−12)/(12+12) = 0. Even opposite ends of those switch brackets give only 2/26 ≈ 0.077 in magnitude."
+    },
+    {
+      "issue_id": "I2",
+      "issue": "The field series supports suppression of the Mo switching current but does not establish field-dependent polarity asymmetry.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "B-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags symmetric loops and missing field reversal"
+      },
+      "F": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Checks endpoints and missing field reversal"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The outgoing jumps in Fig. 1c occur in matched positive and negative intervals at all six fields, as C reports, with the quoted currents representing approximate jump edges. E and F also correctly flag the lack of negative fields for a field-odd test, although a fixed-field polarity comparison is already possible.",
+      "evidence": "§3.1 and Fig. 1c, p. 4",
+      "checked_figure": true,
+      "recomputed": "Reading the plotted paths at 0, 0.1, …, 0.5 T gives pre-jump |I| ≈ 17, 15, 14, 14, 13, 12 mA on each side. Thus Δ|I_sw| ≈ 0 at each field, while the overall drop is (17−12)/17 ≈ 29%."
+    },
+    {
+      "issue_id": "I3",
+      "issue": "Equation 1 uses opposite transition types on a single sweep, so its reported η quantifies hysteresis rather than a difference between opposite switching currents.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-04",
+          "F-02"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-05",
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "The definitions below Eq. 1 explicitly pair negative retrapping with positive switching, yielding a large value even for a reciprocal hysteretic element. All six identify the problem, which concerns the physical interpretation of the index, while the published reduction is arithmetically sound.",
+      "evidence": "§3.2.4, Fig. 4a–b p. 7, Eq. 1 and current definitions p. 8, diode definition pp. 1–2",
+      "checked_figure": true,
+      "recomputed": "Using plateau edges in mA gives (12−2)/(12+2) = 0.714 in the CCR and roughly (4−3)/(4+3) = 0.143 in the second system, compatible with 0.16. From the reported numbers, 1−0.16/0.71 = 77.46% and 0.71/0.16 = 4.44. Matched switching edges give ≈0 in both."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "The narrower Mo loop in the 14 T apparatus is described as recovered polarity symmetry even though the main change is a fall in switching current.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-06",
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "At the same nominal 4.5 K, Fig. 4b shows a small residual loop and a much lower outgoing switch, with no resolved polarity imbalance in either panel. C is too definite about an unchanged return current given the broad CCR return interval, while B's description of coincident traces is approximate and E accepts the abstract's comparison in C-01 but questions its meaning in C-06 and F-01.",
+      "evidence": "Abstract, Fig. 4a–b p. 7 and §3.2.4 p. 8",
+      "checked_figure": true,
+      "recomputed": "From Fig. 4a to 4b the switch falls from ≈12–14 to ≈4–5 mA, roughly threefold. The ratio |I_r|/I_sw = (1−η)/(1+η) rises from 0.29/1.71 = 0.17 to 0.84/1.16 = 0.72."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "The high-current Mo branches differ in apparent resistance by a factor of about 2.7 under nominally identical electrical conditions.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Mentions lower switching current only"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 4a is consistent with the roughly 7.5 Ω resistance above Tc in Fig. 1a, while Fig. 4b gives a much smaller V/I. A and C identify a real unexplained discrepancy, B and E include it in broader objections, and D goes too far in diagnosing changed contacts, geometry or sample state from branches that need not both be fully normal.",
+      "evidence": "§2 p. 3, Fig. 1a p. 4, Fig. 4a–b p. 7",
+      "checked_figure": true,
+      "recomputed": "At 20 mA, V/I ≈ 0.148/0.020 = 7.4 Ω versus 0.0545/0.020 = 2.73 Ω, a ratio of 2.71. IV ≈ 2.96 versus 1.09 mW even at matched current."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "The 10 K NbN comparison film shows large CCR hysteresis without a resolved large polarity dependence of switching.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-06 notes similar hysteresis without testing NbN polarity"
+      },
+      "D": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "In Fig. 4c the two outer jumps are near ±12 mA while both returns are near |I| = 1 mA. F's small residual is plausible at the plotting resolution, and exact equality or a calibrated uncertainty cannot be inferred.",
+      "evidence": "Fig. 4c and caption p. 7, §3.2.4 p. 8",
+      "checked_figure": true,
+      "recomputed": "The original image spans 444 pixels for 40 mA with zero near x = 479. The plateau ends near x = 607 and 345 give 128/11.1 ≈ 11.5 and 134/11.1 ≈ 12.1 mA, hence η_sw ≈ −0.025 versus (11.5−1)/(11.5+1) ≈ 0.84 for Eq. 1."
+    },
+    {
+      "issue_id": "I7",
+      "issue": "Different temperatures and drive ranges confound the NbN comparison used to isolate the effect of the cryostat.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "A-10",
+          "C-09",
+          "C-10",
+          "C-11"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-07",
+          "D-04",
+          "D-05",
+          "D-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "C-07",
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "D-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Figs. 4c and 4d change both temperature and accessible dissipation, each capable of changing hysteresis, even if identical instruments were used. B's factor of about 100 is reasonable for endpoint power, and the single film noted by B and E limits generalization without invalidating the comparison by itself.",
+      "evidence": "§2 pp. 3–4, Fig. 4c–d and §3.2.4 pp. 7–8",
+      "checked_figure": true,
+      "recomputed": "12−10 = 2 K and 20/4 = 5 in maximum |I|. Using the plotted endpoints, 0.020×1.30 ≈ 26 mW versus 0.004×0.060 ≈ 0.24 mW, a ratio of ≈108. Even the ≈12 mA CCR jump is three times the entire positive reach of panel d."
+    },
+    {
+      "issue_id": "I8",
+      "issue": "The single displayed NbN sweep in Fig. 4d cannot establish absence of hysteresis at 12 K.",
+      "kind": "missing-data/SI",
+      "match_confidence": "low",
+      "A": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "C-07"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "C-07 flags one-way display, D-04 accepts no hysteresis"
+      },
+      "D": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Only a red I+ forward trace and increasing-current arrows appear in Fig. 4d, so near odd symmetry on that trajectory can be judged but overlap with a return sweep cannot. B, D and E make this explicit, A and F include sweep coverage in broader comparisons, and C notes the one-way plot yet says it shows no hysteresis.",
+      "evidence": "Fig. 4c–d, legend and arrows p. 7, text p. 8, protocol p. 3",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I9",
+      "issue": "The reported exact zero of NbN η in the 14 T system lacks a defined extraction from the smooth trace.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Questions comparability only in C-07"
+      },
+      "B": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "C-09 accepts both numbers"
+      },
+      "C": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-05 accepts both numbers"
+      },
+      "D": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 4d has rounded knees with no discrete switch or stated voltage criterion defining the two currents for Eq. 1. D, E and F correctly distinguish a plausible near-zero result under a symmetric threshold convention from an extracted zero, whereas B and C say both values reproduce.",
+      "evidence": "Fig. 4c–d p. 7, Eq. 1 and NbN values p. 8",
+      "checked_figure": true,
+      "recomputed": "At 10 K (12−1)/(12+1) ≈ 0.846. At 12 K choosing equal-magnitude thresholds by symmetry gives (a−a)/(a+a) = 0 for a > 0, but neither a threshold nor its uncertainty is specified."
+    },
+    {
+      "issue_id": "I10",
+      "issue": "The NbN control is treated as free of analogous oxide weak links without characterization of the measured film.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags uncharacterized control"
+      },
+      "B": {
+        "claims": [
+          "A-09",
+          "D-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "B-10",
+          "D-06"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes assumed weak-link absence"
+      },
+      "D": {
+        "claims": [
+          "C-09"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags missing NbN characterization"
+      },
+      "E": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags missing growth and composition evidence"
+      },
+      "F": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Section 3.2.4 moves from an expectation of oxidation resistance to an asserted absence in the interpretation of Fig. 4c, with no NbN growth, chemistry or junction evidence. B and F are right about the missing control, though excluding every possible weak link would exceed the specific oxide claim.",
+      "evidence": "§2 pp. 3–4, Fig. 3 p. 6 for Mo only, §3.2.4 and Fig. 4 pp. 7–8, conclusion p. 11",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I11",
+      "issue": "Improved sample cooling and faster experimental equilibration are inferred from the mounting arrangement without a measurement of the thermal response.",
+      "kind": "missing-data/SI",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-07",
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-05",
+          "E-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-05",
+          "E-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "C-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The helium path in Fig. 5 makes improved heat transfer plausible, but no in-sweep film temperature, thermal conductance or recovery trace substantiates the experimental observation claimed on p. 10. B's roughly equal return powers depend on a choice of threshold, and C's similar return currents would not establish equal heat removal with unequal resistive slopes.",
+      "evidence": "§3.2.4 pp. 7–8, Fig. 4a–b p. 7, Fig. 5 p. 9, first paragraph p. 10",
+      "checked_figure": true,
+      "recomputed": "Illustrative I_r²R using high-current slopes and plateau edges gives (0.002)²×7.4 ≈ 30 µW versus (0.003)²×2.7 ≈ 24 µW. Using 4 mA for the CCR edge instead gives 118 µW. These extrapolations are not thermometry."
+    },
+    {
+      "issue_id": "I12",
+      "issue": "The cryostat comparisons do not isolate better heat removal as the cause of the change in hysteresis.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-03",
+          "D-06"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-01",
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "The Mo resistance and switching scale change together in Fig. 4a–b, and the NbN conditions change in Fig. 4c–d, so the conclusion that thermalization controls the change requires an independent test such as varying the thermal link at fixed wiring and drive. Electrothermal feedback remains plausible, but E's suggestion that the changed electrical scales suffice and F's assertion that heating dependence is shown both exceed the evidence.",
+      "evidence": "Title and abstract p. 1, §2 pp. 3–4, Fig. 4 and §3.2.4 pp. 7–8, conclusion pp. 10–11",
+      "checked_figure": true,
+      "recomputed": "A rough resistive power scale at the outgoing edge is (0.012)²×7.4 ≈ 1.07 mW versus (0.004)²×2.7 ≈ 0.043 mW, a factor of ≈25. These are post-switch scales, not measured pre-switch heating."
+    },
+    {
+      "issue_id": "I13",
+      "issue": "The claimed role of finite thermal relaxation during the sweep is untested independently of quasistatic hysteresis.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-04 addresses sweep history without a timing objection"
+      },
+      "B": {
+        "claims": [
+          "A-10"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes missing sweep timing"
+      },
+      "C": {
+        "claims": [
+          "C-07",
+          "E-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags untested relaxation time"
+      },
+      "E": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "D-04 questions thermal causation without distinguishing lag"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "A stable hot resistive branch can persist down to a lower retrapping current even for slow sweeps, so loop width alone does not identify dynamic lag. C and E explicitly flag the missing timing test, and §2 gives no dwell time to compare with a relaxation time.",
+      "evidence": "Abstract p. 1, §2 p. 3, Figs. 1b and 4 pp. 4 and 7, discussion p. 8",
+      "checked_figure": true,
+      "recomputed": "For a simple thermal link τ = C_th/G and a ramp traverses ΔI in ΔI/|dI/dt|. The nominal 1 mA step gives neither the ramp rate nor the ratio of these times."
+    },
+    {
+      "issue_id": "I14",
+      "issue": "The conclusion blurs a diode-like appearance on one sweep with the generation of a physical polarity preference by electrothermal feedback.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-04",
+          "D-07"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-04",
+          "D-05",
+          "F-03",
+          "F-05"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-02",
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "D-03",
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "F": {
+        "claims": [
+          "D-04",
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "Fig. 2b can indeed look asymmetric, and p. 8 explicitly recognizes even Joule power, history and possible circuit asymmetry, so B's categorical dismissal of even a diode-like appearance is too strong. The conclusion's stronger language about generating current-direction asymmetry lacks a residual effect after matching histories, although C's sweep-history explanation still leaves the physical origin of the hysteresis open.",
+      "evidence": "Abstract p. 1, Figs. 1b, 2b and 4 pp. 4–7, §3.2.4 p. 8, conclusion pp. 10–11",
+      "checked_figure": true,
+      "recomputed": "For R even under matched reversal, P(−I) = (−I)²R = P(I). The same 12 and 2 mA edges produce (12−2)/14 = +0.71 on an increasing sweep and (2−12)/14 = −0.71 on a decreasing sweep, without a preferred polarity."
+    },
+    {
+      "issue_id": "I15",
+      "issue": "The Energy2D calculation cannot establish that the measured cryostats have the simulated relaxation dynamics or link those dynamics to switching.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "C": {
+        "claims": [
+          "E-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "D": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "E-10"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Identifies the model limitations at Minor"
+      },
+      "F": {
+        "claims": [
+          "D-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Fig. 6 shows faster warming toward equilibrium with convection, but uses room-temperature properties, no Joule source and no modeled helium flow or calibrated cryogenic boundaries, limitations acknowledged in §3.2.5 yet overstepped in the conclusion. C's fast layer diffusion estimates are plausible, though they do not by themselves rule out a much longer relaxation time of the assembly.",
+      "evidence": "§3.2.5 pp. 9–10, Fig. 6a–c p. 10, conclusion p. 11",
+      "checked_figure": true,
+      "recomputed": "At 30 s the blue and red curves reach roughly 14 and 4 °C on a 0–50 °C map. With t ≈ L²ρc/k, the tape gives (2×10⁻⁴)²×1420×1090/0.12 ≈ 0.52 s, Si gives (5×10⁻⁴)²×2329×700/130 ≈ 0.0031 s and copper (10⁻³)²×8933×385/401 ≈ 0.0086 s."
+    },
+    {
+      "issue_id": "I16",
+      "issue": "The GI-XRD pattern does not uniquely establish the proposed crystalline Mo and oxide mixture because the five main peaks also fit one cubic sequence.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "A-03 accepts indexing, A-04 disputes only peak prominence"
+      },
+      "B": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "none",
+        "status": "raised_lower",
+        "note": "Accepts coexistence but notes unverifiable Mo indexing"
+      },
+      "C": {
+        "claims": [
+          "B-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Finds the same cubic alternative at Minor"
+      },
+      "D": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "A-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions phase assignments without wavelength or standards"
+      },
+      "F": {
+        "claims": [
+          "A-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions wavelength, references and oxide location"
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "C and D correctly identify a competing indexing in Fig. 3a, where the Mo markers sit on a tail and a tiny feature and §2 supplies no wavelength for an absolute spacing check. The Raman hump in Fig. 3b is compatible with oxide, but neither resolves the indexing nor establishes spatial distribution, and the cubic sequence alone cannot identify a compound or prove a mixture.",
+      "evidence": "§2 p. 3, §§3.2.1–3.2.2 and Fig. 3a–b pp. 5–6",
+      "checked_figure": true,
+      "recomputed": "From the vector trace, 2θ ≈ 17.81°, 20.47°, 29.07°, 34.22°, 35.80°. Normalizing 3 sin²θ/sin²θ₁ gives ≈3.00, 3.96, 7.89, 10.84, 11.83, near the fcc h²+k²+l² sequence 3, 4, 8, 11, 12 for 111, 200, 220, 311, 222."
+    },
+    {
+      "issue_id": "I17",
+      "issue": "The cryostat comparison cannot exclude an intrinsic weak-link contribution to the Mo hysteresis.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Addresses possible weak links only"
+      },
+      "B": {
+        "claims": [
+          "D-08"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions inference from cooling"
+      },
+      "C": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags confounded basis for exclusion"
+      },
+      "D": {
+        "claims": [
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Questions evidence for links, not their exclusion"
+      },
+      "F": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes intrinsic hysteresis not excluded"
+      },
+      "assessment": "partly_valid",
+      "true_severity": "Minor",
+      "reason": "Fig. 4 does not separate weak-link hysteresis from self-heating, which could itself occur at weak links. D correctly preserves that possibility but the conclusion rejects a solely intrinsic account of the apparent signal, and pp. 5–6 already present the network as hypothetical, so exclusion of any contribution overreads the paper.",
+      "evidence": "Fig. 2 and text p. 5, §3.2.1 p. 6, Fig. 4a–b p. 7, conclusion pp. 10–11",
+      "checked_figure": true,
+      "recomputed": null
+    },
+    {
+      "issue_id": "I18",
+      "issue": "The experiments illustrate a risk of misidentifying hysteresis but do not establish how thermalization affects the diagnosis of a genuine diode signal.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "F-01 accepts the general caution"
+      },
+      "B": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Limits result to retrapping measures"
+      },
+      "C": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Calls this illustrative evidence"
+      },
+      "D": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "E": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Notes lack of a change in polarity difference"
+      },
+      "F": {
+        "claims": [
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "Neither configuration provides a resolved switching asymmetry against which to test diagnostic sensitivity, as D and F observe. The last paragraph on p. 11 nevertheless offers sound experimental advice supported by the misleading single-sweep index, so only the breadth of the claim to have established it needs adjustment.",
+      "evidence": "Fig. 4 p. 7, Eq. 1 p. 8, final paragraph p. 11",
+      "checked_figure": true,
+      "recomputed": null
+    }
+  ],
+  "compare": {
+    "A": "All 12 high-rated issues have a material basis, including the Mo resistance discrepancy and the incorrect polarity interpretation of η, though the critique of the headline language needs qualification. A misses the undefined NbN zero and the specific relaxation-time test, accepts the phase indexing and underweights the uncharacterized NbN control. Critical fits the central Mo and causal claims, but overstates the individual NbN findings.",
+    "B": "All 13 high-rated issues address material problems, with particularly useful estimates of the NbN power mismatch and Mo switching scales. B accepts the NbN zero despite the lack of a threshold, gives little weight to timing and stops short of the competing cubic indexing. Its Critical ratings on Mo switching and Eq. 1 are appropriate, but it dismisses even the qualified single-sweep appearance too strongly and understates the failure to isolate cooling.",
+    "C": "All 11 high-rated issues have a material basis, and C gives particularly good switching brackets, field values and a specific objection to the relaxation argument. It misses the direct NbN polarity check, accepts the zero and absence of hysteresis too readily, and underweights both the NbN control and its own valuable cubic indexing observation. Uniform Major ratings understate the central switch versus return error and the causal overclaim.",
+    "D": "Fourteen of 16 high-rated issues hold at Major or above, including the alternative diffraction indexing and the separate defects in the NbN comparison. D underweights the unverified NbN microstructure and lack of a time-dependent test, and infers too much about the source of the resistance change. It correctly makes the Mo polarity claim Critical but underrates Eq. 1 and causal isolation, while elevating two narrower qualifications about weak links and general advice.",
+    "E": "All 12 high-rated issues have a material basis, particularly the distinction between a missing reverse trace and an undefined NbN zero, and the lack of a relaxation test. E notices but underweights the field, phase identification, NbN characterization and simulation problems. Its Critical concern about the cooling inference is well motivated, though the electrical changes alone do not prove a cause and the Mo polarity and η errors merit more than Major.",
+    "F": "Twelve of 13 high-rated issues hold at Major or above, with strong checks on the NbN switching values, zero assignment and control premise. F misses the Mo resistance discrepancy, does not isolate the timing question and gives too little weight to the field and phase evidence. It correctly prioritizes the Mo polarity failure but underrates the metric and causal problems and overstates the objection to the general experimental caution.",
+    "ranking": [
+      [
+        "D"
+      ],
+      [
+        "E"
+      ],
+      [
+        "B"
+      ],
+      [
+        "F"
+      ],
+      [
+        "A"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "best": "D",
+    "why": "D combines the central switching diagnosis with the broadest coverage of material problems, including the Mo resistance mismatch, the independent defects in Fig. 4d and a quantitatively credible alternative indexing of Fig. 3a."
+  },
+  "notes": "I read all 13 pages and inspected Figs. 1–6, including the vector traces in Figs. 1 and 3 and the embedded image of Fig. 4. Plot coordinates bracket transitions and do not supply raw measurements, repeated-sweep uncertainties or an unshown reverse sweep. Fine annotations in the SEM inset and the simulation maps were too small for independent dimensional or local temperature measurements. No outside reviews or external sources were used. Counts refer to distinct issues rated Major or Critical by each report. Each compound high-rated claim is assigned once to its most relevant issue, with secondary observations discussed in the reasons. The weakest match is I8, where A and F flag unequal sweep coverage without spelling out the full inference. Ranking weighs central errors and the reliability of the checks, including whether the report accepts an unextractable zero, as well as coverage."
+}

@@ -1,0 +1,783 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The calculated projected density of states (PDOS) using density functional theory (DFT) predicts an indirect band gap (Eg) of 1.2 eV",
+      "location": "p. 4; Fig. 1b, 1c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c",
+        "C-002"
+      ],
+      "summary": "The plotted bands give 1.21 eV between Γ and T, in line with a published PBE value of about 1.1 eV."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "similar to measured and reported values",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "C-005",
+        "C-002"
+      ],
+      "summary": "The gap matches other PBE calculations but is 0.38 eV (24%) below the 1.58 eV measured in the cited paper."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The CBs are predominantly composed of Re 6d orbitals, while the VBs are hybridized with Re 6d and Se 4p orbitals",
+      "location": "p. 3, Fig. 1 caption",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b, 1c"
+      ],
+      "summary": "The Re and Se weights are shown, but the rhenium valence d shell is 5d, not 6d."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The excitation fluence used in transient XUV experiments was ~9 mJ/cm2, resulting in an excited carrier density of ~4.1 × 1021 cm-3",
+      "location": "p. 4; SI p. 16",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "paper: SI p. 16"
+      ],
+      "summary": "The two numbers agree for an absorption depth near 44 nm, though the inputs are not given."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the BSE calculated ground state agrees well with the measured ground state reflectivity of the sample",
+      "location": "SI p. 18; Fig. S3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3a, S3b"
+      ],
+      "summary": "Agreement is fair at the Re edge; at the Se edge the curves diverge above 57 eV, where the electron signal is read."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Geometry optimizations employed an input Re6Se8Cl2 unit cell containing 16 atoms and were based upon the lattice parameters a = b = c = 6.67 Å",
+      "location": "SI p. 18",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI p. 18",
+        "C-003"
+      ],
+      "summary": "The measured cell is about 6.6 × 6.6 × 8.8 Å; three equal edges do not describe this layered crystal."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We simultaneously measure photodynamics at the Re O2 and Se M4,5 edges",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b",
+        "paper: Fig. 2b",
+        "C-003",
+        "C-007"
+      ],
+      "summary": "Signals near both edges are shown, but the \"Re O2\" window also contains Re 4f transitions that the paper never mentions."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The positive signal at ~45 eV shifts to higher energies (blueshift) with concomitant decreases in amplitude",
+      "location": "p. 5; Fig. 2a, 2b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a, 2b"
+      ],
+      "summary": "The 45 eV peak loses amplitude relative to the 46.2 eV peak; a shift of the peak itself is at most about 0.2 eV."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Kinetic trace of hot hole thermalization at the Re O2 edge averaged across ~44–45 eV",
+      "location": "Fig. 2d and caption; p. 7 (0.8 ± 0.2 ps)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "A decay near 0.8 ps to about a third of the peak is visible; what decays is an amplitude."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The spectral shift associated with hole thermalization in the VBs occurs on a timescale of 0.8 ± 0.2 ps, with an energy shift of ~0.4 eV",
+      "location": "p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: p. 7",
+        "paper: Fig. 2d"
+      ],
+      "summary": "Fig. 2d plots an amplitude in a fixed window; no figure shows a 0.4 eV shift."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "This theoretical assignment agrees well with experimental spectra immediately following photoexcitation",
+      "location": "p. 6; Fig. 2b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 2b",
+        "paper: Fig. S4c",
+        "paper: SI p. 19"
+      ],
+      "summary": "Two peaks appear in both, but the lower one is calculated 0.9 eV too low, and only four cutoffs were compared by eye."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "there is significant thermalization of holes at the Re O2 edge following photoexcitation, but minimal thermalization of electrons",
+      "location": "pp. 6–7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-03",
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2b, 2d",
+        "paper: Fig. 4a",
+        "paper: Fig. S4c",
+        "paper: SI p. 19",
+        "C-004"
+      ],
+      "summary": "Fast loss of low-energy absorption beside a nearly constant band-edge signal fits hole cooling, but the model does not conserve holes, so the extent of cooling is not established."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The first component is best described by hole thermalization in the VBs, as demonstrated by our BSE theory",
+      "location": "p. 7; SI p. 17",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. S2a",
+        "paper: SI p. 17"
+      ],
+      "summary": "Component 1 keeps one spectral shape at all delays and contains the electron bleach, so it cannot represent hole thermalization."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "SVD reveals that BGR is observed around ~46.5 eV",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "paper: p. 7",
+        "paper: Fig. S2b",
+        "paper: Fig. 2c"
+      ],
+      "summary": "The 46.5 eV feature is also assigned to holes, component 3 is never shown alone, and no spectrum with a reduced gap was calculated."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "enabling decomposition of excited-state dynamics into the contributions of electron, hole, band gap, and phonon dynamics occurring around Re and Se atoms",
+      "location": "Abstract; p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07",
+        "B-08"
+      ],
+      "basis": [
+        "paper: Fig. S2",
+        "paper: pp. 7, 10, 17"
+      ],
+      "summary": "Positive and negative features are resolved at both edges, but the SVD does not separate physical channels and gap and phonon signals are given only at Re."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "At longer pump-probe time delays, the reduced absorption at ~58.1 eV disappears, and an increased absorption feature appears at ~57.5 eV",
+      "location": "p. 8; Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a, 3b"
+      ],
+      "summary": "Both changes are visible; the early minimum is nearer 57.9 eV."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "We assign the transient reflectance changes at ~57.5 eV and ~59.3 eV to an XUV transition from the Se 3d3/2 core-level to the VBs and CBs, respectively",
+      "location": "p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 3a, 3d",
+        "paper: Fig. S3b",
+        "paper: Fig. S5c"
+      ],
+      "summary": "The 1 eV spacing and the model support the assignment, but the two hole partners evolve in opposite directions and their overlap was not fitted."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The feature at ~56.5 eV attributed to a Se 3d5/2 transition to the VB has a time constant of 0.9 ± 0.2 ps (red)",
+      "location": "Fig. 3 caption, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d"
+      ],
+      "summary": "The decay and its fit are shown; the fit function is not given."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "we observe that the hole states have strong Re orbital contributions, particularly near the top of the valence bands",
+      "location": "p. 9",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c",
+        "paper: p. 9"
+      ],
+      "summary": "The highest valence band is Re-weighted along most of the path in Fig. 1c, but Se-weighted at its maximum at Γ, as the same paragraph later says."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "identify hot hole transfer from Re to Se atoms",
+      "location": "Abstract; pp. 9, 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "C-02",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3d",
+        "paper: Fig. S5c",
+        "paper: p. 9"
+      ],
+      "summary": "A sign change at 57–58 eV fits hole relaxation toward Se-weighted states, but no net gain of holes on Se is shown."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "this suggests that the hole transfer from Re to Se atoms slows down overall hole diffusion at Se sites, which leads to the observed spectral crossing at the Se edge",
+      "location": "p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "C-05"
+      ],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: p. 9",
+        "paper: Figs 2d, 3d"
+      ],
+      "summary": "No measurement in the paper is sensitive to hole diffusion."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "our BSE theory that requires 0.6 eV higher hole cutoff energies on Re sites than Se sites to agree with experiment",
+      "location": "p. 9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Figs 2b, 3b, S4, S5"
+      ],
+      "summary": "The 0.6 eV is one step of a four-point grid, smaller than the 0.5 to 0.9 eV misfit of the calculated peaks."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The electrons in the CB at ~59.3 eV have a thermalization time constant of 0.8 ± 0.4",
+      "location": "Fig. 3 caption, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d"
+      ],
+      "summary": "The electron bleach falls from about 2.5 to 1.35 with the quoted time constant."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "there is little to no electron thermalization, while the holes do thermalize",
+      "location": "p. 8; also pp. 7, 11, 20",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "C-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3d",
+        "paper: Fig. S5c",
+        "paper: p. 8",
+        "paper: SI p. 19"
+      ],
+      "summary": "No energy shift of the electron bleach is resolved, but its amplitude halves in 0.8 ps, which the fixed-electron model does not give."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "we infer the existence of flat conduction bands",
+      "location": "Abstract; p. 11; \"confirm\" on p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 1c",
+        "paper: pp. 3, 11",
+        "C-002",
+        "C-001"
+      ],
+      "summary": "Narrow conduction bands are in the calculation; the measured lack of an electron shift does not demonstrate them."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "suggesting that the VBs are much more dispersive, with more delocalized electronic states than the CBs",
+      "location": "p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 1c",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The calculated valence edge is somewhat more dispersive (width larger by about a third, lighter mass), not much more, and photoemission finds it nearly flat at 300 K."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Ultrafast Hole Transport and Electron Localization in Superatomic Re6Se8Cl2",
+      "location": "Title (the electron half; the hole half is judged in C-05 and C-06)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-03",
+        "D-04"
+      ],
+      "basis": [
+        "paper: title",
+        "paper: pp. 9, 11"
+      ],
+      "summary": "No measurement of electron localization is reported, and the body never argues for it beyond \"more delocalized\" valence states."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "display a time-dependent modulation of intensity with a periodicity of 270 fs (3.6 THz)",
+      "location": "p. 10; Fig. 4a, 4b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a",
+        "paper: Fig. 2a"
+      ],
+      "summary": "The sine curve drawn in Fig. 4a has a period of 0.56 ps, 1.8 THz, and so do the data; 270 fs is half of it."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "We observe phonon oscillations",
+      "location": "Abstract; p. 10",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a",
+        "paper: Fig. 2a"
+      ],
+      "summary": "A three-cycle modulation is visible, but at 1.8 THz and not far above fluctuations elsewhere in the same map."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The periodicity aligns with a coherent phonon motion associated with the twisting of superatomic clusters",
+      "location": "p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: p. 10",
+        "paper: Fig. 4a",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The match is made for 3.6 THz, which the data do not show, and to a range of 1.69–5.25 THz that fits many modes."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The oscillation has a cosine character at t0 that suggests the mechanism of this oscillation is due to displacive excitation of coherent phonons (DECP) rather than impulsive stimulated Raman scattering (ISRS)",
+      "location": "p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a",
+        "C-010",
+        "C-008"
+      ],
+      "summary": "No phase is quoted; the drawn curve and a refit give about 30° and 50°, between cosine and sine."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "this coherent oscillation is only present in the positive absorption signal at the Re O2 edge",
+      "location": "p. 10",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a",
+        "paper: Fig. 4a"
+      ],
+      "summary": "Only one window is shown, and the negative band in Fig. 2a is modulated at a similar frequency."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "We observe phonon oscillations driven by hole-mediated displacive excitations",
+      "location": "Abstract; p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02",
+        "E-04",
+        "E-05"
+      ],
+      "basis": [
+        "paper: p. 10",
+        "paper: Fig. 4a",
+        "paper: Fig. 2a",
+        "C-008"
+      ],
+      "summary": "Neither \"hole-mediated\" nor \"displacive\" is established, and the cited study attributes its phonon to electrons and holes together."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "the photodynamics are dominated by charge transfer between metallic sites which drives phonon coupling in the nonequilibrium state",
+      "location": "Abstract; p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-05",
+        "E-06"
+      ],
+      "depends_on": [
+        "C-05",
+        "E-06"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: pp. 9–11"
+      ],
+      "summary": "No contribution is weighed against others, Se is not a metallic site, and no evidence links transfer to the phonon."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "provides insights into the nature of enhanced thermal transport properties within this class of superatomic crystals",
+      "location": "p. 3; similar in the Abstract, last sentence",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03",
+        "E-06"
+      ],
+      "basis": [
+        "paper: p. 3",
+        "C-009"
+      ],
+      "summary": "Nothing in the paper concerns heat transport; ref. 17 is about excitons."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "the BSE state-filling model considers dynamically blocking (electrons) and allowing (holes) core-level transitions and does not consider carrier density",
+      "location": "p. 6; SI p. 19",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6",
+        "paper: SI p. 19"
+      ],
+      "summary": "The paper states the limitation clearly; its effect on the hole claim is judged in B-06."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "exhibiting unique ultrafast electronic and structural responses arising from their hierarchical crystal structure",
+      "location": "Abstract; pp. 2–4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-009"
+      ],
+      "summary": "Earlier work on this compound reports phonons at several structural levels and unusual exciton transport."
+    }
+  ]
+}

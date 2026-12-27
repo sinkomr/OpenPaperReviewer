@@ -1,0 +1,684 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We have studied percolation in thin film VO2 across this transition, monitoring both the sample resistance and the metallic phase fraction.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Resistance and reflectivity were measured together; p is inferred (see A-02)."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "As the sample reflectivity (suitably scaled) directly measures the metallic phase fraction p, in (c)–(e) the normalized conductivity σ̃(p, h) is plotted.",
+      "location": "Fig. 1 caption, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2, Fig. 1b, Fig. S9",
+        "C-006"
+      ],
+      "summary": "Linear reflectivity-to-p mapping is assumed and not tested; every sigma(p) result depends on it."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "h ≈ 4.7 × 10−4 and slightly dependent on the thermal scan rate.",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "17 ohm over 37 kohm gives 4.7e-4."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The nucleation pathways are sensitive to the temperature sweep rate with hysteresis in the conductivity versus the phase fraction plots measured during heating and cooling.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 1c-e, Fig. 2a"
+      ],
+      "summary": "The heating-cooling gap in sigma(p) grows with sweep rate as plotted."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The sweep rate dependence is a manifestation of a change in the phase nucleation pathway across the transition.",
+      "location": "pp. 2-3, below Fig. 2; Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 1a,b, Fig. 2a,b"
+      ],
+      "summary": "A delay of a few seconds between resistance and reflectivity reproduces the rate dependence; the paper does not exclude it."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "We emphasize that even at our highest temperature sweep rate of 15 K/min, we are in the dc transport regime.",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "At 9 Hz the electrical response is quasi-dc; this does not address channel delay."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "This 180o rotation symmetry between the heating and cooling curves for a given scan rate implies σ̃heat (p, h) · σ̃cool (1 − p, h) ≈ h.",
+      "location": "p. 2, Eq. 2; Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "The plotted product stays within about ±25% of h while sigma spans three decades."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Thus the nearly flat line in Fig. 2 (a) implies that the heating and cooling transitions obey duality, viz., they proceed through statistically equivalent microstructures with the role of metallic and insulating regions interchanged.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2a, p. 3",
+        "C-001"
+      ],
+      "summary": "The product relation holds, but the theorem runs from microstructure to product, not back; a matching product does not identify the microstructure."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Furthermore, σ̃cool (p) and σ̃heat (p) seem to individually fold onto themselves in the quasistatic limit of small temperature scan rates [71], suggesting an approach to self-duality.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Stated tentatively; the split falls towards about 0.02 at zero rate."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The fit is remarkable for being able to describe the data in the full range 0 ≤ p ≤ 1.",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 1c-e"
+      ],
+      "summary": "The curves follow the data by eye with t = 2.25 and one pc per rate."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "We emphasize that the generalized effective medium theory is an empirical theory [61] and the more microscopically motivated formulations [67, 68] (e.g., Maxwell-Garnett’s and Bruggeman’s) do not fit the data",
+      "location": "p. 2",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed: 2D Bruggeman misses the data by a factor of several away from the centre."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "(e.g., Maxwell-Garnett’s and Bruggeman’s) do not fit the data and do not have this symmetry [69].",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2 and SM Sec. II (Bruggeman formula)"
+      ],
+      "summary": "The 2D Bruggeman formula and the Maxwell-Garnett host-swapped pair obey the relation exactly."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Rearranging, we obtain σe (p, σ1 , σ2 )σe (1 − p, σ1 , σ2 ) = σ1 σ2 .",
+      "location": "SM Sec. V.B, p. 15",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM Sec. V.B",
+        "C-001"
+      ],
+      "summary": "Needs a microstructure whose statistics at 1-p equal the interchange of those at p; this is not stated."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Note that the inferred thresholds pc1 and pc2 for each heating-cooling pair obey pc1 + pc2 ≈ 1",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "The plotted sums are 0.99 to 1.01."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "Quite remarkably, Fig. 2 (b) provides an independent motivation for the mapping to the square lattice because the inferred percolation thresholds seem to obey the Sykes-Essam matching lattice condition",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-08"
+      ],
+      "basis": [
+        "paper: Eq. 2 and the definition of pc, p. 3"
+      ],
+      "summary": "pc1 + pc2 = 1 follows algebraically from Eq. 2 with pc defined by sigma = sqrt(h)."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "implying that the percolation transitions while cooling and heating essentially occur on phase-interchanged dual lattices [85].",
+      "location": "p. 3; Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-09"
+      ],
+      "depends_on": [
+        "B-09"
+      ],
+      "basis": [
+        "paper: Fig. 2b, p. 3"
+      ],
+      "summary": "Only the analogy stands: the claim rests on the threshold sum, which only restates Eq. 2; no lattice is identified."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Excellent scaling collapse is observed in the critical window (p − pc )h −1/(t+s) ∈ [−1, 1] as predicted [78], with t = s = 1.3.",
+      "location": "p. 3; Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3, p. 2 (h), p. 3 (pc definition)"
+      ],
+      "summary": "The curves overlap in the window, but with one h and pc pinned by sigma = sqrt(h) the overlap cannot test t or s."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The Efros-Shklovskii-Straley scaling collapse of the data indicates a critical percolative transition, despite the hysteresis.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "The collapse as built does not discriminate critical percolation from other smooth crossovers."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The observed scaling collapse seems to rule out first-order percolation; the hysteresis-like curves [e.g., Fig. 2] probably only indicate different pathways for the forward and the backward transitions.",
+      "location": "p. 5, Conclusions",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "The collapse cannot exclude a discontinuity; the smooth sigma(p) supports only the absence of a macroscopic jump."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "at the percolation threshold pc , σ(pc , σM , σI ) ∼ σM hu .",
+      "location": "p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "With s = t in 2D, u = 1/2, matching the exact self-dual value sqrt(sigma_M sigma_I)."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the overall effective conductivity [Fig. 4(a)] does not at all otherwise match the experiment.",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "The uncorrelated network differs from the data by large factors away from p = 0.5."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "departure from this symmetry is a result of spatial correlations during the phase transformation.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 4a, Fig. EM2"
+      ],
+      "summary": "Correlations can produce hysteresis, but calibration and delay alternatives are not excluded."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The random resistance network cannot explain any of the results [12, 32].",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3, Fig. 4a"
+      ],
+      "summary": "The same paragraph says the uncorrelated network does reproduce the central point."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The experiments are reproduced with simulations of a square lattice resistor network with correlated disorder.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: p. 3, SM Sec. III, End Matter"
+      ],
+      "summary": "Agreement is imposed by accepting only patches that keep the network on the measured curve; the unfitted model does not match quantitatively."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The pictures do seem to (qualitatively) vindicate Eq. 2.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "B-01"
+      ],
+      "basis": [
+        "paper: SM Sec. III, Fig. 4b,c"
+      ],
+      "summary": "The configurations were fitted to data that already obey Eq. 2 with mirrored growth rules, so they are not a test of it."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "we show that hysteresis and the phase inversion symmetry can be recovered when finite-sized patches of resistors (instead of a single resistance) are randomly added.",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The model shows both; the symmetry is built into its mirrored construction."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The results obtained from our method of simulation (solid lines) fully match with those reported in Ref. 86 (symbols).",
+      "location": "Fig. S5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Lines and symbols agree in the figure; the source data were not checked."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Thus in respect of the calculated conductivity value the lattice size greater than 40 makes no significant difference.",
+      "location": "SM Sec. III, p. 13",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Mean curves overlap for N = 30-140 in the uncorrelated network."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "Mendelson [97] had already discovered in the corresponding bond percolation problem on the square lattice",
+      "location": "End Matter, p. 9",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008"
+      ],
+      "summary": "The cited article could not be opened."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Note that the behavior of normalized conductivity is quite different than the 2D data.",
+      "location": "SM Sec. IV, p. 13-14",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The 100 nm film shows a very different, asymmetric sigma(p)."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "percolation physics manifests only at the mesoscale, which is also independently suggested by the fact that ∼ 40 nm film has an effective two-dimensional conductivity.",
+      "location": "p. 5, Conclusions",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: p. 5, Fig. S9"
+      ],
+      "summary": "Two-dimensionality is read from the symmetry itself; domain size relative to thickness is not measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "it is at least established that spatially uncorrelated (i.e., Bernoulli) percolation [10, 12, 31, 32] does not explain experiments quantitatively.",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Refs [10] and [12] report that simple percolation does not account for their statistics."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "as well as for evolution via extended structures similar to the Ising spins at criticality [8, 10]",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "[10] states near-critical Ising behaviour; [8] images the growing puddles."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "We have observed manifestations of number of celebrated results of mathematical percolation theory in the context of correlated percolation across the metal-insulator transition in VO2 .",
+      "location": "p. 4, Conclusions",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-10",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 2-3",
+        "C-001"
+      ],
+      "summary": "An empirical duality-like symmetry is seen; matching lattices, criticality and correlated percolation are not established."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The data that support the findings of this study are openly available at Zenodo",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "The host was blocked, so the deposit was not opened."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "Our work highlights how the ill-understood spinodal nucleation can be connected to correlated percolation and is a step toward elucidating the percolative conduction in neuromorphic Mott switching devices.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "D-04"
+      ],
+      "basis": [
+        "paper: pp. 3-5"
+      ],
+      "summary": "No spinodal-specific quantity or device is measured."
+    }
+  ]
+}

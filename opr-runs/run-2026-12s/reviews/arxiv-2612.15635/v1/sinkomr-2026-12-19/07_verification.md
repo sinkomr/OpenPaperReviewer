@@ -1,0 +1,88 @@
+# Verification log
+
+Done in a fresh context: yes (a separate agent that had the phase files and the review files, not the reasoning that produced them)
+Web access: yes
+
+Mechanical checks, run first: `verify_citations.py` on `citations.json` (11 records: 9 matched, 2 "mismatch" on year for C-005 and C-007, because the arXiv record is dated one year before the journal year the reference text gives; both identifiers were changed to the journal DOI and the rerun gives 11 of 11 matched). `build_claims.py --write` (39 claims; 31 claim texts exact, 1 as words only, 7 not found; 0 problems; rebuilt after the last block edit).
+
+## 1. Sources
+
+All 11 entries in `citations.json` were checked. Seven were opened (C-001 to C-004 in full text, as the review says; C-005 to C-007 at the abstract plus the passages the review used) and the recorded quotation of each was found verbatim in the text of the source in `/root/opr-work/S0086/refs/`. Four (C-008 to C-011) were not opened: the APS page returned 403 and the Elsevier link leads to a paywalled page. They stay `unverified` at `metadata`. None is the sole basis of a Major finding. No source was found misattributed, nonexistent or unsupported for the statement the review attaches to it. Two descriptive details were checked against the source text and stand: the statement that [36] defines W as the width between the two leads (it does: "The width W between the two leads is 800 nm"), and the statement that [45] gives "one (or possibly more)" smaller Fermi surfaces for PIP1 (it does).
+
+| Citation id | Source | Access reached | Result | Error type | Decision |
+|---|---|---|---|---|---|
+| C-008 | Anderson 1959 | metadata | could not open (paywall) | none | stays unverified; A-01 stays Medium |
+| C-009 | Ambegaokar and Halperin 1969 | metadata | could not open (APS 403) | none | stays unverified; the formula was checked numerically (Sec. 2, row N-1) |
+| C-010 | Dynes and Fulton 1971 | metadata | could not open | none | stays unverified |
+| C-011 | Golubov et al. 2004 | metadata | could not open | none | stays unverified; benchmark of P-24 only |
+
+Valid: C-001, C-002, C-003, C-004, C-005, C-006, C-007 (7 sources; C-007 supports only what the review attaches to it, that the source reports a further flavour-polarized phase at the high-doping end of the FP(2,2)+ dome, and cannot settle A-05).
+
+Record-level check of the paper's own reference list (the review's file 01 says the records were looked up in Phase 1 and refers here for details). All 73 main-text references were run again through the Crossref bibliographic search (first author, year, volume, page compared), with a direct DOI lookup for those the search missed. 71 match as printed. Refs. 10 (a book) and 30 (Buzdin, Bulaevskii, Panyukov, JETP Lett. 35, 178 (1982); the nearest Crossref records are other 1982 papers) could not be matched, as file 01 already says. Ref. 69 (Edelstein, JETP Lett. 77, 182) matched on a second search (doi:10.1134/1.1571878). Ref. 54 and Ref. 66 matched after the same title search the review reports. Notices of correction or retraction were not searched for the background references; file 01's remark that none carries one rests on the Phase 1 lookup and was not repeated.
+
+Sources the review mentions without relying on them ([28], [30–35] as the SFS 0–π literature; [46], [66], [73], [47], [67], [68] as record matches) have no `citations.json` entry because no statement of the review is attached to them as a source; D-03 now says plainly that the SFS statement is recalled and that those references were not opened.
+
+## 2. Numbers
+
+Every figure a Major finding rests on was recomputed, plus five others (rows N-1, N-6 to N-9 and N-10). Constants: e = 1.602×10⁻¹⁹ C, ħ = 1.0546×10⁻³⁴ J s, k_B = 1.381×10⁻²³ J/K, Φ₀ = 2.068 mT µm². Calculation script kept outside the repository.
+
+| Where in the review | Value stated | Recomputed | Calculation | Agrees? |
+|---|---|---|---|---|
+| N-1: B-03 (group B), 05_methods Topic 2, synthesis §4 | I_c from an 8.5 % zero-bias dip: 0.4, 0.9, 1.8 nA at 10, 25, 50 mK; E_J/k_BT ≈ 0.85; Fig. S7b "three times" lower | 0.18, 0.44, 0.89 nA; E_J/k_BT = 0.42. With a 12 % dip (430 Ω against 490 Ω, Fig. 1d type): 0.22, 0.54, 1.08 nA | Linear-resistance limit R/R_N = 1/I₀²(E_J/k_BT), E_J = ħI_c/2e. I₀(x)² = 1/0.915 gives x = 0.424; I_c = (2e/ħ)·x·k_BT = 3.04×10¹⁵ A/J × 0.424 × 3.45×10⁻²⁵ J (25 mK) = 0.44 nA. The formula was checked by solving the overdamped Josephson junction with thermal noise on a grid: R/R_N = 0.884, 0.624, 0.192 for E_J/k_BT = 0.5, 1, 2, equal to 1/I₀² to five digits and not to 1/I₀²(E_J/2k_BT). Assumption: R_N taken as the top of the colour scale (470 Ω) or the Fig. 1d plateau (490 Ω). | No. The review's formula carried E_J/2k_BT and gave twice the correct I_c. Corrected; the "factor 3" disagreement with Fig. S7b disappears (0.3 nA × the caption's 1.6 = 0.48 nA against 0.44–0.54 nA). |
+| N-2: B-03 | E_J/k_BT "of order 1" for dips of 10–32 % | 0.46 (10 %) to 0.90 (32 %) | same formula | partly; changed to 0.5–0.9 |
+| N-3: D-07, synthesis I-2 | δn for QW = π/2: 1.3×10¹⁰ (W = 0.3 µm), 5.5×10⁹ cm⁻² (0.7 µm); for 3π/2: 3.9×10¹⁰, 1.7×10¹⁰ | 1.28×10¹⁰, 5.5×10⁹; 3.85×10¹⁰, 1.65×10¹⁰ cm⁻² | k_F = √(4π·n/2) with n = 3.78×10¹¹ cm⁻² shared by two g = 1 flavours = 154.1 µm⁻¹. Q = π/2W or 3π/2W; Q = k₁−k₂ ≈ (2π/k_F)·δn, so δn = Q·k_F/2π. W = 0.3 µm: Q = 5.24 µm⁻¹, 15.7 µm⁻¹. Assumptions: isotropic parabolic-like bands, δn the density difference of the two flavours. | yes |
+| N-4: D-07, synthesis I-2 | δn "grows at 0.2–0.5 per unit density" across the 8×10¹⁰ cm⁻² window | 0.13–0.31 | (3.85−1.28)×10¹⁰ / 8.2×10¹⁰ = 0.31 for W = 0.3 µm; (1.65−0.55)×10¹⁰ / 8.2×10¹⁰ = 0.13 for 0.7 µm. The earlier 0.2–0.5 was the far-edge value divided by the window (mean slope from zero imbalance). | no, reworded; the conclusion (a small, slowly growing imbalance) is unchanged |
+| N-5: D-07 | QW ≈ 20–70 rad for the Fig. 1c sketch | 22–68 rad | k_min/k_maj = 0.5, 0.55, 0.6 (sketch measured at 400 dpi: circle radii 97 and 197 px, ratio 0.49); n_maj = n/(1+r²); Q = k_maj(1−r); QW for W = 0.3 and 0.7 µm: 29/68, 26/60, 22/52 rad. | yes |
+| N-6: B-04 | R_Sh ≈ 130 Ω, 196 modes; R_N 3–5 times it; I_cR_N ≈ 1.8 µV; ≈ 0.08 of E_T/e | 131.5 Ω, 196 modes; R_N = 300–600 Ω is 2.3–4.6 times; 1.75 µV; 0.081 | N = 2 flavours × k_F·L/π = 2 × 154.1 µm⁻¹ × 2 µm / π = 196; R = h/(e²N) = 25 813 Ω / 196. I_cR_N = 3.5 nA × 500 Ω. E_T = k_B·25 mK / 0.1 = 21.5 µeV (the review's assumption T/E_T = 0.1 at 25 mK); 1.75 / 21.5. | yes, "3–5" reworded to "2–5" |
+| N-7: E-01 | Zeeman 0.35 µeV at 3 mT; h = 170 / 75 µeV (10⁵ m/s), 17 / 7 µeV (10⁴ m/s); 20–500 times | 0.347 µeV; 172 / 73.9; 17.2 / 7.4 µeV; 21 to 496 | 2·µ_B·3 mT/e = 0.347 µeV. h = ħv_FQ/2, Q = π/2W (SI: Q = 2h/v_F). Assumption: v_F values are the review's, not the paper's. | yes |
+| N-8: E-02 | 2K = 34 nm⁻¹; phase 2.4×10⁴ rad over 0.7 µm | 34.06 nm⁻¹; 2.38×10⁴ rad | 2K = 8π/(3a), a = 0.246 nm; × 0.7 µm. The 1/(QW) suppression is an order-of-magnitude statement, not recomputed. | yes |
+| N-9: F-05 | d = 1.34, 1.1, 0.94 µm for W_eff = 0.7, 0.86, 1.0 µm; ±0.3 µm | 1.34, 1.09, 0.94; W_eff for 1.1 µm = 0.85 µm; with ΔB = 2.0–2.4 mT the range is 0.86–1.48 µm | d = Φ₀/(ΔB·W_eff) = 2.068 mT µm² / (2.2 mT × W_eff). | yes |
+| N-10: D-06 and synthesis §2 | central-lobe minima in Fig. 2b at QW/π ≈ 0.45 ± 0.03 and 1.38; "agrees with the text's π/2 within the reading error" | 0.45 and 1.37–1.38 (agrees with the reading); but 0.50 − 0.45 = 0.05 exceeds ±0.03 | Fig. 2b rendered at 400 dpi; luminance along the Φ/Φ₀ = 0 row between the panel frame at QW/π = 0 and 2; minima at 0.44–0.46 and 1.36–1.38. Assumption: the panel frame spans exactly 0 to 2. | reading yes; the sentence that it agrees with π/2 "within the reading error" no. Reworded: about 10 % below π/2, which the paper's "≈" covers loosely. |
+| N-11: D-05 | zero-bias R about 460 Ω near n ≈ −3.05 to −2.96 with ≈ 10 Ω modulation (±15 Ω); ≈ 50 Ω (12 %) near n = −3.4 | centre minus outer lobes: +5 to +12 Ω at n = −3.05, −3.0, −2.97 (outer ≈ 450–455 Ω, centre 461–466 Ω); ≈ 50 Ω near −3.4 to −3.3 (centre ≈ 330–343 Ω against 370–414 Ω) | Fig. 4d rendered at 400 dpi; colorbar calibrated from its ticks (330 to 470 Ω, 5.9 px/Ω); n axis from ticks (154.8 px per 0.1×10¹¹ cm⁻²); mean colour of 7×13 pixel patches decoded against the colour bar. Pixel noise about ±5 Ω. | yes within the stated uncertainty (the effect is ≈ 2 %, close to the noise of a single pixel, coherent over several columns) |
+| N-12: D-02 | central lobe ≈ 1.4 ± 0.3 times the side-lobe width at n = −3.94 (Fig. 2d) | 1.2–1.4 | Fig. 2d at 400 dpi along I_DC = 0.3 and 1 nA: central lobe edges at ±0.65 mT, nodes at ±0.85, side lobe dark 1.1–1.7 mT, next node near 2.2–2.4 mT: 1.7 / 1.25–1.45. | yes |
+
+Values read off plots on which a Major finding rests (Fig. 2b minima, Fig. 4d contrast, Fig. 2d lobe widths, Fig. 1c sketch ratio) were re-read at 400 dpi; all agree with the review within its stated uncertainty except the wording noted in N-10. The ≈ 28 % I_c ≈ 0 area of Fig. 1e (C-02, Minor) was not re-measured.
+
+## 3. Quotations
+
+All 39 claim texts were compared with the paper. 31 match the extracted text exactly and one (D-06) matches when symbols are ignored. Seven were not found by the script and were matched by hand against paper_raw.txt and the PDF pages: A-01, B-03, B-05, E-03 and F-01 (hyphens lost at line ends in the extraction: time-reversal, Ambegaokar-Halperin, symmetry-breaking, spin-polarized, isospin-polarized), C-02 (a page break and figure text between "remains finite" and "over almost the entirety", p. 2 to p. 3) and E-01 (page break between "breaks time" on p. 4 and "reversal symmetry" on p. 5). D-06's symbols (QW ≈ π/2, 0-π) were read in the PDF. After hand matching, every claim text is verbatim.
+
+Locations: the claim texts were searched page by page. Four sets were mislocated and corrected: A-02 is on p. 4 (the registry said p. 5); H-02, H-03 and H-04 are on p. 6 (the registry said p. 7); G-01 and G-02 are in the SI text on p. 11 (Fig. S4 is on p. 10 and Fig. S6 on p. 12; the registry said p. 12). The extraction (H-12, Q-16), file 01 (the [45] and [72] rows, P-13) and the synthesis (Major finding I-1) were corrected to match. The recorded source quotations were also matched: C-002 to C-007 verbatim in the extracted source text; C-001 verbatim once the two interleaved columns of the arXiv PDF are read separately.
+
+## 4. Consistency
+
+The verdict, severity, confidence and tier of all 39 claims in the Appendix A table of the synthesis were compared with `claims.json` (built from the blocks) by a script: no difference. The headline flags and tiers in the registry agree with `claims.json`. Headline table in §9 agrees with the blocks (D-02, D-03, D-05, E-01 narrowed; C-03 and E-02 established). The group summaries in the scrutiny files agree with the block counts. No change of verdict, severity or confidence was needed.
+
+## 5. Defence pass
+
+| Finding | Strongest reply for the authors | Answered in the review? | Action | Passage that answers the objection |
+|---|---|---|---|---|
+| D-02 (headline) | The sentence says only "This suggests"; the evidence is the continuous lobe merging (Fig. 2c) that matches the calculation of Fig. 2b, a morphology that edge currents or domains do not produce, and the 0–π reading of a central-lobe node followed by its return is the standard one in S–F–S junctions. | yes: "Strongest reading" accepts it as the leading explanation; the alternatives and the missing phase-sensitive test are stated | none; Partially Supported, Major kept. The hedge on p. 4 does not lower the severity because the conclusions go on without it ("Thus, we have identified a π-junction phase", p. 4; abstract "we identify"), the case rule 4 excludes. | p. 4 ("This suggests that…") concedes the point; SI p. 11 ("expected lobe-merging feature of a 0-π transition on the edges of the PIP2 state" with no recovery inside) shows the signature is not specific to a tuned node |
+| D-03 (headline) | A π junction is by definition a junction whose sign differs from the 0 state beside it; the central lobe passes through zero and returns on both sides, which fixes the interior as π relative to the exterior. | yes: D-03 "Internal evidence" and "Strongest reading" give this and say what is established (a window between two central-lobe minima) | none | p. 4: the 0 state at high density is "naturally a 0-junction" is an assumption, not a measurement; p. 6: "either a 0 or π state" beyond the first jump |
+| D-05 (headline) | Fig. 4a is shown beside the raw Fig. 4d, the processing is disclosed (p. 5: "although it is obscured by a large background resistance… subtracting the median"), and the claim is worded "consistent with". | yes: Topic 3, D-05 block | none; Major kept: the 2 % contrast (N-11) and the undetermined sign after the first-order jump leave "we see a 0-π transition on both sides" narrowed to a feature consistent with one. The paper discloses the processing but not the amplitude. | p. 5 (processing disclosure) and p. 6 ("either a 0 or π state") |
+| E-01 (headline) | The implication "0–π oscillations imply TRSB" is a theorem of the model (SI p. 13: any time-reversal-invariant order gives Π = 1), and PIP1 is already known to be isospin polarized. | yes: E-01 block grants both and sets the severity by the premise | none | SI p. 13 (Eq. 6) supports the implication, not the premise |
+| D-07 | Q(n) is non-monotonic by construction (the minority population rises and falls), the Hartree–Fock Fermi surfaces are in Fig. S8, and the full calculation is in Ref. 7; a number is not needed for a qualitative statement. | yes: D-07 block; the estimate shows the window needs a very small, slowly varying imbalance (N-3 to N-5) and Fig. S8 carries no Q or density | none; Unsupported and Major kept (a substantial conclusion, the second 0–π transition, depends on it through D-05) | SI pp. 13–14 gives Q = 2h/v_F and the surfaces without values; Ref. 7 is a placeholder (SI p. 15) |
+| B-03 (Minor, other direction) | The text says only that the data are captured by AH theory, and four fits are shown. | yes | none; Minor kept | SI p. 10 and Fig. S2 |
+
+No severity was lowered or raised. Rating re-checks on the rubric's tests alone: D-02, D-03, D-05 and E-01 each force a headline claim to be narrowed to "consistent with" and leave it standing, so Major; D-07 forces a substantial conclusion to be given evidence it lacks, so Major; no headline claim fails in every form the evidence supports, so there is no Critical finding. The Supported verdicts (C-03, E-02, D-01, D-06) and the Minor verdicts were also read against the paper and none is unfair in either direction.
+
+## 6. Corrections made
+
+| # | What was wrong | Correction | Files changed | Claims affected | Verdict changed? |
+|---|---|---|---|---|---|
+| 1 | The AH inversion used R/R_N = 1/I₀²(E_J/2k_BT), twice too large an I_c (0.9 nA at 25 mK for an 8.5 % dip); the review concluded that Fig. S7b (0.3 nA) was three times lower than the inversion, "without explanation" | Formula I₀²(E_J/k_BT) with E_J = ħI_c/2e (checked numerically); I_c = 0.18, 0.44, 0.89 nA at 10, 25, 50 mK; Fig. S7b with the caption's factor 1.6 (≈ 0.5 nA) agrees; E_J/k_BT range 0.5–0.9 | 03_scrutiny/group_B.md, 05_methods.md, 06_synthesis.md (§4), citations.json (C-009 note) | B-03 (text only) | no (Minor stays) |
+| 2 | D-06 said the model minimum at QW/π ≈ 0.45 ± 0.03 agrees with π/2 within the reading error | The minimum is about 10 % below π/2 (0.05 > 0.03); worded as a loose match | group_D.md, 06_synthesis.md (§2) | D-06 | no |
+| 3 | δn slope "0.2–0.5 per unit density" was the far-edge value divided by the window | 0.13–0.31 across the window | group_D.md, 06_synthesis.md (I-2) | D-07 | no |
+| 4 | Locations: A-02 on p. 4 not p. 5; H-02, H-03, H-04 on p. 6 not p. 7; G-01, G-02 text on SI p. 11 not p. 12 | corrected everywhere | 00, 01, 02, group_A, D, G, H, ref_45, ref_72, 06 | A-02, G-01, G-02, H-02–H-04 | no |
+| 5 | "R_N about 3–5 times the Sharvin value" (300–600 Ω against 131.5 Ω is 2.3–4.6) | "2–5 times" | group_B.md | B-04 | no |
+| 6 | D-03 cited the SFS references [28, 30–35] as "unopened" in a sentence that reads like support | now says plainly that the statement is recalled and the references were not opened | group_D.md | D-03 | no |
+| 7 | C-005 and C-007 carried arXiv identifiers whose record years (2014, 2022) differ from the journal years in the reference text; used_for lists incomplete | journal DOIs added as identifiers; used_for extended; notes written | citations.json | none | no |
+
+Final sweep: after corrections, a search of every phase file found no remaining use of the 0.9 nA / "three times" statement, of the 0.2–0.5 slope, of "p. 7" for the abstract-level claims H-02 to H-04, or of a source marked as an error (none was).
+
+## 7. Outcome
+
+Citation verification: partial.
+Sources still unverified and the statements that rest on them: C-008 Anderson 1959 (A-01, Supported at Medium confidence on the standard reading of Anderson's theorem); C-009 Ambegaokar–Halperin 1969 (the AH extraction in B-02, B-03; the formula was checked numerically, not from the paper); C-010 Dynes–Fulton 1971 (F-05, methods); C-011 Golubov et al. 2004 (checklist item P-24 only). None is the sole basis of a Major finding.
+
+Not checked: the published Science version of [45] (the arXiv v2 was read); the full text of [64], [72] and [63] beyond the passages used; the 28 % area fraction of Fig. 1e (C-02); the quasiclassical and Hartree–Fock model (Ref. 7 is a placeholder); notices on the background references.

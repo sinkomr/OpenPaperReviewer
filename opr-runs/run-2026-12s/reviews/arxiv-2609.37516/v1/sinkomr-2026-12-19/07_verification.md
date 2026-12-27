@@ -1,0 +1,98 @@
+# Verification log
+
+Done in a fresh context: yes (a separate agent that had the phase files but not the reasoning that produced them)
+Web access: yes (arXiv, OpenAlex and Crossref only; publisher sites were not reachable)
+
+## 1. Sources
+
+Twelve outside sources, C-001 to C-012, are in `citations.json`. Each was re-opened in this phase: the abstracts in the OpenAlex records (C-001, C-003, C-005, C-008, C-011, C-012), the arXiv texts in the work folder (C-002, C-006, C-007), and the Crossref and OpenAlex records for C-004, C-009 and C-010. Each recorded quotation was found in the source. `verify_citations.py` reported 12 matches (the three "title not found" lines come from formatting in the reference text, compared by hand). The arXiv API links arXiv:2106.10837 to the Nano Lett. DOI of ref. 34 and arXiv:2109.05071 to the Nat. Mater. DOI of ref. 8; arXiv:2106.12159 (ref. 36) has no DOI link and one more author than the published list, so it is matched by topic, authors and abstract.
+
+| Citation id | Source | Access reached | Result | Error type | Decision |
+|---|---|---|---|---|---|
+| C-002 | Shao et al., Nano Lett. 24 (2024), ref. 34 (arXiv text) | full text | error in the review's statement (the source is real and the exchange direction is right) | unsupported | Corrected: ref. 34 attributes the high-field conductive filaments to "soft breakdown at the HZO grain boundaries"; its Joule-heating equation is part of the oxygen-ion migration model at intermediate field. The review had written a "Joule-heated conductive-filament process". Patched in `06_synthesis.md` (I-2), `04_references/ref_34.md`, and blocks B-05, D-03 and E-03. The argument (an ordinary breakdown filament is an alternative to oxygen evolution) stands. |
+| C-004 | Wei et al., Nat. Mater. 17 (2018), ref. 10 | metadata | could not open beyond the record | none | Left unverified; nothing is judged from it. |
+| C-009 | Hong, Nat. Mater. 22 (2023), ref. 35 | metadata | could not open beyond the record | none | Left unverified. |
+| C-010 | Junquera and Ghosez, Nature 422 (2003), ref. 3 | metadata | could not open beyond the record | none | Left unverified; used only for a placement remark from the title. |
+
+Valid: C-001, C-003, C-005, C-006, C-007, C-008, C-011, C-012 (8 sources; C-007's recorded quotation was re-worded to the arXiv text, see section 6).
+
+Checks the user asked for, on the sources behind Major findings:
+- C-002 (arXiv:2106.10837): positive pulses move oxygen from LSMO into HZO and negative pulses re-oxidize LSMO ("the EELS data confirm the migration of oxygen ions from the LSMO film to HZO when positive voltage pulses are applied, and the re-oxidation of LSMO after the application of negative voltages"), as the review says. A text search for topography, height, volume, morphology and swelling found nothing, as the review says. Joule heating: corrected (above).
+- C-011 (Balke et al., abstract): "mechanisms unrelated to ferroelectricity can induce ferroelectric-like characteristics through charge injection and electrostatic forces on the tip" is in the abstract; it supports the general statement the review attaches to it (PFM loops alone do not separate switching from charge injection), not a result on hafnia.
+- C-007 (arXiv:2106.12159): the text has no occurrence of morphology, topography, height, volume or expansion (the only "surface" hits are figure captions on charge-density isosurfaces and the lamella note). Confirmed: it does not discuss surface or volume change.
+- C-006 (arXiv:2109.05071): "consistent with the Pca21 o-phase with a rhombohedral distortion", established from {200}pc and {110} spacings and the tilted {111}; "wake" occurs only in the title of a cited reference. Both statements in the review are right.
+- C-001: the abstract supports reversible oxygen-vacancy migration with the electrodes as source and sink; it has nothing on surface height or oxygen evolution (Supports in part, as recorded).
+
+## 2. Numbers
+
+| Where in the review | Value stated | Recomputed | Calculation | Agrees? |
+|---|---|---|---|---|
+| A-01, A-03 (Bragg, 1.54 / 1.5406 A) | d(111) 2.995 A from 29.80 deg; inclined 2.93 A | 2.9946 / 2.9957 A; 30.5 deg: 2.9274 / 2.9285 A | d = lambda / (2 sin(theta)), theta = 14.90 deg and 15.25 deg | yes (the paper's 2.98 is 0.015 A below 2.995; Cosmetic) |
+| A-01 | STO 22.76 deg, LSMO 23.04 deg (c = 3.856 A cited in D-06) | 3.9024 / 3.9039 A and 3.8556 / 3.8571 A | same formula | yes (STO 3.905 A; LSMO 3.856 A) |
+| Fig. 1G, A-07 | 44% and 75%; leaky 0/9 | 4/9 = 44.4%, 5/9 = 55.6%, 6/8 = 75%, 2/8 = 25%; the image shows 0/100, 44/56, 75/25 | counts from the text (9, 9, 8) | yes |
+| F-01, synthesis I-5 | Wilson 95% 72-100% for 10/10 | 72.2-100.0% | centre (p + z²/2n)/(1 + z²/n), z = 1.96 | yes |
+| (random check) | Wilson for 6/8 and 4/9 (asked by the user) | 6/8: 40.9-92.9%; 4/9: 18.9-73.3% | same formula | not stated in the review; consistent with it |
+| F-01 | Fisher two-sided p = 0.18 (6/8 vs 10/10); p = 0.011 (4/9 vs 10/10) | 0.1830; 0.0108 | hypergeometric, sum of tables no more probable than the observed | yes |
+| D-07, E-02, I-1 | Mn L3/L2 pristine leaky mean 2.42, SD 0.27 (n = 6); pristine ferroelectric 2.78, SD 0.09 (n = 9) | 2.418, 0.270; 2.779, 0.088 | values re-read from fig5G.png and fig5D.png: leaky 2.89, 2.26, 2.34, 2.33, 2.13, 2.56; ferroelectric 2.62, 2.92, 2.82, 2.82, 2.75, 2.79, 2.85, 2.70, 2.74 | yes (the figure images confirm every value within about 0.02) |
+| D-07 | F = 9.4, df 5 and 8, two-sided p about 0.007 | F = 0.0729 / 0.00774 = 9.37; one-sided p = 0.0034, two-sided 0.0068 | F-distribution tail via the incomplete beta function | yes (regions are not independent films; the review says so) |
+| (random check) | scanned leaky mean 2.56 / SD 0.28; scanned ferroelectric 2.39 / SD 0.27 | 2.560 / 0.282; 2.388 / 0.269 | same data | yes |
+| C-03, E-01 | 33.65 to 36.45 nm, +2.80 nm, 8.3% | +2.80 nm; 2.80 / 33.65 = 8.32% | subtraction and ratio | yes |
+| C-05, I-4 | 580 pm at 0.65 V gives about 890 pm/V | 580 / 0.65 = 892 pm/V (600 pm gives 923; the extraction's 920 uses the peak) | division; amplitude re-read from fig4CD.png (about 130 to 580 pm; 250-270 pm near -8 V; pristine 200 to 75 pm; phase 28.6 to 208 deg and 49 to -16 deg) | yes |
+| (random check) C-01 | roughness rises 2.9-fold | 3.57 / 1.24 = 2.88 | read from the extraction (Fig. 3H) | yes |
+| (random check) D-06 | STEM c 3.94 A is 2% above XRD 3.856 A | (3.94 - 3.856) / 3.856 = 2.2% | percentage | yes |
+| (random check) I-6, G-01 | roughening 15 A against 1.6 A at the first 9-10 V exposure | leaky 15.3 A at scan 6 (+9 V; 3.1 A at scan 5, -9 V); ferroelectric 1.58 A at scan 9 (-10 V, Fig. 3H; 1.7 A in Fig. 3I) | read from fig2H.png and fig3I.png | yes (the two values are at different scan numbers, each the first exposure to 9-10 V in its own film; the ferroelectric region reaches 3.6 A at scan 14, stated in C-01) |
+| E-03 charge balance | charge 1e-10 to 2e-7 C; 4e8 to 5e11 O2; 1.6e-17 to 2e-14 m3 at 1 atm; relief 7.5e-21 m3; ratio 2e3 to 3e6 (1 atm), 2 to 3e3 (1000 atm); synthesis "10^3 to 10^6" | Q = I x t x on-fraction: low 10 nA x 25 s x 0.25 x 0.002 = 1.25e-10 C, high 50 nA x 256 s x 0.25 x 0.05 = 1.6e-7 C; N = Q / 2e = 3.9e8 to 5.0e11; V = NkT/p at 300 K = 1.60e-17 to 2.04e-14 m3; relief = 1.5e-9 m x 5e-12 m2 = 7.5e-21 m3; ratio 2.1e3 to 2.7e6 at 1 atm, 2.1 to 2.7e3 at 1000 atm | as shown | yes (the upper charge rounds to 2e-7 from 1.6e-7; the stated ratios are right within rounding; the range stands). The scan time (25-256 s), the on-fraction (0.2-5%), the quarter-frame box and the 5 um2 area are the review's own assumptions or readings; the paper gives no scan time, so the result is an order-of-magnitude reason to ask for a charge balance, as the review words it. |
+
+No disagreement with a figure a finding rests on.
+
+## 3. Quotations
+
+All 46 claim texts in the registry were matched against `paper_raw.txt` by `build_claims.py --paper`: 44 exact, 2 not found (D-02 and F-04). Both were checked by hand against `paper.txt` and are verbatim; the match failed only because the text extraction drops the hyphen at a line break ("HAADF-" / "STEM", `paper.txt` line 263; "post-" / "deposition", lines 355-356). Locations of the Major claims were checked against the text (E-01 to E-04, E-07, F-01, F-03, G-01, G-03 and the quoted passages of B-05, C-05, C-07, D-03).
+
+The quotations inside the scrutiny blocks, the synthesis and the methods file were also compared with the paper (80 quoted strings; the ones not found were quotations from Balke et al. and ref. 34, the arXiv comments field, or fragments split by the pattern). One misquote was found: the heading of block C-02 and its row in Appendix A had "a similar scanning protocol", while the paper reads "even with similar scanning protocol"; corrected in `03_scrutiny/group_C.md` and `06_synthesis.md`. Quotations from outside sources were compared with the abstract or text read in section 1; one wording difference was found for C-007 (section 6).
+
+## 4. Consistency
+
+A script compared headline flag, verdict, severity and confidence for all 46 claims across the scrutiny blocks, Appendix A of the synthesis, the registry and `claims.json`: no difference. The group summaries' verdict counts match the blocks in all seven groups (A: 4/4/1, B: 3/2/0, C: 2/5/1, D: 3/4/1, E: 1/6/1, F: 0/3/1, G: 0/3/1 for Supported / Partially Supported / Unsupported). The 8 headline claims (E-01, E-02, E-03, E-04, E-07, F-01, G-01, G-03) match the registry header, the blocks and section 9. Section 3.2 of the synthesis lists each of the 13 Major claims in exactly one issue heading (I-1: E-02, E-07; I-2: E-03, D-03; I-3: B-05, E-04; I-4: E-01, C-07, C-05; I-5: F-01, F-03; I-6: G-01, G-03). No Critical finding and no Contradicted verdict exists, so the basis rule is met trivially; every Major finding has a paper location in its basis.
+
+## 5. Defence pass
+
+| Finding | Strongest reply for the authors | Answered in the review? | Action | Passage that answers the objection |
+|---|---|---|---|---|
+| B-05 | The same tip crosses the whole frame in Fig. 2K, so a contact artefact would affect all regions alike; current appears only where the surface is changing. | yes (alternatives 1-3: roughened contact, detachment, local breakdown; one frame only) | none | The same tip crossing both regions does not show that contact resistance is unchanged on a roughened surface; the paper gives no I-V on a roughened spot (Fig. 2I-K, p. 6). Major kept: E-04 (headline) cannot stand as written without it. |
+| C-05 | Same tip, same drive, same session: the raised region gives a 180 deg phase loop and the pristine region does not (Fig. 4C-D), so an electrostatic artefact common to both is excluded. | yes, in part (the block names charge injection on a surface just biased to +-10 V, which only the biased region has had) | answered with evidence: no change of rating | Fig. 4C-D: the pristine loop is weak (65 deg, amplitude 200 to 75 pm) but not flat; the biased region has just been charged by the tip, so the pristine region is not a charge-injection control; one-sided amplitude to 580 pm (about 890 pm/V), one loop per region, no off-field loop. Major kept: the paper uses the loop as the evidence that the raised region is the woken-up film (C-07, E-01). |
+| C-07 | Cycling bias on the film is the same stimulus as capacitor wake-up; the STEM thickness change (Fig. S6), the Mn shift (Fig. 5D) and the PFM loop (Fig. 4D) all follow it. | yes (the wake-up in Fig. S5 is by "a higher electric field" on a capacitor; no height of any capacitor is shown) | none | The measured regions are bare film beside electrodes (pp. 5-6) and the abstract and conclusions go on to speak of "devices exhibiting wake-up", so the limitation is not a stated caveat. Major kept. |
+| D-03 | The blister is a dome over a cavity with interfacial dark contrast; the Mn and Sr in it come from conduction heating (p. 10), so the cavity is the product of an electrochemical reaction. | yes (Mn and Sr in the blister, no O K-edge or gas measurement; delamination, breakdown crater) | none (wording of the ref. 34 point corrected) | Fig. 5C and S7: the interior was not analysed for oxygen; the paper's own "Joule heating" remark points to thermal damage. Major kept: E-03 (headline) rests on it. |
+| E-01 | The AFM rise (2-3 nm) and the STEM thickness change (+2.8 nm) agree, Mn L3/L2 falls in 8 of 9 regions, and the PFM loop shows ferroelectric switching; refs. 25 and 34 give the oxygen exchange. | yes | none | Fig. S6: about 2 nm of the 2.8 nm is a new dark layer of unmeasured composition; no capacitor or oxygen measurement in YHO; refs. 25 and 34 report a reversible exchange, not a net rise. Major kept. |
+| E-02 | Two independent measures (Mn L3/L2 spread and c-axis spread, Fig. 5G-I) both show the inhomogeneity in the pristine leaky film only, and the processing change that homogenizes it gives 10 of 10 (Fig. 6F). | partly: the c-axis spread was not mentioned in the E-02 block | answered with evidence | The c-axis spread (Fig. 5F, 5I) is one map per film on the same two lamellae, shares the film-pair confound, has different bins and no oxygen calibration (D-08); the intervention has no data on the optimized film (F-03). Added to block E-02 and to I-1. Major kept. |
+| E-03 | Oxygen evolution is the standard anodic reaction of oxide electrodes; blisters, Mn and Sr transport and the current are what it predicts. | yes | none | The block gives the charge balance (recomputed in section 2: the charge passed would release 10^3 to 10^6 times the relief volume at 1 atm); no product is detected. Hedged in the review as a reason to ask. Major kept. |
+| E-04 | Wake-up capacitors lose their leakage; the leakage is transient in devices too, as in Fig. S5 and 4 of 9 and 6 of 8 devices. | no (the capacitor-level version of the reply was not in the block) | answered with evidence | Fig. S5 (one capacitor): rounded loops with box-like current plateaus both before and after (C-08); 9 of 9 on the leaky film and 5 of 9 on the moderate film stay leaky (p. 5, Fig. S2A). Added to block E-04 and to I-3. Major kept. |
+| E-07 | The Mn spread is at nanometre scale, but variation across a film at that scale decides the local state under every electrode. | yes (the scale argument: 30-150 um capacitors average many regions, which predicts similar devices, not 9/9 and 4/9) | none | Fig. 1G, Methods p. 13; nothing in the paper maps the state under a capacitor. Major kept. |
+| F-01 | The paper says "10 tested"; the yield rise from 75% to 100% is as good as a single-film report can be, and the cooling change follows from the mechanism. | yes (Wilson interval, Fisher p = 0.18, no data on the optimized film) | none | Fig. 6F and p. 12: "on a film"; the figures were recomputed in section 2. Major kept: "reproducibly" and "suppress the pathways" must be narrowed. |
+| F-03 | The statement is a description of the intention and result of the cooling change. | yes | none | p. 12: no EELS, AFM or XRD of the optimized film. Major kept: it is the link that makes the yield a test of the mechanism. |
+| G-01 | The contrast (15 A against 1.6 A at 9-10 V) is large, fast and local, which is what "sensitive" means; ref. 25 and others give the premise. | yes | none | Figs. 2 and 3: one region per film, no replicate or prediction across films; refs. 34 and 36 contain no surface result (section 1). Major kept. |
+| G-03 | The abstract summarizes the two results above and says "provides a practical route", which the 10 of 10 result supports. | yes | none | Fig. 6F is one film (F-01); no diagnostic-to-intervention link is measured (F-03). Major kept. |
+
+Re-rating on the rubric's tests alone: none of the 13 Major findings qualifies as Minor (each would force a headline claim or a substantial conclusion to be narrowed, and none is a limitation the paper itself states that its conclusions then respect) and none qualifies as Critical (each headline claim has a narrower form that its evidence supports). No severity and no verdict was changed.
+
+## 6. Corrections made
+
+| # | What was wrong | Correction | Files changed | Claims affected | Verdict changed? |
+|---|---|---|---|---|---|
+| 1 | Ref. 34 (C-002) was said to model a "Joule-heated conductive-filament process at high field". It reports filaments "likely produced by soft breakdown at the HZO grain boundaries"; its Joule-heating equation belongs to the migration model at intermediate field. | Reworded in the five places; the review's own reading that conduction could end when the filament region is destroyed is now marked as the review's. C-002 set to corrected (error: unsupported). | `06_synthesis.md` (I-2, Appendix B, header), `04_references/ref_34.md`, `03_scrutiny/group_B.md`, `group_D.md`, `group_E.md`, `citations.json` | B-05, D-03, E-03 (and E-01, E-06, G-01 through C-002) | no; the breakdown alternative stands |
+| 2 | The C-007 quotation was taken from the published abstract ("commonly presenting ... of the ferroelectric phase"), while the full text read is the arXiv version ("commonly presented ... of ferroelectric phase"). | Quotation replaced by the arXiv wording, with a note on the difference; identity note added. | `04_references/ref_36.md`, `citations.json` | G-01 | no |
+| 3 | Block C-02's heading and its Appendix A row quoted "a similar scanning protocol"; the paper has "even with similar scanning protocol". | Removed "a". | `03_scrutiny/group_C.md`, `06_synthesis.md` | C-02 | no |
+| 4 | The c-axis spread (Fig. 5F, 5I) as a second line of evidence for E-02, and the capacitor-level reply for E-04 (Fig. S5), were not answered in the blocks. | One sentence each added to the blocks and to I-1 and I-3. | `03_scrutiny/group_E.md`, `06_synthesis.md` | E-02, E-04 | no |
+| 5 | The header paragraph and Appendix B did not record the Phase 7 outcome. | Header paragraph extended; C-002 shown as corrected. | `06_synthesis.md` | none | no |
+
+Final sweep: after corrections, a search of every phase file found no remaining use of a source marked as an error. The words "Joule" and "Joule-heated" now appear only where the paper's own text is quoted or paraphrased (D-03, E-03, 00_extraction), and in the corrected note on C-002.
+
+Not verified in this phase (unchanged from the review): the sign of the chemical strain of manganites on oxidation (E-01) and the typical PFM amplitude per volt of a hafnia film (C-05) are recalled and are labelled as such in the review; the published texts of refs. 34, 36 and 8; refs. 10, 35 and 3 beyond their records.
+
+## 7. Outcome
+
+Citation verification: partial.
+Sources by status: 8 confirmed (C-001, C-003, C-005, C-006, C-007, C-008, C-011, C-012), 1 corrected (C-002), 0 removed, 3 unverified (C-004, C-009, C-010).
+Sources still unverified and the statements that rest on them: C-004 (ref. 10: the rhombohedral phase and "wake-up free" statements, A-02 and C-08, which are judged on other grounds), C-009 (ref. 35, G-01 premise, not relied on), C-010 (ref. 3, a placement remark). No Major finding rests on an unverified source. Where a source was read only as an abstract (six) or as an arXiv version (three), the synthesis already says so.
+
+Model record: the Phase 7 sub-agent was started with the Agent tool's model parameter set to 'sonnet'; the model id it resolved to and its reasoning effort were not reported to the review, so `run.json` records it as an entry with the alias, effort "none exposed", and phase 7 only; the producing session's entry (claude-sonnet-5-5, effort high) now lists phases 0-6. `review.verification_context` is "separate".

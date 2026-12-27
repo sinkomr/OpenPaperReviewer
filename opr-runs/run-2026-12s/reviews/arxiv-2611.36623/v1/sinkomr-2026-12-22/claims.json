@@ -1,0 +1,793 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Self-driving laboratories can now synthesize materials faster than they can be characterized.",
+      "location": "Abstract; §1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract",
+        "paper: §1",
+        "C-008",
+        "C-017"
+      ],
+      "summary": "no synthesis-versus-characterization rate is shown or located in a source"
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "each implementation is built around the microscope interface of one manufacturer, so a workflow developed in one laboratory can rarely be reused on an instrument from another.",
+      "location": "§1, p.2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: §1, p.2"
+      ],
+      "summary": "cross-vendor control libraries exist, including one the paper cites"
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "open-source language models now trail the best commercial models by only a few months",
+      "location": "§1, p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "one cited source gives about a year, not a few months"
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Converting vendor files afterwards, as pynxtools-em does, requires information to be added by hand from an electronic laboratory notebook, because parts of the instrument state are missing from the vendor output",
+      "location": "§1, p.3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "converter documentation says ELN values may be needed"
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "ADAM (Autonomous Decision-Making Agent for Material Experimentation) 25 limits hallucinations through a multi-agent framework with a model context protocol (MCP) server that offers a restricted set of safe microscope controls",
+      "location": "§1, p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "abstract supports the multi-agent design only; full text not read"
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "an open platform that controls JEOL and Thermo Fisher Scientific microscopes through a single generalized API, using only a small server on the microscope computer",
+      "location": "Abstract; §2.1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.1",
+        "paper: Fig. 2",
+        "paper: Fig. 3"
+      ],
+      "summary": "data from both vendors and a described architecture; code not inspected"
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Before an experiment starts, NIMBUS checks that the instrument provides the capabilities it needs",
+      "location": "Abstract; §2.1",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.1",
+        "paper: Fig. 2"
+      ],
+      "summary": "behaviour of the released code, which could not be opened"
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Since the experimental workflows never call vendor-specific code, NIMBUS can be extended to new instruments without changing the workflows.",
+      "location": "§2.1, p.3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.1",
+        "paper: §3.1"
+      ],
+      "summary": "no third instrument shown and code not opened"
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The client then compares this declaration with the gun type read from the instrument and refuses the connection if they do not match, since a mislabeled session would write subtly wrong metadata",
+      "location": "§2.1, p.4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.1, p.4"
+      ],
+      "summary": "code not opened; the check may not discriminate the two supported models"
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "On the Talos microscope at Stanford, X-EDS acquired through TIA returns spectra with no counts, while the same detector records correctly through AutoScript.",
+      "location": "§2.1, p.4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.1, p.4"
+      ],
+      "summary": "asserted without data"
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "NIMBUS is currently deployed on four microscopes at three institutions",
+      "location": "§4.1; conclusion",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4.1",
+        "paper: Data availability"
+      ],
+      "summary": "no evidence from the two Stanford microscopes"
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "instrument-specific guardrails protect the microscope during unattended operation",
+      "location": "Abstract; §2.2; conclusion",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.2",
+        "paper: §5",
+        "paper: Conclusion"
+      ],
+      "summary": "rules are described; protective performance is not shown"
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "NIMBUS does not change the state of the column as a hidden side effect of an acquisition.",
+      "location": "§2.2, p.5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.2, p.5",
+        "paper: §5, p.11"
+      ],
+      "summary": "automatic unblanking is an exception to the sentence"
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The server therefore hands control to one client and refuses commands from others with a message that the instrument is busy. Control is renewed at the start and end of every command",
+      "location": "§2.2, p.5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.2"
+      ],
+      "summary": "code not opened; lease length not stated"
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Every experiment runs inside a context that carries out the cleanup steps registered during the run, such as stopping a live scan or closing the data store, whether the run finishes, stops on an error or is interrupted by the user.",
+      "location": "§2.2, p.5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.2"
+      ],
+      "summary": "no demonstration; code not opened"
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The same code runs a correlated imaging, X-ray spectroscopy and diffraction workflow on microscopes from two different vendors",
+      "location": "Abstract; §3; §3.1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: §3.1, p.6",
+        "paper: Fig. 3"
+      ],
+      "summary": "same API on both; an unchanged workflow script is not shown"
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "we performed this workflow on a MAG*I*CAL standard, producing four NXem archives (survey, point spectrum, elemental map and diffraction) over 59 minutes",
+      "location": "§3.1, p.5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a-d"
+      ],
+      "summary": "figure shows the four products"
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "On the ThemIS, the data were acquired through the NIMBUS API from a jupyter-notebook, and the NXem archives were assembled after the session using the NIMBUS record format.",
+      "location": "§3.1, p.6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.1, p.6"
+      ],
+      "summary": "stated by the paper about its own procedure"
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "showing Si Kα with Ge Lα and Ge Kα.",
+      "location": "Fig. 3 caption; Fig. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b,f",
+        "paper: Fig. 5b"
+      ],
+      "summary": "line positions match the labels"
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Elemental maps (128 × 128 and 64 × 64) integrated over the Ge Lα and Kα windows, resolving the individual Ge-bearing layers.",
+      "location": "Fig. 3 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c,g"
+      ],
+      "summary": "stripes are clearly separated"
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the box marks the mapped region and the crosshair the point-spectrum position, both placed from coordinates recorded in the corresponding archives.",
+      "location": "Fig. 3 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a",
+        "paper: Fig. 5a,c"
+      ],
+      "summary": "marker position agrees with the recorded pixel"
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "A 128 × 128 pixel elemental map over a 625 nm field.",
+      "location": "§3.1, p.5; Fig. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: §3.1"
+      ],
+      "summary": "Fig. 3 images are stretched about 14 % horizontally"
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "It then acquires a point spectrum at each position, an elemental map of the region, and diffraction patterns at the spectrum positions without further input.",
+      "location": "§3.1, p.5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.1",
+        "paper: Fig. 3d"
+      ],
+      "summary": "location of the selected-area pattern is not documented"
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "and drives an unattended electron tomography acquisition.",
+      "location": "Abstract; §3.2",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.2, p.7",
+        "paper: §1, p.3"
+      ],
+      "summary": "the series was taken with v1, not the presented code"
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the 29 projections from −70◦ to +70◦ in 5◦ steps were acquired without operator intervention",
+      "location": "§3.2, p.7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.2",
+        "paper: Fig. 4c"
+      ],
+      "summary": "stated with frames shown"
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the effective tilt range used for the reconstruction is −65◦ to 65◦ with 27 projections.",
+      "location": "§3.2, p.7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.2"
+      ],
+      "summary": "arithmetic agrees"
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "reconstructed using an automatic-differentiation reconstruction algorithm to compensate for the missing wedge artifact",
+      "location": "§3.2, p.7; Fig. 4d",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d",
+        "C-010"
+      ],
+      "summary": "no validation of the reconstruction on these data"
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "We have also implemented a Bayesian optimization routine 18 for dose-efficient auto-focusing.",
+      "location": "§3.2, p.7; Fig. 4b",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.2"
+      ],
+      "summary": "no results; code not opened"
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Existing automated tomography packages 12 and vendor-supplied routines automate this workflow, but their steps are implemented within each package and cannot easily be modified or reused in other experiments.",
+      "location": "§3.2, p.6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.2, p.6"
+      ],
+      "summary": "no evidence offered about other packages' modifiability"
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "In the experiments undertaken using the NIMBUS platform, each acquisition is written directly to a community-standard NXem record.",
+      "location": "Abstract; §1; §5; conclusion",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3.1, p.6",
+        "paper: §3.2, p.7",
+        "paper: Data availability"
+      ],
+      "summary": "true for the JEM-F200 only; other archives were built afterwards"
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "These records include an explicit list of what the instrument could not report.",
+      "location": "Abstract; §4.2",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5e",
+        "paper: §4.2"
+      ],
+      "summary": "shown for a JEM-F200 record"
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Before each signal is acquired (Fig. 5a,b), a single query returns the current state",
+      "location": "§4.2, p.9",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5c"
+      ],
+      "summary": "code and archives not opened"
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Therefore, the measuring institute and the instrument location are recorded separately in every archive.",
+      "location": "§4.1, p.8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5c,e",
+        "paper: §4.1, p.8"
+      ],
+      "summary": "the example record lists instrument location as unavailable"
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "NXem has no field for it, yet without it a recorded camera length cannot be interpreted.",
+      "location": "§4.2, p.9",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "no dedicated column-mode field, but a free-text operation_mode could hold it"
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "The shape of the experiment workflow definition in the automated electron microscopy therefore rules HDF5 out as a live container.",
+      "location": "§4.3, p.10",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "paper: §4.3"
+      ],
+      "summary": "holds for SWMR with per-event groups, not HDF5 in general"
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "The Zarr chunks are independent objects, so an interrupted write affects at most the chunk being written",
+      "location": "§4.3, p.10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4.3"
+      ],
+      "summary": "no interruption test shown"
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "Packaging is also repeatable and produces the same file each time.",
+      "location": "§4.3, p.10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4.3"
+      ],
+      "summary": "not demonstrated"
+    },
+    {
+      "id": "F-09",
+      "group": "F",
+      "text": "The archives are nevertheless identical in structure at all three sites",
+      "location": "§4.1, p.8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4.1",
+        "paper: §3.1"
+      ],
+      "summary": "no cross-site comparison shown"
+    },
+    {
+      "id": "F-10",
+      "group": "F",
+      "text": "An interrupted run can also be resumed from its own store, continuing in the same run and under the same identifier",
+      "location": "§4.3, p.11; conclusion",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4.3"
+      ],
+      "summary": "not demonstrated"
+    },
+    {
+      "id": "F-11",
+      "group": "F",
+      "text": "The element germanium appears only in the measured spectrum, so declared composition and measured evidence are kept apart.",
+      "location": "Fig. 5 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b,c"
+      ],
+      "summary": "shown in Fig. 5"
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "NIMBUS provides a common foundation for automated electron microscopy in which every measurement leaves an interpretable record and a unified basis on which agentic control can be built.",
+      "location": "Abstract; §5; conclusion",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: §3.1",
+        "paper: §3.2",
+        "paper: §5"
+      ],
+      "summary": "demonstrated only in part; agentic use untested"
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "our testing showed that this can create the failures it is meant to prevent.",
+      "location": "§5, p.11",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §5"
+      ],
+      "summary": "anecdotal account of testing"
+    }
+  ]
+}

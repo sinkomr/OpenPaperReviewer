@@ -1,0 +1,1127 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The device stack consists of ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO3 (20 nm) / Au (80 nm), with an active area of 8 mm2.",
+      "location": "Sec. 2, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Stack and area are stated consistently; fabrication evidence is deferred to an unopened reference."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The value assigned to each pulse is the mean of the samples taken while the LED is on; samples below 50 % of the local bright level (LED rising edge, or sample taken after the LED switched off) are excluded",
+      "location": "Sec. 2, p. 2; S3, p. 21",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3, p. 21",
+        "paper: Sec. 2, p. 2"
+      ],
+      "summary": "Rule is disclosed and uniform, but Fig. S3 shows samples within one pulse spanning a factor 1.6, so sizes depend on sampling."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The first two pulses of each train are treated in the same way: at the start of a train, the timing of the trigger with respect to the LED pulse was not stable and the first pulse after a rest in the dark rises more slowly, so that their values cannot be compared with the rest of the train.",
+      "location": "Sec. 2, p. 2; S3, p. 21",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Exclusion rule is disclosed, applied to all runs and backed by Fig. S3."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The maximum photon flux available at the sample was 3.1 × 1014 photons cm−2 s−1 at 365 nm (0.17 mW cm−2) and 1.5 × 1015 photons cm−2 s−1 at 455 nm (0.66 mW cm−2). For the comparison of the two wavelengths, both fluxes were set to 3.2 × 1014 photons cm−2 s−1.",
+      "location": "Sec. 2, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2, p. 2",
+        "paper: Fig. 6a, p. 11"
+      ],
+      "summary": "Conversions agree, but no calibration or uncertainty is given and equal flux exceeds the stated maximum by 3 %."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The qualitative behaviour is reproduced over the devices which we fabricated, but the crossover photon energy changes between the two fabrication batches.",
+      "location": "Sec. 4, p. 14",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4, p. 14",
+        "paper: Fig. 1b, p. 4",
+        "paper: Fig. 5a,b, p. 9"
+      ],
+      "summary": "The number of devices is not given; the stated limitation caps this at Minor."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "which corresponds to an external quantum efficiency of about 15 % if the whole area is illuminated",
+      "location": "Sec. 3.1, p. 4; Table 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [],
+      "summary": "EQE of 14.6 % recomputed from the stated flux, area and current."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "At the beginning of the trains (mean of pulses 3 to 5), the two wavelengths give similar photocurrents, 600 nA at 365 nm and 611 nA at 455 nm",
+      "location": "Sec. 3.1, p. 4; Fig. 1b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Pulse 3 to 5 means read from Fig. 1b agree with 600 and 611 nA."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the photocurrent increases by 38 % under 365 nm (potentiation), with most of the change happening within the first 20 pulses, while it decreases by 22 % under 455 nm (depression)",
+      "location": "Sec. 3.1, p. 4; Abstract; Fig. 1b,c; Table 1",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 1b,c, p. 4",
+        "paper: Fig. S3, p. 21"
+      ],
+      "summary": "Numbers reproduce from Fig. 1b; one device and one run each, so the size is not shown to be reproducible."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "with a direction of change set by the photon energy alone",
+      "location": "Abstract; Sec. 3.1, p. 4 (\"achieve bidirectional control through the spectrum of only the optical stimulus\"); Conclusions, p. 15",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "C-04",
+        "C-06",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 1b,c, p. 4",
+        "paper: Fig. 3a, p. 6",
+        "paper: Fig. 5a,b, p. 9",
+        "paper: Fig. S2, p. 20",
+        "paper: Conclusions, p. 15"
+      ],
+      "summary": "Opposite signs at 365 and 455 nm are shown in one device; \"alone\" is undercut by the 455 nm sign flip between batches, dose dependence, an unstated train order and the paper's own conclusion."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The depression becomes stronger when the flux is increased by a factor of 4.7, reaching a decrease of 30 % (Figure 1c).",
+      "location": "Sec. 3.1, p. 4; Fig. 1c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 1c gives about 0.70 at 4.7 times the flux."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Under 365 nm light, the photocurrent saturates within about ten pulses whatever the frequency (5 to 20 Hz) and the pulse duration (10 to 45 ms), and the plateau increases slightly with the photon dose, from about 906 to 963 nA between 5 and 20 Hz (Figure 2a,c).",
+      "location": "Sec. 3.1, p. 5; Fig. 2a,c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plateaus and saturation read from Fig. 2a,c match the text."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Under 455 nm light, the depression is slower and extends over the whole train, and it depends more strongly on the pulse parameters: higher frequencies give a faster and deeper depression, the photocurrent at the end of the train going from about 474 nA at 5 Hz to 402 nA at 20 Hz (Figure 2b)",
+      "location": "Sec. 3.1, p. 5; Fig. 2b,d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Trends and end values read from Fig. 2b,d match; runs were sequential."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "These results show that the asymmetry between a fast, saturating potentiation and a slower, more gradual depression is a strong feature of the device, and that the rate of plasticity can be tuned through the number of photon delivered per pulse.",
+      "location": "Sec. 3.1, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 2a-d, p. 5",
+        "paper: Fig. 1c, p. 4"
+      ],
+      "summary": "Holds for the 455 nm depression; the 365 nm potentiation saturates quickly whatever the pulse parameters."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "with up to 19 distinguishable levels per branch",
+      "location": "Abstract; Conclusions; Sec. 3.3 and Table 1, p. 13; S2, Fig. S2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Table 1, p. 13",
+        "paper: S2 and Fig. S2, p. 20"
+      ],
+      "summary": "19 levels is correct by the stated rule for one 10 ms depression train; the other branch has 9, and at equal flux 15 and 6."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "No electrical energy is spent for writing or reading however.",
+      "location": "Sec. 3.3, p. 13; Abstract (\"no electrical energy spent\"); Table 1; Conclusions",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 13",
+        "paper: Fig. 5, p. 9-10"
+      ],
+      "summary": "True for the device terminals; the optical energy is large and the source and readout energy are not counted."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "The incident optical energy is 56 to 70 nJ per pulse at equal flux and up to 0.5 µJ for the 10 ms pulses at maximum flux, for an area of 8 mm2",
+      "location": "Sec. 3.3, p. 13; Table 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [],
+      "summary": "Energies recomputed from the stated flux, area and pulse length."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "this is larger than the values reported for micrometre-sized devices, and since the photocurrent density is the relevant quantity, it is expected to scale with the device area",
+      "location": "Sec. 3.3, p. 13",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Energy at fixed irradiance scales with area; operation at small area is not shown."
+    },
+    {
+      "id": "B-12",
+      "group": "B",
+      "text": "in which the photocurrent at zero bias writes and reads the synaptic weight",
+      "location": "Abstract; Sec. 3.1, p. 4; Conclusions",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Photocurrent at 0 V both changes and reports the state in batch A."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The dark current then increases by 60 % after 455 nm and by 208 % after 365 nm, which is well above this drift",
+      "location": "Sec. 3.2, p. 5; Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Values at 1.0 V read from Fig. 3a agree; size depends on read voltage."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "so that the potentiation sets in at a photon energy between 2.45 (505 nm) and 2.73 eV (455 nm) for this batch",
+      "location": "Sec. 3.2, p. 5; Fig. 3a",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a, p. 6"
+      ],
+      "summary": "Holds for the 1.0 V series; the 0.5 V series shows +32 to +44 % at 530 and 505 nm, and exposures were cumulative."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "after the 365 nm exposure, 50 min in the dark only bring the dark current from 208 % to 144 %, while 40 min of 1450 nm light then bring it to 66 % and further exposures back to −6 %, which shows that low-energy photons actively erase the potentiated state rather than simply leaving it to relax",
+      "location": "Sec. 3.2, p. 5-6; Fig. 3b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "Fig. 3b shows a loss rate under 1450 nm about two times (absolute) or two to six times (first-order) that of the dark rest, ending below the initial value, in one device and one run."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Spectrally resolved light soaking shows that short wavelengths potentiate while low-energy light erases.",
+      "location": "Abstract; Sec. 3.2; Conclusions",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3a,b, p. 6",
+        "paper: Fig. 5a,b, p. 9",
+        "paper: Sec. 3.2, p. 5"
+      ],
+      "summary": "Shown for the dark current in one device with cumulative exposures; the zero-bias photocurrent is not resolved spectrally."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The retention, from minutes to tens of minutes, places the devices in the short-term plasticity regime",
+      "location": "Sec. 4, p. 14; Table 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [],
+      "summary": "Retention figures in Fig. 3b and Fig. 5b agree with the statement; batch A retention is not measured."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "In both batches, the shortest wavelengths potentiate and low-energy photons depress or erase, and in the end only the position of the crossover does change from one batch to the other, which we attribute to differences in the defect population of the interface between fabrication runs.",
+      "location": "Sec. 3.2, p. 6; Abstract (\"the crossover being set by the defect population of the interface\")",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "C-02",
+        "C-04",
+        "A-05"
+      ],
+      "basis": [
+        "paper: Sec. 3.2, p. 6 and p. 8",
+        "paper: Sec. 2, p. 2",
+        "paper: Sec. 4, p. 14"
+      ],
+      "summary": "The batches differ at 455 nm; the cause (defect population) is proposed, not tested, yet stated as a conclusion in the abstract."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "For pure ZnO, 81 % of the 365 nm light is absorbed in the window and only 0.3 % reaches the Se",
+      "location": "Sec. 3.2, p. 6; Fig. 4b",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plausible transfer-matrix result consistent with the measured equal photocurrents; optical constants not opened."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the Se absorbs between 55 and 72 % of the 365 nm light and about 68 % of the 455 nm light, in agreement with the measured ratio of the photocurrents at the beginning of the trains (0.98)",
+      "location": "Sec. 3.2, p. 7; Fig. 4b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Calculated absorption ratio range brackets the measured 0.98; the test is weak by construction."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "59 % of the incident photons are absorbed within the first 50 nm of Se next to the Se/ZnMgO interface at both wavelengths (Figure 4c)",
+      "location": "Sec. 3.2, p. 7; Abstract (\"both wavelengths are absorbed within the first tens of nanometres of Se\"); Fig. 4c",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "Recomputed 59 to 60 % within 50 nm from the stated depths and absorptions."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "21 to 29 % of the incident photons are absorbed within the first 5 nm of Se, against 13 % at 455 nm, so that the density of carriers generated right at the interface is about twice higher in the ultraviolet",
+      "location": "Sec. 3.2, p. 7; Fig. 4c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [],
+      "summary": "Recomputed 21 to 27 % and 13 % agree with the stated 21 to 29 % and 13 %."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "It cannot explain however the crossover of batch B between 455 and 505 nm, since 455, 505 and 530 nm light deposit nearly the same fraction of photons within 5 nm of the interface (13, 12 and 10 %), and for this batch the photon energy itself must decide the sign of the change.",
+      "location": "Sec. 3.2, p. 7",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4c, p. 7",
+        "paper: Fig. 3a, p. 6",
+        "paper: Sec. 3.2, p. 5"
+      ],
+      "summary": "Excludes the absorption-profile alternative; does not separate photon energy from dose and cumulative history."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the most plausible candidate so far, and it was previously observed: it is a deep donor with a (2+/0) transition level about 1 eV below the conduction band, its charge-state transitions involve large lattice relaxations [31,32], and anion vacancies of this type have been identified as a source of persistent photoconductivity in II-VI and chalcopyrite semiconductors [29]",
+      "location": "Sec. 3.2, p. 7",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Sec. 3.2, p. 7-8"
+      ],
+      "summary": "[29] supports vacancy PPC as a prediction in bulk n-ZnO; the level and \"observed\" rest on unopened [31,32]."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The direction of the charge transfer can be deduced from the electrical experiments presented below, independently of the defect identification.",
+      "location": "Sec. 3.2, p. 7",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03",
+        "E-06",
+        "E-07",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 5, pp. 9-10",
+        "paper: Fig. S4, p. 22",
+        "C-001"
+      ],
+      "summary": "Field and light control of the stored change are shown; the sign and site of the charge are inferred, not measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "When a reverse bias of −1 V is applied in the dark instead, only 8 % of the change remains after 5 min, and a second period under bias brings the photocurrent 38 % below its initial value",
+      "location": "Sec. 3.2, p. 9; Fig. 5a,b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b, p. 9"
+      ],
+      "summary": "The below-initial reset is shown, but Fig. 5b gives 21 %, not the 38 % in the text."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "When the device is then left in the dark, the stored state relaxes slowly: 40 % of the change remains after 5 min and about 2 % after 20 min.",
+      "location": "Sec. 3.2, p. 9; Fig. 5b; Table 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 5b gives 38 % after 5 min and 2 % after 20 min, in one run."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "A short application of the reverse bias (10 s) is not sufficient, which shows that the reset is a gradual (analogue) and field-driven process and not just the effect of the bias switching itself.",
+      "location": "Sec. 3.2, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2, p. 9 (no figure for the 10 s case)"
+      ],
+      "summary": "The 10 s result and the inference drawn from it are not shown."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "removing it is already a reverse step, so that the built-in field alone empties part of the states which were filled under 0.5 V before the train, and these refill in the dark under the read bias",
+      "location": "Sec. 3.2, p. 9; Fig. 5c,d",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 5c,d, p. 10",
+        "paper: Fig. S1, p. 20"
+      ],
+      "summary": "The explanation is untested; no dark control for the bias interruption."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The undershoot is larger for more negative voltages, the residual fraction 20 s after the reset going from −0.2 at 0 V to −1.0 at −1.4 V.",
+      "location": "Sec. 3.2, p. 9; Fig. 5d,e; Abstract (\"erased by a reverse bias in a voltage-dependent way\")",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 5d,e show the monotonic voltage dependence, in one device and one sweep."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "photons whose energy is too low to be absorbed in Se (1450 nm, below the Se band gap of about 1.95 eV) erase the potentiated state much faster than a rest in the dark (Figure 3b), which is consistent with an optical or photothermal emptying of trapped carriers rather than with a generation of carriers in the Se",
+      "location": "Sec. 3.2, p. 7-8; Fig. 3b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "Hedged reading of Fig. 3b; excludes carrier generation in Se; thermal effect left open as stated."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "The potentiation measured at 365 nm (×1.38) is reproduced by a decrease of the positive interface charge of 2 to 7×1010 q cm−2, and the depression measured at 455 nm (×0.78) by an increase of 4 to 13×1010 q cm−2, depending on the window parameters.",
+      "location": "Sec. 3.2, p. 8; Fig. S5; Table S1",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Charge shifts read from Fig. S5 match the quoted ranges; the model is a one-parameter fit per ratio."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "The two wavelengths therefore drive the interface charge in opposite directions, and ultraviolet light reduces the positive charge as expected from electron capture and blue light increases it as expected from photoionisation, which is consistent with the direction that we observed in the electrical experiments.",
+      "location": "Sec. 3.2, p. 8",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02",
+        "E-09"
+      ],
+      "basis": [
+        "paper: Fig. S5, p. 23",
+        "paper: Sec. 3.2, p. 8",
+        "paper: Fig. 3a, p. 6",
+        "C-001"
+      ],
+      "summary": "Model reproduces both ratios with a charge shift of opposite signs; it does not show that the charge is what changes."
+    },
+    {
+      "id": "E-11",
+      "group": "E",
+      "text": "The low external quantum efficiency of the devices (about 15 %, and it is decreasing at higher flux) indicates that the collection of the photogenerated carriers is limited by the junction",
+      "location": "Sec. 3.2, p. 8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Table S1, p. 23",
+        "paper: Fig. 4c, p. 7",
+        "C-003"
+      ],
+      "summary": "Photocurrent dominated by the near-interface region; what limits collection (junction versus Se bulk lifetime) is not separated."
+    },
+    {
+      "id": "E-12",
+      "group": "E",
+      "text": "Alternative mechanisms for persistent photoconductance in ZnO, in particular the photodesorption of oxygen from the surface [33,34], are unlikely here since the interface is buried beneath 500 nm of Se and a Au contact",
+      "location": "Sec. 3.2, p. 8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Valid geometric argument against surface photodesorption; other alternatives are treated in E-02."
+    },
+    {
+      "id": "E-13",
+      "group": "E",
+      "text": "the stored state is erased by a reverse bias in a voltage-dependent way and by sub-gap light, which indicates that potentiation corresponds to interface defects filled with electrons, in agreement with drift-diffusion simulations",
+      "location": "Abstract; Sec. 3.2, p. 7-8; Conclusions, p. 15",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02",
+        "E-07",
+        "E-08",
+        "E-09",
+        "E-10"
+      ],
+      "basis": [
+        "paper: Fig. 3b, p. 6",
+        "paper: Fig. 5, pp. 9-10",
+        "paper: Fig. S5, p. 23",
+        "paper: Sec. 3.2, p. 8",
+        "C-001"
+      ],
+      "summary": "Erasure by field and light is shown; \"interface defects filled with electrons\" is a consistent hypothesis, not an established identification."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Thanks to this residual trace, the second train recovers the level reached at the end of the first one in 0.6 to 1.4 s instead of 5 s, which is 3.5 to 8 times faster",
+      "location": "Sec. 3.3, p. 10; Fig. 6a,b; Table 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 6b gives t1/t2 of 3.5 to 8.2 on one device, read under 0.5 V bias."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The devices also show relearning",
+      "location": "Abstract; Sec. 3.3, p. 10; Conclusions",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 6a-c, p. 11"
+      ],
+      "summary": "A retained trace gives the speed-up; no faster rate and no zero-bias demonstration."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Bending therefore modulates the response under illumination by up to a factor of two, partly reversibly, and the irreversible part (about 25 % after the whole sequence) is consistent with the cracking of the ITO electrode under bending",
+      "location": "Sec. 3.3, p. 10-11; Fig. 6d; Abstract (\"their response is modulated by bending\")",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 6d values reproduce the quoted numbers; single device, read under bias, with ITO cracking only suggested."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The stored change behaves differently: it decreases from 12.3 % in the flat state to 7 to 8 % in all bending states and it stays at 6.9 % when the device is flat again, so that its reduction cannot be distinguished from the irreversible degradation.",
+      "location": "Sec. 3.3, p. 11; Fig. 6d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 6d gives 12.3 to 7-8 to 6.9 %; the paper states the limit itself."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "A piezopotential is generated in the ZnMgO layer under strain, as demonstrated on the photovoltaic performance of the same stack [22], and it is expected to contribute to the reversible part through the same field-controlled defect population",
+      "location": "Sec. 3.3, p. 11",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.3, p. 11"
+      ],
+      "summary": "An expectation not tested here; the paper states that the data cannot separate it from structural effects."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "The pulse frequency dependence is preserved in all bending states (Figure 6e), so that the device keeps operating as a synapse on a flexible substrate.",
+      "location": "Sec. 3.3, p. 11; Fig. 6e",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-04"
+      ],
+      "basis": [
+        "paper: Fig. 6e, p. 11"
+      ],
+      "summary": "Trend visible in two of four states; the others are noisy or sparse."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "The soft-bound model describes the potentiation well (𝛼 = 2.5 ± 0.6, 𝑅 2 = 0.97), with a strongly nonlinear update (𝜈 = 0.14), while the depression is close to linear over the measured range (𝜈 = 0.63)",
+      "location": "Sec. 3.3, p. 12; Fig. 7a-c; Table 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Fits agree with the plotted curves; the depression exponent limit is stated."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "A uniform exposure of the whole array to 58 pulses at 455 nm then removes 78 % of the contrast (Figure 7g), which illustrates the optical writing and erasing of an image in the array without any electrical signal.",
+      "location": "Sec. 3.3, p. 12; Fig. 7d-g",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "G-05"
+      ],
+      "depends_on": [
+        "G-01",
+        "G-05"
+      ],
+      "basis": [
+        "paper: Fig. 7d-g, p. 12",
+        "paper: S6, p. 24"
+      ],
+      "summary": "An illustration from a model that applies a rested-state depression curve to potentiated pixels."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "a perceptron which weights are updated only through the measured potentiation and depression pulses of Figure 1b reaches 88.7 ± 1.0 % accuracy (ten seeds), against 97.5 % for floating-point weights, and 85 ± 2 % when the measured cycle-to-cycle scatter is included",
+      "location": "Sec. 3.3, p. 12; Fig. 7h; S6, Table S2; Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "G-05"
+      ],
+      "depends_on": [
+        "G-01",
+        "G-05"
+      ],
+      "basis": [
+        "paper: Fig. 7h, p. 13",
+        "paper: Table S2, p. 25",
+        "C-004"
+      ],
+      "summary": "The numbers are consistent across text, figure and Table S2; they rest on separately normalised single-branch fits."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "The loss compared with floating point therefore comes mainly from the size and the nonlinearity of the first updates rather than from the number of levels or the noise, and it decreases when the photon dose per pulse is reduced.",
+      "location": "Sec. 3.3, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "G-03"
+      ],
+      "basis": [],
+      "summary": "Most of the loss remains with continuous noise-free states; noise and levels add about a third."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "with each weight being stored as a differential pair of devices updated only through the fitted potentiation (365 nm) and depression (455 nm) pulses",
+      "location": "Sec. 2, p. 3; S6, pp. 23-24",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: S6, pp. 23-24",
+        "paper: Fig. S2, p. 20",
+        "paper: Sec. 4, p. 14",
+        "C-004"
+      ],
+      "summary": "The network numbers assume that single-branch curves from the rested state apply to up-down sequences, which is not measured."
+    },
+    {
+      "id": "H-01",
+      "group": "H",
+      "text": "its combination with zero-bias operation remains largely unexplored to our knowledge, and the few existing reports are on a photoelectrochemical cell in aqueous electrolyte [20] or on the competition between photovoltaic and photothermoelectric effects in a hybrid heterojunction [21]",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The two cited works are described correctly per their abstracts; the novelty statement is hedged."
+    },
+    {
+      "id": "H-02",
+      "group": "H",
+      "text": "The Se/ZnMgO photodiodes combine zero-bias reading and wavelengthselective bidirectional plasticity within a single solid-state junction",
+      "location": "Sec. 3.3, p. 14; Table 2 (last row: Yes, Yes, Yes (365/455 nm), Yes)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "F-03",
+        "F-04"
+      ],
+      "basis": [
+        "paper: Table 2, p. 14-15",
+        "paper: Fig. 6d, p. 11",
+        "paper: Sec. 3.3, p. 11"
+      ],
+      "summary": "Core combination shown in batch A; Table 2's four \"Yes\" combine batches and read modes, and mechanical modulation of the synaptic part is not shown."
+    },
+    {
+      "id": "H-03",
+      "group": "H",
+      "text": "can be used as a functional and spectrally controllable memory, and since such metastable defects are common to many thin film heterojunctions, other photovoltaic material systems may be used in the same way",
+      "location": "Conclusions, p. 15",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-13"
+      ],
+      "basis": [
+        "paper: Conclusions, p. 15",
+        "paper: Sec. 4, p. 14"
+      ],
+      "summary": "A hedged extrapolation from one system whose mechanism is itself a hypothesis."
+    },
+    {
+      "id": "H-04",
+      "group": "H",
+      "text": "within a single solid-state junction made of earth-abundant materials",
+      "location": "Sec. 3.3, p. 14",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2, p. 2 (stack)"
+      ],
+      "summary": "Undefined; the stack includes indium and gold."
+    },
+    {
+      "id": "H-05",
+      "group": "H",
+      "text": "thin film solar cells with light soaking persisting over several days and possibly weeks have been observed",
+      "location": "Sec. 4, p. 14",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4, p. 14 (no citation)"
+      ],
+      "summary": "An uncited literature statement."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "paper": "2612.07675v1",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "issue": "The MR upturn above ~4 T at 2 K is read as a Fermi-surface modification in the AFM state, but orbital MR from the paper's own high-mobility carriers (competing with saturating spin-disorder MR) is not considered, and the moments/AFM state at 4 T are not what the argument assumes.",
+   "grader_reason": "The only evidence for a Fermi-surface change is the MR minimum near 4 T; the fitted mobilities (0.39-0.46 m2/Vs, so mu*B about 3.5-4 at 9 T) make a positive orbital term on top of a saturating negative spin-disorder term the default expectation, and it is never considered. The premise is also inconsistent with the paper's own data: the AFM anomaly is gone above about 3 T (Fig. 1(d) inset), the upturn persists above T_N in LMR at 2.5 and 3 K (Fig. 2(c)), and M(B) is still rising at 4-7 T (Fig. 1(c))."
+  },
+  {
+   "issue_id": "X2",
+   "issue": "The low-temperature nonlinear Hall resistivity is taken as evidence for separate electron and hole pockets, but an anomalous Hall contribution tied to the nonlinear Dy magnetization (dip near the 0.8 T metamagnetic field) is not separated.",
+   "grader_reason": "rho_xy has a negative low-field slope turning positive (Fig. 2(d)), which is what R0*B + Rs*M with a saturating Dy magnetization also gives; the introduction itself cites large AHE in DyPtBi, TbPtBi and GdPtBi, yet no rho_xy vs M analysis is made. Multiband transport remains plausible (nonlinearity survives to 30-50 K), but electron-plus-hole pockets are an inference, not shown, and the M-linked term must be separated before fitting."
+  },
+  {
+   "issue_id": "X3",
+   "issue": "The 2 K three-band Hall-fit parameters (n ~1e18 cm^-3, mobilities up to ~4500 cm^2/Vs) imply a zero-field resistivity ~0.65 mOhm cm versus ~4.3 measured and a large positive MR versus the measured negative MR, so they cannot be the real carrier parameters.",
+   "grader_reason": "Recomputed from the printed 2 K three-band parameters: sigma(0) = e*sum(n*mu) = 1536 S/cm, i.e. rho = 0.65 mOhm cm, against about 4.3 mOhm cm measured in Fig. 2(a) (factor 6.6). The same parameters do reproduce sigma_xy (10.1 kS/m at 9 T, as in Fig. S3(a)), so the fit is to sigma_xy only and the n, mu values are not physical carrier parameters; the MR mismatch (+520% vs about -3%) is a weaker argument because magnetic scattering is not in the model, but the zero-field check is decisive."
+  },
+  {
+   "issue_id": "X4",
+   "issue": "The switch from a three-band fit at 2 K to a two-band fit at 4-50 K (on similar sigma_xy curves, with non-monotonic densities) is presented as corroborating a Fermi-surface reconstruction; it is a fitting choice, not an observation.",
+   "grader_reason": "The sigma_xy curves at 2 K and 4 K in Fig. S3 are nearly identical in shape and size, yet one is fitted with three bands and the other with two; the fitted densities in Fig. S3(f) are non-monotonic (n_h about 1, 1.2, 8, 4 x1e18; n_e about 7.5, 20, 4, 14 x1e16 cm-3) and n_e jumps twelvefold between 4 K and 2 K. A change in the number of fit terms is a modelling choice and cannot corroborate a Fermi-surface reconstruction, especially given X3."
+  },
+  {
+   "issue_id": "X9",
+   "issue": "The coincidence of the 4 T scale in MR and in AMR is presented as 'two independent transport measurements' pointing to an intimate connection, but both are slices of the same rho_xx(B, theta) on one crystal, coincide only within a coarse grid, and the AMR crossover also occurs at 4 K above TN / at the AFM suppression field.",
+   "grader_reason": "Reading rho at fixed angles from Fig. S4(a) shows the high-field recovery is strong along the cube axes and weak at 45 deg, so the C4 sign change is the angular dependence of the same MR upturn, not an independent measurement. The paper itself reports the two-fold to four-fold crossover near 4 T at 4 K, above T_N, without a C4 sign change, which undercuts linking the scale to the AFM state."
+  },
+  {
+   "issue_id": "X10",
+   "issue": "The headline claim of a field-induced modification of the electronic structure / Fermi-surface reconstruction near the AFM-to-spin-polarized crossover at ~4 T has no direct Fermi-surface probe, leaves ordinary scattering/magnetic explanations untested, and places 4 T inconsistently relative to the ~3 T AFM boundary.",
+   "grader_reason": "The headline interpretation rests on the MR minimum and the C4 zero crossing alone; no quantum oscillations, field-dependent Hall density or other Fermi-surface probe is given and orbital/magnetic-scattering explanations are not tested (X1, X9). The 4 T feature is placed 'in the AFM state' (Sec. III.B, V), 'in the spin-polarized regime' (Sec. IV) and 'near the crossover' (abstract), while heat capacity puts the AFM boundary at about 3 T and the measurement at 2 K is only 0.2 K below T_N. The wording is hedged ('suggesting'), so the claim is unsupported rather than refuted."
+  },
+  {
+   "issue_id": "X19",
+   "issue": "A two-fold AMR component is symmetry-forbidden for the stated cubic geometry (field rotated in a cube face), so misalignment/extrinsic origins should be excluded before interpreting it; the paper does not address this.",
+   "grader_reason": "For I along [010] and B rotated in the (010) plane of a cubic (Td) crystal, the (10-1) mirror plus Onsager symmetry gives rho(theta) = rho(90 deg - theta), so a cos(2 theta) term is forbidden in the paramagnetic state; yet C2 is about 3-4% of rho and dominant at low field at 4 K, above T_N (Fig. S4(d)). The paper never discusses misalignment, sample-shape/demagnetization (mu0*M about 1 T) or strain, and instead attributes the anisotropy to band structure; this control is needed before the two-fold term, a headline observation, is interpreted."
+  }
+ ]
+}

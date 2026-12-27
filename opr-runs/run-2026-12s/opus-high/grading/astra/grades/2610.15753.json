@@ -1,0 +1,219 @@
+{
+  "paper": "2610.15753v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The same-sample Hall bar provides a reference but does not establish the accuracy implied by the network result.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-03",
+          "C-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Questions calibration at the quoted precision."
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "Fig. 4b shows four integer Hall values close to 1/ν, without field sweeps, uncertainties or calibration residuals. B's estimate of the plotted agreement is reasonable, and the control serves the stated reference purpose even though it cannot certify the network's precision or account for its extra contacts.",
+      "evidence": "p. 7, control paragraph and p. 8, Fig. 4b, circles and inset",
+      "checked_figure": true,
+      "recomputed": "In units of h/e² the circle centers give about 1.0006, 0.5009, 0.3340 and 0.2508 for ν = 1–4. The largest apparent relative difference is about 4 × 0.25075 − 1 = 0.30%, versus 0.001/1.735 = 0.058% quoted for the network. Plot rounding matters at this scale."
+    },
+    {
+      "issue_id": "I2",
+      "issue": "The paper gives no basis for the ±0.001 uncertainty or field trace establishing the headline ν = 1 plateau.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The square at 1/ν = 1 in Fig. 4b agrees with 1.735, so B is more precise than A's statement that ν = 1 is missing. Only ν = 2 has a network field sweep in Fig. 4a, and neither the text nor the supplement explains the plateau averaging, repeatability or systematic contributions behind ±0.001.",
+      "evidence": "pp. 1 and 7–8, Fig. 4a–b and pp. 14–15, Supplementary C, Fig. S1",
+      "checked_figure": true,
+      "recomputed": "Using the Fig. 4b vertical scale, R/(h/e²) ≈ (529.777 − 370.086)/92.020 = 1.7354. The quoted half-width corresponds to 0.001 × 25,812.8 Ω = 25.8 Ω."
+    },
+    {
+      "issue_id": "I3",
+      "issue": "The attribution of the excess resistance to ohmic contacts lacks an independent measurement or quantitative model.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "Both reports correctly find a growing absolute excess in Fig. 4b, which a single constant series resistance would fail to explain. Added dissipative contact resistances can plausibly raise the reading and vary with field or equilibration, so the cautious consistency statement on p. 9 is reasonable, but the paper gives no contact data to explain the offset quantitatively.",
+      "evidence": "pp. 6–9, Fig. 3a, Fig. 4b, ν = 1 discussion and conclusion",
+      "checked_figure": true,
+      "recomputed": "Subtract √3/ν from the four square centers in units of h/e² to get approximately 0.00334, 0.00502, 0.01175 and 0.01681. The last divided by the first is about 5.0 as B reports. Using the printed 1.735 gives 0.00295 at ν = 1 and a ratio of 5.7."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "The claimed agreement with √3 within experimental accuracy does not follow from the quoted ν = 1 result.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The target lies below the printed interval [1.734, 1.736], and using the finite-device prediction changes the discrepancy negligibly. Both reports correctly distinguish close numerical agreement from demonstrated accuracy, although the undefined ± term precludes interpreting the difference as a statistical significance.",
+      "evidence": "pp. 1–2 and 7, numerical result and accuracy claim, pp. 13–14, Eq. S14 and Table S1",
+      "checked_figure": false,
+      "recomputed": "1.735 − √3 = 0.00294919 = 2.949 × 0.001, or 0.1703% of √3. For L = 4, (1.735 − 362/209)/0.001 = 2.943. The measured excess is 0.00294919/(362/209 − √3) ≈ 446 times the finite-size shift."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "The four integer filling factors show an approximate trend but do not quantitatively verify a common √3 coefficient at the claimed precision.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-02",
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-02",
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "The squares in Fig. 4b rise progressively above the predicted line in relative terms as ν increases, with no pointwise uncertainties or fit to assess the drift. B quantifies this correctly to plotting precision, and A's caveat applies to the 1/ν dependence alone since the absolute heights do test the coefficient.",
+      "evidence": "p. 7, IQH scaling paragraph and p. 8, Fig. 4b, black squares and blue reference line",
+      "checked_figure": true,
+      "recomputed": "For ν = 1–4, Rn/(h/e²) ≈ 1.7354, 0.8711, 0.5891, 0.4498. Multiplication by ν gives 1.7354, 1.7421, 1.7673, 1.7993 using unrounded centers. Relative to √3 these are high by about 0.19%, 0.58%, 2.03% and 3.88%."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "Only one ladder size was measured, so the approach to the limit with increasing size is established by calculation alone.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "F-01"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "partly_valid",
+      "true_severity": "Minor",
+      "reason": "B explicitly identifies the missing size series and A questions whether emergence from the limit was tested, but pp. 6–8 already distinguish the calculated convergence from the single L = 4 realization. That device suffices to demonstrate a close finite approximation, and the paper makes no explicit claim of having measured the convergence law.",
+      "evidence": "pp. 6–9, Fig. 3a, Fig. 4a–b and discussion, pp. 13–14, Eq. S14 and Table S1",
+      "checked_figure": true,
+      "recomputed": "Eq. S14 gives 2/[(2 + √3)^(2L+2) − 1] ≈ 1.04×10⁻², 7.40×10⁻⁴, 5.31×10⁻⁵ and 3.82×10⁻⁶ for L = 1–4. The measured relative offset at L = 4 is 1.70×10⁻³. Changing ν at fixed L rescales the ideal element resistance by 1/ν."
+    },
+    {
+      "issue_id": "I7",
+      "issue": "The abstract and Fig. 4 present a finite rational network as experimental evidence that quantization itself extends beyond rational values.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-01"
+        ],
+        "severity": "Critical",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Critical",
+      "reason": "The ideal device has a rational multiplier at every finite size, so its plateaus can be explained entirely by ordinary IQH elements and circuit reduction. Both reviews correctly challenge the abstract and Fig. 4's explicit observation claim, which fails even though the title's weaker goal of approximation survives and p. 9 leaves the interpretation open.",
+      "evidence": "p. 1, abstract, p. 6, Fig. 3a, p. 8, Fig. 4 heading and device inset, p. 9, final paragraph, p. 13, Eq. S14",
+      "checked_figure": true,
+      "recomputed": "Reducing the ladder in element units gives x₀ = 2 and xₗ₊₁ = 1 + (1 + xₗ)/(2 + xₗ), yielding 7/4, 26/15, 97/56 and 362/209. The positive fixed point solves x² = 3. The L = 4 value exceeds √3 by 0.00000661, just 0.0066 of the quoted half-width. B's 26/15 is a less decisive example, 0.00128 above √3 and 0.00167 below the measurement."
+    }
+  ],
+  "compare": {
+    "A": "Five of A's seven Major issues warrant Major or Critical attention, including the contact attribution with some qualification. A misses no material issue raised by B, though its wording obscures the ν = 1 point and it accepts the systematic coefficient in E-04 despite identifying the drift in E-03. It overweights the Hall-bar calibration and the lack of a size series, and underrates the explicit claim of observing irrational quantization.",
+    "B": "Five of B's six distinct Major or Critical issues warrant that level of attention, including the qualified contact objection. B covers every material issue found by A and appropriately rates the separate Hall-bar calibration concern Minor. It overweights the missing size series, but gives the most precise account of the filling-factor drift and correctly reserves Critical for the claim of experimental irrational quantization.",
+    "ranking": [
+      [
+        "B"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "best": "B",
+    "why": "B more clearly identifies what Fig. 4 actually shows and uses the exact finite resistance to distinguish the unsupported observation claim from the successful approximation."
+  },
+  "notes": "I read all 15 pages, including Supplementary A–C, and inspected Figs. 1–4 and S1. All were legible. Figure 4b estimates use vector marker centers and the vertical ticks at 0 and 2, giving R/(h/e²) ≈ (529.777 − y)/92.020 in rendered SVG coordinates. Extra digits document the calculation only. Raw sweeps, uncertainty records and independent contact measurements were unavailable. I grouped B's D-02 and D-03 as one test of a common coefficient and assigned A's F-01 to the limiting process and F-02 to the stronger conceptual claim."
+}

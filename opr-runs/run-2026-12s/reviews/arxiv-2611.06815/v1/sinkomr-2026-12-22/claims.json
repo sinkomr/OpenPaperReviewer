@@ -1,0 +1,737 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "MOCVD-grown, transferred using thermal release tape (TRT), and embedded in amorphous HfO2",
+      "location": "p. 2, Introduction",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Descriptive statement, consistent with the schematic; process details are not given."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Fig. 1(b) shows transfer characteristics measured between 6 and 270 K, revealing a pronounced positive threshold-voltage shift upon cooling.",
+      "location": "p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Transfer curves and constant-current Vth show the shift."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the threshold voltage extracted from the transfer characteristics shifts by approximately 600–700 mV over the same temperature range",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Recomputed 0.65 V over 6-270 K."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Such large shifts are consistent with substantial trapping within the dielectric stack and at the MoS2 /HfO2 interface, as comparable devices employing hBN dielectrics exhibit markedly reduced thresholdvoltage instability",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "C-004",
+        "paper: p. 2"
+      ],
+      "summary": "Plausible, but the cited comparison concerns bias-stress instability, not the cooldown shift."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "both extraction methods yield the same qualitative conclusion: the threshold voltage increases substantially upon cooling",
+      "location": "SM S1, p. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Figs. S1, S2"
+      ],
+      "summary": "Net rise holds; the extrapolated Vth falls on cooling below about 100 K."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The principal conclusions of the main text are therefore independent of the threshold-voltage definition employed.",
+      "location": "SM S1, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Figs. S1, S2, p. 6"
+      ],
+      "summary": "With the SM's extrapolated Vth (1.43-1.77 V), Vth exceeds VMIT = 1.4 V, reversing the claimed ordering."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "reliable Hall densities emerge only above the operational voltage scale VHall , while the Hall signal becomes increasingly noisy below this point",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Figures show erratic values below about 2 V."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "once Vg ≥ VHall , all curves collapse onto a single trajectory, demonstrating that the mobile carrier density is independent of temperature at fixed absolute gate voltage",
+      "location": "p. 3; Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "Collapse holds to about ±7 % above 3 V; near VHall the spread exceeds a factor of two."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Instead, the collapse occurs against absolute gate voltage (Vg ).",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "A-03"
+      ],
+      "basis": [],
+      "summary": "Overdrive plotting would introduce a spread larger than the typical one observed."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "If transport were governed by a single carrier population, the Hall density would be expected to follow the Vth shift and collapse when plotted against the overdrive voltage",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: pp. 2-3, Figs. 1(b), 2"
+      ],
+      "summary": "A subthreshold constant-current Vth can move with T without moving the above-threshold charge."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "it suggests the presence of two distinct carrier populations: a delocalized population detected by Hall measurements and a localized population that contributes to threshold-voltage formation through thermally activated transport",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-04"
+      ],
+      "basis": [
+        "paper: Figs. 2, S4(b)",
+        "C-010"
+      ],
+      "summary": "Localized charge near onset is plausible from the 6 K offset, but two distinct populations are not measured or required by the Hall-Vth contrast."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Similar phenomenology has been reported in other strongly disordered electronic systems",
+      "location": "p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-007"
+      ],
+      "summary": "The cited sources could not be read in full."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "This value is in reasonable agreement with the geometric capacitance, Cgeom = 1.369 µF cm−2 , calculated from the dielectric stack thicknesses and dielectric constants",
+      "location": "SM S4, p. 13",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Agreement to 8 % is reasonable; geometric inputs are not stated."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "defines a critical carrier density nc = 6.18 × 1012 cm−2",
+      "location": "p. 4; Abstract",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. S4, S4 text"
+      ],
+      "summary": "An extrapolated gate charge, not a measured mobile density; the error omits VMIT."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The visual crossover occurs near Vg ≈ 1.6 V, with conductivity decreasing upon cooling below the transition and increasing upon cooling above it.",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 1(d) shows the crossover between 1.5 and 1.6 V."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The activation energy decreases systematically with increasing gate voltage and vanishes within experimental uncertainty at VMIT = 1.4 V.",
+      "location": "p. 4; Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4(a), S3"
+      ],
+      "summary": "The fitted slope vanishes near 1.4 V, but only as an apparent quantity with Ea below kT in one chosen window."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The point at which Ea vanishes therefore identifies the percolation threshold",
+      "location": "p. 4; Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4(a), S3",
+        "C-001"
+      ],
+      "summary": "Nothing independent shows that the high-temperature Arrhenius zero is a percolation threshold."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "transport is well described by thermally activated conduction of the form",
+      "location": "SM S3, p. 11",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3(a)"
+      ],
+      "summary": "The data do not distinguish activation from other weak temperature dependences."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Consequently, the sign change of dσ/dT is generally expected to occur above the true percolation threshold.",
+      "location": "SM S2, p. 10",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "[15] reports the same inequality between the two density estimates."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Excellent agreement is obtained across approximately one decade in (ns − nc ), with an extracted exponent t = 1.31 and coefficient of determination R2 = 0.993.",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-08"
+      ],
+      "basis": [
+        "paper: Fig. 4(b), S5",
+        "C-001"
+      ],
+      "summary": "The numbers reproduce, but the fit does not determine t: it follows the chosen nc."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The extracted exponent is in close agreement with the theoretical twodimensional percolation value of 4/3",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(b), S5",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The matching exponent is set by the choice of nc, which the data do not fix."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The conductivity scaling therefore provides an independent validation of the transition voltage identified through the Ea → 0 condition.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: S5, Figs. 4(b), S6"
+      ],
+      "summary": "The fitted nc sits on a scan floor of 0.90 n(VMIT), so the fit inherits VMIT and cannot validate it."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The scaling fits yield critical densities near nc ≈ 5.57 × 1012 cm−2",
+      "location": "SM S5, p. 15",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-08"
+      ],
+      "basis": [
+        "paper: S5, Figs. 4(b), S5"
+      ],
+      "summary": "The reported nc is the lower limit of the scan, not a fitted value."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "this discrepancy is expected given the sensitivity of conductivity-scaling parameters to fitting window and model assumptions",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: S5, p. 5"
+      ],
+      "summary": "The difference does come from a fitting assumption, but specifically from the scan floor, which the paper should state."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "choosing VMIT above or below 1.4 V systematically drives the fitted exponent away from the expected percolation value",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "True of the 6 K curve in Fig. S6; not of the 15 and 20 K curves."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The persistence of good scaling behavior across the lowest measured temperatures demonstrates that the conclusions drawn from the 6 K scaling analysis presented in the main text are robust.",
+      "location": "SM S5, p. 15",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-04"
+      ],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Figs. S5, S6"
+      ],
+      "summary": "The repeated fits share the same imposed nc, and at 15 and 20 K Fig. S6 no longer favours 1.4 V."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "we establish classical percolation as the underlying mechanism",
+      "location": "Abstract; Conclusion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "C-02",
+        "C-03",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4, S3-S6"
+      ],
+      "summary": "None of the three lines discriminates percolation from other disorder-related onset."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Hall-Density Collapse as Direct Evidence for Percolative Conduction Onset in Monolayer MoS2 Transistors",
+      "location": "Title",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2(a), S4"
+      ],
+      "summary": "The collapse is measured far above onset and is what gate electrostatics predicts."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "These findings identify dielectric-interface disorder, rather than channel quality alone, as the key parameter governing device turn-on.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Abstract, Table S1"
+      ],
+      "summary": "No measurement separates dielectric disorder from channel disorder."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The extracted activation barriers reach values substantially exceeding room-temperature thermal energies, indicating that disorder-driven conduction onset remains relevant well beyond cryogenic transport.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs. 2(b), S3(b)"
+      ],
+      "summary": "Large values exist only deep in subthreshold, where activation need not reflect disorder."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "These values are of the same order of magnitude as oxide-induced electrostatic potential fluctuations predicted by first-principles calculations of TMD/oxide interfaces",
+      "location": "p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The amplitudes being compared are not given and the source text was not reached."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "These voltages correspond to the onset of measurable current, percolative metallic conduction, and reliable Hall transport, respectively, demonstrating that threshold behavior in realistic TMD transistors cannot be fully captured by Vth alone.",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 6, Figs. 1, S1, S2"
+      ],
+      "summary": "Three operational voltages differ; the percolative meaning and definition independence are not shown."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "do not require invoking a quantum phase transition to account for conduction onset",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [],
+      "summary": "A modest statement; the paper does not claim to exclude a QPT."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "nc may serve as a useful figure of merit for device and dielectric co-optimization, since it directly reflects the disorder landscape governing low-density transport",
+      "location": "p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-08",
+        "C-03"
+      ],
+      "basis": [
+        "paper: p. 6"
+      ],
+      "summary": "Proposed without data relating nc to disorder or performance."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "despite broad support for a percolative picture, direct experimental verification using independently calibrated mobile-carrier densities remains limited",
+      "location": "p. 2",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Hedged statement; no contrary TMD study was checked for exhaustively."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "In each case, a temperature-independent Hall-density collapse is observed when the data are plotted as a function of absolute gate voltage",
+      "location": "SM S6, p. 17",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S7(a-c)"
+      ],
+      "summary": "Clear in two devices; very noisy in the third."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "In all three devices, the activation energy decreases systematically with increasing gate voltage and approaches zero at a well-defined transition voltage",
+      "location": "SM S6, p. 17",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S7(d-f), Table S1"
+      ],
+      "summary": "The plots show the stated trend; a Table S1 value differs from the figure."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Across the investigated devices, the maximum reliable activation barriers range from approximately 57–147 meV",
+      "location": "p. 6; SM S7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S1, Fig. S7(d-f)"
+      ],
+      "summary": "Three of the four barrier values have no displayed data."
+    }
+  ]
+}

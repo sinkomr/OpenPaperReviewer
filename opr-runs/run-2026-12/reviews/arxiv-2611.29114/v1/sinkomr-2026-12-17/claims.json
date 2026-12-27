@@ -1,0 +1,558 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The sample to be measured is mounted in an “Orange” He-4 cryostat standard in neutron scattering facilities, which can reach a base temperature of ~1.6K without laser excitation.",
+      "location": "Sec. II.A, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A standard no-load base temperature, stated as such; the source for the typical value could not be opened."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "A custom sample-stick carries seven multimode optical fibers (1+6 bundle) into the cryostat which allow us to propagate laser light to the sample through the central fiber, with the rest used to measure backscattered light for complementary optical measurements.",
+      "location": "Sec. II.A, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The construction is described and pictured; no performance data, which this claim does not assert."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Near the sample position, the laser light exits the fiber, passing through a fixed-focus collimation package which expands the beam to a waist-size of 2.5 mm",
+      "location": "Sec. II.A, p. 1-2; inset of Fig. 2A",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A specification of the collimator, not measured; whether 2.5 mm is a radius or a diameter is not stated."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "we used high-power laser diodes which output light at 940 nm (3W) or 975 nm (1 W), wavelengths resonant with the crystal-field-split F7/2→ F5/2 transitions of Yb3+ in perovskite and garnet versions of the Yb…Al-O system",
+      "location": "Sec. II.A, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard Yb3+ pump wavelengths for the Yb-Al-O materials named; not checked against an opened source."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The 6 pickup optical fibers carry light backscattered from the sample to measurement equipment outside the cryostat, which can be an NIR spectrometer or highbandwidth photodiode for complementary optical measurements or diagnostics, depending on the needs of the experiment.",
+      "location": "Sec. II.A, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. II.A p. 2, Fig. 1, Fig. 2 (no optical data)"
+      ],
+      "summary": "The optical-diagnostic capability is described and drawn, but no optical signal is shown."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The diodes are temperature-controlled and driven by a current-source and can be modulated with a 100 kHz bandwidth.",
+      "location": "Sec. II.A, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A routine component specification, plausible for the use made of it."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the modulation is a series of square pulses triggered by a TTL timing voltage signal synchronized with the neutron pulses of the Spallation Neutron Source and the time structure of the data acquisition system of the instrument",
+      "location": "Sec. II.A, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [],
+      "summary": "A routine TTL synchronisation, consistent with the frame-resolved response in Fig. 2D and with a comparable setup [C-004]."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "tagging each measured neutron with an individual time stamp which can be referenced to a time delay away from a laser pulse [5]",
+      "location": "Sec. II.B, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Event-mode time stamping is an established facility capability; the cited paper's text was not opened."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "a time-resolution similar to the neutron pulse-width (20~50 microseconds)",
+      "location": "Sec. II.B, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.B p. 2, Fig. 2D",
+        "C-004",
+        "C-001"
+      ],
+      "summary": "The pulse-width limit is right in kind, but the quoted range is unsourced and differs from the roughly 60 microseconds reported for HYSPEC."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "at the High-Flux Isotope Reactor, a constant, high-intensity beam of neutrons irradiates the sample for continuous data collection, and time-resolved data can be arbitrarily resampled in analysis",
+      "location": "Sec. II.B, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.B p. 2",
+        "paper: Fig. 2A (photograph only)"
+      ],
+      "summary": "Plausible in principle, but unshown at HFIR and \"arbitrarily\" overstates what counting statistics allow."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "an energy-resolved, momentum-resolved neutron spectrum which can be time-sliced to produce spectral maps at various time delays from laser excitation",
+      "location": "Sec. II.B, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. II.B p. 2",
+        "paper: Fig. 2B-D"
+      ],
+      "summary": "Time-slicing is shown only after integration over the wave vector, so a time-sliced momentum-resolved map is not shown."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "This setup has been successfully deployed in experiments at both the Spallation Neutron Source and the High-Flux Isotope reactor across three different beamlines",
+      "location": "Sec. II.C, p. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. II.C p. 2, Fig. 2A, Fig. 2B-D, Sec. I"
+      ],
+      "summary": "Mounting at HFIR and data at SNS are shown; the third beamline and any HFIR result are not."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "has developed a new fiberoptic platform [2] for nonequilibrium measurements of the momentum and energy-resolved magnetic correlation functions",
+      "location": "Sec. I, p. 1; the same [2] is attached to \"Yb-based quantum materials [2] under timedependent laser excitation\", Sec. II.C",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "paper: Sec. I p. 1, Sec. II.C p. 2, ref. list [2], [6]"
+      ],
+      "summary": "The cited paper [2] reports no fibre platform and no laser excitation; the intended source appears to be the unpublished [6]."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Figs. 2 B, C show measurements on the HYSPEC instrument at the Spallation Neutron Source",
+      "location": "Sec. II.C, p. 2; Fig. 2B, C",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Two different S(Q,E) maps are shown, consistent with published YbFeO3 spectra; the instrument is named only in the text."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "of quantum spinon excitations in the spin-chain material YbFeO3",
+      "location": "Sec. II.C, p. 2; Fig. 2B, C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 2B, C",
+        "C-003"
+      ],
+      "summary": "\"Spinon-like\" fits the 10 K map in the literature, the 6 K map is the magnon-like regime, and no analysis is given."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "which undergoes a magnetic phase transition near 8K",
+      "location": "Sec. II.C, p. 2; Fig. 2 caption",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The literature value is 7.6 K for the spin-reorientation transition; \"near 8K\" is a fair rounding."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Figs. 2 D-G demonstrate the time evolution of such spectra under periodic laser pumping every 8 neutron pulses (spaced 16 ms apart), integrated along the wave-vector direction and taken as a difference over the last neutron pulse before the next firing of the laser.",
+      "location": "Sec. II.C, p. 2; Fig. 2D",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-05"
+      ],
+      "basis": [
+        "paper: Sec. II.C p. 2",
+        "paper: Fig. 2 (panels A-D only), Fig. 2D"
+      ],
+      "summary": "Only panel D exists, with the difference reference unstated and the delays labelled in 16 ms rather than 16.67 ms steps."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "Time evolution of magnetic spectrum integrated along wave-vector between pulses",
+      "location": "Fig. 2 caption (D), p. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [],
+      "summary": "A delay-dependent spectral change exceeding the error bars is shown; attribution to the laser needs a laser-off control."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Counterintuitively, the nature of the spectral shift indicates a cooling of the Yb spins by each laser pulse.",
+      "location": "Sec. II.C, p. 2; Fig. 2D",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 2D, Sec. II.C p. 2",
+        "C-003",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "The shift is observed, but nothing fixes the reference temperature, laser timing or alternatives, and the sign reverses within the cycle."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "This could be a sign of spinon-assisted laser cooling processes or Yb-Fe entropy transfer during subsystem thermalization.",
+      "location": "Sec. II.C, p. 2",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. II.C p. 2"
+      ],
+      "summary": "A hedged speculation without a model or test; it also depends on the unestablished cooling reading."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "These properties have motivated rare-earth materials for solid-state quantum memories and long-range entanglement distribution [1].",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The abstract of [1] covers rare-earth ions, quantum memory and networks; the supporting passage itself was not read."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "In rare-earth Kramers ions, the crystal-field ground state often forms a well-isolated magnetic doublet that maps onto an effective quantum spin-1/2, or equivalently, a qubit.",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A standard statement, confirmed in the same group's opened paper."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "In concentrated magnets however, the same optically active ions also carry interacting magnetic moments, where resonant excitation can perturb entangled many-body ground-states and collective quantum excitations of many coupled ions.",
+      "location": "Sec. I, p. 1",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A hedged background statement; a related photo-perturbation of magnons is documented, the resonant case is not shown."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The interaction of light with these collective magnetic states is poorly understood, in part because few probes can directly resolve the magnetic response after optical excitation in both momentum and frequency.",
+      "location": "Sec. I, p. 1",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A motivating statement consistent with the opened literature, though a laser-pump neutron capability already exists."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "a new fiberoptic platform",
+      "location": "Sec. I, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "The fibre delivery differs from the free-space setups opened; the paper itself makes no comparison."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "We report a fiber-optic laser-pump neutron-probe method for momentum- and frequency-resolved magneto-optical measurements.",
+      "location": "Abstract 1; title",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03",
+        "A-04",
+        "A-06",
+        "B-01",
+        "B-02",
+        "B-05",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. II.A, II.B, Fig. 2B-D",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "The platform is described and used for one energy-resolved run; momentum-resolved time dependence and performance data are not shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The technique uses inelastic neutron scattering to measure time-dependent two-point magnetization correlations, S(Q,𝝎)",
+      "location": "Abstract 2",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02",
+        "B-05",
+        "C-06"
+      ],
+      "basis": [],
+      "summary": "Time-binned inelastic neutron spectra are shown (wave-vector integrated); the technique statement is correct."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "after resonant photoexcitation at cryogenic temperatures",
+      "location": "Abstract 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Sec. II.A p. 1-2",
+        "C-002"
+      ],
+      "summary": "Photoexcitation at 940 or 975 nm is described; resonance for YbFeO3 and the temperature under light are not shown."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "We demonstrate it by measuring nonequilibrium thermalization dynamics in Yb-based quantum magnets.",
+      "location": "Abstract 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "C-07",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2D, Sec. II.C p. 2, Sec. I p. 1",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "A delay-dependent spectral change in one material is shown; thermalization is not extracted or distinguished from heating."
+    }
+  ]
+}

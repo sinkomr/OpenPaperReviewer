@@ -1,0 +1,166 @@
+{
+ "paper": "arXiv:2611.12788v2 — Ambient-pressure superconductivity in bulk single crystals of La5Ni4O10",
+ "issues": [
+  {
+   "issue_id": "I1",
+   "issue": "The claim that reduction 'proceeds essentially to completion' to a fully reduced, homogeneous La5Ni4O10 is not established: TGA gives O9.605 with no uncertainty (not O10), EDX O9.5(17) cannot discriminate, and the paper itself later invokes inhomogeneous oxygen content.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "B-07",
+     "B-04",
+     "C-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "C-03",
+     "C-02",
+     "C-04",
+     "D-02"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 2j/TGA text gives O9.605, i.e. 0.4 O below nominal (a 0.56 wt% shortfall in mass loss, with no error bar or atmosphere stated), the EDX error of ±1.7 O spans O7.8–O11.2, and p. 5–6 attributes the broad two-component Cp anomaly and the ~56% SC fraction to regions of differing oxygen content — so 'fully reduced, homogeneous' contradicts the paper's own later reading.",
+   "evidence": "p. 3–4 TGA/EDX text; Fig. 2c,i,j (p. 3 rendered); p. 5–6 specific-heat discussion; SM p. 19",
+   "checked_figure": true,
+   "recomputed": "7.5+(3.11/15.999)/(96.89/1049.29)=9.605; ideal O10->O7.5 loss = 2.5*15.999/(1049.29+40.00)=3.67 wt% vs measured 3.11 wt%; implied Ni valence (2*9.605-15)/4=+1.05 vs nominal +1.25. Fig. 2c n=5 ratio uses 2a=43.61 Å; with 2a sinβ=43.31 Å ratio is 0.913 not 0.906 (A's Minor claim B-03 is correct)."
+  },
+  {
+   "issue_id": "I2",
+   "issue": "The headline 'shielding/superconducting volume fraction above 60%' rests on the raw ZFC 4πM/H of one crystal at 10 Oe, with no demagnetization correction, no stated mass/volume uncertainty for ~0.01 mg crystals, and a strong field dependence already between 10 and 50 Oe; ZFC shielding is also only an upper bound on volume.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-04",
+     "D-10",
+     "C-03"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-04",
+     "G-03",
+     "D-03",
+     "D-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "Fig. 3b shows about -0.87 at 10 Oe/2 K but only about -0.6 at 50 Oe and < -0.35 at 100 Oe, which is inconsistent with the quoted Hc1≈1060 Oe and means the number is not a clean volume fraction; no demagnetization correction or uncertainty is given. It is a borderline Major: the bulk conclusion itself survives through the 56% specific-heat estimate, and my recomputation shows the 10 Oe value stays above 60% after correction (A's 'roughly 40–60%' applies to the 50 Oe data, not the headline datum; B's 'neither shown nor excluded' is the more accurate wording).",
+   "evidence": "Fig. 3a–c (p. 4 rendered), Fig. SM8 (p. 15 rendered), p. 4 text, abstract",
+   "checked_figure": true,
+   "recomputed": "chi_int = chi/(1-N*chi) with chi=4πM/H. Aharoni prism N for in-plane field: 200x200x100 µm -> N=0.25; 200 µm cube -> 0.33; 200x200x36 µm (the thickness implied by 0.01 mg) -> 0.14. Raw -0.87 -> -0.67 to -0.77; raw -0.65 -> -0.53 to -0.60; raw -0.60 -> -0.50 to -0.55."
+  },
+  {
+   "issue_id": "I3",
+   "issue": "The statement that the demagnetization factor is 'minimal' for in-plane field is asserted without a value, although the stated crystal shapes (aspect ratio 1–2, not thin plates) give N of roughly 0.14–0.33 and no correction is applied.",
+   "kind": "method/measurement-practice",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-08"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-06"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same objection, rated Unsupported/Minor; consequence carried by D-04"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The objection is right (N≈0.25–0.33 for 200×200×100–200 µm³ is not minimal and inflates the raw fraction by 15–30%), but as a stand-alone item it is a component of I2 and does not on its own change a conclusion; A's quoted 0.31–0.39 is somewhat high (I get 0.25–0.33 for the stated dimensions; >1/3 is impossible in-plane unless thickness exceeds width), and counting it as a second Major double-counts I2.",
+   "evidence": "p. 4 text; Fig. 3 caption ('small demagnetization factor'); Fig. 3a inset",
+   "checked_figure": true,
+   "recomputed": "Aharoni (1998) rectangular-prism formula, field along a 200 µm in-plane edge: thickness 36 µm N=0.143; 71 µm N=0.212; 100 µm N=0.252; 200 µm N=0.333."
+  },
+  {
+   "issue_id": "I4",
+   "issue": "The stated typical crystal size 200×200×100–200 µm³ at ρ=7.04 g cm⁻³ gives 0.028–0.056 mg, not the stated 0.01–0.02 mg, so the dimensions and masses used to normalise the magnetization are mutually inconsistent.",
+   "kind": "numerical-inconsistency",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "C-10"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "D-07"
+    ],
+    "severity": "Minor",
+    "status": "raised_lower",
+    "note": "same arithmetic, rated Contradicted/Minor; notes weighed masses are in SM8 and effect is carried by D-04"
+   },
+   "assessment": "valid_overstated",
+   "true_severity": "Minor",
+   "reason": "The arithmetic is correct (factor 2.8 discrepancy), but Fig. SM8 lists individually weighed masses (0.009–0.041 mg) which are presumably what normalises 4πM/H, so the slip is in the 'typical dimensions' and feeds the uncertainty already counted in I2 rather than independently undermining a conclusion; Minor is the right rating.",
+   "evidence": "p. 4 text; Fig. SM8 legends (p. 15 rendered)",
+   "checked_figure": true,
+   "recomputed": "(200e-4 cm)^2*(100e-4 cm)*7.04 g/cm3 = 2.82e-5 g = 0.028 mg; 200 µm cube = 0.056 mg; 0.01 mg with 200x200 µm face implies thickness 36 µm."
+  },
+  {
+   "issue_id": "I5",
+   "issue": "The concluding headline that 'the layer number alone tunes the nickel valence into the superconducting regime' (reduced RP series as a bulk platform, self-doping 1+1/n) is not demonstrated: the Ni valence is never measured, the measured oxygen content implies a valence different from nominal, and n=4 and n=5 have essentially the same Tc.",
+   "kind": "overclaim/interpretation",
+   "match_confidence": "high",
+   "A": {
+    "claims": [
+     "G-06",
+     "G-04",
+     "E-09"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "B": {
+    "claims": [
+     "G-02",
+     "G-06",
+     "G-04"
+    ],
+    "severity": "Major",
+    "status": "raised",
+    "note": null
+   },
+   "assessment": "valid",
+   "true_severity": "Major",
+   "reason": "The TGA oxygen content O9.605 implies Ni +1.05 rather than the nominal +1.25 used to place the sample in Fig. 4f, and the paper itself (p. 7) concedes that the near-identical Tc of n=4 and n=5 'could indicate a similar oxidation state ... from partial reduction', so tuning by n alone is asserted from one compound plus one literature point. B makes the valence arithmetic explicit; A gives the same conclusion with less specific grounding (valence unmeasured, Tc equal).",
+   "evidence": "Abstract last sentence; p. 5–7 discussion; Fig. 4f (caption); TGA numbers p. 4",
+   "checked_figure": false,
+   "recomputed": "Ni valence = (2*9.605 - 3*5)/4 = +1.05; nominal 1+1/4 = +1.25; for n=5 nominal +1.20."
+  }
+ ],
+ "compare": {
+  "A": "All five of A's Major items point at real problems, but only three (I1, I2, I5) merit Major; the demagnetization wording (C-08) and the mass arithmetic (C-10) are sub-points of the shielding-fraction issue and were each inflated to a separate Major, so its Major list double-counts one problem three times. Its statement that corrected fractions are 'roughly 40–60%' is too pessimistic for the 10 Oe headline datum (I get 67–77%). Coverage is complete: it missed no Major problem that B found, and it has some sharp Minor catches (Fig. 2c n=5 ratio computed with 2a instead of 2a sinβ).",
+  "B": "All three of B's Major items hold up at Major (I1, I2, I5), and it raised the same demagnetization and mass-inconsistency points as A but rated them Minor and explicitly folded their consequence into the shielding-fraction claim, which is the calibration I would use. It also made the strongest single observation: the paper's own O9.6 implies Ni ≈ +1.05, contradicting the nominal +1.25 behind the headline valence-tuning claim and the Fig. 4f placement. It missed nothing at Major level that A found; a few Minor verdicts are slightly conservative (e.g. grading bulk Cp claims Supported despite no field-dependent Cp).",
+  "better": "B",
+  "why": "Both reports find the same real problems, but B's Major list is exactly the three issues an editor should act on, without A's double-counting of the demagnetization and mass sub-points, and B grounds the headline overclaim in the paper's own oxygen number."
+ },
+ "notes": "Only Major/Critical-rated items were turned into issues; neither review rated anything Critical. I2 is a borderline Major/Minor call (bulk superconductivity is independently supported by specific heat), applied identically to both reviews. Figure values were read by eye from rendered pages 4 and 15 (±0.03 in 4πM/H). No web lookups were needed; priority/literature claims (Ref. 15 etc.) were not checked because none was rated Major. The demagnetization factors were computed with the Aharoni rectangular-prism formula assuming the field lies along an in-plane edge; actual crystal shapes are irregular."
+}

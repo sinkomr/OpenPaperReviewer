@@ -1,0 +1,847 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Experiments establish binary conductance states as Ising-type pseudospins",
+      "location": "Abstract; Sec. II A",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b,c",
+        "paper: Sec. II A",
+        "paper: Sec. VII D",
+        "C-008"
+      ],
+      "summary": "One circuit unit shows two hysteretic conduction branches; retention, repeatability and the 36-unit data are not in the paper."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The resistance evolves under the applied voltage according to the threshold rule [2, 40]",
+      "location": "Sec. II A, Eq. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002",
+        "paper: Eq. 2",
+        "paper: Fig. 2c"
+      ],
+      "summary": "Ref. 2 has a threshold rule with resistance bounds and opposite sign convention; ref. 40 uses stochastic switching; no fit to Fig. 2c is shown."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The measured current–voltage response shows hysteretic switching between GH and GL (Fig. 2b,c).",
+      "location": "Sec. II A",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Fig. 2c shows a loop through the origin with two branches."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Cycle-resolved measurements of all 36 units further demonstrate reproducible programming and readout, with consistently separated high- and low-conductance states across the array",
+      "location": "Sec. II A",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. II A",
+        "paper: Ref. [46]"
+      ],
+      "summary": "The data are only in the supplement, which is not available."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Thus, mi is an electrically programmed, voltage-history-dependent circuit variable whose evolution is controlled by threshold crossings.",
+      "location": "Sec. II A",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eq. 2",
+        "paper: Fig. 2c"
+      ],
+      "summary": "The hysteresis loop and the designed threshold law agree qualitatively."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "show that signed feedback between units selects uniform or staggered pseudospin order.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2d-g",
+        "paper: Sec. II B",
+        "paper: Ref. [46]"
+      ],
+      "summary": "No measured coupled-unit data appear in the main text; Fig. 2e,g are numerical integrations."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Coupled-unit measurements confirm these local ordering rules: inverter-assisted feedback produces identical neighboring readout states, whereas direct feedback produces alternating low and high states.",
+      "location": "Sec. II B",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B",
+        "paper: Sec. VII D",
+        "paper: Ref. [46]"
+      ],
+      "summary": "Waveforms are only in the unsupplied supplement."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "For ξ = +1, the largest growth rate occurs at q = 0, so the feedback selects a uniform spatial mode. For ξ = −1 in a periodic chain with even N , the maximum shifts to q = π, selecting a staggered mode.",
+      "location": "Sec. II B, Eqs. 3-5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 5, 21-23"
+      ],
+      "summary": "Eq. 5 follows from Eq. 3 by Fourier analysis."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Numerical integration of Eq. (3) using these circuit parameters shows that the ξ = +1 configuration amplifies the q = 0 mode and evolves towards a uniform pattern (Fig. 2e)",
+      "location": "Sec. II B",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2e,g"
+      ],
+      "summary": "Traces show the expected saturation; μ, ν, C_f and initial values are not given."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "setting rpin > 1 selectively weakens the reversal-promoting feedback across the interface. The same-domain feedback then dominates, suppressing boundary-unit switching and pinning each wall",
+      "location": "Sec. II C",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2i,k",
+        "paper: Eq. 6"
+      ],
+      "summary": "A two-neighbour balance reproduces the pinning boundary."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Thus, increasing gU promotes depinning and annihilation, whereas increasing rpin favors pinning.",
+      "location": "Sec. II C; abstract 'controllable domain-wall motion'",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2i",
+        "paper: Eq. 6"
+      ],
+      "summary": "The simulated boundary agrees with an independent threshold estimate."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "At small RU , the strong collective channel predominantly selects the uniform state. Increasing RU weakens this contribution, allowing the fixed negative NN feedback to select the staggered state",
+      "location": "Sec. III, Fig. 3a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Fig. 3a shows the crossover."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Bootstrap resampling gives a median crossover resistance of RU∗ ≃ 1365 Ω",
+      "location": "Sec. III, Fig. 3b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Histogram median and interval are shown."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Its displacement from the homogeneous linear-mode estimate, … results from the additional uniform-mode contribution of the common periodic drive.",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. III",
+        "paper: Eq. 7"
+      ],
+      "summary": "No simulation without or with a varied drive is shown."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "At RU = 1410 Ω, both target patterns remain reliably recoverable after eight site flips",
+      "location": "Sec. III, Fig. 3e-g",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3e"
+      ],
+      "summary": "Fig. 3e shows both probabilities near 1 at k = 8."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The crossover regime also enables the same feedback setting to return to either selected collective pattern after pseudospin perturbations.",
+      "location": "Sec. III; abstract 'pattern recovery'",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Sec. III",
+        "paper: Fig. 3d,e"
+      ],
+      "summary": "One setting returns perturbed uniform and staggered inputs to their targets up to about 10 flips; the uniform basin is much wider than the staggered one."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Figure 3d identifies a contiguous operating region in which this shared reliability exceeds 0.90.",
+      "location": "Sec. III",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d"
+      ],
+      "summary": "The region is drawn with a stated criterion."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The AFM rule assigns equivalent diagonal-hopping environments to the two sublattices, whereas the AM rule relates their diagonal-hopping environments by a 90◦ crystal rotation.",
+      "location": "Sec. IV",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 18-19"
+      ],
+      "summary": "Follows from Eqs. 17-19."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "which protects the exact twofold degeneracy along X–M –Y .",
+      "location": "Sec. IV A, Eqs. 14-15, 29-39",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 34-39"
+      ],
+      "summary": "Algebra checks for the four-band model."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the opposite-pseudospin branches are generally split at the same generic momentum but satisfy E+ (k) = E− (C4z k).",
+      "location": "Sec. IV A, Eqs. 16, 40-45",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 41-45"
+      ],
+      "summary": "Algebra checks; with finite t⊥ the pseudospin labels are approximate."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The state reversal Tm changes the resulting circuit configuration, and no sublattice-exchanging spatial operation restores it, consistent with broken effective time-reversal symmetry.",
+      "location": "Sec. IV B, after Eq. 20",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 17, 19, 20",
+        "paper: p. 15"
+      ],
+      "summary": "The paper's own C4z operation exchanges sublattices and restores the FM circuit; the FM and AM selector formulae are identical."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "A symmetry encoder combines measured conductance patterns with sublattice labels and a selected symmetry rule to configure a fixed transport layer, implementing circuit analogs of ferromagnetic, antiferromagnetic, and altermagnetic transport symmetries.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Eqs. 18-20",
+        "paper: Fig. 5"
+      ],
+      "summary": "The encoder and the AM configuration are shown; the AFM circuit has all sites equivalent, and the FM circuit keeps a rotation-plus-reversal symmetry."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "each programmed transport circuit realizes the corresponding low-energy two-band sector of the unified model",
+      "location": "Sec. IV B",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VII D",
+        "paper: Eqs. 9-13",
+        "paper: Fig. 4b,d,f,h,j,l"
+      ],
+      "summary": "The same nearest-neighbour network is used in all three, but the AFM and AM sectors of Eq. 9 have only weak inter-sublattice coupling, and the measured splittings do not show it."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The experimentally reconstructed branches reproduce the characteristic FM-, AFM- and AM-type spectral relations along the Γ–X–M –Y –Γ path",
+      "location": "Sec. IV B; Sec. I",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b,d,f,h,j,l"
+      ],
+      "summary": "Boundary degeneracy (AFM), boundary splitting (FM) and X/Y anisotropy (AM) appear; weak AFM splitting does not, and no branch carries a pseudospin label."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The FM-type response is pseudospin-polarized",
+      "location": "Fig. 4 caption",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4d",
+        "paper: Sec. IV B"
+      ],
+      "summary": "The measured lattice has one two-band sector and the spectra carry no pseudospin information."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the AFM-type response exhibits twofold degeneracy along the X–M–Y boundary.",
+      "location": "Fig. 4 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4h"
+      ],
+      "summary": "Fig. 4h shows one line along X-M-Y."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The AM-type response instead shows momentum-dependent pseudospin splitting, with the two sectors related by a C4z rotation.",
+      "location": "Fig. 4 caption",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4l",
+        "paper: Fig. 5c"
+      ],
+      "summary": "Momentum-dependent splitting and rotation-related sublattices are seen; a pseudospin splitting is not measured, the label being assigned from the model."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "excitation at neighboring A- and B-sublattice sites produces voltage profiles with different amplitudes but the same preferred spreading direction",
+      "location": "Sec. IV C",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "The direction is visible; amplitudes cannot be compared with max/min colour bars and unlabelled polar plots."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The resulting voltage profiles exhibit preferred directions separated by approximately 90◦ (Fig. 5c)",
+      "location": "Sec. IV C",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5c"
+      ],
+      "summary": "A and B maps lie along perpendicular diagonals."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "Although the antiferromagnetic and altermagnetic encodings share a compensated pattern, their distinct voltage spreading illustrates how programmed circuit symmetry affects transport.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5b,c"
+      ],
+      "summary": "Measured maps differ as the two selector rules require."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "Reconstructed spectra and measured voltage distributions resolve the distinct signatures of these three transport analogs in momentum and real space.",
+      "location": "Sec. I",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 5a,b",
+        "paper: Fig. 4d,h"
+      ],
+      "summary": "Spectra differ for all three; the real-space maps show FM and AFM with the same pattern and direction."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "A cutoff-dependence analysis confirmed that the value 10−10 lies within the full-rank interval and does not discard any measured singular mode",
+      "location": "Sec. VII E",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VII E",
+        "paper: Ref. [46]"
+      ],
+      "summary": "The analysis is in the unsupplied supplement."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Device-calibrated simulations show that memristive dynamics generates history-dependent features for reservoir computing.",
+      "location": "Abstract; Sec. V",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. VII F",
+        "paper: Fig. 6e",
+        "paper: Fig. 2c"
+      ],
+      "summary": "History-dependent features are simulated, but no calibration of the model to the hardware is shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The 120-unit numerical reservoir achieves a mean test accuracy of 93.11% over ten independent realizations, each evaluated on the complete 10,000-image test set",
+      "location": "Sec. V",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6h",
+        "paper: Sec. VII F"
+      ],
+      "summary": "Protocol and number of runs are stated; no spread is given in Fig. 6h."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "This reduction shows that the time-dependent conductance evolution transforms the column sequence into discriminative final-state features.",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Sec. VII F",
+        "paper: Fig. 6h"
+      ],
+      "summary": "State evolution is what carries earlier columns into the final read; the frozen-state control is at chance by construction and does not isolate nonlinearity."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The numerical reservoir therefore produces a compact 120-dimensional representation with performance comparable to that of the full pixel input.",
+      "location": "Sec. V",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Fig. 6h"
+      ],
+      "summary": "93.11% against 92.35% with the same readout."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "The mean accuracy generally increases with the number of simulated units (Fig. 6i)",
+      "location": "Sec. V",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6i"
+      ],
+      "summary": "Fig. 6i shows the rise and saturation."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "This result identifies the relative timing between the column input and device-state evolution as a key design parameter.",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Sec. VII F"
+      ],
+      "summary": "No accuracy-versus-timing result is shown."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "This difference enables altermagnets to exhibit momentum-dependent spin splitting and anisotropic transport despite their magnetic compensation [26–28].",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "Spin-group theory supports the statement; the RuO2 example behind one cited work is disputed."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "Its history-dependent dynamics retain information from preceding inputs and generate nonlinear features, providing the memory and nonlinearity required for physical reservoir computing [41–45].",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "Ref. 41 demonstrates memristor reservoir computing using short-term memory."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "These stages establish a modular architecture that links collective pseudospin ordering to symmetry-programmable transport.",
+      "location": "Sec. I",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-01",
+        "D-05"
+      ],
+      "depends_on": [
+        "B-01",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Sec. VII D",
+        "paper: Fig. 3",
+        "paper: Fig. 5"
+      ],
+      "summary": "Binary maps were transferred offline to the microcontroller; no measured map is shown to come from collective dynamics."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "this architecture provides a modular route from device dynamics to collective order, symmetry-dependent transport, and learning.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-01",
+        "D-05",
+        "F-01"
+      ],
+      "depends_on": [
+        "A-01",
+        "B-01",
+        "D-05",
+        "F-01"
+      ],
+      "basis": [
+        "paper: Sec. VI",
+        "paper: Sec. VII D",
+        "paper: Fig. 2",
+        "paper: Fig. 6"
+      ],
+      "summary": "A design with parts shown separately; experimental ordering, the magnetic transport analogy and the reservoir calibration that the route relies on are not established."
+    }
+  ]
+}

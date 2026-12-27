@@ -1,0 +1,645 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Junctions are realized by selectively etching a gap with a length of ∼100 nm in the top aluminum layer. The JJAs consist of a chain of Josephson junctions with spacing a = 1 µm",
+      "location": "Sec. II, p. 2; Fig. 1a,b",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p. 2",
+        "paper: Fig. 1a,b"
+      ],
+      "summary": "Stated geometry, illustrated by the schematic and micrograph."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "CJ is small due to the planar geometry, resulting in a high plasma frequency on the order of 1 THz, well above the accessible frequency range. Consequently, all measurements are performed in the linear regime of ω(k).",
+      "location": "Sec. II, pp. 2-3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. II",
+        "C-002"
+      ],
+      "summary": "Order of magnitude is consistent with the paper's LJ and a sub-femtofarad CJ; CJ itself is not quoted."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "both the geometric and kinetic inductance contributions are expected to be at least a factor 100 smaller than the Josephson inductance.",
+      "location": "Sec. III, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, p. 3"
+      ],
+      "summary": "Dominance is very plausible but the factor of 100 rests on no stated number."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "we successfully mitigated the severe dissipation typically caused by Abrikosov vortex motion in thin films subjected to out-of-plane magnetic fields.",
+      "location": "Sec. VI, p. 5; also Sec. I, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II",
+        "paper: Sec. IV"
+      ],
+      "summary": "No quality factor or comparison device is reported, and the sample is warmed above Tc before every field point."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The Josephson inductance of the constituent planar junctions can be derived by probing the low-energy plasmon modes of these devices.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "Field-dependent resonances of both devices track LJ as the model requires; the absolute value carries the stated 20% uncertainty."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The shift of the resonance frequencies can be reproduced using a model including the coupling capacitance, discussed in Appendix A. Fitting the model parameters to the measured resonance frequencies yields a value for both the coupling capacitance CC",
+      "location": "Sec. III, p. 3; App. A",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 3",
+        "paper: App. A"
+      ],
+      "summary": "Two parameters fitted to two frequencies cannot test the model, and the fitted values are not given."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "this means that the relation ω ∝ 1/ LJ is still valid in the case of strong coupling.",
+      "location": "App. A, p. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: App. A, p. 6"
+      ],
+      "summary": "The resonance condition depends on ω and LJ only through ω√LJ, within the lossless model."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "At zero field, Josephson inductances of 180 pH and 1.5 nH per junction were determined for devices A and B, respectively.",
+      "location": "Sec. III, p. 3; footnote [95]",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. C.2a",
+        "paper: Fig. 2b"
+      ],
+      "summary": "The 180 pH holds for one cooldown; the other cooldown's data imply about 124 pH."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the relative shift in magnetic field remains unaffected by this uncertainty.",
+      "location": "Sec. III, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 3"
+      ],
+      "summary": "A field-independent capacitance error cancels in the ratio."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Resonances of both JJAs are visible in the spectrum. In addition, the higher Josephson inductance of these junctions enables the direct observation of multiple harmonics of the JJAs.",
+      "location": "Sec. IV, p. 4; Fig. 2c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. IV, p. 4",
+        "paper: Fig. 2c"
+      ],
+      "summary": "Several modes of the 1000-junction array and two of the 200-junction array are visible."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Here, we demonstrate their tunability over a broad range of out-of-plane magnetic fields.",
+      "location": "Abstract; Secs. I and VI",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Secs. I and VI"
+      ],
+      "summary": "Device A's resonance follows about nine side lobes out to 8 mT."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "numerical integration of j(x, γ) shows that the interference pattern in critical current does not deviate from the sinc-shape irrespective of the transparency τ .",
+      "location": "Sec. IV, p. 5; App. B; Fig. 3a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a",
+        "C-001"
+      ],
+      "summary": "Reproduced numerically in this review and reported earlier."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the interference pattern in Josephson inductance evolves from an inverted sinc-shape to a more rectangular form",
+      "location": "Sec. IV, p. 5; Fig. 3b,c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b,c",
+        "C-001"
+      ],
+      "summary": "Follows from Eq. 6 and agrees with the cited work."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Assuming that the CPR is antisymmetric about ϕ = 0: I(ϕ) = −I(−ϕ), the pattern within the central lobe is given by (see details in Appendix B)",
+      "location": "Sec. V, p. 5; Eq. 6; App. B",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. V, p. 5",
+        "paper: Eq. 6",
+        "paper: App. B"
+      ],
+      "summary": "Re-derived; holds for uniform current and linear phase."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Since a < 2ξ, the lattice spacing remains the relevant length scale.",
+      "location": "App. B, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 3d,f",
+        "C-001"
+      ],
+      "summary": "The observed periods imply effective lengths of about 0.87 µm (A) and 0.67 µm (B), not 1 µm, and this is not discussed."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "For our high-transparency devices, the extracted CPR deviates significantly from the standard sinusoidal behavior",
+      "location": "Sec. VI, p. 5; Fig. 3e",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Sec. VI, p. 5",
+        "paper: Fig. 3e"
+      ],
+      "summary": "Central-lobe shape and, independently, side-lobe heights both lie far from the sinusoidal prediction."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the CPR is well described by the Beenakker-Furusaki form, Eq. (5), characterized by a single transparency parameter τ .",
+      "location": "Sec. V, p. 5; Fig. 3e; Sec. VI",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3e",
+        "paper: Fig. C.1"
+      ],
+      "summary": "The fit follows the data closely overall but leaves smooth residuals, with no uncertainties or residual measure."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "Applying an out-of-plane magnetic field gives rise to a Fraunhofer-like diffraction pattern, from which the current-phase relation and the effective transparency can be extracted.",
+      "location": "Abstract; Sec. V",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Sec. V"
+      ],
+      "summary": "Demonstrated for device A in two cooldowns; it requires good resonances and an assumed antisymmetric CPR."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "a curve fit results in a value of the effective transparency of τ ≈ 0.93 ± 0.06.",
+      "location": "Sec. V, p. 5; Fig. 3d; App. C; Fig. C.2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Sec. V, p. 5",
+        "paper: Fig. 3d",
+        "paper: App. C",
+        "paper: Fig. C.2"
+      ],
+      "summary": "Both cooldown values (0.94, 0.896) lie within the quoted interval; the interval covers only the offset field."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "While the fit procedure in principle allows for an accuracy better than 0.1%",
+      "location": "Sec. V, p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: Sec. V, p. 5"
+      ],
+      "summary": "No fit uncertainty or systematic study shows 0.1%."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "The good agreement suggests that most of the individual channel transparencies are narrowly distributed around their average value.",
+      "location": "Sec. V, p. 5; Sec. VI ('highly homogeneous, nearly ballistic')",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. 3e",
+        "C-001"
+      ],
+      "summary": "A broad bimodal mix gives nearly the same central lobe and side lobes, so a good single-τ fit does not show a narrow spread."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "we assume an induced superconducting gap of ∆∗ ≈ 130 µeV [56, 57, 99]. Using this value, we can estimate the number of channels N ≈ 123.",
+      "location": "Sec. V, p. 5; Sec. VI",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. C.2a",
+        "paper: Sec. III",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "123 is a cooldown-1 estimate without uncertainty: LJ alone is ±20%, and cooldown-2 data imply about 187."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "device B exhibits a nearly sinusoidal CPR, consistent with low transparency [98].",
+      "location": "Sec. V, p. 5; Fig. 3f",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 3f"
+      ],
+      "summary": "The overlay is compatible with a sinusoid by eye; nothing was fitted and no upper bound on τ is derived."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "g, Expected sinusoidal CPR for device B.",
+      "location": "Fig. 3g caption",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 3f,g"
+      ],
+      "summary": "The plotted peak is 0.05 (unlabelled axis, read as µA), but LJ = 1.5 nH implies 0.22 µA."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We assume that the low transparency originates from the quality of the aluminum film and its interface.",
+      "location": "Footnote [98]",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Footnote [98]"
+      ],
+      "summary": "An explicitly stated assumption with no film or interface characterisation."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "microwave spectroscopy of Josephson junction arrays (JJAs) provides a powerful and robust tool for characterizing the mesoscopic properties of superconductor-semiconductor heterostructures.",
+      "location": "Sec. VI, p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 3 caption",
+        "paper: Sec. V"
+      ],
+      "summary": "Shown quantitatively on one device; on the second the resonances could not be fitted."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "JJAs can be used to achieve high inductances, suitable for the implementation of quantum circuits.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. VI",
+        "C-004",
+        "C-002"
+      ],
+      "summary": "Established for junction arrays, including Al/InAs ones."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "They also provide an excellent test-bed for studying the microscopic excitations of hybrid superconductor-semiconductor devices associated with the presence of Andreev states.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "No excitation is observed; it is an outlook that no result depends on."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "In our device, the total inductance was 51 nH and the characteristic impedance was 1.1 kΩ by design.",
+      "location": "Sec. VI, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. VI, p. 5"
+      ],
+      "summary": "282 × 180 pH = 50.8 nH, and the mode frequencies give about 1.07 kΩ; both are cooldown-1 values."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "It can be further increased by increasing the distance to the ground plane.",
+      "location": "Sec. VI, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: Sec. VI, p. 5"
+      ],
+      "summary": "A wider ground gap lowers C0 and raises Z = √(L/C)."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The combination of high kinetic inductance, gate-tunability, and resilience to moderate magnetic fields makes this material platform an ideal candidate for realizing tunable superinductors.",
+      "location": "Sec. VI, p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Sec. VI",
+        "C-002",
+        "C-004"
+      ],
+      "summary": "Inductance and field modulation are shown; gating, loss and field-swept operation are not."
+    }
+  ]
+}

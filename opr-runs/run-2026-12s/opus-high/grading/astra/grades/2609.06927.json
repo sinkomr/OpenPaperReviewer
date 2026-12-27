@@ -1,0 +1,425 @@
+{
+  "paper": "2609.06927v1",
+  "issues": [
+    {
+      "issue_id": "I1",
+      "issue": "The absolute MoSe₂/PEA yields, including the mean and maximum, cannot be independently calibrated from the supplied paper.",
+      "kind": "missing-data/SI",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-02",
+          "C-03",
+          "C-05",
+          "C-07"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "B-02",
+          "B-04",
+          "B-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Both reviews correctly distinguish reading Fig. 2 from verifying emitted photons per absorbed photon. Page 11 credits a collection-efficiency measurement, but the absorption, optical collection and detector corrections are deferred to Note 2 or unspecified here, so the absolute scale remains unverified even though the marker statistics check out.",
+      "evidence": "pp. 2, 4–5, 8 and 11, Fig. 2c,f (p. 13), Supplementary Note 2 and Fig. S11 referenced",
+      "checked_figure": true,
+      "recomputed": "Reading log-axis markers gives ≈37.9% at 0.63 μW and ΣQᵢ/34 ≈ 1196.2%/34 = 35.18% at ~1 μW. I count 13/34 above 40% and one above 60% (≈65.4%, consistent with 65.3%). The abstract explicitly describes a maximum."
+    },
+    {
+      "issue_id": "I2",
+      "issue": "The claimed more than 50-fold enhancement over monolayer MoSe₂ depends on relative optical corrections that need verification even if the absolute calibration cancels.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "C-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "B-05"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Both identify a substantial conversion between count and yield ratios at matched power, plausible for different stacks and emission energies but unexplained in the available methods. A correctly distinguishes the low-power ensemble means from the single-device power sweep, whereas B's factor of three applies to the matched spectra and cannot by itself establish the ensemble correction.",
+      "evidence": "pp. 2–5, 8, Fig. 1a (p. 12), Fig. 2a,c,f (p. 13)",
+      "checked_figure": true,
+      "recomputed": "35.2/0.6 = 58.7 for the labeled means. At 4.47 μW, integrating Fig. 2a near 1.17–1.59 and 1.54–1.70 eV gives ≈294/25 ≈ 11.8 in count·eV, versus 23.1/0.644 ≈ 35.9 in Fig. 2c, a factor ≈3.0. At 139 μW, 8.1/0.53 ≈ 15."
+    },
+    {
+      "issue_id": "I3",
+      "issue": "The effective efficiency ratio near 300 depends on a trilayer population and absorption model whose quantitative inputs cannot be checked here.",
+      "kind": "missing-data/SI",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-04",
+          "D-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags the missing model at Minor."
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Pages 4–5 explicitly invoke pump attenuation and competition for transferred charge, but quantifying both IX populations from three spectra requires the assumptions and fits in Note 3 and Fig. S9. A's area ratio is closer to my direct integration than B's ≈40, though background and band separation matter and neither raw ratio measures the modeled efficiency.",
+      "evidence": "pp. 4–5, Fig. 2d,e and scaling in caption (p. 13), references to Note 3 and Figs. S9–S10",
+      "checked_figure": true,
+      "recomputed": "At 12.5 μW over ~1.21–1.57 eV, blue/(red/6) ≈ 270/(55/6) ≈ 30. The orange trilayer is scaled by 3 and contains overlapping bands. Fig. 2e gives ≈251 at this power (251/30 ≈ 8.4), peaking at ≈288 near 4.47 μW."
+    },
+    {
+      "issue_id": "I4",
+      "issue": "The two-orders-of-magnitude comparison generalizes a device-dependent efficiency advantage to momentum-direct TMD bilayers as a class.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "D-01",
+          "D-05",
+          "C-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "C-01",
+          "C-04",
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Major",
+      "reason": "B more accurately credits the order of magnitude for the measured samples, while A discounts the independent support from the plotted yield means. Edge alignment and a 1.38 eV peak give limited assurance of a direct, representative benchmark, and both reviews invoke a rate where the abstract claims efficiency, a branching fraction that can increase simply through reduced nonradiative loss.",
+      "evidence": "Abstract p. 2, pp. 4–5, Figs. 1e and 2d–f (pp. 12–13)",
+      "checked_figure": true,
+      "recomputed": "35.2/0.5 = 70.4 (≈71–72 from unrounded plotted means), log₁₀(70.4) = 1.85. Only 9/27 references enter that disclosed mean, favoring brighter controls. Even for a single populated IX state η = kᵣ/(kᵣ+kₙᵣ), and the 43 ns component alone gives no ratio of kᵣ."
+    },
+    {
+      "issue_id": "I5",
+      "issue": "The projected ROKS densities do not establish that a lattice distortion intrinsically localizes the interlayer exciton in a sufficiently large cell.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "partly_valid",
+      "true_severity": "Major",
+      "reason": "Fig. 3c shows a more concentrated cyan electron on MoSe₂ and yellow hole weight along much of the Pb–I row, so B's description of a compact hole is questionable and A goes too far in treating this distribution as incompatible with perovskite-driven trapping. Page 8 gives DFT cell dimensions, contrary to a blanket reading of A, but neither convergence of the ROKS localization with cell size nor a comparison before and after relaxation in the same stack is shown here.",
+      "evidence": "pp. 5–6, 8, Fig. 3a,c,d and color key (p. 14), Note 4 referenced",
+      "checked_figure": true,
+      "recomputed": "19.853 Å × 8.738 Å corresponds to cell vector lengths of 1.985 and 0.874 nm for the reported DFT structure. The ROKS repeat dimensions cannot be assumed from this alone."
+    },
+    {
+      "issue_id": "I6",
+      "issue": "The linewidth fit constrains the coupling energy more tightly than it establishes a Huang–Rhys factor above 18.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "E-05",
+          "E-08"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "D-07",
+          "D-09"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "The single effective mode fits the observed broadening and Fig. 3e explicitly reports S = 18.1 ± 2.6, so the precise threshold on p. 3 is fragile even within the authors' uncertainty. A and B correctly flag parameter dependence, but the evidence for strong coupling survives and the temperature range does contain some information on the mode energy.",
+      "evidence": "p. 3, unnumbered FWHM equation and fit description p. 6, Fig. 3e (p. 14)",
+      "checked_figure": true,
+      "recomputed": "With ε = 11.3 meV, Sε = 18.1×11.3 = 204.5 meV. FWHM = 2.36 ε√[S coth(ε/2kBT)] gives 138.1 and 192.1 meV at 80 and 180 K. Holding Sε fixed with ε = 12.5 meV gives S = 16.36 and widths 140.7 and 192.9 meV. The plotted S range is 15.5–20.7."
+    },
+    {
+      "issue_id": "I7",
+      "issue": "Matching the two Huang–Rhys factors does not reconcile the calculated deformation energy with the energy scale of the fitted phonon model.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Rates the implied phonon-energy mismatch Minor in E-04 and also discusses it in E-05 under the fit."
+      },
+      "B": {
+        "claims": [
+          "D-06"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "In a common displaced-harmonic-mode interpretation the relaxation scales differ by nearly a factor of two, a substantive gap that A also identifies in E-05. A's 21.9 meV and B's range follow from plausible but different reductions of Fig. 3d, so the definitions and possible multimode weighting in Note 4 matter for interpreting the numerical agreement in S.",
+      "evidence": "p. 6, linewidth equation, Fig. 3d,e (p. 14), Note 4 referenced",
+      "checked_figure": true,
+      "recomputed": "E_d/S = 401/18.3 = 21.91 meV, 21.91/11.3 = 1.94. Conversely 401/(18.1×11.3) = 1.96. Using the ground-state parabola and ΔQ ≈ 3.2 Å√amu gives ħ√(2E_d)/ΔQ ≈ 18.1 meV, or 1.60 times the fitted energy."
+    },
+    {
+      "issue_id": "I8",
+      "issue": "The configuration-coordinate diagram implies a much lower emission energy than observed, and using its parameters in the experimental linewidth model would also overpredict the width.",
+      "kind": "numerical-inconsistency",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Identifies the vertical emission-energy discrepancy at Minor."
+      },
+      "B": {
+        "claims": [
+          "D-11"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "partly_valid",
+      "true_severity": "Major",
+      "reason": "A and B correctly identify the vertical gap problem at the relaxed excited geometry, which merits explanation given the proposed identification of the 1.45 eV band. B's width comparison assumes a common harmonic mode and curvature, and the electronic energies may carry systematic offsets, so neither discrepancy rules out trapping.",
+      "evidence": "pp. 3, 5–6, Figs. 1d, 2a, 3d,e (pp. 12–14), p. 6 FWHM equation",
+      "checked_figure": true,
+      "recomputed": "At Q ≈ 3.2 Å√amu, E_PL ≈ (1.47 − 0.0709) − 0.401 = 1.00 eV, ≈0.45 eV below 1.45 eV (≈0.47 eV below 1.47 eV). With S = 18.3 and ε = 21.91 meV the formula gives ≈231 meV at 80 K versus ≈139 meV plotted."
+    },
+    {
+      "issue_id": "I9",
+      "issue": "The schematic momentum broadening does not establish sufficient optical overlap across Γ–K to explain the high efficiency.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [],
+        "severity": "none",
+        "status": "absent",
+        "note": "Questions self-trapping generally without testing Γ–K overlap."
+      },
+      "B": {
+        "claims": [
+          "D-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "B correctly separates localization-induced momentum spread from substantial radiative weight at the required momentum. Fig. 3b supplies no momentum scale, optical matrix element or comparison of radiative rates with and without distortion, and a high yield alone cannot distinguish faster emission from suppression of competing loss.",
+      "evidence": "pp. 5–6 and 8, Figs. 1c and 3a–c (pp. 12, 14)",
+      "checked_figure": true,
+      "recomputed": "For the primitive MoSe₂ lattice |ΓK| = 4π/(3×3.317 Å) ≈ 1.26 Å⁻¹. For orientation, a 1 nm envelope gives a characteristic 1/L ≈ 0.10 Å⁻¹. Actual Fourier weights, reciprocal-lattice contributions and phonon assistance are unspecified."
+    },
+    {
+      "issue_id": "I10",
+      "issue": "The evidence does not isolate intrinsic self-trapping as the cause of the bright MoSe₂/PEA emission.",
+      "kind": "missing-control/alternative",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "A-05",
+          "E-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "A-04",
+          "D-10"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Both reviews allow strong exciton–phonon coupling, and A specifically identifies the missing discrimination against dense interface or gap states, which a smooth PL map cannot exclude. The relaxed state in Fig. 3d supports a hypothesis, as acknowledged on pp. 2 and 6, but no comparison varying disorder or lattice coupling ties formation of that state to enhanced yield as claimed in the title and discussion.",
+      "evidence": "Title, pp. 2–3, 5–8, Figs. 1b,d–g, 2b,c and 3c–e (pp. 12–14)",
+      "checked_figure": true,
+      "recomputed": "A ~1.2 μm diameter spot samples ~π(0.6 μm)² = 1.13 μm², averaging many centers if their areal density greatly exceeds 1 μm⁻²."
+    },
+    {
+      "issue_id": "I11",
+      "issue": "The extra material comparisons in Fig. 4 lack a traceable conversion to PLQY for each stack and a credible stated excitation condition for the WS₂ reference.",
+      "kind": "method/measurement-practice",
+      "match_confidence": "medium",
+      "A": {
+        "claims": [
+          "F-01",
+          "F-02"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-02"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Flags calibration and single plotted values at Minor, omits the WS₂ pump issue."
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Both flag missing calibration details, and A catches that the WS₂ reference emits well above the stated pump energy, requiring a different excitation or an explanation of upconversion. A's F-01 goes too far in inferring a higher pump as fact, and one representative spectrum per pairing establishes no replication count.",
+      "evidence": "pp. 7–8, Fig. 4a,b and caption (p. 15), p. 4 pointer to Note 2",
+      "checked_figure": true,
+      "recomputed": "1240/633 = 1.959 eV versus WS₂ peaks near 2.04 and 2.08 eV, excesses ≈81–121 meV or ≈12–18 kBT at 77 K. WSe₂/PEA versus WSe₂ gives 43.4/0.5 = 86.8 in yield versus ≈137/7.5 ≈ 18 in baseline-subtracted spectral area, a relative correction ≈4.8."
+    },
+    {
+      "issue_id": "I12",
+      "issue": "Similar spectral widths alone do not diagnose self-trapping in all six additional heterostructures.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid",
+      "true_severity": "Major",
+      "reason": "Both reviews correctly identify the missing material-specific evidence beyond a broad line, which could also arise from disorder or multiple transitions. The overlapping WSe₂/BA and WSe₂/HA spectra are hard to see as B notes in E-01, but their curves are present in the PDF, and A's statement about missing linewidths applies to temperature series since single-temperature widths can be measured.",
+      "evidence": "pp. 6–7, Fig. 3e (p. 14) versus Fig. 4a (p. 15), including overlapping vector traces",
+      "checked_figure": true,
+      "recomputed": "Widths at half height of the main bands are roughly 0.12–0.16 eV, e.g. WSe₂/PEA ≈ 1.56 − 1.42 = 0.14 eV. The Fig. 3e temperature test covers only the original comparison."
+    },
+    {
+      "issue_id": "I13",
+      "issue": "The survey samples too narrow a material family to establish universal high-yield IX emission.",
+      "kind": "overclaim/interpretation",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "F-04"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "B": {
+        "claims": [
+          "E-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Treats the extrapolation as Minor."
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "Both question the generality of results for a single lead-iodide family at 77 K. A overweights the claim given the explicit qualification on p. 7 that the data only suggest universality, and the demonstrated breadth within the tested family survives.",
+      "evidence": "pp. 5, 7–8, Figs. 2f and 4 (pp. 13, 15)",
+      "checked_figure": true,
+      "recomputed": "Three TMDs × four organic spacers give 12 pairings even within this family, of which 1 + 6 = 7 are shown. Only MoSe₂/PEA has a 34-device distribution."
+    },
+    {
+      "issue_id": "I14",
+      "issue": "The discussion claims a new material platform despite acknowledging prior demonstrations of this heterostructure class.",
+      "kind": "citation/prior-work",
+      "match_confidence": "high",
+      "A": {
+        "claims": [
+          "G-04"
+        ],
+        "severity": "Minor",
+        "status": "raised_lower",
+        "note": "Recognizes previous demonstrations and the tentative mechanism at Minor."
+      },
+      "B": {
+        "claims": [
+          "F-03"
+        ],
+        "severity": "Major",
+        "status": "raised",
+        "note": null
+      },
+      "assessment": "valid_overstated",
+      "true_severity": "Minor",
+      "reason": "Both correctly identify the earlier platform from the authors' own account of refs. 14–16, but p. 2 clearly distinguishes earlier IX observations and tuning from the present efficiency and mechanism claims. B's Major rating also reflects the separate mechanistic weakness already counted above, leaving a limited novelty wording problem here.",
+      "evidence": "p. 2 prior-work paragraph, p. 7 Discussion, refs. 14–16 on p. 9",
+      "checked_figure": false,
+      "recomputed": null
+    }
+  ],
+  "compare": {
+    "A": "Of 10 distinct issues raised at Major, six are valid, three overstated and one partly valid, with eight warranting Major revision. A is particularly useful on the trilayer correction and WS₂ excitation, but misses the quantitative Γ–K overlap problem and rates the vertical emission-energy discrepancy Minor despite catching the relaxation-energy mismatch. It gives too much weight to the precise S threshold and the qualified universality claim.",
+    "B": "Of 11 distinct issues raised at Major, six are valid, three overstated and two partly valid, with nine warranting Major revision. B best separates the momentum, localization and spectroscopic tests of the mechanism, but underrates the trilayer model and Fig. 4 calibration and misses the WS₂ excitation discrepancy. It overweights the precise S threshold and the platform novelty wording.",
+    "ranking": [
+      [
+        "B"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "best": "B",
+    "why": "B has a narrow edge because it directly tests whether localization can explain Γ–K brightening and gives the predicted emission energy appropriate weight, two central questions for the title claim."
+  },
+  "notes": "I read all 15 pages and inspected all four figures, including the overlapping PDF curves in Fig. 4a. Marker readings and trapezoidal spectral areas are approximate and sensitive to baselines, overlap and integration limits. Supplementary Notes 1–4, supplementary figures and raw data were unavailable. The calibration and trilayer findings concern what can be verified in this version, without inferring that the unseen procedures are wrong. I grouped the mean, low-power value and maximum under one absolute calibration issue and assigned each multi-part Major claim once. In particular A's E-05 also discusses I7, and B's F-03 also discusses I10. No external reviews or sources were used."
+}

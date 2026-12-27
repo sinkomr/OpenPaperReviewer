@@ -1,0 +1,87 @@
+{
+ "paper": "2611.21593v1",
+ "issues": [
+  {
+   "issue_id": "X1",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The measurement shows only that delta-phi0 falls ~4-fold with V_BG and rises ~12% with V_PG (Fig. 3); attribution to cross-sectional redistribution comes from the Fig. 4 simulation, and the back gate also acts on the junction while the plunger acts on the leads, a lead-vs-junction mismatch that the paper's own App. C says changes phi0 sixfold (-0.12 pi to -0.02 pi). The body text hedges ('suggest', p. 3) but the abstract and conclusion say 'revealing', so this is a real wording overclaim rather than a failed result.",
+   "evidence": "Abstract; p. 3 right column ('suggest that the anomalous phase depends not only on carrier density'); Fig. 3(a,b); p. 1 gate description; App. C p. 8 (mu_S = mu_N test).",
+   "checked_figure": true,
+   "recomputed": "Fig. 3(a): ~2.1 pi at V_BG=10 V vs ~0.5 pi at -7 V -> ~4x. Fig. 3(b): ~2.33 pi at V_PG=-5 V vs ~2.07 pi at 5 V -> +12%."
+  },
+  {
+   "issue_id": "X2",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The 'alpha follows the measured response' claim is two sign agreements in device 1 (Fig. 3 vs Fig. 4a); device 2, whose plunger trend is reversed (Fig. S2c), is not simulated and the reversal is absent from the main text. The raw '20% vs 4-fold' comparison is weaker than the issue implies, because the paper's own Fig. 7(c) has phi0 strongly superlinear in alpha and the simulated gate range is not matched to experiment, but the same ~20% alpha change is paired with a 4-fold response on one gate and a 12% response on the other, so no quantitative correspondence exists.",
+   "evidence": "Abstract; p. 4 left column; Fig. 3(a,b); Fig. 4(a) markers 7.1/8.5/10.3 meV nm; Fig. 7(c); SM Fig. S2(b,c) and p. 2 of SM.",
+   "checked_figure": true,
+   "recomputed": "alpha: 8.5/7.1 = 1.20 (back gate), 10.3/8.5 = 1.21 (plunger). delta-phi0: ~4x (back gate), ~1.12x (plunger). Fig. 7(c), W=100 nm: |phi0|/pi ~3e-4 at alpha=5 to ~0.12 at alpha=25, exponent ln(400)/ln(5) = 3.7, so a 20% alpha change gives ~1.2^3.7 = 2.0x in the model."
+  },
+  {
+   "issue_id": "X3",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "No phi0-versus-gate calculation is made from the simulated parameters; the 'central role' of alpha rests on elimination (only alpha has the right sign in Fig. S5). The paper does disclose the opposite h_ex trend and words the claim as 'suggesting', but to lowest order phi0 scales with alpha times exchange, and that product from the paper's own Fig. S5 values is nearly flat along the back-gate sweep where the measured change is 4-fold.",
+   "evidence": "p. 4 left column; SM p. 4 ('Increasing V_BG reduces the calculated h_ex ... opposite to the measured trend'); Fig. S5(a,c) marker values; App. C.",
+   "checked_figure": true,
+   "recomputed": "alpha*h_ex at the three Fig. S5 markers: 7.1*97 = 689, 8.5*83 = 706 (+2.4% along the back-gate step), 10.3*79 = 814 (+15% along the plunger step)."
+  },
+  {
+   "issue_id": "X4",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "App. C states that an exchange component along y is 'required' and that it 'could arise' from local noncollinearity [43,44]; nothing in the paper measures or computes it, and the model example uses B = (0.1, 0.1, 0) meV, i.e. a transverse component equal to the axial one. The paper is open that this is a hypothesis, but the spin-orbit mechanism gives no phi0 without it, so the mechanistic reading depends on an unverified ingredient.",
+   "evidence": "App. C, p. 7 right column ('is required to generate an anomalous phase shift. Such a component could arise...'); parameters B_N = B_S = (0.1, 0.1, 0) meV; p. 3 mention of orbital/stray-field contributions as an alternative.",
+   "checked_figure": false,
+   "recomputed": "B_y/B_x = 0.1/0.1 = 1, i.e. a 45 degree canting assumed in the model that yields phi0 = -0.12 pi at alpha = 25 meV nm."
+  },
+  {
+   "issue_id": "X5",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Fig. S2(b,c) has two points per gate; the back-gate change is ~20% against ~4-fold in device 1, so 'consistent with' holds for the sign only. One detail is off: small error bars do appear on the Fig. S2 points (visible at V_PG = -5 V), though the caption does not define them. Device 2 does reproduce the hysteretic, remanent phase (Fig. S2a), and the paper presents it only as supporting data.",
+   "evidence": "SM Fig. S2(a-c) and SM p. 2 text; Fig. 3(a) for the device 1 comparison.",
+   "checked_figure": true,
+   "recomputed": "Fig. S2(b): ~1.13 pi (10 V) to ~0.905 pi (-7 V): (1.13-0.905)/1.13 = 20%. Fig. S2(c): ~0.98 pi (5 V) to ~0.73 pi (-5 V): 26%. Device 1: ~4x."
+  },
+  {
+   "issue_id": "X6",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "The SM explains the reversed plunger trend of device 2 by shell orientation in words only ('providing a qualitative explanation') and in terms of overlap with magnetic and superconducting regions rather than alpha; the electrostatic model was run only for device 1's orientation. Running it for device 2's orientation is the one available out-of-sample test of the sign correspondence the abstract relies on, and the main text mentions device 2 only as 'supporting results'.",
+   "evidence": "SM p. 2 ('The contrasting plunger-gate responses can be understood...'); Fig. S2(a) inset and (c); main text p. 1 ('supporting results from a second device'); Fig. 4 caption ('of the main device').",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X7",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The SM says the orientation is 'inferred' from the tip and shell profile in SEM plus known facet coverage (Fig. S1), with no cross-sectional image and no statement of confidence; for device 2 it is called 'independently determined' without saying how. This is common practice for nanowire devices and a hexagonal wire on a substrate has few possible orientations, but the paper itself argues the sign of the plunger response depends on it, so the uncertainty should be stated.",
+   "evidence": "SM 'Shell orientation' section, Fig. S1(a,b) and inset; Fig. S2(a) caption; Fig. 4 caption.",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X8",
+   "assessment": "valid_overstated",
+   "severity": "Minor",
+   "reason": "It is true that programming is shown at one gate setting (Fig. 5, V_BG=10 V, V_PG=5 V) and gate tuning only for the +/-40 mT excursion (Fig. 3), never for the zero-field remanent bias. Both capabilities are nonetheless demonstrated, and 'establish as a platform' is ordinary closing language for a proof-of-principle paper, so this is a wording point.",
+   "evidence": "p. 1 and p. 4 closing sentences; Fig. 3 caption (delta-phi0 defined at -40 and +40 mT); Fig. 5 caption (gate setting); SM Fig. S2.",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "X9",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Fig. 5(b) is one excursion series in device 1 with a remanent phase difference rising to about 0.4 pi, non-monotonic at small H_D, and no repeat, retention-time or cycling data; only a difference of two remanent phases is measured. The remanent, history-dependent offset itself is solid (Fig. 2c, Fig. S2a), so the gap concerns the 'phase battery' label, which earlier work has used for comparable demonstrations.",
+   "evidence": "End Matter App. A; Fig. 5(a,b); Fig. 2(c); SM Fig. S2(a).",
+   "checked_figure": true,
+   "recomputed": "Fig. 5(b) maximum ~0.39-0.40 pi (axis top is pi/2); points at ~1 and ~5 mT are ~0.05 pi and ~0.01 pi."
+  }
+ ],
+ "overall": "The issue set is reliable: all nine points describe real features of the paper and none is wrong, with only the 'platform' objection (X8) inflated and small inaccuracies elsewhere (the '20% vs 4-fold' magnitude comparison in X2 ignores the model's superlinear phi0(alpha); Fig. S2 does carry small error bars). The important real problems are all on the interpretation side: the link between simulated Rashba coupling and the measured gate response is two sign agreements in one device, the reversed plunger trend of device 2 is explained in words and not simulated, and the mechanism needs a transverse exchange component that is only hypothesised (X2, X3, X6, X4). The experimental observations of a continuous, hysteretic, gate-dependent phase shift are not undermined by any of the issues."
+}

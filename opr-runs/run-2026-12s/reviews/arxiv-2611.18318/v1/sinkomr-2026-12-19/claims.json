@@ -1,0 +1,494 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "functionalization (to stabilize carrier density values in a way that outperforms other encapsulation methods)",
+      "location": "p. 3 (introduction of the devices)",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3, no comparison shown"
+      ],
+      "summary": "Comparative stability claim asserted, with no data or specific citation."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Standard four-terminal magnetoresistances were measured at 1.6 K and 1 µA as a function of magnetic flux density, verifying the integer quantum Hall plateaus across the n-type or p-type regions.",
+      "location": "Fig. 1 caption (c), p. 4; Fig. 2(c), p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plateaus near ±12.9 kΩ are visible in both figures; precision not shown."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This current level ensures operation well within the linear quantum Hall regime, preventing critical breakdown, inter-Landau-level scattering, or thermal dissipation along the p-n interfaces.",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3, no current-dependence data"
+      ],
+      "summary": "\"Ensures\" and \"preventing\" claims have no current-dependence data behind them."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The measured plateaus closely match theoretically predicted fractions 20/9, 32/23, and 18/35",
+      "location": "p. 3; Fig. 1(d) and caption, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(d), p. 4"
+      ],
+      "summary": "Plateaus agree at high field to roughly 1%; \"closely\" is not quantified."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "exhibiting stable fractional plateaus",
+      "location": "Fig. 2 caption (d–g), pp. 6–7; text p. 7 (\"The takeaway experimental results are plotted against horizontal dashed lines\")",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(d–g), pp. 6–7"
+      ],
+      "summary": "Flat plateaus at |B| ≳ 6 T, within 0.6% of prediction; large structure at 2–5 T."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "LTspice was also used to confirm the values in Fig. 1 (d).",
+      "location": "p. 3; also p. 7 (\"which also match LTspice simulations\")",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3 and p. 7, no LTspice output shown"
+      ],
+      "summary": "LTspice agreement is asserted but not shown; the model values are plausible."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "This agreement across physical multi-terminal measurements confirms that the Landauer-Büttiker network solver accurately captures the transport physics without requiring ad hoc correction factors at these grid scales.",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04",
+        "A-05"
+      ],
+      "basis": [
+        "paper: Figs. 1(d), 2(d–g)",
+        "C-001"
+      ],
+      "summary": "Holds for two small rectangular devices at high field; not shown for the other topologies or grids."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "an automated Landauer-Büttiker Python solver was developed for all three topologies and was validated by cryogenic multi-terminal transport measurements and LTspice simulations",
+      "location": "Abstract; Conclusion p. 11",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "A-06",
+        "A-07"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Figs. 1, 2 show only rectangular devices"
+      ],
+      "summary": "Validation is shown for rectangular devices only; none for Corbino or triangular."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "In the quantum Hall regime with perfectly equilibrated chiral edge states,",
+      "location": "p. 4 (Eq. 2, then q on p. 5), continuing \"T_ij = 1 if there is a direct edge path from j to i, and 0 otherwise\"",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard ideal LB model; reproduced independently for the 2 × 2 grid."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Directly reverse-engineering a device layout from a target CER is mathematically intractable due to three factors",
+      "location": "p. 5; Abstract (\"mathematically degenerate\")",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 5, 141",
+        "paper: counts recomputed"
+      ],
+      "summary": "Degeneracy and gaps are shown; \"intractable\" and \"factorial\" are not."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This searchable database directly addresses the issue of output arbitrariness by allowing metrologists to deterministically look up and select the exact multi-terminal arrangement required to yield a specific target resistance from the dense spectrum of available states.",
+      "location": "p. 5; Conclusion p. 11",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-08"
+      ],
+      "basis": [
+        "paper: p. 5, no database or code supplied"
+      ],
+      "summary": "The lookup database is described, not provided or demonstrated."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "calculated analytically from the Landauer-Büttiker matrix solving Python code",
+      "location": "Fig. 3 caption (b), p. 7–8; values 1776/881 … 1349/777 listed on p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The inputs behind the Fig. 3 values are not given, so they cannot be reproduced."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The Shannon entropy in Eq. 4 serves as a statistical measure of topological complexity and diversity of states.",
+      "location": "p. 10, after Eq. 4 (p. 9)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 4, p. 9",
+        "paper: Supplement p. 19",
+        "paper: p. 112, 114, 117"
+      ],
+      "summary": "H is a fine diversity measure, but its log base disagrees with Eq. 4 and it tracks contact count."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The Corbino layout yields a highly degenerate spectrum (21 unique fractions for (a)), corresponding to the lowest calculated Shannon entropy (2.49 in Fig. 4 (a)).",
+      "location": "p. 10; Fig. 4(a), p. 9",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a), p. 9",
+        "paper: Supplement p. 52, p. 19"
+      ],
+      "summary": "The numbers match the panels; entropy units differ from Eq. 4."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the rectangular checkerboard maximizes the available parameter space, achieving the highest Shannon entropy of 4.72 and generating 471 unique fractions (Fig. 4 (b))",
+      "location": "p. 10; Fig. 4(b), p. 9",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(b), p. 9",
+        "paper: Supplement p. 112"
+      ],
+      "summary": "The numbers match the panels; entropy units differ from Eq. 4."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "it is found that rectangular checkerboards maximize topological complexity and tunable outputs, whereas Corbino geometries exhibit highly constrained resistance availabilities",
+      "location": "Abstract; p. 10; Conclusion p. 11 (\"a clear topological hierarchy, with Corbino, triangular, and rectangular layouts exhibiting low, intermediate, and high values\")",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02",
+        "C-03",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 4, p. 9",
+        "paper: Supplement pp. 22, 26, 30, 46, 50, 54, 58, 62, 66, 74, 98, 109–112, 114, 129, 132, 151"
+      ],
+      "summary": "Fig. 4's ordering follows contact count; at matched P the order depends on aspect ratio and P."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "This clear progression from low, to intermediate, to high entropy is similarly maintained at larger grid scales, as demonstrated by Fig. 4 (g).",
+      "location": "p. 10; Fig. 4(g), p. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(g), p. 9"
+      ],
+      "summary": "Corbino is lowest in each family; rectangular vs triangular is marginal at small grids."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This constrained parameter space is a consequence of the continuous azimuthal boundary conditions and high rotational symmetry inherent to the Corbino geometry, which forces significant path degeneracy.",
+      "location": "p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-04"
+      ],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: p. 10",
+        "paper: Supplement pp. 50, 54, 112"
+      ],
+      "summary": "A symmetry cause is asserted without a test; contact count is an equally good untested explanation."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "This maximized entropy confirms that the open boundaries of the checkerboard minimize degeneracy and produce the richest spectrum of fractional quantized resistances.",
+      "location": "p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-04"
+      ],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: p. 10",
+        "paper: Supplement pp. 114, 117, 112, 50"
+      ],
+      "summary": "The open-boundary explanation is untested; equal-P panels show richness depends on aspect ratio."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Although individual pnJ devices are bounded within an order of magnitude of",
+      "location": "p. 10 (continuing \"R_H\"), together with \"For all cases, it should be noted that quantized resistances never go beyond an order of magnitude of R_H\"",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(f), p. 9",
+        "paper: Supplement p. 160, p. 141"
+      ],
+      "summary": "True for all grids computed (max 7.2); no bound shown for larger ones."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "they eliminate the parasitic contact resistances and thermal EMFs that typically accumulate in multi-element arrays",
+      "location": "pp. 10–11",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 10–11, no data"
+      ],
+      "summary": "\"Eliminate\" parasitics is asserted without calculation or data."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "significantly reducing deviations from nominal decadic values of resistance typically preferred in standards laboratories",
+      "location": "p. 11",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 11, no network example"
+      ],
+      "summary": "The benefit for decadic values is asserted; no design or calculation shown."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "this systematic evaluation defines the operational boundaries for any quantized Hall resistance standards based on pnJ devices",
+      "location": "Conclusion, p. 11",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-08",
+        "C-04",
+        "C-08"
+      ],
+      "basis": [
+        "paper: p. 11",
+        "paper: Fig. 4",
+        "paper: C-04, C-08 findings"
+      ],
+      "summary": "Ideal-model spectra for small grids are shown; \"operational boundaries for any\" is not."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Shannon entropy could be increased even further by deploying asymmetric polygon tessellations, Penrose tilings, or randomized Voronoi grids",
+      "location": "Conclusion, p. 11",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-04"
+      ],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: p. 7 (even-vertex condition) and p. 11, no calculation"
+      ],
+      "summary": "A suggestion with no calculation; it appears to conflict with the paper's own tiling rule."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "requires accessing values beyond the robust value seen in epitaxial graphene",
+      "location": "Abstract; p. 2 (\"modern instrumentation ... typically requires calibration at higher resistance values\")",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Motivation is stated and uncontroversial."
+    }
+  ]
+}

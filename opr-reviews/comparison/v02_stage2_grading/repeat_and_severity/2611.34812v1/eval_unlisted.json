@@ -1,0 +1,69 @@
+{
+ "paper": "2611.34812v1",
+ "issues": [
+  {
+   "issue_id": "U1",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Ref. [18] (abstract, arXiv:2107.04131) reports mean p_z of 2.6 D and 4.6 D with 'very large' moments defined as >8.6 D, so the searched 1-10 eA range overlaps it only at the bottom and the headline 3-4 eA is roughly twice the large-moment threshold, yet the paper calls the range 'consistent' and never discusses it. The 3-4 eA range is also conditional on a 1 eA step and three axis-aligned orientations (Fig. 8; Fig. 2(b) caption admits 3, 4 and 6 eA from lever arms alone), which the abstract does not say.",
+   "evidence": "p.2 Simulation Framework ('1 A to 10 A ... consistent with ... [18]'); Abstract; Results p.4; Fig. 8 p.9; Fig. 2(b) caption; abstract of Ref. [18]",
+   "checked_figure": true,
+   "recomputed": "1 D = 0.2082 eA. [18]: 2.6 D = 0.54 eA, 4.6 D = 0.96 eA, 8.6 D = 1.79 eA; amorphous mean+2 sigma = 4.6+5.0 = 9.6 D = 2.0 eA. Paper: 3-4 eA = 14.4-19.2 D (1.7-2.2x the 8.6 D threshold); search range 1-10 eA = 4.8-48 D."
+  },
+  {
+   "issue_id": "U2",
+   "assessment": "valid_overstated",
+   "severity": "Major",
+   "reason": "The lever arms are not a simple linear fit of epsilon vs gate voltage: Ref. [15] gets them from one 12-parameter chi-square fit of ln(G10/G01) with a TLF heating model (T_TLF=(T_MC^4+kappa*V_DAQ)^(1/4), beta fixed at 3, kappa differing ~20x between datasets) and per-dataset bias offsets, and [15] itself says heating prevents accurate gate sensitivities and triangulation; the paper mentions none of this and uses the 95% intervals as hard cuts for a 1 nm-wide region. Overstated only in that kappa and the tuning offsets are free parameters in that fit, so their statistical spread is at least partly inside the quoted intervals; the structural temperature-model uncertainty is not.",
+   "evidence": "Paper p.3 (detailed-balance paragraph, lever-arm values) and Appendix B p.7; Ref. [15] arXiv:2401.14541v2 Sec. VIII A-C, Conclusion, Supplement 'TLF bias energy' and Table I",
+   "checked_figure": false,
+   "recomputed": "Table I of [15]: lambda_P -5.6 [-6.0,-5.0] -> +0.6/-0.4; lambda_T2 1.33 [1.15,1.60] -> +0.27/-0.18; lambda_T1 0.24 [-0.36,1.09] -> +0.85/-0.60; lambda_S -0.03 [-0.46,0.72] -> +0.75/-0.43; lambda_SS 0.005 [-0.047,0.053] -> +0.048/-0.052; these match the paper's quoted values. kappa: 0.0041, 0.011, 0.08 K^4/V (ratio ~20)."
+  },
+  {
+   "issue_id": "U3",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "alpha_P = 0.053 eV/V is given with no citation, no uncertainty and no entry in Appendix B, although it converts the measured shift into the Delta-mu that the simulation is matched to; Ref. [15] describes the calibration method (500 mK Coulomb-peak fit) but its text does not state this value, and it gives the shift only as 'approximately 200 uV'. The effect is a linear scale error on one constraint, so the host-material conclusion survives.",
+   "evidence": "Paper p.3 ('alpha_p was experimentally determined to be 0.053 eV/V'); Appendix B p.7; Ref. [15] Sec. II and Supplement 'Lever arm and electron temperature measurements' (no numerical alpha found by text search)",
+   "checked_figure": false,
+   "recomputed": "Delta-mu = 0.053 eV/V x 200 uV = 10.6 ueV; a 10% error in alpha_P shifts this by about 1.1 ueV."
+  },
+  {
+   "issue_id": "U4",
+   "assessment": "partly_valid",
+   "severity": "Minor",
+   "reason": "Correct that all five lever arms come from one joint chi-square fit in [15] (shared t_c, kappa, offsets) and that the T1, S and SS2 intervals include zero, so 'independent' is loose in the statistical sense. Wrong that the zero-consistent ones add little: in Fig. 8 adding S and SS2 cuts the surviving vertical dipoles from 3-9 eA (Sensor+P+T2+T1) to 3-4 eA, so they are distinct and effective constraints.",
+   "evidence": "Introduction p.2; lever-arm list p.3; Fig. 8 p.9 (rows 6 and 8); Ref. [15] Table I",
+   "checked_figure": true,
+   "recomputed": "Intervals containing 0: T1 [-0.36, 1.09], S [-0.46, 0.72], SS2 [-0.047, 0.053] ueV/mV; P and T2 exclude 0."
+  },
+  {
+   "issue_id": "U5",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "Fig. 7(a),(c),(d) show the three horizontal synthetic TLFs are confined only to regions of order 100 nm laterally and tens of nm in depth, spanning several layers and admitting every dipole value 1-10 eA, even with the tightened 20 uV / 0.1 ueV/mV uncertainties; 'applicability across orientations' rests on five examples and is too strong. The paper does state the caveat itself (same sentence of the Conclusion, Appendix D), so this is wording rather than a hidden flaw.",
+   "evidence": "Conclusion p.5; Results p.4; Appendix D and Fig. 7 p.8",
+   "checked_figure": true,
+   "recomputed": null
+  },
+  {
+   "issue_id": "U6",
+   "assessment": "valid",
+   "severity": "Minor",
+   "reason": "The inputs need only standard rf charge sensing, but they come from one resolvable TLF in one device, with datasets taken months apart and a 12-parameter model fit; [15] says the heating effect 'complicates this procedure', that the gate response is measured 'qualitatively', and that mitigating heating 'may enable a more accurate measurement of gate voltage sensitivities and the possibility of triangulating TLF locations'. 'Readily accessible' is an overstatement of wording, not a flaw in the result.",
+   "evidence": "Conclusion pp.4-5; Ref. [15] arXiv:2401.14541v2 Sec. on gate-voltage dependence (Fig. 6 discussion), Conclusion, Supplement fit description",
+   "checked_figure": false,
+   "recomputed": null
+  },
+  {
+   "issue_id": "U7",
+   "assessment": "valid",
+   "severity": "Major",
+   "reason": "A trap exchanging an electron with the gate at depth h is electrostatically a vertical dipole e*h at the gate, and the paper's own result (vertical 3-4 eA in the oxide gives 200 uV; Fig. 6(a) shows the shift is flat across the oxide) then implies about 50-70 uV for h=0.1 nm and 0.5-0.7 mV for h=1 nm, not the 2.42-2.46 mV and 2.6-3.1 mV of Fig. 5(a),(b). The two near-gate maps also differ by only ~15% where the potential near a metal should scale linearly with h (factor 10), pointing to an unresolved mesh or model problem; a trap ~0.3-0.4 nm below the gate would reproduce 200 uV, so the stated exclusion does not follow.",
+   "evidence": "Appendix A and Fig. 5 p.7 (colour bars read at higher zoom); Fig. 6(a) p.7; Introduction p.2; Results p.4. Ref. [16] not checked.",
+   "checked_figure": true,
+   "recomputed": "Own-numbers scaling: 200 uV x (1 eA / 3-4 eA) = 50-67 uV for h=0.1 nm; 200 uV x (10/3-4) = 500-667 uV for h=1 nm. Cross-check with Fig. 6(a): ~40 ueV / 0.053 eV/V = 755 uV for the plotted dipole (lever arm -25 ueV/mV vs measured -5.6 implies it is ~10 eA). Image-dipole estimate: p=2eh, R~67 nm, eps~12: 1.44 eV nm x 0.2 nm /(12 x 67^2 nm^2) = 5.3 ueV -> 101 uV for h=0.1 nm, 1.0 mV for h=1 nm. Fig. 5 ratio (a)/(b) = 2440/2850 = 0.86 versus expected ~0.1."
+  }
+ ],
+ "overall": "The set is reliable: every issue points at something real in the paper, and the factual claims about Refs. [15] and [18] check out against those sources; only U4 is partly wrong (the zero-consistent lever arms do the decisive pruning in Fig. 8) and U2 slightly overstates what the [15] intervals omit. The two that matter are U7, where the near-gate charge-trap shifts in Fig. 5 are inconsistent with the paper's own dipole numbers so the trap exclusion does not stand as argued, and U2, where the lever arms come from a heating-model-dependent fit that [15] itself regards as not yet accurate enough for triangulation. The rest (U1, U3, U5, U6) are fair but minor points of missing uncertainty, citation support and wording."
+}

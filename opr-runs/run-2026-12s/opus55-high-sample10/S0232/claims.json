@@ -1,0 +1,733 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Measurements were collected at a constant temperature of 310 K within the thermal equilibrium triangular lattice skyrmion phase of a disordered Co8 Zn8 Mn4 bulk sample.",
+      "location": "Results, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "310 K and 0.015–0.035 T lie inside the skyrmion window reported in [55]."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Tomographic multi-projection small angle neutron scattering (SANS) measurements were performed on GP-SANS at the High Flux Isotope Reactor at Oak Ridge National Laboratory [52, 53] for a wavelength of 8 Å.",
+      "location": "Results, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3 (\"8 Å\")",
+        "paper: Supp. p. 11 (\"10 Å\")"
+      ],
+      "summary": "The main text gives 8 Å and the supplement 10 Å for the same measurements."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Rotation and tilt tomography angles spanned ±10◦ and ±5◦ in one degree increments, respectively.",
+      "location": "Supplementary, p. 11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Acquisition parameter stated consistently; its implications are treated in B-01."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "From this, dx was calculated according to dx = 2π/(dqN ), yielding 14.8 nm. … Together, this yielded a reconstruction volume of 1.9 µm x 1.9 µm x 7.6 µm.",
+      "location": "Supplementary, p. 13",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The voxel size and volume follow from the stated inputs."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The selected values of h were chosen such that the average magnetization, ⟨mz ⟩, computed from the reconstruction matched those estimated from DC susceptibility measurements in [4].",
+      "location": "Supplementary, p. 13",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supp. p. 13",
+        "C-001"
+      ],
+      "summary": "The ⟨mz⟩ matching is asserted; no per-state values of h or ⟨mz⟩ are given."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "True uninhibited three-dimensional access to bulk skyrmion systems was only recently achieved via a small angle neutron scattering tomography technique presented in [21, 51].",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Supp. p. 11 (±10°, ±5°, q0)",
+        "paper: Supp. p. 13 (N, dq, volume)"
+      ],
+      "summary": "The method's own source describes non-unique, representative reconstructions, not direct 3D access to the sample."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "This procedure preserved the magnetic field orientation across tomographic rotations, thus ensuring a static internal magnetic configuration throughout the measurement sequence.",
+      "location": "Supplementary, p. 11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supp. p. 11",
+        "paper: Supp. Fig. 1"
+      ],
+      "summary": "Field orientation was fixed relative to the sample; that the state stayed static is not checked."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Here, we report the first experimental visualization of three-dimensional topological Q = 0 skyrmion structures using neutron scattering tomography techniques across the equilibrium phase of a Co8 Zn8 Mn4 sample.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-01"
+      ],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2 caption (72 nm height)",
+        "paper: Supp. pp. 11, 13",
+        "C-001"
+      ],
+      "summary": "Reconstructions contain Q = 0 textures, but non-uniqueness and depth resolution leave their presence in the sample unshown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Disordered skyrmion states reveal metastable skyrmioniums and composite topological objects novel to bulk systems.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01",
+        "E-02"
+      ],
+      "depends_on": [
+        "C-01",
+        "C-03",
+        "F-03"
+      ],
+      "basis": [
+        "paper: Figs. 2–3",
+        "paper: p. 5 (simulation statement without figure)",
+        "C-001"
+      ],
+      "summary": "Holds only as a statement about one reconstruction; metastability and bulk novelty are not shown."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "skyrmioniums manifest in three dimensions as double-core cylindrical mz = −0.5 contours (Fig. 2a), where inner and outer contours represent opposite topological charge skyrmions separated by a distance equal to the characteristic skyrmion diameter for the system—approximately 140 nm",
+      "location": "Results, p. 3; Fig. 2a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "The reconstructed object has the stated geometry and the 140 nm scale matches q0."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The topological charge is calculated from slice b) as 0.006.",
+      "location": "Fig. 2 caption, p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "Q ≈ 0 is consistent with the closed doughnut texture shown; region and method unstated."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Symmetric double-peak structures characterize the transition between opposite in-plane spin rotations when traversing the boundary between inner and outer skyrmions with opposite topological charge.",
+      "location": "Fig. 2 caption, p. 3; text p. 3–4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "The plotted profile shows roughly symmetric double peaks; units and generality are not given."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Free energy slices along the horizontal diameter of the skyrmionium, depicted in (Fig. 2c), show the entire width of the skyrmionium to be roughly two times that of a typical skyrmion for the system.",
+      "location": "Results, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [],
+      "summary": "Width ≈ 285–300 nm against 140 nm, a factor ≈ 2."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The skyrmion-skyrmionium transition is revealed to occur via the merging of 4 separate skyrmions; two sets of skyrmions first merge to form a pair of elongated skyrmions, which subsequently merge into the concentric circular shape assumed by a skyrmionium.",
+      "location": "Results, p. 4; Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-01"
+      ],
+      "depends_on": [
+        "B-01",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b–g (no depth values)",
+        "paper: Supp. p. 11",
+        "C-001"
+      ],
+      "summary": "The reconstruction shows this connectivity; its depth scale is unresolved and its recurrence unshown."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Black boxes highlight anti-vortex locations that develop polarity at merging and separation points, transforming into meron bundles with opposite vorticity, so-called bimerons [57]. These bimeron locations correspond to coupled MP-AMP locations in a).",
+      "location": "Results, p. 4; Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [],
+      "summary": "The figure shows defects located at the boxed antivortex points."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Composite topological states comprised of bound merons with opposite Q are observed in the disordered 0.025 T reconstructions (Supplementary Fig. 2).",
+      "location": "Supplementary, p. 14",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Supp. Fig. 2",
+        "paper: Supp. p. 14"
+      ],
+      "summary": "The texture is shown; the opposite-Q meron assignment is not computed."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Values of Q can vary arbitrarily and continuously above and below zero, spanning smoothly varying vortex-like spin configurations",
+      "location": "Introduction, p. 1–2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1) and the sentence before it, p. 1"
+      ],
+      "summary": "True for finite-region integrals, not for Q over a closed surface as Eq. (1) defines it."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Universal to these reconstructions is the presence of vortex-antivortex structures within the skyrmion phase envelope, irrespective of field or disorder (see Supplementary Fig. 3 for additional field-dependent reconstructions).",
+      "location": "Results, p. 5; Fig. 5; Supp. Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Shown in all reconstructions, and required by the index theorem for any skyrmion lattice."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "More notably, ordered states with higher topological charge saturation (Fig. 5b)—those which more closely resemble ideal triangular skyrmion lattice arrangements— tend to manifest vortex-antivortex structures with vanishing topological charge.",
+      "location": "Results, p. 5; Table I; Supp. Table I",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-04"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Table I",
+        "paper: Supp. Table I (column d)",
+        "paper: Fig. 5b"
+      ],
+      "summary": "Consistent with the selected regions and with lattice geometry, but rests on four hand-picked regions in one slice without uncertainty."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "As a result, we note an inverse relationship between the total topological charge of the skyrmion state and the topological charge of the vortex structures within the state.",
+      "location": "Supplementary, p. 15",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Supp. p. 15",
+        "paper: Supp. Table I"
+      ],
+      "summary": "The total topological charge of the states is never reported, so the stated relation has no data."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Here, a randomly varying exchange field was incorporated to mimic the site disorder present in the sample, in addition to other skyrmion stabilizing interactions such as bulk-type DMI, cubic anisotropy, and Zeeman terms.",
+      "location": "Results, p. 4–5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5",
+        "paper: Supp. Fig. 1 caption and parameter box"
+      ],
+      "summary": "The supplement's model omits cubic anisotropy and gives no disorder amplitude."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Monte Carlo simulations of the disordered skyrmion state revealed skyrmionium structures with similar transitions occurring through vortices with fractional topological charges (Fig. 4).",
+      "location": "Results, p. 4; Fig. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "E-03"
+      ],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Supp. Fig. 1 parameter box",
+        "C-001"
+      ],
+      "summary": "A skyrmionium-like structure appears in a generic simulation, not one matched to the material; fractional Q is not computed."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Field-induced perturbations, through in-plane ordering processes, were shown to eliminate the structures, suggesting the existence of the skyrmion bundles to be metastable in nature, consistent with experimental observations.",
+      "location": "Results, p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: p. 5 (no figure)",
+        "C-004"
+      ],
+      "summary": "The simulated elimination of the structures is stated but not shown."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Transitions between Q = 1 skyrmions and Q = 0 skyrmion bundles are observed to occur via the transformation of preexisting antivortex structures into bimerons bounded in height through coupled MP/AMP pairs at merging/separation points.",
+      "location": "Discussion, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-07"
+      ],
+      "depends_on": [
+        "C-07",
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. 3a (five defects)",
+        "paper: p. 5",
+        "paper: Fig. 3 caption (no per-slice Q)"
+      ],
+      "summary": "A 4 → 0 change in Q needs net monopole charge, which coupled MP–AMP pairs do not carry; no bookkeeping is shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Vortex-antivortex lattices mediate changes in topology, with unprecedented transition pathways via a coupling of merons and monopoles.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-02",
+        "F-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-02",
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Table I",
+        "paper: Supp. Table I",
+        "C-006",
+        "C-001"
+      ],
+      "summary": "Static reconstructions show co-location, and geometry requires vortices; mediation is not shown."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "These observations suggest the presence of vortices within skyrmion lattice is not simply benign, but rather actively influences the topological dynamics of skyrmion systems, exchanging their topology with skyrmions to facilitate field-induced transitions through merons and monopoles.",
+      "location": "Results, p. 4–5",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-02",
+        "D-03"
+      ],
+      "depends_on": [
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Table I",
+        "paper: Supp. Fig. 3e",
+        "paper: Supp. p. 15"
+      ],
+      "summary": "A dynamical role is inferred from single static reconstructions and hand-picked regional charges."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Ultimately, the vortex cores provide regions of elevated exchange energy and strong magnetization curvature/spin distortion which effectively lower the nucleation energy barriers of singular three-dimensional defects, such as Bloch points, monopoles, and merons.",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-04"
+      ],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "An energetic mechanism stated without calculation or citation."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "the unique observation of exotic Q = 0 skyrmion bundles within the disordered 0.025 T skyrmion state highlights the metastable nature of these objects, wherein annihilation occurs upon perturbations in field direction and magnitude.",
+      "location": "Discussion, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-02"
+      ],
+      "depends_on": [
+        "C-02",
+        "E-02"
+      ],
+      "basis": [
+        "paper: p. 6",
+        "paper: p. 5",
+        "C-004"
+      ],
+      "summary": "Presence/absence in two single reconstructions is consistent with metastability but does not show annihilation."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "We suggest the pervasive nature of vortices within the skyrmion phase and notable presence of Q = 0 skyrmion structures, such as skyrmioniums, may be rooted in a combination of nucleation processes and internal disorder within the system.",
+      "location": "Discussion, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: p. 5 (\"irrespective of field or disorder\")",
+        "paper: Fig. 5b",
+        "C-005"
+      ],
+      "summary": "A hypothesis; for vortices it conflicts with their presence in ordered states, which geometry requires."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "it is possible that our observed composite vortex and skyrmion structures provide evidence of skyrmion nucleation processes through intermediate states of horizontal tubes within our sample.",
+      "location": "Discussion, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 6"
+      ],
+      "summary": "No horizontal tubes are shown; the link rests on visual similarity to simulations."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "The experimental reconstructions presented here serve as the first three-dimensional visualizations of exotic Q = 0 bound skyrmion structures",
+      "location": "Discussion, p. 5; Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Figs. 2–3",
+        "C-007",
+        "C-004",
+        "C-001"
+      ],
+      "summary": "Priority holds only for bulk SANS reconstructions; their fidelity to the sample is unshown (C-01)."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "structures which have not yet been observed in three dimensions, nor simulated for bulk systems.",
+      "location": "Results, p. 3",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6 (sentence on [43])",
+        "paper: p. 5 (sentence on [65, 66])",
+        "C-003"
+      ],
+      "summary": "The paper itself cites bulk-system simulations of skyrmioniums ([43], [65])."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "Finally, disorder has been shown to act as a tunable control parameter which stabilizes diverse topological structures and drives meron and monopole dynamics in three dimensions.",
+      "location": "Discussion, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "F-04",
+        "C-01"
+      ],
+      "depends_on": [
+        "D-02",
+        "F-04"
+      ],
+      "basis": [
+        "paper: p. 3 (ordered and disordered states at 0.025 T",
+        "paper: single sample)",
+        "paper: p. 6 (disordered-to-ordered transition at 0.025 T)",
+        "paper: Supp. Fig. 1 (no disorder amplitude)"
+      ],
+      "summary": "Lattice order was varied at one field, one reconstruction per state; tunability and driven dynamics are not shown, and site disorder was never varied."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "The present realization of bulk Q = 0 quasiparticles and meron-mediated dynamics paves the way for higher-dimensional spintronic frameworks through multi-bit encoding architectures, unidirectional transport schemes, and monopole-mediated controls.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "C-01",
+        "F-02"
+      ],
+      "depends_on": [
+        "C-01",
+        "F-02"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: pp. 6–7"
+      ],
+      "summary": "An application outlook with no supporting result; its premises are only partly established."
+    }
+  ]
+}
