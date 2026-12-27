@@ -110,11 +110,11 @@
 
 **Standard practice.** Direct magnetoelectric measurement.
 
-**Strongest reading.** No coupling between field and polarisation is shown.
+**Strongest reading.** No coupling between field and polarisation is shown. The paper says so itself (p. 5: the measurements "do not directly establish the microscopic magnetoelectric coupling"; p. 4: the transport picture needs no field-induced change of the states), so the Conclusion clause is loose wording; its conclusions stand without it.
 
 - **Headline:** no
 - **Verdict:** Unsupported
-- **Severity:** Major
+- **Severity:** Minor
 - **Confidence:** High
 - **Basis:** paper: pp. 4–5
 - **Would settle it:** Polarisation or coercive field as a function of B.

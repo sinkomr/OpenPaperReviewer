@@ -67,7 +67,7 @@
 
 **Standard practice.** State how the axis was determined, with polarised Raman data.
 
-**Strongest reading.** Current was along one in-plane axis, identified by flake shape.
+**Strongest reading.** Current was along one in-plane axis, identified by flake shape. That current ran along a is not itself checkable (no axis identification is shown); the verdict rests on the sliding direction.
 
 - **Headline:** no
 - **Verdict:** Contradicted

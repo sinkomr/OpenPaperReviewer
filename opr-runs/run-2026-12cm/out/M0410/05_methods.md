@@ -58,9 +58,9 @@ Calculation, using one gate voltage as representative and assuming the Fig. 1d a
 | D1 | −5, −9, −12, −19, −21, +7, +39, +63, +74, +15, +8 at Vg = −6 … 4 V |
 | D2 | +17, +39, +42, +72, +90, +72, +67 at Vg = −4 … 8 V |
 | D3 | within −2.3 to +4.2 at all Vg (∆R 161–234 Ω) |
-| D4 | −6, −35, +21, +94, +198, −6 at Vg = −6 … 4 V |
+| D4 | −6, −35, +21, +94, +197, −6 at Vg = −6 … 4 V |
 
-Calculation; fit uncertainties cannot be propagated without the covariance. D1's +74 Ω at 2 V agrees with the loops of Fig. 2a (about +75 Ω), which checks the digitisation.
+Calculation; fit uncertainties cannot be propagated without the covariance. D3's zero-field loop is under 1 Ω wide (Fig. 1d), so differences of a few ohms are the size its area growth needs; they are neither shown nor excluded. D1's +74 Ω at 2 V agrees with the loops of Fig. 2a (about +75 Ω), which checks the digitisation.
 
 **Claims affected.** C-01 to C-05.
 

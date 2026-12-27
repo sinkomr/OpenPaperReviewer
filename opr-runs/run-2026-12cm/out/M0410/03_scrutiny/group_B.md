@@ -25,7 +25,7 @@
 
 **Claim (verbatim).** "while an in-plane field yields a negligible response." (Abstract)
 
-**Internal evidence.** Only B ∥ I was measured (p. 2), for D1–D3. D1 area stays at 55–67 VΩ; inset |MS| stays below 0.16 for D1 and D2. D3 reaches about 0.50 at 8 T, against 1.24 out of plane at the same field, and 0.12 at 12 T.
+**Internal evidence.** Only B ∥ I was measured, as the Methods state (p. 2), for D1–D3. D1 area stays at 55–67 VΩ; inset |MS| stays below 0.17 for D1 and D2. D3 is below 0.25 at every field except one point of about 0.49 at 8 T (1.24 out of plane there); at 12 T it is 0.10.
 
 **Literature.** In bulk WTe2 with current along a, a field in the plane but along b, across the current, still gives a large magnetoresistance (320% at 9 T and 10 K) [C-006]. A field along the current is the orientation where orbital magnetoresistance is expected to be weakest.
 
@@ -33,7 +33,7 @@
 
 **Standard practice.** Measure B ∥ b (in plane, across I) (P-14).
 
-**Strongest reading.** A field parallel to the current changes the loop area little in D1 and D2 and much less than a perpendicular field in D3.
+**Strongest reading.** A field parallel to the current changes the loop area little in D1–D3, far less than a perpendicular field. The abstract and Discussion (p. 5, "predominantly under out-of-plane magnetic fields") speak of in-plane fields generally.
 
 - **Headline:** yes
 - **Verdict:** Partially Supported
