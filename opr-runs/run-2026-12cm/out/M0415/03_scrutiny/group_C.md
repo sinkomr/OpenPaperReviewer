@@ -26,7 +26,7 @@
 
 **Claim (verbatim).** "reveals an exceptionally high local Sc concentration exceeding 55% within the triangular domains, compared with approximately 16% in the surrounding alloy matrix" (p. 13, Fig. S4)
 
-**Internal evidence.** 3.3e10 cm^-2 triangles of side 40 nm cover 0.23 of the area (sqrt(3)/4 s^2 = 6.9e-12 cm^2). If domains span the barrier, the mean is 0.23 x 55 + 0.77 x 16 = 25 % Sc, against 14 % measured in cross-section and a 14-16 % profile. Agreement needs domains much thinner than the barrier or a matrix well below 16 %.
+**Internal evidence.** 3.3e10 cm^-2 triangles of side 40 nm cover 0.23 of the area (0.26 using the Fig. 4c size distribution; overlaps would lower it). If domains span the barrier, the mean is 0.23 x 55 + 0.77 x 16 = 25 % Sc, against 14 % measured in cross-section and a 14-16 % profile. Agreement needs domains much thinner than the barrier or a matrix well below 16 %.
 
 **Literature.** [43] states that through-thickness averaging must be corrected [C-002].
 
@@ -91,7 +91,7 @@
 
 **Claim (verbatim).** "The apparent absence of pronounced Sc inhomogeneity in cross-sectional STEM-EDS maps (Figs. 1d–f) arises from differing observation geometries." (p. 13)
 
-**Internal evidence.** Dilution of local contrast is correct in principle. The cross-section maps are about 20 nm wide, smaller than one 40 nm domain. The sentence cites 'Fig. 1c' for a side-length statistic that is in Fig. 4c.
+**Internal evidence.** Dilution of local contrast is correct in principle. The cross-section maps are about 25 nm wide, smaller than one 40 nm domain. The sentence cites 'Fig. 1c' for a side-length statistic that is in Fig. 4c.
 
 **Literature.** Not needed.
 
@@ -107,7 +107,7 @@
 - **Confidence:** Medium
 - **Basis:** paper: Figs. 1d-f, p. 13
 - **Would settle it:** A wide-field cross-section map along a domain edge direction.
-- **Summary:** Projection dilutes contrast, but it cannot hide the change in mean composition that the stated coverage implies, and the 20 nm field may simply miss domains.
+- **Summary:** Projection dilutes contrast, but it cannot hide the change in mean composition that the stated coverage implies, and the 25 nm field may simply miss domains.
 
 ### C-06: Fringes from Sc segregation
 

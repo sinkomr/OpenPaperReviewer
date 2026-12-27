@@ -15,7 +15,7 @@ The listing abstract writes the numbers as 2.8E10, 4.4E8 cm^-2; otherwise it mat
 
 ## 3. Figures and tables
 
-- Fig. 1 (p. 8): (a) stack: 4H-SiC / 160 nm AlN / 640 nm GaN / 2 nm AlN / 1.5 nm GaN / 10 nm barrier / 2 nm GaN; (b) STEM; (c) EDS depth profile: in the barrier Sc about 9 to 18 %, Al about 54 to 65 %, Ga about 22 to 33 % (read from plot, ±3 %); (d-f) cross-section maps, about 20 nm wide; (g) XRD of a calibration film and a GaN-on-sapphire template; (h) SEM; (i) AFM, RMS 0.43 nm.
+- Fig. 1 (p. 8): (a) stack: 4H-SiC / 160 nm AlN / 640 nm GaN / 2 nm AlN / 1.5 nm GaN / 10 nm barrier / 2 nm GaN; (b) STEM; (c) EDS depth profile: in the barrier Sc about 9 to 18 %, Al about 54 to 65 %, Ga about 22 to 33 % (read from plot, ±3 %); (d-f) cross-section maps, about 25 nm wide; (g) XRD of a calibration film and a GaN-on-sapphire template; (h) SEM; (i) AFM, RMS 0.43 nm.
 - Fig. 2 (p. 10): Sample A. mu 922 (298 K), about 1800 (10 K); AD line about 2.2e3, IR 2.0e4, DIS about 3.9e4; n about 2.4e13 cm^-2.
 - Table I (p. 10): A: 298 K 283 ohm/sq, 922, 2.39e13; 10 K 143, 1800, 2.40e13. B: 298 K 176.6, 1290, 2.75e13; 10 K 33.0, 11995, 1.60e13.
 - Fig. 3 (p. 12): Sample A plan view. (a,b) TEM, 50 nm bar; (c,d) Al and Sc maps, 80 nm bar; (e,f) overlays; (g-l) second region; (m) HAADF; (n) Sc map; (o,p) GPA R_xx, R_yy, scale ±0.1; (q-t) four edge-dislocation cores. Caption: (a,b) two-beam TEM, (g,h) STEM; text calls (g,h) TEM.
@@ -52,7 +52,7 @@ Not supplied and not in the arXiv files. Referred to: Section S2 (transport mode
 | 3 | Triangular Sc-rich nanodomains form (C-01) | Abstract, Fig. 3 | 2 |
 | 4 | GPA/two-beam: domains correlate with dislocation strain (D-01) | p. 5, 14 | 2 |
 | 5 | Dislocation strain drives Sc diffusion into domains (D-03) | Abstract | 3 |
-| 6 | TDD 2.8e10 vs 4.4e8 (A-05) | Abstract, Table II | 1 |
+| 6 | TDD 2.8e10 vs 4.4e8 (premise of E-02; Table II values in A-05, not a headline claim) | Abstract, Table II | 1 |
 | 7 | Domain density falls by more than 100x (E-02) | Abstract, Table II | 2 |
 | 8 | LT mobility 1800 (B-01) and 11995 (E-06) | Abstract, Table I | 2 |
 | 9 | Coordinated reduction establishes the mechanism (E-10) | Conclusion | 3 |

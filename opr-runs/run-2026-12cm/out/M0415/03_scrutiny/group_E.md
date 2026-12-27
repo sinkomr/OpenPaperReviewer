@@ -4,7 +4,7 @@
 
 **Claim (verbatim).** "we prepared an identical ScAlN/GaN heterostructure on a low-TDD GaN template (denoted Sample B)" (p. 15)
 
-**Internal evidence.** A: 4H-SiC, 160 nm AlN, 640 nm GaN. B: a low-TDD GaN template with a 4 um GaN buffer (p. 18). No composition, thickness, interface or roughness data for B are given.
+**Internal evidence.** A: 4H-SiC, 160 nm AlN, 640 nm GaN. B: a low-TDD GaN template with a 4 um GaN buffer (p. 18); the Methods give 4H-SiC substrates generally. No composition, thickness, interface or roughness data for B are given.
 
 **Literature.** Not needed.
 
@@ -26,7 +26,7 @@
 
 **Claim (verbatim).** "Reducing the threading dislocation density from 2.8× 1010 to 4.4×108 cm-2 suppresses areal density of nanodomains by more than two orders of magnitude." (Abstract)
 
-**Internal evidence.** Table II ratio 3.30e10/2.84e8 = 116. But Fig. 5 shows 1 and 2 domains in two fields about 280 nm wide: 3/(1.6e-9 cm^2) = 1.9e9, a ratio near 17. Fig. 4c bars for B give 7.1e7, a ratio near 460. A count of one has a 95 % Poisson interval of about 0.03-5.6.
+**Internal evidence.** Table II ratio 3.30e10/2.84e8 = 116. One triangle in 4-5 fields about 280 nm wide gives 2.5-3.2e8, so the B value evidently rests on a single count (95 % Poisson interval 0.03-5.6, ratio from about 20 upward). Fig. 4c bars for B instead sum to 7.0e7 (ratio about 470). Fig. 5 also shows two further triangles in a two-beam TEM field.
 
 **Literature.** Not needed.
 
@@ -48,23 +48,23 @@
 
 **Claim (verbatim).** "Across four to five matched-magnification fields of view, only one triangular domain was found" (p. 17)
 
-**Internal evidence.** Fig. 5f has one triangle and Fig. 5l two others. p. 17 also says 'Inspection of dozens of nanodomains' in Sample B. Fig. 4c (B) has bars in the ratio about 2:2:8:6:3:2 (at least 23 entries) summing to 7.1e7 cm^-2, not 2.84e8.
+**Internal evidence.** Fig. 5c-f (STEM) shows one triangle; the two in Fig. 5i-l come from two-beam TEM, which the text treats separately. One in 4-5 fields of about 280 nm matches Table II (2.84e8). But Fig. 4c (B) has bars in the ratio 2:2:8:6:3:2 (at least 23 entries) summing to 7.0e7 cm^-2, and p. 17 cites "dozens of nanodomains" inspected.
 
 **Literature.** Not needed.
 
-**Alternatives.** Fig. 5 fields may come from different surveys; the paper does not say so.
+**Alternatives.** The histogram and the "dozens" may come from a larger survey; the paper does not say so.
 
 **Standard practice.** -
 
-**Strongest reading.** The number of B domains is not consistently reported.
+**Strongest reading.** One triangle was found in the STEM survey described; how many B domains were measured overall, and over what area, is not reported.
 
 - **Headline:** no
-- **Verdict:** Contradicted
+- **Verdict:** Partially Supported
 - **Severity:** Major
-- **Confidence:** High
-- **Basis:** paper: Fig. 5e,f,k,l; Fig. 4c; Table II
+- **Confidence:** Medium
+- **Basis:** paper: Fig. 5, Fig. 4c, Table II, p. 17
 - **Would settle it:** The raw counts with field areas.
-- **Summary:** Fig. 5 itself shows three domains, the text also cites dozens inspected, and the histogram does not sum to the tabulated density.
+- **Summary:** The one-in-4-5-fields count matches Table II, but the histogram and "dozens" inspected imply a different, unreported survey.
 
 ### E-04: Same size and Sc contrast
 
@@ -138,7 +138,7 @@
 
 **Internal evidence.** n falls from 2.75e13 to 1.60e13, unlike Sample A. Assigning it to the buffer is not tested. The 10 K density is 0.67 of A's, though the stacks are called identical.
 
-**Literature.** Regrowth-interface channels on GaN templates are a known possibility (not checked against a source in this run).
+**Literature.** Regrowth-interface channels on GaN templates are a possibility (reviewer background, unverified).
 
 **Alternatives.** A degenerate regrowth-interface channel that survives to 2 K and contributes to the 11,995 value; barrier differences lowering n.
 
@@ -156,7 +156,7 @@
 
 ### E-08: Corrected room-temperature mobility
 
-**Claim (verbatim).** "the room- temperature 2DEG mobility is projected to be 1860-2070 cm2·V-1·s-1." (p. 18)
+**Claim (verbatim).** "the room-temperature 2DEG mobility is projected to be 1860-2070 cm2·V-1·s-1." (p. 18)
 
 **Internal evidence.** Inputs R_s = 176.6, mu_H = 1290, n_H = 2.75e13, buffer mu2 = 200-500. With n1 = 1.60e13: n1 mu1 + n2 mu2 = 1/(q R_s) and n1 mu1^2 + n2 mu2^2 = mu_H/(q R_s) give mu1 = 1655 (mu2 = 200) and 1595 (mu2 = 500). Values 1860-2070 require n1 = 0.86-1.25e13, which the paper neither states nor measures.
 
@@ -223,6 +223,6 @@
 
 ## Group E summary
 
-- Verdicts: 1 Supported, 4 Partially Supported, 3 Unsupported, 1 Contradicted, 1 Cannot Evaluate
+- Verdicts: 1 Supported, 5 Partially Supported, 3 Unsupported, 0 Contradicted, 1 Cannot Evaluate
 - Claims that other groups depend on: see registry 'Depends on' lines
 - Registry changes made in this phase: none

@@ -1,6 +1,6 @@
 # Reference [18]: Casamento et al., Appl. Phys. Lett. 121, 192101 (2022)
 
-**Why it is on the reading list.** High priority in Phase 1; a Critical verdict on B-03 and a Major on F-02 rest on it.
+**Why it is on the reading list.** High priority in Phase 1; a Critical verdict on B-03 rests on it; F-02 is checked against it.
 
 ## 1. Record
 
@@ -39,10 +39,10 @@ Supporting quotation (within the rubric's limit): "By introducing an AlN interla
 
 ## 6. Citation verdict
 
-Supports in part: the numbers are correct, but the 50 eV figure is not for a structure like the paper's.
+Supports: the numbers are correct for the structures named. The 50 eV figure is for the no-interlayer sample, so it does not carry over to the paper's stack.
 
 ## 7. Consequence
 
-F-02 Partially Supported; B-03 Unsupported.
+F-02 Supported; B-03 Unsupported.
 
 Citation id in the citations table: C-001

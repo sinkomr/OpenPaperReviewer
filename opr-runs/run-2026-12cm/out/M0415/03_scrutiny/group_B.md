@@ -29,7 +29,7 @@
 
 **Literature.** The dislocation strain-field theory [35] exists for 2DEGs [C-005].
 
-**Alternatives.** Rougher buried interfaces or a shorter Lambda would raise IR scattering.
+**Alternatives.** Rougher buried interfaces or a shorter Lambda would raise IR scattering. With the roughness [18] fitted (about 0.52 nm, 4.1 nm) it found 6980 roughness-limited at 10 K [C-001], still well above 1800, so the exclusion may well hold; the paper does not show it.
 
 **Standard practice.** Parameter sensitivity is needed.
 
@@ -51,7 +51,7 @@
 
 **Literature.** Casamento et al. [18] report that a 2 nm AlN interlayer minimises alloy scattering in AlScN/GaN, leaving interface roughness as the low-temperature limit [C-001].
 
-**Alternatives.** Interface roughness with other parameters; charged impurities or interface charge (not modelled); electrons in the GaN interlayer; a regrowth or template channel; inhomogeneity of any kind.
+**Alternatives.** Interface roughness with other parameters; charged impurities or interface charge (not modelled); carriers in the 1.5 nm GaN interlayer or a mixed AlN layer (Fig. 1c peaks near 80 % Al), neither claimed nor calculated by the paper; a regrowth or template channel; other inhomogeneity.
 
 **Standard practice.** A band diagram and a spacer-thickness series are the usual tests (P-11).
 

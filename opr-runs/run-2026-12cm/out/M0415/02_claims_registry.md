@@ -48,7 +48,7 @@
 - **Location:** p. 16, Table II
 - **Type:** quantity
 - **Tier:** 1, standard XRD estimate
-- **Headline:** yes
+- **Headline:** no
 - **Evidence offered in the paper:** Fig. 4a,b; Table II
 - **References cited for it:** [48]
 - **Supplementary material:** not needed
@@ -317,7 +317,7 @@
 - **Checklist items:** P-11
 
 ### E-08
-- **Text (verbatim):** "the room- temperature 2DEG mobility is projected to be 1860-2070 cm2·V-1·s-1."
+- **Text (verbatim):** "the room-temperature 2DEG mobility is projected to be 1860-2070 cm2·V-1·s-1."
 - **Location:** p. 18
 - **Type:** quantity
 - **Tier:** 2, derived value above the measured one
@@ -352,7 +352,7 @@
 ## Group F: Literature, benchmark and significance
 
 ### F-01
-- **Text (verbatim):** "introducing an ultrathin AlN interlayer increased room- temperature mobility from approximately 300 to 1573 cm2/V·s, by suppressing electron wavefunction penetration into the alloy barrier"
+- **Text (verbatim):** "introducing an ultrathin AlN interlayer increased room-temperature mobility from approximately 300 to 1573 cm2/V·s, by suppressing electron wavefunction penetration into the alloy barrier"
 - **Location:** p. 4
 - **Type:** citation
 - **Tier:** 1, reported result
@@ -385,7 +385,7 @@
 - **Checklist items:** P-8
 
 ### F-04
-- **Text (verbatim):** "analogous to the crystallographically bounded Ga-rich quasi- hexagonal domains reported previously for AlGaN alloys."
+- **Text (verbatim):** "analogous to the crystallographically bounded Ga-rich quasi-hexagonal domains reported previously for AlGaN alloys."
 - **Location:** p. 14
 - **Type:** citation
 - **Tier:** 1, analogy

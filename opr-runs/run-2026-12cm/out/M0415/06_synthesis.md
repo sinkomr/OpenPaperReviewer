@@ -1,7 +1,5 @@
 # Review of "Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Scattering in ScAlN/GaN Heterostructures"
 
-**UNVERIFIED DRAFT. Phase 7 (verification) has not been run. Do not rely on or post this review; see FAILED.txt.**
-
 | | |
 |---|---|
 | Paper | arXiv:2611.33868v1 |
@@ -37,48 +35,42 @@ The paper reports triangular Sc-rich regions in plan-view EDS maps of a ScAlGaN/
 
 #### I-1: Alloy scattering is fitted, not shown (B-03, B-05, F-07)
 
-The AD curve matches the plateau because its potential was chosen to (30 eV, about 15 times a 2 eV band offset). The stack puts 2 nm AlN and 1.5 nm GaN between the channel and the Sc-containing layer. An estimate (m* = 0.3 m0, offset 2 eV, both assumed) gives a probability decay of about 1e-7 across the AlN. Casamento et al. [C-001] report that a 2 nm AlN interlayer minimises alloy scattering in this system. A potential above the band offset says the model does not describe the sample; it does not identify inhomogeneity. The Fermi wavelength, about 5 nm, is far below the 40 nm domain size, so a short-range alloy formula is not the scattering rate of these domains. The estimate would fail if the AlN is discontinuous or if carriers sit in the 1.5 nm GaN layer; a Schrodinger-Poisson calculation and a spacer series would decide this.
+The AD curve matches the plateau because its potential was chosen to (30 eV, about 15 times a 2 eV band offset). The stack puts 2 nm AlN and 1.5 nm GaN between the channel and the Sc-containing layer. An estimate (m* = 0.3 m0, offset 2 eV, both assumed) gives a probability decay of about 1e-7 across the AlN. Casamento et al. [C-001] report that a 2 nm AlN interlayer minimises alloy scattering in this system. A potential above the band offset says the model does not describe the sample; it does not identify inhomogeneity. The Fermi wavelength, about 5 nm, is far below the 40 nm domain size, so a short-range alloy formula is not the scattering rate of these domains. The authors could answer that the AlN is imperfect or that carriers sit in the 1.5 nm GaN layer next to the barrier; the paper claims and calculates neither. A Schrodinger-Poisson calculation and a spacer series would decide this.
 
 #### I-2: The dislocation-to-domain-to-mobility chain is not established (D-01, D-03, E-10, F-06)
 
-The GPA maps (Fig. 3o,p) show point-like cores and no pattern following the triangles; no correlation statistic is given (D-01). No adatom diffusion or growth-front strain is observed or calculated, and Sc clustering has a thermodynamic route that needs no dislocations [C-002] (D-03). The samples differ in template and buffer (E-01), and the third "coordinated" quantity, the alloy potential, is derived from the mobility itself (E-10). The "resolved bottleneck" rests on these, and Sample B's measured room-temperature mobility, 1290, is below the 1573 of [C-001] (F-06).
+The GPA maps (Fig. 3o,p) show point-like cores and no pattern following the triangles; no correlation statistic is given (D-01). No adatom diffusion or growth-front strain is observed or calculated, and Sc clustering has a thermodynamic route that needs no dislocations [C-002] (D-03). The samples differ in template and buffer (E-01), and the third "coordinated" quantity, the alloy potential, is derived from the mobility itself (E-10). The "resolved bottleneck" claim rests on these links and on one unmatched pair of samples (F-06).
 
 ### 3.2 Major
 
-#### I-3: Domain density and counting disagree (E-02, E-03)
+#### I-3: Domain counting for Sample B is not consistent (E-02, E-03)
 
-Table II gives 2.84e8 cm^-2 for B (ratio 116). The Fig. 4c bars sum to 7.1e7 (ratio about 460). The text says one triangle in four to five fields; Fig. 5 shows three in two fields (about 1.9e9 over those fields, ratio about 17); the text also cites dozens of domains in B. A large reduction is visible; the factor is not.
+The Table II density, 2.84e8 cm^-2 (ratio 116), matches the one triangle found in four to five STEM fields, so it rests on a single count (95 % Poisson ratio from about 20 upward). The Fig. 4c bars for B sum to 7.0e7 (ratio about 470) and contain at least 23 entries, and the text cites "dozens" inspected; no larger survey is described. A large reduction is visible; the factor is not established.
 
-#### I-4: Dislocation densities do not follow from the rocking curves (A-05)
-
-The screw ratio from the widths is (443/179)^2 = 6.1; Table II gives 10.2. With GaN lattice parameters the edge values come out 2.3 times lower than tabulated. A large contrast between A and B remains.
-
-#### I-5: Origin, depth and composition of the triangles (C-01, C-02)
+#### I-4: Origin, depth and composition of the triangles (C-01, C-02)
 
 At the stated size and density the triangles cover about 23 % of the area. With 55 % Sc inside and 16 % outside, the barrier average would be about 25 %, against 14 % measured in cross-section. No cross-section shows a domain, the plan-view preparation is not described, and Al is nearly absent inside triangles although an AlN interlayer lies below the barrier. Fig. S4 was not supplied.
 
-#### I-6: Proximity of dislocations to edges is expected by chance (D-02)
+#### I-5: Proximity of dislocations to edges is expected by chance (D-02)
 
-Mean spacing is 60 nm against 40 nm sides; roughly half of triangles would have a dislocation within 10 nm of an edge at random.
+The marked dislocations in Fig. 3m,n do lie near outlines. Mean spacing is 60 nm against 40 nm sides, so about half of triangles would have a dislocation within 10 nm of an edge at random.
 
-#### I-7: Unsupplied or unstated model inputs (B-02, B-04, E-09)
+#### I-6: Unsupplied or unstated model inputs (B-02, B-04, E-09)
 
 Section S2 is missing. Roughness parameters are assumed; the AD expression and inputs are not given.
 
-#### I-8: Sample B is not a matched control and has a second conduction path (E-01, E-07)
+#### I-7: Sample B is not a matched control and may have a second conduction path (E-01, E-07)
 
-Different substrate, template and buffer; density falls from 2.75e13 to 1.60e13 on cooling and no multi-carrier measurement says where the carriers are.
+Different template and buffer, and B is not characterised; density falls from 2.75e13 to 1.60e13 on cooling and no multi-carrier measurement says where the carriers are.
 
-#### I-9: General statement on what governs domain statistics (E-05)
+#### I-8: General statement on what governs domain statistics (E-05)
 
 Two unmatched samples with sparse counting in one cannot show it.
 
-#### I-10: The motivating 50 eV figure (F-02)
-
-It belongs to the source's sample without an AlN interlayer.
-
 ## 4. Minor and cosmetic points
 
+- Tabulated XRD dislocation densities do not follow from the plotted widths: screw ratio 6.1 against 10.2, edge values 2.3 times higher than GaN lattice parameters give. The STEM counts keep the large A-to-B contrast (A-05).
+- The 50 eV figure is quoted correctly but belongs to the source's sample without an AlN interlayer (F-02, Supported).
 - Interdiffusion called negligible although the thin layers carry 15-20 % of the other cation (A-01).
 - Stated composition ranges differ from Fig. 1c (A-02).
 - In-plane lock asserted from a symmetric scan of a different film (A-03).
@@ -92,7 +84,7 @@ It belongs to the source's sample without an AlN interlayer.
 
 ## 6. References
 
-[18] supports the interlayer sentence and only in part the 50 eV sentence. [43] (read as arXiv:2512.19599v1) supports its sentence. [30] (arXiv) supports an AlGaN potential of 1.8 eV. [45] (arXiv) supports A/B step asymmetry, not Sc-domain formation. [44] and [35] were reached only as abstracts. [28], [29], [39]-[42], [53] were read as abstracts only.
+[18] supports the interlayer and 50 eV sentences as written; it reads 50 eV as a model limitation. [43] (read as arXiv:2512.19599v1) supports its sentence. [30] (arXiv) supports an AlGaN potential of 1.8 eV. [45] (arXiv) supports A/B step asymmetry, not Sc-domain formation. [44] and [35] were reached only as abstracts. [28], [29], [39]-[41], [53] were read as abstracts only. The abstract of [42] does not settle the statement it is cited for (unverified).
 
 ## 7. Methods
 
@@ -113,7 +105,6 @@ Then: raw domain counts and areas; a randomised-position test for dislocation an
 | C-01: triangular Sc-rich domains in the barrier | established in part |
 | D-01: correlation with dislocation strain | not established |
 | D-03: strain-driven Sc diffusion | not established |
-| A-05: dislocation densities | established in part |
 | E-02: domain density falls over 100x | established in part |
 | B-01: Sample A mobility | established |
 | E-06: Sample B mobility | established |
@@ -128,7 +119,7 @@ Then: raw domain counts and areas; a randomised-position test for dislocation an
 | A-02 | Barrier composition | 1 | Partially Supported | Minor | Medium |
 | A-03 | In-plane lock | 1 | Unsupported | Minor | Medium |
 | A-04 | Surface quality | 1 | Supported | none | Medium |
-| A-05 | Dislocation densities | 1 | Partially Supported | Major | High |
+| A-05 | Dislocation densities | 1 | Partially Supported | Minor | High |
 | B-01 | Sample A transport | 2 | Supported | none | High |
 | B-02 | IR and DIS excluded | 2 | Cannot Evaluate | Major | Medium |
 | B-03 | Alloy scattering dominates | 2 | Unsupported | Critical | Medium |
@@ -140,14 +131,14 @@ Then: raw domain counts and areas; a randomised-position test for dislocation an
 | C-04 | Coherent wurtzite | 1 | Cannot Evaluate | Minor | Medium |
 | C-05 | Cross-section absence | 2 | Partially Supported | Minor | Medium |
 | C-06 | Fringes from Sc segregation | 2 | Partially Supported | Minor | Medium |
-| D-01 | GPA strain correlation | 2 | Unsupported | Critical | High |
-| D-02 | Dislocations at vertices | 2 | Unsupported | Major | Medium |
+| D-01 | GPA strain correlation | 2 | Unsupported | Critical | Medium |
+| D-02 | Dislocations at vertices | 2 | Partially Supported | Major | Medium |
 | D-03 | Strain-driven diffusion | 3 | Unsupported | Critical | High |
 | D-04 | Facet kinetics | 2 | Partially Supported | Minor | Medium |
 | D-05 | Orientation partitioning | 2 | Cannot Evaluate | Minor | Medium |
 | E-01 | Matched Sample B | 1 | Partially Supported | Major | High |
 | E-02 | Density falls over 100x | 2 | Partially Supported | Major | Medium |
-| E-03 | Value of B density | 2 | Contradicted | Major | High |
+| E-03 | B domain count | 2 | Partially Supported | Major | Medium |
 | E-04 | Same size and Sc contrast | 2 | Partially Supported | Minor | Medium |
 | E-05 | Population governs statistics | 3 | Unsupported | Major | High |
 | E-06 | Sample B mobility | 2 | Supported | none | Medium |
@@ -156,7 +147,7 @@ Then: raw domain counts and areas; a randomised-position test for dislocation an
 | E-09 | 10 eV potential | 2 | Cannot Evaluate | Major | Medium |
 | E-10 | Mechanism established | 3 | Unsupported | Critical | High |
 | F-01 | Interlayer literature | 1 | Supported | none | High |
-| F-02 | 50 eV literature | 1 | Partially Supported | Major | High |
+| F-02 | 50 eV literature | 1 | Supported | none | High |
 | F-03 | Sc clustering literature | 1 | Supported | none | High |
 | F-04 | Ga-rich domain analogy | 1 | Cannot Evaluate | Minor | Medium |
 | F-05 | Benchmark | 2 | Partially Supported | Minor | High |
@@ -177,7 +168,7 @@ Then: raw domain counts and areas; a randomised-position test for dislocation an
 | C-008 | Bellotti et al. 2007 | abstract | confirmed |
 | C-009 | Simon et al. 2006 | abstract | confirmed |
 | C-010 | Cherkashin et al. 2017 | abstract | confirmed |
-| C-011 | Yang 2025 (review) | abstract | confirmed |
+| C-011 | Yang 2025 (review) | abstract | unverified |
 | C-012 | Streicher et al. 2024 | abstract | confirmed |
 | C-013 | Liu et al. 2025 | abstract | confirmed |
 

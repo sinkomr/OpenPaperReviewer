@@ -4,7 +4,7 @@
 
 **Claim (verbatim).** "Further two-beam diffraction-contrast TEM and geometric phase analysis established a strong spatial correlation between these nano-domains and the anisotropic strain fields emanating from threading dislocations" (p. 5, Fig. 3)
 
-**Internal evidence.** Fig. 3o,p show localised lobes at cores and a near-uniform background; no feature follows triangle edges. Marked dislocation 4 lies outside every outlined triangle and core 3 inside one. No coefficient, count or control is given.
+**Internal evidence.** Fig. 3o,p show localised lobes at cores and a near-uniform background; no feature follows triangle edges. The overlays (Fig. 3k) do match diffraction contrast, but that is contrast at the domains, not shown to be the strain field of a dislocation. No coefficient, count or control is given.
 
 **Literature.** Not cited.
 
@@ -17,7 +17,7 @@
 - **Headline:** yes
 - **Verdict:** Unsupported
 - **Severity:** Critical
-- **Confidence:** High
+- **Confidence:** Medium
 - **Basis:** paper: Fig. 3m-p
 - **Would settle it:** Strain and Sc maps cross-correlated over many domains and compared with randomly placed triangles.
 - **Summary:** The strain maps show point-like dislocation cores with no pattern following the triangles, and no correlation is quantified.
@@ -26,7 +26,7 @@
 
 **Claim (verbatim).** "threading dislocations reside in proximity to the triangular vertices and edges" (p. 14, Fig. 3k,l,n)
 
-**Internal evidence.** Mean dislocation spacing 1/sqrt(2.8e10 cm^-2) = 60 nm, compared with 40 nm sides. A band of ±10 nm about a 120 nm perimeter is 2.4e-11 cm^2, containing 0.7 dislocations on average, so roughly half of triangles would have one near an edge by chance (Poisson, 1-exp(-0.7)); more with the STEM density 4.67e10.
+**Internal evidence.** In Fig. 3m,n the four marked dislocations lie within about 10 nm of an outlined vertex or edge, in a field so crowded with outlines that most random points would too. Mean spacing 1/sqrt(2.8e10 cm^-2) = 60 nm against 40 nm sides: a ±10 nm band about a 120 nm perimeter holds 0.7 dislocations on average, so about half of triangles would have one by chance (more with the STEM density).
 
 **Literature.** None.
 
@@ -34,15 +34,15 @@
 
 **Standard practice.** Randomisation test needed.
 
-**Strongest reading.** Some triangles have dislocations nearby.
+**Strongest reading.** The marked dislocations lie close to outlines in the field shown; this does not show an association.
 
 - **Headline:** no
-- **Verdict:** Unsupported
+- **Verdict:** Partially Supported
 - **Severity:** Major
 - **Confidence:** Medium
-- **Basis:** paper: Table II, Fig. 3n
+- **Basis:** paper: Table II, Fig. 3m,n
 - **Would settle it:** Histogram of dislocation-to-edge distance against a randomised map.
-- **Summary:** At these densities proximity is expected by chance and no excess over chance is shown.
+- **Summary:** Dislocations are seen near outlines, but at these densities that is expected by chance and no excess over chance is shown.
 
 ### D-03: Strain-driven diffusion
 
@@ -113,6 +113,6 @@
 
 ## Group D summary
 
-- Verdicts: 0 Supported, 1 Partially Supported, 3 Unsupported, 0 Contradicted, 1 Cannot Evaluate
+- Verdicts: 0 Supported, 2 Partially Supported, 2 Unsupported, 0 Contradicted, 1 Cannot Evaluate
 - Claims that other groups depend on: see registry 'Depends on' lines
 - Registry changes made in this phase: none

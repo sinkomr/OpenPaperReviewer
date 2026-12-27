@@ -99,15 +99,15 @@
 
 **Standard practice.** Formula and uncertainty are needed (P-10).
 
-**Strongest reading.** Sample B has roughly 30-100 times fewer threading dislocations than A, consistent in sign with the STEM counts (4.67e10 vs 2.31e8).
+**Strongest reading.** Sample B has roughly 30-100 times fewer threading dislocations than A. The STEM counts in Table II (4.67e10 vs 2.31e8) show the contrast independently, so correcting the XRD values changes no conclusion.
 
-- **Headline:** yes
+- **Headline:** no
 - **Verdict:** Partially Supported
-- **Severity:** Major
+- **Severity:** Minor
 - **Confidence:** High
 - **Basis:** paper: Fig. 4a,b; Table II; C-007
 - **Would settle it:** The formula, Burgers vectors and widths used, with recalculated densities.
-- **Summary:** A large A-to-B contrast holds, but the tabulated values do not follow from the plotted rocking-curve widths.
+- **Summary:** A large A-to-B contrast holds (also in the STEM counts), but the tabulated XRD values need their formula and a recalculation.
 
 ## Group A summary
 

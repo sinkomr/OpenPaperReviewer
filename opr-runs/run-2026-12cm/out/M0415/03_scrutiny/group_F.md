@@ -2,7 +2,7 @@
 
 ### F-01: Interlayer literature
 
-**Claim (verbatim).** "introducing an ultrathin AlN interlayer increased room- temperature mobility from approximately 300 to 1573 cm2/V·s, by suppressing electron wavefunction penetration into the alloy barrier" (p. 4)
+**Claim (verbatim).** "introducing an ultrathin AlN interlayer increased room-temperature mobility from approximately 300 to 1573 cm2/V·s, by suppressing electron wavefunction penetration into the alloy barrier" (p. 4)
 
 **Internal evidence.** Matches the source.
 
@@ -25,7 +25,7 @@
 
 **Claim (verbatim).** "Casamento et al. found that fitting the experimentally observed low mobility in ScAlN/GaN heterostructures with a conventional alloy-scattering model would require an anomalously large effective scattering potential of approximately 50 eV" (p. 4-5)
 
-**Internal evidence.** The paper's own stack has a 2 nm AlN interlayer.
+**Internal evidence.** Accurate as a report of the source; the preceding sentence on p. 4 gives the source's interlayer result. The paper does not add that the source read 50 eV as a sign of model failure, or that the number is for the no-interlayer sample unlike its own stack (weighed under B-03).
 
 **Literature.** Source: 50 eV for AlScN/GaN with mobility about 300; for AlScN/AlN/GaN alloy scattering is negligible and roughness limits low-temperature mobility; the value points to a model limitation [C-001].
 
@@ -33,15 +33,15 @@
 
 **Standard practice.** -
 
-**Strongest reading.** A 50 eV fit is needed for interlayer-free AlScN/GaN.
+**Strongest reading.** As written.
 
 - **Headline:** no
-- **Verdict:** Partially Supported
-- **Severity:** Major
+- **Verdict:** Supported
+- **Severity:** none
 - **Confidence:** High
 - **Basis:** C-001; paper: Fig. 1a
-- **Would settle it:** Say which structure the number refers to and address the source's interlayer result.
-- **Summary:** The 50 eV applies to the source's sample without an AlN interlayer; with 2 nm AlN, as here, it found alloy scattering suppressed.
+- **Would settle it:** Nothing further needed; stating that the number is for the no-interlayer sample would help readers.
+- **Summary:** The source gives 50 eV for AlScN/GaN without an AlN interlayer, as the sentence says; the relevance to this stack is judged in B-03.
 
 ### F-03: Sc clustering literature
 
@@ -66,7 +66,7 @@
 
 ### F-04: Ga-rich domain analogy
 
-**Claim (verbatim).** "analogous to the crystallographically bounded Ga-rich quasi- hexagonal domains reported previously for AlGaN alloys." (p. 14)
+**Claim (verbatim).** "analogous to the crystallographically bounded Ga-rich quasi-hexagonal domains reported previously for AlGaN alloys." (p. 14)
 
 **Internal evidence.** -
 
@@ -112,7 +112,7 @@
 
 **Claim (verbatim).** "These findings establish dislocation-mediated Sc-rich nanodomains as the dominant source of anomalously strong alloy scattering, resolving the mobility bottleneck for high-performance nitride electronics." (Abstract)
 
-**Internal evidence.** No domain-limited mobility is computed. B's measured 298 K mobility (1290) is below [18] (1573), and its 2DEG density at 10 K is lower than A's.
+**Internal evidence.** No domain-limited mobility is computed. B's measured 298 K Hall mobility (1290) is below [18] (1573), though a parallel-channel correction could bring it to about 1600 (E-08); neither isolates domain scattering.
 
 **Literature.** [C-001].
 
@@ -129,7 +129,7 @@
 - **Blocked by:** E-10
 - **Basis:** paper: Fig. 1a, Table I, Fig. 7; C-001
 - **Would settle it:** A calculated and experimentally isolated domain contribution, and reproduction across several growths.
-- **Summary:** Neither the dominance of domain scattering nor a general removal of the bottleneck is shown; room-temperature Hall mobility of B is 1290, below a cited 1573.
+- **Summary:** Neither the dominance of domain scattering nor a general removal of the bottleneck is shown; the evidence is one unmatched pair of samples and a fitted potential.
 
 ### F-07: New scattering mechanism
 
@@ -156,6 +156,6 @@
 
 ## Group F summary
 
-- Verdicts: 2 Supported, 2 Partially Supported, 2 Unsupported, 0 Contradicted, 1 Cannot Evaluate
+- Verdicts: 3 Supported, 1 Partially Supported, 2 Unsupported, 0 Contradicted, 1 Cannot Evaluate
 - Claims that other groups depend on: see registry 'Depends on' lines
 - Registry changes made in this phase: none
