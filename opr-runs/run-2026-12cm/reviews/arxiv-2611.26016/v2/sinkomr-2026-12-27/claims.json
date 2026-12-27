@@ -1,0 +1,731 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "the carrier density was uniformly reduced and stabilized (3 × 1011 cm−2 ) via covalent Cr(CO)3",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established gateless doping; plateaus in Fig. 4(b) are consistent with it. Uniformity is not measured separately."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Consistent with prior metrological validations of NbTiN-interconnected EG arrays [16], [17], no proximity-induced deviation is observed.",
+      "location": "p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 4(d) values agree with 2R_H/3 within about 0.03 µΩ/Ω; contact-error arithmetic (10/12906)^3 ≈ 5e-10 checks."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "an element-level dissipative breakdown must add resistance, so 𝛿𝛿𝑖𝑖 ≥ 0",
+      "location": "p. 7",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003",
+        "C-006"
+      ],
+      "summary": "Hall-resistance deviation is s·ρxx with s of either sign, so positive dissipation does not fix the sign of δ."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "conservatively estimated as approximately 1 Ω based on prior breakdown studies [2], [27] – [29]",
+      "location": "p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003",
+        "C-006",
+        "paper: SM Sec. 4"
+      ],
+      "summary": "Plausible as a low scale for hard breakdown, but not a metrological threshold: the guide asks ρxx near 10 µΩ, and the cited study read uses an onset near 0.01 Ω."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "making the most mathematically rigorous distribution the Laplace distribution",
+      "location": "p. 9",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 1–7",
+        "paper: SM Sec. 1"
+      ],
+      "summary": "Laplace is maximum-entropy for a fixed mean absolute size; for ε≪μ the bound depends on the density at zero, not the tails, so conservatism is not shown."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "because the failures are independent, to find the joint probability of the entire device’s state, one multiplies the individual probabilities of all 𝑛𝑛 arms",
+      "location": "SM Sec. 1; Eq. 1, p. 9",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1",
+        "paper: SM Sec. 1",
+        "paper: Fig. 1"
+      ],
+      "summary": "Independence is assumed; shared shunt, common current, temperature and growth non-uniformity couple the arms, and the n-th power relies on it."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Changing variables from the hidden defect space (𝛿𝛿⃗) to the measurable terminal space",
+      "location": "pp. 10–11, Eqs. 4–5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The Jacobian 1/sqrt(det SᵀS) for a full-column-rank linear map onto its column space is correct."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The volume is less than or equal to the volume of the full hypercube (in the event there are no additional constraints)",
+      "location": "p. 11, Eqs. 6–7",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Eq. 7",
+        "paper: SM Sec. 6"
+      ],
+      "summary": "False for N>n: in the paper's own SM Sec. 6 case the polytope area is 5.20 ε², above 4 ε², so the stated upper bound understates P(A) by 30 %."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This criterion essentially bounds the likelihood of hidden localized defects arising from quantum Hall breakdown",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04",
+        "A-05",
+        "A-06"
+      ],
+      "basis": [
+        "paper: Eqs. 1–8",
+        "paper: SM Secs. 1, 5"
+      ],
+      "summary": "P(A) is the prior chance that n independent arm faults all fit the window, not the chance of a hidden fault; one localized fault is suppressed only as ε/μ."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "as N and n increase, the SPQR criterion approaches 1, indicating greater confidence against localized quantization breakdown",
+      "location": "p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Eqs. 1, 8",
+        "paper: SM Sec. 5"
+      ],
+      "summary": "Φ→1 with n because (ε/μ)^n assumes n simultaneous faults; a single localized fault is no less likely to hide when n grows."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "corresponding to the standard deviation of the 𝑁𝑁 measurements",
+      "location": "p. 9; SM Sec. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 9–10",
+        "paper: Fig. 4(c)",
+        "paper: SM Sec. 3"
+      ],
+      "summary": "A spread ignores common offsets, while the integral needs |ΔR_k|≤ε against nominal; two plotted runs lie outside ±ε and the combining rule is unstated."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "It should be noted that the SPQR criterion does not claim to rule out systematic offsets",
+      "location": "p. 12",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A correct statement of a limit; the conclusions also note common-mode contributions that elude detection."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "the proposal of 5σ appears reasonable, especially since it is also commensurate with confidence in other physical discoveries",
+      "location": "pp. 18–19",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 14, pp. 18–19"
+      ],
+      "summary": "An analogy to discovery thresholds is not a reason: Φ is a prior-volume ratio, not a test-statistic p-value; 5.73e-7 is the two-sided value."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "All design outputs were simulated with LTspice to confirm the manually predicted values",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed: 2R_H/258 ≈ 100.05 Ω, 78 R_H ≈ 1.007 MΩ, 77528 R_H ≈ 1.0006 GΩ, about 0.998 TΩ, 2R_H/3 ≈ 8604 Ω."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "combining star-mesh fault amplification (which boosts 𝜇𝜇𝑛𝑛 to 1.76 kΩ at 1 GΩ and 4.80 MΩ at 1",
+      "location": "p. 14",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Derivatives recomputed: 1761 Ω (arm) and 1936 Ω (shunt); 5.48, 4.80, 7.63 and 5.15 MΩ; 1 MΩ gives 25 and 9 Ω."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "both the 100 Ω and 1 MΩ star-mesh designs already surpass 5𝜎𝜎 at the minimum order 𝑛𝑛 = 3",
+      "location": "p. 14",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: SM Sec. 5"
+      ],
+      "summary": "Eq. 8 arithmetic is right (P = 1.5e-7 and 6.9e-10), but it is not a fault probability; a single fault hides with probability 7e-3 and 1e-3."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "with higher rotational order (𝑛𝑛 = 5 for 1 GΩ and 𝑛𝑛 = 4 for 1 TΩ) is specifically what achieves > 5𝜎𝜎 confidence while remaining below",
+      "location": "p. 14",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-03",
+        "C-07"
+      ],
+      "depends_on": [
+        "B-03",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: SM Sec. 3",
+        "C-007"
+      ],
+      "summary": "Rests on a 100 nΩ/Ω floor that is not shown; at 1 µΩ/Ω, Eq. 8 gives P of about 0.03 (1 GΩ, n=5) and 9e-4 (1 TΩ, n=4)."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the 𝐶𝐶3 series-only design requires 117 elements, whereas the",
+      "location": "pp. 15–16",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "117 = 3×39 and 17 = 3×3 + 8; both give about 1 MΩ."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This provides a clear mathematical justification for favoring star-mesh transformations in high-resistance self-diagnosing QHARS",
+      "location": "p. 16",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3, Eq. 9"
+      ],
+      "summary": "Fewer elements and larger fault signals favour star-mesh, but η_R uses the all-arms model, and shunt faults need a comparison with nominal, not pair agreement."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "a dual source bridge is preferred for improved compatibility with the QHARS device (though not explicitly used for the above device), and it can achieve noise levels slightly under 100 nΩ/Ω",
+      "location": "pp. 6–7",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007",
+        "C-008"
+      ],
+      "summary": "The cited support could not be read: the opened part of [25] gives bridge agreement below 1 µΩ/Ω, not a noise floor, and [26] was not reached."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "a soft engineering fabrication limit of 𝐷𝐷𝑇𝑇 ≈ 300 Hall elements, per recently demonstrated high-uniformity EG arrays [32]",
+      "location": "p. 13",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "[32] demonstrates 236 elements, so 300 is an extrapolation; Fig. 2(a) also omits the limit although 100 Ω needs 774 elements."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "And this result is stronger than 5σ (≈ 99.99994 %), marking a deep compatibility between historical practice and proposed adoption of the SPQR criterion.",
+      "location": "SM Sec. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: SM Sec. 6"
+      ],
+      "summary": "Arithmetic holds (2.4e-7; exact volume 3.1e-7), but it borrows the array ε, sets μ = 1 Ω and uses no single-element data."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Lock-in amplifier sweeps versus magnetic flux density in Fig. 4 (b) confirm quantized plateau formation for all three cyclic 𝑅𝑅𝐻𝐻",
+      "location": "p. 16",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 4(b) shows flat plateaus at R_H and 2R_H/3 above about 5 T in both field directions."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "this low-field sweep offset has no effect on SPQR accuracy",
+      "location": "p. 16",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Precision readings are taken at static 9 T, well inside the plateaus."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "thus Φ ≈ 0.999999991 …, which significantly exceeds 5𝜎𝜎 (≈ 99.99994 %).",
+      "location": "p. 16",
+      "type": "quantity",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03",
+        "B-05"
+      ],
+      "basis": [
+        "paper: SM Sec. 5",
+        "paper: Fig. 4(c)"
+      ],
+      "summary": "Eq. 8 arithmetic is right (8.6e-9), but a single fault of the assumed size hides with probability about 2.6e-3, near 3σ, not beyond 5σ."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The single circular data point in Fig. 4 (c) shows a CCC cross-check on the middle pair confirming agreement between both bridge systems.",
+      "location": "pp. 16–17",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The CCC point (about −0.015 µΩ/Ω) lies within the DCC pair-2 scatter; one point, on one pair."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Doubling the current linearly increases the bridge signal voltage and improves the signal-to-noise ratio against thermal and detector noise, systematically reducing Type A uncertainty",
+      "location": "p. 17",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Error bars at 77.5 µA are visibly smaller than at 38.7 µA on pairs 2 and 3."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Figure 4 (d) shows six CCC measurement sets for",
+      "location": "p. 17",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "All six lie within about 0.03 µΩ/Ω of 2R_H/3, inside their k=1 Type A bars; no Type B budget is shown."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "to independently validate the SPQR result on this proof-of-principle chip, a comprehensive nanovoltmeter assessment of 𝜌𝜌𝑥𝑥𝑥𝑥",
+      "location": "p. 17",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3-SM, 4-SM",
+        "C-002"
+      ],
+      "summary": "Every element is below about 1 mΩ at high current, supporting the chip's health; the data cannot test detection, and were taken after remounting."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Experimental validation with a QHARS device confirmed that this framework reasonably achieves a 5𝜎𝜎 confidence level",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03",
+        "D-03",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Sec. V, Fig. 4, SM Secs. 5, 7"
+      ],
+      "summary": "One healthy chip and no faulted case cannot validate a confidence level; the 5σ figure is Eq. 8 evaluated under assumptions, not an observed error rate."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "one need not rely on measuring 𝜌𝜌𝑥𝑥𝑥𝑥 of every individual element before calibrating the full-array value",
+      "location": "p. 17",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03",
+        "D-03"
+      ],
+      "basis": [
+        "paper: p. 17, Sec. V",
+        "C-001"
+      ],
+      "summary": "Common or small faults pass the cyclic test; dropping per-element checks is not justified by it, though a comparison with nominal or another array could be."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "secondary non-cyclic outputs available on the same chip can be utilized with the same assurance against localized breakdown",
+      "location": "p. 17",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: p. 17"
+      ],
+      "summary": "Each output weights elements differently, and no sensitivity analysis for a secondary output is shown."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Failure or breakdown of quantization in a single element can corrupt the overall measured resistance without manifesting as an obvious deviation",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "He et al. state that any minor imperfection in one Hall bar is detrimental to array accuracy."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "attempting to test every element for quantization with the current guidelines of obtaining information about the longitudinal resistance of the element (𝜌𝜌𝑥𝑥𝑥𝑥 ) is unfeasible",
+      "location": "pp. 2–3",
+      "type": "citation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "He et al. state the same for large arrays."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "these self-diagnostic device topologies offer a long-sought solution to the issue of QHARS verification",
+      "location": "p. 3",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03",
+        "D-08"
+      ],
+      "basis": [
+        "C-001",
+        "C-004",
+        "paper: Sec. III"
+      ],
+      "summary": "A partial consistency check is established; a solution is not: fault sensitivity is undemonstrated and existing array checks (circuit analysis, subarray comparison) are not compared."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "has potential uses in quantum computing and semiconductor testing",
+      "location": "Abstract; Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Abstract, pp. 3, 19"
+      ],
+      "summary": "Offered as possibility only; no model, example or data for qubits or semiconductor faults."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "a mathematical framework that statistically assures such validation strictly through outer terminal measurements of Cn-symmetric designs",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "B-03"
+      ],
+      "depends_on": [
+        "B-03",
+        "B-05"
+      ],
+      "basis": [
+        "paper: Eqs. 1–8",
+        "paper: p. 12",
+        "paper: Sec. V"
+      ],
+      "summary": "Outer-terminal pairs can expose unequal faults above the noise; common, shared-shunt and small faults pass, and the statistical assurance is not established."
+    }
+  ]
+}
