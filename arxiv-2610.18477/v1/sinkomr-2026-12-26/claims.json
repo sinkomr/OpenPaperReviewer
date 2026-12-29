@@ -1,0 +1,527 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We experimentally realize a transmon-C-shunt-transmon (TCT) device in which a flux-tunable, three-junction capacitively shunted flux-qubit coupler connects two transmon data qubits.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Spectroscopy and micrograph support a C-shunt-coupled two-transmon device."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The C-shunt coupler provides a flux-tunable, positively anharmonic spectrum for tailoring the interactions between the data qubits.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Eq. (D1), Table II, Fig. 2(b)",
+        "C-003",
+        "C-005"
+      ],
+      "summary": "Modelled anharmonicity is positive only near half flux; negative at idle and gate frequencies."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "In the present device, this combination produces a flux-tunable mode with a large positive anharmonicity near idle.",
+      "location": "Sec. II",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Eqs. (D1), (D2), Table II, Sec. IV B",
+        "C-005"
+      ],
+      "summary": "The paper's own circuit model gives negative coupler anharmonicity at the idle bias."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The fit gives a minimum coupler frequency near 4.00 GHz, qubit-coupler coupling strengths of g1c /2π ≃ 101 MHz and g2c /2π ≃ 105 MHz, and a direct qubit-qubit coupling strength of g12 /2π ≃ 7.5 MHz.",
+      "location": "Sec. III A",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Model curves follow the measured avoided crossings; no uncertainties given."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "whereas the coupler value αc /2π ≃ 703 MHz is derived from the circuit model fitted to the measured spectra",
+      "location": "Sec. III A; Table I",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Table I, Appendix D"
+      ],
+      "summary": "A half-flux model value, quoted without its bias or an uncertainty."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The qubit capacitance C1 is obtained by fitting the qubit spectroscopy data",
+      "location": "Appendix B, Table II (measured value 8.335 fF)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I anharmonicity, Table II, Appendix C"
+      ],
+      "summary": "8.3 fF is incompatible with the measured 256 MHz transmon anharmonicity."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The quadratic and quartic coefficients are both positive for 1/8 < αJ < 1/2.",
+      "location": "Appendix C 2, Eq. (C9)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Expansion at half flux is correct."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Conditional Ramsey and swap measurements identify an idle region with near-zero residual ZZ interaction strength",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A ZZ zero crossing is measured; the residual reached at the operating bias is not reported."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "identify an idle region with near-zero residual ZZ interaction strength and suppressed transverse exchange",
+      "location": "Abstract (the exchange part; also Sec. IV B, \"where exchange is suppressed\")",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(f,h,i), Secs. III B, IV B"
+      ],
+      "summary": "Fig. 2(i) shows 9 MHz or more exchange near the quoted idle bias; the zero is near 0.43."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The extracted ζZZ /2π in Fig. 2(f) changes sign as the coupler flux is tuned.",
+      "location": "Sec. III B",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The plotted data cross zero."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The broad scan shows that ζZZ /2π can be varied from approximately −5.2 MHz to 10.5 MHz",
+      "location": "Sec. III B; repeated in Sec. VI",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(f)"
+      ],
+      "summary": "The figure shows a minimum of about -1 MHz, not -5.2 MHz."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Fitting each fringe to a sinusoidal response gives the conditional phase difference",
+      "location": "Sec. III B, Eqs. (5), (6), Fig. 2(e)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(e), Eq. (6)"
+      ],
+      "summary": "τ_eff is missing and the fringe-phase axis is mislabelled by a factor of two."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "This point is used as the low-crosstalk idle region, where the direct and coupler-mediated contributions to the conditional frequency shift cancel.",
+      "location": "Sec. III B; Fig. 2(f) curves",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Eq. (C18), Table I, Fig. 2(f)",
+        "C-004"
+      ],
+      "summary": "Plotted second-order ZZ is about 13 times the value the stated parameters give."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The C-shunt anharmonicity provides an additional parameter for reconciling these conditions while retaining a gate bias with stronger interactions.",
+      "location": "Sec. III B",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-03",
+        "B-02"
+      ],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 2(f,i), Eq. (D1)",
+        "C-005"
+      ],
+      "summary": "Neither the reconciliation nor a positive anharmonicity at idle is shown."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "At the higher coupler frequency ωc /2π = 6.5 GHz, a region of small |ζZZ | appears near exchange cancellation, with a numerical minimum of |ζZZ |/2π ≃ 56 kHz",
+      "location": "Sec. III B, Fig. 1(d)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(d,f), Table I"
+      ],
+      "summary": "The maps exclude the measured direct coupling and omit inputs."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "simultaneous single-qubit interleaved randomized benchmarking yields X-gate fidelities above 99.7%",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fitted IRB values are above 99.7%, Qubit 1 marginally."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "consistent with individual operation",
+      "location": "Abstract; Sec. IV A",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "Differences are within the stated uncertainties."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "These estimates account for approximately 13% and 15% of the measured simultaneous gate errors.",
+      "location": "Sec. IV C, Eq. (9)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed values agree."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "A 45 ns nonadiabatic controlled-Z (CZ) gate achieves an interleaved randomized benchmarking fidelity estimate of 99.23(15)%.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The estimate follows from the fitted decays; systematic bounds and leakage are not addressed."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Population-return and conditional-phase scans identify an operating region that combines return to the computational subspace with a phase near π.",
+      "location": "Sec. IV B",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Scans not shown, but IRB indirectly confirms a CZ-like operation."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Increasing T1,c from 0.5 µs to 5 µs raises the simulated fidelity from 99.5131(43)% to 99.7984(17)%.",
+      "location": "Sec. IV C, Fig. 3(f)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Values are consistent with a simple relaxation estimate; pulse not given."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Numerical simulations identify coupler energy relaxation as an important limitation on CZ-gate fidelity and indicate that extending the coupler lifetime can improve gate performance.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [],
+      "summary": "Model supports a material, not dominant, coupler-T1 contribution."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Positive coupler anharmonicity shifts this collision below the fixed 5.55 GHz–6.10 GHz gate-control band",
+      "location": "Sec. V, Fig. 4(b); Sec. VI",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Eqs. (D1), (D2), Table II, Fig. 4(b)",
+        "C-005"
+      ],
+      "summary": "With the model's flux-dependent anharmonicity the clearance is under 0.1 GHz or negative, not 432 MHz."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "We use a transmon–transmon–transmon (TTT) coupler anharmonicity of −0.370 GHz reported by Xu et al. [22] and a model value of −0.140 GHz used by Stehlik et al. [26].",
+      "location": "Sec. V (trimmed)",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Both cited values are in the sources."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "These numerical results indicate that positive coupler anharmonicity can alleviate the frequency constraint imposed by this two-excitation collision.",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Holds as a statement about any coupler with positive anharmonicity at the collision; not about this device."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The response is therefore concentrated near the activated cell.",
+      "location": "Sec. V, Fig. 4(c); Sec. VI",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Expected locality in a nearest-neighbour model; inputs incomplete."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "A capacitively shunted flux qubit (C-shunt) provides a tunable spectrum with large positive anharmonicity without a superinductor [39, 40].",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-005"
+      ],
+      "summary": "Holds near degeneracy, not across the tuning range."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Its use as a coupler for suppressing residual transmon interactions has been proposed theoretically [41].",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited proposal exists as described."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "These results demonstrate the experimental feasibility of C-shunt flux-qubit couplers for combining low-interaction idling with fast entangling operations between transmon qubits.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "B-01",
+        "B-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "CZ and single-qubit performance are shown; low-interaction idling is only partly shown."
+    }
+  ]
+}

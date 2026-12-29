@@ -1,0 +1,574 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "This new class of strain history (Eq. (2)), termed Modified-Exponential “Optimal Waveforms” (MEOWs), is designed to match the stress evolution of viscoelastic materials in time to steady planar extension, eliminating the need for “effective rates” of the material response",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 1(b), Fig. 2, Fig. 4(c)",
+        "C-002"
+      ],
+      "summary": "Exact only for a material obeying the design closure; on the test fluid the computed effective rate is about 1.6-3.8 times the target."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Using our new closure approach, the transient extensional viscosity in response to this waveform collapses simply to the total principal stress divided by the (prescribed) constant Hencky strain rate for all viscoelastic materials: η+ = ∆σp/ε̇.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2(d-f), Sec. II A"
+      ],
+      "summary": "The paper's own FENE-CR simulation gives ∆σ/α far above the planar result (about 11-fold at Wi=1, ε=10)."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "MEOWs achieve a much less aggressive waveform than exponential shear",
+      "location": "Abstract; Fig. 1(c,d)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from Eq. (4); the two waveforms merge at high Wi, as the paper states."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "For this UCM model, MEOWs follow steady planar extension at a constant Wi = 2/3 exactly for all Hencky strains.",
+      "location": "Sec. I, Fig. 1(b)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Rederived; a forward UCM integration gives αeff/α = 1 to better than 0.01 %."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "By contrast, exponential shear produces an unsteady planar extensional history.",
+      "location": "Fig. 1 caption",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Forward UCM integration gives effective Wi rising from 0.67 to 1.17, as plotted."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "At high Weissenberg numbers (with upper-convected Maxwell closure), MEOWs and ES collapse onto the same waveform, as the material approaches the affine, Neo-Hookean limit.",
+      "location": "Sec. I",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from Eq. (6): the stress-ratio exponent tends to 2."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "our approach of matching the stress evolution also directly implies that we are controlling the stretching rate along the polymer backbone axis (say, in viscoelastic polymer solutions).",
+      "location": "Sec. I",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-01"
+      ],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(c)",
+        "C-002"
+      ],
+      "summary": "Holds only if the closure describes the fluid; on the test fluid the principal-axis rate is not α."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The three results nearly coincide at low Wi, specifically Wi ≤ 1/2 (Fig. 2(a–c)), since the polymer does not go through the coil-stretch transition.",
+      "location": "Sec. II A",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 2(a-c) curves overlap over ε ≤ 10."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "This finite-extensibility plateau is clearest at higher Wi in this synthetic data.",
+      "location": "Sec. II A",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A, Fig. 2(e,f) and caption"
+      ],
+      "summary": "A change of slope is visible, clearest at higher Wi; the MEOW-driven response does not plateau, as the paper's preceding sentences and caption state."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This waveform error shown here is a conservative worst-case scenario, and could be avoided entirely by using a more sophisticated constitutive closure to construct the MEOW.",
+      "location": "Sec. II A",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2, Fig. 4(d), Table I"
+      ],
+      "summary": "One single-mode case cannot bound the error; the measured fluid departs from the design far earlier."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "No error is larger than 10%.",
+      "location": "Appendix A 3b, Fig. 6(b)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed for Eq. (A34) on UCM over Wi 0.05-15, ε 0.05-10: maximum 9.4 % in effective rate, at Wi = 0.45."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "to put the waveform practically into the rheometer for intermediate Weissenberg number, while keeping waveform error under 5%.",
+      "location": "Contributions note",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 6(b)"
+      ],
+      "summary": "Fig. 6(b) shows errors above 5 % (up to about 9 %) near Wi = 0.45 and 0.55."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the use of MEOWs (solid lines) versus exponential shear (dashed lines) waveforms allows for an expanded experimental window, especially for moderate Wi (0 < Wi ≤ 1), where Hencky strains of ∼ 20 are comfortably achievable before reaching the motor speed limit",
+      "location": "Sec. III, Fig. 3(a)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed: at Wi = 1 the 9.17×10³ s⁻¹ limit is reached near ε ≈ 17; lower Wi go further. This is the motor limit only."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "all MEOWs could reach corresponding finite extensibility before hitting the transducer normal force limit, while none of the exponential shear waveforms could achieve the same criterion.",
+      "location": "Sec. III, Fig. 3(c)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2, Fig. 3 caption"
+      ],
+      "summary": "The criterion is the strain at which planar extension plateaus, not a plateau of the MEOW-driven response."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we observe a plateau in extensional viscosity for Wi = 2/3, 1 and 5, characteristic of finite extensibility",
+      "location": "Sec. IV, Fig. 4(d)",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(c,d), Fig. 3 caption, Fig. 4 caption"
+      ],
+      "summary": "The flat or peak levels equal the 20 N force limit divided by α; the later branch follows transducer overload and falls."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "characteristic of finite extensibility, which has, to our knowledge, never previously been observed in a torsional rheometer (and would typically require a filament stretching rheometer to observe this effect at different Wi).",
+      "location": "Sec. IV",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The paper's ref. 2 already reports a finite-extensibility plateau for a 0.3 % PIB Boger fluid in exponential shear on a torsional rheometer."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "which expands the range of accessible Hencky strain rates and amplitudes before reaching the physical limits of the rheometer (approximately εf = 25 for MEOWs at Wi = 2/3 vs. approximately εf = 6 in exponential shear for Wi = 2/3",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(c,d), Fig. 4 caption"
+      ],
+      "summary": "At Wi=2/3 the force limit is reached near ε ≈ 18; ε = 25 is after overload and is only the plot's edge."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "pre-correcting the waveform allows for over two times the range in Hencky strain in MEOWs versus exponential shear.",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(b,d)"
+      ],
+      "summary": "Holds at Wi=2/3 (about 3x); about 1.7x at Wi=1 and about 1.1x at Wi=5."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Otherwise, the experimental data are in agreement with predicted UCM curves.",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(c,d)"
+      ],
+      "summary": "Measured viscosity is 3.5-5 times below UCM at Wi=2/3 for ε=6-10, then crosses above it."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Both data and theory (dashed black lines) are in agreement.",
+      "location": "Sec. IV, Fig. 4(a)",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a,b)"
+      ],
+      "summary": "Agreement is rough and breaks down at late times, where data exceed theory by up to about tenfold."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "for Wi = 0.4, 0.5, the normal stress signal falls below the minimum detectable value",
+      "location": "Sec. IV, Fig. 4(c)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "N1 for both lies under the 1 mN dotted line and is drawn faded."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Specifically, we show an example where chain scission dramatically reduces the relaxation time of the fluid on each MEOW.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-02"
+      ],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 5, Fig. 7, Table I"
+      ],
+      "summary": "Only one post-MEOW characterization exists, its τ rests on extrapolated data, and scission is not tested."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "relaxation time with each subsequent stretch (cycle 1: 0.71 s, cycle 2: 0.077 s; see appendix).",
+      "location": "Sec. V, Table I",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7 and caption, Table I"
+      ],
+      "summary": "The post-scission τ is fixed by the low-frequency G' limit, which was extrapolated, not measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "to mimic sequences of steady planar extensions at constant Weissenberg number (Wi = 1), both the Hencky strain rate",
+      "location": "Abstract; Sec. V",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 5(a): 11.52 s for ε = 16.25 (α = 1.41 s⁻¹) and 0.914 s for ε = 11.86 (α = 13.0 s⁻¹), equal to 1/τ for each. Whether τ is right is E-02."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the waveform amplitude and shape both change in response to how the sample mutates",
+      "location": "Sec. V (also abstract)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (4), (6), (A34)"
+      ],
+      "summary": "Rate amplitude and time constant change; at fixed Wi = 1 the strain history as a function of ε is identical."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "This experiment also clearly depicts that the sample is homogeneous and free of edge-fracture or other secondary flows that might be indicators of experimental artifacts",
+      "location": "Sec. V, Fig. 5(c,d)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(b-d)"
+      ],
+      "summary": "Images cover only ε ≤ 10.78 of one sequence; the rest of MEOW 1 after force overload is not shown."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "the pattern shows a very similar material response to polarized light at the same Hencky strain amplitudes (despite vastly different material properties between the two cycles in panels (c) and (d)).",
+      "location": "Sec. V, Fig. 5(c,d)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The frame pairs look alike; this is a qualitative statement and no retardance is extracted."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "we are truly achieving our target of selecting the same constant Weissenberg number for each cycle (Wi = 1).",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "E-02",
+        "A-01"
+      ],
+      "depends_on": [
+        "E-02",
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(c), Fig. 5(b), Table I"
+      ],
+      "summary": "Neither the second-cycle τ nor the effective rate is verified; at Wi=1 the computed rate is well above target."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "we demonstrate how sequences of alternating characterization (chirps) and large-amplitude actuation (MEOWs) drive polymeric liquids through path-dependent microstructural states.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 5, Fig. 7"
+      ],
+      "summary": "One two-cycle sequence shows a change after MEOW 1; path dependence is not tested."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "This opens a dramatically larger operational space where we have the capability to more precisely control coil-stretch dynamics in time, achieve finite extensibility, and hold polymer chains open for longer durations than in exponential shear across a range of extensional rates and materials.",
+      "location": "Abstract; title",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Figs. 2-4"
+      ],
+      "summary": "Longer strain ranges at Wi ≤ 1 are shown for one fluid; finite extensibility, chain holding and other materials are not."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "that, if concerned with only the characterization of steady-state material responses, a different projected rate collapses more compactly to relate steady shear to planar extension (and is Wi-independent).",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Ref. 13 (preprint v2) defines an effective extension rate from measured stresses [C-002]; a published Comment disputes how general the shear-extension equivalence is [C-005]."
+    }
+  ]
+}

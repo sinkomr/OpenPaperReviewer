@@ -1,0 +1,586 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "PDFs of electrostatically-stabilized NC solutions were extracted from total X-ray scattering measured at high energies.",
+      "location": "p. 2; SI pp. 2-3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Measurements and software are described; Q limits are missing."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "leaving only correlations that change or appear in the solution such as the correlations associated with the NC-solvent interface, including the Sn2S64– ligands (Figure 1c).",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1, Table S1, Fig. S1a",
+        "C-006",
+        "C-011"
+      ],
+      "summary": "Core and solvent residuals are not bounded, so \"only\" interface correlations is not shown."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This ddPDF profile was reproduced from total scattering collected in a separate experiment with a different batch of NCs and different measurement conditions (Figure S3a).",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Two beamlines and batches give similar profiles (visual comparison)."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The measured ddPDFs exhibit a ∼3-Å wavelength oscillation that extends ∼ 10 Å.",
+      "location": "abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The oscillation is visible in two datasets; its period is near 2.75 Å and loosely defined."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Beyond ∼10 Å, there are small peaks introduced from the finite Q-range of the Fourier transform or small residuals from the background subtraction.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 1c, Fig. 2b-c, Fig. 3a"
+      ],
+      "summary": "The long-range features are dismissed without a test, against the paper's own model."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the ddPDF does not change when additional multivalent salt is added to the solution (Figure S3b).",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The three traces nearly coincide."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The calculated differential PDF of this simple model matches well with the experimental ddPDF.",
+      "location": "p. 2 (also p. 3, \"matches the experimental ddPDF reasonably well\")",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 2b-d, Fig. S4e, SI p. 6"
+      ],
+      "summary": "Agreement is confined to the selection window; a stretch is applied below 4.5 Å."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Comparison with a PbS NC model decorated with Sn2S64– ligands indicates ligands are aligned ∼radially, suggesting bidentate binding.",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. S4a, Fig. S6, SI p. 5",
+        "C-001"
+      ],
+      "summary": "Low tilt is preferred within an assumed geometry; binding mode is not discriminated."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The best distance between the Pb (111) surface of the NC and the terminal S atoms on the ligand ion is found to range from ∼3-3.5 Å",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. S4a, SI p. 4"
+      ],
+      "summary": "The preferred region runs into the edge of the search range."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The tilt of the ligand’s long axis relative to the (111) surface normal is ≲ 25◦ and trends higher for smaller distances between the NC surface and the ligand center.",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. S4a, SI p. 6"
+      ],
+      "summary": "The bound fits the 95th percentile region, not the 90th used in the model."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The 90th percentile model strikes a balance, yielding the highest PCC relative to the experimental ddPDF in the range of 3-8 Å, PCC = 0.66.",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The quoted score is reproduced; the other scores are not given."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Calculated partial PDFs show that the oscillatory signal is dominated by nanocrystal-Pb to ligand-Sn correlations.",
+      "location": "abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The plotted partials and scattering weights agree."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "so that the measurement principally reports the positions of the ligand Sn atoms relative to the underlying periodic Pb sublattice.",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02",
+        "C-01"
+      ],
+      "depends_on": [
+        "A-02",
+        "C-01",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 2b-c"
+      ],
+      "summary": "A property of the model is applied to data it matches only in a narrow window."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "A single layer of ions in the model sufficiently captures the features in the experimental ddPDF (Figure 2d).",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A second layer changes little in the scored window."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "If there are additional Sn2S64– ions associated to the NC beyond the bound layer, the ddPDF is insensitive to them.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2d, Fig. S3b"
+      ],
+      "summary": "The model test supports weak sensitivity; the salt test does not bear on it."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "while the ddPDF is only weakly sensitive to molecules beyond this layer, which suggests that they are already significantly disordered.",
+      "location": "p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09"
+      ],
+      "basis": [
+        "paper: Fig. 2d, p. 4"
+      ],
+      "summary": "An ordered second layer would look the same."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "The PDF is not meaningfully different when K+ counterions are included (Figure S7).",
+      "location": "p. 3 (also p. 3, (100) facets, Fig. S5)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The plotted sensitivity tests show small changes."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The onset point of these oscillations depends on the position of the atom but the period depends predominantly on the lattice constant.",
+      "location": "p. 5, Fig. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The calculated spectra track a/√3."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "A simplified model that replaces the ligand with a strongly scattering Pt atom near the NC surface confirms the oscillation period in the ddPDF originates from the NC lattice constant.",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: abstract, Fig. 1c, Fig. 3d"
+      ],
+      "summary": "The model shows the mechanism; it does not confirm it as the source of the measured period."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The interplanar spacing between Pb (111) layers is 3.4 Å, similar to the ∼ 3Å period observed in Figure 1c.",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 1c, p. 5"
+      ],
+      "summary": "The two are only loosely similar; the period has no uncertainty and depends on the fit window."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "periodicity of the lattice, i.e., the positions of the Pb atoms contributing to the Pb-Sn pairs, plays at least as significant a role in setting the positions of the ddPDF features as the size and structure of the ligand molecules.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-06",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c, Fig. 3"
+      ],
+      "summary": "Lattice positions matter in the model; the comparison with ligand structure has no measure."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This ddPDF lacks the oscillatory features in the PbS NC ddPDF.",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The CdSe trace is several times weaker."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "ddPDFs of more weakly scattering CdSe NCs with Sn2S64– ligands exhibit minimal structure, supporting the notion that the strongly scattering, periodic Pb atoms in the PbS NC are responsible for the ddPDF oscillations.",
+      "location": "p. 5, conclusions",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. S3c, p. 4, Table S1"
+      ],
+      "summary": "The control changes several things at once."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "owing to the lower dielectric constant of CdSe and the consequential suppression of image charges and ligand grafting density.",
+      "location": "pp. 4-5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Published measurements from overlapping authors give CdSe the higher coverage."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "showing that the oscillations also arise in this simple case (Figure S8).",
+      "location": "p. 5; Fig. S8 caption",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8"
+      ],
+      "summary": "Oscillations are shown, their lattice period is not."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "yet these molecular details have not previously been measured.",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-009"
+      ],
+      "summary": "Related molecular details have been measured in neighbouring systems."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "while the possible contribution of the periodic lattice of the NC core itself has not yet been considered.",
+      "location": "p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "No earlier treatment was found."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "previous ddPDF studies have been called into question or reevaluated to account for trace impurities’ contributions to the signal",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The sources say what is stated; the retraction should be marked in the reference."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Simulations have shown that a high ratio of NC dielectric constant to solvent dielectric constant generates layering in the NC solvation shell.",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "The cited pair supports it only in part."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the rigidity and bidentate binding of the Sn2S64– ion narrow the distributions of bound-ligand distances and orientations relative to those of more conformationally flexible organic ligands and the unbound molecules beyond the ligand layer.",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Fig. S4a"
+      ],
+      "summary": "The cited work supports rigidity and multidentate binding on CdSe, not the narrowed distributions."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Nanocrystal lattice periodicity therefore merits consideration when interpreting ddPDFs of colloidal NCs.",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "The calculations justify the caution."
+    }
+  ]
+}

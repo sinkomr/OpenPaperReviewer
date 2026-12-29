@@ -1,0 +1,463 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "nearly all of the electric field energy is confined within the dielectric layer under test, between the superconducting ground plane and the signal line, giving a filling fraction F ≈ 1.",
+      "location": "Sec. II, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p. 2"
+      ],
+      "summary": "Expected for microstrip; width and computed F are not given."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The biased films exhibited much larger compressive stress as seen in Table I, with measured values of approximately −640 to −730 MPa compared with approximately −280 to −300 MPa for the corresponding unbiased films.",
+      "location": "Sec. II, p. 2, Table I",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "Table I values agree with the text."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "under comparable deposition conditions, higher refractive index provides a qualitative indication of more silicon-rich films [11], [12].",
+      "location": "Sec. II, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The relation holds; ref. [12] does not itself state it and ref. [11] was not read."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We measure the dielectric loss tangent of these films at ∼ 4 − 7 GHz using superconducting niobium microstrip resonators and extract the loss by fitting the temperature-dependent resonant frequency to a two-level-system model.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eq. 1, Fig. 2",
+        "C-002"
+      ],
+      "summary": "Eq. 1 reproduces the plotted fit and quoted value."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The dominant loss mechanism at the frequencies and temperatures used in these measurements is resonant absorption by two-level systems (TLS), as described in Section III.",
+      "location": "Sec. IV, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. III, Fig. 2"
+      ],
+      "summary": "The frequency shift isolates TLS loss; total loss is not reported."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Measurement temperatures were bounded at ∼ 0.1 K by the base temperature of our ADR and ∼ 1.5 K where frequency shifting becomes dominated by kinetic inductance changes induced by Cooper-pair-breaking.",
+      "location": "Sec. III.A, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2, Sec. III.A"
+      ],
+      "summary": "Exclusion starts near 1.25 K in Fig. 2 and no cut rule is stated."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We found, however, the impact on tan δ measurements between our standard 15-minute sweeps and those of ∼ 1 hour to be < 3%, so long as upward and downward temperature sweeps were included in the fits.",
+      "location": "Sec. III.A, p. 3; Fig. 2 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. III.A, Fig. 2"
+      ],
+      "summary": "The comparison data are not shown."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Each resonator on a sample provides an independent measurement of tan δ.",
+      "location": "Sec. III.B, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.B, Table I note"
+      ],
+      "summary": "Independent within a chip only; recipe replication is not stated."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We vary the N2 /SiH4 precursor-flow ratio between dielectric depositions and find a clear trend of decreasing loss with decreasing N2 /SiH4 .",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table I, Fig. 3",
+        "C-001"
+      ],
+      "summary": "Monotonic, large effect over three ratios, repeated with bias."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The loss tangent of our unbiased samples decreases log-linearly with decreasing N2 /SiH4 precursor gas ratio spanning a broad range of refractive indices",
+      "location": "Sec. V, p. 5; Sec. IV",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table I, Fig. 3"
+      ],
+      "summary": "Three films lie on a log-linear line to about 2%."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The measured refractive index increases systematically from n = 1.79 to n = 2.50 as the N2 /SiH4 ratio increases, consistent with the films becoming progressively more silicon rich.",
+      "location": "Sec. IV, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, Fig. 3",
+        "C-001"
+      ],
+      "summary": "Table I shows index rising as the ratio decreases."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The absence of the sharp transition in our data and the differences between the trends observed here and in [13] may reflect differences in the deposition temperature, the fixed SiH4 flow rate used in [13], or both.",
+      "location": "Sec. IV, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3, Table I",
+        "C-001"
+      ],
+      "summary": "No step of the size in ref. [13] fits these data; causes are offered as possibilities."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "This loss trend extends down to our a-Si:H sample, suggesting a continuous dependence of TLS loss on film composition rather than a sharp stoichiometric transition.",
+      "location": "Sec. IV, p. 4; Fig. 3 caption",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. II, Table I, Fig. 3"
+      ],
+      "summary": "The extrapolation agrees, but a-Si:H uses a different recipe and a wide gap is unsampled."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We additionally find that applying an RF substrate bias during deposition reduces the loss compared to films deposited without bias.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table I, Fig. 3"
+      ],
+      "summary": "Two matched pairs show reductions of 2.5 and 4.5 times."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Applying an RF substrate bias during deposition further reduces the measured loss tangent, allowing us to reach tan δ = 1.04 × 10−4 .",
+      "location": "Sec. V, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "Reported value with resonator scatter; fit not shown."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "This implies that the reduction in loss is not primarily driven by a large change in overall film composition.",
+      "location": "Sec. IV, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Table I, Sec. IV"
+      ],
+      "summary": "Index alone does not fix composition or hydrogen content."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "consistent with previous studies [5] showing that low auxiliary RF power during ICPCVD inhibits N–H bond formation and produces denser, more compressively stressed films.",
+      "location": "Sec. IV, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "The cited article was not accessible."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Because N–H related defects have been identified as a likely source of TLS loss in SiNX [13], an inhibition of N–H bonds from an applied RF bias offers a plausible explanation for the loss we observe.",
+      "location": "Sec. IV, p. 4; Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "C-001"
+      ],
+      "summary": "A candidate mechanism with no bond measurement, as the paper acknowledges."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "silicon nitride (SiNX ) deposited in this way can achieve tan δ ∼ O(10−5 )[3].",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-003"
+      ],
+      "summary": "The value is real, but the preprint of [3] does not report it."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "aluminum thin films can form hillocks when exposed to temperatures above 150 ◦ C [4].",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "Ref. [4] puts onset at 90 °C or above, so 150 °C is not shown to be safe."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Our 150 ◦ C ICPCVD-deposited films, in particular the samples deposited with increased RF-bias, represent some of the lowest tan δ values reported for dielectrics deposited at this temperature",
+      "location": "Sec. IV, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "Fig. 4 shows lower-temperature dielectrics with about ten times lower loss than the best SiNx."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "These values are among the lowest reported for SiNx deposited at or below 150 ◦ C",
+      "location": "Sec. V, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. V, Table I, Fig. 4",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The bias results rank low for SiNx; a comparable 75 °C result [12] is missing from Fig. 4."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "These results identify precursor ratio and substrate bias as practical process parameters for improving low-temperature SiNx for superconducting detector circuits.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table I",
+        "C-009"
+      ],
+      "summary": "Large measured effects support the two parameters; mm-wave loss is untested."
+    }
+  ]
+}

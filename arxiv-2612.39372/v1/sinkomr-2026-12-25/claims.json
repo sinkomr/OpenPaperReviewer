@@ -1,0 +1,617 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The largest circuits demonstrated so far in SCE have about one million Josephson junctions (JJs) – active devices in SCE – per circuit at a device number density of about 1.3 × 10⁶ JJs/cm²",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-003"
+      ],
+      "summary": "Opened sources give about 8.1e5 to one million junctions at 1.33e6 per cm²."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "comprising 90 792 bits and 363 168 Josephson junctions (JJs) on 5 mm × 5 mm chips, with a circuit density of 4.17 × 10⁶ JJs/cm²",
+      "location": "Abstract; Sec. II.C; Sec. V",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I",
+        "paper: Fig. 5"
+      ],
+      "summary": "Counts and density follow from the geometry, and the full output shows the expected delay."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This is 3.1 times the circuit density",
+      "location": "Abstract; Sec. V",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Table I",
+        "C-002"
+      ],
+      "summary": "4.17/1.33 = 3.13."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "and 3.3 times the number of JJs of the shift registers previously used for flux trapping characterization.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "C-001",
+        "C-002",
+        "paper: Sec. II.C"
+      ],
+      "summary": "True against the registers of [16]; reference [1] used registers of up to 809 thousand junctions for flux-trapping diagnostics."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The circuits were fabricated using the MIT Lincoln Laboratory SC1 process with a 250-nm minimum linewidth of inductors and 300-nm interlayer vias.",
+      "location": "Abstract; Sec. III",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III",
+        "C-003"
+      ],
+      "summary": "A method statement consistent with the earlier design report."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "we implemented small rectangular openings in the superconducting ground planes below and above inductors and AC transformers inside the cells to increase the self- and mutual inductances, and also used 500-nm-wide slit-type moats placed periodically between the rows of cells for flux sequestration.",
+      "location": "Abstract; Secs. II.C, III",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Table I"
+      ],
+      "summary": "The layout figure shows the openings and the moats."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "the circuit density, defined as four JJs per area of the cell pitch, increased from 1.33 × 10⁶ JJs/cm² to 4.17 × 10⁶ JJs/cm², a factor of 3.1. This is more than the factor of ~2.6 expected from the linewidth scaling alone.",
+      "location": "Sec. II.C",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "(0.4/0.25)² = 2.56, below 3.13."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "The slit-type 0.5-µm-wide moats run along the rows of cells on a 16-µm row pitch and are shared between four adjacent cells.",
+      "location": "Sec. II.C, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 and caption",
+        "paper: Table I"
+      ],
+      "summary": "Table I and Fig. 3 show an 8 µm pitch, and the caption says six cells."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "Slit-type moats occupy less than 2% of the circuit area.",
+      "location": "Sec. II.C; repeated in Sec. V",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I",
+        "paper: Fig. 3 and caption"
+      ],
+      "summary": "0.5 µm moats on an 8 µm pitch cover about 5.6% of the cell area."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "measurements of the register with resistively shunted JJs were not presented in [25]. They are presented in this work for the first time.",
+      "location": "Sec. II.B",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "[25] presents designs only and says the circuits were in fabrication."
+    },
+    {
+      "id": "A-11",
+      "group": "A",
+      "text": "Extensive electrical characterization of over 130 registers using repeated thermal cycling as well as direct visualization of magnetic flux expulsion into the moats of various configurations [27] have shown that narrow slit-type moats are highly efficient in sequestering flux",
+      "location": "Sec. II.B",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-005"
+      ],
+      "summary": "Both sources report that slit moats are effective at about microtesla fields."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Two chips were tested, and both were fully operational.",
+      "location": "Sec. IV.A",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV.A"
+      ],
+      "summary": "No data from the second chip are shown."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "It reaches the final output after 181 584 timesteps, as expected for 90 792 clock periods. The output swing is approximately 0.25 mV at every SFQ-to-DC converter.",
+      "location": "Sec. IV.A; Fig. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 shows the delays and a swing near 250 µV at all seven outputs."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The full register operated with clock margins of about ±35%.",
+      "location": "Abstract; Sec. IV.B; Fig. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 6",
+        "C-001"
+      ],
+      "summary": "Fig. 6 gives 1.92–3.96 mA, which is ±35%."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Operation of the full register shows that all 363168 JJs in its cells are functional.",
+      "location": "Sec. IV.B",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "A serial register transmits correctly only if every stage does."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The lower margin did not depend on the bit length of the register",
+      "location": "Abstract; Sec. IV.B; Sec. V",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "All seven lower ends lie at 1.90–1.92 mA."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "the upper margin decreased by about 10% between 936 and 90 792 bits.",
+      "location": "Abstract; Sec. IV.B; Sec. V",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "(4.42−3.96)/4.42 = 10.4%."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The larger decrease at the last tap corresponds to the largest number of cells added between two consecutive taps, 36 972, and is roughly consistent with the increase in the number of cells.",
+      "location": "Sec. IV.B",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "No relation between cells added and margin lost is seen or modelled."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "For a perpendicular field of this magnitude, about 4200 flux quanta thread the area of the register on each cooldown, that is, about one per 22 cells.",
+      "location": "Sec. IV.C",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV.C"
+      ],
+      "summary": "1 µT × 8.68 mm² / Φ0 = 4198."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "These bits were fully operational in the same range of clock amplitudes in 174 out of 180 cooldowns (97%); the circuit was not operational in the other six cooldowns.",
+      "location": "Abstract; Sec. IV.C; Figs. 7, 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 7 and 8"
+      ],
+      "summary": "Marker-by-marker decoding gives 174 working cycles at every step from 2.0 to 4.0 mA."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "At 4.25 mA, near the upper margin, both taps operated in 169 cycles.",
+      "location": "Sec. IV.C; Figs. 7, 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 7 and 8"
+      ],
+      "summary": "The figures contain exactly 169 such cycles."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the upper margin varied between cooldowns by about ±0.25 mA.",
+      "location": "Sec. IV.C; Sec. V",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 7 and 8",
+        "paper: Sec. IV.C counts at 4.5–5.0 mA"
+      ],
+      "summary": "The same data show the highest working amplitude ranging from 4.0 mA to at least 5.0 mA."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Five of these six cycles fall within nine consecutive cooldowns, which has a probability below 10−4 for independent random events",
+      "location": "Sec. IV.C",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. IV.C"
+      ],
+      "summary": "Simulation gives 5.5×10⁻⁵."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "points to a common external cause.",
+      "location": "Sec. IV.C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Sec. IV.C"
+      ],
+      "summary": "Clustering shows dependence between cooldowns, not where the cause lies."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "Excluding these six cycles, no flux-trapping-induced failures were detected in 174 cooldowns, which corresponds to an upper bound of 1.7% per cooldown at a 95% confidence level for the 3276 monitored cells.",
+      "location": "Sec. IV.C",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. IV.C",
+        "paper: Figs. 7 and 8"
+      ],
+      "summary": "The bound holds for total failure within 2.0–4.0 mA after a post-hoc exclusion."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "If the six cycles are instead counted as flux trapping events, the probability is 3.3% per cooldown, with a 95% confidence interval from 1.2% to 7.1%.",
+      "location": "Sec. IV.C",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. IV.C"
+      ],
+      "summary": "Exact binomial interval: 1.23% to 7.11%."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The results indicate that long slit-type moats used in the register effective sequester magnetic flux outside the active area of the register cells.",
+      "location": "Sec. IV.C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. IV.C",
+        "C-002",
+        "C-005"
+      ],
+      "summary": "Operation is consistent with sequestration, but no measurement here separates it from other reasons for tolerance."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Small changes in the upper margin from cooldown to cooldown can be probably attributed to flux trapping outside the moats because the simulated effect of flux sequestration in the moats on the margins is much smaller [13].",
+      "location": "Sec. IV.C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "C-004",
+        "paper: Figs. 7 and 8"
+      ],
+      "summary": "The cited simulation concerns a different cell and mainly the lower thresholds, and the changes are not small."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "flux trapping shifts the threshold of the correct →incorrect cells operation at large clock amplitudes while it does not affect the threshold for the incorrect →correct operation at low clock amplitudes.",
+      "location": "Sec. IV.C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. IV.C: lower margin not probed"
+      ],
+      "summary": "The sweep began above the lower threshold, so its stability was not measured."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The circuit was not functional in the other six cooldowns, which we attribute to cryocooler issues.",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "paper: Sec. IV.C"
+      ],
+      "summary": "No observation of a cryocooler fault is reported."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "within the resolution of these measurements, neither the 0.5-μm-wide slit-type moats, occupying less than 2% of the circuit area, nor the small rectangular openings in the ground planes, used to increase the inductance of the stripline-type inductors and the mutual inductance of the AC clock transformers, compromised the operation of the monitored cells.",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Figs. 7 and 8",
+        "paper: Sec. V"
+      ],
+      "summary": "It holds for 2.0–4.0 mA in 174 cooldowns; six failures and the upper-margin changes are unexplained."
+    }
+  ]
+}

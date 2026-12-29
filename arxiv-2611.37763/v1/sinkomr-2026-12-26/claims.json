@@ -1,0 +1,512 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We introduce an inference paradigm, where an observer resolves a single region of a Markov jump process and treats the rest as a black box",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1, introduction",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The data reduction to (q, t) and a topology-free affinity bound are new as far as checked, but the framework is a case of the earlier snippet framework."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "First, it recovers part of the visible-transition bound of Refs. [17, 18] as a particular case",
+      "location": "p. 3, Entropy production bound",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3",
+        "C-004",
+        "C-003"
+      ],
+      "summary": "For one visible edge and A at one end, the excursion expression equals the frequency part of the transition-based estimator."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Depending on the topology, excursions therefore gather sampling points faster than transition-based approaches.",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3",
+        "paper: Eq. (S32)"
+      ],
+      "summary": "Hedged claim; the paper's own counts give 2744 nonzero excursions against about 2220 repeated-transition pairs."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "detailed balance forces P(q, t) = P(−q, t), which yields two independent tests: an equality of outcome frequencies and an equality of conditional duration distributions",
+      "location": "p. 1; Eq. (3); SM App. 1",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM Eqs. (S1)-(S10)"
+      ],
+      "summary": "The path-reversal proof is correct for a single visible state."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the log-ratio ln[P(q)/P(−q)] lower-bounds the largest affinity among cycles carrying outcome q in the underlying network",
+      "location": "p. 1; Eq. (5); End Matter; SM App. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (14), (S11)-(S13)",
+        "C-005"
+      ],
+      "summary": "Both proofs hold under the stated conditions for a continuous-time trajectory."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Third, we derive a lower bound on the total entropy production rate σ̂exc ≤ σ.",
+      "location": "p. 1; Eq. (7); End Matter",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (9)-(12)",
+        "C-001"
+      ],
+      "summary": "Correct log-sum argument for a single visible state."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The latter two results saturate for unicyclic networks",
+      "location": "p. 1; SM App. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM App. 4"
+      ],
+      "summary": "Saturation also needs an observable that resolves the crossing direction and a connected A, as the SM says."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "A similar result also holds for |A| > 1, we show the proof in [46].",
+      "location": "End Matter; Eq. (13)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Eq. (13)"
+      ],
+      "summary": "Eq. (13) is correct with stationary-weighted P(q), although the printed derivation has a flawed step (B-06)."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "σ = K⟨∆sk ⟩ + σA .",
+      "location": "SM Eq. (S23)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (S20)-(S23)"
+      ],
+      "summary": "A three-state example gives σ = 2.242 but K⟨Δs⟩ + σA = 1.862; a ln(π_start/π_end) term is missing."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We apply all three results to a time trace showing the charge occupation of a double quantum dot in a cotunneling regime.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "paper: Eq. (S32)"
+      ],
+      "summary": "No stability diagram, bias or coupling dependence is shown, and apparent two-step jumps can come from missed intermediates."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "every sampled visit to A is a renewal point, so sampled excursions, including those merged by a missed return, remain i.i.d.",
+      "location": "p. 5; SM App. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM App. 6",
+        "C-006"
+      ],
+      "summary": "True for exact state samples, not shown for noisy, averaged and filtered labels; no serial-correlation test is reported."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "All three steps commute with time reversal, so the bounds hold for the processed trajectory, and σ̂exc and σ∆t are compared on the same footing.",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-02"
+      ],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "paper: Fig. S3"
+      ],
+      "summary": "Holds for ideal sampling and in ten emulations; the general step from trajectory to excursion bound needs the unshown independence, and fails for the affinity bound (C-04)."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The bounds therefore survive finite sampling, measurement noise and the assignment of the signal to states, none of which enters their derivation.",
+      "location": "SM App. 6 D",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM App. 6 D",
+        "C-006"
+      ],
+      "summary": "With ideal sampling at 17.2 ms, a network inside the SM's data-like ranges gives ln P+/P− = 0.292 above its true Amax(+1) = 0.131."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Absolute values depend on these choices, whereas the near-saturation and the asymmetries reported above do not [46].",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM App. 6"
+      ],
+      "summary": "The SM contains no analysis in which any processing choice is varied."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Those quantities require only a rule to decide at each instant in time whether the system occupies the resolved region A or not.",
+      "location": "SM App. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4-5",
+        "paper: Fig. 1(c)"
+      ],
+      "summary": "Q̂ needs to know whether each jump into or out of state 3 involved state 1, 2 or 4."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "this split has two-sided binomial probability below 10^−200, so the frequency equality in Eq. (3) is violated",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "The split is about 34 standard deviations from one half; dependence between excursions could not plausibly remove it."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The Kolmogorov–Smirnov distance between the empirical conditionals P(t | + 1) and P(t | − 1) is D ≃ 0.09 [Fig. 2(a),(b)], with a permutation p-value of 4.5 × 10−3",
+      "location": "p. 4; Fig. 2(b)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "Size and p-value agree with a large-sample estimate; the plotted maximum reads 0.083, slightly below the quoted 0.09."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We detect a violation of detailed balance within the first 1% of the record",
+      "location": "Abstract; p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "First crossing at 12.5 s of 1915 s; the text says these are not significance levels."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The same two counts n± give ln[P(+1)/P(−1)] ≃ 1.53, with a 95% bootstrap interval [1.43, 1.63]",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "Recomputed as 1.526; the interval matches the binomial standard error."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Inserting K into Eq. (7) gives σ̂exc ≃ 1.41 s−1 , with bootstrap interval [1.25, 1.57] s−1",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "Recomputed: (2254−490)/1915 s × 1.526 = 1.406 s⁻¹."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "both bounds come close to the values of a generator fitted to the full trace, as expected when a single cycle dominates",
+      "location": "Abstract; p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (S32), (S34)"
+      ],
+      "summary": "97 % and 96 %; the ring carries 99 % of the fitted σ. The comparison is with the fit, not with the device."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "against Amax (+1) ≃ 1.57 (dashed), obtained independently from the generator fitted to the same trace",
+      "location": "Fig. 2 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (S31)",
+        "paper: p. 9 of SM"
+      ],
+      "summary": "The fit uses the same jump counts; Amax is a sum of log count ratios."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "The violation of detailed balance is detected from a single visible state, a counting observable, and about 1% of the total trace, without reconstructing the hidden dynamics.",
+      "location": "Conclusions",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4-5",
+        "paper: Fig. 1(c)"
+      ],
+      "summary": "The observable was computed from the full four-state reconstruction; an observer of the right dot alone cannot form it."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "At negative bias, the excursion statistics single out a rare, directed channel through a state too seldom occupied to appear in the signal histogram.",
+      "location": "Conclusions; SM App. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SM App. 7, 8",
+        "paper: Eq. (S36)"
+      ],
+      "summary": "The 33:1 pattern in the labelled trace is clear; that the level-4 samples are visits to a charge state is not checked event by event."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "To verify that it is a genuine charge state and not an artifact of the assignment, we analyzed a run at a lower bias, 0.705 V (run 5515), where it is more often occupied.",
+      "location": "SM App. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S4",
+        "paper: SM App. 8"
+      ],
+      "summary": "A separate level with 0.8 % weight appears at the predicted position at 0.705 V."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The excursion estimators lie below the exact values in every case.",
+      "location": "Fig. S3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3"
+      ],
+      "summary": "All ten circles and their intervals are below the exact values."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Data availability—The measurement traces as well as the code for analysis is publicly available on GitHub [66].",
+      "location": "p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Data availability"
+      ],
+      "summary": "The repository was not opened in this review."
+    }
+  ]
+}

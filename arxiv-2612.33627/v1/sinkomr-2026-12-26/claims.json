@@ -1,0 +1,992 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The hydrogel layer has lateral dimensions of 5 × 5 cm2 and a thickness of 1.3 ± 0.1 mm, while the PDMS membrane is 1.5 mm thick.",
+      "location": "p.2, Sec. 2.1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1"
+      ],
+      "summary": "Stated dimensions, consistent with Secs. 2.2 and 2.3; the separate problem of h in the model is C-06."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "These measurements yielded a Young’s modulus of approximately 5 kPa for the hydrolyzed gel prior to its integration into the device",
+      "location": "p.3, Sec. 2.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2",
+        "C-001"
+      ],
+      "summary": "No indentation data, sample count or spread is shown, and the FEM runs use 5.58 kPa."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This protocol yields a PDMS membrane with Young modulus of 1.3 ± 0.1 MPa 44 and thickness 1.5 mm.",
+      "location": "p.3, Sec. 2.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.3",
+        "C-008"
+      ],
+      "summary": "The value is taken from a paper that could not be opened, and this pigmented membrane was not measured."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the overall mechanical response is dominated by the soft, continuous PAAm matrix, while the embedded lamellar domains selectively diffract light.",
+      "location": "p.2–3, Sec. 2.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The cited earlier work describes the same mechanism for the same gel family."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The data plotted in the figures of this article are openly available on Zenodo",
+      "location": "p.11, Data availability",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The deposit exists, is open and holds the plotted curves with a README."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "A cross-validated calibration combining RGB imaging and hyperspectral microscopy maps the colour to the local compression of the gel",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.6–2.7, Fig. 2",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Hue is calibrated to wavelength with about 19 nm scatter; the step to compression is assumed, and no held-out check is shown."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Linear fitting (R2 = 0.92) of the 800 point pairs yields the hue–λ calibration curve shown in Fig. 2d.",
+      "location": "p.4, Sec. 2.6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Fig. 2d"
+      ],
+      "summary": "The deposited figure data hold 400 points, with R² = 0.95 on binned data and 0.87 on the points."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This calibration curve is consistent with the one obtained in previous work 40 .",
+      "location": "p.4, Sec. 2.6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "paper: Fig. 2d"
+      ],
+      "summary": "Both curves fall with wavelength, but no quantitative comparison is shown and the earlier one is a guide for the eye."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "with N = h/λ0 being the number of reflective layers, estimated from the gel thickness h = 1.3 ± 0.1 mm, giving N ≈ 2000, consistent with the fabrication specifications.",
+      "location": "p.4, Sec. 2.7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 3",
+        "C-003"
+      ],
+      "summary": "Bragg reflection places layers λ/(2n sinθ) apart, not λ apart, so h/λ0 is not the layer count."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The optical response of the gel limits the range of measurable compressive displacements to 50 µm ≤ wM ≤ 300 µm",
+      "location": "p.4, Sec. 2.7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.7, Fig. 2d",
+        "C-001"
+      ],
+      "summary": "No noise or saturation measurement fixes either limit, although the dynamic range and design rules rest on them."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the normal force can be directly related to the strain field in the gel, independently of the mechanical properties of the membrane.",
+      "location": "p.5, Sec. 3.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 8, Fig. 4a",
+        "C-001"
+      ],
+      "summary": "The force balance holds for a local linear foundation, but measured force and strain are not proportional at low load."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "we plot Fn as a function of ∫︁ A ε dA and obtain a straight line (Fig. 4a), whose slope gives Eeff = 19.9 kPa.",
+      "location": "p.5, Sec. 3.2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a",
+        "C-001"
+      ],
+      "summary": "The data are offset from the forced-origin line; a free fit gives 16.9 kPa with a 147 mN intercept."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "ℓ follows the predicted scaling, Eq. (4), with any adjustable parameter (Fig. 4b).",
+      "location": "p.5–6, Sec. 3.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 4b",
+        "C-001"
+      ],
+      "summary": "The FEM data follow Eq. 4 up to a few millimetres but fall well below it at the largest values."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Similarly, ξ follows the predicted scaling ξ = ηth /[12 (1 − νPDMS )]1/4 , with a prefactor of the order of the unit η = 0.69",
+      "location": "p.6, Sec. 3.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c",
+        "C-001"
+      ],
+      "summary": "The trend holds on average, but ξ also varies with membrane modulus by up to about a factor of two."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The analytical profile, obtained without any further adjustable parameters, agrees very well with both the numerical and experimental results when using the effective modulus Eeff = 19.9kPa (Fig. 5a).",
+      "location": "p.6, Sec. 3.2",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a",
+        "C-001"
+      ],
+      "summary": "The shapes agree, but all three profiles were scaled to one amplitude, so the depth was not tested."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The simulations are performed with the parameters of our device EPDMS = 1.3 MPa, th = 1.5 mm, E = 5 kPa and hgel = 1.3 mm",
+      "location": "p.6, Sec. 3.2; Fig. 6 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Fig. 6 caption"
+      ],
+      "summary": "Deposit headers give FEM gel E = 5.58 kPa and h = 1.2 mm, not the stated 5 kPa and 1.3 mm; both lie within the stated spread."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "the indentation stiffness predicted by Eq. (9), Fn /δ ≃ 4.8 N/mm, agrees with the simulations and the force reconstructed from the experimentally measured strain field (Fig. 5b), confirming the validity of the model.",
+      "location": "p.6, Sec. 3.2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 5b, Fig. 4a",
+        "C-001"
+      ],
+      "summary": "The plotted model is 5.17 N/mm, not 4.8, and the 'optical' force uses a modulus fitted to the measured force."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "For our device, the measured effective length is ℓeff = 1.77 mm (orange symbol in Fig. 6a).",
+      "location": "p.6, Sec. 4.1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Sec. 3.2",
+        "C-001"
+      ],
+      "summary": "ℓeff is computed from Eq. 4 and an FEM-fitted η, not measured (plotted symbol 1.72 mm); the measured profile shape is consistent with it."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "The resulting normal force is equivalent to that obtained by compressing the gel uniformly over a circular area of effective radius aeff = a + √ 2 ℓeff .",
+      "location": "p.5, Sec. 3.1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 7–9, Fig. 6b",
+        "C-001"
+      ],
+      "summary": "An edge (one-dimensional) approximation that FEM supports near this device's parameters but not for stiff, thick membranes."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "It has an active area of 5 × 5 cm2 , a pressure range of 1–8 kPa",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 7, Sec. 4.3",
+        "C-001"
+      ],
+      "summary": "Shown only as mean applied pressure under one 15 mm flat punch; 7.8 kPa was the highest load applied."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The two quantities are linearly related over the range of pressures investigated (Fig. 7a), with a slope of 0.073 ± 0.001 kPa per hue unit (R2 = 0.995).",
+      "location": "p.7, Sec. 4.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7a",
+        "C-001"
+      ],
+      "summary": "The deposited fit reproduces the slope and R² for one loading run with a flat punch."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Pressure carried by the gel under the indenter, P = ϕ Fn /A0 , versus the hue averaged over the same area",
+      "location": "p.7, Fig. 7 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Fig. 4a, Fig. 7a"
+      ],
+      "summary": "The plotted values are Fn/A0, as Sec. 4.3 says, not ϕFn/A0 as the Fig. 7 caption says; a caption correction."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the mean hue under the indenter exceeds its unloaded value by two standard deviations at P ≈ 0.9 kPa, which sets the lower detection limit.",
+      "location": "p.7, Sec. 4.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.3",
+        "C-001"
+      ],
+      "summary": "The criterion is stated, but the unloaded mean, its standard deviation and the data are not shown."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "These experimentally determined pressure limits are consistent with the accessible pressure range predicted in Section 4.2, from Pmin ≈ 1.4 kPa to PM ≈ 8.2 kPa.",
+      "location": "p.7, Sec. 4.3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Sec. 4.3, Fig. 7a"
+      ],
+      "summary": "The upper experimental 'limit' is just the largest load applied, so it cannot test the predicted saturation."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The dynamic range PM /Pmin = δM /δm ≈ 6 is therefore fixed by the optical response of the gel and is independent of the the mechanical properties of both the membrane and the gel.",
+      "location": "p.7, Sec. 4.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Eq. 10"
+      ],
+      "summary": "It follows within a linear model with fixed displacement limits; the limits are not measured and nonlinearity is ignored."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "A simple elastic model rationalises the response of the device and provides design rules for tuning the spatial resolution and the accessible range of applied pressures through the mechanical properties of the two elastic layers.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Figs. 5, 6",
+        "C-001"
+      ],
+      "summary": "The rules agree with FEM in part of parameter space, but only one membrane and gel were built and tested."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "a millimetric lateral resolution, and a temporal bandwidth of at least 100 Hz.",
+      "location": "Abstract (lateral resolution part)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. 9e, Secs. 4.1, 5.1",
+        "C-001"
+      ],
+      "summary": "No resolution test is made; two 5 mm posts with a 5 mm gap give one merged half-height contour."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "demonstrating that the optical response of the sensor can resolve loading oscillations at least up to 100 Hz.",
+      "location": "p.8, Sec. 4.4; Abstract and Conclusions",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8b",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "A saturated black-pixel count follows a 100 Hz drive; no pressure, amplitude or phase is measured at that rate."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "A sinusoidal fit returns a frequency of 100.1 ± 0.1 Hz",
+      "location": "p.8, Sec. 4.4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8b caption",
+        "C-001"
+      ],
+      "summary": "The caption gives ± 0.2 Hz and the deposited fit is 99.97 Hz."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "both signals remain stationary over many cycles, confirming that the deformation is fully reversible in both the z-direction (layer spacing) and the xy-plane (contact area).",
+      "location": "p.8, Sec. 4.4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8a",
+        "C-001"
+      ],
+      "summary": "Stationary over ten cycles, but the pressure trace was rescaled to peak at 8.1 kPa and no unloaded state is shown."
+    },
+    {
+      "id": "D-12",
+      "group": "D",
+      "text": "Both quantities reproduce identically across all cycles, with no measurable drift in the response.",
+      "location": "p.8, Sec. 4.4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8c–d",
+        "C-001"
+      ],
+      "summary": "Area and unloaded baseline repeat; the loaded pressure sits at the scaled maximum and cannot show drift."
+    },
+    {
+      "id": "D-13",
+      "group": "D",
+      "text": "The same behavior is observed when the contact duration is doubled to 20 s.",
+      "location": "p.8, Sec. 4.4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.4"
+      ],
+      "summary": "No 20 s data are shown."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Remarkably, we find that this perimeter closely matches the indenter shape, represented by the white shaded area.",
+      "location": "p.8, Sec. 5.1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "C-001"
+      ],
+      "summary": "Contours follow the drawn overlays for isolated shapes, but overlay sizes disagree with the captions and no error is quantified."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "we therefore shift this contour inwards by a distance ℓeff = 1.77 mm, as determined in Section 3.2.",
+      "location": "p.8, Sec. 5.1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The plotted contours were shifted by about 2–2.6 mm with a curvature-dependent model rule, not by 1.77 mm as described."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "by t = 29.8 s, corresponding to the end of the relaxation, the profile has become both shallower and more narrow, indicating that the fluid has relaxed the applied stress.",
+      "location": "p.9, Sec. 5.2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 10a, c",
+        "C-001"
+      ],
+      "summary": "Profile depth and the independent rheometer force both fall after the plate stops."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "In Fig. 10b we show the comparison between the apparent gap imposed by the rheometer and the maximum indentation |δ| measured by the pressure sensor.",
+      "location": "p.9, Sec. 5.2; Fig. 10b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 10b, Sec. 5.2",
+        "C-001"
+      ],
+      "summary": "Fig. 10b plots gap − |δ|, reaching −0.2 mm; the text's own statement implies gap + |δ|. A plotting correction."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "in Fig. 10c we compare the force measured by the rheometer and the spatially resolved pressure measured by our device.",
+      "location": "p.9, Sec. 5.2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 10c, Sec. 4.3",
+        "C-001"
+      ],
+      "summary": "Spatial and time patterns are shown, but the kPa relation is unstated and the force's time axis was stretched and aligned to the pressure peak."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "we observe that the curves display a qualitatively self-similar shape across the different positions on the sensor, with a sharp increase followed by relaxation.",
+      "location": "p.9, Sec. 5.2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 10c",
+        "C-001"
+      ],
+      "summary": "All four traces rise together, peak at 19.7 s and then decay."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "squeeze flow of a yield-stress fluid",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract, Sec. 5.2"
+      ],
+      "summary": "No yield stress is measured or cited for the formulation."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "the sphere returns to the same position after each full revolution, maintaining a consistent trajectory over the entire duration of the experiment, confirming both the positional accuracy and the cycle-to-cycle repeatability of the sensor.",
+      "location": "p.10, Sec. 5.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11",
+        "C-001"
+      ],
+      "summary": "The path is circular and the force periodic, but positions are shown for one revolution and accuracy has no reference."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "we obtain the normal force as a function of time, which agrees well with that measured simultaneously by the rheometer (Fig. 11).",
+      "location": "p.10, Sec. 5.3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Fig. 11k"
+      ],
+      "summary": "The periodic variation agrees, but the mean was set equal to the rheometer's and the rheometer trace shifted in time, neither disclosed."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "with the pressure sensor we observe more pronounced fluctuations in the signal, which we attribute to the higher time resolution with which images were acquired",
+      "location": "p.10, Sec. 5.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11k"
+      ],
+      "summary": "No test separates real force variation from noise in the sensor estimate."
+    },
+    {
+      "id": "E-11",
+      "group": "E",
+      "text": "the torque measured by the rheometer can be converted into a shear force, yielding a dynamic friction coefficient of µ = 1.5 ± 0.2.",
+      "location": "p.10, Sec. 5.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Fig. 11k"
+      ],
+      "summary": "The value follows from the plotted forces only through an unstated factor 0.6; without it the ratio would be about 2.7."
+    },
+    {
+      "id": "E-12",
+      "group": "E",
+      "text": "This value lies within the range reported for dry elastomer friction against rigid surfaces, µ ∼ 1, which depends on sliding velocity and surface roughness 47 .",
+      "location": "p.10, Sec. 5.3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007"
+      ],
+      "summary": "The cited paper's abstract gives no friction magnitude and its full text could not be opened."
+    },
+    {
+      "id": "E-13",
+      "group": "E",
+      "text": "providing local friction information that is inaccessible to conventional tribometers, which report only bulk, averaged friction.",
+      "location": "p.11, Sec. 6",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-09"
+      ],
+      "basis": [
+        "paper: Sec. 5.3, Fig. 11k",
+        "C-001"
+      ],
+      "summary": "The tangential force is the rheometer's single torque signal; the sensor measures no local shear."
+    },
+    {
+      "id": "E-14",
+      "group": "E",
+      "text": "the trajectory of the finger is irregular and non-periodic, yet the sensor tracks it continuously without loss of signal",
+      "location": "p.10, Sec. 5.4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12a–f",
+        "C-001"
+      ],
+      "summary": "Frames and a continuous deposited trajectory show the contact followed throughout."
+    },
+    {
+      "id": "E-15",
+      "group": "E",
+      "text": "the contact region, defined by the isopressure contour at P = 5 kPa, evolves in position, size, and shape over time",
+      "location": "p.10, Sec. 5.4; Fig. 12 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12 caption, Sec. 3.2"
+      ],
+      "summary": "The caption defines the contour as 118 µm indentation, about 1.8 kPa by the paper's own conversion."
+    },
+    {
+      "id": "E-16",
+      "group": "E",
+      "text": "the sensor simultaneously resolves contact position, contact geometry, and normal pressure in two dimensions and in time",
+      "location": "p.10, Sec. 5.4; Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 12g",
+        "C-001"
+      ],
+      "summary": "Position and contour are resolved, but the pressure trace was rescaled to run from 0 to 8 kPa; its lower values depart from Fig. 7a."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "These results establish the sensor as a metrological tool at the intersection of rheology, tribology and soft tactile sensing.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "E-05",
+        "E-09",
+        "E-16"
+      ],
+      "basis": [
+        "paper: Sec. 4.3, Figs. 8, 10–12",
+        "C-001"
+      ],
+      "summary": "Calibrated for one flat punch; the applications use unstated, adjusted conversions, so quantitative use across rheology, tribology and touch is not shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "A recent full-field sensor based on a stretch-sensitive mechanochromic hydrogel demonstrated pressure measurements with high spatial resolution over a range of 0.2–1.5 MPa. 39",
+      "location": "p.2, Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The source's text reports indentation up to about 1 MPa; 0.2–1.5 MPa was not found, and it describes an elastomer."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "The absence of embedded electronics and the purely optical readout make the sensor inherently compatible with wet, deformable and biologically relevant interfaces.",
+      "location": "p.10, Sec. 6",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. 2.4, 5.2, 5.4"
+      ],
+      "summary": "Fluid and oiled-finger tests work briefly; no test of swelling drift, water uptake or biocompatibility."
+    }
+  ]
+}

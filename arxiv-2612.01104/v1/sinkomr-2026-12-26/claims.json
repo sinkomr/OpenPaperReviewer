@@ -1,0 +1,469 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "conventional AC-coupled readout introduces an additional electrical memory timescale, which can substantially exceed the intrinsic recovery time of the SNSPD",
+      "location": "Abstract; Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from RC time constants and is documented in the cited literature."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the MCR architecture reshapes the conventional quasi-unipolar readout pulse into a bipolar response with a pronounced negative-area component",
+      "location": "Abstract; Figs. 2c, 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2c, 3a"
+      ],
+      "summary": "Seen directly in simulation and measurement; the measured values used are not stated."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "For the parameters considered here, the critical coupling capacitance is approximately 0.8 nF.",
+      "location": "Sec. 2, Eq. (1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed: 0.8 nF for 500 nH and 50 ohm."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the RL parameters can be designed (R_RL = R_L and L_RL = C_tot R_L^2) to achieve monotonic bias-current recovery without overshoot.",
+      "location": "Sec. 4; Eqs. (2)-(3)",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (2)-(3), Fig. 2d"
+      ],
+      "summary": "Exact for ideal elements: the load is a frequency-independent resistance."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The readout pulse amplitude is also maintained at a comparable level.",
+      "location": "Sec. 2, Fig. 2c",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Holds for the ideal simulated edge."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The measured MCR pulse amplitude is approximately 81% of that obtained with the conventional readout",
+      "location": "Sec. 3.1, Fig. 3a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the plotted peaks."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "This discrepancy is mainly attributed to the insertion loss introduced by the practical RL branch in the experimental circuit",
+      "location": "Sec. 3.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. 3.1, Fig. 3a"
+      ],
+      "summary": "No evidence given; pulse differentiation with a finite rise time explains the number as well."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The SDE and DCR curves obtained with the MCR readout are nearly identical to those obtained with the conventional readout.",
+      "location": "Sec. 3.1, Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "SDE shapes agree; the DCR offset is visible and its stated cause untested."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The MCR readout exhibits a timing jitter of 19.5 ps, which is nearly identical to that of the conventional readout.",
+      "location": "Sec. 3.1, Fig. 3c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Histograms and Fig. 5 agree."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "its shortened electrical memory modifies the low-frequency response of the readout chain and suppresses low-frequency noise contributions.",
+      "location": "Sec. 3.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Sec. 3.1"
+      ],
+      "summary": "No noise data support the stated cause."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "the detector maintains a smooth and monotonic bias-current recovery without observable ringing or overshoot.",
+      "location": "Sec. 3.1, Fig. 3d",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b, 3d"
+      ],
+      "summary": "g2 shows no overshoot signature, but is insensitive to it on an efficiency plateau."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "the SNSPD experiences a larger effective load resistance during its bias-current recovery, resulting in a somewhat shorter effective recovery time.",
+      "location": "Sec. 3.1, Fig. 3d",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1 text and Fig. 3d",
+        "C-009"
+      ],
+      "summary": "A 1.085 resistance ratio cannot produce the measured 1.2 to 1.7 ratio of recovery times."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "maintaining nearly unchanged timing performance at low count rates",
+      "location": "Abstract; Secs. 3.1, 4; Figs. 3, 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Figs. 3c, 5"
+      ],
+      "summary": "Two measurements show equal low-rate jitter."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the MCR readout maintains a nearly constant maximum applicable bias current as the count rate increases",
+      "location": "Sec. 4; Sec. 3.2, Fig. 4a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Upper current is constant within reading error at all rates shown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The maximum applicable bias current therefore decreases with increasing count rate",
+      "location": "Sec. 3.2, Fig. 4b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The decrease is clear in the data."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The resulting charge accumulation in the coupling capacitor produces a count-rate-dependent baseline shift, which perturbs the effective bias condition of the SNSPD.",
+      "location": "Sec. 3.2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4b",
+        "C-002"
+      ],
+      "summary": "An order-of-magnitude estimate and prior work agree with the mechanism."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "By configuring the readout memory time to be comparable to the electrical recovery time of the nanowire, the MCR architecture ... suppressing charge accumulation and the associated baseline and bias-point drift at high count rates.",
+      "location": "Abstract; Secs. 3.2, 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eqs. (2)-(3), Fig. 4",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The bias drift is removed by the branch's DC path, independent of the capacitor; the circuit effect stands."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Experimentally, the MCR architecture reduces the timing jitter from approximately 45 ps to 29 ps at 10 Mcps",
+      "location": "Abstract; Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 5, Sec. 3.2"
+      ],
+      "summary": "Read correctly from a smooth data series; obtained at each readout's own bias, one device."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "By mitigating baseline shifts and fluctuations[18], the MCR readout helps maintain a more stable pulse-detection threshold, thereby reducing the associated timing degradation at high count rates.",
+      "location": "Sec. 3.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Sec. 3.2",
+        "C-004"
+      ],
+      "summary": "No baseline data, and the cited source's preprint reports the opposite trend in its tested range."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the detector achieves a 3-dB count rate of 130 Mcps",
+      "location": "Sec. 3.3, Fig. 6; Sec. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with the plotted points; flux axis is normalized."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "For a single SNSPD with a kinetic inductance of approximately 200 nH, the MCR readout enables a maximum measured count rate of 254 Mcps",
+      "location": "Abstract; Fig. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6, Sec. 3.3"
+      ],
+      "summary": "The figure shows it; counting details needed to audit it are missing."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "at which the readout circuit is no longer the dominant limiting factor of the detector's count-rate capability.",
+      "location": "Abstract; Secs. 3.3, 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 6, Sec. 3.3",
+        "C-002"
+      ],
+      "summary": "Reaching a rate near R_L/L_k is shown; that the readout is not limiting is not tested."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Here, we introduce a memory-configurable readout (MCR) architecture that treats the electrical memory time of the AC-coupled readout circuit as an independently configurable design parameter.",
+      "location": "Abstract; Secs. 1, 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Sec. 1",
+        "C-001",
+        "C-003",
+        "C-005"
+      ],
+      "summary": "The topology and the idea of shortening memory precede; the matched rule and its demonstration remain."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "parallel RL networks have also been employed to improve the transient response of high-speed SNSPD readout circuits[9, 24-28].",
+      "location": "Sec. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-005",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "[25], [27] and the on-chip RL branches of [9], [24] bear out the sentence; [26], [28] not judged."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The reduced coupling capacitance shifts the lower cutoff frequency of the readout chain upward, relaxing the requirement for kHz-level low-frequency response",
+      "location": "Sec. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows directly from the smaller capacitor."
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The photon number is encoded in the pulse amplitude, which increases linearly with photon number.",
+      "location": "Sec. III, p. 2; Figs. 1, 7a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7a"
+      ],
+      "summary": "Fig. 7a gives 128, 241, 353 mV; successive steps of 113 and 112 mV agree."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Both rise and fall times stay nearly constant with a mean of 658 ps and 14.3 ns, respectively.",
+      "location": "Sec. V A, p. 7; Fig. 7b,c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Rise times agree within their scatter; fall times spread 1.9 ns (13.5 to 15.4 ns), about 13 % of the mean."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "They confirm the linear increase of the pulse amplitude with n, while the time constants remain constant across n within measurement uncertainty",
+      "location": "Sec. IV, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7c"
+      ],
+      "summary": "Fig. 7c: n = 2 at 13.5 ± 0.3 ns and n = 3 at 15.4 ± 0.3 ns do not overlap."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "These time constants are independent of the number of pixels clicking, as the decay constant of the SND is defined by the total inductance of the device",
+      "location": "Sec. III, p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 7c",
+        "C-011"
+      ],
+      "summary": "The data show only approximate independence, and the circuit argument was not checked in the cited full text."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "We find that the amplifier causes an undershoot that scales with the maximum voltage transient amplitude. After approximately 140 ns, the signal returns to its baseline.",
+      "location": "Sec. III, p. 2; Fig. 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1"
+      ],
+      "summary": "The undershoot does scale with amplitude; at 140 ns the traces are still a few millivolts below zero."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The PNR capabilities at this repetition rate are not compromised by the undershoot as the falling edge shape is preserved.",
+      "location": "Sec. III, p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 4"
+      ],
+      "summary": "All data were taken at 8 MHz and the click classes remain well separated."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we preserve the precise arrival time of the detection event while mapping the photon number onto the time interval between the rising and falling edges, allowing clear separation of the events.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 4a",
+        "C-001"
+      ],
+      "summary": "Figs. 3 and 4a show three Δt groups while the rising-edge or vertex time is kept; the same scheme was demonstrated earlier."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Since both timestamps are referenced to the same trigger pulse, computing their difference removes the common-mode jitter contribution from the sync signal itself.",
+      "location": "Sec. III, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "A sync offset common to both time stamps cancels in their difference."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Consequently, the resulting time tag is defined by an effective constant fraction of 1 (i.e. 100 %) of the maximum amplitude, which is invariant to changes in the pulse amplitude.",
+      "location": "Sec. III, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b"
+      ],
+      "summary": "The vendor manual could not be reached; Fig. 6b shows a residual 0.11 ns shift with n, so invariance holds at best approximately."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We identify three islands, which correspond to each photon level.",
+      "location": "Sec. III, p. 3; Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Three separated groups are visible in both panels."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "This provides a higher certainty, compared to results from previous works18 which provided a probabilistic photon number distribution.",
+      "location": "Sec. III, p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "No common metric is compared, and the cited work itself assigns events from rising- and falling-edge time tags."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Most importantly, compared with previously shown techniques, once the boundaries are determined we can provide n on an event-by-event basis rather than a probability distribution.",
+      "location": "Sec. IV, pp. 6–7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-003"
+      ],
+      "summary": "Earlier dual-edge time-tagging work already assigns individual events, including on a series-connected SNSPD."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Other works show an intrinsic photon-number-resolution by recording the events with two trigger levels on the rising edge17",
+      "location": "Sec. III, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The preprint of [17] sweeps a single trigger level; the published version was not reachable."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The result is depicted in Figure 4a and we find good agreement between the data and the model.",
+      "location": "Sec. III, p. 4; Fig. 4a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "The cores fit closely; the valleys and far tails hold 1.4 to 4 times more counts than the model."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "From this we obtain a mean photon number at the detector of µdet = 0.15, which intrinsically accounts for all optical losses along the path",
+      "location": "Sec. III, p. 4; Eq. (1)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1)"
+      ],
+      "summary": "The count rate that enters Eq. (1) is not given."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The mean photon number determined from the area ratios of the model yields a slightly lower value of µ = 0.12.",
+      "location": "Sec. III, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Areas read from Fig. 4a give μ ≈ 0.04–0.07 (Poisson) or 0.105 (uniform three-pixel model), and no model is stated."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Due to the free space illumination scheme, we most likely do not have an ideal click distribution of the three-pixel device, leading to an underestimation of the 2- and 3-photon events",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "No pixel illumination is measured; the class ratios match an ideal uniform three-pixel model at one μ."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The boundaries are b12 = 6.48 ns and b23 = 9.53 ns and can be used for event-based assignment.",
+      "location": "Sec. III, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Refitting the plotted EMG curves with area weights gives 6.47 and 9.53 ns."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This shifts the prior toward lower click numbers but, owing to the clear separation of the peaks, does not move the boundaries.",
+      "location": "Sec. III, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Changing μ from 0.15 to 0.12 moves the refitted boundaries by 0.01 ns."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "We find that even at T = 0.99, the leakage fraction remains below 0.01 % and that it remains unchanged for the area-ratio derived µ.",
+      "location": "Sec. III, p. 5; Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 reads about 9×10^-5; a refit of Fig. 4a gives 5–7×10^-5."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Using this technique, we assign each detection event to n = 1, 2, or 3 photons with 99 % posterior confidence across all three classes.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Figs. 4, 5",
+        "paper: Sec. III"
+      ],
+      "summary": "Holds as a fitted-model posterior for click number, for all but about 1 in 10^4 events; per-class figures and independent validation are absent."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Consequently, the assignment confidence is expected to increase further for lower mean photon numbers.",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (4)"
+      ],
+      "summary": "By Eq. (4), lowering μ lowers the priors of the rare classes and so their posteriors; only one μ was measured."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The timing jitter decreases as n increases",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6a",
+        "C-006"
+      ],
+      "summary": "Both modes give lower jitter for n ≥ 2 than n = 1, but CFD jitter rises from n = 2 to n = 3 and no uncertainties are given."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "For the higher photon numbers n ≥ 2 we obtain timing jitter below 41 ps for all configurations.",
+      "location": "Sec. III, p. 6; Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6a"
+      ],
+      "summary": "All four plotted points lie at or below 41 ps within reading accuracy."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "we find CFD yields lower jitter for single-photon events",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 6a"
+      ],
+      "summary": "The two channels as configured give about 60 and 161 ps, a large difference visible in the raw maps."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Because of the working principle of the edge trigger, it allows only one threshold to be set for all photon levels. As a consequence, only an unoptimized threshold for the single-photon event can be used.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Sec. III pp. 2, 3, 4"
+      ],
+      "summary": "The 15 mV level is 43 % of the 35 mV single-photon pulse, near the 50 % the paper calls optimal."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "In contrast to that, CFD mode eliminates this effect almost completely, and the mean tver stays nearly constant and varies by less than 110 ps.",
+      "location": "Sec. III, p. 6; Fig. 6b",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 6b"
+      ],
+      "summary": "Fig. 6b gives a CFD spread of 0.11 ns against 0.44 ns for the edge trigger."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The main advantage of timestamps acquired in CFD mode is that they are determined by the vertex of the pulse, which eliminates the threshold dependence and compensates for pulse amplitude variations.",
+      "location": "Sec. IV, p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b",
+        "C-007"
+      ],
+      "summary": "CFD reduces the amplitude dependence; no threshold was scanned and a 0.11 ns shift remains."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Additionally, a time-walk contribution of the timing jitter arises from variations in the pulse amplitude due to the amplifier’s undershoot behavior.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1"
+      ],
+      "summary": "The mechanism is plausible but its contribution was not measured; no other repetition rate or previous-pulse sorting is shown."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "In particular, a variation of the shunt resistors of each branch can lead to a slight variation in the output voltage transient and influence the pulse height.",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "Pixel mismatch, position delay and taper absorption are offered without any test."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "Comparing these two trigger mechanisms, we consider the CFD mode to be advantageous for quantum applications.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Figs. 3, 6"
+      ],
+      "summary": "Supported for this setup at 8 MHz; the edge alternative was run at a single level on a different chain."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "However, conventional single-channel edge-triggered readout struggles to resolve the photon number n in real time or to characterize how timing jitter depends on n.",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-006"
+      ],
+      "summary": "True of a single rising-edge threshold; single-channel dual-edge readout and jitter-versus-n studies existed."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Altogether, our results establish dual-triggering as a robust, low-latency readout scheme for PNR detectors",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: Sec. III",
+        "paper: Sec. IV"
+      ],
+      "summary": "The scheme separates click numbers in one data set; neither latency nor robustness to rate, bias, intensity or time was measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "It removes the need to split the signal into many channels for coincidence counting, which comes with the downside of requiring multiple coax lines and reduced amplitude",
+      "location": "Sec. IV, p. 7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "One cryogenic line suffices, but this demonstration itself split the signal four ways."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Moreover, this separation makes complex post-signal processing14 no longer necessary, allows for real-time signal processing, and enables the determination of n-dependent detector metrics.",
+      "location": "Sec. IV, p. 7",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "Only jitter and mean delay were extracted, offline; no real-time processing is shown."
+    }
+  ]
+}

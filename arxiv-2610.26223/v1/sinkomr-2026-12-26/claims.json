@@ -1,0 +1,694 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "its quantitative characterization remains challenging due to the absence of standardized measurement protocols",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "No qubit-specific sidewall protocol is evident; the semiconductor precedents are cited by the paper."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Recent studies have highlighted sidewall profiles and angles as structural parameters that may influence the coherence times of superconducting qubit devices",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "[12] and [13] support the sentence; [11] reports a negligible edge-profile effect."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The interfaces of a transmon qubit components (metal-air, metal-substrate, oxide-metal, etc.) each contribute to the dielectric loss relaxation time as",
+      "location": "Sec. II.B, Eq. (1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1)",
+        "C-001"
+      ],
+      "summary": "Dimensionally inverted: the expression is a decay rate, not a time."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Gauss’ law establishes that the surface charge density (which is directly proportional to the electric field) is inversely proportional to the radius of curvature for a surface protrusion",
+      "location": "Sec. II.B, Eq. (3)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (3)",
+        "C-001"
+      ],
+      "summary": "Field rises at sharp features, but 1/ρ holds only for special geometries, not by Gauss's law."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "a 200 nm Al film is expected to display a superconducting penetration depth around λ = 60 nm",
+      "location": "Sec. II.B",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited measurement gives 54 nm at 207 nm."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The framework introduces a refined root mean square lateral sidewall roughness descriptor",
+      "location": "Abstract; Sec. II.C, V",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Eqs. (4), (B1), (B4)-(B5)",
+        "C-007"
+      ],
+      "summary": "A specified, height-averaged Rq whose printed projection is wrong; no gain over usual Rq is shown."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "and a new curvature-equivalent radius for quantifying vertical sidewall morphology",
+      "location": "Abstract; Sec. II.C, V",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The descriptor is defined explicitly; its novelty was not independently searched."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "For the measurement geometry used in this work, this projection is approximated by",
+      "location": "App. B.2, Eq. (B1): XLSP,i(y) ≈ ZAFM,i(xAFM, y) cos θ",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B.2, Eq. (B1), Fig. 6",
+        "C-007"
+      ],
+      "summary": "If applied as written, Rq is low by a factor of about 1.2 to 2 or more."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The effective radius of the batch of probes used - including wear - was estimated from images and profiles of a sample designed for AFM probe characterization and found to be",
+      "location": "Sec. VI.B, Eq. (5): 10.9 nm; App. E",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. C.1, C.2, App. E, Figs. 7-8",
+        "C-006"
+      ],
+      "summary": "10.9 nm rests on an assumption at odds with the stated sample radius and observed radii."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Consequently, the method remains traceable through the AFM calibration",
+      "location": "App. C.3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-04"
+      ],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: App. C.3"
+      ],
+      "summary": "Calibrated axes do not make an assumed tip radius traceable."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The local radius of curvature corrected for the probe radius is therefore given by",
+      "location": "App. B.3, Eqs. (B8)-(B9), (C4)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (B7)-(B9), (C4), App. C.4, Sec. III.B"
+      ],
+      "summary": "The basic correction is right; the piecewise form and two signs are wrong."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "a conservative lower limit of 21.8 nm is applied on the observed radius of protrusions",
+      "location": "App. E.1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: App. E.1"
+      ],
+      "summary": "A stated floor; 'conservative' only in one direction, and its effect on Rρ is not shown."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Corrected for the probe shape, the best estimate of the local radius of curvature is ρ = ρOBS − ρeff probe = −21.8 nm + 10.9 nm = −10.9 nm.",
+      "location": "Sec. III.B",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Sec. III.B, Fig. 4c, App. E.1"
+      ],
+      "summary": "A floored value quoted as a best estimate."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "the height-based sidewall detection method provides a robust and reproducible definition of the transition length",
+      "location": "Sec. II.E (and the same statement for the gradient-based method)",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.E, Fig. 2"
+      ],
+      "summary": "Robustness and reproducibility are asserted from two example profiles."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "all measurements were checked for signs of instability and related artifacts",
+      "location": "App. D",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. D"
+      ],
+      "summary": "Criteria are stated but no data show they were met."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "A short-wavelength cutoff of λS = 8 nm and λS = 25 nm was applied to the capacitor and electrode profiles, respectively.",
+      "location": "Sec. III.B",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III.B versus Sec. VI.C"
+      ],
+      "summary": "Methods and results assign the two cutoffs oppositely."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "ranges from approximately 2-5 nm for the Josephson junction structures to approximately 20 nm for the readout resonators",
+      "location": "Sec. III.A",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3f-h, Sec. III.A, Sec. VI.C"
+      ],
+      "summary": "Fig. 3 shows 0.8-2.5 nm for junctions and at most 13 nm for readout resonators."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "A sidewall with a visible local pit exhibits an increased roughness value of approximately 30 nm.",
+      "location": "Sec. III.A",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3f-h"
+      ],
+      "summary": "No figure contains a value near 30 nm."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "ranges from approximately 0.3–0.6 nm for the qubit components and up to approximately 5 nm for the readout resonators",
+      "location": "Sec. III.A",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3f-h"
+      ],
+      "summary": "Resonator error bars reach about 3 nm, not 5, and are thinly defined."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "For device 8, we observe that repeated measurements with Probe 1 as well as an additional measurement with Probe 2 give results that agree within the uncertainty.",
+      "location": "Fig. 3 caption",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3h"
+      ],
+      "summary": "Overlap is with line scatter; the probe means differ by up to 50%."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The relative difference in sidewall roughness between devices 11 and 12 is comparable to the small variation observed in repeated measurements using the same probe.",
+      "location": "Fig. 3 caption",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3h"
+      ],
+      "summary": "The two devices differ by 65%, far above same-probe scatter."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "one profile (Capacitor pad of device 4) is significantly different",
+      "location": "Sec. III.B",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "The outlying profile in Fig. 4a is plotted as device 3."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The electrodes have values of Rρ in the range from 35 to 82 nm, while the capacitor pads have values in the range from 51 to 151 nm.",
+      "location": "Sec. III.B, Fig. 4d",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "B-07",
+        "B-11"
+      ],
+      "basis": [
+        "paper: Fig. 4d, Sec. III.B, Sec. VI.C, App. E"
+      ],
+      "summary": "Plotted correctly, but absolute values depend on an unestablished probe correction and filter choices."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The observed variation between sidewall profiles at the same spot ranges from 2 to 10 nm",
+      "location": "Sec. III.B",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "Plotted bars reach about ±20 nm."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Both AFM profiles reveal partly shallow and wide sidewall angle PDFs, clear asymmetries about the midpoint, and some distributions even being bimodal",
+      "location": "Sec. III.C, Fig. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The two plotted distributions show what is described."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Across devices and circuit features (even within a single qubit) a large variety of shapes and sidewall angle distributions are observed.",
+      "location": "Sec. III.C",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Figures show different shapes across devices and features."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The standard uncertainty associated with the above variation is estimated to be 10–20% for RqLSP .",
+      "location": "App. F.1, Table II",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. F.1, Fig. 3h"
+      ],
+      "summary": "Range asserted without a calculation."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "represents a conservative upper limit for the contribution from each individual source of variation, including probe-to-probe variation, probe degradation, experimental parameters, and data processing",
+      "location": "App. G (s(RqLSP) = 4.1%); Table II",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3h, App. G, Table II"
+      ],
+      "summary": "The plotted probe-to-probe scatter is about 20%, not below 4%."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "it is estimated that the influence of particles and contamination on the images shown is close to zero %",
+      "location": "App. G",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. G, Fig. 4a"
+      ],
+      "summary": "No data shown."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Based on calibration measurements using certified reference standards, this contribution is estimated to be below 3%.",
+      "location": "Sec. IV.B",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV.B"
+      ],
+      "summary": "Calibration data and standards are not given."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the combined measurement uncertainty (k = 1) for the morphological descriptors investigated in this work is estimated to be in the range of 15-30%",
+      "location": "Sec. IV.B",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. IV.B, Table II, App. F"
+      ],
+      "summary": "15-30% is not derived from the budget given and is not propagated to results."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "relative differences in sidewall descriptors can typically be determined much more precisely than the variability observed when different probes or measurement parameters are used",
+      "location": "Sec. IV.A",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Same-probe repeats scatter less than probe changes in Fig. 3h."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "a possible bias associated with the AFM approach using an AFM probe and the associated data-processing procedure is regarded as part of the measurement method and is therefore not treated as a separate uncertainty contribution",
+      "location": "Sec. IV.B",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV.B, App. B.3"
+      ],
+      "summary": "Consistent for Rq, not for the probe-corrected Rρ."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "The descriptors and measurement procedures are applied to different components of qubit devices, forming the basis of a proposed sidewall characterization protocol.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The measurements and protocol summary are shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "This provides a foundation for quantitative comparisons of fabrication processes across laboratories, enabling future investigations of correlations between sidewall geometry and qubit performance.",
+      "location": "Abstract; Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "B-04",
+        "E-02",
+        "E-05"
+      ],
+      "basis": [
+        "paper: Sec. IV, App. B, E, G, Fig. 3h"
+      ],
+      "summary": "A draft protocol; cross-laboratory comparability is not demonstrated."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "shown to provide consistent and physically meaningful measures of sidewall geometry",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-04",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Sec. III-V, Fig. 3h, App. E"
+      ],
+      "summary": "Large roughness contrasts are resolved; accuracy and physical meaning are not validated."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "methods for defining the sidewall position and extracting the average sidewall angle have been established",
+      "location": "Sec. V",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-09"
+      ],
+      "basis": [
+        "paper: Figs. 2, 5, Sec. III.C"
+      ],
+      "summary": "Methods are proposed and illustrated, not established or validated."
+    }
+  ]
+}

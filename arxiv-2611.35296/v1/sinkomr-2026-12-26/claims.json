@@ -1,0 +1,745 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "each with 6,348 dual-polarized pixels (12,696 detectors) split into 12 microwave networks for readout, yielding a total of 38,088 detectors.",
+      "location": "Sec. 2.1, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1",
+        "C-005"
+      ],
+      "summary": "Arithmetic closes (12×1,058 = 12,696; ×3 = 38,088); companion paper quotes about 38,000."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "and the most detectors per wafer of any submm receiver to date.",
+      "location": "Sec. 2.1, p. 3",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1",
+        "C-005"
+      ],
+      "summary": "No survey of other receivers is given; not checked exhaustively here."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The 1,058 detectors per network are spread over 2 readout octaves between 0.2 GHz and 1.2 GHz",
+      "location": "Sec. 2.1, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1",
+        "paper: Fig. 7"
+      ],
+      "summary": "0.2 to 1.2 GHz is 2.6 octaves, and Fig. 7 shows designed frequencies from about 0.23 to 0.90 GHz (2.0 octaves)."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "a geometric scaling factor x slightly greater than unity ( 1.001) provides a uniform fractional separation between adjacent channels.",
+      "location": "Sec. 2.1, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.1",
+        "paper: Fig. 7"
+      ],
+      "summary": "x = 1.001 spans only 1.5 octaves over 1,056 channels, and Fig. 7 shows a gap near 0.45 GHz."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The maximum number of individually addressable LEDs with 24 wires is 552, so some junctions are left open.",
+      "location": "Sec. 3.1, pp. 4-5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "24×23 = 552 ≥ 529; Fig. 2 shows open junctions."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the charlieplexed network is split into two rectangles: one 23x10 and one 23x11 section.",
+      "location": "Sec. 3.2, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Sec. 3.2"
+      ],
+      "summary": "23×10 + 23×11 = 483, not 529; Fig. 2 shows 12 rows and 11 rows."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "but LED luminance was observed to be well-distributed over multiple networks.",
+      "location": "Sec. 3.1, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1",
+        "paper: Fig. 4"
+      ],
+      "summary": "No measurement, temperature or number is given for the uniformity."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "The only commercially available standalone SMD LED size suitable for this application is the 0201 form factor.",
+      "location": "Sec. 3.2, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Cosmetic",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2"
+      ],
+      "summary": "No component survey is given and the one citation is missing from the reference list."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "1 mm diameter holes are machined for each pixel, and MIC6 aluminum is used because of its high dimensional stability.",
+      "location": "Sec. 3.4, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.4",
+        "paper: Sec. 4.1"
+      ],
+      "summary": "Sec. 4.1 says the collimator is machined from black-anodized 7075 aluminium."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "The design accomodated the worst-case shift and the LED’s were mated directly into the collimator holes to minimize optical cross-talk.",
+      "location": "Sec. 3.4, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.4",
+        "C-003"
+      ],
+      "summary": "How a 0.4 mm relative shift is accommodated by 1 mm holes around 0.65 × 0.35 mm LEDs is not described."
+    },
+    {
+      "id": "A-11",
+      "group": "A",
+      "text": "The feedhorn-coupled architecture provides well-controlled beam profiles and minimizes optical crosstalk between neighboring pixels",
+      "location": "Sec. 2.2, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "Reference 17 reports beam profiles and efficiency but no cross-talk measurement."
+    },
+    {
+      "id": "A-12",
+      "group": "A",
+      "text": "the black-anodized aluminum collimator effectively suppressed optical crosstalk.",
+      "location": "Sec. 6, p. 13",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Secs. 4.4, 5.3"
+      ],
+      "summary": "One example shows a localised response, but cross-talk is not measured and the method relies on spillover."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The frequency grid and per-point integration time are identical across all states, ensuring that inter-sweep differences reflect optical loading rather than instrumental drift.",
+      "location": "Sec. 4.2, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.2",
+        "paper: Fig. 7"
+      ],
+      "summary": "An identical grid removes sampling differences, not drift in time."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The frequency resolution oversamples the resonator linewidths, enabling robust localization of minima",
+      "location": "Sec. 4.2, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Fig. 7 shows many samples across one resonance."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Resonators that appear completely overlapped in the baseline zoff (f ) sweep, often appearing as a single or distorted dip, are identified when the corresponding LED stimulates a frequency shift.",
+      "location": "Sec. 4.4, p. 9",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.4"
+      ],
+      "summary": "No example or count of overlapped pairs that were separated is shown."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Out of 11,608 designed resonators across the 11 active networks, 11,576 candidates were successfully identified and mapped to physical pixels, representing a total yield of 99.7%.",
+      "location": "Sec. 5.1, p. 10; Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "paper: Sec. 5.1",
+        "C-005",
+        "C-001"
+      ],
+      "summary": "The ratio is right for the 11 working networks after curation; it excludes network 9, as stated, and says nothing about assignment accuracy."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the automated mapping methodology demonstrates high robustness, achieving a 99.7% tracking yield",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Secs. 4.3-4.4, 5.3"
+      ],
+      "summary": "The pipeline includes manual curation of detections and manual resolution of ambiguities, and the automatic share is not reported."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The mean number of measured resonators per network was 1052.6 ± 3.9, closely matching the design mean of 1055.3 ± 1.5",
+      "location": "Sec. 5.1, p. 10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "Table 1 gives a mean of 1052.4 (standard deviation 3.5, or 3.7 with n−1)."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "While mapping of Network 9 was eventually achieved through targeted high-power sweeps and manual verification, it is omitted here to provide a representative view of nominal detector performance.",
+      "location": "Sec. 5.1, p. 10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5.1",
+        "paper: Table 1"
+      ],
+      "summary": "No network 9 result is given."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The mapping algorithm successfully resolved resonator-pixel coordinates, even under conditions of spectral overlap or localized LED failure, by leveraging optical spillover from adjacent pixels.",
+      "location": "Abstract; Secs. 5.3, 6",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Secs. 4.4, 5.3"
+      ],
+      "summary": "Assignments were made in ambiguous cases, partly from design frequencies, but none was checked and no counts are given."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The variability between designed and measured resonant frequencies in TiN has been substantially lower than in Aluminum (Al) in our testing",
+      "location": "Sec. 5.3, p. 11",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5.3",
+        "C-001"
+      ],
+      "summary": "No Al data are shown; the collaboration's published 280 GHz TiN and Al arrays both spread about 20%."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Frequency scatter has a mean value of 3.43 ± 0.92% across the full focal plane.",
+      "location": "Sec. 5.2, p. 10; Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 7",
+        "paper: Sec. 5.2"
+      ],
+      "summary": "It is the mean and spread of 11 per-network values of a statistic whose stated definition does not match the offsets in Fig. 7."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "This tight distribution indicates high fabrication fidelity, though localized variations are present.",
+      "location": "Sec. 5.2, p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. 5.2",
+        "C-001"
+      ],
+      "summary": "A few percent is small beside the 20% of the 280 GHz array but is many channel spacings, and no distribution is shown."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Network 6 exhibited a higher scatter of 6.2%, contributing to the distribution’s tail.",
+      "location": "Sec. 5.2, p. 11",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "Table 1 lists 6.2% against 2.9-4.0% elsewhere."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Spatial mapping of these fractional frequency offsets reveals coherent, large-scale geometric gradients across the focal plane tiles.",
+      "location": "Sec. 5.2, p. 11; Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "Fig. 8 plainly shows coherent gradients, bands and diagonal stripes."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This variation is driven by frequency-dependent geometric non-uniformities in the interdigital capacitors, where the finger and gap dimensions were deliberately varied during design optimization to balance performance across the band.",
+      "location": "Sec. 5.2, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Sec. 5.2",
+        "paper: Fig. 7",
+        "paper: Fig. 8"
+      ],
+      "summary": "The pattern follows the network layout, supporting a design-linked dependence, but capacitor geometry is not shown to be the cause and a wafer-scale contribution is not excluded."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Conversely, the diagonal striping pattern is a fabrication artifact, likely resulting from subtle geometric inductance disparities between shorted and unshorted detectors.",
+      "location": "Sec. 5.2, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 8",
+        "C-005"
+      ],
+      "summary": "Stripes are visible; the shorted/unshorted origin is offered as likely and is not demonstrated."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Across the 850 GHz array, we observed a mean dark (no loading) collision rate of 11.1 ± 2.6%.",
+      "location": "Sec. 5.3, p. 11",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5.3",
+        "paper: Table 1",
+        "C-001"
+      ],
+      "summary": "The text counts only lower-frequency neighbours while the Table 1 caption counts any neighbour, and the quoted mean and spread do not reproduce exactly."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "From characterization of a witness pixel we estimate the collided fraction on this array under expected loading conditions will be in the neighbourhood of 60%",
+      "location": "Sec. 5.3, p. 11",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "paper: Sec. 5.3",
+        "C-005"
+      ],
+      "summary": "Fig. 9 supports about 54-76% at five linewidths across the Qi band, but the method, Qc and witness pixel are not described."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "For the next arrays, we expect the corrective trimming process to reduce the loaded collision rate to less than 10%.",
+      "location": "Sec. 5.3, p. 11",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. 5.3",
+        "paper: Fig. 9"
+      ],
+      "summary": "No simulation of trimming accuracy and Q is shown."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Spatial variations in the coupling quality factor (Qc ) were also characterized, tracking an alternating-row pattern introduced by feedline routing asymmetries.",
+      "location": "Abstract; Secs. 5.4, 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 5.4",
+        "paper: Table 1",
+        "paper: Figs. 1-9"
+      ],
+      "summary": "No Qc value, map, histogram or fit appears anywhere in the paper."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Because the interdigital capacitor fingers are oriented along a top-and-bottom topology, and only one side was trimmed during the primary lithographic etching process, a systematic asymmetry in total finger length was introduced between the upper and lower halves of the structure.",
+      "location": "Sec. 5.4, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-04"
+      ],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: Sec. 5.4"
+      ],
+      "summary": "Neither the pattern nor the simulation or measurement linking it to finger length is shown."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "This work presents the design, implementation, and characterization of a cryogenic, Charlieplexed LED mapping system developed as a fully engineered subsystem to systematically associate measured resonator frequencies with their physical positions on the array.",
+      "location": "Abstract; Secs. 3-4",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. 3-5",
+        "C-005"
+      ],
+      "summary": "Schematic, layout, board, stack and mapped array are shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "This includes a signal model for the detector response under illumination, a mapping algorithm for associating resonator shifts with LED positions, and a framework for quantifying mapping confidence and identifying failure modes.",
+      "location": "Sec. 1, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. 1, 4, 5"
+      ],
+      "summary": "The algorithm is described, but there is no signal model, confidence measure or failure-mode framework, nor the announced uniformity measurements."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Finally, we integrate the resulting resonator-position map into a corrective trimming pipeline, in which the measured frequency deviations are used to design lithographic modifications to the resonator capacitors.",
+      "location": "Sec. 1, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Secs. 1, 5, 6"
+      ],
+      "summary": "The paper has no trimming section or results; the announced Sections 6, 7 and 9 do not match its six sections."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "These elements enable a more systematic evaluation of mapping performance than has been previously reported.",
+      "location": "Sec. 1, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "F-02"
+      ],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Sec. 1",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The elements it rests on are absent and no comparison with earlier mapping work is made."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Previous implementations of LED mapping for KID arrays, including those developed for lower-frequency modules, have demonstrated the basic viability of this approach.",
+      "location": "Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Reference 5 reports mapping about 95% of a 280 GHz array."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "These high-fidelity spatial-frequency maps provide the critical empirical baseline required for a post-fabrication lithographic capacitor trimming pipeline to eliminate frequency collisions and maximize final detector yield.",
+      "location": "Abstract; Sec. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Sec. 6",
+        "C-001"
+      ],
+      "summary": "A map is a needed input to trimming; map accuracy, elimination of collisions and yield recovery are not shown."
+    }
+  ]
+}

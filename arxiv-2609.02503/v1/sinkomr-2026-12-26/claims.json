@@ -1,0 +1,714 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "a population estimate that converges to the correct answer however badly neighboring photon-number peaks overlap, so a detector can be certified as accurate even though any single trial may be more likely wrong than right",
+      "location": "Abstract, p. 1; p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "Component weights of a correctly specified mixture with distinct centres are consistently estimable; per-event error is set by overlap."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The error probability of this single-event judgment is bounded below by the overlap of the peaks themselves and is not reduced by collecting more events.",
+      "location": "Introduction, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard Bayes-error statement."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "conventional fidelity is defined as the overlap between measured data and a theoretical model that accounts for detection-efficiency loss alone; finite energy resolution – single-shot misidentification caused by the overlap of adjacent peaks – enters neither the reference model nor the evaluation procedure.",
+      "location": "Introduction, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "Earlier work already evaluates detectors with resolution-inclusive single-shot measures."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "it is physically required by the causal structure of the measurement – efficiency loss occurs upstream of the detector, and the energy-resolved response is determined solely by the photon number m that actually reaches the detector.",
+      "location": "Constructing the Single-Shot POVM, p. 8",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Holds under the stated assumption that the response depends only on the detected number."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "by composing a resolution-driven confusion matrix, built directly from a detector's continuous energy response, with its conventional (efficiency-only) POVM, keeping the two origins of error structurally separate",
+      "location": "Abstract, p. 1; Eq. (6), p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 7, p. 20, p. 21, Fig. 7"
+      ],
+      "summary": "The measured matrix holds errors beyond efficiency that at k = 1 exceed the quoted resolution error."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "recombining them into a single-shot fidelity that reports, directly, the probability of correctly heralding a given photon number.",
+      "location": "Abstract, p. 1; Eq. (7), p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Abstract, Eq. (7), Eq. (14)",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "F_k is P(report k | k incident); heralding correctness is P(k incident | report k), which depends on the source."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The single-shot fidelity Fk defined here is numerically identical to the fidelity of the same conditional photon-number-state generation process",
+      "location": "Introduction, p. 3; Interim Summary, p. 16",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "C-001",
+        "paper: p. 3"
+      ],
+      "summary": "The cited work's conditional-state fidelity depends on the source squeezing and is a posterior."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "under ideal resolution, Fk = η k , and however close η is to unity, Fk falls off exponentially as k grows. Even at η = 0.99, Fk drops to about 0.85 by k = 16.",
+      "location": "p. 9; Fig. 3a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the binomial loss model; 0.99^16 = 0.851."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "σn grows gently (nearly linearly) with n, while the peak spacing µn+1 −µn itself also shrinks slightly",
+      "location": "p. 9-10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 9"
+      ],
+      "summary": "The fitted centres and widths are not given or plotted."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "degradation from resolution alone is of the same order of magnitude as degradation from detection efficiency alone.",
+      "location": "p. 10; Fig. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "True for poor resolution in the plotted range; negligible at 0.2 eV."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "resolution-driven degradation is never negligible in size, and leaving it unaddressed prevents reaching fidelities above roughly 90 %.",
+      "location": "p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b, Fig. 5",
+        "C-008"
+      ],
+      "summary": "Fig. 3b shows resolution-only fidelity above 95 % up to k = 16 for FWHM1 of 0.4 eV or better."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The output value x observed for this event is statistically identical to the output-value distribution of an event in which truly k−1 photons were incident and detected without loss; nothing in x retains any trace that this event was originally k photons.",
+      "location": "p. 12",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 12"
+      ],
+      "summary": "Under loss-then-response, x depends only on the detected number."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "resolution-driven misidentification can be converted into a heralded erasure by narrowing the accept region, trading generation rate for confidence.",
+      "location": "Abstract, p. 1; Eqs. (8)-(12)",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (8)-(12)",
+        "C-002",
+        "C-004"
+      ],
+      "summary": "Rejecting ambiguous events lowers the conditional error at a cost in yield; long established."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "In the calibrated model where σn grows with n, the next-lower neighboring peak (n − 1) is always narrower than peak n itself, so raising τ too far causes the accept region on that side to vanish entirely at a finite τ ∗",
+      "location": "pp. 13-14",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (4), (8), p. 13"
+      ],
+      "summary": "A finite bound on tau follows from the broader upper neighbour, not from the narrower lower one as the text says."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "any event that fails this condition against every neighboring candidate is rejected.",
+      "location": "p. 12",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 12, Fig. 4"
+      ],
+      "summary": "As worded, a boundary event passes against the far neighbour and is kept."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Cn (τ ) = Rn,n (τ ) , (12) Yn (τ ) which represents the quality of output an application actually receives",
+      "location": "p. 13",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Eq. (12)",
+        "C-004"
+      ],
+      "summary": "An application receives reports, not known inputs; C_n conditions on the true number."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "gives the number of confident reports of photon number n per unit time, the confident generation rate, Γn (τ ) = Rtrial × Yn (τ )",
+      "location": "p. 14, Eq. (13)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (13), (14)",
+        "C-007"
+      ],
+      "summary": "The rate of reports of n omits the probability that the source delivers n."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Each curve terminates at the optimum point τ ∗ beyond which raising τ no longer helps (star).",
+      "location": "Fig. 5 caption, p. 15",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "The in-figure legend calls the stars a knee, and the 0.6 eV curve is still rising at its end."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "At n = 4, a resolution of FWHM1 ≲ 0.4 eV suffices to reach F4 = 0.99 as long as η ≳ 99.8 %.",
+      "location": "p. 17; Fig. 6a",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 6a"
+      ],
+      "summary": "At 99.8 % the contour allows about 0.38 eV; 0.4 eV needs about 99.85 %."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "reaching the same F16 = 0.99 requires simultaneously FWHM1 ≲ 0.2 eV and η ≳ 99.9 %",
+      "location": "p. 17-18; Fig. 6b",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (3), Fig. 6b"
+      ],
+      "summary": "0.999^16 = 0.984, below 0.99; eta of at least 99.94 % is needed."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "DV architectures relax the requirement on resolution once detection efficiency is secured, whereas CV architectures require both detection efficiency and resolution to be simultaneously excellent",
+      "location": "p. 17",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Both error terms grow with n, so n = 16 is harder than n = 4."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Fk falls from F1 = 94.2 % to F16 = 76.1 %",
+      "location": "p. 20; Fig. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: p. 20, Fig. 7",
+        "C-008"
+      ],
+      "summary": "No calibration data, fit values, acquisition conditions or uncertainties are given."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "it dips to 74.5 % at k = 15 before recovering, a fluctuation we attribute to statistical scatter in the real calibration data rather than to any physical mechanism.",
+      "location": "p. 20",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "No uncertainties are given to show the dip lies within scatter."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "the efficiency-only ceiling at the same η = 99 % is η 16 ≈ 85.1 %, so resolution alone accounts for roughly 9 percentage points of additional fidelity loss at k = 16",
+      "location": "p. 20",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: p. 20, p. 21",
+        "C-008"
+      ],
+      "summary": "The number matches the model estimate but has no uncertainty and rests on an eta known to ±0.6 %."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Ding et al. report a multiplexed SNSPD with detection efficiency 98 % and M = 32 [31].",
+      "location": "p. 19",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The source gives 98 % in its title but 93.7 % at 1550 nm (97.5 % at 1555 nm)."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "97.5 % at one photon, approximately 87 % at two photons, 73 % at three photons, and 40 % at four photons",
+      "location": "p. 19",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches Table 1 of the source."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "The inability of the multiplexed SNSPD to reach the high-photon-number regime traces to an unrecoverable theoretical ceiling set by detection efficiency alone",
+      "location": "Conclusion, p. 24",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-04"
+      ],
+      "basis": [
+        "paper: pp. 19, 22, 24"
+      ],
+      "summary": "The paper's own numbers put the limit on pixel count: 0.75 % against a 72.4 % ceiling."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "this reconstruction uses only the count of events within each fixed threshold region, not the continuous shape of the underlying response distribution – the same simplification that, in a separate part of their analysis, Schapeler et al. find “significantly underestimates” misidentification",
+      "location": "pp. 19-20",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The source's underestimate concerns Gaussian fits, not counting events in regions."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "the rising-edge-timing SNSPD's inability to do so, while currently limited by peak overlap, is amenable to quantitative improvement through adjustment of the accept region, as we demonstrated using real data.",
+      "location": "Conclusion, p. 24; p. 20",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 7, p. 24",
+        "C-002"
+      ],
+      "summary": "No data beyond k = 3; the source shows large yield loss there and lumps four or more photons."
+    },
+    {
+      "id": "F-09",
+      "group": "F",
+      "text": "narrowing the decision region for one-photon events – at the cost of 6 % of the yield – improves the misidentification probability roughly 14-fold, from 0.14 % to 0.01 % [33].",
+      "location": "p. 21",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the source's Tables I and IV."
+    },
+    {
+      "id": "F-10",
+      "group": "F",
+      "text": "This improvement, from baseline to the level reached after sacrificing yield, independently confirmed for two architecturally distinct detectors – the TES and the rising-edge-timing SNSPD",
+      "location": "p. 21; also p. 22; Fig. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 7, pp. 21-22",
+        "C-002"
+      ],
+      "summary": "Plotted gaps mix rejection with a change from measured matrices to an ideal eta^k; neither set of open points is a measured confirmation."
+    },
+    {
+      "id": "F-11",
+      "group": "F",
+      "text": "at n = 1 the misidentification probability of 1.61 % at τ = 1 (no rejection) – i.e., the resolution-driven component of F1 = 94.2 % above – improves roughly 16-fold, to 0.10 %, at the cost of 14.9 % of the yield.",
+      "location": "p. 21",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: p. 21"
+      ],
+      "summary": "The fit parameters needed to reproduce the values are not given."
+    },
+    {
+      "id": "F-12",
+      "group": "F",
+      "text": "at the single-photon point k = 1 the multiplexed SNSPD (measured value 97.5 %) slightly exceeds our TES (measured value 94.2 %), with the rising-edge-timing SNSPD (measured value 87.1 %) close behind.",
+      "location": "Summary, p. 21",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01",
+        "F-05"
+      ],
+      "basis": [
+        "paper: Fig. 7",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Values match, but are built differently, at stated efficiencies that differ in meaning, with no uncertainties."
+    },
+    {
+      "id": "F-13",
+      "group": "F",
+      "text": "which detector is preferable switches sharply between the low-photon-number regime demanded by DV architectures and the high-photon-number regime demanded by CV architectures.",
+      "location": "Conclusion, p. 24; p. 22",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-12"
+      ],
+      "basis": [
+        "paper: Fig. 7, p. 17"
+      ],
+      "summary": "Fig. 7 shows the TES highest at every k from 2 to 16, including the DV range."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "it also puts energy-resolving detectors such as transition-edge sensors – whose efficiency and resolution contributions have not previously been disentangled – on equal footing with multiplexed click-based detectors for the first time.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "A 2015 TES tomography study separated loss from response and compared with a time-multiplexed detector."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "it applies wherever a detector's output retains any gradient of confidence about the true photon number.",
+      "location": "Conclusion, p. 24",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 19-22"
+      ],
+      "summary": "The diagonal of a confusion matrix is general; the composition was carried out only for the TES."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "A detector based on multiplexing many on/off elements (an MSPD), by contrast, has already compressed its determination into a single integer, and this room for rejection is absent in principle.",
+      "location": "p. 14",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "paper: p. 14"
+      ],
+      "summary": "True for collisions; the cited device reads an analogue amplitude with noise that can be thresholded."
+    }
+  ]
+}

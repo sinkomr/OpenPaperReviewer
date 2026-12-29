@@ -1,0 +1,721 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "A [Nb(1 nm)/V(1 nm)/Ta(1 nm)]40 superlattice was grown on a MgO substrate by DC magnetron sputtering in an Ar atmosphere",
+      "location": "Sec. II, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p. 2"
+      ],
+      "summary": "Routine growth statement; no structural data are shown, but the measured current densities are consistent with a 120 nm film."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Near Tc, the in-plane critical field Bc2∥ follows the two-dimensional Ginzburg-Landau (2D-GL) behavior",
+      "location": "Sec. II, p. 3; Fig. 1b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "Square-root fit follows the data close to Tc and visibly departs below it, as the text says."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "we estimate a zero-temperature GL coherence length of ξGL (0) = 12.7 nm",
+      "location": "Sec. II, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "Recomputed from the out-of-plane critical field; no uncertainty quoted."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "This cusp is substantially sharper than predicted by the conventional Tinkham model for a two-dimensional superconductor",
+      "location": "Sec. II, p. 3; Fig. 1c",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c",
+        "paper: SM Sec. I"
+      ],
+      "summary": "The data fall about 0.1 T below a Tinkham curve built from the measured fields; the red fit is itself the Tinkham form with a different perpendicular field."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the superconductivity exhibits an enhanced two-dimensional confinement near the parallel alignment",
+      "location": "Sec. II, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 1c",
+        "paper: Fig. 1b"
+      ],
+      "summary": "A sharper cusp alone does not establish enhanced confinement in a film ten coherence lengths thick."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "by defining 99.59◦ as the experimental parallel orientation (θ = 0◦ ), the systematic alignment uncertainty with respect to the true in-plane direction is kept well within 0.1◦",
+      "location": "SM Sec. II.1; Fig. S2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S2",
+        "C-001"
+      ],
+      "summary": "The current maximum is located to about 0.02°, but its coincidence with the true in-plane direction is assumed, at one field and temperature."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the out-of-plane field component changes sign under θ → −θ, giving rise to an antisymmetric contribution associated with asymmetric vortex dynamics",
+      "location": "Sec. II, p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p. 4",
+        "paper: Fig. 1d"
+      ],
+      "summary": "Parity separates terms odd and even in the perpendicular field, but even terms in it also sit in the symmetric part and the vortex origin of the odd part is assumed."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "By measuring the angular dependence of the nonreciprocal critical field ∆Bc2 , we separate the contribution of misalignment-induced out-of-plane vortices from the in-plane response.",
+      "location": "Abstract, p. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Fig. S3",
+        "paper: Fig. S7",
+        "paper: Fig. S8"
+      ],
+      "summary": "The separation is done only for the low-field response (about 0.15 T and below) at 1.8 K under 0.95 Jc, not for the high-field diode signal."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The symmetric component exhibits a pronounced peak at θ = 0◦ and is rapidly suppressed by the introduction of a minute out-of-plane magnetic field",
+      "location": "Sec. II, p. 4; Fig. 1d",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Fig. S5"
+      ],
+      "summary": "Seen in spline and pointwise decompositions; half value at about 2–3°."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the antisymmetric component reaches its maximum near θ ≈ 1◦",
+      "location": "Sec. II, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Fig. S5",
+        "paper: SM Sec. II.4"
+      ],
+      "summary": "Fig. 1d, Figs. S5 and S6 and the SM text put the maximum at 2–3°; 1° is where the total signal peaks."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Reversing the current direction reverses the sign of the nonreciprocal response while preserving its overall angular dependence",
+      "location": "Sec. II, p. 4; Fig. S4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S4"
+      ],
+      "summary": "The two polarities are mirror-like in shape, with magnitudes differing by up to about 60%."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "the nonreciprocal signal reverses its sign upon current reversal regardless of θ",
+      "location": "SM Sec. II.3; Fig. S4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S4"
+      ],
+      "summary": "At θ = −1° both current signs give small positive values."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "The qualitative separation into symmetric and antisymmetric components remains effective when the assumed zero-angle position is shifted by ±0.2◦",
+      "location": "Sec. II, p. 4; Fig. S6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. S6"
+      ],
+      "summary": "Shapes persist, though the even peak ranges from about −8.6 to −13.9 mT."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "The angular width of this peak is comparable to the narrow angular range over which the anomalous enhancement of Bc2 (θ) is observed in Fig. 1(c), suggesting a phenomenological correlation between the two features.",
+      "location": "Sec. II, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 1c",
+        "paper: Fig. 1d",
+        "paper: Fig. S3"
+      ],
+      "summary": "Two widths of a few degrees, measured at very different fields and currents, with one of them not quantified."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "An inflection point in Jc+ (B) is observed near ±0.3 T across most of the measured temperature range",
+      "location": "Sec. II, p. 4; Fig. 2b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b",
+        "paper: Fig. S7"
+      ],
+      "summary": "Visible as shoulders or extrema of the derivative at 0.2–0.35 T."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "This reproducible anomaly defines a characteristic magnetic field scale separating two distinct regimes of critical current behavior.",
+      "location": "Sec. II, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "A change of slope at a reproducible field is shown; two distinct regimes or phases are not."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "We identify a sharply enhanced SDE emerging near Bc2 , accompanied by nonreciprocal responses in Tc .",
+      "location": "Abstract, p. 1; Figs. 2c, 2d, S8",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8",
+        "paper: Fig. 3"
+      ],
+      "summary": "Peaks near the boundary recur at several temperatures with roughly odd field parity and are too large for a small field offset."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Importantly, both components are measured under the nominally in-plane magnetic field and are physically distinct from the angle-antisymmetric, out-of-plane-vortex-induced contribution discussed in connection with Fig. 1(d).",
+      "location": "Sec. II, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. S9",
+        "paper: Fig. S2",
+        "paper: Fig. 1d",
+        "paper: Sec. III, p. 5–6"
+      ],
+      "summary": "Bounded for the low-field component; for the high-field one it is not shown by the critical-field decomposition and rests on a coarse tilt test."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The low-field component exhibits a nearly temperature-independent magnitude and undergoes a polarity reversal near 0.3 T at all temperatures below Tc , consistent with previous reports on Nb/V/Ta superlattices [4].",
+      "location": "Sec. II, p. 4; Fig. S8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8",
+        "paper: Fig. 2a",
+        "C-004"
+      ],
+      "summary": "Holds for 1.8–3.2 K; no reversal can be seen at 3.4 K, which is below Tc and missing from Fig. S8."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "this characteristic field scale coincides with the inflection point observed in Jc± (B)",
+      "location": "Sec. II, p. 4–5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 2b",
+        "paper: Fig. S8"
+      ],
+      "summary": "Both lie at 0.2–0.35 T within the point spacing."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "the high-field diode signal exhibits extreme angular sensitivity and is strongly suppressed by an out-of-plane field tilt of only 0.5◦",
+      "location": "Sec. II, p. 5; Fig. S9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. S9"
+      ],
+      "summary": "At ±0.5° a smaller peak (3–4 against 8.6) remains at lower field; the temperature of the tilted data is not stated."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "superlattice is periodic and lacks a macroscopic thickness gradient that would induce a superfluid density gradient",
+      "location": "Sec. II, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p. 5",
+        "C-011"
+      ],
+      "summary": "Nominal periodicity does not exclude a top-to-bottom asymmetry from substrate, surface oxide or strain; none is measured."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "the screening-current mechanism alone does not straightforwardly account for the characteristic field scales observed here",
+      "location": "Sec. II, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p. 5",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The sign argument holds against the single-barrier picture only; the scale comparison uses an out-of-plane scale, while in-plane scales for 120 nm are about 0.1–1 T."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Figure 3 demonstrates that nonreciprocity equivalent to that observed in the critical current also appears in Tc .",
+      "location": "Sec. II, p. 5; Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. S10"
+      ],
+      "summary": "Differences of up to 37 mK at high current, about ten times the low-current scatter, with signs matching the current data."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the field dependence of ∆Tc closely follows that of the nonreciprocal critical current shown in Fig. 2(d), including multiple sign reversals",
+      "location": "Sec. II, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: Fig. S8"
+      ],
+      "summary": "The sign pattern agrees; no quantitative comparison at matched temperature and current is made."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The disappearance of ∆Tc in the low-current limit, as shown in SM Fig. S10 [42], is expected for a finite-current nonreciprocal response",
+      "location": "Sec. II, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. S10",
+        "C-008"
+      ],
+      "summary": "The low-current data are consistent with zero at the 4 mK level."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the observed ∆Tc represents a nonreciprocal shift of the resistively determined superconducting transition under finite current bias rather than different equilibrium zero-current transition temperatures",
+      "location": "Sec. II, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. S10",
+        "C-008"
+      ],
+      "summary": "Correct reading of a bias-dependent half-resistance criterion."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "demonstrate nonreciprocity in all three fundamental superconducting properties: the critical current, critical field, and superconducting transition temperature",
+      "location": "Abstract, p. 1",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "C-03",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. II, p. 5",
+        "paper: Fig. S3",
+        "C-005"
+      ],
+      "summary": "All three are measured; the paper itself states that Tc (and, by its conditions, Bc2) reflect the finite-bias boundary, so they are not independent."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "These observations exhibit phenomenology similar to that reported in layered superconductors, where an orbital-FFLO state with finite-momentum Cooper pairing has been reported.",
+      "location": "Abstract, p. 1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 1b, 2a",
+        "C-007",
+        "C-010"
+      ],
+      "summary": "The resemblance is limited to a kink in Jc(B) and an upward departure of Bc2(T); the cited experiment is a different system and reports no diode effect."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Our results establish a protocol for assessing out-of-plane vortex contributions to the superconducting diode effect",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Fig. S9"
+      ],
+      "summary": "A parity decomposition is shown for one low-field condition; it is not applied to the high-field diode signal that the paper emphasizes."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "nonreciprocal responses provide complementary probes of unconventional superconducting states",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 5–6",
+        "paper: Sec. II, p. 5"
+      ],
+      "summary": "The paper shows complementary views of one resistive response; no unconventional state is established."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The strong angular sensitivity and characteristic field dependence of the high-field response are diﬀicult to explain solely by out-of-plane vortex rectification.",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. S9",
+        "paper: Fig. S8"
+      ],
+      "summary": "The signal is largest at the calibrated zero and keeps its sign for tilts of both signs, unlike a term odd in the perpendicular field."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "These observations are compatible with a change in the superconducting state and suggest a possible connection to finite-momentum pairing physics.",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 5–6",
+        "C-004"
+      ],
+      "summary": "Compatible, but equally with ordinary orbital effects, which the next sentence concedes."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "one potential explanation is the much larger structural periodicity of the superlattice (3 nm) relative to the interlayer spacing of NbSe2",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 6"
+      ],
+      "summary": "The formula quoted depends on film thickness d, not on the period, and the two are not connected."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "a rigorous calibration of the field alignment is essential for evaluating nonreciprocal transport",
+      "location": "Introduction, p. 2",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. S2, S9",
+        "C-001"
+      ],
+      "summary": "Shown by the strong angle dependence here and in earlier work."
+    }
+  ]
+}

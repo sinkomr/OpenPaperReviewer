@@ -1,0 +1,876 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "with critical currents three orders of magnitude away from theoretical predictions and IcR products an order of magnitude above conventional values",
+      "location": "Abstract; repeated Sec. II A, p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A, p. 2, Ic = 0.672 mA and predicted 3.09 µA"
+      ],
+      "summary": "The deviation is large but is a factor of 217 for both Ic and IcR, not 1000 and 10."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The device exhibits significant underdamped hysteresis, with normal-state resistance and critical current of 91.5 Ω and 0.672 mA, respectively.",
+      "location": "Fig. 1 caption, p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(a)"
+      ],
+      "summary": "Fig. 1(a) shows a hysteretic curve with these values."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Al/AlOx/Al Josephson junctions were fabricated on sapphire substrates using electron-beam lithography and the Dolan-bridge double-angle evaporation process",
+      "location": "Sec. IV B, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV B, Fig. 6"
+      ],
+      "summary": "A standard process is described; no micrograph is shown."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "These deviations, probably from shadowing-induced parasitic paths during evaporation",
+      "location": "Sec. II A, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. II A, p. 2"
+      ],
+      "summary": "No microscopy, resistance statistics or other test of the suggested cause."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the specimens that would normally be discarded in any SFQ circuit fabrication [20]",
+      "location": "Sec. II A, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "paper: Sec. II A"
+      ],
+      "summary": "A 200-fold Ic anomaly would fail any circuit specification, but [20] is a qubit-junction fabrication study that does not discuss SFQ."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The switching mechanism itself is the junction’s stochastic phase escape.",
+      "location": "Sec. II A, p. 2; also p. 3 and Discussion",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2), Ic = 0.672 mA, Table I, Fig. 1(b)",
+        "C-004"
+      ],
+      "summary": "With the stated Ic, escape theory predicts switching within 1% of Ic and a spread below 1 µA; neither is observed."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "in 10,000 repeated switching measurements (Fig. 1(b)), the switching-current distribution showed a stable, broad width and was indistinguishable from that expected for an ideal junction [24, 25]",
+      "location": "Sec. II A, p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(b), Eq. (2)",
+        "C-008"
+      ],
+      "summary": "No expected curve is shown, and the width is far larger than escape theory gives for the stated Ic."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "We observed no fatigue, no hysteresis, and no drift.",
+      "location": "Sec. II A, p. 2; repeated p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, Table II, Sec. II B p. 4"
+      ],
+      "summary": "At the same settings P(1) was 0.498 in calibration and 0.715 over the 2 h record."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "a change of δIpulse ≈ 0.1 µA swept Psw from near zero to near unity.",
+      "location": "Sec. II A, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a), Fig. 4"
+      ],
+      "summary": "Fig. 3(a) shows a 10-90% width of about 8 µA; 0.1 µA is the scan step."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the optimal bias decreased monotonically with temperature (Tab. I)",
+      "location": "Sec. II A, p. 2-3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I"
+      ],
+      "summary": "Table I is monotonic at both frequencies."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "in quantitative agreement with Kramers’ theory of thermal escape [27].",
+      "location": "Sec. II A, p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Eq. (2), Table I",
+        "C-004"
+      ],
+      "summary": "No calculation is shown; Eq. (2) with the stated Ic and Ic held constant predicts a shift of about 3 µA, not 75 µA."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Using a square-wave pulsed-bias scheme, we tune the switching probability to P ≈ 0.5.",
+      "location": "Abstract; Sec. II A, IV D",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, Table II"
+      ],
+      "summary": "Tuning succeeded in the short calibration, but three of 14 long records ended at 0.41, 0.44 and 0.72."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "The time-domain waveforms (Fig. 3(b)) confirm that the switching events are unpredictable and independent.",
+      "location": "Sec. II A, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II, ρ(1) = 0.3195 at 100 mK, 1 kHz"
+      ],
+      "summary": "About 50 pulses cannot show independence, and the full record at this setting has ρ(1) = 0.32."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "A threshold Vth = 50 mV, well below IcR = 61.25 mV, provided reliable discrimination between the two voltage states.",
+      "location": "Sec. II A, p. 2; Sec. IV D",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(a), Fig. 3(b), Table I"
+      ],
+      "summary": "At the quoted 0.276 to 0.352 mA, I×R is 25 to 32 mV, below the threshold; Fig. 3(b) shows pulses near 0.68 mA."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the raw Shannon entropy reaches 0.9981 bit (99.8% of the theoretical maximum), with a min-entropy of 0.9271 bit.",
+      "location": "Abstract; Sec. II B; III",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II, P(1) = 0.5259, ρ(1) = 0.3195",
+        "C-001"
+      ],
+      "summary": "These are single-bit marginal values; with the reported correlation the entropy per bit is at most 0.92 and the min-entropy estimate about 0.56."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "In 12 of 14 cases, H(X) > 0.97 bits; in the remaining two, H(X) > 0.86 bits.",
+      "location": "Sec. II B, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II"
+      ],
+      "summary": "Table II has 13 of 14 above 0.97; these are marginal values."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The pulse amplitude can be tuned to P(1) ≈ 0.5 for 12 of 14 conditions; the two outliers occur at the boundaries of the parameter space, not at any fundamental limit.",
+      "location": "Sec. II B, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Table II"
+      ],
+      "summary": "Three records are more than 0.05 from 0.5, two at 500 mK, which is not a boundary."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Lowering the pulse frequency from 1 kHz to 0.5 kHz reduced ρ(1) by a factor of four, from 0.3195 to 0.0764",
+      "location": "Sec. II B, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II"
+      ],
+      "summary": "0.3195/0.0764 = 4.2."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the pulse frequency controls the correlation strength without degrading the entropy: higher frequency gives more bits and more correlation; lower frequency gives fewer bits and less correlation.",
+      "location": "Sec. II B, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Table II, 500, 600 and 700 mK rows"
+      ],
+      "summary": "At 500, 600 and 700 mK the 0.5 kHz records have the larger |ρ(1)|."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The estimated correlation time τc ≈ 0.4 ms is consistent with the junction’s RC recovery time, confirming an electrical origin.",
+      "location": "Sec. II B, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: R = 91.5 Ω, Sec. IV B area",
+        "C-007"
+      ],
+      "summary": "The junction RC time is picoseconds; 0.4 ms would need about 4 µF."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The correlation, like the entropy itself, is essentially independent of device parameters.",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Sec. III",
+        "paper: data for one device only"
+      ],
+      "summary": "No second device or parameter variation was measured."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The success of the extraction is therefore direct evidence that the raw entropy is genuine.",
+      "location": "Sec. II B, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Sec. IV F",
+        "paper: review test below"
+      ],
+      "summary": "Hashed output looks random whatever the input, so it says nothing about the input's entropy."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "After extraction, across all 14 conditions, P˜(1) lay within 0.0005 of 0.5 and ρ˜(1) fell to 10−3",
+      "location": "Sec. II B, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II"
+      ],
+      "summary": "All 14 rows satisfy the bounds to rounding."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "a four-order-of-magnitude reduction in correlation.",
+      "location": "Sec. II B, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Table II"
+      ],
+      "summary": "0.3195 to about 0.001 is a factor of a few hundred."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "After SHA-256 post-processing, the bitstreams pass all 15 NIST SP 800-22 tests",
+      "location": "Abstract; Sec. II B, Table III",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table III, Sec. II B"
+      ],
+      "summary": "Passes are tabulated for 1 kHz only, without P-values, and two test families ran on a single sequence."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "this certification holds across the entire 100-700 mK operating window of a dilution refrigerator.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Table III",
+        "C-001"
+      ],
+      "summary": "What holds is that hashed 1 kHz output passed at seven temperatures; a test-suite pass is not a certification of the source."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "under a conservative m = 3 criterion that is more demanding than the standard recommendation",
+      "location": "Abstract; Sec. II B, IV G",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B, p. 4, and Sec. IV G"
+      ],
+      "summary": "It allows no failure, but three sequences detect a defective source far less often than 100 sequences with a few failures allowed."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "can serve as a cryptographic-grade true random number generator.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-04"
+      ],
+      "basis": [
+        "paper: Table II, Table III",
+        "C-001"
+      ],
+      "summary": "A raw entropy source with limited output tests is shown; a cryptographic grade is not."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Even at the parameter extremes, where optimal biasing becomes more difficult, the entropy remained well above the level that would compromise post-processing.",
+      "location": "Sec. II B, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table II, 500 mK 1 kHz",
+        "paper: Sec. IV F",
+        "C-001"
+      ],
+      "summary": "At the paper's own Hmin for 500 mK, 1 kHz, a 512-bit block holds about 248 bits of min-entropy, fewer than the 256 output bits."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "a single current-biased Josephson junction, regardless of its parameter quality, can serve as",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 1, Sec. II",
+        "paper: data for one junction"
+      ],
+      "summary": "One anomalous junction shows that precise parameters are not always needed, not that quality is irrelevant."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "we deliberately selected the most extremely deviated devices from fabrication",
+      "location": "Abstract; Sec. II A",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1"
+      ],
+      "summary": "One strongly deviating device is shown; no fabrication statistics show it was the most extreme or that others were measured."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Junctions spanning substantial variations in critical current, parasitic capacitance, and resistance exhibit comparable entropy-generation performance",
+      "location": "Sec. I, p. 1-2",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: no data for a second junction anywhere"
+      ],
+      "summary": "No data for any second junction."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "A carefully optimized junction, with tightly controlled parameters, therefore cannot produce measurably better entropy.",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Table II, ρ(1) = 0.3195, P(1) = 0.7153",
+        "paper: Sec. III"
+      ],
+      "summary": "No optimized junction was measured, and the measured source is itself measurably short of ideal."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Screening is unnecessary: “bad” junctions perform as well as “good” ones.",
+      "location": "Sec. III, p. 5; also abstract framing",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Sec. III",
+        "paper: no good junction measured"
+      ],
+      "summary": "No good junction was measured and yield statistics are absent."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "A tenfold variation in Ic does not suppress the escape process; it merely shifts the bias current needed to reach a given escape rate.",
+      "location": "Sec. II A, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2)"
+      ],
+      "summary": "Within RCSJ escape theory, bias can be retuned; widths and temperature sensitivity change with Ic."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "every Josephson junction, whatever its critical current, capacitance or parasitic structure, displays the same phase-escape dynamics.",
+      "location": "Sec. II A, p. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A"
+      ],
+      "summary": "The statement holds for underdamped junctions; overdamped or shunted ones do not switch hysteretically."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "The quantum escape rate, dominated by macroscopic quantum tunneling, is [34]:",
+      "location": "Sec. IV A, Eq. (3), p. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "paper: Eq. (3)"
+      ],
+      "summary": "The standard exponent is about 7.2 ΔU/ħωp times a damping factor, not ΔU/ħωp."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Yet existing JJ-based TRNGs converge on two architectures incompatible with real-time QEC.",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "A third architecture, pulsed switching of a current-biased junction or nanobridge read directly, was published in 2014."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Yet existing Josephson-junction-based TRNGs all rest on a widely accepted but untested assumption: that reliable entropy extraction requires precisely controlled device parameters.",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: abstract",
+        "C-002"
+      ],
+      "summary": "No source is given for the assumption, and prior switching-based work tunes bias without requiring precise parameters."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "The robustness and certified randomness are, to our knowledge, unprecedented among cryogenic TRNGs.",
+      "location": "Sec. II B, p. 4",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05",
+        "E-01"
+      ],
+      "basis": [
+        "C-002",
+        "paper: Table III"
+      ],
+      "summary": "Robustness is shown for one device and certification is not established; earlier work tested switching-based bits."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The generator occupies a single-junction footprint, dissipates virtually zero static power, introduces no clock-domain overhead, and is a plug-and-play, always-on entropy source",
+      "location": "Sec. I, p. 2",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7, Fig. 8, Sec. IV D",
+        "C-012"
+      ],
+      "summary": "The demonstrated setup uses external pulse, amplification and processing electronics, and each switching event dissipates nanojoules."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "we generate bits at the junction’s natural switching rate, limited only by the Josephson plasma frequency",
+      "location": "Sec. I, p. 1",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Table II, ρ(1) = 0.3195 at 1 kHz",
+        "paper: Table IV"
+      ],
+      "summary": "Measured at 0.5 and 1 kHz, and successive bits are already correlated at 1 ms spacing."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "constitutes a TRNG that inherently meets real-time QEC demands.",
+      "location": "Sec. I, p. 1",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-05"
+      ],
+      "basis": [
+        "paper: Table IV",
+        "C-009"
+      ],
+      "summary": "A rate of 500 hashed bits per second is far below the microsecond error-correction cycle."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "conventional CMOS entropy sources fail below 4 K, with power dissipation prohibitive for mK thermal budgets [9].",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I",
+        "C-010"
+      ],
+      "summary": "The cited review's full text could not be reached and its abstract says nothing about cryogenic operation."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "Memristive, spin-torque and magnetic TRNGs suffer from irreversible cycle-to-cycle degradation that accumulates and cannot be calibrated out [16].",
+      "location": "Sec. II B, p. 4",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B",
+        "C-011"
+      ],
+      "summary": "The cited review is about electrical-noise generators; its full text could not be reached."
+    }
+  ]
+}

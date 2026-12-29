@@ -1,0 +1,549 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Pixel 36 was aligned with the optical fiber and was the intended illumination target.",
+      "location": "§2.1.1, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3",
+        "paper: Fig. 8a, p. 11"
+      ],
+      "summary": "A neighbouring pixel received about three times more photons than the pixel said to be aligned."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "This duration range is considerably shorter than the characteristic TES response time, so the optical excitation can be regarded as effectively instantaneous with respect to the TES response.",
+      "location": "§2.1.2, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 4 time scales far exceed the gate widths."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The resulting peak positions, energy calibration, and energy-resolution values were consistent with those obtained using the common template within the corresponding statistical uncertainties.",
+      "location": "§2.2, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.2, p. 6"
+      ],
+      "summary": "A robustness check is asserted with no numbers."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Externally triggered pulses were processed with an optimal-filter pipeline, including baseline subtraction, drift correction, and multi-Gaussian reconstruction of the pulse-height spectrum.",
+      "location": "Abstract, p. 1; §2.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The steps named are described in the methods."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The reconstructed spectra show a clear comb-like structure, with adjacent peaks separated by the energy of a single 405 nm photon.",
+      "location": "§3, p. 6; Fig. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Regular comb visible from 1 to about 130 photons."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "In all cases, the extracted photon-number probabilities follow the expected Poissonian statistics of an attenuated coherent optical source, with residuals from the Poisson fit remaining < 0.002 in absolute probability over the full range",
+      "location": "§3, p. 8; Fig. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Plotted residuals of the six shown datasets lie within the bound."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The reconstructed spectra show resolved photon-number peaks consistent with the Poissonian statistics expected from an attenuated coherent source, reaching equivalent energies above 400 eV with a mean photon number exceeding 100 per pulse.",
+      "location": "Abstract, p. 1",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Comb and Poisson envelope are visible to about 400 eV at µ near 102."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "This upper bound reflects a practical limitation of the current optical setup, rather than a fundamental limit of the detector itself.",
+      "location": "§3, p. 8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Detector design range is far above 400 eV."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Both cross-talk between channels and background events would appear as excess counts or off-spacing peaks inconsistent with Poisson statistics, neither of which is observed.",
+      "location": "§3, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3, p. 8"
+      ],
+      "summary": "Excludes large artefacts, not coincident crosstalk that only shifts or broadens peaks."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "prior measurements on arrays from the same fabrication process, which showed a first-neighbour thermal crosstalk below 10−4 for a 6 keV pulse [20,21]",
+      "location": "§3, p. 8",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The cited preprint reports maxima of 1.4 to 4.3 × 10⁻⁴, not below 10⁻⁴."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "scaling the rate measured on an array with smaller absorbers [22] to our absorber area gives an upper limit of ≲5 ×10−7 counts s−1 over 0–400 eV",
+      "location": "§3, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "Whether the cited rate applies at 0-400 eV could not be checked."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "with a fitted energy resolution of approximately 2.1 to 2.5 eV FWHM for the datasets in Figure 5",
+      "location": "§3, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Panel labels run from 2.14 to 2.56 eV, within the stated approximate range to rounding."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "χ2ν ranges from 0.74 to 1.69, confirming that the common-width, equally-spaced multi-Gaussian description accurately reproduces the data within the adopted Poisson counting uncertainties.",
+      "location": "§3, p. 8",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5, p. 7"
+      ],
+      "summary": "χ²/ν of 1.69 is not consistent with counting noise alone for plausible ν."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The degradation in energy resolution at higher photon numbers is visible from the ΔEFWHM values reported in the panel labels",
+      "location": "§3, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5, p. 7"
+      ],
+      "summary": "The six resolutions do not increase monotonically with photon number."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "possibly caused by extra noise from laser light incident on parts of the chip near the aligned pixel.",
+      "location": "§3, p. 8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: §3, p. 8"
+      ],
+      "summary": "A hedged mechanism with no test in the paper."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "which is in line with the expected energy resolution of the TES array.",
+      "location": "§3, p. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 3",
+        "paper: Fig. 5"
+      ],
+      "summary": "All six values exceed the top of the stated expected range."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The detector response was further tested for linearity by comparing the measured photon-number distributions against those predicted from the independently calibrated number of photons sent … and a single, globally estimated detection efficiency, confirming Poissonian, linear behaviour across nearly two orders of magnitude in photon number.",
+      "location": "Abstract, p. 1; §3, pp. 8-9; §4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 6, p. 9",
+        "paper: §3, p. 8"
+      ],
+      "summary": "Proportionality holds to a few per cent; the test barely probes the detector's energy linearity and has no uncertainty budget."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "using the mean number of photons independently sent to the detector for each acquisition, μsent. This quantity was obtained from power-meter measurements of the laser output, taken at pulse widths and diode currents matching each acquisition",
+      "location": "§3, p. 8",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.1.2, p. 5",
+        "paper: §3, p. 8"
+      ],
+      "summary": "The reference for the linearity test has no stated method detail or uncertainty."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The low value of ˆη mainly reflects the intentional splice losses inside the cryostat",
+      "location": "§3, p. 9",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §3, p. 9"
+      ],
+      "summary": "No loss measurement apportions the efficiency."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The measured centroids follow the theoretical photon-energy scale with excellent linearity over the full investigated range (Etheory = 1.0025 Emeas − 0.0439, R2 = 0.99999, RMSE = 0.322 eV).",
+      "location": "§3, p. 10; Fig. 6d",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.2, p. 6",
+        "paper: Fig. 6d, p. 9"
+      ],
+      "summary": "Equal spacing and per-dataset calibration build the straight line into the result."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "with the fitted peak spacing matching the 405 nm photon energy throughout",
+      "location": "§4, p. 12",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §2.2, p. 6",
+        "paper: §4, p. 12"
+      ],
+      "summary": "The energy scale is defined by the spacing, so agreement is automatic."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "all three exhibit resolved photon-number peaks and photon-number distributions described by Poisson fits, despite receiving different mean photon numbers, with no localized excess or second comb",
+      "location": "p. 10; Fig. 8a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "All three combs are plain in Fig. 8a."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The resulting resolution, ΔEFWHM = (2.61 ± 0.27)eV, matches that of the individual datasets (Figure 5)",
+      "location": "pp. 10-11; Fig. 8b",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Values agree within the quoted 0.27 eV."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "any relative miscalibration or template bias between pixels would have broadened the combined peaks well beyond this level, yet the comb remains fully resolved after summing.",
+      "location": "p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 8b, p. 11"
+      ],
+      "summary": "Errors of a few per cent would not visibly broaden peaks below 30 eV."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This confirms that the method extends to simultaneous, multiplexed readout of several pixels without measurable cross-pixel calibration bias.",
+      "location": "p. 11; §4, p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-03"
+      ],
+      "basis": [
+        "paper: p. 10-11, Fig. 8"
+      ],
+      "summary": "Multiplexed operation is shown; absence of calibration bias is largely built in by per-pixel calibration."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The reported ΔEFWHM values include the corresponding propagated 1σ uncertainties.",
+      "location": "Fig. 8 caption, p. 11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8a, p. 11"
+      ],
+      "summary": "The three per-pixel values are printed without uncertainties."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Conventional fluorescent X-ray calibration lines below 1 keV can be broader than the intrinsic detector resolution [10,11].",
+      "location": "§1, p. 2; Abstract sentence 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established and stated in opened prior work."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "a technique recently used to cross-validate TES energy calibration against an independent X-ray source on a single detector [16,17].",
+      "location": "§1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "[16] does not report an independent X-ray cross-validation."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Their larger heat capacity, compared with the smaller-absorber devices used in previous optical-photon demonstrations [15–17], reduces the pulse height per photon",
+      "location": "§1, p. 2",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "[17]'s absorbers are nearly as large, and no heat capacities are compared."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "These results demonstrate that fiber-delivered optical photons can probe the few-eV to sub-keV response of Athena-like TES microcalorimeters, offering a practical and extensible framework for future low-energy calibration studies.",
+      "location": "Abstract, p. 1; §4",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [],
+      "summary": "The combs demonstrate the probe over 3 to 400 eV."
+    }
+  ]
+}

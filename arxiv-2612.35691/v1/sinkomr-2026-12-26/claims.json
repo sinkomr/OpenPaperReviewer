@@ -1,0 +1,713 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "An integrated platform for high-speed volumetric mechanical field measurement in transparent soft solids is presented.",
+      "location": "Abstract, Conclusions",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The apparatus is shown, with stacks, force and gauge signals and a fracture sequence."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Volumetric imaging rates beyond conventional three-dimensional imaging methods are demonstrated.",
+      "location": "Abstract, Conclusions",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. 2.4",
+        "paper: Fig. 8 has no times",
+        "C-001"
+      ],
+      "summary": "20 ms volumes are stated, but no comparison, field of view or time-stamped sequence shows the advance."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The galvo scanning frequency of 50 Hz and the camera acquisition rate of 4000 fps thus generate 80 z slices per volumetric stack, where each slice is separated by 4 µm from the next along the z axis.",
+      "location": "Sec. 2.4, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "4000 / 50 = 80 slices and 80 x 4 um = 320 um, if flyback takes no frames."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The material is fluorescently dyed to visualize the surface geometry, while light scattered from embedded tracer particles is used to track bulk deformation.",
+      "location": "Abstract, Methods",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Figs. 3 and 8 show both the gel boundary and the tracked particles."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "A 3D PSF is shown in the inset of Fig. 11, providing a direct estimate of the xy and z resolution.",
+      "location": "App. C, p. 14",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. C, Fig. 11"
+      ],
+      "summary": "No resolution value, profile or sheet thickness is given."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The linear relationship is verified and calibrated in Appendix B. All experiments reported here are performed within the calibrated linear regime.",
+      "location": "Sec. 2.2, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 10b is linear over +/-0.2 N; the reference loads used are not described."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The gauge length varies linearly with the output voltage signal",
+      "location": "App. B, p. 13",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 10a follows Eq. 3 closely."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The noise level of the capacitive force sensor is quantified by measuring the capacitance at fixed load over one minute, with a standard deviation of 0.0003 pF",
+      "location": "App. B, p. 13",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Inset scatter fits; 0.0003 pF x 0.104 N/pF = 31 uN, short term only, drift noted by the paper."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Because the grips are magnetically coupled, the magnetic background force is measured separately as a function of gauge as shown in Fig. 10(c), which needs to be subtracted from the raw force.",
+      "location": "App. B, p. 13",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Fig. 10c gives a smooth 0.02-0.065 N curve matching the quoted quadratic at its ends."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Mechanical benchmark tests further verify the force and displacement measurements under uniaxial tensile loading.",
+      "location": "Abstract, Results",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "B-08"
+      ],
+      "basis": [
+        "paper: Sec. 3.1, Fig. 6b",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Agreement with a mu = 20 kPa line checks consistency only, since how mu was measured is not shown."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "with the independently measured shear modulus µ = 20 kPa of the gel.",
+      "location": "Fig. 6 caption, p. 9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6 caption",
+        "paper: Sec. 3.1",
+        "C-002",
+        "C-003",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "No method, data or uncertainty is given, and cited works report about 30 to 35 kPa for this recipe."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "the second benchmark consists of a comparison of average force and displacement measurements from the mechanical sub-system with the local values of stretch and stress, obtained from particle tracking",
+      "location": "Sec. 3.1, pp. 7-8",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.1, Fig. 6"
+      ],
+      "summary": "No local stretch from particle tracking is reported or compared with the LVDT stretch."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "The experimental response is well described by the incompressible Neo-Hookean material model, with a shear modulus of µ = 20 kPa.",
+      "location": "Sec. 3.1, pp. 8-9",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b"
+      ],
+      "summary": "Ten of 11 tests follow the line; one lies about 16 % above it at its largest stretch."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Benchmark translation experiments validate the particle tracking workflow by comparing prescribed rigid-body displacements with recovered particle motion and deformation gradients.",
+      "location": "Abstract, Results",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs. 5, 7",
+        "C-006"
+      ],
+      "summary": "It validates static rigid translation to about 10 um and percent-level det(F), not moving or deforming fields."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the locally measured displacements shown in Fig. 5(a) agree closely with the prescribed values over the full tested range for translations along x, y, and z, as shown in Fig. 5(b), with standard deviations smaller than the marker size.",
+      "location": "Sec. 3.1, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "Points depart from 1:1 by up to about 10 um, with about 4 % slope deficit in x and z."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This test confirms that the imaging, particle locating, and linking pipeline can reliably resolve 3D sample motion at the required displacement scale for the fracture experiments.",
+      "location": "Sec. 3.1, p. 8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 5b, 8"
+      ],
+      "summary": "Tested to about 200 um and static; fracture displacements reach about 400 um and move."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The spatial map in Fig. 7(a) shows that det(F) − 1 is centered close to zero, without a strong systematic bias across the field of view",
+      "location": "Sec. 3.2, p. 10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7a"
+      ],
+      "summary": "The mean is near zero, but the map is predominantly negative on the left and positive on the right."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the median absolute deviation is 1.39%, while the 95th and 99th percentiles are 4.86% and 8.10%, respectively.",
+      "location": "Sec. 3.2, p. 10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches Fig. 7b; the first figure is the median of |det F - 1|, not a median absolute deviation."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "These results define the experimental noise floor for the local kinematic measurements, and provide a lower bound for the uncertainty expected when the same pipeline is applied to samples undergoing deformation.",
+      "location": "Sec. 3.2, p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Sec. 3.2, Fig. 7",
+        "C-006"
+      ],
+      "summary": "A valid lower bound for det(F) from one data set; component errors and spatial resolution are not given."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "These comparisons show that the Gaussian refinement substantially reduces the fractional-pixel bias, especially in the z direction.",
+      "location": "App. E, p. 17",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "PL drops from 0.3-2.8 to about 0.05 in Figs. 12-13."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Increasing the mass threshold removes weak detections and reduces the number of particles available for tracking, but it does not improve PL.",
+      "location": "App. E, p. 17",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 14b"
+      ],
+      "summary": "True in x and y; in z PL improves from 0.064 to about 0.047-0.051 at the 30th and 50th percentiles."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "This setting gives nearly the same mean PL as the smaller (3, 5, 5) diameter, while using a less aggressive axial seed size, and retains more particles than the larger diameter settings.",
+      "location": "App. E, p. 18",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 13, 14"
+      ],
+      "summary": "After the mass filter it keeps 11950 particles, fewer than the unfiltered (5,7,7) setting with 15576."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "the final setting retains 11950 particles and gives PLx = 0.0786, PLy = 0.0670, and PLz = 0.0509.",
+      "location": "App. E, p. 18",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Agrees with Figs. 14 and 15."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "Because the deformation between consecutive stacks is small, this step provides reliable short-range links",
+      "location": "App. D, p. 16",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. D"
+      ],
+      "summary": "No inter-stack displacement, speed or link-failure rate is reported."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "This filter removes isolated mismatches while preserving spatially coherent deformation.",
+      "location": "App. D, p. 16",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. D"
+      ],
+      "summary": "No test shows that the 10 um limit spares real gradients near free surfaces."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "If uncorrected, this effect leads to artificial distortions in the reconstructed three-dimensional displacement field and therefore in derived quantities",
+      "location": "App. F, p. 19",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Slices are recorded 1/fps apart, so a moving body is sheared in time across z."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "To remove this bias, particle positions are temporally corrected so that all coordinates correspond to a common acquisition time.",
+      "location": "App. F, p. 20",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: App. F, Eq. 12",
+        "paper: Sec. 3.2"
+      ],
+      "summary": "The interpolation is algebraically right for linear motion but never tested, and its effect is not shown."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "To remove the motion artifact, we apply the same temporal interpolation strategy used for particle motion correction.",
+      "location": "App. G, p. 22",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: App. G, Eq. 15, Fig. 17"
+      ],
+      "summary": "Eq. 15 is consistent for small front motion; interpolating distance fields is not tested for large motion."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The platform is then used in fracture experiments, wherein the evolving crack surface and the surrounding three-dimensional displacement, deformation, and strain energy density fields are resolved during crack propagation.",
+      "location": "Abstract, Results",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-03",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 8, Sec. 3.3",
+        "C-001"
+      ],
+      "summary": "Three snapshots show surface, displacement and W; no times, crack speed, deformation field or uncertainty."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "whereas in the dynamic regime volumes are acquired as a strict function of time to resolve rapid crack evolution.",
+      "location": "Sec. 2.4, p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Secs. 2.4, 3.3",
+        "paper: Figs. 4, 8",
+        "C-004"
+      ],
+      "summary": "Continuous time-based acquisition is described, but no crack speed or snapshot time shows that rapid propagation was resolved."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "present approach provides direct access to displacement, deformation gradients, strain energy density, and mechanical response during dynamic processes.",
+      "location": "Sec. 4, pp. 11-12",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.4, Fig. 4, Sec. 3.3"
+      ],
+      "summary": "No force or gauge data are shown for fracture, and the protocol logs them only in static-mode pauses."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Thus, our measurements provide a quantitative mechanical field that can be analyzed together with the crack geometry.",
+      "location": "Sec. 3.3, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Eq. 8, Figs. 7, 8",
+        "C-002",
+        "C-001"
+      ],
+      "summary": "W has no error estimate; its scale rests on an undocumented mu and volume noise enters it linearly."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "both the crack geometry and the kinematic fields can be mapped to the reference configuration using the particle tracking results",
+      "location": "Sec. 3.3, p. 11",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Each particle has a reference position, and [34] shows rest-state and deformed surfaces."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Three-dimensional imaging techniques such as confocal microscopy and X-ray tomography can be used to obtain volumetric reconstruction, but these methods are typically slow",
+      "location": "Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with common knowledge; [17] and [18] were not opened."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Recent volumetric measurements in transparent materials have begun to extend these approaches to three dimensions",
+      "location": "Sec. 1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1",
+        "C-007",
+        "C-001"
+      ],
+      "summary": "The sentence holds through [34]; [28], cited first, is a wetting study, not a crack measurement."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "A key advance of this system is its ability to bridge the gap between volumetric imaging and quantitative experimental mechanics at high temporal resolution.",
+      "location": "Sec. 4, p. 11",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. 4",
+        "C-001"
+      ],
+      "summary": "Quantitative 3D fields existed quasi-statically; the added speed is designed but not demonstrated on a timed event."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "This hydrogel is commonly used in studies of brittle fracture",
+      "location": "Sec. 2.1, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "[30], [34], [42], [46] and [48], opened, use this gel for fracture."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "we anticipate that the platform may prove relevant to mechanical problems in which the governing fields are three-dimensional, transient, and inaccessible from planar measurements alone.",
+      "location": "Sec. 4, p. 12",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A hedged expectation that is reasonable for the capability described."
+    }
+  ]
+}

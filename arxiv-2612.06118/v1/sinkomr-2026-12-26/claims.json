@@ -1,0 +1,601 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Indeed, to enforce the Langevin condition, we require …",
+      "location": "Sec. II, Eq. 8",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 7-8"
+      ],
+      "summary": "Follows in one line from Eq. 7 and stationarity."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "conditioning on multiple velocities leads to an imbalance on the mean value of the thermal force and history force acting on the particle",
+      "location": "Sec. II, Eqs. 11-15",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eqs. 11-15",
+        "C-002"
+      ],
+      "summary": "Gaussian conditioning re-derived; sign and form correct."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the resulting expression for the fluctuations becomes",
+      "location": "Sec. II, Eq. 17; App. A",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eqs. 17, A2-A6"
+      ],
+      "summary": "Standard Gaussian conditional covariance with the correct cross-covariances."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "We derive the necessary theoretical expressions to compute the mutual information between the history of a non-Markovian Langevin process and its future statistics.",
+      "location": "Abstract; Eqs. 18-19",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eqs. 16-19",
+        "paper: Eqs. A1-A2"
+      ],
+      "summary": "The general Gaussian formula and conditional moments suffice; only the single-time force case is written out and it is not evaluated for the data."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We find the simulation agrees well with the theoretical predictions for the multiple conditioning.",
+      "location": "Sec. II, Fig. 2; App. B",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Fig. 6"
+      ],
+      "summary": "Symbols follow the lines; the analytic curves were recomputed."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We also see at short times the mutual information is large as we can predict the state of the bath well.",
+      "location": "Sec. II, Fig. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: Eqs. 18-19"
+      ],
+      "summary": "Trend holds, but Fig. 2 is in nats although Eqs. 18-19 are in bits."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Then, we again recursively define the mean and standard deviation via …",
+      "location": "App. B2, Eqs. B11-B12",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. B12",
+        "paper: Eqs. A2, B13"
+      ],
+      "summary": "Eq. B12 as printed is the explained variance, not the conditional variance."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "⟨x(t)|v(0) ≈ 0, v(−1) ≈ 0.5⟩",
+      "location": "Fig. 2, right axis label",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2 caption",
+        "paper: App. B2"
+      ],
+      "summary": "Caption and App. B give v(-1) = -0.5, which also reproduces the plotted sign."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "With access to this mean velocity, we can apply the machinery of the previous section to obtain …",
+      "location": "Sec. III, Eqs. 23-28",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eqs. 23-28",
+        "C-003"
+      ],
+      "summary": "Eqs. 26-28 agree with an independent closed-form Gaussian calculation."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The resulting mean trajectory after conditioning is shown to be …",
+      "location": "Sec. III, Eq. 25; also Eqs. 29, C2-C6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 25, C2",
+        "C-001"
+      ],
+      "summary": "The sign of the γB term differs from the paper's own Eq. C2 and from [41]."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "As a consequence of the hydrodynamic theory, the predicted trajectory, xp , we subtract off is …",
+      "location": "Sec. III, Eqs. 29-30",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eqs. 28-30",
+        "paper: Eq. D1"
+      ],
+      "summary": "Eq. 30 adds a force to a length: the convolution with B(t) is missing."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the two agreeing to within 2.2% everywhere and converging to the same value for larger values of t",
+      "location": "App. D, Fig. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Fig. 7 shows convergence, and the final curves match a closed form."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We extract experimental trajectories with velocities close to 0 by conditioning v(0) < 0.1∆v.",
+      "location": "Sec. III",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III",
+        "C-001"
+      ],
+      "summary": "Δv is undefined, the condition is one-sided as written, and counts are not given."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Indeed, when such trajectories are isolated from experimental data, we do see mean trajectories.",
+      "location": "Sec. III, Fig. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "A nonzero mean of the predicted size and sign is visible far above its error bars."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The six average trajectories from the six time series are taken as independent measurements of the conditional trajectory.",
+      "location": "Sec. III",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. III, Fig. 3"
+      ],
+      "summary": "Independence is plausible, but the error statistic is named only as \"variance\"."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the double conditioning does indeed provide access to nontrivial states of the fluid",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Sign-reversing signal matches memory theory; a memoryless model with derivative leakage cannot produce it."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "We attribute this to a necessary artifact of the conditioning process.",
+      "location": "Sec. III, Fig. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "C-001"
+      ],
+      "summary": "Finite differencing gives a deficit of the observed sign, but the stated single-neighbour mechanism is incomplete and untested."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Circles are from experimental results and the solid black line is from theory.",
+      "location": "Figs. 4-5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 5"
+      ],
+      "summary": "Good from about 10 to 100 µs; factor-2 misses at some short lags and no constraint at long lags."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "by conditioning on more than one velocity, we can model the fluid environment more effectively",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 5"
+      ],
+      "summary": "The variance reduction is positive and resolved at short and intermediate lags."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "and predict the future velocity of the particle with reduced fluctuations",
+      "location": "Sec. III",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Figs. 4-5"
+      ],
+      "summary": "Only position variance is shown; no velocity fluctuation is measured."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "It is also clear that we expect diminishing returns; the difference between conditioning on 4 vs 2 velocities is less than the difference on conditioning between 1 and 3.",
+      "location": "Sec. III",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 5"
+      ],
+      "summary": "The 2-to-4 gain is below the 1-to-3 gain at all resolved lags."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "there appears to be such a correlated noise source around 10µs in Fig. 4 and 5",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Figs. 4-5"
+      ],
+      "summary": "No measurement isolates a noise source; the worst points are at 1.5 and 5 to 8 µs."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Our inability to reduce the fluctuations indefinitely is a sign of our inability to access the truly microscopic fluctuations.",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "Too vague to test; the simpler reason is that the future force is largely independent of the past."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "we observe and mathematically describe the non-equilibrium relaxation of both a Brownian probe particle and its surrounding bath",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Particle relaxation is measured; the bath is inferred from it through the hydrodynamic model."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The resulting formalism is then applied to experimental data for a Brownian particle in an incompressible Newtonian fluid.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Figs. 3-5"
+      ],
+      "summary": "The conditional mean and variance are applied to the record; the information measure is not (A-04)."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "By conditioning at multiple times, we validate the work in [42], demonstrating the ability to access nontrivial bath states.",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "C-002"
+      ],
+      "summary": "Consistent with the general principle of [42], but does not test its results."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "Recent results demonstrate that the equivalence of the two descriptions is a consequence of the fact that one cannot learn about the state of hidden degrees of freedom with a single measurement [42].",
+      "location": "Sec. II",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "paper: Sec. II"
+      ],
+      "summary": "[42] shows the single-measurement point but does not treat the two GLE representations."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "due to the Gaussian nature of the governing thermal force, access to the second moments is necessarily sufficient to construct all such conditional correlations",
+      "location": "Sec. IV",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "Standard property of Gaussian variables."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "With greater certainty of the particle’s past, we can make more accurate predictions for the particle’s future.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Figs. 4-5"
+      ],
+      "summary": "Shown for position at short and intermediate lags; the gain is a few percent."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "The data used in this study are available at Ref. [70].",
+      "location": "Data availability",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Data availability"
+      ],
+      "summary": "The DOI resolves, but the repository could not be opened from this run."
+    }
+  ]
+}

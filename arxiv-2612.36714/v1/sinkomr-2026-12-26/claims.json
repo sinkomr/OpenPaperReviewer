@@ -1,0 +1,718 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We report the experimental realization of a stochastic refrigerator that provides direct access to thermodynamic fluctuations far from the thermodynamic limit.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. 4a"
+      ],
+      "summary": "Cycles run and heat is on average drawn from the colder bath for part of the range."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The working fluid is reduced to a single Brownian degree of freedom successively coupled to two thermal baths, while an electronic circuit imposes the refrigeration cycles",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "One capacitor charge carries the energy between the baths."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "previous studies have shown that they behave, to a remarkable extent, as effective heat baths characterized by a well-defined temperature [15–18].",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "The cited experiments report effective temperatures from fluctuation-theorem and response measurements."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the surrounding heat baths are replaced by granular gases whose exceptionally large effective temperatures amplify energy fluctuations by several orders of magnitude.",
+      "location": "p. 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 caption"
+      ],
+      "summary": "kT_H = 2.16e-6 J is about 5e14 times k_B T at room temperature (4.1e-21 J)."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The characteristic time of the RC-circuit is approximately 1.4 ms.",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 2–3"
+      ],
+      "summary": "The quoted time is not what the listed R and C give."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "During the expansion, V_C is multiplied by the factor λ, whereas during the compression it is divided by the same factor.",
+      "location": "pp. 3–4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Fig. 3 steps are 0.058→0.029 V and −0.07→−0.14 V, as λ = 0.5 requires."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Such a transformation is not spontaneous and therefore requires an external work input of at least W = U_f − U_i",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "Correct as a lower bound if all the charge is moved onto C1 with none discarded; the circuit does not do that (A-09)."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "Here, U_L[n] and U_H[n] are uncorrelated random energies.",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3",
+        "paper: Fig. 3"
+      ],
+      "summary": "0.5 s contacts are long compared with the millisecond fluctuations in Fig. 3; no correlation is plotted."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "This operation requires the external work W[n] = (1−λ)/λ U_L[n].",
+      "location": "p. 3, step (4)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: p. 3, step (4)",
+        "paper: Fig. 1b"
+      ],
+      "summary": "The protocol discards C2 before recharging C1, so the source must add at least 1.5 U_L, not U_L, at λ = 0.5."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "As a result, the exchanged heat, supplied work, and cycle efficiency fluctuate strongly from one realization to the next",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Fig. 5a"
+      ],
+      "summary": "Fig. 5a shows broad distributions of heat and of the computed work."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the macroscopic scale of the granular gases makes each heat exchange and work input directly measurable.",
+      "location": "p. 2; also Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-09"
+      ],
+      "basis": [
+        "paper: p. 3, step (4) and acquisition"
+      ],
+      "summary": "Heats follow from measured V_C; the work and hence the efficiency are computed from V_C by a formula, not measured."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the machine extracts heat from the low-temperature bath (Q_L > 0) when kT_L/kT_H > λ², i.e. when the relative temperature difference is sufficiently small",
+      "location": "p. 4, Eq. (7)",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Fig. 4a: Q_L is −1.1e-9 J at r = 0.26 and +2.2e-9 J or more from r = 0.40, matching the sign change near λ² = 0.25."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Taking the time average of Eqs. (1) and using ⟨U⟩ = κkT, we obtain",
+      "location": "p. 4, Eqs. (3)–(5)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-08"
+      ],
+      "basis": [
+        "paper: Eqs. (1)–(5)"
+      ],
+      "summary": "Rederived: the averages follow, with κ referring to C1 (the paper does not say which)."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "⟨Q_H⟩+⟨Q_L⟩+⟨W⟩ = (1−λ)κkT_H, which corresponds to the energy dissipated during the expansion (step 2).",
+      "location": "p. 4, Eq. (6)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-09"
+      ],
+      "basis": [
+        "paper: p. 3, step (4)"
+      ],
+      "summary": "Algebraically right for the stated W, but the circuit also dissipates (1−λ)U_L when C2 is discharged."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Figure 4 compares the measured values of ⟨Q_H⟩, ⟨Q_L⟩, and ⟨W⟩ with the theoretical predictions of Eqs. (3) and (5)",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 4a",
+        "paper: Eq. (1)"
+      ],
+      "summary": "Trends agree, but the plotted means break identities that hold exactly for any data by Eq. (1)."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Eq. (8) is compared with the corresponding experimental measurements for λ = 0.5 (C1 = C2 = 10.0µF) in Fig. 4b, showing again satisfactory agreement",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-09",
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 4a",
+        "paper: Fig. 4b"
+      ],
+      "summary": "Points do not equal the ratios from Fig. 4a, all lie above the curve, and the ratio uses computed rather than supplied work."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "a suitable choice of the capacitances C1 and C2 ensures that, on average, heat is transferred from the low-temperature bath to the high-temperature bath.",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Eq. (7)"
+      ],
+      "summary": "For any colder bath, capacitances satisfying Eq. (7) can be chosen."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "Consequently, an individual cycle may transfer energy either from the high-temperature bath to the low-temperature bath or in the opposite direction.",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Heat histograms have both signs."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "Accordingly, the net energy transferred from the high-temperature bath to the low-temperature bath is",
+      "location": "p. 4, Eq. (2)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (1), (2)"
+      ],
+      "summary": "Eq. (2) is Q_H − Q_L, which counts the input and output legs together rather than one transferred quantity."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "Conversely, when λ²kT_H/kT_L < 1, the machine operates as a refrigerator with positive efficiency.",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: p. 2",
+        "paper: Fig. 4"
+      ],
+      "summary": "Holds for λ² < r < 1; above r = 1 the source bath is the hotter one, and Fig. 4 extends to 1.43 although L is defined as the weaker vibration."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the probability distribution of the kinetic energy of the blade, E_k, is well described by a stretched-exponential",
+      "location": "p. 5, Eq. (9)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5",
+        "C-009"
+      ],
+      "summary": "No measured blade energy distribution is shown, and grain non-Gaussianity does not by itself imply a non-Gaussian blade."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "In the granular-gas literature, µ is typically reported to be close to 1.5 [19–25].",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "C-008",
+        "C-006",
+        "C-007",
+        "C-009"
+      ],
+      "summary": "Two opened sources report 1.5; three others report other behaviour, and all concern grain or piston velocities."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Integrating W f_W(W) over the interval [0,∞[ recovers the average work ⟨W⟩ given by Eq. (5).",
+      "location": "p. 5, Eqs. (10)–(13)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eqs. (9)–(13)"
+      ],
+      "summary": "Rederived: Eqs. (9), (10), (12), (13) are normalized and give Eq. (5)."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "From Eqs. (1) and (9), we derive the probability distributions of the exchanged heats Q_H and Q_L, which may take either positive or negative values",
+      "location": "p. 5, Eqs. (14)–(15)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-08"
+      ],
+      "basis": [
+        "paper: Eqs. (14), (15)"
+      ],
+      "summary": "Rederived with the Jacobians; they follow for independent energies."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The resulting distributions are in good agreement with the experimental data (Fig. 5a).",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "At r = 0.87 the curves follow the histograms over about a decade and a half, with some excess in the far Q_L tail."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Consequently, the efficiency is itself a strongly fluctuating quantity that can take values between −∞ and +∞.",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (16)",
+        "paper: p. 5, following paragraph"
+      ],
+      "summary": "U_H/U_L ≥ 0, so η ≤ λ/(1−λ), as the next paragraph says."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "From Eq. (16), we obtain p(η) = (1−λ)/λ² ∫ y p_L(y) p_H[(1 − (1−λ)/λ η) y/λ²] dy.",
+      "location": "p. 5, Eq. (17)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-08"
+      ],
+      "basis": [
+        "paper: Eqs. (16), (17)"
+      ],
+      "summary": "The Jacobian is (1−λ)/λ³; as printed the density integrates to λ = 0.5."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "The resulting efficiency distribution is compared with the experimental data in Fig. 5b.",
+      "location": "p. 5, Fig. 5b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5b",
+        "paper: Eqs. (16), (17)"
+      ],
+      "summary": "The solid line is not the distribution of Eq. (16) at λ = 0.5; its shape differs by up to about 40%."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "In particular, the experimentally measured distribution of single-cycle efficiencies is quantitatively reproduced without adjustable parameters.",
+      "location": "p. 6, conclusion",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5b",
+        "paper: p. 5"
+      ],
+      "summary": "Rough agreement only, at one ratio, against a line that is not the stated model, with μ for the figure unstated and no uncertainties."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "a statistical-thermodynamic description accounting for the non-Gaussian energy fluctuations of the nonequilibrium reservoirs quantitatively reproduces both the average performance of the refrigerator and the full probability distributions",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "B-07",
+        "C-05",
+        "C-09"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 5"
+      ],
+      "summary": "Shown qualitatively to semi-quantitatively: averages conflict internally, distributions cover one temperature ratio."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Electrical coupling between two such particles was further shown to produce an average heat flux proportional to the temperature difference between the two baths",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "[16] reports exactly this."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "which established granular gases as effective nonequilibrium heat baths.",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "[15] obtains an effective energy scale from a fluctuation relation and itself says the interpretation remains to be settled."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Manikandan et al. subsequently extended this framework from finite-state machines to arbitrary state spaces and identified the conditions required for these universal features [26].",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-011"
+      ],
+      "summary": "The abstract and introduction of [26] say this."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The quantitative agreement demonstrates that single-cycle efficiency fluctuations can be predicted without invoking the universal long-time properties considered in Refs. [6, 7, 26].",
+      "location": "pp. 5–6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09"
+      ],
+      "basis": [
+        "paper: Eq. (17)",
+        "C-012"
+      ],
+      "summary": "True by construction of the single-cycle model; the data confirm it only roughly."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The realization and description of a single-particle heat pump confirm that thermodynamics is a theory not limited to the regime of a large number of particles.",
+      "location": "p. 6",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "A one-degree-of-freedom device obeys the mean relations in sign and trend; the general point is long established."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "our work establishes such a macroscopic device as a versatile platform for experimentally investigating stochastic thermal machines outside both the thermodynamic limit and equilibrium.",
+      "location": "p. 6",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Time-resolved single cycles with programmable switching are demonstrated."
+    }
+  ]
+}

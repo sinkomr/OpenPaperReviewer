@@ -1,0 +1,716 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Conventional computers dissipate the energy supplied for logic operations due to the nonadiabatic switching of transistors.",
+      "location": "Abstract, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract"
+      ],
+      "summary": "Standard textbook statement, used as motivation only."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "conventional reversible circuit design incurs substantial spatiotemporal overhead associated with preserving and restoring garbage data",
+      "location": "Abstract; p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "Restoring garbage needs extra time or hardware by construction."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the energy dissipation is only ~8 × 10−23 J for a typical parameter set21 of Ic = 50 μA, τ ~ 0.2 ps, and fop = 1 GHz",
+      "location": "Introduction, p. 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1"
+      ],
+      "summary": "Recomputed: 8.3e-23 J, 1.4 kBT at 4.2 K."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the energy dissipation for data erasure (= kBTln2) is much lower than that for nonadiabatic switching (≫ kBT)",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "Consistent with Landauer and with the cited AQFP simulations."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "it is beneficial to (i) avoid nonadiabatic switching using reversible logic gates and (ii) erase garbage data immediately, rather than restoring them with additional processing",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: p. 3, Fig. 3b",
+        "C-009"
+      ],
+      "summary": "The paper's own numbers make erasure negligible beside switching at 1 GHz."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Here we report quasi-reversible circuit design as a practical approach to balancing energy efficiency and hardware complexity.",
+      "location": "Abstract; p. 3",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: p. 2 (cost of restoring garbage), Fig. 3b",
+        "C-002"
+      ],
+      "summary": "Energy gain over irreversible logic is simulated; hardware saving over full reversibility follows from construction."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the RQFP gate is logically reversible. ... the RQFP gate can operate in a timereversible manner and is thus physically reversible.",
+      "location": "pp. 3-4, Fig. 2a",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 3-4",
+        "C-001"
+      ],
+      "summary": "Mapping recomputed as bijective; time-reversibility simulated in ref 27."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the energy dissipation was estimated to be 1.93 × 10−21 J ≈ 33kBT at 1 GHz by numerical simulations",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "The simulation behind the value is not shown."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "various parameters, such as LIc products and input signal amplitudes, affect the energy dissipation of AQFPs37, which caused the discrepancy between the analytical estimation and simulation results",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "No analysis shows these parameters account for the factor of three."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the minimum energy dissipation is given by the energy costs for erasing x and z (= 2kBTln2)",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "C-003",
+        "C-002"
+      ],
+      "summary": "Holds for an ideal gate with extra buffers; the built gate has a further ~1e-22 J for one input."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the energy dissipation is much less than that of irreversible logic gates (typically, > 100kBT)23,33, and no additional hardware or clocking schemes, such as Bennett clocking and conservative logic, are required",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: pp. 4-5",
+        "C-005"
+      ],
+      "summary": "A gate of about 33 kBT sits well below the nonadiabatic-input energy of a published irreversible MAJ gate."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "demonstrating the correct logic operations of all circuits",
+      "location": "p. 5, Fig. 2h",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2h"
+      ],
+      "summary": "All 40 output labels match the expected truth tables and the traces."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The measured operating margins of Ix1 and Ix2 were 4.4 dB and 4.6 dB, respectively, for the RQFP gate; 4.9 dB and 4.7 dB, respectively, for the qr-MAJ gate",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5"
+      ],
+      "summary": "Routine reported values; definition and data not shown."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "RQFPbased logic gates operate with reasonably wide operating margins and can thus be used as building blocks for designing quasi-reversible circuits",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06",
+        "B-07"
+      ],
+      "basis": [
+        "paper: Figs. 2h, 4c"
+      ],
+      "summary": "Larger circuits built from them ran at low speed."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The quasi-reversible RCA chip operated correctly for the ten input vectors40 with sufficiently wide operating margins of 5.8 dB and 4.9 dB for Ix1 and Ix2",
+      "location": "pp. 6-7, Fig. 3d; Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d, row VS1, tenth output cycle",
+        "paper: p. 7"
+      ],
+      "summary": "One of 90 output bits is labelled 1 while its trace shows no pulse."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the ideal minimum energy dissipation of the 8-bit quasi-reversible RCA is given by 16kBTln2",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 3a, p. 5"
+      ],
+      "summary": "8 full adders x 2 erased bits; ideal-circuit floor."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The energy dissipation of the quasi-reversible design decreases almost linearly with decreasing frequency, whereas that of the irreversible design saturates at ~2 × 10−19 J due to nonadiabatic switching.",
+      "location": "p. 5, Fig. 3b",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The plot shows both behaviours; the plateau reads about 2.4e-19 J."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "all AQFPs, except for data erasing ones, in the quasi-reversible design operate adiabatically",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: p. 5 (weak-coupling caveat)"
+      ],
+      "summary": "No large nonadiabatic events are seen; small ones cannot be excluded from the total."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The energy dissipation of the quasireversible design is 9.21 × 10−20 J per cycle at 1 GHz, which is 26% of that of the irreversible design.",
+      "location": "p. 5, Fig. 3b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5, Fig. 3b"
+      ],
+      "summary": "The value matches the plot, but the baseline netlist is not given."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Numerical simulations indicate that the energy dissipation of the quasi-reversible adder can be reduced to 12% of that of a conventional adder at 1 GHz by adopting high-quality Josephson junctions.",
+      "location": "Abstract; p. 6; Conclusions",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "C-10"
+      ],
+      "basis": [
+        "paper: p. 6, Fig. 3b"
+      ],
+      "summary": "12% compares across two junction processes, against a baseline whose netlist is not given."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "the energy dissipation of the quasi-reversible design decreases significantly with increasing βc value from ~190 to ~890",
+      "location": "p. 6, Fig. 3b",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Factor of about two in the plot, as expected from the shorter time constant."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the energy dissipation per junction at 1 GHz is 1.03 × 10−22 J (≈ 1.8kBT) and 4.92 × 10−23 J (≈ 0.85kBT) for βc of ~190 and ~890",
+      "location": "p. 6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: p. 6"
+      ],
+      "summary": "Recomputed from the totals and 896 junctions."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Noguchi et al. have reported43 15 kA/cm2 Nb junctions with a quality factor of Rsg/Rn > 15",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5",
+        "C-008"
+      ],
+      "summary": "The source's full text could not be opened and its abstract does not give the values."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "These parameter sets result in βc ≈ 194, τ ≈ 0.21 ps, and fmax ≈ 12 GHz for the HSTP; βc ≈ 889, τ ≈ 0.081 ps, and fmax ≈ 6.9 GHz for the 15-kA/cm2 process.",
+      "location": "Methods, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods, p. 8"
+      ],
+      "summary": "All six values recompute from the stated inputs."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "the mean energy dissipation for adiabatic and nonadiabatic switching does not change with thermal noise",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-001"
+      ],
+      "summary": "Abstract of ref 21 and the thermal-noise simulations in ref 27 agree."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "most of the work performed by power supplies on the quasi-reversible RCA is returned to the power supplies, whereas all work performed by power supplies is dissipated in conventional single-flux-quantum logic families",
+      "location": "pp. 6-7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08"
+      ],
+      "basis": [
+        "paper: p. 6"
+      ],
+      "summary": "Follows from dissipation far below the switching-energy scale under ac drive; refs not opened."
+    },
+    {
+      "id": "C-13",
+      "group": "C",
+      "text": "The energy benefits of quasi-reversible design increase with lowering operating frequency because the energy costs for nonadiabatic switching are dominant at low frequencies in irreversible circuits.",
+      "location": "p. 6, Fig. 3b",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The gap between the curves widens toward 0.1 GHz."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We demonstrate ... a 1-bit quasi-reversible microprocessor using the adiabatic quantum-flux-parametron",
+      "location": "Abstract; pp. 7-8; Conclusions",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: p. 8",
+        "paper: Fig. 4 caption",
+        "C-010"
+      ],
+      "summary": "Register file and ALU ran open loop; instruction memory and next-address path were emulated."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The microprocessor correctly executed the supplied instruction sequence with reasonably wide operating margins of 6.9 dB and 6.4 dB for Ix1 and Ix2",
+      "location": "p. 8, Fig. 4c; Extended Data Table 1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c",
+        "paper: Extended Data Tables 1, 2"
+      ],
+      "summary": "Every pulse in the three output traces falls where the table predicts."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Registers r5 through r7 are initially set to 001 at stage I and are sorted in the following stages, finally being set to 100.",
+      "location": "Fig. 4 caption; p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4c",
+        "paper: Extended Data Table 1"
+      ],
+      "summary": "Stage X reads 1, 0, 0 as predicted."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The microprocessor erases 90 bits of garbage data per excitation cycle, resulting in the ideal minimum energy dissipation of 90kBTln2 ≈ 3.6 × 10−21 J per cycle at 4.2 K in the quasi-static limit.",
+      "location": "p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 8"
+      ],
+      "summary": "The count of 90 cannot be checked, and omitted buffers leave extra dissipation."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "we adopted a one-instruction-set Turing-complete architecture based on the “subtract and branch if negative” (SUBNEG) instruction",
+      "location": "p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7",
+        "paper: Extended Data Tables 1, 2"
+      ],
+      "summary": "Table and memory layout implement SUBNEG consistently."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "In this design, reversible logic gates are used as building blocks to avoid large energy dissipation due to nonadiabatic switching, whereas garbage data are deliberately erased to reduce hardware complexity.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "C-001"
+      ],
+      "summary": "The simulated adder shows no nonadiabatic plateau."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "We reported quasi-reversible circuit design as a scalable approach towards large-scale AQFP-based reversible computing.",
+      "location": "Conclusions, p. 8",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4",
+        "C-002"
+      ],
+      "summary": "Shown up to a 1722-junction circuit at 100 kHz; scaling behaviour is not studied."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "These results indicate the feasibility of ultralow-power quasi-reversible computing systems.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "D-01"
+      ],
+      "basis": [
+        "paper: pp. 5-8",
+        "C-007",
+        "C-010"
+      ],
+      "summary": "Function is shown at 100 kHz; the energy advantage is only simulated, for the adder, at GHz."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "deliberately allowing information erasure, rather than pursuing complete reversibility, can be an effective strategy for realizing energyefficient computing systems at finite operating frequencies",
+      "location": "Conclusions, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: p. 8, Fig. 3b",
+        "C-009"
+      ],
+      "summary": "Worded as a possibility, and the paper's numbers support it for AQFP at GHz."
+    }
+  ]
+}

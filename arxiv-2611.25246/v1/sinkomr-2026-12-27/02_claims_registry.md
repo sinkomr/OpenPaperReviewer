@@ -1,0 +1,381 @@
+# Phase 2: Claims registry
+
+## Group A: Films, release and failure mechanism
+
+### A-01
+- **Text (verbatim):** "STO/SAO-427 heterostructures (Sr4Al2O7; orthorhombic, a = 10.798 Å, b = 11.238 Å, and c = 25.732 Å 43, corresponding to a pseudo-tetragonal unit cell"
+- **Location:** Results, p. 5
+- **Type:** citation
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** asserted; refs. 23, 43
+- **References cited for it:** [23], [43]
+- **Supplementary material:** not needed
+- **Checklist items:** P-7
+
+### A-02
+- **Text (verbatim):** "Interestingly, after 60 min, localized blisters emerged at the PPC/STO interface, coinciding with the first appearance of cracks after transfer"
+- **Location:** Results, p. 5; Fig. 1B-D
+- **Type:** observation
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 1B-D
+- **Supplementary material:** not needed
+- **Checklist items:** P-8, P-9
+
+### A-03
+- **Text (verbatim):** "time-resolved release studies identify water-induced blistering at the membrane–support interface during prolonged water exposure as the origin of membrane cracking"
+- **Location:** Abstract; pp. 6, 11-12; Fig. 1
+- **Type:** interpretation
+- **Tier:** 2, new result within established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 1B-D
+- **References cited for it:** [44]-[46]
+- **Depends on:** A-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-4, P-9
+
+### A-04
+- **Text (verbatim):** "complete dissolution of Sr3Al2O6 (SAO-326), one of the most widely used sacrificial layers, takes several hours in deionized water at room temperature"
+- **Location:** Results, p. 6
+- **Type:** citation
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** refs. 24, 41, 47
+- **References cited for it:** [24], [41], [47]
+- **Supplementary material:** not needed
+
+## Group B: Polymer modification and properties
+
+### B-01
+- **Text (verbatim):** "Solvent washing removed cPC and other low-molecular-weight species, increasing the number-average molecular weight (Mn) from approximately 119 to 183 kDa"
+- **Location:** Results, p. 6; fig. S1
+- **Type:** quantity
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** figs. S1, S2
+- **Supplementary material:** fully needed, not available
+- **Checklist items:** P-2
+
+### B-02
+- **Text (verbatim):** "as-received PPC was partially depolymerized through mTBD-catalyzed glycolysis 48,49 and then subjected to the same washing step, yielding a controlled series with molecular weight ranging from approximately 116 to 15 kDa"
+- **Location:** Results, p. 7; Fig. 2A; fig. S3
+- **Type:** method
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 2A-D; fig. S3
+- **References cited for it:** [48], [49]
+- **Supplementary material:** partly needed, not available
+- **Checklist items:** P-2
+
+### B-03
+- **Text (verbatim):** "The decomposition temperature also decreased from approximately 270 to 250 oC"
+- **Location:** Results, p. 7; Fig. 2B
+- **Type:** quantity
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 2B
+- **Supplementary material:** partly needed, not available
+- **Checklist items:** P-7
+
+### B-04
+- **Text (verbatim):** "The glass-transition temperature decreased from approximately 36 to 27 oC with decreasing molecular weight, while PPC remained glassy under ambient conditions"
+- **Location:** Results, p. 7; Fig. 2B
+- **Type:** observation
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 2B; fig. S4
+- **Supplementary material:** partly needed, not available
+- **Checklist items:** P-7
+
+### B-05
+- **Text (verbatim):** "The Young’s modulus likewise decreased, from approximately 2.2 GPa for purified PPC to approximately 0.8 GPa at Mn ≈ 15 kDa"
+- **Location:** Results, p. 7; Fig. 2C
+- **Type:** quantity
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 2C; fig. S5
+- **Supplementary material:** partly needed, not available
+- **Checklist items:** P-2
+
+### B-06
+- **Text (verbatim):** "The water contact angle decreased from 98.0 to 77.7o, while the total surface energy increased from 27.7 to 34.4 mJ/m² as the molecular weight was reduced"
+- **Location:** Abstract; p. 7; Fig. 2D
+- **Type:** observation
+- **Tier:** 1, standard measurement or method
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 2D; fig. S6; table S1
+- **References cited for it:** [53], [54]
+- **Supplementary material:** partly needed, not available
+- **Checklist items:** P-2
+
+### B-07
+- **Text (verbatim):** "this increase arises primarily from an enhanced polar component, which can be attributed to the higher density of hydroxyl end groups generated by glycolysis at lower molecular weight"
+- **Location:** Results, p. 7
+- **Type:** interpretation
+- **Tier:** 2, new result within established framework
+- **Headline:** no
+- **Evidence offered in the paper:** hexadecane angle; end-group argument
+- **Depends on:** B-06
+- **Supplementary material:** partly needed, not available
+- **Checklist items:** P-4
+
+### B-08
+- **Text (verbatim):** "which can be attributed to the higher density of hydroxyl end groups generated by glycolysis at lower molecular weight"
+- **Location:** Results, p. 7
+- **Type:** interpretation
+- **Tier:** 2, new result within established framework
+- **Headline:** no
+- **Evidence offered in the paper:** asserted without evidence
+- **Depends on:** B-07
+- **Supplementary material:** not needed
+- **Checklist items:** P-4
+
+## Group C: Blister suppression and its mechanism
+
+### C-01
+- **Text (verbatim):** "Both blister size and density progressively decreased with decreasing molecular weight, with pronounced suppression for Mn ≤ 57 kDa."
+- **Location:** Abstract; p. 7; Fig. 2E
+- **Type:** observation
+- **Tier:** 2, new result within established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 2E
+- **Depends on:** B-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-3, P-8, P-9
+
+### C-02
+- **Text (verbatim):** "These observations cannot be explained by the mechanical properties of the support alone."
+- **Location:** Results, p. 8
+- **Type:** interpretation
+- **Tier:** 2, new result within established framework
+- **Headline:** no
+- **Evidence offered in the paper:** argument from Fig. 2C-E
+- **Depends on:** B-05, C-01
+- **Supplementary material:** not needed
+- **Checklist items:** P-4
+
+### C-03
+- **Text (verbatim):** "the increased surface polarity strengthens interactions with the hydrophilic oxide surface and raises the resistance to interfacial delamination, outweighing the effect of reduced stiffness"
+- **Location:** Results, p. 8
+- **Type:** interpretation
+- **Tier:** 2, new result within established framework
+- **Headline:** no
+- **Evidence offered in the paper:** argument; contact angles in air
+- **Depends on:** B-06
+- **Supplementary material:** not needed
+- **Checklist items:** P-10
+
+### C-04
+- **Text (verbatim):** "membrane-support interfacial energy, rather than support stiffness, emerges as the dominant factor suppressing blister nucleation and growth"
+- **Location:** Results p. 8; Discussion p. 12
+- **Type:** interpretation
+- **Tier:** 2, new result within established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** argument from Fig. 2C-E
+- **Depends on:** C-01, C-03
+- **Supplementary material:** not needed
+- **Checklist items:** P-4, P-10
+
+## Group D: Organic residue
+
+### D-01
+- **Text (verbatim):** "the characteristic C–H vibrational intensity systematically decreases with decreasing molecular weight, indicating a smaller amount of residual organic species after thermal treatment"
+- **Location:** Results, p. 8; Fig. 2F
+- **Type:** observation
+- **Tier:** 2, new result within established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 2F
+- **Depends on:** B-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-11
+
+### D-02
+- **Text (verbatim):** "The extracted orientational parameters show only minor variations among the samples (tables S2 and S3), suggesting that the decrease in SFG intensity mainly reflects reduced surface residue rather than changes in molecular orientation."
+- **Location:** Results, p. 9
+- **Type:** interpretation
+- **Tier:** 2, new result within established framework
+- **Headline:** no
+- **Evidence offered in the paper:** tables S2, S3
+- **References cited for it:** [50], [51]
+- **Depends on:** D-01
+- **Supplementary material:** fully needed, not available
+- **Checklist items:** P-11
+
+## Group E: Transferred STO membranes
+
+### E-01
+- **Text (verbatim):** "the STO membrane transferred using 15 kDa PPC under the same release conditions remains uniform and free of visible cracks over the entire membrane area, reaching up to the centimeter scale"
+- **Location:** Results, p. 9; Fig. 3A-B
+- **Type:** observation
+- **Tier:** 2, new result within established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 3A-B; fig. S7
+- **Depends on:** C-01
+- **Supplementary material:** partly needed, not available
+- **Checklist items:** P-3, P-6, P-8
+
+### E-02
+- **Text (verbatim):** "This result indicates that blister suppression enables large-area, crack-free STO membranes even with slowly dissolving sacrificial layers."
+- **Location:** Results, p. 9
+- **Type:** interpretation
+- **Tier:** 2, new result within established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 3A-B
+- **Depends on:** E-01
+- **Supplementary material:** not needed
+- **Checklist items:** P-3
+
+### E-03
+- **Text (verbatim):** "confirming complete removal of the sacrificial layer and preservation of crystallinity following release and transfer"
+- **Location:** Results, pp. 9-10; Fig. 3C-D
+- **Type:** observation
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 3C-D
+- **Supplementary material:** not needed
+- **Checklist items:** P-2
+
+### E-04
+- **Text (verbatim):** "XRD rocking-curve measurements yielded a full width at half maximum (FWHM) of approximately 0.1° (Fig. 3D), indicating low mosaicity."
+- **Location:** Results, p. 10; Fig. 3D
+- **Type:** quantity
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 3D
+- **Supplementary material:** not needed
+- **Checklist items:** P-2
+
+### E-05
+- **Text (verbatim):** "Quantitative fitting using a multilayer model yielded an effective membrane thickness of approximately 13.0 nm and an interface roughness of approximately 2.9 Å."
+- **Location:** Results, p. 10; Fig. 3E
+- **Type:** quantity
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 3E
+- **Supplementary material:** not needed
+- **Checklist items:** P-12
+
+### E-06
+- **Text (verbatim):** "The membrane exhibits nearly parallel top and bottom interfaces together with uniform lattice contrast throughout the film thickness, indicating a flat morphology without discernible wrinkling, bending, or other transfer-induced deformation."
+- **Location:** Results, p. 10; Fig. 3F-H
+- **Type:** observation
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 3F-H
+- **Supplementary material:** not needed
+- **Checklist items:** P-12
+
+### E-07
+- **Text (verbatim):** "The resulting SrTiO3 membranes exhibit optical properties comparable to those of bulk single crystals."
+- **Location:** Abstract; pp. 10-11; Fig. 4B-C
+- **Type:** comparison
+- **Tier:** 1, standard measurement or method
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 4B-C
+- **Supplementary material:** not needed
+- **Checklist items:** P-2, P-5
+
+### E-08
+- **Text (verbatim):** "exhibiting a sharp absorption edge (Eg ~ 3.2 eV) without detectable sub-bandgap absorption"
+- **Location:** Results, p. 11; Fig. 4C
+- **Type:** observation
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 4C
+- **Supplementary material:** not needed
+- **Checklist items:** P-2, P-5
+
+## Group F: LSMO membranes
+
+### F-01
+- **Text (verbatim):** "The LSMO membrane transferred onto a Si substrate showed no visible cracks or physical defects over the millimeter-scale area"
+- **Location:** Abstract; p. 11; Fig. 4D; fig. S8
+- **Type:** observation
+- **Tier:** 1, standard measurement or method
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 4D; fig. S8
+- **Supplementary material:** partly needed, not available
+- **Checklist items:** P-6, P-8
+
+### F-02
+- **Text (verbatim):** "XRD scans showed only the 00l reflections of LSMO after transfer, confirming that the membrane retains its (001) orientation, and XRR yielded a membrane thickness of ~30 nm"
+- **Location:** Results, p. 11; fig. S8
+- **Type:** observation
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** fig. S8
+- **Supplementary material:** fully needed, not available
+
+### F-03
+- **Text (verbatim):** "with a magnetic moment of approximately 3.4 µB/Mn at 5 K (Fig. 4E), comparable to the bulk value of approximately 3.5-3.6 µB/Mn52"
+- **Location:** Results, p. 11; Fig. 4E
+- **Type:** quantity
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 4E
+- **References cited for it:** [52]
+- **Supplementary material:** not needed
+- **Checklist items:** P-2
+
+### F-04
+- **Text (verbatim):** "obtaining crack-free membranes on Si that preserve ferromagnetism and metallicity"
+- **Location:** Abstract; p. 11; Fig. 4E-F
+- **Type:** observation
+- **Tier:** 1, standard measurement or method
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 4E-F
+- **Supplementary material:** not needed
+- **Checklist items:** P-3
+
+### F-05
+- **Text (verbatim):** "This resistivity maximum is consistent with enhanced spin-disorder scattering near the ferromagnetic transition and a change in charge transport associated with the double-exchange interaction in LSMO."
+- **Location:** Results, p. 11; Fig. 4F
+- **Type:** interpretation
+- **Tier:** 1, standard measurement or method
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 4F
+- **Supplementary material:** not needed
+
+## Group G: General claims
+
+### G-01
+- **Text (verbatim):** "Here, we present an interfacial energy-controlled release strategy that enables crack-free, single-crystalline freestanding oxide membranes with centimeter-scale lateral dimensions."
+- **Location:** Abstract; pp. 4, 12
+- **Type:** significance
+- **Tier:** 2, new result within established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** Figs. 1-3
+- **Depends on:** C-04, E-01
+- **Supplementary material:** partly needed, not available
+- **Checklist items:** P-6
+
+### G-02
+- **Text (verbatim):** "These results demonstrate the general applicability of membrane–support interface engineering for the scalable fabrication of high-quality freestanding complex-oxide membranes."
+- **Location:** Results p. 11; Discussion p. 12
+- **Type:** significance
+- **Tier:** 2, new result within established framework
+- **Headline:** no
+- **Evidence offered in the paper:** STO and LSMO results
+- **Depends on:** F-01
+- **Supplementary material:** not needed
+- **Checklist items:** P-6
+
+## Coverage
+
+| Sentence: where it is, and its first words | Claim ids |
+|---|---|
+| Abstract 1-3: "Heterogeneous integration…", "Released…", "However, cracks…" | background, no claim of this work |
+| Abstract 4: "Here, we present…" | G-01 |
+| Abstract 5: "Using SrTiO3…" | A-02, A-03 |
+| Abstract 6: "Lowering the molecular weight…" | B-06, B-07, B-08, C-01, C-04, D-01 |
+| Abstract 7: "The resulting SrTiO3…" | E-07 |
+| Abstract 8: "We extend…" | F-01, F-04 |
+| Discussion 1: "In summary, we establish…" | C-04, G-01 |
+| Discussion 2-4: "Time-resolved…", "By tuning…", "These results indicate…" | A-03, C-03, C-04 |
+| Discussion 5-6: "In addition…", "Using this approach…" | D-01, E-01, E-03, E-07 |
+| Discussion 7-8: "The strategy also extends…", "More broadly…" | F-01, F-04, G-02 |
+
+## Reading list
+
+Refs. 23, 43, 44, 45 (high priority); 21, 24, 42, 52.

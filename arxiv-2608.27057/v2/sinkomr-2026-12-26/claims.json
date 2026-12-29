@@ -1,0 +1,755 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "In the low-frequency limit (ℏω ≪ 2∆), Lk (T ) is derived from the imaginary component of the Mattis–Bardeen complex conductivity",
+      "location": "Sec. II, Eq. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, Eq. 1"
+      ],
+      "summary": "Standard low-frequency Mattis-Bardeen result."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "yielding Lk(0) = 131 nH for the thermometer located at d = 0.2 mm",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. II",
+        "paper: Fig. 1d",
+        "C-006"
+      ],
+      "summary": "Text says 131 nH; Fig. 1d plots 123 nH."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "yet all thermometers maintain identical qualitative thermal behaviour",
+      "location": "Sec. II",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1, 2, 3b-d, 4a, 5a",
+        "C-006"
+      ],
+      "summary": "All three respond alike to pulses, but only the 0.2 mm thermometer has a shown calibration."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "our measured frequency response remains strictly monotonic over the investigated temperature range (T ≥ 100 mK), confirming that Cooper-pair thermal depairing is the dominant physical mechanism",
+      "location": "Sec. II",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 1d"
+      ],
+      "summary": "Depairing is shown where the frequency moves; monotonicity below 250 mK confirms little."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Fitting the data to Eq. 1 yields a critical temperature of Tc = 1.1 K.",
+      "location": "Sec. III",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "C-006"
+      ],
+      "summary": "Tc near 1.1 K is plausible, but the plotted data do not give it from Eq. 1 with a BCS gap."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we achieve sub-millikelvin temperature sensitivity down to temperatures of 100 mK",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 3, Fig. 2",
+        "C-001"
+      ],
+      "summary": "True as a noise density (0.18 mK per root hertz); one 30 kHz spectrum resolves only about 31 mK at 100 mK."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "these inductors enable sub-mK temperature resolution with sub-microsecond dynamic response",
+      "location": "Sec. I",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b, Fig. 5a"
+      ],
+      "summary": "At microsecond bandwidth, noise is near 0.2 K at 100 mK; sub-mK holds only in a narrow high-temperature window."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the measurement noise σfr remains essentially flat.",
+      "location": "Sec. III",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Plotted noise varies by more than a factor of ten between 100 and 900 mK."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The significant enhancement in sensitivity at elevated temperatures is driven by the divergence of kinetic inductance near Tc",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Responsivity changes about seventyfold from 100 to 700 mK, noise about threefold."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "it could yield a factor of √33 ≈ 6 improvement in sensitivity (δT )",
+      "location": "Sec. III",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "The factor needs a single tone to be as informative as the whole sweep average, which is not shown."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "A 10 ms delay between heating pulses ensures full thermal relaxation back to baseline (> 60 times the characteristic cooling time",
+      "location": "Sec. IV",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "10 ms is over sixty times the longest fitted time constant."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "At each time step, the resonant frequency is extracted and converted to a temperature using a pre-calibrated frequency-temperature relation",
+      "location": "Sec. IV, Fig. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "A-05"
+      ],
+      "basis": [
+        "paper: Figs. 1d, 3b-d, 4b"
+      ],
+      "summary": "Peak temperature rises in Fig. 3 and peak temperatures in Fig. 4b differ by about 220 mK at a nominal 100 mK base."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "parametrising the transient with a single time constant provides a robust measure of the average relaxation rate across parameter space",
+      "location": "Sec. IV",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b-d, fit window"
+      ],
+      "summary": "The fit starts after most of the decay at 0.2 mm, so it measures only the slow tail."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "shortening thermal relaxation times across all spatial separations",
+      "location": "Abstract; Fig. 4a",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "The fitted late-tail time constant falls from 100 to 400 mK at all three distances."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "τcooling decreases monotonically from 120−150 µs at 100 mK down to 75 µs at 400 mK",
+      "location": "Sec. IV.a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "At 100 mK the plotted values are 106 to 148 µs."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "at 100 mK, where cooling rates vary with heater distance",
+      "location": "Abstract; Fig. 4a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Fitted late-tail times differ by distance beyond the spread between powers."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "at an elevated temperatures, τcooling is independent of distance (d = 0.2−2.5 mm) and averages 75 µs across all applied powers",
+      "location": "Sec. IV.c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "At 400 mK the three distances overlap within their scatter near 75 µs."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The total thermal conductance Gtotal is governed by three thermal resistances in series",
+      "location": "Sec. IV",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 5",
+        "C-005"
+      ],
+      "summary": "Eq. 5 adds conductances, which is the parallel rule, not series."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "or (ii) T 3 thermal conductance channels (g3 T 3 , incorporating bulk substrate transport GSi,ph and interface Kapitza conductance GKapitza ) provide a sufficiently strong temperature dependence",
+      "location": "Sec. IV.a",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Eqs. 5 and 6"
+      ],
+      "summary": "With no linear heat capacity, Eq. 6 is never negative, whatever the T^3 conductance."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "elevated temperatures increase net thermal conductance",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 4a, Eq. 5",
+        "C-005"
+      ],
+      "summary": "Phonon conductances rise steeply with temperature, consistent with faster cooling."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "two distinct regimes: a substrate-limited regime at 100 mK, where cooling rates vary with heater distance, and a Kapitza boundary-limited regime at 400 mK",
+      "location": "Abstract; Sec. IV.b, c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "C-07",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Sec. IV (G.i, G.ii)",
+        "C-005"
+      ],
+      "summary": "Both named conductances scale as T^3 in the paper, so their ratio cannot switch between 100 and 400 mK."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "causing the chip to relax as a single isothermal system.",
+      "location": "Sec. IV.c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "Equal time constants are shown; isothermality at 400 mK is not."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Dissipating this additional stored energy through the substrate-limited transport channel takes longer, increasing the cooling time.",
+      "location": "Sec. IV.d",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Eq. 4, Fig. 4b"
+      ],
+      "summary": "In the paper's exponential model the time constant does not depend on the stored energy."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "At 400 mK, higher overall thermal conductance dissipates this heat rapidly, rendering τcooling independent of Tmax .",
+      "location": "Sec. IV.d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "Roughly flat at 1.6 and 2.5 mm; rises from about 70 to 80 µs at 0.2 mm."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "These measurements isolate the dominant contributions of interface boundary resistance and spatial phonon scattering",
+      "location": "Sec. I",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Sec. IV, Eq. 5"
+      ],
+      "summary": "No contribution is separated: no c_n or g_n is fitted or estimated."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "reported QP recombination times in TiN thin films are substantially faster (< 100 µs) [43], than our measured recovery times (∼ 75−150 µs).",
+      "location": "Sec. IV",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-004",
+        "paper: Sec. IV, Fig. 4a"
+      ],
+      "summary": "Holds for the cited higher-Tc films at matched T/Tc; TiN with Tc near 1.1 K is reported to reach 100 µs."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "indicating either that the measured temperature window (100−400 mK) is too narrow or intrinsic superconductor recovery is not the rate-limiting bottleneck.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-09"
+      ],
+      "basis": [
+        "paper: Fig. 4a",
+        "C-003"
+      ],
+      "summary": "The window is not narrow for an exponential law, and measured TiN lifetimes need not follow that law."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "substrate thermal conductance and Kapitza interface resistance are the rate-limiting bottleneck for thermal relaxation.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-09",
+        "D-10"
+      ],
+      "basis": [
+        "paper: Sec. IV, Fig. 4a",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Thermal transport plausibly matters, but no conductance is quantified and quasiparticles are not excluded near 100 mK."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "A rapid temperature rise occurs during the first ∼ 1 µs before the system enters the slower equilibration regime described by Eq. 4.",
+      "location": "Sec. V",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "At 1.6 and 2.5 mm little of the plotted rise has occurred by 1 µs."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The extracted onset delay times scale linearly with thermometer distance from the heater",
+      "location": "Sec. V, Fig. 5b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "The three plotted onsets are close to a straight line."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "a quasi-ballistic heat propagation velocity of 3.9±0.1 mm µs−1",
+      "location": "Abstract; Fig. 5b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 5a, 5b",
+        "C-002"
+      ],
+      "summary": "The plotted points give 4.1 ± 0.2 mm/µs unweighted, and the value depends strongly on the onset threshold."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "reveal an onset delay, consistent with a quasi-ballistic heat propagation",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "A linear onset-distance relation is compatible with quasi-ballistic flight and not with a simple diffusive d^2 law."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "This reduction is expected where at sub-Kelvin temperatures thermal energy is predominantly carried by slower transverse acoustic phonon modes",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "C-002"
+      ],
+      "summary": "3.9 mm/µs is below even the transverse velocities quoted, so mode mix alone does not explain it."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "confirming that the residual offset is shared by both thermal and electronic excitation pathways.",
+      "location": "Sec. V, Fig. 5b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "The values agree, but the control does not use the heater drive line."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "We attribute this remaining delay to quasiparticle generation dynamics and pair-breaking conversion efficiency within the thin-film superconductor",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03",
+        "E-06"
+      ],
+      "basis": [
+        "paper: Fig. 5b",
+        "C-002"
+      ],
+      "summary": "The control without a heat pulse shows the same offset, and the heater line delay was not measured."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "we demonstrate a time-resolved thermometry platform based on TiN kinetic inductance resonators integrated in a 22 nm FDSOI chip.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1, 3, 5"
+      ],
+      "summary": "Temperature-dependent resonances and time-resolved heating traces are shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "These measurements demonstrate kinetic inductance thermometry’s ability to rapidly probe non-equilibrium temperature dynamics in cryogenic devices",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Figs. 3, 5"
+      ],
+      "summary": "Averaged, repeatable heating transients are resolved on microsecond scales."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Typical thermometry techniques struggle to simultaneously combine high bandwidth, sensitivity and on-chip integration",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-007"
+      ],
+      "summary": "Consistent with the sources opened; the word \"typical\" leaves room for exceptions the paper names."
+    }
+  ]
+}

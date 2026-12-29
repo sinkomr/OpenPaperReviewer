@@ -1,0 +1,643 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The superconducting nanowire slows the effective electromagnetic phase velocity along the acoustic wave propagation axis to match that of the surface acoustic wave, such that the co-propagating electrical signal continuously and coherently drives the acoustic wave along the length of the wire.",
+      "location": "Abstract; Sec. II.A",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract",
+        "paper: Sec. II.A",
+        "paper: Fig. 4",
+        "C-001"
+      ],
+      "summary": "No matched velocity is calculated or measured, and the reported dimensions do not give the synchronous condition."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "When arranged in a meandered geometry, the nanowire supports a propagating electromagnetic wave that produces a spatially periodic field distribution analogous to the alternating electrode polarity of a standard IDT.",
+      "location": "Sec. I",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "A half wave per leg gives alternating polarity; the paper states it holds only at particular resonances."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Kinetic inductance is critical to calculating the effective dielectric constant, as it substantially slows down the propagating electromagnetic wave [17].",
+      "location": "Sec. II.A",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Consistent with the cited self-resonance study."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "the nanowire contributes coherently to transduction over its full length, realizing a distributed unidirectional IDT analog.",
+      "location": "Sec. II.A",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.A",
+        "paper: Sec. III"
+      ],
+      "summary": "No directivity analysis or measurement is given."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "mitigates the phonon-phonon propagation losses that dominate at higher frequencies [19].",
+      "location": "Sec. II.A",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "paper: Sec. II.A"
+      ],
+      "summary": "Phonon loss depends on the acoustic mode and frequency, not on how it is excited."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The operating principle is validated through coupled full-wave electromagnetic and piezoelectric finite element method simulations",
+      "location": "Abstract; Sec. III; Sec. VI",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III",
+        "paper: Fig. 2c"
+      ],
+      "summary": "The EM field computed at 120 GHz is copied as a source into a 3.9 GHz mechanical solve, so frequency and phase-velocity matching are never tested."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The spectrum exhibits the characteristic resonance and antiresonance feature consistent with a modified Butterworth-Van Dyke (mBVD) response, confirming electromechanical coupling between the nanowire excitation and the acoustic modes of the ScAlN on SiC stack.",
+      "location": "Sec. III, Fig. 2c",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Coupling of an imposed periodic source to the stack is shown; no mBVD fit is given."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The differences in the acoustic resonance (fA,o) likely come from the difference in transducer material and thickness, also impacting the transducer static capacitance [25].",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c",
+        "C-005"
+      ],
+      "summary": "The attribution is not tested, and the cited abstract concerns lithium niobate resonators."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The out-of-plane displacement at the same acoustic frequency, fA,o, is shown in Fig. 3(b), demonstrating the ability to launch a higher-order Rayleigh mode.",
+      "location": "Sec. III, Fig. 3b",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: Sec. III"
+      ],
+      "summary": "At the same acoustic frequency and period, Fig. 3b shows the imposed source pattern along the aperture, not a higher-order Rayleigh mode."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the meandered nanowire transducer achieves electromechanical coupling through a mechanism that is governed by two independently tunable geometric parameters: one controlling the electromagnetic resonance and one controlling the acoustic resonance.",
+      "location": "Sec. III",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.A"
+      ],
+      "summary": "Geometry sets the two resonances separately, but useful coupling needs them at one frequency."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The two nanowire transducers are configured in a delay line configuration, with the delay line length (defined as center-to-center distance between transducers) set to 500 µm.",
+      "location": "Sec. IV",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Fig. 4a shows two transducers about 0.57 mm apart, consistent within reading error."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The nanowire aperture is fabricated with a length of 640 µm based on an effective permittivity",
+      "location": "Sec. IV",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "The transducers in Fig. 4a measure about 0.31 mm in their long dimension."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The results shown in Fig. 4(c) indicate zero voltage response across an input current of -10 to 10 µA, indicating superconductivity of both transducers.",
+      "location": "Sec. IV",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "Fig. 4c shows zero voltage and hysteretic switching for both wires."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "These tapers match the high characteristic impedance of the nanowire meander to 50 Ω, significantly increasing the signal-to-noise ratio (SNR) of the devices [28], and are numerically verified in Sonnet RF simulations.",
+      "location": "Sec. IV",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-002",
+        "paper: Sec. IV"
+      ],
+      "summary": "Neither the Sonnet results nor an untapered comparison is shown."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The NbN thin film used was deposited with a thickness d = 15 nm, a sheet resistance Rs = 407 Ω/sq, Tc ≈ 10 K and a calculated kinetic inductance Lk ≈ 63 pH/sq.",
+      "location": "Sec. II.B",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.B"
+      ],
+      "summary": "Agrees with a Mattis-Bardeen estimate."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The entire transducer is realized in a single trace nanowire which is patterned in one mask on a planar heterostructure.",
+      "location": "Sec. II.B",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "The described process has one patterning step."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "a post-processing correction was applied using the linear transformation described in Appendix A, which accounts for the appearance of S11 values exceeding 0 dB.",
+      "location": "Sec. V, App. A",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: App. A"
+      ],
+      "summary": "The corrected data are not passive, so the correction does not yield calibrated S-parameters."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Applying this to the short (ΓS = −1), open (ΓO = 1), and load (ΓL = 0) standards yields the 3x3 linear system shown in Eq. A2",
+      "location": "App. A",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. A1",
+        "paper: Eq. A2"
+      ],
+      "summary": "Eq. A2 does not follow from Eq. A1."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The reflection response exhibits a dip consistent with electromechanical transduction, while the transmission response shows a corresponding local maximum, together confirming that a SAW mode is launched and received across the delay line.",
+      "location": "Sec. V, Fig. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b,c"
+      ],
+      "summary": "One dip near 3.3 GHz meets a broad transmission maximum, which does not confirm a SAW; other deep dips sit at transmission minima."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The first resonance appears near 3 GHz, with subsequent peaks occurring at approximately 3 GHz periodic intervals, consistent with the excitation of higher-order acoustic modes as predicted by simulation.",
+      "location": "Sec. V",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Sec. III"
+      ],
+      "summary": "Transmission maxima recur only roughly, and nothing ties them to acoustic orders; the simulation predicts no such series."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "with broadband transduction characterized across 0.5-20 GHz at 0.9 K",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: App. B"
+      ],
+      "summary": "Electrical spectra were recorded over part of that range; broadband transduction is not characterized."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "This plot indicates two distinct signal packets, one falling at roughly 85 ns and the other at 125 ns in time.",
+      "location": "Sec. V, Fig. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "The plotted trace has envelope maxima near 86.6 and 126.0 ns."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "this corresponds to group velocities of roughly 5900 and 4000 m/s, corresponding to Sezawa and fundamental Rayleigh modes, respectively [22].",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6",
+        "C-008",
+        "C-006"
+      ],
+      "summary": "The two packets contain the same frequencies, which two SAW modes of one periodic transducer should not."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "both the fundamental Rayleigh and Sezawa modes are unambiguously identified in time domain analysis.",
+      "location": "Sec. VI; Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: Fig. 5"
+      ],
+      "summary": "One device, one delay length, undisclosed gating, identical packet spectra and no control do not identify either mode."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the extracted group velocities are in strong agreement with the well-studied dispersion of the ScAlN on SiC platform.",
+      "location": "Sec. V",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-008",
+        "paper: Sec. V"
+      ],
+      "summary": "No dispersion curve, wavelength or predicted velocity is given."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "experimentally confirmed through demonstration of a 500 µm delay line exhibiting a 125 ns time delay",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: Fig. 4a"
+      ],
+      "summary": "A 500 um two-transducer device shows a processed packet at 126 ns; that it is an acoustic delay is not shown."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Every harmonic is therefore an additional probe of the transfer function, a direct consequence of linearity and superposition.",
+      "location": "App. B",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B",
+        "paper: Fig. 4c"
+      ],
+      "summary": "The stated 14 dBm drive far exceeds what an 18 uA nanowire can carry while superconducting."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "which shows excellent agreement with the VNA-measured S21 measurement.",
+      "location": "Sec. V, App. B",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Fig. 5c"
+      ],
+      "summary": "Four peak positions match; amplitudes are not compared and one VNA peak is missing."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "agreement across harmonics is used to identify true transmission.",
+      "location": "App. B",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B"
+      ],
+      "summary": "Fixed features of the setup also recur at the same absolute frequency in every harmonic."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "These results demonstrate, for the first time, that a meandered superconducting nanowire can transduce acoustic waves through piezoelectric coupling",
+      "location": "Sec. V; Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03",
+        "D-03",
+        "F-02"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Fig. 6",
+        "paper: App. B"
+      ],
+      "summary": "None of the three measurements separates an acoustic path from the electrical response of the assembly."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "This decoupling removes the lithographic upper frequency limit that has historically constrained IDT-based devices, opening a path toward acoustic transduction at frequencies inaccessible to conventional fabrication.",
+      "location": "Sec. VI; Sec. II.A",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II.A",
+        "paper: App. B",
+        "paper: Fig. 3"
+      ],
+      "summary": "An acoustic wave at the drive frequency still needs a wavelength v/f set by the meander pitch."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "This architecture allows the electromagnetic drive frequency to be tuned independently of the acoustic operating point, enabling optimization of insertion loss and electromechanical coupling without sacrificing frequency range.",
+      "location": "Sec. VI",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B",
+        "paper: Sec. II.A"
+      ],
+      "summary": "The electrical drive frequency is the acoustic frequency in a linear transducer."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "establishing superconducting nanowires as an emerging class of acoustic transducers with direct implications for cryogenic signal processing and integration with superconducting quantum circuits.",
+      "location": "Abstract; Sec. VI",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "G-01"
+      ],
+      "depends_on": [
+        "G-01"
+      ],
+      "basis": [
+        "paper: Sec. V"
+      ],
+      "summary": "It rests on the unestablished demonstration, and no loss, coupling or quantum-regime figure is given."
+    }
+  ]
+}

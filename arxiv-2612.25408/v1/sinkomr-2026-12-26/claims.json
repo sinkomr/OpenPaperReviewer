@@ -1,0 +1,928 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The 1D wrinkled surface has a sinusoidal surface topography, with a Wenzel roughness (the ratio of actual surface area to projected area) estimated in this case as [3, 59]",
+      "location": "Sec. II A, Eq. 1, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1"
+      ],
+      "summary": "Eq. 1 reduces to the radial average of the sinusoid's arc-length factor and tends to 1 as A tends to 0."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "For our study we select d = 28 – 40 µm and vary 0 ≤ A ≲ 6µm (i.e., corresponding to up to 12 µm valley to peak height), yielding surface roughness r from 1 to 1.19",
+      "location": "Sec. II A, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. II A, Eq. 1, Fig. 4"
+      ],
+      "summary": "The stated upper bounds would allow r up to 1.36, and the A, d pairs behind each r are not listed."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "A range of liquids, with surface tension spanning from γ = 22 mN/m to 72 mN/m as shown in Fig. 1(e), was selected for our study",
+      "location": "Sec. II B, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(e), Fig. S8"
+      ],
+      "summary": "The data include silicone oil at about 20 mN/m; the conclusion gives 22–73."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "We recorded the dynamic surface tension of surfactant solutions, and record the value of γ at 100 s, providing a robust estimate for their steady state value (Fig. S1).",
+      "location": "Sec. II B, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1"
+      ],
+      "summary": "Fig. S1 marks 10 s as the time of steady value, one solution still drifts after that, and no CTAB traces are shown."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Despite the chemical diversity of samples, the data collapse onto a linear relationship with an intercept at γ ≃ 20 mN/m, where 1 − cos θY = 0",
+      "location": "Sec. II C, p. 3, Fig. 1(f)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(f)"
+      ],
+      "summary": "Fig. 1(f) shows a clear linear trend reaching zero near 20 mN/m; no fit uncertainty is given."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The intercept represents the critical surface tension, γc, below which the liquid spreads as a film on the PDMS surface, instead of forming a stable sessile droplet.",
+      "location": "Sec. II C, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 1(f), Fig. S3"
+      ],
+      "summary": "γ where Π extrapolates to zero is a valid estimate of γc, but the plot is not a Zisman plot and silicone oil at 20 mN/m still shows a finite angle."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "we construct a calibration curve of surface tension, γ, versus intrinsic contact angle, θY obtained by fitting the data to a second-order polynomial (see Fig. S3).",
+      "location": "Sec. II C, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3"
+      ],
+      "summary": "The labelled form aγ² + b cannot produce the plotted rising, flattening curve, and the scatter about it is large."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "we select V = 2µL, for all our wetting experiments with different test liquids, yielding Bond numbers in the range Bo = 0.3 to 1.1.",
+      "location": "Sec. II D, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II D definition of Bo, Fig. 2(d)"
+      ],
+      "summary": "With the stated definition and radius, 2 µL gives Bo ≈ 0.08–0.29; the quoted range is what the diameter would give."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "All footprint measurements were performed within 100 s to minimise evaporation effects (see Fig. S4).",
+      "location": "Sec. II D, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S4"
+      ],
+      "summary": "The window limits evaporation, but the SI gives 0.2 µL while one curve loses about 0.3 µL, and its angle labels disagree."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "Therefore, we evaluate αR at the point where R⊥ reaches steady state (see Fig. S5 - Fig. S8).",
+      "location": "Sec. II D, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8 and caption, Sec. II D"
+      ],
+      "summary": "The cited figures do not show a steady state for silicone oil: R⊥ and αR still rise at 25 s, within the initial spreading stage, and no read-off time is given."
+    },
+    {
+      "id": "A-11",
+      "group": "A",
+      "text": "Due to the large droplet size (radii varying from 3 to 7 mm) compared to the size of the microwrinkles characteristic (A, d)",
+      "location": "SI p. 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI p. 1, Figs. 2(a), S5–S8"
+      ],
+      "summary": "A 2 µL cap at 12–111° is 1.6–4.6 mm across, not the 6–14 mm stated; Figs. S6–S8 show 8–41 mm. Ratios and conclusions are unaffected."
+    },
+    {
+      "id": "A-12",
+      "group": "A",
+      "text": "All αR values represent the mean of three independent measurements, with estimated uncertainty of ±0.1.",
+      "location": "Fig. 2 caption, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2 caption"
+      ],
+      "summary": "No individual values, error bars or derivation of ±0.1 are shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "show micrographs of a water droplet exhibiting an effectively circular footprint at both r ≃ 1 (flat surface) and r ≃ 1.14 (1D wrinkled surface).",
+      "location": "Sec. III A, Fig. 2(a,b), p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a,b)"
+      ],
+      "summary": "The two micrographs show near-circular footprints."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "water+Silwet L77 (0.5 v/v%, γ ≃ 35 mN/m) droplets exhibit a significantly elongated capsule shape on the same r ≃ 1.14 surface (Fig. 2(c)).",
+      "location": "Sec. III A, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(c), Fig. S2(a)"
+      ],
+      "summary": "The elongation is plain, but Fig. S2 gives about 22 mN/m at 0.5 v/v% Silwet, not 35."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Increasing Bo number reduces the capillary length, lc, thereby enhancing the gravitational flattening and promoting the amplified spreading and corresponding αR.",
+      "location": "Sec. III A, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-08"
+      ],
+      "basis": [
+        "paper: Fig. 2(d,f), Sec. II D"
+      ],
+      "summary": "Bo was varied only by changing the liquid, which also changes θY, and all drops are in the capillary regime."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "for a same Bo number, the magnitude of αr is amplified with increasing r (from 1 to 1.14).",
+      "location": "Sec. III A, p. 4, Fig. 2(d)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(d,g)"
+      ],
+      "summary": "Planar points sit at 1 and rougher surfaces lie higher at the same abscissa."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Figure 2(e) and (f) quantify the systematic decrease in αR with increasing γ, and θY respectively.",
+      "location": "Sec. III A, p. 4–5",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(e,f)"
+      ],
+      "summary": "The decrease is clear for each roughness, within scatter."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "As evident from Fig. 2(g), at r = 1, αR ≈ 1, regardless of θY , whereas for r > 1, αR depends on both r and θY .",
+      "location": "Sec. III A, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(g), Fig. S10(c)"
+      ],
+      "summary": "The planar control sits at 1 and the spread grows with r and falls with θY."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "we introduce Π ≡ γ(1−cos θY ), representing the excess free energy per unit area required to advance the droplet footprint on a planar surface.",
+      "location": "Sec. III A, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III A"
+      ],
+      "summary": "Π equals minus the spreading coefficient, the cost of covering dry solid by a flat film; it is not the cost of advancing an equilibrium contact line."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "We then define the scaled quantity rΠ, yielding an effective capillary energy per unit area required to advance the droplet on a rough surface with roughness r.",
+      "location": "Sec. III A, p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "C-001",
+        "paper: Sec. III A"
+      ],
+      "summary": "Roughness multiplies only the solid-interface terms, giving γ(1 − r cos θY), not rγ(1 − cos θY)."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "We further introduce the product αR Π, which is the capillary energy per unit area required to sustain the geometrically deformed droplet footprint",
+      "location": "Sec. III A, p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. III A"
+      ],
+      "summary": "No calculation links the footprint aspect ratio to an energy per area equal to αRΠ."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "we obtain a simple scaling between droplet shape anisotropy and roughness, such that αR Π = rΠ + δ.",
+      "location": "Abstract; Eq. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Eq. 2, Fig. 3, Fig. 2(g)"
+      ],
+      "summary": "With δ defined as (αR − r)Π the equation is an identity; dividing by Π gives αR = r + δ/Π, and δ is not predicted."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "We find that a linear scaling between αR Π ≈ rΠ, approximately collapses all experimental data for distinct γ and θY , and surfaces of distinct roughness r.",
+      "location": "Sec. IV, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3, Fig. 2(f,g)"
+      ],
+      "summary": "Both axes are multiplied by the same Π spanning two orders of magnitude, which produces the alignment and hides factor-of-two errors at small Π."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "As expected, deviation δ increase with r and decreasing γ and/or θY",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. S10(a,b), Fig. 2(g)"
+      ],
+      "summary": "The excess αR − r grows at low θY and larger r, but the paper's δ fit falls to zero as Π falls and its peak is not monotonic in r."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "yet remain modest, up to ∼10% for moderate surface roughness and low surface tension (or contact angle).",
+      "location": "Abstract (restated in other words in Sec. IV, p. 8)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 2(g), Fig. S10(c)"
+      ],
+      "summary": "At r = 1.14 and low θY, αR ≈ 2.2 exceeds r by about 90%."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "At large rΠ (rΠ ≳ 100), corresponding to the weakly wetting limit, the data for every roughness collapse onto the baseline αR Π = rΠ.",
+      "location": "Sec. III A, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S10(a)"
+      ],
+      "summary": "Points lie within about ±10 mN/m of the baseline, a tolerance too wide to distinguish r = 1 from r = 1.19, and r = 1.19 points fall below it."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Since the parabolic-like profile of δ(rΠ) vanishes at both the low-and high-rΠ limits of the experimentally-accessible window, αR → r in both limits",
+      "location": "Sec. III A, p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 2(g), Fig. S10(a)"
+      ],
+      "summary": "δ → 0 does not imply δ/Π → 0, and the measured αR is largest, about twice r, at low rΠ."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "The peak height of δ, estimated at rΠ ≈ 60mN/m, increases monotonically with increasing roughness r",
+      "location": "SI p. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S10(b)"
+      ],
+      "summary": "The plotted peaks fall from r = 1.02 to 1.05."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "Excess droplet deformation energy vs. rΠ across roughness levels. (a) δ = (αR − 1)Π vs. rΠ",
+      "location": "Fig. S10 caption, SI p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III A, Fig. S10"
+      ],
+      "summary": "The main text defines δ = (αR − r)Π, and negative points at r = 1.19 match that definition."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "At a significant surface roughness r=1.14, we find a maximum deviation from the linear relation of ≈ 20% at intermediate rΠ.",
+      "location": "Sec. III A, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. S10(a), Fig. 2(g)"
+      ],
+      "summary": "The points themselves deviate by about 40% at intermediate rΠ and about 90% at low rΠ; the abstract says 10%."
+    },
+    {
+      "id": "C-13",
+      "group": "C",
+      "text": "We establish an approximate scaling relation linking droplet footprint anisotropy to surface roughness r and intrinsic wettability, which holds for all fluid types investigated",
+      "location": "Sec. I, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-04"
+      ],
+      "depends_on": [
+        "C-04",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3, Fig. S9"
+      ],
+      "summary": "It inherits the identity and shared-factor problems of C-04 and C-05."
+    },
+    {
+      "id": "C-14",
+      "group": "C",
+      "text": "The data scatter observed for r = 1.19 is attributed to dynamic surface tension variations in surfactant solution samples",
+      "location": "Fig. S10 caption, SI p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S10, Fig. S1"
+      ],
+      "summary": "No measurement separates surface-tension drift from other causes of the scatter."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "For small wrinkling amplitudes, A ≲ 0.2µm, droplets remain nearly isotropic with αR ≃ 1.0 regardless of the magnitude of Π.",
+      "location": "Sec. III B, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "The lowest rows of Fig. 4(a) are at the bottom of the colour scale."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "In the limit Π → 0, corresponding to a low spreading resistance, increasing A progressively transitions the droplet footprint from circular to anisotropic (αR ≃ 1 to 2.2).",
+      "location": "Sec. III B, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a), Fig. 2(g)"
+      ],
+      "summary": "The low-Π column changes from the bottom to the top of the colour scale with A."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "at a higher value of Π, the resistance to the droplet spreading becomes sufficiently large that even the larger A ≃ 4.2µm fail to deform the footprint and the droplet remains near-circular with αR ≃ 1.2.",
+      "location": "Sec. III B, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "High-Π markers at A = 4.2 µm are near the low end of the scale."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "corroborates that the droplet footprint anisotropy αR is governed primarily by the interplay between intrinsic wettability (Π) and wrinkling amplitude (A), rather than by fluid-specific physicochemical properties.",
+      "location": "Sec. III B, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a), Fig. 2(f)",
+        "C-002"
+      ],
+      "summary": "Wettability and amplitude explain the main trend; Π against θY as the variable, and residual fluid effects, are not tested."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The footprint anisotropy αR is described as: αR (Π, A) = 1 + αR,min + (αR,max − αR,min ) · σ",
+      "location": "Sec. III B, Eq. 3, p. 6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 3, Fig. 4(b)"
+      ],
+      "summary": "Eq. 3 as printed, with its parameters, gives 3.35 on a flat surface at Π = 0, diverges at Π = Πc and does not give Fig. 4(b); a corrected logistic form does."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "We construct a map of droplet footprint anisotropy αR as a function of capillary energy density Π and wrinkling amplitude A (at constant periodicity 32±4 µm).",
+      "location": "Sec. IV, p. 8",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 4(a,b), Eq. 3"
+      ],
+      "summary": "The map follows the broad trend but predicts αR ≈ 1.15 on a flat surface and stops near 1.9 where data reach 2.2."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Increasing droplet anisotropy αR , in turn, increases the propensity for droplet sliding.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(b–g)"
+      ],
+      "summary": "Only planar and one wrinkled surface were compared, with Silwet, single runs, αR was not measured on the sliding drops, and wettability changes together with αR."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "increasing Π̃ leads to a slower displacement, ∆, resulting in a reduction in the sliding speed, vs = d∆/dt",
+      "location": "Sec. III C, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(b)"
+      ],
+      "summary": "The four traces are ordered as stated."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "thus reproduced with the smaller volume of 2µL, with vs,A≈4 |Π̃=0.04 = 0.6 cm/s and vs,A≈0 |Π̃=0.04 = 0.4 cm/s",
+      "location": "Sec. III C, p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(b–e)"
+      ],
+      "summary": "The Δ(t) traces give about twice the quoted speeds, or more."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Under conditions of droplet sliding, unidirectional surface wrinkles enhance their sliding speed along the wrinkle ridge orientation.",
+      "location": "Sec. IV, p. 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(b–f)"
+      ],
+      "summary": "True in the few single runs shown for Silwet at A ≈ 4 µm; no repeats, other liquids or amplitudes."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "For smaller droplet volumes (2µL), sliding is observed at Π̃ = 0.04, while for all other tested values of Π̃, the droplet remains stationary",
+      "location": "Sec. III C, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(c,e)"
+      ],
+      "summary": "Only the lowest-Π̃ traces move."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "For Bo ≃ 0.8, we observe a non-zero sliding speed (vs ̸= 0), whose magnitude increases on increasing Bo, irrespective of surface type and droplet volume.",
+      "location": "Sec. III C, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-08"
+      ],
+      "basis": [
+        "paper: Fig. 5(g)"
+      ],
+      "summary": "Speeds at Bo ≈ 1.15 and 1.5 are far below that at Bo ≈ 0.8."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "a smaller R⊥ for a droplet on a wrinkled surface compared to that of a planar surface intuitively motivates the greater sliding speeds",
+      "location": "Sec. III C, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III C"
+      ],
+      "summary": "No R⊥ of sliding drops is reported, and the preceding sentence says R⊥ is larger on the elongated footprint."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "Based on the magnitude of the anisotropy, distinct sliding behaviours follow for droplets on wrinkled surfaces.",
+      "location": "Sec. IV, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Sliding runs are labelled by Π̃ and volume; the static αR available for these liquids changes together with Π, so no effect of anisotropy is isolated."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "a systematic understanding of how footprint morphology correlates with the surface tension γla of diverse fluids, encompassing both simple and complex fluids, across different roughness r, remains unexplored.",
+      "location": "Sec. I, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The breadth of liquids appears new, but wrinkle amplitude, aspect ratio and contact angle have been studied before, in [3] and [9]."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Our framework provides thus a simple approach to estimating droplet footprint and sliding behaviour on unidirectional-patterned surfaces",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "D-06",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Eq. 2, Fig. 4(b), Fig. 5"
+      ],
+      "summary": "Only the empirical map gives a rough αR estimate; Eq. 2 needs the measured αR to give δ, and nothing predicts sliding."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "spanning surface tension γ ≈ 22-73 mN/m and intrinsic contact angle θY ≈ 10 − 120◦ , in over 100 independent experiments.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(f), Fig. 4(a), Sec. IV"
+      ],
+      "summary": "Plotted angles run from about 12° to 111°, not 120°, and γ starts at 20; the count is plausible."
+    }
+  ]
+}

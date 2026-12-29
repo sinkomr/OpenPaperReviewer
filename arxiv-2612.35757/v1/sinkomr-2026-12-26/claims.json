@@ -1,0 +1,622 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We use a fiber optic feedthrough in a cryogenic refrigerator to apply laser pulses to the backside of the host silicon substrate.",
+      "location": "Abstract; Sec. II, Fig. 1a",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Setup is shown and described."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "A substantial majority of the photoexcited electron-hole pairs recombine within the first few hundred microns of the 780 µm thick silicon substrate",
+      "location": "Sec. II, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The cited source was readable only as an abstract, which does not address this."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Voltage adjustments are converted to changes in offset charge in units of the electron charge e by using the Coulomb peak spacing for each dot.",
+      "location": "Sec. II, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard conversion, visible in Figs. 1c and 5."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "We find that photon absorption in the substrate results in discrete jumps in the offset charge",
+      "location": "Abstract; Figs. 1d, 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Jump rate during pulses far exceeds the dark rate."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the rate of measured offset charge jumps during the 1 s illumination period increases linearly, consistent with the expected number of electron-hole pairs generated per pulse.",
+      "location": "Sec. II, Fig. 2a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "Linear through origin within the plotted error bars."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "we observe that |ΔQ0| for P1 (PS) averages 0.17 e (0.082 e), and the extracted ΔQ0 are all independent of the number of electron-hole pairs generated per pulse.",
+      "location": "Sec. II, Fig. 2a",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "PS is flat; P1's mean rises from about 0.12 to 0.18 e."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The increase in jump rate therefore appears to arise from an increase in the rate of single charge trapping events, and the likelihood is low of a charge jump arising from multiple simultaneous trapping events.",
+      "location": "Sec. II, pp. 2-3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "A-06"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 3"
+      ],
+      "summary": "Coincident events in one window are unlikely at these rates, but large steps are not tested."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "the quantum dot formed in the top row (P1) consistently has a larger jump rate compared to the dot in the bottom row (PS).",
+      "location": "Sec. II, p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "P1 exceeds PS at every power in Fig. 2a."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "In the 10 s dark periods between pulses the jump rate is much lower but not precisely zero",
+      "location": "Sec. II, p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Counts printed in Figs. 2b and 3."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we show that a fraction of these trapping events result in correlated offset charge jumps on both quantum dots.",
+      "location": "Abstract; Sec. III",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Figs. 6, 7"
+      ],
+      "summary": "An excess of same-time jumps over chance is visible, though smaller than the raw count."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We find that there is cross-talk between both feedback loops for large jumps on one dot. ... We identify and exclude anti-correlated jumps due to cross-talk",
+      "location": "Sec. III, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, Fig. 3"
+      ],
+      "summary": "The cut is plausible but its width and validation are not given."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "We choose 20 ms as the timing allowance window for identifying two events as coincident.",
+      "location": "App. B, Fig. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B, Fig. 6"
+      ],
+      "summary": "The window is located at the cross-talk knee; the chance fraction it admits is not stated."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We verify that the simultaneous jumps observed are not due to random coincidence by performing an autocorrelation of our time series data",
+      "location": "App. C, Fig. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 7, App. C"
+      ],
+      "summary": "The shifted-time test shows an excess, not that the listed coincidences are non-random."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "There is a background correlation rate corresponding to random coincidences, and this rate is elevated if tshift corresponds to the time between laser illuminations. In Fig. 7, these regions are when 0 < tshift < 1000ms and 1100ms < tshift < 1200ms.",
+      "location": "App. C",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "The stated shift ranges do not match the figure."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "We find an average fraction of 1.4% of measured ΔQ0 > 0 during the 1 s illumination period results in correlated jumps between two dot pairs at our 0.016 e sensitivity level",
+      "location": "Sec. III, p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Figs. 3, 6, 7"
+      ],
+      "summary": "The arithmetic reproduces, but chance coincidences, roughly 40% of the count on Figs. 6 and 7, are not subtracted."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "with very few (3) occurring in the 10 s dark periods.",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A stated count consistent with a low chance rate in the dark."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "We hypothesize that the remaining 11 anti-correlated jumps that do not match this cross-talk signature arise from charge rearrangement",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Figs. 3, 6"
+      ],
+      "summary": "Chance explains about half of the 11 mixed pairs, and residual cross-talk is not excluded for the rest."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "We interpret correlated jumps found within the top right and bottom left quadrants as being due to a single charge trapping nearby to both dots.",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 3, 6, 7"
+      ],
+      "summary": "The excess over chance supports a common origin, but a large share of the listed pairs are chance coincidences."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "The majority of these correlated jumps are not 1:1 in height, consistent with the interpretation that the charges are trapped at a nearby interface.",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-09"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Random pairs and unequal sensor lever arms give unequal heights too."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Numerical simulations are consistent with a significant fraction of the charge jumps arising from trapping of individual electrons at the top semiconductor-to-oxide interface.",
+      "location": "Abstract; Sec. IV, Fig. 4b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "The hedged consistency statement holds; the single-depth comparison does not show that this depth is preferred."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "we observe that 94% of experimental jumps for all dot combination measurements fit within this distribution, which has no tunable parameters and is solely based on electrostatics.",
+      "location": "Sec. IV, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4b"
+      ],
+      "summary": "This is the fraction of jumps below the model's maximum, not a goodness of fit."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "during the 1 s illumination period, 0.85 ± 0.045 of events are ΔQ0 > 0 jumps, while during the 10 s dark period 0.55 ± 0.059 of events are ΔQ0 > 0 jumps.",
+      "location": "Sec. IV, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2b, 3"
+      ],
+      "summary": "Light value reproduces; the dark value is an unweighted mean over sensors, below the pooled 0.60."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The bias in the sign of the trapped charge is not present for jumps that occurred in the dark, which is suggestive that these events are not due to charge carriers traveling through the substrate",
+      "location": "Sec. IV, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 2b, 3"
+      ],
+      "summary": "The paper's own dark counts are biased positive (337 of 560)."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "We fit this using a simple exponential decay and extract a time constant of 0.9 seconds.",
+      "location": "Sec. IV, p. 5, Fig. 4c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The plotted exponential follows the histogram."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "We assume that these rearrangement events also occur while the laser is on, and attribute at least 20% of ΔQ0 < 0 jumps measured while the laser is on due to charge rearrangement.",
+      "location": "Sec. IV, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "No calculation is given, and the figure does not make 20% a lower bound."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "the vast majority of events are during the period that free charge carriers are actively being generated in the substrate by the laser.",
+      "location": "Sec. IV, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 4c"
+      ],
+      "summary": "Figs. 2b and 3 agree (about 80–87%), but Fig. 4c's inset shows far fewer laser-on events."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "It is also unlikely that this peak is caused by some selection bias from our jump fitting algorithm, as it is not duplicated on the other side of the distribution.",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 5"
+      ],
+      "summary": "An algorithm or calibration artefact need not be symmetric in sign."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Within the sensitivity of the work we report here, single charge trapping can affect quantum dots as far away from the trapping site as 150 nm can be seen in both the experimental data and from the simulation in Fig. 3(a).",
+      "location": "Sec. V, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "The simulation shows it; the experiment cannot locate trapping sites."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The magnitude of the offset charge jumps is large enough that they would result in a significant shift in a qubit’s gate voltage operating point.",
+      "location": "Sec. I, p. 2; conclusion",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Figs. 2b, 3"
+      ],
+      "summary": "Measured jumps of 0.02–0.5 e correspond to millivolt-scale gate shifts."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "we estimate that shifting the entire calibration curve by 2 mV (0.04 e) will result in a 5.7% error in rotation angle for a single qubit.",
+      "location": "Sec. V, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Reproducible from the cited curve near a 2π rotation; the angle used is not stated."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "We find that there is a preference in the sign of charge trapped close to the dots for this device: electrons are predominantly trapped.",
+      "location": "Sec. VI",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 2b, 3"
+      ],
+      "summary": "About 85% of light-induced jumps have the sign of added negative charge."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "For closely spaced dots, both dots can simultaneously be affected by a single charge trapping event.",
+      "location": "Sec. VI",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 4a, 6, 7"
+      ],
+      "summary": "A timing excess over chance and the simulated range of one electron support the possibility stated."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "These results are consistent with the interpretation of charge trapping within a few hundred nanometers of the dots, likely at the semiconductor-oxide interface",
+      "location": "Sec. VI",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Hedged wording matches what electrostatics allows."
+    }
+  ]
+}
