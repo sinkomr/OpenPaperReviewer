@@ -1,0 +1,725 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We observe well-resolved Coulomb diamonds in the charge-stability diagrams of our devices confirming the charge quantization and single-electron transport.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard SET signature, seen in all four devices shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "we report highly reproducible SET devices based on bulk-insulating TI material BiSbTeSe2 (BSTS2) [20] and AlOx tunnel barriers.",
+      "location": "Sec. I, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. S1, S2",
+        "paper: Zenodo FigS2 files [C-006]"
+      ],
+      "summary": "Four same-chip devices show blockade, but gate periods differ fivefold and yield is unstated."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Similar sized diamonds suggest that there is a single dominant charging energy and that the regime of transport in this device is the classical Coulomb blockade.",
+      "location": "Sec. II A, p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Periodic peaks support a classical blockade regime."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "we can assume Eadd ∼ 2EC ∼ 0.33 meV. The total capacitance is then CΣ = Cs + Cd + Cg = e2 /2EC ≈ 243 aF.",
+      "location": "Sec. II A, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A, Figs. 1b, 1d, Table S1",
+        "C-006"
+      ],
+      "summary": "CΣ is a factor of two below what the paper's own diamond energy and Table S1 give."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The back-gate lever arm of the island is given by α = 2EC /eδVbg = Cg /CΣ ≈ 0.13",
+      "location": "Sec. II A, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Sec. II A, Table S1"
+      ],
+      "summary": "Lever arm is about 0.067, half the printed value."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "which yields Cg ≈ 32 aF considering δVbg ≈ 5 mV as extracted from the FFT analysis.",
+      "location": "Sec. II A, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the measured period."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "For a nanowire of length L = 900 nm and width W = 120 nm with a rectangular cross-section, we obtain Cg,geo = 26.3 aF.",
+      "location": "Sec. II A, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A"
+      ],
+      "summary": "Inputs needed to reproduce 26.3 aF are missing."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "In both devices, the side-gate modulates the chemical potential of the TINW island with a smaller lever arm compared to the back-gate.",
+      "location": "Fig. S4 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Side gate tunes the island with weaker coupling."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "In some devices, the Coulomb resonances show persistent shifts corresponding up to ∼ e/2 charge.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1c, 2, 4a",
+        "C-006"
+      ],
+      "summary": "Raw data confirm shifts near half a period in Device 1."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "An axial magnetic field further displaces these shifts to higher or lower gate voltages.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 1c, 2, 4a",
+        "C-006"
+      ],
+      "summary": "Both directions of motion are visible and reproduced from raw data."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "These shifts can be traced down to zero magnetic field using a linear line",
+      "location": "Sec. II B, p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-006"
+      ],
+      "summary": "Raw-data phase map follows the drawn line over the full range."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Out of the 4 devices measured, we found the same resonance shifts in one more device",
+      "location": "Sec. II B, p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3, SI S3",
+        "C-006"
+      ],
+      "summary": "Device 3 shows weaker, analogous shifts, not the same ones."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Similarly, for the trap ‘1’ with opposite spin state, the ∆Vbg ≈ 2.3 mV which leads to βt = 0.46.",
+      "location": "Sec. II C, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2 caption, Sec. II C",
+        "C-006"
+      ],
+      "summary": "The 2.3 mV value is at the top of the range the raw data give and conflicts with the e/5 caption."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The two lines have the same slope and the shifts are continuous in Vbg axis, suggesting that both trajectories originate from the same trap.",
+      "location": "Sec. II B, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "C-006"
+      ],
+      "summary": "Equal slope was set by hand, so it cannot by itself identify one trap."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The transition from the lower line to the upper one indicates a modification of the effective gate lever arm around 4 T",
+      "location": "Sec. II B, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Sec. II B, Eq. 1, Fig. 2"
+      ],
+      "summary": "Parallel lines imply an offset change, not a lever-arm change."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We find that the axial magnetic-field dependence of the shifts is consistent with the Zeeman shift of a trap state coupled to the SET",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4",
+        "C-001"
+      ],
+      "summary": "The linear field dependence is compatible with a Zeeman shift, as worded."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "we also attribute the observed resonance shifts to the charging event of a trap state coupled to the SET.",
+      "location": "Sec. II B, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "A coupled trap is the natural explanation of the distortions."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The linear evolution of the signature position in energy with B|| field points to the role of the Zeeman effect.",
+      "location": "Sec. II B, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. II B, Eq. 1",
+        "C-001"
+      ],
+      "summary": "The Zeeman assignment has no independent test because α is derived by assuming it."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The estimated slope of trap ‘1’ is (∂B|| /∂Vbg )1 = −4.2 T/V resulting in αt = 1.38 × 10−5 .",
+      "location": "Sec. II B, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B, Eq. 1, Eq. S21"
+      ],
+      "summary": "αt for trap 1 is 2.4×10⁻⁴, not 1.38×10⁻⁵."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the lever arm for the trap ‘2’ can be calculated using its slope (∂B|| /∂Vbg )2 = 37.14 T/V giving αt = 2.15 × 10−3 .",
+      "location": "Sec. II B, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Arithmetic and slope agree with the data, given the model."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "it is safe to assume that the charging of the trap is controlled by the gate-voltage and is deterministic [24].",
+      "location": "Sec. II B, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reproducible positions support gate-controlled charging."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "In this region, the resonances move toward higher gate-voltage with increasing B|| , indicating a trap state with spin orientation opposite to that in region ‘1’.",
+      "location": "Sec. II B, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Sec. II B",
+        "C-001"
+      ],
+      "summary": "Opposite motion is observed; the spin reading rests on Zeeman and implies a second electron, not the single occupation stated."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we reproduce the observations using numerical simulations.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4, SI S5",
+        "C-006"
+      ],
+      "summary": "The main features are reproduced qualitatively with partly fitted parameters."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The simulated conductance of our SET-trap model accurately reproduces the resonance shifts observed in the measurements.",
+      "location": "Sec. II C, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4c, 4f",
+        "C-006"
+      ],
+      "summary": "Agreement is qualitative; the suppression region is offset at 5.4 T."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "This explains the shifts of the distorted regions in Fig. 4b, and therefore confirms that our SET-trap model captures the mechanism of the observed distortions.",
+      "location": "Sec. II C, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. II C",
+        "C-006"
+      ],
+      "summary": "The model is consistent with the data, not confirmed by it."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "0.34 meV Extracted from measured Coulomb diamond height at ∼ 5 T.",
+      "location": "Table S1, SI p. 7 (row EC)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI S5, Table S1, Fig. 3b",
+        "C-006"
+      ],
+      "summary": "The tabulated EC is twice what the listed capacitances and the code give."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Significantly larger values of βt compared to αt indicate that the capacitive coupling between the trap and the TINW island is much stronger than the coupling to the gate electrode.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the measured shift sizes and slopes, given the model."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the trap is more likely located within the nanowire rather than in the gate dielectric or tunnel barriers.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. III, Fig. 3a, SI S5",
+        "C-004"
+      ],
+      "summary": "The stated evidence does not separate a trap in the wire from one in a tunnel barrier."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "a capacitance Ctg = 0.43 aF corresponds to a side length l ≈ 60 nm which is consistent with reported surface charge puddle sizes in BSTS2.",
+      "location": "Sec. III, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. III, Table S1",
+        "C-005"
+      ],
+      "summary": "The size follows from an inapplicable capacitor model and a freely chosen Cts."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the full 290 mV gate-voltage sweep translates to an electrochemical potential change of approximately 4 µeV for trap ‘1’, nearly two orders of magnitude smaller than a typical charging energy expected for a nanometer-scale trap.",
+      "location": "Sec. III, p. 6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Eq. 1, Sec. III, Table S1"
+      ],
+      "summary": "The swept energy is about 70 µeV, 18 times the printed value."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The observation of both spin-up and spin-down single particle states, as in Fig. 2, demonstrates that the charge puddles can accommodate multiple electrons.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Sec. III, Sec. II B"
+      ],
+      "summary": "Two different traps do not show that one holds several electrons."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "The resonance shifts are therefore identified as a consequence of the sensitivity of our TI-SET devices to charges in proximity.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "The SET responds to a strongly coupled nearby charge."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "These results establish TI nanowire SETs as sensitive charge detectors and demonstrate their suitability for integration with TI-based hybrid quantum devices.",
+      "location": "Sec. I, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Sec. I, Figs. 2, 4",
+        "C-007"
+      ],
+      "summary": "Detection of a half-electron shift does not quantify sensitivity or show integration."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "We present topological insulator (TI)-based single-electron transistors (SETs) as magnetic-field-compatible charge sensing devices",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 4, S3",
+        "C-006"
+      ],
+      "summary": "Blockade persists in axial field in the two devices shown."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "that are easily integrable with TI-superconductor hybrid platforms.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract, Sec. I"
+      ],
+      "summary": "Integration is plausible but not demonstrated."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Furthermore, the stability of Coulomb resonances under an applied magnetic field has not been studied in either platform.",
+      "location": "Sec. I, p. 2",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Neither cited work studies the resonances in a field."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "Our data show that, in the (Vbg , B|| ) plane, one can always find regions that are free of trap dynamics.",
+      "location": "Sec. III, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2, Sec. II B"
+      ],
+      "summary": "Quiet regions exist in this data set; that they always do is not shown."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "tuning of the TINW island potential via a local side-gate enables an independent calibration of the SET prior to probing the charge dynamics of a coupled device.",
+      "location": "Sec. III, p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S4"
+      ],
+      "summary": "Tuning is shown; independent calibration is not."
+    }
+  ]
+}
