@@ -1,0 +1,774 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "During the sample cooldown, we applied a 2 T magnetic field at T = 250 K and switched it off at T = 50 K. All subsequent low-temperature measurements were conducted without any applied magnetic field.",
+      "location": "Appendix B, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Appendix B"
+      ],
+      "summary": "A plain statement of procedure; whether it leaves a single-domain film is judged under E-01."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The film thickness is d = 50 nm, and the substrate refractive index is ns = 1.6.",
+      "location": "Fig. 5 caption, p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5 caption",
+        "paper: Appendix B",
+        "C-005"
+      ],
+      "summary": "Sapphire has a THz ordinary index near 3.07, not 1.6; the value enters Eq. 7 and possibly the measured conductivity."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Subsequently, the complex Faraday rotation angle ΘF (ω) was obtained by ΘF (ω) = arctan (Ey (ω)/Ex (ω)).22",
+      "location": "Appendix B, p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Appendix B",
+        "C-002"
+      ],
+      "summary": "The formula is standard, but the cited work also antisymmetrized in ±magnetization, which the paper does not report."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Here, the oscillations are an artifact of the fast Fourier transform (FFT) after applying a step-function cutoff to remove back-reflection in the time-domain THz signal.",
+      "location": "Sec. III A, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III A, no raw trace or window test"
+      ],
+      "summary": "Plausible, but no time trace or window variation is shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "If the two nodes are separated in momentum space by a distance Q, it has been shown that the zero-frequency limit of the real part of the Hall conductivity is given by e2 |Q|/(πh).3",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Eq. 1"
+      ],
+      "summary": "Ref. 3 has nodes at ±k0 and σxy = e²k0/(πh), so for separation Q the value is e²Q/(2πh), half of what is written."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "a = 1Å, which corresponds to the separation between Weyl nodes to be 0.4 Å−1 .",
+      "location": "Fig. 2 caption, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1"
+      ],
+      "summary": "2·sqrt(b/t2)/a = 0.4 Å−1."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The transverse (Hall) conductivity is determined only by interband transitions, as shown in the Appendix.",
+      "location": "Sec. III B, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. A14"
+      ],
+      "summary": "The intraband term averages to zero over the azimuth."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Since for the parameters relevant to the experiment the frequencies ℏω ≪ µ, the contribution of interband transitions to the optical conductivity turned out to be negligibly small",
+      "location": "Sec. III A, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. A12, A13"
+      ],
+      "summary": "Interband terms add 3 to 8% at 0.25 to 2.5 THz."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Using these dipole matrix elements, the polar angle integral can be computed and we get",
+      "location": "Appendix A, Eq. A18, p. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. A18"
+      ],
+      "summary": "Eqs. A11 and A12 check numerically; A18 as printed lacks a factor −πe²/ħ²."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The expression for the temperature dependent chemical potential for a linearly dispersing Weyl node is given as",
+      "location": "Appendix A 2, Eq. A19, p. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. A19"
+      ],
+      "summary": "Eq. A19 is the real root of µ³ + π²T²µ = µ0³."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "for chemical potential not far away from the nodes, we can still utilize Eq. (A19).",
+      "location": "Appendix A 2, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1"
+      ],
+      "summary": "Carrier conservation with the model's own bands gives µ(T) within 1 meV of Eq. A19."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "Ab initio calculations further suggest that these nodes are located approximately 60 meV away from the chemical potential.",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "Ref. 14 gives 60 meV."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "demonstrated that the Weyl nodes are robust, with a momentum-space separation of 0.3 Å−1",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "Ref. 21 gives about 0.3 Å−1."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "In Fig. 3(a), we plot the real part of the optical conductivity obtained from THz time-domain spectroscopy (THz-TDS) measurements",
+      "location": "Sec. III A, Fig. 3(a), p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(a)",
+        "paper: Fig. 5 caption",
+        "C-002",
+        "C-005"
+      ],
+      "summary": "The spectra show a metallic roll-off, but the absolute scale and the high-frequency part are not established."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "In Fig. 3(b), we present our simulation results, which show good qualitative agreement with the experiment.",
+      "location": "Sec. III A, p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Eq. 5",
+        "C-001"
+      ],
+      "summary": "The roll-off and size agree qualitatively; parameters are hand-set and the plotted curves need an unstated g = 2, which a higher µ could absorb for σxx alone."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "We consider a single pair of Weyl nodes to compute the optical conductivity and multiply the result by a factor of 3.",
+      "location": "Sec. III A, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 5",
+        "paper: Figs. 3(b), 4",
+        "C-003"
+      ],
+      "summary": "The plotted values need a further factor of two (g = 2) that is never stated and has no basis for spin-polarized nodes."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The chemical potential is kept at 43 meV, which is close to the values reported in recent studies.14,22",
+      "location": "Sec. III A, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003",
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "43 meV is of the order of the cited values, but the plotted curves use µ(T), not a fixed value."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the leading-order temperature effect that qualitatively captures the data is due to the temperature dependence in the scattering rate",
+      "location": "Sec. III A, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 1, 5",
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "The 100 K drop needs both: at fixed µ, σxx rises with temperature despite more scattering, and with µ(T) at fixed scattering it also rises."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "In the ω → 0 limit the optical conductivity scales ∝ µ2 /(γ0 +γT ).",
+      "location": "Sec. III A, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1",
+        "paper: Fig. 6(a)"
+      ],
+      "summary": "The model's σxx rises much faster than µ²: about µ^3.6 between 30 and 43 meV."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "In the limit ω → 0, the real part saturates to ≈ 1000 Ω−1 cm−1 , which is close to the value reported in the literature.",
+      "location": "Sec. III B, Fig. 4, p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 1, 5",
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "The stated model with non-degenerate nodes gives about 500 Ω−1cm−1; 1000 needs an unjustified g = 2."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "With increasing frequency, the real part increases and reaches a peak when the photon energy approaches twice the chemical potential, which is 2µ = 86 meV.",
+      "location": "Sec. III B, Fig. 4, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Reproduced: peak at 20.5 THz = 85 meV."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "It sharply increases as the photon energy exceeds 86 meV, then asymptotically approaches zero without changing sign.",
+      "location": "Sec. III B, Fig. 4, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Reproduced: Im σxy peaks near 24 THz and stays positive to 70 THz."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "We emphasize that all these features shown in Fig. 4 agree well with recent experiments.22",
+      "location": "Sec. III B, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "paper: Fig. 4"
+      ],
+      "summary": "Ref. 22's measured spectrum has no resonance of this size, and its real part changes sign near 0.2 eV, not 0.11 eV."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "We find that the best fit to the experimental plots in Fig. 3 is obtained when the nodal separation in our effective two-band model is ∼ 0.4 Å−1 .",
+      "location": "Sec. III B, p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3",
+        "paper: Eq. 1"
+      ],
+      "summary": "No fit procedure is given, and σxx in Fig. 3 barely depends on the separation once µ is adjusted."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "In Fig. 5, we plot the experimental data for the real part of the Faraday angle as a function of frequency for five values of temperature",
+      "location": "Sec. IV, Fig. 5(a), p. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(a)",
+        "paper: Appendix B",
+        "C-002"
+      ],
+      "summary": "A large zero-field rotation is shown, but not isolated as magnetization-odd, and it differs by up to about two from earlier data on the same compound."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "for qualitative understanding, we can simplify Eq. (7) such that Re[ΘF (ω)] ≈ Re[σxy (ω)]/Re[σ̃xx (ω)].",
+      "location": "Sec. IV, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 7, 8"
+      ],
+      "summary": "Dropping Im σxx overstates θF by about 45% at 2 THz and exaggerates its frequency dependence."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "As the temperature is increased, Re[σ̃xx (ω)] decreases, which results in larger Re[ΘF (ω)] as shown in Fig. 5.",
+      "location": "Sec. IV, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3(a), 5"
+      ],
+      "summary": "Holds for the 100 K curve at low frequency; not for 5–50 K, and not for the measured σxx above about 1.5 THz."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This non-uniform temperature dependence is attributed to the interplay between the temperature dependence of the doping profile and the scattering rates.",
+      "location": "Sec. IV, pp. 4–5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(b)"
+      ],
+      "summary": "True of the model; not shown for the data."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "While the real part of transverse conductivity changes slowly with increase in µ",
+      "location": "Sec. IV, Fig. 6(a), p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6(a)"
+      ],
+      "summary": "Reproduced."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "from Fig. 6(b) it is obvious that Re[σxx ] strongly depends on b.",
+      "location": "Sec. IV, Fig. 6(b), p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6(b)"
+      ],
+      "summary": "Reproduced at fixed µ."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "Both features are needed to explain the experimental data.",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6, no data overlaid"
+      ],
+      "summary": "Fig. 6 contains no experimental data, so it cannot show what the data require."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "we present a systematic study of the intrinsic low-energy gyrotropic optical response of Co3 Sn2 S2 using terahertz spectroscopy combined with semianalytical calculations",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Appendix B",
+        "paper: Figs. 3, 5",
+        "C-002"
+      ],
+      "summary": "A temperature series on one undescribed film with no control does not isolate the intrinsic response."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Our results provide a robust and transparent explanation of the observed magnetooptical phenomena in terms of intrinsic gyrotropy arising from momentum-space separation of the Weyl nodes.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 1, 5",
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Node separation gives a Hall response of the right order, but falls short of the measured rotation with g = 1, so it is not a robust explanation."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Our model not only reproduces the experimentally observed behavior of the longitudinal conductivity and Faraday angle in the (sub-)THz frequency range",
+      "location": "Introduction, p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 5",
+        "paper: Eq. 5"
+      ],
+      "summary": "Order of magnitude and some trends agree; the frequency and temperature dependence of θF and the absolute scale do not follow from the stated model."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "quantitative comparison between experiment and theory places stringent constraints on the material parameters.",
+      "location": "Abstract; repeated in Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3–6",
+        "paper: Eq. 1"
+      ],
+      "summary": "No fit, no uncertainties, no allowed region; σxx is nearly degenerate in b and µ and the scale rests on an unstated factor of two."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "also explains the sign reversal of the real part of the anomalous Hall conductivity and the decrease in its imaginary part above the frequency corresponding to twice the chemical potential",
+      "location": "Introduction, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "paper: Fig. 4"
+      ],
+      "summary": "The model has both features, but the paper measures neither, and the observed sign change is near 0.2 eV, not 0.11 eV."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "we also accounted for the temperature-dependent chemical potential.",
+      "location": "Conclusions, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "The plotted curves can be reproduced only with µ(T)."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "experimental investigations in the low-energy regime, which directly probe quasiparticle excitations near the Weyl nodes, remain limited.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Few THz studies are cited; those that exist are cited."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "Time-reversal-symmetry-broken Weyl semimetals are known to have at least two nodes in their electronic band structure",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Standard result."
+    },
+    {
+      "id": "F-09",
+      "group": "F",
+      "text": "in the simplest two-node picture, is proportional to the momentum-space separation between the nodes in the zero frequency limit.",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Stated by Ref. 3; the prefactor is judged in B-01."
+    },
+    {
+      "id": "F-10",
+      "group": "F",
+      "text": "In the recently discovered Weyl semimetal Co3 Sn2 S2 , a giant AHE has been observed.",
+      "location": "Abstract; Sec. V",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Reported by the cited and later work."
+    }
+  ]
+}
