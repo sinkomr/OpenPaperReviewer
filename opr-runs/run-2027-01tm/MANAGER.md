@@ -25,3 +25,7 @@ If the reserves run out before 500 are finished, stop and tell Michael; more pap
 ## Size, from the last two batches
 
 Reviews averaged about $4 each in the recorded session cost, so about $2,000 for 500. About 2% to 5% of attempted papers were skipped, or 10 to 28 papers, against 45 reserves here.
+
+## Check results
+
+- First 50 finished reviews (T0001-T0049, T0051 and T0052, without T0038; 2027-01-02): 50 done, 1 skipped (T0038, a review article), 0 failed, all on attempt 1, no repairs, usage-limit stops, refused starts or lost messages; mean cost $4.05, max $5.39 (T0033). All 50 had a separate verification context. Citations: 85 of 634 unverified (13.4%), inside the 10-28% of the earlier batches; the highest share is T0051 (10 of 20). A keyword search of the review files found lookup rate limits or timeouts in five reviews: T0001, T0003, T0005 and T0004 on reference lookups, and T0033, where Zenodo limits left four figure source files unread. Publisher HTTP 503 appears in T0029 only. About 22 reviews mention HTTP 403 from a publisher, and about 23 mention hosts blocked by the network settings. Session transcripts were not sampled. Judged fit to continue.
