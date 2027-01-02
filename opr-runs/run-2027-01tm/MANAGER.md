@@ -14,7 +14,7 @@ Follow `../run-2026-12sc/MANAGER.md` (loop, collection, repairs, checks about ev
 - `S` stands for `python3 -I batch/sessions.py --run run-2027-01tm`.
 - Session titles: `OPR run-2027-01tm <row> arXiv:<id> (0.2.6)`.
 - Commit `opr-runs/run-2027-01tm/` after each group.
-- **Pace:** keep 5 reviews running at a time. That is the last pace Michael set (2026-12-27, for the condensed matter batch), carried over as a default; he has not set one for this batch. If he raises it, the platform refused new sessions at about 27 to 29 running reviews.
+- **Pace:** keep 25 reviews running at a time (set by Michael on 2027-01-02; it was 5 before). If there are any issues or refused starts, go down to 20 and stay there. Collect, archive and refill in larger groups, so that managing the run does not slow it down. In earlier batches the platform refused new sessions at about 27 to 29 running reviews.
 - No deadline applies. The December cutoffs in the older files were for that week's usage limit.
 - At the end there is no next batch to start. Report finished, skipped and failed counts and the total cost to Michael.
 
