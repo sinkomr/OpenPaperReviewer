@@ -5,7 +5,7 @@ Run `run-2026-12gpt`, written 2026-12-29. Every review used OpenPaperReviewer 0.
 | Name here | Model | Tool | Reviews |
 |---|---|---|---|
 | Terra | gpt-6.1-terra | Codex CLI 0.180.0 | `reviews/<row>-terra` on this branch |
-| Sol | gpt-6.2-sol | Codex CLI 0.180.0 | `reviews/<row>-sol` on this branch; the C0512 folder has not been added yet |
+| Sol | gpt-6.2-sol | Codex CLI 0.180.0 | `reviews/<row>-sol` on this branch |
 | Claude | claude-sonnet-5-6 | run-2026-12sc | commit 5e4dc0ae, folders listed in that run's manifest |
 
 This file was written by a Claude model (Opus 5.6) that also managed the run. It compares against a Claude review, so treat the judged part with that in mind.
