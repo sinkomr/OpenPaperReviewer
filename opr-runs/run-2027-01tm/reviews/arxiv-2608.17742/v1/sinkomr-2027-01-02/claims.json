@@ -1,0 +1,813 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Epitaxial Fe3 Sn films were grown in a custom MBE system on c-plane sapphire substrates coated with a 5 nm thick Pt(111) buffer layer",
+      "location": "Sec. II A, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A",
+        "paper: Fig. 2(b)",
+        "C-007"
+      ],
+      "summary": "Recipe matches the cited earlier growth of the same material; one scan shows the Pt and film reflections."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the solid solution of Fe3 Sn exists as a metastable line compound over a narrow temperature range (≈ 100 K) within the Fe-Sn equilibrium phase diagram [28]",
+      "location": "Sec. II A, p. 2–3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "The source calls Fe3Sn metastable and high-temperature; the ≈100 K width was not found in the passages read."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the Fe-to-Sn beam flux ratio (JFe /JSn ) was varied between 0.5 and 1.2, while the substrate heater power was varied between 3.0 and 4.7 W",
+      "location": "Sec. II A, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)",
+        "paper: Fig. 3(b)",
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "The figures show flux ratios of 1.27 and 0.47 and powers up to 5.4 W."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The epitaxial Fe3 Sn(0002) film peak is situated adjacent to the Al2 O3 (0006) substrate peak, from which the full-width at half-maximum (FWHM) is extracted via a least-square fit",
+      "location": "Fig. 2(b) caption, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b)"
+      ],
+      "summary": "The reflections are visible where expected."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Setting σEDS = 0.5 accounts for the intrinsic instrumental uncertainty of EDS measurements",
+      "location": "Sec. II C, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II C"
+      ],
+      "summary": "No EDS uncertainty, standard or repeat measurement is given."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we developed a suite of automated algorithms to extract physically meaningful, scalar metrics from the XRD and RHEED datasets suitable for small-data machine learning tasks",
+      "location": "Sec. II A, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B",
+        "paper: Data and code availability"
+      ],
+      "summary": "Implementation details are only in a repository that was not opened in this run."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "This line-width is inversely proportional to the out-of-plane crystalline domain size and serves as a direct metric for structural coherence.",
+      "location": "Sec. II A, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A"
+      ],
+      "summary": "Inverse proportionality holds only for size-limited broadening after instrumental correction."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "smooth, two-dimensional (2D) layer-by-layer growth yields continuous streaks (low variance), whereas three-dimensional (3D) islanding produces localized transmission diffraction spots (high variance)",
+      "location": "Sec. II B, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B",
+        "paper: Fig. 2(c)"
+      ],
+      "summary": "Standard qualitative RHEED interpretation; streaks alone do not prove layer-by-layer growth."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "we developed a Holistic Additive Scoring framework. This maps the multi-modal characterization data onto a continuous 0–100 scale, defined by a weighted sum of the structural and chemical sub-scores",
+      "location": "Sec. II C, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1)",
+        "paper: Fig. 2(a)",
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "The formula is defined, but the one worked sample gives 84, not the plotted 71.5."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "We deliberately utilize the substrate heater power rather than the measured substrate temperature to eliminate calibration uncertainties inherent to infrared pyrometry.",
+      "location": "Sec. II B, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B"
+      ],
+      "summary": "Power avoids pyrometer error but leaves mounting-dependent temperature variation."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Based on the lowest LOOCV mean absolute error, we selected an RF model[38] surrogate model for the AL loop.",
+      "location": "Sec. II D, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. III A"
+      ],
+      "summary": "GPR's error was lower (9.92 against 10.16); RF leads only once the collapsed GPR fit is set aside, as Sec. III A says."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Evaluated via LOOCV on the sparse 17-iteration dataset, GPR and RF yielded seemingly comparable Mean Absolute Errors MAE ≈ 9.92 and 10.16, respectively.",
+      "location": "Sec. III A, p. 5–6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)",
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "10.16 is the Fig. 4(a) value for N = 21, and 9.92 is reproduced by the leave-one-out mean of all 21 scores."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "GPR’s marginally lower error is a mathematical artifact of kernel collapse",
+      "location": "Sec. III A, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "The GPR prediction is flat at the data mean along the plotted cut, and its error equals that of the mean."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the continuous radial basis function kernel of the GPR smoothed over these abrupt boundaries, flattening its predictions toward the global dataset mean.",
+      "location": "Sec. III A, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "C-011"
+      ],
+      "summary": "Noise or a degenerate fit explains a flat GP as well as sharp boundaries do."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the RF ensemble accurately mapped the underlying thermodynamic topology [blue line in Fig. 3(b)].",
+      "location": "Sec. III A, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "Cross-validated RF predictions are no better than the mean of the other samples."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The data tightly clusters along the ideal 1:1 diagonal, with a global MAE of 10.16 on a 100-point scale.",
+      "location": "Sec. III D, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "The correlation between predicted and actual scores is about 0.1."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "This precision is sufficient to reliably distinguish between optimal, moderate, and parasitic growth regimes under extreme data scarcity.",
+      "location": "Sec. III D, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-05",
+        "C-06"
+      ],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "The best sample is predicted near 64 and a sample scoring 53 near 68."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "we combine a random forest surrogate model capable of capturing highly non-linear phase transitions and thermodynamics constraints of the growth process with an expected improvement function to predict optimum growth parameters.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-05"
+      ],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Sec. II D",
+        "paper: Fig. 4(a)",
+        "C-011"
+      ],
+      "summary": "RF with EI was used; no phase transition is identified and no thermodynamic constraint is described."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the landscape reveals a ”Plateau of Success”–a well-defined, robust thermodynamic window centered around a filament power of approx 3.6 W and a Fe:Sn atomic flux ratio of approx. 0.8",
+      "location": "Sec. III B, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-05"
+      ],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3(c)",
+        "paper: Fig. 3(b)"
+      ],
+      "summary": "The map shows expected improvement, not measured quality; no growth lies at its 3.6 W centre, though the best film is inside the box."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "within this specific optimal window, the crystalline quality of Fe3 Sn thin films is robust to minor fluctuations in deposition parameters",
+      "location": "Sec. III B, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "No repeat growths; scores at 3.40–3.46 W run from 48 to 79 but cannot be assigned to flux inside or outside the box."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "human involvement, based on the analysis of crystallographic and stoichiometric film data, successfully guided the growth conditions toward the Plateau of Success using 17 growth iterations only.",
+      "location": "Sec. III B, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "The 17 circles appear to be the 21 growths minus four above the axis range, so they include loop runs."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "our active learning loop will autonomously guide subsequent experiments onto this plateau",
+      "location": "Sec. III B, p. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "Runs 18–21 appear at 3.40–3.46 W, not at the starred 3.6 W, and do not beat the earlier best."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Substrate filament power (Importance ≈ 0.41) and the initial substrate RHEED quality (0.37) dominate over the Fe/Sn flux ratio, which exerts a comparatively minor influence (0.22).",
+      "location": "Sec. III C, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-05"
+      ],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 3(d)",
+        "paper: Fig. 4(a)",
+        "C-013"
+      ],
+      "summary": "Importances from a model with no cross-validated skill, without uncertainty, do not rank physical causes."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "temperatures that are too high cause volatile Sn desorption and parasitic phase formation as well as alloying with the Pt buffer layer [33].",
+      "location": "Sec. III C, p. 6",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III C",
+        "C-008"
+      ],
+      "summary": "The paper shows no hot-growth phases, and the cited main text read does not report them."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "no amount of post-deposition parameter tuning can compensate for a poor starting surface.",
+      "location": "Sec. III C, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 3(d)"
+      ],
+      "summary": "An importance score cannot show that no tuning compensates."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "the crystalline and stoichiometric properties of the Fe3 Sn film are robust against minor stoichiometric fluctuations in the atomic beam fluxes",
+      "location": "Sec. III C, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-05"
+      ],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 3(d)"
+      ],
+      "summary": "Low importance in an unskilled model is not evidence of robustness; no composition data are shown."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "Figure 3(d) quantifies the relative influence of the three input parameters on the holistic film quality using Gini impurity reduction [39].",
+      "location": "Sec. III C, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(d)",
+        "C-009"
+      ],
+      "summary": "[39] proposes a permutation correction for biased importances; Gini impurity is a classification criterion."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Within only four active learning iterations, the absolute predictive error is halved to ≈ 10%.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)",
+        "paper: Fig. 4(b)"
+      ],
+      "summary": "Fig. 4(b) shows one error per sample, matching the Fig. 4(a) residuals of Runs 18–21, not a fall in model error."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "this reflects the Expected Improvement (EI) acquisition function correctly managing the exploration-exploitation tradeoff. The algorithm deliberately probed a high-uncertainty region of the thermodynamic phase space to map uncharted growth boundaries.",
+      "location": "Sec. III D, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "The error is a retrospective residual, and Run 18 sits at a frequently sampled power."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "This rapid error reduction—halved within only four iterations—proves that the RF surrogate model successfully prevents premature convergence to local optima",
+      "location": "Sec. III D, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(a)",
+        "paper: Fig. 4(b)"
+      ],
+      "summary": "Four single-sample errors cannot test for premature convergence, and no loop run beat the earlier best."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "our active learning loop rapidly navigates a complex optimization landscape to identify an optimum growth window bounded by sharp transitions.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-05",
+        "D-01"
+      ],
+      "depends_on": [
+        "C-05",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "paper: Fig. 3(c)",
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "No loop growth improved on the best earlier film, and the boundaries are model steps without phase identification."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Here, we demonstrate an active learning protocol based on Sequential Model-Based Optimization (SMBO) designed specifically for the closed-loop MBE of such compounds.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III D",
+        "paper: Fig. 4(a)",
+        "C-011"
+      ],
+      "summary": "A four-iteration suggest-grow-retrain loop is reported; neither closed-loop autonomy nor benefit is shown."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "Existing approaches for ML-assisted thin film growth predominantly rely on continuous Bayesian optimization (BO) models that assume smooth parameter landscapes. Consequently, they struggle to capture the abrupt crystallographic phase boundaries",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-011"
+      ],
+      "summary": "GP-based BO is common, but methods handling failed growth exist and anisotropic GPs perform well."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Existing proof-of-principle demonstrations based on BO have been restricted to structurally simple, single-element thin films (e.g., Ag or TiN)[18, 24] with typically low-dimensional optimization landscapes.",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-003",
+        "C-004",
+        "C-002",
+        "C-005"
+      ],
+      "summary": "Closed-loop examples cited are simple films, but TiN is a binary compound, not single-element."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "when standard GPR-based Bayesian optimization has been applied outside an active learning framework to more complex functional materials, such as perovskite oxides (e.g., SrRuO3 and SrTiO3 ), convergence typically demanded 24 to 44 experimental iterations [17, 19, 20].",
+      "location": "Sec. IV, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "The counts 24, 35 and 44 are right, but those studies also update a model after each growth, and their targets differ."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "The performance of this RF-driven active learning framework sets a new benchmark for data-efficient optimization of complex materials within closed-loop synthesis.",
+      "location": "Sec. IV, p. 8",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "E-01",
+        "C-05",
+        "F-04"
+      ],
+      "depends_on": [
+        "E-01",
+        "C-05",
+        "F-04"
+      ],
+      "basis": [
+        "paper: Fig. 4(a)",
+        "C-001",
+        "C-003",
+        "C-011"
+      ],
+      "summary": "No gain over any baseline is shown; 21 runs, 17 human-chosen, is not comparable with the cited counts."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "This data-efficient framework paves the way for the autonomous discovery and thin-film synthesis of functional quantum materials.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-01"
+      ],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "Outlook statement without a testable criterion."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "all data and custom Python algorithms developed for this workflow have been open-sourced.",
+      "location": "Data and code availability, p. 8–9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Data and code availability"
+      ],
+      "summary": "The repository was not opened in this run."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "Using a small initial training set of fewer than twenty growth iterations",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A"
+      ],
+      "summary": "The methods state 17 historical growths followed by four."
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The total attenuation is ∼ 54 dB, which effectively filters out hot photons generated at room temperature.",
+      "location": "Sec. II, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The stated total follows from the wiring diagram."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "To analyze the circuit behavior near its resonance frequency (ω0 ), we make a rough approximation by neglecting the the bias-tee section",
+      "location": "Sec. II, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b values, Eq. 2, Sec. III"
+      ],
+      "summary": "Being far from the bias-tee resonance does not make the 2.8 pF series capacitor negligible; Eq. 2 misses the resonance by about 32 MHz."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Lspiral = 605 nH also differs from our designed value of 389 nH because the inductance of the bonding wire that connects the spiral inductor to the device is included in Lspiral",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "A bond wire contributes nanohenries, not 216 nH."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Cparasitic = 0.75 pF was extracted based on independent characterization.",
+      "location": "Sec. II, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "The independent measurement is not shown."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "we find that Rdissipation = 4 kΩ agrees qualitatively well with our results in terms of the dip variation for G between 0 and 2e 2 /h.",
+      "location": "Sec. III, p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2b, Fig. 7",
+        "C-001",
+        "C-009"
+      ],
+      "summary": "The model matches the depth change but not the width, absolute depth or direction of shift."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The simulated circuit impedance at the resonance frequency is Zl = 125.2−5.9i (Ω), assuming that the device is pinched off.",
+      "location": "Sec. III, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "Reproduced from the listed element values."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "We attribute the small dip to impedance mismatch caused by Cparasitic and Rdissipation .",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 2b, Fig. 7",
+        "C-001"
+      ],
+      "summary": "The model that supports the attribution does not describe the measured line."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "This dip corresponds to the resonance of the LCR circuit, with a resonance frequency of 241.1 MHz.",
+      "location": "Sec. III, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b, Fig. 4a",
+        "C-001"
+      ],
+      "summary": "The zero-field data put the resonance 0.6 MHz higher."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "As VSG becomes more positive, the dip becomes smaller and eventually disappears.",
+      "location": "Sec. III, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in the map and line cuts."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This rf evolution arises from the gate-tunable Rdevice in the LCR circuit.",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Fig. 2a,b, Eq. 2",
+        "C-001"
+      ],
+      "summary": "A 4–8 MHz shift that a resistance-only model does not produce accompanies the amplitude change."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "We find that a polynomial expression up to (Vrf )6 can give precise and satisfactory fit",
+      "location": "Appendix A, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d, Appendix A"
+      ],
+      "summary": "The printed coefficients reproduce the curve."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "In resistive sensing, the resonance frequency barely changes, whereas the sharpness of the resonance dip varies as the device conductance is tuned.",
+      "location": "Sec. V, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a,b",
+        "C-001"
+      ],
+      "summary": "The NS device shows a clear frequency shift with conductance."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The transport and rf measurements agree reasonably well.",
+      "location": "Sec. III, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 3c,d",
+        "C-001"
+      ],
+      "summary": "Reasonable agreement, as worded; small broadening and an undisclosed bias offset."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "(Fig. 3(b)) requires only 39 min, an order of magnitude faster than the traditional dc measurement.",
+      "location": "Sec. III, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3",
+        "C-001"
+      ],
+      "summary": "The factor ten is at unequal noise: the converted rf data are about four to six times noisier."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "As By increases, the resonance shifts toward lower frequency.",
+      "location": "Sec. IV, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Monotonic shift in the data."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "We attribute this shift to the increase in kinetic inductance of the superconducting spiral inductors, as the magnetic field reduces the Cooper-pair density.",
+      "location": "Sec. IV, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a",
+        "C-003"
+      ],
+      "summary": "Plausible and consistent with known behaviour, not isolated."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The cavity resonance is fully suppressed at By = 0.7 T. Notably, up to 0.3 T, the shape of the resonance dip remains nearly unchanged.",
+      "location": "Sec. IV, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Supported by the raw traces."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The mapping barely changes for fields below 0.4 T.",
+      "location": "Sec. IV, p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: Fig. 4c",
+        "C-001"
+      ],
+      "summary": "Only the shape is preserved; without the added offsets the zero-field conversion errs by 30% at 0.3 T."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Furthermore, the feasibility of rf reflectometry is verified under finite magnetic fields where zero-energy modes can emerge.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "C-001",
+        "C-007"
+      ],
+      "summary": "The resonance and its gate response survive the relevant fields."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the resonance dip barely changes up to 1 T for both Bz and Bx , as shown in Figs. 8(a) and 8(d). This behavior is also evident from the Vrf versus G mapping",
+      "location": "Appendix D, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8",
+        "C-001"
+      ],
+      "summary": "Resonance stable, mapping less so."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the resonance here is deeper, reaching 10 dB for G = 3.14 × 2e2 /h (see the pink curve in Fig. 5(c)). The sharper resonance is due to improved impedance matching.",
+      "location": "Sec. V, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b–d"
+      ],
+      "summary": "Model and data agree in trend and rough size."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "We calculate the circuit impedance at the resonance frequency (f = 167 MHz) to be 27.9 − 2.7i (Ω) for G = 3 × 2e2 /h.",
+      "location": "Sec. V, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. V, Fig. 1b, Fig. 5d"
+      ],
+      "summary": "The two devices were evidently simulated with different bias-tee branches."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The simulation qualitatively captures the experimental results in Fig. 5(c).",
+      "location": "Sec. V, p. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [],
+      "summary": "Holds as a qualitative statement."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "The resonance frequency shifts by ∼ 1.2 MHz when VG is scanned from 0.0 V to 2.0 V",
+      "location": "Sec. V, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reproduced from the raw data."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "This accumulation layer shortens the effective spacing between the capacitor plates and increases the capacitance.",
+      "location": "Sec. V, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 5f,h",
+        "C-001"
+      ],
+      "summary": "The shift runs at nearly the same rate below and above the measured turn-on, so accumulation is not shown to cause it."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "the resonance continues to shift toward higher frequencies even after the device is pinched off. We attribute this behavior to gate-induced charges in the CdTe substrate.",
+      "location": "Sec. V, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 5f,h",
+        "C-002"
+      ],
+      "summary": "No measurement supports the substrate-charge explanation."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The conduction band of CdTe is only 0.3 eV above that of PbTe",
+      "location": "Sec. V, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The published measurement is about 1.1 eV."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "This value is comparable with the capacitance of the PbTe device estimated using a parallel plate model CPbTe = ϵA/d = 4.8 fF.",
+      "location": "Sec. V, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Sec. I (ε ≈ 1350), Sec. V, Appendix A"
+      ],
+      "summary": "The estimate uses the semiconductor's permittivity for the gate dielectric."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "our rf circuit can differentiate a capacitance change of ∼1 fF, sufficient for parity readout",
+      "location": "Sec. V, p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-05"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "C-005"
+      ],
+      "summary": "Resolution and speed are not measured."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "The conductance fluctuations are not correlated with the resonance frequencies during the VG scan.",
+      "location": "Sec. V, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5f,h",
+        "C-001"
+      ],
+      "summary": "The data compared are coarse and, by their headers, not simultaneous."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "We demonstrate the compatibility of the rf technique, including both ... capacitive sensing, with these nanowires.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01",
+        "F-02"
+      ],
+      "basis": [
+        "paper: Fig. 5e–h",
+        "C-001"
+      ],
+      "summary": "A cavity shift is observed but not shown to sense the nanowire."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "We report the implementation of radio-frequency (rf) reflectometry on selective-area-grown PbTe-Pb nanowire devices on a CdTe substrate.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2–4",
+        "C-001"
+      ],
+      "summary": "The implementation is directly shown on one device."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "We demonstrate the compatibility of the rf technique, including both resistive ... sensing, with these nanowires.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3, 5"
+      ],
+      "summary": "Two devices show a usable resistive response."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "The effect of dielectric loss from the CdTe substrate is quantitatively characterized.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 3",
+        "paper: Appendix C",
+        "C-001"
+      ],
+      "summary": "Nothing isolates CdTe loss, and the lumped value comes from a model that misses the linewidth."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "Our results establish the fast control of PbTe quantum devices, paving the way for their applications in topological quantum computation.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: abstract, Sec. III–VI"
+      ],
+      "summary": "Readout is demonstrated; control is not."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "PbTe and PbTe-Pb nanowires can now exhibit transport properties superior to those of InAs and InSb nanowires.",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "The cited support is for a narrower property."
+    }
+  ]
+}

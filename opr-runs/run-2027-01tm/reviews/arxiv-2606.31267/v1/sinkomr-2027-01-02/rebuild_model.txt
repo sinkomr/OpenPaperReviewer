@@ -1,0 +1,186 @@
+# Review calculation behind 05_methods.md, Topic 1 (Python 3 + numpy).
+# Save the first part as ctdbg.py and the second as run.py, then run: python3 run.py
+# ===== ctdbg.py =====
+# Koshino (2019) AB-BA continuum model (same u, u', gamma1, Delta' as the paper; gamma3=320, gamma4=44 meV
+# because the paper omits v3, v4) plus the paper's proximity SOC, eqs (8)-(10), (12), 0.35 on L3.
+import os; os.environ['OMP_NUM_THREADS']='1'; os.environ['OPENBLAS_NUM_THREADS']='1'
+import numpy as np, sys
+from multiprocessing import Pool
+a=0.246
+s0=np.eye(2); sx=np.array([[0,1],[1,0]],complex); sy=np.array([[0,-1j],[1j,0]]); sz=np.diag([1.,-1]).astype(complex)
+hbar_v=lambda gamma_meV: np.sqrt(3)/2*a*gamma_meV            # meV nm
+hv=6.582119569e-16*1e3*1.0e6*1e9                              # v_F = 1e6 m/s
+g1,Dp,u,up=400.,50.,79.7,97.5
+def R(t): return np.array([[np.cos(t),-np.sin(t)],[np.sin(t),np.cos(t)]])
+
+class Model:
+    def __init__(s,theta=0.9,D=0.5,lI=2.0,lR=0.5,lKM=0.01,nshell=3.5,s3=0.35,xi=1,g3=320.,g4=44.,Dp_=50.,usign=1,eps=3.0,flipBA=False,order=0,litU=False,vf=1.0e6):
+        pass
+        s.hv=6.582119569e-16*1e3*vf*1e9
+        th=np.deg2rad(theta); s.xi=xi; s.th=th
+        A=np.array([[a,a/2],[0,a*np.sqrt(3)/2]]); b=2*np.pi*np.linalg.inv(A)
+        b1,b2=b[0],b[1]
+        s.K1=-xi*R(-th/2)@(2*b1+b2)/3; s.K2=-xi*R(th/2)@(2*b1+b2)/3
+        s.G1=(R(-th/2)-R(th/2))@b1; s.G2=(R(-th/2)-R(th/2))@b2
+        idx=[(i,j) for i in range(-7,8) for j in range(-7,8)]
+        centre=(s.K1+s.K2)/2
+        s.idx=[m for m in idx if np.linalg.norm(m[0]*s.G1+m[1]*s.G2)<=nshell*np.linalg.norm(s.G1)+1e-9]
+        s.pos={m:n for n,m in enumerate(s.idx)}
+        N=len(s.idx); s.N=N; s.dim=16*N   # per G: layers(4) x sublattice(2) x spin(2)
+        Ud=usign*D*1.005/eps*1000.; s.hv3=hbar_v(g3); s.hv4=hbar_v(g4); s.flipBA=flipBA              # meV
+        w=np.exp(2j*np.pi/3)
+        T=[np.array([[u,up],[up,u]]),
+           np.array([[u,up*w**(-xi)],[up*w**xi,u]]),
+           np.array([[u,up*w**xi],[up*w**(-xi),u]])]
+        shifts=[(0,0),(xi,0),(xi,xi)]
+        if litU:
+            for t_ in T: t_[1,0]=t_[0,1]
+        # k-independent part
+        H=np.zeros((s.dim,s.dim),complex)
+        soc=lI/2*xi*np.kron(s0,sz)+lR/2*(xi*np.kron(sx,sy)-np.kron(sy,sx))+lKM/2*xi*np.kron(sz,sz)
+        onsite=[np.diag([0,Dp_]),np.diag([Dp_,0]),np.diag([Dp_,0]),np.diag([0,Dp_])]  # AB then BA
+        pot=[-Ud/2,-Ud/6,Ud/6,Ud/2]; scale=[0,0,s3,1.0]
+        for n in range(N):
+            o=16*n
+            for l in range(4):
+                H[o+4*l:o+4*l+4,o+4*l:o+4*l+4]+=np.kron(onsite[l]+pot[l]*s0,s0)+scale[l]*soc
+        for n,m in enumerate(s.idx):
+            for t,sh in zip(T,shifts):
+                m2=(m[0]+sh[0],m[1]+sh[1])
+                if m2 in s.pos:
+                    n2=s.pos[m2]; blk=np.kron(t,s0)
+                    r,c=16*n2+8,16*n+4
+                    H[r:r+4,c:c+4]+=blk; H[c:c+4,r:r+4]+=blk.conj().T
+        s.H0=H
+    def H(s,k):
+        H=s.H0.copy(); xi=s.xi
+        for n,m in enumerate(s.idx):
+            q=s.K1+k+m[0]*s.G1+m[1]*s.G2; o=16*n
+            for pair,(Kl,sgn) in enumerate(((s.K1,1),(s.K2,-1))):
+                p=R(sgn*s.th/2)@(q-Kl); kp=xi*p[0]+1j*p[1]; km=np.conj(kp)
+                dirac=np.array([[0,-s.hv*km],[-s.hv*kp,0]])
+                g=np.array([[s.hv4*kp,g1],[s.hv3*km,s.hv4*kp]])
+                if s.flipBA and pair==1: g=-g
+                l0=2*pair
+                i=o+4*l0; j=i+4
+                H[i:i+4,i:i+4]+=np.kron(dirac,s0); H[j:j+4,j:j+4]+=np.kron(dirac,s0)
+                up_ = np.kron(g.conj().T,s0) if pair==0 else np.kron(g,s0)
+                H[i:i+4,j:j+4]+=up_; H[j:j+4,i:i+4]+=up_.conj().T
+        return H
+def solve(args):
+    m,k,lo,hi=args
+    e,v=np.linalg.eigh(m.H(k))
+    h=m.dim//2
+    return e[h+lo:h+hi+1].copy(), v[:,h+lo:h+hi].copy()
+
+def shift_state(m,v,di,dj):
+    # state at k+di*G1+dj*G2 obtained from the state at k
+    out=np.zeros_like(v)
+    for n,(i,j) in enumerate(m.idx):
+        src=(i+di,j+dj)
+        if src in m.pos: out[16*n:16*n+16]=v[16*m.pos[src]:16*m.pos[src]+16]
+    return out
+
+def chern(m,nk=18,lo=-4,hi=2,pool=None):
+    """Energies of bands [lo,hi) relative to neutrality and a dict of composite Chern numbers."""
+    ks=[(i/nk)*m.G1+(j/nk)*m.G2 for i in range(nk) for j in range(nk)]
+    res=pool.map(solve,[(m,k,lo,hi) for k in ks],chunksize=4)
+    E=np.array([r[0] for r in res]).reshape(nk,nk,-1)
+    V=[[res[i*nk+j][1] for j in range(nk)] for i in range(nk)]
+    def get(i,j):
+        v=V[i%nk][j%nk]; di,dj=i//nk,j//nk
+        return shift_state(m,v,di,dj) if (di or dj) else v
+    sign=np.sign(m.G1[0]*m.G2[1]-m.G1[1]*m.G2[0])
+    def C(b0,b1):
+        tot=0
+        for i in range(nk):
+            for j in range(nk):
+                c=[get(i,j),get(i+1,j),get(i+1,j+1),get(i,j+1)]
+                c=[x[:,b0-lo:b1-lo] for x in c]
+                P=1
+                for p in range(4):
+                    d=np.linalg.det(c[p].conj().T@c[(p+1)%4]); P*=d/abs(d)
+                tot+=np.angle(P)
+        return -sign*tot/(2*np.pi)
+    return E,C
+def gap(E,lo,b):   # minimum direct gap below band index b (relative to neutrality)
+    return float((E[:,:,b-lo]-E[:,:,b-lo-1]).min())
+
+# ===== run.py (per-spin Chern numbers; nk=24, change to 48 to check convergence) =====
+# Rashba and Kane-Mele off: s_z is conserved, each spin sector is a separate problem with a well-defined gap.
+from ctdbg import *
+def job(a):
+    m,k,keep=a; e,v=np.linalg.eigh(m.H(k)[np.ix_(keep,keep)]); h=len(keep)//2
+    full=np.zeros((m.dim,2),complex); full[keep]=v[:,h-2:h]; return e[h-3:h+1],full
+if __name__=='__main__':
+    with Pool(4) as pool:
+        for vf,D in ((1.0e6,0.5),(1.0e6,0.6),(0.87e6,0.5)):
+            for lI in (0,1.41,2.0):
+                nk=24; out=[]
+                for spin in (0,1):
+                    m=Model(vf=vf,D=D,lI=lI,lR=0,lKM=0,nshell=2.6); keep=np.arange(m.dim)[np.arange(m.dim)%2==spin]
+                    res=pool.map(job,[(m,(i/nk)*m.G1+(j/nk)*m.G2,keep) for i in range(nk) for j in range(nk)],chunksize=4)
+                    E=np.array([r[0] for r in res]); sign=np.sign(m.G1[0]*m.G2[1]-m.G1[1]*m.G2[0])
+                    def get(i,j):
+                        x=res[(i%nk)*nk+j%nk][1]; di,dj=i//nk,j//nk
+                        return shift_state(m,x,di,dj) if (di or dj) else x
+                    cs=[];mx=[]
+                    for col in (1,0):   # first, second valence band
+                        tot=0;big=0
+                        for i in range(nk):
+                            for j in range(nk):
+                                c=[get(i,j)[:,col],get(i+1,j)[:,col],get(i+1,j+1)[:,col],get(i,j+1)[:,col]];P=1
+                                for p in range(4):
+                                    d=np.vdot(c[p],c[(p+1)%4]); P*=d/abs(d)
+                                tot+=np.angle(P); big=max(big,abs(np.angle(P)))
+                        cs.append(int(round(float(-sign*tot/2/np.pi)))); mx.append(round(float(big),2))
+                    out.append(dict(C_v1=cs[0],C_v2=cs[1],min_gap_v1v2=round(float((E[:,2]-E[:,1]).min()),3),maxflux=mx))
+                print('vF',vf,'D',D,'lI',lI,out,flush=True)
+
+# ===== check.py (added in Phase 7): first valence pair as a whole, refined mesh around Gamma,
+# and the side carrying WSe2. Save next to ctdbg.py; run: python3 check.py (about 4 min per case) =====
+from ctdbg import *
+def mirror(m,lI,lR,lKM=0.01,xi=1):
+    soc=lI/2*xi*np.kron(s0,sz)+lR/2*(xi*np.kron(sx,sy)-np.kron(sy,sx))+lKM/2*xi*np.kron(sz,sz)
+    for n in range(m.N):
+        o=16*n
+        for l,f in ((3,-1),(2,-0.35),(0,1),(1,0.35)): m.H0[o+4*l:o+4*l+4,o+4*l:o+4*l+4]+=f*soc
+def axis(w,h,nc):
+    fine=np.arange(-w,w+h/2,h)%1.0
+    coarse=np.arange(nc)/nc
+    coarse=coarse[(coarse>w+h)&(coarse<1-w-h)]
+    return np.unique(np.round(np.concatenate([fine,coarse]),9))
+def ev(a):
+    m,k=a; e,v=np.linalg.eigh(m.H(k)); h=m.dim//2
+    return e[h-5:h+1], v[:,h-4:h]
+def run(pool,lI,lR=0.5,w=0.012,hh=0.0002,nc=24,D=0.5,vf=1.0e6,mir=False):
+    m=Model(D=D,lI=lI,lR=lR,nshell=2.6,vf=vf)
+    if mir: mirror(m,lI,lR)
+    u=axis(w,hh,nc); n=len(u)
+    ks=[(m,a*m.G1+b*m.G2) for a in u for b in u]
+    res=pool.map(ev,ks,chunksize=16)
+    sign=np.sign(m.G1[0]*m.G2[1]-m.G1[1]*m.G2[0])
+    def get(i,j):
+        x=res[(i%n)*n+j%n][1]; di,dj=i//n,j//n
+        return shift_state(m,x,di,dj) if (di or dj) else x
+    out={}
+    cols={'pair1':slice(2,4),'top':slice(3,4),'second':slice(2,3)}
+    for name,s in cols.items():
+        tot=0;big=0
+        for i in range(n):
+            for j in range(n):
+                c=[get(i,j)[:,s],get(i+1,j)[:,s],get(i+1,j+1)[:,s],get(i,j+1)[:,s]];P=1
+                for p in range(4):
+                    d=np.linalg.det(c[p].conj().T@c[(p+1)%4]); P*=d/abs(d)
+                tot+=np.angle(P); big=max(big,abs(np.angle(P)))
+        out[name]=(round(float(-sign*tot/2/np.pi),3),round(float(big),2))
+    E=np.array([r[0] for r in res])
+    print('AB-side' if mir else 'BA-side','lI',lI,'lR',lR,'D',D,'vF',vf,'pts',n,'(C,max plaquette phase)',out,'min gap pair1-pair2 on mesh %.4f'%(E[:,3]-E[:,2]).min(),flush=True)
+if __name__=='__main__':
+    with Pool(4) as pool:
+        for mir in (True,False):          # True: WSe2 on the AB bilayer
+            for D in (0.5,0.6):
+                for lI in (0,1.41,2.0): run(pool,lI,D=D,mir=mir,w=0.012,hh=0.0002)
+        for vf in (0.87e6,0.798e6):
+            for lI in (0,1.41,2.0): run(pool,lI,vf=vf)
+        run(pool,0,lR=0)                  # no SOC

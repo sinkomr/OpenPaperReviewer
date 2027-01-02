@@ -1,0 +1,561 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "the device consists of a 100 µm-radius Cr-doped (Bi, Sb)2 Te3 EMP resonator coupled to three lumped-element LC resonators, one at each port.",
+      "location": "Sec. II, p. 2; Fig. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The description agrees with Fig. 1, Supplementary I and the cited device paper."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The EMP resonance frequency depends on the chiral edge-mode dispersion and can be written as19",
+      "location": "Sec. II, p. 2, Eq. (1)",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The formula is standard but Ref. 19 does not contain it."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The measured microwave response reveals strong power-dependent nonreciprocity across 0.4–0.8 GHz, with the transmission contrast exceeding 50 dB near 642.3 MHz.",
+      "location": "Sec. III, p. 3; Fig. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 2 shows a contrast above 50 dB near the stated frequency."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Interference between the EMP and parasitic capacitive transmission pathways consequently gives rise to strongly nonreciprocal amplitude responses.",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Established for this architecture in the cited device paper."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The fit yields g f = 39.66 ± 1.18 MHz.",
+      "location": "Sec. III, p. 3; Fig. 3; Supp. II",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2(d)–(f), 3",
+        "C-001"
+      ],
+      "summary": "The number describes the motion of nonreciprocity features, not demonstrably a mode coupling."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the system reaches the strong LC-EMP coupling regime, implying a strong coupling between the microwave photon and the edge magnetoplasmons.",
+      "location": "Supp. II, p. 8; Table I; also Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3",
+        "paper: Supp. II",
+        "C-001"
+      ],
+      "summary": "Arithmetic holds, but the linewidths are unsourced and the splitting is read from a contrast map."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "We observed that the LC–EMP coupling strength decreases with increasing temperature.",
+      "location": "Supp. III, p. 9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supp. III, Figs. 3, S1, S2"
+      ],
+      "summary": "Three unrepeated fits; the 50 to 58 mK drop is large and unexplained."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "as one directional effective coupling approaches zero while the reverse coupling remains finite, the complex eigenvalues and corresponding eigenvectors coalesce",
+      "location": "Sec. III, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. S1, Table I"
+      ],
+      "summary": "One coupling going to zero does not coalesce modes whose complex frequencies differ."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Near 642.3 MHz, |S32| exhibits a pronounced suppression and a correspondingly strong nonreciprocal response, indicating operation in the regime where the directional coupling is strongly modified and the system approaches the EP.",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. III, Fig. 3, Eq. 2, Supp. II and Table I",
+        "C-003"
+      ],
+      "summary": "The paper's own fit keeps the two modes 79 MHz or more apart; only a transmission minimum is shown."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the response at 551.5 MHz provides a reference farther from the EP.",
+      "location": "Sec. III, p. 3; Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4, 5"
+      ],
+      "summary": "Both probe frequencies belong to one operating point and differ mainly in notch depth."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "microwave irradiation substantially modifies the EMP transmission at several pump frequencies",
+      "location": "Abstract; Sec. IV; Figs. 4, S3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Large, power-ordered changes are plainly visible."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the transmission remains nearly unchanged at selected frequencies, including 4 and 7 GHz.",
+      "location": "Abstract; Sec. IV; Sec. V",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4(d), 4(g), 5, S3(b), S3(e)"
+      ],
+      "summary": "Nearly unchanged as stated; the 7 GHz notch moves slightly in amplitude at the highest powers."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The pump frequency is varied from 1 to 9 GHz over a broad range of pump powers",
+      "location": "Sec. IV, p. 4; Fig. 1; Supp. IV (to 10 GHz)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The data are labelled across the stated range."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The sample temperature is maintained at a constant value while the pump power is swept.",
+      "location": "Sec. IV, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV, Sec. II, Supp. I"
+      ],
+      "summary": "Asserted with no temperature reading for the pump–probe runs."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the spectra remain relatively unchanged at low pump powers and begin to evolve more strongly as the pump power is increased, with the most prominent changes occurring approximately above −50 to −40 dBm.",
+      "location": "Sec. IV, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Prominent changes do lie above the stated powers."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "at 9 GHz the transmission near 642.3 MHz changes by approximately 30 dB between the low- and high-power limits.",
+      "location": "Sec. IV, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Agrees with Fig. 5 within its scatter."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "At 6 GHz, an even deeper suppression develops near 642.3 MHz at intermediate pump powers, demonstrating that the response can also be nonmonotonic with pump power.",
+      "location": "Sec. IV, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in Figs. 4(f) and 5 and consistent with other settings."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "a pronounced power-dependent modification reappears at 4.5 GHz.",
+      "location": "Supp. IV, p. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3(c)"
+      ],
+      "summary": "The 4.5 GHz change is modest, not pronounced."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "A continuous-wave pump generated by the vector signal generator (Keysight N5182B MXG) is applied to Port 1 (P1).",
+      "location": "Fig. 1 caption, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-010"
+      ],
+      "summary": "The named model's range appears not to cover the higher pump settings; unverified."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the data demonstrate a highly frequency-selective interaction between the applied microwave field and the EMP system.",
+      "location": "Sec. IV, p. 4–5; Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 4, 5, S3",
+        "C-002"
+      ],
+      "summary": "Selectivity in the set power is shown; selectivity of the device is not separated from the pump line."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "This behavior is qualitatively distinct from the microwave-induced breakdown of QAH transport reported in Ref.18.",
+      "location": "Sec. IV, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. IV",
+        "C-002"
+      ],
+      "summary": "An uncalibrated frequency axis is compared with a calibrated one."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The observed perturbation therefore cannot be described by a simple frequency-monotonic heating picture alone.",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 5, S3",
+        "C-002"
+      ],
+      "summary": "Heating is not excluded without delivered power."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the response is governed by the frequency-dependent coupling of the applied microwave field to the QAH device and its electromagnetic environment.",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "True in the broad sense that includes the pump path."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Possible contributions include frequency-dependent microwave absorption, coupling to localized charge degrees of freedom, and the impedance of the coupled EMP–resonator structure.24",
+      "location": "Sec. IV, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "Ref. 24 does not address this mechanism."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "EMP transport can remain remarkably robust against microwave irradiation at selected drive frequencies while exhibiting a strong response at neighboring frequencies.",
+      "location": "Sec. IV, p. 5; Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "C-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 4, 5, S3"
+      ],
+      "summary": "Insensitivity to a setting is shown, robustness of the transport is not."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "At low pump powers, the transmission at both probe frequencies is nearly independent of the applied microwave perturbation.",
+      "location": "Sec. IV, p. 5; Fig. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "No systematic low-power dependence, though 642.3 MHz is noisy."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Using this measure, the variation in |S32| near 642.3 MHz is approximately twice as large as that observed at 551.5 MHz.",
+      "location": "Abstract; Sec. IV, p. 5; Sec. V; Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5, Sec. IV"
+      ],
+      "summary": "About twice in dB, as stated; the linear change is about half."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The larger dB excursion near 642.3 MHz indicates an enhanced susceptibility of the microwave scattering response to the applied perturbation in the vicinity of the EP.",
+      "location": "Sec. IV, p. 5; Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Figs. 3, 4, 5",
+        "C-003"
+      ],
+      "summary": "No exceptional point is shown, and the larger dB change reflects the deeper notch."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "establishing an improvement in noise-limited sensing precision would additionally require a quantitative analysis of the signal-to-noise ratio and measurement noise.",
+      "location": "Sec. IV, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "An accurate statement of a limit."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "demonstrate the potential of topological circulators as a promising platform for enhanced microwave spectroscopy and sensing.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 4, 5",
+        "C-003"
+      ],
+      "summary": "A response exists; no enhancement over anything is shown."
+    }
+  ]
+}

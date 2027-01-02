@@ -1,0 +1,687 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "a spectroscopy study on thin films of BST showed signatures of a hybridization gap at 77 Kelvin [19], yet, a conclusive low temperature transport study of hybridized 3D TIs remains missing",
+      "location": "§I, p.1-2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "[19] also reported transport evidence of a BST surface gap; earlier thin-film transport studies are not mentioned."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "one can interpolate [22, 23] the material parameters of Bi2 Te3 and Sb2 Te3 and compute the hybridization gap as a function of thickness for a range of stoichiometries",
+      "location": "§II, p.2, Fig. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-007",
+        "paper: Fig. 1"
+      ],
+      "summary": "Interpolation rule and parameters are not given; [23] is a method precedent for a different alloy."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "we expect an insulating phase for BST film thicknesses between 5-7 nm, and a nontrivial QSH phase between 3-5 and 8-10 nm",
+      "location": "§II, p.2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 1"
+      ],
+      "summary": "Matches the signs of the plotted x = 0.72 curve; the paper itself calls the model crude."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "a thickness of 6 nm, the thinnest achievable closed layer using our MBE system, where hybridization effects are most prominent",
+      "location": "§III, p.2, Fig. 2a",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a and caption",
+        "paper: §III text"
+      ],
+      "summary": "The AFM image and caption show holes reaching the substrate, and heights spread over about 5 to 8.5 nm."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "This indicates that a carrier inversion has taken place when moving the gate voltage between these two extremes",
+      "location": "§IV, p.3, Fig. 3 inset",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 inset"
+      ],
+      "summary": "Hall slopes have opposite signs at -10 V and +10 V."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the Hall resistances of these curves correspond to carrier densities nh = 3.8×1012 cm−2 and ne = 2.6×1012 cm−2 respectively",
+      "location": "§IV, p.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3 inset"
+      ],
+      "summary": "Recomputes from the plot within reading error; the single-carrier assumption is stated."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the (almost) flat Hall resistance found for VTG = 2 V, which we interpret as the chemical potential coinciding with the CNP, i.e. the DP",
+      "location": "§IV, p.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Flat Hall trace at 2 V supports neutrality near there for this device."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the carrier densities correspond to an energy window between -150 meV and 125 meV, which falls within the typical band gap in BST [22]",
+      "location": "§IV, p.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: §IV"
+      ],
+      "summary": "Reproduces if the density is split equally over two Dirac surfaces, an assumption not stated."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "an insulating gap opens around the Dirac point, as the conductivity is reduced to a value smaller than a permille of e2 /h",
+      "location": "§V, p.3, Fig. 4a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 4a, 4b, S3a-b"
+      ],
+      "summary": "Maps from several devices show current at the noise floor at low bias near a gate-tunable point."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The enhanced conductivity could be due to the enhanced density of states of a superconductor just above the gap edge",
+      "location": "§V, p.3; Fig. 4a",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a, 4b"
+      ],
+      "summary": "Peaks sit at millivolt bias, far above plausible superconducting gaps, and no test is offered."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "In the gapped region, we observe that Vxx equals Vbias : the bias voltage drops entirely over the (top-gated) region between the voltage probes as visible in Fig. 5",
+      "location": "§V, p.4, Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5 inset",
+        "paper: Fig. 4b",
+        "paper: Fig. S3a"
+      ],
+      "summary": "True close to zero bias only; at larger bias still inside the mapped gap, part of the voltage drops elsewhere."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the insulating character stems from the ultrathin film itself, and not from an interface/contact effect",
+      "location": "§V, p.4; §VII",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4b, Fig. S3, §III"
+      ],
+      "summary": "The gate dependence in generation 2 devices, where only the central channel is gated, places the insulating state in the film."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "a slight reduction in conductivity is observed for similar gate voltages where a gap was found in the 6 nm films. Although the reduction in conductivity is more pronounced for low bias voltages, the strong insulating behavior is absent",
+      "location": "§V, p.4, Fig. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "The device keeps about 0.5 e^2/h at zero bias and 100 mK."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "measure an insulating phase around the Dirac point for low bias and at sub-Kelvin temperatures only in samples fabricated from the 6 nm films",
+      "location": "Abstract; §VII",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: Fig. 7a",
+        "paper: §VII"
+      ],
+      "summary": "The comparison is one 9 nm device of very different size and biasing, and not every 6 nm device shown keeps a non-superconducting insulating state."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "This insulating phase is measured consistently in various devices fabricated from a BST film of thickness 6 nm, using either Ti/Pd or Au contacts",
+      "location": "§VII, p.6",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 7a and caption",
+        "paper: Fig. S4c",
+        "paper: §VII"
+      ],
+      "summary": "Several devices show it, but the Fig. 7a device does not once superconductivity is suppressed, and device yield is not reported."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "The gap size is found to be the largest close to the intrinsic position of the chemical potential, which is tuned by controlling the Bi:Sb ratio",
+      "location": "§VII, p.6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a, 4b, S3",
+        "paper: §III"
+      ],
+      "summary": "The maximum is near, not at, zero gate, and only one Bi:Sb ratio was studied."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We attribute this low-field behavior to a suppression of a superconducting gap",
+      "location": "§VI, p.5, Fig. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7a-c"
+      ],
+      "summary": "The feature has a sub-tesla scale in Ti/Pd devices and is absent in the Au device."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "For increasing magnetic field, the gap increases over the entire range between 0 and 8 T",
+      "location": "Fig. 7 caption (c); §VI",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 7b, 7c, 8"
+      ],
+      "summary": "Visible directly in two maps and in Fig. 8."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The opening of a band gap with increased magnetic field is in line with earlier measurements and theory on similar Bi-based compounds [39]",
+      "location": "§VI, p.5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "[39] infers a field-induced surface gap in a different compound from capacitive coupling, with a different field dependence."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the measured gap is predicted to scale linearly with B by a factor of gµB , whereas the data in Fig. 7(b) and (c) suggest a nonlinear dependence",
+      "location": "§VI, p.5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 7b, 7c",
+        "paper: §VI",
+        "paper: Fig. S4"
+      ],
+      "summary": "The plotted threshold voltage is not an energy, so its field dependence cannot test a gµB B law."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "By performing temperature-dependent measurements we find that the gap closes at T ≈ 3 K [42], which would imply Egap ≈ 0.26 meV",
+      "location": "§VI, p.5; Fig. S4b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. S4b",
+        "paper: Fig. 1",
+        "paper: SM §3",
+        "C-004"
+      ],
+      "summary": "A disappearance temperature of a threshold voltage does not measure a band gap, and the value is about 300 times below the predicted gap."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "we do not observe a crossover between an insulating state and a chiral state with quantized conductance as predicted by some models [40]",
+      "location": "§VI, p.5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 7, 8",
+        "C-009"
+      ],
+      "summary": "No quantized state is seen up to 8 T; the cited model is for magnetically doped films."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the voltage required to cross the gap scales with device length",
+      "location": "SM §3, p.5; Fig. S3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. S3a-b",
+        "paper: Fig. 4a, 4b"
+      ],
+      "summary": "Consistent for two devices of one film; other devices do not follow a length law."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the temperature dependence of the gap is independent of geometry",
+      "location": "SM §3, p.5; Fig. S4b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. S4b"
+      ],
+      "summary": "The two normalized curves agree to about 2 K and separate above 3 K."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "comparing the threshold voltage gradient (electric field) to the temperature at which the insulating regime vanishes, since both quantities are proportional to the gap size",
+      "location": "SM §3, p.6; Fig. S4c",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. S4c"
+      ],
+      "summary": "In the plotted data the field changes by about 100 while the temperature changes by about 12, so the two are not proportional."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "This general trend shows that a similar mechanism underlies the insulating behavior in different films. We attribute this to a reproducible hybridization gap in ultrathin BST",
+      "location": "SM §3, p.6",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. S4c",
+        "paper: §III"
+      ],
+      "summary": "A correlation spanning two decades shows a common trend, not a reproducible gap or its origin; one plotted temperature lies below the stated measurement range."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the hybridization gap cannot be directly obtained by only studying the bias voltage at which a gap is closed",
+      "location": "SM §3, p.5; §VI",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. S3, S4b",
+        "C-005"
+      ],
+      "summary": "The length dependence shows the threshold is not an energy gap."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "the gap size is much smaller than the theoretically predicted gap, which can be attributed to the presence of charge puddles [35], however, for other samples the measured gap is much larger than expected",
+      "location": "§VII, p.6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05"
+      ],
+      "basis": [
+        "paper: §VI, §VII, SM §3"
+      ],
+      "summary": "No gap energy is extracted for any device, and the paper says the threshold voltage is not one."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Observation of the surface hybridization gap in the electrical transport properties of the ultrathin topological insulator",
+      "location": "Title",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 2a, Fig. 6, Fig. 7a, Fig. S4, §V-VI",
+        "C-002",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "An insulating state is shown; that it is the surface hybridization gap is not."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "which indicates the presence of a hybridization gap",
+      "location": "Abstract; §VII",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "C-06"
+      ],
+      "basis": [
+        "paper: §V, §VII, Fig. 2a, Fig. 6, Fig. S4",
+        "C-002",
+        "C-005"
+      ],
+      "summary": "Excluding contacts and comparing with one 9 nm device does not single out hybridization."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "the absence of a quantized conductance in the 9 nm film contradicts with this model, which predicts a nontrivial QSH phase for this thickness",
+      "location": "§V, p.4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 6, §V"
+      ],
+      "summary": "A single 6 µm, current-biased Hall bar is not a test for helical edge transport."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The effect of a perpendicular magnetic field on the hybridization gap is studied but remains partially unresolved",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 7, 8, §VI"
+      ],
+      "summary": "Device-to-device differences in field response are shown and no explanation is claimed."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Since the observed insulating phase for the studied film thickness and stoichiometry aligns with theoretical predictions, this study represents a significant step toward engineering quantum spin Hall devices",
+      "location": "§I, p.1; cf. Abstract, last sentence",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "F-02"
+      ],
+      "depends_on": [
+        "F-02",
+        "A-03"
+      ],
+      "basis": [
+        "paper: §I, Fig. 1, §VI"
+      ],
+      "summary": "It rests on the unestablished mechanism, and agreement with a crude model is only qualitative."
+    }
+  ]
+}

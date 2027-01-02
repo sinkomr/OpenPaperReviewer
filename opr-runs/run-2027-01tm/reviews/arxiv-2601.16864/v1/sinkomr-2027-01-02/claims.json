@@ -1,0 +1,803 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Standard models predict that e-e scattering should not contribute to resistivity in systems with parabolic bands lacking Umklapp processes",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Pal et al. state the T² term is absent for quadratic spectra without Umklapp."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "non-Galilean-invariant systems are expected to exhibit the characteristic T 2 dependence due to e-e collisions [1, 2]",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Ref. [1] says T² is not guaranteed: it depends on Fermi-surface topology and shape."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "any scattering mechanism, including e-e collisions, must produce vanishing magnetoresistance [3]",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I",
+        "paper: Eq. (4)"
+      ],
+      "summary": "True for one isotropic band; false as a universal statement, as the paper itself shows next."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "electron-electron interactions do not generate magnetoresistance for isotropic spectra and suppress the usual T 2 scaling of magnetoconductivity for isotropic or convex 2D Fermi surfaces",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "Matches the abstract and body of Ref. [20]."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "hybrid band structure combines a single-valley Dirac cone near the zero-energy state with additional hole valleys having minima at finite wave vectors [21–24]",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "paper: Fig. 1c"
+      ],
+      "summary": "Consistent with Ref. [21] and Fig. 1c."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "This limited variation is due to the high density of heavy-hole states, which exceeds that of the Dirac holes by more than an order of magnitude.",
+      "location": "Sec. IV, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Eqs. (11)–(13)",
+        "C-005"
+      ],
+      "summary": "mh v²/ε ≈ 28 from the stated parameters."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the asymmetry stems from chemical potential pinning in the broadened heavy-hole band tails",
+      "location": "Sec. II, p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 1d",
+        "C-005"
+      ],
+      "summary": "Fig. 1d shows the asymmetry; pinning follows from the large heavy-hole density of states."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The measurement approach employed low-frequency AC excitation (1-10 nA, 1-27 Hz) to minimize noise, with four-probe configurations",
+      "location": "Sec. III, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "paper: Figs. 2a, 4a"
+      ],
+      "summary": "The deposit states 100 nA, and only that value reproduces the plotted resistivities."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "at a fixed gate voltage Vg − VCNP = 3.4 V, corresponding to a total carrier density P = 3.2×1011 cm−2",
+      "location": "Sec. IV, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d",
+        "paper: Sec. III"
+      ],
+      "summary": "Magnitude is right; for hole transport the sign must be negative."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "A pronounced positive magnetoresistance exceeding 100% emerges on the hole side of the gate voltage sweep.",
+      "location": "Sec. IV, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 4a",
+        "C-006"
+      ],
+      "summary": "Above 100% only below about 16 K; 12–17% at 50 K."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "This magnetoresistance decreases slightly with increasing temperature",
+      "location": "Sec. IV, p. 3–4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2a",
+        "C-006"
+      ],
+      "summary": "It decreases, but the ratio falls about eightfold and the absolute change by about 30%."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "we first subtract the zero-field resistivity from each curve, and then compute the magnetoresistivity at T = 10 K and that at other temperatures",
+      "location": "Sec. IV, p. 4; Fig. 3a",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 2a, 3a",
+        "C-006"
+      ],
+      "summary": "Fig. 3a shows Δρ rising with T, opposite to Fig. 2a and the deposit; its unit should be Ω."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the measured Hall coefficient, RH = ρxy /B, is nearly an order of magnitude larger than the single-carrier value 1/P e",
+      "location": "Sec. IV, p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2b",
+        "C-006"
+      ],
+      "summary": "The ratio is about 3.5 at 0.35 T and at most about 5 at low field."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the temperature dependence of the Hall resistivity is nonmonotonic, in contrast to the magnetoresistivity",
+      "location": "Sec. IV, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b",
+        "C-006"
+      ],
+      "summary": "Sample A rises to about 32 K and falls again."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "This distinction arises because the Hall resistivity is much more sensitive to the carrier density than to the scattering mechanisms.",
+      "location": "Sec. IV, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "No sensitivity calculation or comparison is shown."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The strong deviation from single-carrier transport highlights the need for a two-subband model to capture the magnetotransport behavior",
+      "location": "Sec. IV, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-006"
+      ],
+      "summary": "Curved ρxy, large MR and R_H ≠ 1/Pe require at least two carrier types."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The magnetoresistance and Hall effect exhibit similar behavior, confirming the robustness of the observed transport characteristics across different samples",
+      "location": "Sec. IV, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "C-006"
+      ],
+      "summary": "Sample B shows the same magnitude of MR, Hall ratio and temperature trend."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the zero-field resistivity exhibits a strong T 2 dependence",
+      "location": "Sec. IV, p. 4; Fig. 3b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2a, 3b",
+        "C-006"
+      ],
+      "summary": "Fits of ρi + cTⁿ give n ≈ 2.2 (2.0–2.5 over sub-ranges)."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Both quantities, ∆ρ(B = 0) and ∆ρ(B = 0.35 T), exhibit a clear T 2 dependence, which is a hallmark of interaction-driven transport.",
+      "location": "Sec. IV, p. 4; Fig. 3b",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Sec. IV, Fig. 3",
+        "C-006"
+      ],
+      "summary": "True for the zero-field part; the field-dependent part changes with T but no exponent of 2 is fixed."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "In this regime, the resistivity exhibits a temperature dependence following a power law, ρ(T) ∼ T α with α ≈ 3.",
+      "location": "Sec. IV, p. 2–3",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "C-007"
+      ],
+      "summary": "Ref. [21] reports α ≈ 3; Ref. [30] is about 4.2 K channel networks; this paper sees n ≈ 2."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "In Ref. [30], it was demonstrated that at higher temperatures, interaction-induced resistivity exceeds impurity-limited resistivity by a factor of 5–6.",
+      "location": "Sec. IV, p. 3",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "C-007"
+      ],
+      "summary": "The statement is in Ref. [21], not in the preprint of Ref. [30]."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "it is reasonable to attribute the low-temperature magnetoresistance to the interplay between Dirac and heavy-hole subbands, governed by both interband and intraband scattering mechanisms",
+      "location": "Sec. IV, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-006"
+      ],
+      "summary": "Two carrier types are needed; interband scattering is not shown to be needed."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "In this framework, the magnetoresistivity exhibits a characteristic magnetic field dependence, with a parabolic behavior at low fields",
+      "location": "Sec. V, p. 5; Eqs. 4, 7–10",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (4), (7)–(10)"
+      ],
+      "summary": "The two-conductor expressions are algebraically correct."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The effective densities α2 and β 2 are obtained from the following equations",
+      "location": "Sec. V, p. 5; Eqs. 3, 5, 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (3), (5), (6)"
+      ],
+      "summary": "As printed, heavy holes drop out of the conductivity when interband scattering vanishes."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "we impose strong backscattering in the intervalley parameters, assuming",
+      "location": "Sec. V, p. 6; Eq. 13",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (2), (13), Fig. 5a"
+      ],
+      "summary": "Fig. 5a has |K4| ≪ |K3|, so 0.04 is K4/K3, not K3/K4."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "effectively increasing the diagonal elements and reducing the off-diagonal coupling for the Dirac-heavy hole transitions, leading to a suppression of coherent backscattering",
+      "location": "Sec. V, p. 6; Eq. 14",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (14), Fig. 5a"
+      ],
+      "summary": "The off-diagonal K3 is negative and grows in magnitude from about 0.3 to 7."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "We find excellent agreement with the theoretical model of Ref. [4], as modified here for hybrid band systems, across a broad range of magnetic fields and temperatures.",
+      "location": "Sec. V, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4"
+      ],
+      "summary": "Curves look similar by eye; no residuals, and three parameters are refitted at each temperature."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "comparison with a simplified two-subband model [3], which does not account for intravalley scattering, fails to reproduce our results for any choice of adjustable parameters",
+      "location": "Sec. V, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 4",
+        "C-006"
+      ],
+      "summary": "The failing model is neither defined nor shown, and a plain independent two-carrier fit describes the deposited curves to about 0.4–6% rms."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "K1 and K3 exhibit a noticeable temperature dependence, whereas K2 and K4 remain nearly independent of temperature",
+      "location": "Sec. V, p. 6; Fig. 5a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-03"
+      ],
+      "basis": [
+        "paper: Eq. (13), Fig. 5a"
+      ],
+      "summary": "K4 was tied to 0.04 K3, so it varies in the same proportion as K3."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "all dependencies converge to a unique T 2 behavior, indicating a universal mechanism governing the scattering-rate relaxations",
+      "location": "Sec. V, p. 6; Fig. 5b",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-07"
+      ],
+      "basis": [
+        "paper: Fig. 5a, 5b"
+      ],
+      "summary": "The fitted rates do follow about T², but Fig. 5b is mislabelled, no exponent is fitted, and a universal mechanism is not established."
+    },
+    {
+      "id": "F-09",
+      "group": "F",
+      "text": "These rates are expected to exhibit a quadratic temperature dependence, such as 1/τdh ∝ T 2 , consistent with the observed ∆Ki ∝ T 2 behavior in Fig. 5(b)",
+      "location": "Sec. V, p. 6; Eq. 15",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-08"
+      ],
+      "basis": [
+        "paper: Secs. IV, V",
+        "C-005"
+      ],
+      "summary": "Eq. (15) holds for degenerate gases; by the paper the heavy holes are largely non-degenerate here."
+    },
+    {
+      "id": "F-10",
+      "group": "F",
+      "text": "interactions between holes conserve the over-all momentum density md Pd τdh = mh Ph τhd . It follows from this equation that τdh ≫ τhd",
+      "location": "Sec. V, p. 7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. V",
+        "C-005"
+      ],
+      "summary": "The relation is inverted: md Pd/τdh = mh Ph/τhd, so τdh ≪ τhd."
+    },
+    {
+      "id": "F-11",
+      "group": "F",
+      "text": "renormalize the effective interaction by a factor of order unity (typically ∼ 2–3), consistent with the fitted value A ≃ 2.8",
+      "location": "Sec. V, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-09"
+      ],
+      "basis": [
+        "paper: Eqs. (11), (15), Sec. V"
+      ],
+      "summary": "vF is not given, and the screening vector used is at least a factor 2 below the paper’s own density of states."
+    },
+    {
+      "id": "F-12",
+      "group": "F",
+      "text": "We also directly calculated this difference ∆ρ(T) = ∆ρ(B = 0.35 T) − ∆ρ(B = 0.35 T, T = 10 K) using Eqs. 1–13. The results, shown in Fig. 3(b), demonstrate good agreement",
+      "location": "Sec. V, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The curves use rates fitted to the same data at each temperature, so agreement is not a prediction."
+    },
+    {
+      "id": "F-13",
+      "group": "F",
+      "text": "Since λ1 ≈ αT 2 , we find a/c ∝ T 2 .",
+      "location": "Sec. V, p. 7; Eqs. 16, 17",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02",
+        "F-10"
+      ],
+      "basis": [
+        "paper: Eqs. (8), (9), (17), Figs. 2a, 5a",
+        "C-006"
+      ],
+      "summary": "With the stated masses and fitted rates the limit behind a/c ∝ T² does not apply; a/c falls with T, as the measured ratio does."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "we observe significant corrections to both the magnetoresistivity and the Hall effect",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4",
+        "C-006"
+      ],
+      "summary": "Both depart strongly from single-band behaviour."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "The high-temperature transport coefficients are in good agreement with the theoretical model describing transport in massive–massless fermion mixtures governed by a frictional mechanism and intervalley scattering.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-05",
+        "F-02",
+        "F-09"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4, 5",
+        "paper: Eqs. (5), (6)"
+      ],
+      "summary": "The data can be described by a two-band form with fitted rates; agreement with frictional theory is not tested."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "Our findings provide strong experimental validation for this theoretical framework",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "G-02",
+        "F-06"
+      ],
+      "basis": [
+        "paper: Sec. V",
+        "C-006"
+      ],
+      "summary": "A flexible fit with no shown failing alternative, and wrong printed expressions, cannot validate."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "demonstrating that collisions between particles with different dispersions are a key mechanism governing magnetotransport in hybrid-band semimetals",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "G-02"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3",
+        "C-005"
+      ],
+      "summary": "The T² rise of resistance points to interaction scattering; the field effects themselves need only two carrier types."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "The datasets generated and analysed during the current study are available in Zenodo repository.",
+      "location": "Sec. VII, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "Raw R(B,T) for both samples is there; sample A stops at 0.29 T and no fit parameters or code are included."
+    }
+  ]
+}
