@@ -1,0 +1,737 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "High-quality single crystals of PtSe2 and PtTe2 were grown using the chemical vapor transport (CVT) method",
+      "location": "Sec. II, p.1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, Fig. 5",
+        "C-002",
+        "C-001",
+        "C-005",
+        "C-019"
+      ],
+      "summary": "\"High quality\" is not quantified; no diffraction or composition data, and the residual resistance ratios read from Fig. 5 (about 13 and 20) do not by themselves show it."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "both compounds exhibit metallic behavior and that the resistivity of PtTe2 is lower than that of PtSe2",
+      "location": "Appendix B, p.5, Fig. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Fig. 5 shows metallic behaviour and lower resistivity for PtTe2 at all temperatures."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Bulk PtSe2 and PtTe2 show metallic resistivity, which is substantially lower in PtTe2 than in PtSe2 [5].",
+      "location": "Introduction, p.1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The cited work shows both metals with PtTe2 far less resistive (preprint version)."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "At low temperature, the Drude spectral weight of PtTe2 is an order of magnitude larger than that of PtSe2.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1, 6"
+      ],
+      "summary": "SW 2.0e6 vs 2.0e7 recomputes from the quoted plasma frequencies, and the low-frequency conductivity of PtTe2 is visibly far larger."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "At 10 K, the plasma frequency ωp of the Drude term amounts to 8758 cm−1 in PtSe2 and 27 632 cm−1 in PtTe2",
+      "location": "Sec. III, p.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c,f, Fig. 6"
+      ],
+      "summary": "Values are internally consistent with the quoted spectral weights and the plotted Drude curves; no uncertainties."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The zero crossing of ε1(ω) corresponds to the screened plasma frequency ωpscr, which is 1764 cm−1 (0.22 eV) in PtSe2 and 4148 cm−1 (0.51 eV) in PtTe2 at 10 K.",
+      "location": "Sec. III, p.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1, 4"
+      ],
+      "summary": "Zero crossings agree with the loss-function maxima and the plotted curves."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "At 10 K, this relation yields ε∞ ≈ 25 in PtSe2 and 44 in PtTe2.",
+      "location": "Sec. III, p.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: p.3"
+      ],
+      "summary": "(8758/1764)^2 = 24.7 and (27632/4148)^2 = 44.4."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The lower resistivity of PtTe2 (Appendix B) is therefore due to its tenfold larger spectral weight.",
+      "location": "Sec. III, p.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "A-02"
+      ],
+      "basis": [
+        "paper: Figs. 5, 6",
+        "C-005",
+        "C-002"
+      ],
+      "summary": "The larger weight outweighs the larger scattering rate, but the Drude fits miss the measured dc resistivity by factors of about 1.6 to 4.7 (higher than dc at 10 K, lower at 300 K)."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The screened plasma frequency varies by about 2% between 10 and 300 K.",
+      "location": "Sec. III, p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1a,d"
+      ],
+      "summary": "Crossings in Fig. 1 move by at most about 3%."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "At all temperatures, the spectral weight of PtTe2 is seven to ten times larger than that of PtSe2, whereas the scattering rates differ by less than a factor of 2.",
+      "location": "Appendix C, p.5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Fig. 6 gives weight ratios 7 to 10 and scattering-rate ratios 1.5 to 1.9."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "the scattering rate approximately doubles between 10 and 300 K, from 169 to 330 cm−1 in PtSe2 and from 245 to 536 cm−1 in PtTe2",
+      "location": "Appendix C, p.5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "Ratios 1.95 and 2.19 as fit parameters."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "In PtTe2, the peak maximum is about a factor of 8 lower, and the peak is much broader because of interband damping.",
+      "location": "Appendix A, p.5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "10 K maxima 0.33 and 0.040; interband conductivity dominates at the PtTe2 plasma frequency."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "PtTe2 also shows a broad mid-infrared absorption continuum, whereas the absorption of PtSe2 remains weak.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b,e",
+        "paper: Fig. 2a,d"
+      ],
+      "summary": "The contrast is visible in the measured spectra without any fit."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "this peak is centered at 1273 cm−1 in PtSe2 and at 1131 cm−1 in PtTe2 [insets of Figs. 1(c) and 1(f)]",
+      "location": "Sec. III, p.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c,f"
+      ],
+      "summary": "The bump is visible in the raw 10 K spectra; centres come from the fit, without uncertainties."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This low-energy peak is clearly resolved only at low temperatures [insets of Figs. 1(b) and 1(e)], because the increasing scattering rate enhances the Drude contribution at the peak frequency upon warming.",
+      "location": "Sec. III, p.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-08"
+      ],
+      "basis": [
+        "paper: Figs. 1, 6"
+      ],
+      "summary": "Rising Drude background with γ hides a weak peak; thermal broadening of the peak itself may add."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "In PtSe2, σ1(ω) remains low between the low-energy peak and a strong absorption band centered at 12 131 cm−1 (1.50 eV).",
+      "location": "Sec. III, p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "Measured spectrum is low up to about 7000 cm^-1 and rises to a peak near 12000."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "In the fit, this mid-infrared continuum is described by an additional broad oscillator centered at 2085 cm−1.",
+      "location": "Sec. III, p.3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 1f"
+      ],
+      "summary": "The oscillator is visible in Fig. 1f; the Lorentzian decomposition is not unique and its parameters are not tabulated."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "A mid-infrared absorption in a similar spectral range, centered near 2500 cm−1, was also reported for PtTe2 films [31].",
+      "location": "Sec. III, p.3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006"
+      ],
+      "summary": "The full text of the cited film study could not be opened, and its abstract does not give the number."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The calculations reproduce the low-energy peak, the low conductivity of PtSe2 above this peak, and the continuum of PtTe2.",
+      "location": "Sec. III, p.4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a,d"
+      ],
+      "summary": "The calculated PtTe2 spectrum has no low-energy peak, and the calculated PtSe2 peak is about seven times the measured one."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "For PtSe2, the energy axis of the calculated spectra is multiplied by a factor of 1.21 to match the experiment, whereas no scaling is required for PtTe2.",
+      "location": "Sec. III, p.4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "Unscaled PtTe2 agreement is only qualitative: the main calculated rise lies about 30% lower in energy than the measured one."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "It changes only the energies of the calculated features and leaves the band dispersions, orbital characters, and band assignments unchanged.",
+      "location": "Sec. III, p.4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 2a,c"
+      ],
+      "summary": "True by construction: only the plotted spectral axis is scaled."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The low-energy peak originates from C→D transitions near K, whereas most of the interband conductivity arises from B→C transitions.",
+      "location": "Sec. III, p.4; Conclusions",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c,d,f"
+      ],
+      "summary": "Supported for PtSe2; for PtTe2 the calculated C→D term is a broad low hump and the total has only a shoulder, not the measured peak."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The calculations attribute this continuum to transitions from a predominantly chalcogen-p band into a Pt-d band.",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Figs. 2f, 3"
+      ],
+      "summary": "B→C is the main calculated contribution from about 1500 to 8000 cm^-1."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the B→C transitions begin at about 2125 cm−1 on the scaled energy axis, above the low-energy peak. This explains the weak interband conductivity between this peak and the strong absorption band at 1.50 eV.",
+      "location": "Sec. III, p.3-4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "An onset at 2125 cm^-1 cannot explain weakness between 2125 and about 8000 cm^-1, where B→C is allowed."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "It derives mainly from chalcogen-p orbitals near EF in both compounds.",
+      "location": "Sec. IV, p.4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Fat bands and DOS show mainly chalcogen p weight; no numbers are given."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "The calculated anisotropy is weak in both compounds.",
+      "location": "Appendix D, p.7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Fig. 7 shows σzz and σxx differing by about a factor of two over much of the range, and several-fold at low frequency."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "In PtTe2, band B is shifted upward relative to bands C and D, and its maximum at Γ lies about 0.7 eV higher than in PtSe2.",
+      "location": "Sec. IV, p.4; Abstract",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b,e",
+        "C-010"
+      ],
+      "summary": "The calculated bands show the shift, consistent with the known trend."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "this shift increases the semimetallic overlap between the maximum of band B at Γ and the minimum of band C at K from 0.46 eV in PtSe2 to 1.26 eV in PtTe2. This is qualitatively consistent with the larger Drude spectral weight",
+      "location": "Sec. IV, p.4",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Figs. 2b,e, 3",
+        "C-001"
+      ],
+      "summary": "Fig. 3 gives the quoted overlaps; the hedged consistency with a larger Drude weight holds."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The same shift brings the occupied states of band B closer in energy to the unoccupied states of band C, which lowers the onset of transitions between them and produces the continuum.",
+      "location": "Sec. IV, p.4; Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 2b,c,e,f"
+      ],
+      "summary": "The calculated B→C weight moves from around 12000 to around 5000 cm^-1 as B rises."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The differences between the two compounds are mainly due to a band of predominantly chalcogen-p character, which lies higher in energy in PtTe2.",
+      "location": "Conclusions, p.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3",
+        "paper: p.4"
+      ],
+      "summary": "Shown for the interband spectrum; for the Drude weight no calculated plasma frequency or band-resolved free-carrier contribution is given."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "In PtTe2, this continuum also damps the plasmon, which lies at a higher energy than in PtSe2 and decays into interband excitations.",
+      "location": "Sec. IV, p.4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-09"
+      ],
+      "basis": [
+        "paper: Figs. 1e, 4"
+      ],
+      "summary": "Interband conductivity is about ten times the Drude term at the PtTe2 plasma frequency."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "The plasmon of PtTe2 coincides in energy with that observed by EELS [29, 30].",
+      "location": "Sec. IV, p.4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "C-003",
+        "C-004"
+      ],
+      "summary": "EELS reports about 0.5 eV; the optical value is 0.51 eV."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "It is thus accounted for by the Drude spectral weight of all bands crossing EF, screened and damped by interband transitions, without requiring an effective Dirac-cone model.",
+      "location": "Sec. IV, p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-04"
+      ],
+      "basis": [
+        "paper: p.3-4"
+      ],
+      "summary": "The energy follows from the definition of ε∞, and no calculated Drude weight shows which bands supply it."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "the type-II Dirac points lie along the Γ–A direction at about −1.27 eV in PtSe2 and −0.80 eV in PtTe2",
+      "location": "Sec. IV, p.4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b,e",
+        "C-002",
+        "C-001"
+      ],
+      "summary": "Crossings appear at these energies; photoemission (preprint) puts them similarly deep."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "The type-II Dirac points lie far below the Fermi level, so that transitions between the bands forming the Dirac cones do not contribute appreciably to the interband conductivity.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-08"
+      ],
+      "basis": [
+        "paper: Fig. 2c,f",
+        "paper: Sec. IV, p.5"
+      ],
+      "summary": "The paper's own A→B curves reach about a quarter to a third of the calculated total within the measured range."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "The type-II Dirac points lie far below the Fermi level, where both bands forming the Dirac cones are occupied, so that they leave no signature in the infrared response.",
+      "location": "Conclusions, p.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-09"
+      ],
+      "basis": [
+        "paper: Fig. 2c,f"
+      ],
+      "summary": "True for the Dirac points themselves below roughly 0.9 eV; the same band pair does absorb at higher infrared energies."
+    },
+    {
+      "id": "E-11",
+      "group": "E",
+      "text": "A→B transitions contribute in the energy range near 1 and 1.4 eV, consistent with the EELS excitations attributed to transitions between the two bands forming the Dirac cone [29], but they remain weaker than B→C transitions in σ1(ω).",
+      "location": "Sec. IV, p.5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2f",
+        "C-003"
+      ],
+      "summary": "Fig. 2f shows A→B in this range, below B→C."
+    },
+    {
+      "id": "E-12",
+      "group": "E",
+      "text": "Despite these studies, a comparison of the optical conductivity of bulk PtSe2 and PtTe2 is still lacking.",
+      "location": "Introduction, p.1",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.1"
+      ],
+      "summary": "Two searches found no earlier bulk comparison."
+    }
+  ]
+}
