@@ -1,0 +1,3 @@
+# Other sources read
+
+[18], [19], [23] were read as arXiv preprints and support the numbers they are cited for (C-008, C-006, C-007). [36] abstract supports Fe3Sn2 5.44 µV/K (C-012). Pu et al. (uncited by the paper) was read as arXiv:0807.4942v2 as the benchmark for the Mott relation (C-002). [15] was downloaded but no finding rests on it. Fig. 5 entry [37] YbMnBi2 (about 6 µV/K at 160 K) and [38] Co2MnAl0.63Si0.37 (preprint gives 6.1 µV/K, the paper's bar shows 5.7) were looked at in preprint form; no verdict rests on them. [14] and [2] carry publisher corrections; no claim here depends on the corrected content.
