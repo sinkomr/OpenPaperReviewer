@@ -1,0 +1,686 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The coil provides a maximum field at the sample position of 10 mT within the current limitations of the copper wire.",
+      "location": "Sec. II, Fig. 1(d,e)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(d,e), Table I"
+      ],
+      "summary": "Hall data and FEA agree, and a Biot-Savart calculation from Table I reproduces them."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "We achieve an energy and momentum resolution of 1 meV and 0.001 Å−1.",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "No calibration data or definition is given; the narrowest momentum widths shown are about 0.009 Å−1 and are not instrument-limited tests."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "focuses the light onto a 20 µm spot on the sample",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "The spot is not characterised (no knife-edge or image, no width convention), although the broadening model scales linearly with it."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Bz attenuates by 99.6% from the sample to the analyzer entrance. We therefore neglect any residual field inside the analyzer lens column",
+      "location": "Sec. III, Fig. 1(e)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 1(e)"
+      ],
+      "summary": "A Biot-Savart check gives 0.33% of the sample field remaining at 35 mm; the neglected rotation is of order a degree."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "This leads to a 4 K temperature increase in our system.",
+      "location": "Sec. II",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "The 0.1 W figure follows from 0.2 A and 2.5 Ω; the temperature rise is a plausible reported reading."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The magnetic dipole field acts as an electron lens and focal points recur at specific magnetic-field values, where all trajectories are straight at the analyzer entrance.",
+      "location": "Sec. VI; Sec. III, Figs. 2, 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "An independent trajectory calculation from Table I reproduces recurring contraction zeros."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "All curves collapse onto the scaling functions F(χ) and T(χ), which only depend on the geometry of the coil.",
+      "location": "Sec. III, Eq. (2), Fig. 2(b)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(b), Eq. (2)"
+      ],
+      "summary": "Independent calculation gives the same collapse in B/(E cos θ)^0.5 for six energy-angle pairs."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "However, the scaling fails even when UB is added into the kinetic energy term of the scaling variable χ.",
+      "location": "Sec. III",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2(c-e)"
+      ],
+      "summary": "Expected, since the electron energy changes along the path."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "B = 6.2 mT, i.e. at the first angular focusing point (cf. Fig. 2(d)).",
+      "location": "Fig. 3 caption; Fig. 2(c-e); Fig. 4(b)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2(e), Fig. 5(a,g)"
+      ],
+      "summary": "6.2 mT matches Fig. 2, but Fig. 5 uses curves with focal fields of 6.6 mT (20 V) and 10.1 mT (80 V) instead of 6.3 and 8.6 mT."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "20 eV kinetic energy in our coil geometry pushes the focal point from 5 mT to 17 mT.",
+      "location": "Sec. III, Fig. 4(b)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "Matches √E scaling: 4.8 mT × √(20/1.7) = 16.5 mT."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "∆k reaches values on the order of the momentum itself for a few hundred micrometer spot sizes, even with bias voltage or higher photon energies.",
+      "location": "Sec. III, Fig. 4(a)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "True at 1.7 eV with or without bias; for 20 and 80 eV, Fig. 4(a) gives about 0.02 to 0.03 Å−1 at 200 to 300 µm, well below 0.12 Å−1."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "High-resolution magneto-ARPES can therefore only be accomplished with micro-ARPES setups.",
+      "location": "Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Fig. 4(a)",
+        "C-001"
+      ],
+      "summary": "For a dipole coil the broadening scales with spot size, and earlier millimetre-spot work reports strong broadening."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "∆k has a pronounced minimum in between the focal points, which will allow magneto-ARPES at larger fields.",
+      "location": "Sec. III, Fig. 4(b)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 4(b)"
+      ],
+      "summary": "Shown by the simulation; it is a prediction that no measurement here tests beyond 8.6 mT."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The zero-field data on both samples show the expected hexagonally warped Fermi surface of the topological surface states and a Dirac point at -0.38 eV",
+      "location": "Sec. IV, Fig. 5(c,i)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(c,i)"
+      ],
+      "summary": "Visible directly in both samples."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "These effects follow the predictions from our trajectory simulations as shown for kF in Fig. 5(a,g).",
+      "location": "Sec. IV, Fig. 5(a,g)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 5(a,g)",
+        "C-002"
+      ],
+      "summary": "Points lie on the curves at all measured fields after a zero-field amplitude scaling; see B-04 for which model the curves use."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "A larger bias voltage reduces both angle rotation and angle contraction.",
+      "location": "Sec. IV, Fig. 5(a,g)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(a,g)"
+      ],
+      "summary": "Rotation is about 14°/mT at 80 V against 22°/mT at 20 V, and contraction is weaker."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "For a larger field (-8.6 mT), contraction reduces again and the angles move to the opposite geometric quadrant confirming our simulations.",
+      "location": "Sec. IV, Fig. 5(g,i)",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 5(g,i)"
+      ],
+      "summary": "The −8.6 mT data re-expand to θf ≈ 1.2° with the predicted rotation."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Here we show that the electronic structure can be recovered from magneto-ARPES spectra with high accuracy",
+      "location": "Abstract; Sec. VI; Fig. 5(d,j,e,k)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 5(f,l), Fig. 6, Sec. IV"
+      ],
+      "summary": "Fermi-surface size and shape are recovered to about ±1° (about 10% of kF); the Dirac-point region is not recovered at the higher fields, and no error budget is given."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The deviations of the angle θF that corresponds to the Fermi wave vector remain within ±1◦ for all fields and biases (Fig. 5(f,l)).",
+      "location": "Sec. IV, Fig. 5(f,l)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(f)"
+      ],
+      "summary": "Fig. 5(f) shows ΔθF = −1.10° along y at 6.7 mT, just outside ±1°."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "it has no systematic field dependence and the opposite sign along kx and ky",
+      "location": "Sec. IV, Fig. 5(f,l)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 5(l)"
+      ],
+      "summary": "At −5.4 mT, Fig. 5(l) shows both components negative (about −0.31° and −0.77°)."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "These deviations are attributed to a slight offset between the beam spot and the magnetic-field center.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. IV"
+      ],
+      "summary": "The offset is plausible in size but is neither measured nor varied."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Slight distortions at zero field are related to inhomogeneous electric fields from the work function difference between Bi2Se3 and its immediate surroundings (Cu, Al).",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV",
+        "C-006"
+      ],
+      "summary": "A known effect for small samples with low-energy photoelectrons, though not tested here."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "while maintaining high momentum resolution even when strong trajectory aberrations are present",
+      "location": "Abstract; Fig. 5(b,h)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08"
+      ],
+      "basis": [
+        "paper: Fig. 5(b,h,k), Fig. 6"
+      ],
+      "summary": "Line widths grow by about 1.8 times at 6.7 mT (80 V) and −8.6 mT (20 V); resolution stays near the zero-field width only at lower fields."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "Furthermore, we can maintain high momentum resolution over the whole accessible field range.",
+      "location": "Sec. I",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06"
+      ],
+      "basis": [
+        "paper: Sec. IV, Sec. VI, Fig. 5(g,h)"
+      ],
+      "summary": "The paper states that near the 7 mT focal point, inside the 10 mT range, no angular distribution can be resolved."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "The results in Fig. 5(b,h) show that the field broadening is less than 2∆θ0 and in agreement with our simulations.",
+      "location": "Sec. IV, Fig. 5(b,h)",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(h)"
+      ],
+      "summary": "The 80 V points match their curve and the 2Δθ0 bound holds, but at 20 V the curve is about 0.8° at 4.3 mT (data 0, +0.15) and 2.1° at 5.4 mT (data 0.42 ± 0.13)."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "Broadening is therefore dominated by the different fields that the electrons from different locations of the sample experience.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08"
+      ],
+      "basis": [
+        "paper: Fig. 5(b,h)"
+      ],
+      "summary": "Finite-spot broadening bounds the data, leaving little room for other sources, but only one spot size was measured and the 20 V comparison fails quantitatively."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "However, it is most likely an artifact related to momentum broadening as discussed in previous magneto-ARPES studies",
+      "location": "Sec. IV, Fig. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "Convolved zero-field data reproduce the dip, and the expected Zeeman gap of about 7 µeV is thousands of times smaller than the feature."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "Larger fields and/or a smaller spot size are required to unambiguously observe the gap opening.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-10"
+      ],
+      "basis": [
+        "paper: Sec. II, Eq. (3)",
+        "C-004"
+      ],
+      "summary": "Much larger fields are required; a smaller spot alone cannot reveal a gap of about 10 µeV with 1 meV resolution and far broader lines."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We observe the expected helical texture of the OAM close to the Dirac point (Fig. 7(b,c)).",
+      "location": "Sec. V, Fig. 7(b,c)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7(b,c)",
+        "C-003"
+      ],
+      "summary": "A CD pattern consistent with a helical texture is observed; reading it directly as OAM at one photon energy is model-dependent."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The overall CD pattern does not change in field, which exemplifies the excellent performance of our angle-correction algorithm.",
+      "location": "Sec. V, Fig. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "The sign structure is preserved to 6.7 mT, a fair qualitative null test; no difference map or number is given."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We show how circular dichroism can provide additional information about the coupling of the magnetic field to the spin.",
+      "location": "Abstract; Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. V, Fig. 7",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "No field-coupling information is obtained: none is expected above µeV scales here, as Sec. V partly says; only field-independent CD maps are shown."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "We identify two-dimensional (2D) momentum mapping, a micron beam spot size, and precise numerical field simulations as critical technical requirements for high-resolution magneto-ARPES.",
+      "location": "Abstract; Sec. VI",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-06"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4, 5",
+        "C-001"
+      ],
+      "summary": "Large rotations require full 2D maps and field-accurate trajectories, and the simulated broadening scales with spot size."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The experimental achievements and the scaling laws from our simulations provide a road map towards magneto-ARPES in larger fields.",
+      "location": "Abstract; Sec. VI",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4"
+      ],
+      "summary": "Scaling and focal-point behaviour give usable design guidance, with the limits on bias scaling that the paper states."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Importantly, momentum resolution is recovered between focal points, which will be instrumental to perform ARPES at larger fields in the future.",
+      "location": "Sec. VI",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-08"
+      ],
+      "basis": [
+        "paper: Fig. 5(h,k), Sec. IV"
+      ],
+      "summary": "Recovery is simulated; the one measurement beyond a focal point (−8.6 mT) has the largest broadening, and Sec. IV calls improvement a prediction."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "The aberrations were shown to be significant even for small fields in the milli-Tesla range.",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Huang et al. report rotation, contraction and broadening from about 1 mT."
+    }
+  ]
+}
