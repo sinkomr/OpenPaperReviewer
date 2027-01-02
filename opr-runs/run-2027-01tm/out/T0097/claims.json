@@ -1,0 +1,786 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Thin Td-WTe2 and TaIrTe4 flakes, both pertaining to space group P m35,36 , retain only a single mirror symmetry with respect to the bc plane",
+      "location": "Sec. II, p. 3; SI I.A",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "paper: SI I.A"
+      ],
+      "summary": "A surface or interface breaks the bulk glide and screw operations; the cited bilayer work states this."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "when the entire set of crystal symmetry operations of bulk WTe2 and TaIrTe4 are considered including the glide mirror symmetry ... the symmetry constraints permit only the NLMT response, while the NLS and NLN effects are forbidden.",
+      "location": "SI I.A, p. 9",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI I.A (operations listed there)"
+      ],
+      "summary": "With the listed glide and mirror, every in-plane rank-3 component vanishes, including the mixed-directional one."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the linear and nonlinear thermoelectric responses in the two-dimensional a–b crystal-plane can be expressed as:",
+      "location": "Sec. II, Eqs. 1-2, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Eqs. 1-4"
+      ],
+      "summary": "With one mirror normal to a, the allowed components are S_aab, S_baa and S_bbb."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "to the components Sbaa and Saab , subject to the constraint Sbaa = −Saab .",
+      "location": "SI I.A, p. 10, Eqs. 5-7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: SI Eqs. 5-7",
+        "C-009"
+      ],
+      "summary": "Eq. 5 gives S_baa = -2 S_aab, not -S_aab."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The component Sbbb , namely the NLS effect cannot arise from BCD and thus can arise only from scattering mechanisms.",
+      "location": "SI I.A, p. 10",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: SI Eq. 5",
+        "C-005"
+      ],
+      "summary": "No Berry-dipole contribution to NLS is right; \"only scattering\" omits the nonlinear Drude term."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The crystal orientation was independently confirmed by polarized Raman spectroscopy measured on the same devices",
+      "location": "Methods, p. 7; SI III.A",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1, Table S1"
+      ],
+      "summary": "One representative polar fit is shown and offsets are tabulated."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "We do not include WTe2 or TaIrTe4 as separate elements in the model, as we note that its presence has a negligible effect on the temperature distribution in the xy-plane",
+      "location": "SI XII.A, p. 33",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI XII.C, Fig. S20",
+        "paper: SI VI.E, Fig. S9"
+      ],
+      "summary": "SI XII.C reports that including the flake changes the in-plane gradient anisotropy by 39%."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "exploiting the directional nature of linear thermoelectric effects, we effectively isolate the intrinsic nonlinear response",
+      "location": "Sec. II, p. 3; SI VI.B",
+      "type": "method",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI VI.B, Eq. 16, Fig. S6",
+        "C-007"
+      ],
+      "summary": "The 2ω normalization matches the gradients of the two heaters but not the flake temperature rise; a 5% mismatch would give the whole remainder in Fig. S6f."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We additionally rule out contributions to the measured response arising from the temperature dependence of the heater resistance",
+      "location": "Sec. II, p. 3; SI VI.C",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: SI VI.C, XII.A"
+      ],
+      "summary": "Cancels like the other odd term, so it is removed only as well as the two heaters match."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "This enables an analysis analogous to that described above to isolate the intrinsic nonlinear thermoelectric response, namely the NLN effect.",
+      "location": "SI VI.B, p. 21",
+      "type": "method",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. S7, SI VI.B"
+      ],
+      "summary": "No such analysis is shown, and the TaIrTe4 NLN 4ω/2ω ratio matches that of a temperature-dependent linear signal."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "including the geometry used to measure the nonlinear Nernst effect wherein we attribute the second-harmonic voltage response to the transverse Seebeck effect as explained earlier.",
+      "location": "SI VI.B, p. 20 (also Sec. II, p. 3, for WTe2)",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S7a-c",
+        "paper: SI I.B, Eq. 9"
+      ],
+      "summary": "A transverse Seebeck voltage must reverse with the gradient; in Fig. S7c it does not."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "These results demonstrate that the sign (directionality) of the observed 4ω voltage response predominantly originates from a contribution that is uncorrelated with the transverse temperature gradient (∇b T ), but instead depends on the longitudinal temperature gradient (∇a T ).",
+      "location": "SI VI.D, p. 23",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8"
+      ],
+      "summary": "Swapping the probe pair flips the 4ω sign while swapping the heater does not."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "since the voltage responses are independent of the driving frequency of the heater current, the capacitive coupling between the heater electrode and the voltage detection channel as described in Sec. VIII does not contribute to the measured thermoelectric voltage responses",
+      "location": "SI IX, p. 27",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S13, Fig. S14, SI VIII"
+      ],
+      "summary": "In Fig. S13 the 4ω signal at 17.777 Hz is about 28% larger than at 7.777 and 11.111 Hz."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "a direct estimate based on Eq. 14 shows that the sixth-order contribution to the fourth-harmonic voltage amounts to only about 4% of the fourth-order contribution",
+      "location": "SI IX.B, p. 29",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 14, Fig. S15"
+      ],
+      "summary": "Eq. 14 gives about 13%."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "The temperature gradient within WTe2 along the z-axis is estimated to be four orders of magnitude smaller than the temperature gradient within the a–b plane.",
+      "location": "SI XII.C, p. 36",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S20d"
+      ],
+      "summary": "Plausible for a thin, well-conducting flake on silica under the model used."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We observe linear thermoelectric responses in all three devices, as shown in Figs. 1e–j for WTe2 .",
+      "location": "Sec. II, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1e-g"
+      ],
+      "summary": "Clear linear 2ω signals are shown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "We observe a clear nonlinear thermoelectric response in all three geometries for WTe2 , though they exhibit markedly different magnitudes across the various device geometries",
+      "location": "Sec. II, p. 3-4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1h-j"
+      ],
+      "summary": "The symmetrized 4ω signals at 35 K grow with gradient squared in all three devices."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "we observe no detectable nonlinear thermoelectric response (Supplementary Section VII), confirming that the nonlinear thermoelectric effects reported here are consistent with",
+      "location": "Sec. II, p. 3-4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. S10, S11"
+      ],
+      "summary": "One forbidden component, one device, one temperature; the other forbidden geometry shows a large signal."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "we observe pronounced nonlinear thermoelectric responses at zero magnetic field in all three geometries, corresponding to the NLS, NLN and NLMT effects (Fig. 2e–g) up to room temperature.",
+      "location": "Sec. II, p. 4",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, S6, S7"
+      ],
+      "summary": "Symmetrized 4ω signals are seen at 292.5 K, but none is separated from temperature-dependent linear response."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The NLS coefficient reaches a maximum value of 4.3 × 10−6 µV K−2 cm in WTe2 and has a room temperature value of 0.9 × 10−6 µV K−2 cm in TaIrTe4 .",
+      "location": "Sec. II, p. 5",
+      "type": "quantity",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "A-07"
+      ],
+      "basis": [
+        "paper: Fig. 3, Fig. 2e, SI XII"
+      ],
+      "summary": "The values match Fig. 3 but carry no systematic uncertainty, which could be a factor of 2 or more."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The temperature dependence of the nonlinear thermoelectric coefficients in WTe2 and TaIrTe4 are shown in Fig. 3.",
+      "location": "Sec. II, p. 5; Fig. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 1h-j, Fig. 2e-g, Fig. 3"
+      ],
+      "summary": "No common conversion factor links the slopes in Figs. 1-2 to the coefficients in Fig. 3."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "In contrast, the NLN and NLMT coefficients display a local maximum around 50 K, and show a sign change between 50 K and 250 K.",
+      "location": "Sec. II, p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Only one point lies above 50 K, and NLMT also changes sign between 30 and 35 K."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Remarkably, in both materials, the nonlinear thermoelectric coefficients near room temperature remain on the same order of magnitude as those at low temperatures, and in some cases are even larger.",
+      "location": "Sec. II, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "WTe2 NLS falls twelvefold, and WTe2 has no data above 250 K."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The temperatures at which the NLS and NLN coefficients reach their maxima are close to those where the Seebeck and Nernst coefficients exhibit local maxima",
+      "location": "Sec. II, p. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3b, Fig. S3"
+      ],
+      "summary": "The TaIrTe4 maxima agree to within a few tens of kelvin."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "with a magnitude exceeding that reported in magnetic heterostructures21",
+      "location": "Sec. II, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "C-006",
+        "paper: Fig. 2e"
+      ],
+      "summary": "The cited value of about 2×10⁻¹⁵ V m/K² is 2×10⁻⁷ µV cm/K², below the values here."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the inferred nonlinear thermoelectric coefficients from the symmetrized fourth-harmonic voltage response should be regarded as lower bounds.",
+      "location": "SI VI.E, p. 24",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "B-01"
+      ],
+      "basis": [
+        "paper: SI VI.E, XII"
+      ],
+      "summary": "Only the gradient overestimate is one-sided; the symmetrization remainder can have either sign."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Here, exploiting harmonic detection with gradient-reversal techniques, we report intrinsic nonlinear thermoelectric responses up to room temperature in the low-symmetry type-II Weyl semimetals Td -WTe2 and TaIrTe4 in the absence of magnetic fields or magnetic materials.",
+      "location": "Abstract; title",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-03",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Figs. 1-3, S6, S7, S9, S10"
+      ],
+      "summary": "Supported in narrower form at low temperature in WTe2; not yet shown at room temperature."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "We resolve all symmetry-allowed components of the second-order thermoelectric tensor, including the nonlinear Seebeck, nonlinear Nernst, and nonlinear mixed-directional thermoelectric effects",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-03",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Figs. 1-3, S7"
+      ],
+      "summary": "Signals are recorded in all three geometries; their intrinsic values are not resolved in each."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Below 55 K, where the Mott–Boltzmann framework remains valid, both the NLN and NLS responses in WTe2 and TaIrTe4 are well described by the scaling",
+      "location": "Sec. II, p. 5; Fig. 3 insets",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3 insets, Fig. S17"
+      ],
+      "summary": "A line describes WTe2 over a narrow σ² range; TaIrTe4 NLS scatters about its line and σ comes from another sample."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The electrical conductivity data for thin TaIrTe4 were extracted from Ref. 9.",
+      "location": "SI XI, Fig. S17 caption",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The cited study measured bulk flux-grown crystals, not thin flakes."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the slope (A) and intercept (C) correspond to contributions from skew scattering and from Berry curvature dipole, respectively29 .",
+      "location": "Sec. II, p. 5",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [
+        "C-005",
+        "paper: SI XI"
+      ],
+      "summary": "The cited theory also has Drude and side-jump terms, which scale linearly in σ and are left out."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Recent theoretical work has shown that intrinsic mechanisms that scale linearly with the scattering time (τ ), cannot contribute to the NLS effect25 . We therefore model the nonlinear thermoelectric responses utilizing the scaling of the form Aσii^2 + C, excluding the linear-in-σii term.",
+      "location": "SI XI, p. 31",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The Berry-dipole statement holds; excluding the linear-in-σ term does not follow, since Drude and side-jump processes contribute to NLS."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "While both the NLS and NLN coefficients exhibit a clear σii^2 dependence, the NLS response shows a negligible offset, whereas the NLN response exhibits a finite offset.",
+      "location": "Sec. II, p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b inset"
+      ],
+      "summary": "Holds for WTe2; for TaIrTe4 the NLS intercept is larger than most low-temperature values and the slope is negative."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "demonstrate that both Berry-curvature-related and scattering-induced contributions govern the different nonlinear thermoelectric responses.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "E-03"
+      ],
+      "depends_on": [
+        "E-01",
+        "E-03",
+        "E-05",
+        "A-04",
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3 insets, Fig. S17",
+        "C-005",
+        "C-004"
+      ],
+      "summary": "The decomposition rests on a model that omits allowed terms, and on coefficients and conductivities that are not secured."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The NLN effect seems to share a common microscopic origin with the nonlinear Hall effect (Supplementary Section I)",
+      "location": "Sec. II, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-06"
+      ],
+      "basis": [
+        "paper: Fig. 3a, Fig. S16e",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Symmetry is shared, but the temperature dependences differ."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "their thermoelectric counterparts have not been demonstrated.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "Nonlinear thermoelectric effects have been reported; not, as far as found, in these low-symmetry semimetals."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "To our knowledge, this represents the first observation of three distinct nonlinear thermoelectric effects within a single material driven by the lowered crystal symmetry over such a broad temperature range",
+      "location": "Sec. II, p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-09"
+      ],
+      "depends_on": [
+        "D-09"
+      ],
+      "basis": [
+        "paper: Figs. 1-3"
+      ],
+      "summary": "No earlier report was found, but the three effects are not all secured as intrinsic."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Our results show that nonlinear thermoelectricity arises intrinsically from reduced crystal symmetry",
+      "location": "Abstract; Sec. III",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "D-08"
+      ],
+      "basis": [
+        "paper: Figs. S10, S11"
+      ],
+      "summary": "Consistent with the symmetry rules, on one null test in WTe2."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "engineering effects related to scattering in these materials provides a versatile platform",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-06"
+      ],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "No scattering engineering is attempted."
+    }
+  ]
+}
