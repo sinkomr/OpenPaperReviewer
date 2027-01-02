@@ -1,0 +1,735 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "crystals, which exhibit a resistivity peak near 136 K, consistent with previous reports",
+      "location": "p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2, no transport data shown"
+      ],
+      "summary": "No resistivity curve or sample count is shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "No static SHG signal is resolved above the noise floor, even after multiplying the trace by 500.",
+      "location": "p. 2, Fig. 1b",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "Fig. 1b shows only noise for ZrTe5 next to clear ZnTe lobes."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This comparison bounds the static second-order susceptibility of ZrTe5 near 800 nm to below 0.5 pm V−1.",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "The ZnTe value, Fresnel and absorption corrections behind the number are not given."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The THz pulse spans approximately 0.4–2.2 THz",
+      "location": "p. 2, Fig. 1d",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d"
+      ],
+      "summary": "The plotted pump spectrum covers this range."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "a THz field polarized along the a axis directly drives a single infrared-active phonon at 1.38 THz",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d",
+        "C-005"
+      ],
+      "summary": "Conductivity peak at about 1.4 THz and DFT mode displacing along a."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "reveals four distinct sharp peaks at 1.2, 1.38, 2.76, and 3.96 THz",
+      "location": "p. 3, Fig. 1f",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1f"
+      ],
+      "summary": "All four peaks are clearly resolved."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the lifetime of the oscillatory response is about 10 ps, much longer than the ∼ 1 ps duration of the THz pulse",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1e"
+      ],
+      "summary": "The time trace decays over roughly 10 ps."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "without inversion-symmetry breaking, the driven phonon generates only the 2ΩIR response, not the fundamental ΩIR component",
+      "location": "p. 3, Fig. 2a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1)"
+      ],
+      "summary": "Correct within Eq. (1), which contains only the sample's chi2."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "which reflects a nonzero χ(2) and serves as the primary TFISH signature of inversion-symmetry breaking",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a",
+        "C-001"
+      ],
+      "summary": "IR(Omega) shows a static coherent SH field, not that it comes from bulk inversion breaking."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "A coherently driven infrared-active phonon acts as a local oscillator for the vanishingly weak second-order susceptibility χ(2)",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a",
+        "C-001"
+      ],
+      "summary": "The linear and quadratic field scalings match interference of phonon-induced and static SH fields."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Incorporating the 1.2 THz Raman-active phonon into the simulation reproduces the main features of the experimental spectra",
+      "location": "p. 3, Fig. 2c,d",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2c",
+        "paper: Fig. 1f"
+      ],
+      "summary": "Frequencies match; relative peak heights do not, and parameters are in the SI."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Mixing of this Raman-induced Fresnel modulation with the nonlinear response of the 1.38 THz infrared-active phonon produces components at ΩR and 2ΩIR + ΩR",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Mixing explains the frequencies, but Fresnel modulation is not separated from Raman modulation of chi2."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The IR(2Ω) component follows an approximately quadratic field dependence",
+      "location": "p. 3, Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Data follow E^2.1 over about a decade."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the IR(Ω) amplitude scales linearly with the THz electric-field amplitude ETHz",
+      "location": "p. 3, Fig. 3a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "E^1.1 over about a decade, with mild saturation at the top."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The observed linear scaling therefore demonstrates that the nonlinear susceptibility is pre-existing rather than generated by THz excitation.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "A THz-induced susceptibility growing with field would give higher powers, which are not seen."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "In the low-field regime, it is even stronger than the IR(2Ω) component",
+      "location": "p. 3, Fig. 3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Squares lie above triangles at the lowest fields."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Both peaks scale approximately as E3THz",
+      "location": "p. 3, Fig. 3b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Fitted exponents are 2.8 and 2.5, over a window of about 120-500 kV/cm."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "leaving a linear field dependence for the 1.2 THz Raman mode itself",
+      "location": "p. 3-4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a",
+        "paper: Fig. 3b"
+      ],
+      "summary": "Dividing by the measured Q^2 factor leaves E^0.7 and E^0.4, not E^1."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "other nonlinear mechanisms, including nonlinear phononics [44] and THz-field-induced tunneling [45], typically require substantially stronger fields",
+      "location": "p. 4",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4, no estimate",
+        "C-002",
+        "C-012"
+      ],
+      "summary": "No field scale is given for excluding nonlinear phononics or tunneling in ZrTe5; sources checked do not supply one."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "implies that the nominally Raman-active mode carries a finite effective mode charge, allowing it to couple directly to the THz electric field",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02",
+        "E-03"
+      ],
+      "basis": [
+        "paper: Fig. 3b",
+        "paper: Fig. 1d",
+        "C-002",
+        "C-012"
+      ],
+      "summary": "A mode charge does not follow: the linear law is not shown and other drives are not excluded."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Displacive excitation of coherent phonons (DECP) [41] is also unlikely given the low photon energy of the THz pulse",
+      "location": "p. 3-4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3-4"
+      ],
+      "summary": "Photon energy alone does not exclude heating of free carriers by an intense THz field."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "excitation along the c axis produces only the 2ΩIR component, while the fundamental-frequency response is clearly resolved for a-axis excitation",
+      "location": "p. 4, Fig. 3d,e",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d"
+      ],
+      "summary": "No c-axis fundamental is seen, but the floor is high and no limit is given."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "This anisotropy indicates that the equilibrium χ(2) is associated with a polar distortion along the a axis.",
+      "location": "p. 4; Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 3d",
+        "paper: Fig. 4",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "An a-polar static SH tensor is suggested; a bulk lattice polarity along a is not established and conflicts with cited reports."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "persists to room temperature, while the c axis remains nonpolar",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-01"
+      ],
+      "basis": [
+        "paper: Fig. 3d",
+        "C-003"
+      ],
+      "summary": "Only a non-detection at modest sensitivity; a cited source reports c-axis distortion."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "a model incorporating these contributions consistently reproduces the angular dependences of all four peaks in both detection geometries when the principal polar axis is aligned along a",
+      "location": "p. 4, Fig. 4a-d",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Fits follow the data, but whether they fix the axis cannot be judged without the model and angle labels."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "previous scanning tunneling microscopy [14] and angle-resolved photoemission spectroscopy [7, 17, 49] indicate that the ac surface does not host topological surface states",
+      "location": "p. 4",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-006",
+        "C-007",
+        "C-008",
+        "C-009",
+        "C-010"
+      ],
+      "summary": "The cited works support it; a strong-TI report with ac-surface states, cited elsewhere in the paper, is not mentioned here."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "these observations favor a bulk polar distortion rather than a generic surface response",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02",
+        "G-01"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "C-001",
+        "C-014"
+      ],
+      "summary": "Anisotropy and geometry limit an ideal surface, but nothing measures depth."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "The IR(Ω) peak remains detectable up to room temperature",
+      "location": "p. 4, Fig. 4e",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4e"
+      ],
+      "summary": "Clear at low temperature; at 300 K it is comparable to other fluctuations and no significance is given."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "and remains reproducible after thermal cycling",
+      "location": "p. 4-5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4-5"
+      ],
+      "summary": "No thermal-cycling data or sample count is shown."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "whose center frequency remains unchanged with THz field strength within our experimental resolution",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "Fig. S6 was not supplied."
+    },
+    {
+      "id": "G-06",
+      "group": "G",
+      "text": "Our measurements, however, favor a crystallographically correlated distortion over randomly oriented defect dipoles",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Fig. 3d,e"
+      ],
+      "summary": "Randomly oriented dipoles would average out; a directional signal needs a preferred direction."
+    },
+    {
+      "id": "G-07",
+      "group": "G",
+      "text": "indicates that the associated electric-dipole χ(2) is much smaller than that of conventional noncentrosymmetric materials",
+      "location": "p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "The static signal is far below ZnTe."
+    },
+    {
+      "id": "H-01",
+      "group": "H",
+      "text": "Recent transport experiments and first-principles calculations, however, have raised the possibility of inversion-symmetry breaking in ZrTe5",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-004",
+        "C-014"
+      ],
+      "summary": "The opened sources do raise it."
+    },
+    {
+      "id": "H-02",
+      "group": "H",
+      "text": "These measurements reveal important electronic consequences of inversion-asymmetric states but do not directly determine the underlying structural symmetry.",
+      "location": "p. 5",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5",
+        "C-003"
+      ],
+      "summary": "True of the transport measurements named, but omits that ref. [20] also reports x-ray diffraction."
+    },
+    {
+      "id": "H-03",
+      "group": "H",
+      "text": "establishing equilibrium polarity as a previously overlooked structural variable in bulk ZrTe5",
+      "location": "p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02",
+        "H-02"
+      ],
+      "basis": [
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Bulk inversion breaking and a polar axis were already reported in cited work."
+    },
+    {
+      "id": "H-04",
+      "group": "H",
+      "text": "It also provides criteria for distinguishing pre-existing weak inversion-symmetry breaking from genuinely THz-induced polar responses",
+      "location": "p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Field scaling does separate induced from pre-existing static terms."
+    },
+    {
+      "id": "H-05",
+      "group": "H",
+      "text": "These results provide direct optical evidence for equilibrium inversion-symmetry breaking in bulk ZrTe5",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "F-02",
+        "G-02"
+      ],
+      "basis": [
+        "paper: Fig. 3a",
+        "C-001"
+      ],
+      "summary": "Evidence for a static coherent SH source; its bulk origin is not shown."
+    }
+  ]
+}
