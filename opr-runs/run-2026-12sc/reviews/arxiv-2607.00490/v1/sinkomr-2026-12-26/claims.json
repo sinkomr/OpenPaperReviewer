@@ -1,0 +1,804 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Closed-form expressions for the transmission coefficient S21 in two-port measurements are derived, enabling accurate determination of resonator frequency and coupling Q-factors.",
+      "location": "Sec. V, p. 12",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-02",
+        "A-03",
+        "A-04"
+      ],
+      "depends_on": [
+        "A-02",
+        "A-03",
+        "A-04"
+      ],
+      "basis": [
+        "paper: Eqs. (2), (16), (23), Table II"
+      ],
+      "summary": "The network reduction is right, but the printed inputs (Eqs. 2, 16, 23) do not reproduce the paper's own results until corrected."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The entries of the impedance matrix in (1) can be determined through even- and odd-mode analysis [17]:",
+      "location": "Sec. II-A, Eqs. (1)-(2), p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2), Eqs. (17)-(18), Fig. 7(b), Table II",
+        "C-002"
+      ],
+      "summary": "A single electrical length for both modes gives Q_c about half the Table II values and almost no position dependence."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Similarly the partial capacitance Cd,m are computed by the following equations:",
+      "location": "Sec. II-A, Eq. (16), p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (16), Eq. (22), Fig. 4"
+      ],
+      "summary": "Eq. (16) omits the factor (ε_r - 1); as printed it gives ε_eff ≈ 1.4 and Z0 ≈ 100 Ω."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The effective dielectric constant, εeff,r, and characteristic impedance, Zr, for the top-grounded CPW line can be calculated using conformal mapping techniques",
+      "location": "Sec. II-B, Eqs. (22)-(23), p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (23), Table I, p. 11 (L = 388 nH/m)",
+        "C-004"
+      ],
+      "summary": "Eq. (23) lacks a factor 1/2: it gives 101.6 Ω for the Table I line, not about 50 Ω."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "an example that the feedline is connected to port 1 and port 2 of the coupler, while the short-end and open-end sections of the λ/4 resonator are connected to port 3 and port 4",
+      "location": "Sec. II-B, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eq. (2)"
+      ],
+      "summary": "In Eq. (2) ports 1 and 2 lie on different conductors, so this assignment gives |S'21| ≈ 0.02 away from resonance."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "by inserting (27) and (28) into (26), a general model for the transmission coefficient from port 1 to port 2, S'21, of the reduced two-port network is derived",
+      "location": "Sec. II-B, Eqs. (26)-(29), pp. 5-6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. (24)-(29)"
+      ],
+      "summary": "The port elimination is algebraically correct."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "This ending pad can be modeled as two microwave open-circuited stubs in parallel",
+      "location": "Sec. II-C, p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Table II"
+      ],
+      "summary": "The lumped stubs reproduce the FEM shift within 1% in f_r and 25% in Q_c, for one pad geometry."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "Placing interconnection components such as air bridges, indium bumps, and through-silicon vias (TSVs) on the side grounds of the CPW line can eliminate voltage differences, effectively suppressing spurious modes in the coupling section.",
+      "location": "Sec. II-D, p. 6",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II-D"
+      ],
+      "summary": "No simulation or measurement with and without the interconnects is shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the proposed conformal mapping method provides an estimation of the characteristic impedances with an error rate below 10 % relative to simulation results.",
+      "location": "Sec. III-A, p. 7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 6"
+      ],
+      "summary": "The heat map stays within its 0.1-10% scale and my recomputed Z0 match the plotted calculation."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "when the simulation matches the model assumption of t = 0 nm, the agreement between the calculated and simulated Z0,e and Z0,o significantly improves, with an absolute error of less than 0.5 Ω.",
+      "location": "Sec. III-A, p. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6(c)"
+      ],
+      "summary": "At d = 1 µm Z0e differs by about 0.7 Ω."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The calculated values show an absolute error of less than 1.5 Ω from the simulation results under the condition t = 150 nm for both Z0,e and Z0,o.",
+      "location": "Sec. III-A, p. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6(c)"
+      ],
+      "summary": "At d = 1 µm Z0e differs by about 1.7 Ω."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "This behavior arises because the conformal mapping technique assumes an infinitely thin conductor (t = 0 nm).",
+      "location": "Sec. III-A, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 6(c)"
+      ],
+      "summary": "The t = 0 simulation removes most of the offset, which is a direct test."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the difference is within 65 MHz (∆fr/fr,sim < 1%) across all variants",
+      "location": "Sec. III-B, pp. 8-9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 7(a)"
+      ],
+      "summary": "Differences read 28-63 MHz, below 0.82%."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the difference remains within 5 × 103 (∆Qc/Qc,sim < 20%), and the trend of Qc as ls increases is consistent between the simulation and the model.",
+      "location": "Sec. III-B, p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 7(b)"
+      ],
+      "summary": "The absolute bound and the trend hold; the relative error reaches about 23% at l_s = 3000 µm."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The discrepancies in the determined resonance frequencies and coupling Q-factors compared to simulations are within ∆f /fsim < 1 %",
+      "location": "Sec. V, p. 12",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Table II, Fig. 7(a)"
+      ],
+      "summary": "All ten Table II cases and the Fig. 7 sweep are below 0.82%."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "and ∆Qc /Qc,sim < 20 %, respectively.",
+      "location": "Sec. V, p. 12",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Table II Res. 7, Fig. 7(b)"
+      ],
+      "summary": "Table II gives 25% for Res. 7, above the stated 20%; the bound that holds is 25%."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "However, the shift is systematic in one direction and can therefore be adjusted with an empirical parameter.",
+      "location": "Sec. III-B, p. 9",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 7(b), Table II"
+      ],
+      "summary": "Model exceeds simulation in most cases but not at l_o = 0, and by a factor that varies from 1.02 to 1.25."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the location of the coupling section has a limited impact on the resonance frequency with such a Qc magnitude. In contrast, the coupling quality factor Qc is more sensitive to this parameter.",
+      "location": "Sec. III-B, p. 9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "f_r varies by under 0.5% and Q_c by a factor of about 4 in both model and HFSS."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The results suggest that capacitive coupling generally provides stronger coupling strength compared to inductive coupling.",
+      "location": "Sec. III-B, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 7(b)"
+      ],
+      "summary": "Q_c falls about fourfold from the short end to the open end; the wording is already tentative and applies to this geometry."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Together, these factors account for the observed differences in Qc",
+      "location": "Sec. III-B, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. III-B"
+      ],
+      "summary": "Spurious modes, impedance error and arc length are each plausible but none is quantified."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "This discrepancy falls within the same range as demonstrated in [15]",
+      "location": "Sec. III-B, p. 9",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Table II",
+        "C-001"
+      ],
+      "summary": "[15] reports under 20% for h_s ≥ 7 µm; this paper reaches 25%."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "This discrepancy arises because the effective dielectric constant modeled using the conformal mapping method in (22) is slightly higher than the simulated value.",
+      "location": "Sec. III-B, p. 8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. III-B"
+      ],
+      "summary": "No simulated ε_eff is reported for comparison."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "To validate the model, a test chip with λ/4 resonators of varying geometries is fabricated and measured in a cryogenic environment.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 8-10"
+      ],
+      "summary": "One chip with ten resonators was fabricated and measured; ten dips are seen."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Variants of the resonators, incorporating the four critical parameters mentioned above, are summarized in Table II.",
+      "location": "Sec. IV, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table II, Sec. III-B, Sec. V"
+      ],
+      "summary": "All four parameters are listed, but l_c and l_s are fixed and d changes with l_o, so the experiment does not test them separately."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "An additional dip occurs at approximately 7.6 GHz, which corresponds to an unwanted resonance attributed to impedance mismatch",
+      "location": "Sec. IV-B, p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 10(a)"
+      ],
+      "summary": "No test of the attribution is shown; the feature sits beside the Res. 2 dip."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Comparisons with finite element method (FEM) simulations and experimental measurements confirm the model's accuracy, with resonance frequencies",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 11(a), Fig. 10(b,d), p. 11"
+      ],
+      "summary": "Raw model and measurement agree closely, but the model omits a kinetic-inductance shift of about 1.5%, so the agreement is not accuracy at that level."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "and coupling Q-factors aligning closely across configurations.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 11(b), Table II"
+      ],
+      "summary": "Order and trend agree, but the model exceeds measured Q_c by 14% to 81%."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The results show a frequency downshift of approximately ∆fr ≈ 60 MHz",
+      "location": "Sec. IV-B, p. 10",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 10(d), Table II"
+      ],
+      "summary": "Simulation 6.210 minus measurement 6.165 GHz is 45 MHz (Table II: 6.21 vs model 6.16 is 50 MHz)."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the measurements show a downshift in the spectrum and align more closely with the proposed model. This behavior is typical for superconducting resonators, as the kinetic inductance is not accounted for the simulations.",
+      "location": "Sec. IV-B, p. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06"
+      ],
+      "basis": [
+        "paper: p. 11 (model also omits L_k), Fig. 10(d), Sec. V",
+        "C-001"
+      ],
+      "summary": "L_k accounts for the downshift from simulation, not for the closer match to the model, which omits L_k too."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "the magnetic penetration depth is estimated to be approximately λm ≈ 80 nm.",
+      "location": "Sec. IV-B, p. 11",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008"
+      ],
+      "summary": "Gubin et al. report about 80 nm for thick Nb films, rising only below 50 nm."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "resulting in a ratio Lk_l/Lg_l ≈ 3.1 %, which agrees well to experimental characterizations.",
+      "location": "Sec. IV-B, p. 11",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08"
+      ],
+      "basis": [
+        "paper: p. 11"
+      ],
+      "summary": "No experimental characterization is shown or cited."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "Therefore, an approximately 2% downshift for resonance frequencies determined by either the proposed model or the simulation should be added on.",
+      "location": "Sec. IV-B, p. 11",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-09"
+      ],
+      "basis": [
+        "paper: Eq. (40), p. 11"
+      ],
+      "summary": "1 - 1/√1.031 = 1.5%, not 2%."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "These noticeable discrepancies can be attributed to the control over the chip spacing parameter (hs) during the fabrication process.",
+      "location": "Sec. IV-B, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 12(a), 12(c), Fig. 11(b)"
+      ],
+      "summary": "The paper's own sensitivity curve gives Q_c ≥ 26×10³ for Res. 6 up to 11.5 µm, against 19.9×10³ measured."
+    },
+    {
+      "id": "D-12",
+      "group": "D",
+      "text": "the hs values are found to vary within the range of 10.5 µm ± 1 µm, which is consistent with the tolerance range reported in [7].",
+      "location": "Sec. IV-B, p. 11",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12(a)",
+        "C-003"
+      ],
+      "summary": "The spread in mean spacing is comparable to [7], but the implied tilt is about four times that reported there."
+    },
+    {
+      "id": "D-13",
+      "group": "D",
+      "text": "the resonance frequency fr shows a maximum variation of approximately 150 MHz, while Qc is more sensitive to hs, with a maximum variation of about 8 × 103.",
+      "location": "Sec. IV-B, p. 11",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 12(b,c)"
+      ],
+      "summary": "f_r varies by about 100 MHz in each of model and simulation; 8×10³ is the simulation's Q_c range, the model's is 6×10³."
+    },
+    {
+      "id": "D-14",
+      "group": "D",
+      "text": "the overall trend of Qc among the different resonators aligns well with both the simulations and the model results.",
+      "location": "Sec. IV-B, p. 11",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11(b)"
+      ],
+      "summary": "Measured Q_c rises monotonically within each half as model and simulation do."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "A key advantage of the proposed model is its ability to determine parameters with high speed and minimal computational resources, whereas full-wave EM simulations can take hours",
+      "location": "Sec. V, p. 12",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: Sec. II"
+      ],
+      "summary": "Closed-form evaluation is far cheaper than 3D FEM; no timing is reported, but [15] shows a 1000-fold gain even for 2D FEM."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "this model requires additional curve-fitting steps. These steps rely on adequate 3D FEM simulations",
+      "location": "Sec. I, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "[15] fits end-correction coefficients of its circular structure to 3D FEM."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "this model is specifically optimized for planar systems and does not account for the additional complexities introduced by the top metal layer",
+      "location": "Sec. I, pp. 1-2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "[14] treats a planar CPW coupler with equal mode velocities."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Its versatility allows application to both planar and three-dimensional heterogeneous architectures",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. II-D, Sec. III"
+      ],
+      "summary": "Only the top-grounded, edge-coupled flip-chip case is validated; planar, backside-metal and broadside variants are untested proposals."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "The model leverages four-port microwave network analysis, integrating boundary conditions and conformal mapping techniques to compute even- and odd-mode impedances in edge-coupled coplanar waveguide (CPW) structures.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "Describes what Sec. II does."
+    }
+  ]
+}

@@ -1,0 +1,642 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Var(g2 ) = g2 /(N · ⟨k⟩2 ),",
+      "location": "Sec. 2.2, Eq. 5 (also Eq. 13)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.2"
+      ],
+      "summary": "Follows by error propagation for frame-normalised, low-contrast data."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "pulse-to-pulse intensity fluctuations can reduce the experimental SNR significantly.",
+      "location": "Sec. 2.4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The cited abstract reports a substantial SNR loss under conventional analysis."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This equation describes the SNR of multispeckle XPCS at pulsed, fluctuating sources.",
+      "location": "Sec. 2.4, Eq. 21; Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Sec. 2.4, Eqs. 11, 17, 18",
+        "paper: Table 1",
+        "C-001"
+      ],
+      "summary": "Holds for an equal-weight pair average in the shot-noise limit; the CV penalty vanishes with count weighting."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "A numerical validation is shown in Appendix A.",
+      "location": "Sec. 2.4; App. A, Fig. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 7a, Eq. 20"
+      ],
+      "summary": "Plotted 'variance' falls with CV, the reciprocal of what its axis label and Eq. 20 give."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the variance expression becomes singular at CV = 1, while the corresponding SNR tends to zero as CV → 1.",
+      "location": "Sec. 2.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. 2.4, Eq. 18"
+      ],
+      "summary": "True of the gamma model with equal weighting, not of the measurement."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "temporal binning leads to a substantial improvement in SNR in this regime and reveals the non-uniform SNR across τ.",
+      "location": "Sec. 2.5, Fig. 1c,d",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d"
+      ],
+      "summary": "Pair counts per bin rise by about an order of magnitude; the SNR gain is inferred, not plotted."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The analytical model expressed in eq. 21 and 23 reproduces the experimentally observed SNR.",
+      "location": "Sec. 2.5, Fig. 2a; Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 2a",
+        "paper: Table 1",
+        "paper: Fig. 2b"
+      ],
+      "summary": "Matches to within about 8% for long sequential runs at k ≤ 0.5; poorer at small Nrep and, outside the stated regime, at k of 2–7.5; CV term untested."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Due to the applied cross-correlation correction scheme for the AGIPD detector, the SNR calculation needs to be adapted by an additional factor:",
+      "location": "Sec. 2.5, Eq. 23",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 23",
+        "paper: Fig. 2a"
+      ],
+      "summary": "Difference of two equally noisy independent terms; sequential data agree."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "intensity fluctuations of the investigated operation mode are found to cause only a negligible reduction in SNR.",
+      "location": "Abstract; Sec. 2.5; Sec. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 2b",
+        "paper: Table 1"
+      ],
+      "summary": "CV = 0.16–0.18 gives at most about a 3% reduction."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "an SNR > 100 can be reached in this case within 10 min of measurement time at a burst rate of 10 repetitions per second.",
+      "location": "Sec. 2.5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a"
+      ],
+      "summary": "6000 trains take 10 min and give about 107."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Assuming a maximum tolerable dose Dmax , Eq. 25 implies that the admissible pulse intensity (and thus Φ̄0 ) decreases as Nfr increases.",
+      "location": "Sec. 2.6, Eqs. 24–26",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 24–26"
+      ],
+      "summary": "Units and algebra check out."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "for a fixed maximum dose, acquiring fewer frames at higher per-pulse intensity yields a higher SNR than distributing the dose over a larger number of low-intensity frames.",
+      "location": "Abstract; Sec. 2.6; Sec. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eqs. 21, 26",
+        "paper: Table 1"
+      ],
+      "summary": "SNR scales as (Nfr−1)^-1/2 at fixed dose and train number; 100 versus 350 pulses agrees."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Irrespective of the specific sample, Figs. 3 a) and b) reveal that fewer frames acquired at higher per-pulse intensity outperform many low-intensity frames in terms of SNR.",
+      "location": "Sec. 2.6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Sec. 3.2",
+        "C-008"
+      ],
+      "summary": "True where tolerance is set by dose alone; the paper later reports rate sensitivity."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the two data points stemming from the normal bunch pattern follow the sketched scaling very well",
+      "location": "Sec. 3.2, Fig. 3a",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "paper: Fig. 3a"
+      ],
+      "summary": "Consistent, but threshold steps of 1.8 cannot distinguish the exponent well."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the black data point obtained with the rolling pattern suggests that the scaling is somewhat less steep than indicated by the red constant-dose-constraint lines.",
+      "location": "Sec. 3.2, Fig. 3a",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "The point lies about four times below the constant-dose extrapolation."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "offers the possibility to reduce the number of pulses per sample spot to Nf r = 3, without reducing the temporal range probed by g2 (q, τ )",
+      "location": "Sec. 3; App. C, Table 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2",
+        "paper: Fig. 6g"
+      ],
+      "summary": "Patterns span 443 ns to 155 µs, as the sequential train does."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The onset of radiation damage can be seen by a decrease of correlation for higher intensities.",
+      "location": "Fig. 4a caption",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a",
+        "C-006"
+      ],
+      "summary": "A beam-induced decrease is shown; damage is not separated from heating."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the threshold ⟨k⟩m is defined as the value at which g2 (⟨k⟩) decayed to 0.975 · g20 .",
+      "location": "Sec. 3.1, Eq. 27",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Fig. 4a puts the threshold where g2 has hardly changed; 0.975 g2⁰ is never reached near there."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "This procedure is repeated for all pulse-pairs and q-bins, which results in the correlation function displayed in Fig. 4 d).",
+      "location": "Sec. 3.1, Fig. 4d",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "Smooth decays over seven q values are shown."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "this correlation function is obtained with significantly higher single-frame intensities as studied using the conventional scheme",
+      "location": "Sec. 3.1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "C-004",
+        "C-005"
+      ],
+      "summary": "No count rate or factor is given for the conventional ferritin measurements."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the onset occurs at lower ⟨k̄⟩ for the later pulses (red) and at higher ⟨k̄⟩ for earlier (blue)",
+      "location": "Sec. 3.2, Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5",
+        "C-002"
+      ],
+      "summary": "Late pulses reach 4.15 against 2.04 (10⁹ Å²/s) at the same k."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "This scheme enables more than an order-of-magnitude increase in the accessible per-pulse intensity while maintaining equilibrium dynamics.",
+      "location": "Abstract; Sec. 3.2, Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06"
+      ],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Relative to the full 350-pulse train limit (k ≈ 0.1), even conservative rolling points are over ten times higher."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "measurements with less pulses (Nf r = 100) reach consistently a higher SNR. This confirms the previous statement",
+      "location": "Sec. 3.2, Table 1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: Sec. 3.2"
+      ],
+      "summary": "Higher at every q; the 100-pulse set is the first 100 pulses of a brighter 350-pulse run."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "The highest overall SN Rpp can be achieved using the rolling bunch pattern due to the higher attainable intensities",
+      "location": "Sec. 3.2, Table 1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-07"
+      ],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "Per-pair SNR is 9–13 times the 100-pulse and 25–34 times the 350-pulse values."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "the experimentally obtained SN Rpp reaches only 60 − 90% of the expected values.",
+      "location": "Sec. 3.2, Table 1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "Table ratios are 0.58–0.91."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "Potential contributions from increased beam position fluctuations in the rolling bunch pattern can be excluded, since the speckle contrast β obtained from the y-axis intercept",
+      "location": "Sec. 3.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-10"
+      ],
+      "basis": [
+        "paper: Fig. 6a,d,g",
+        "paper: Table 1"
+      ],
+      "summary": "Contrast is not identical, and a mean contrast does not bound pair-to-pair variation."
+    },
+    {
+      "id": "D-12",
+      "group": "D",
+      "text": "Intensity fluctuations can also be ruled out as the origin of the discrepancy, as they are already incorporated in the theoretical expectation value",
+      "location": "Sec. 3.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-10"
+      ],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "CV is nearly the same and enters as a few percent."
+    },
+    {
+      "id": "D-13",
+      "group": "D",
+      "text": "overall SNR per unit measurement time reaches close to that of the conventional sequential scheme in the present implementation.",
+      "location": "Sec. 4; Sec. 3.2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-09",
+        "D-10"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: App. C"
+      ],
+      "summary": "At one lag it is 59–82% of the 350-pulse and 39–58% of the 100-pulse sequential SNR per minute."
+    },
+    {
+      "id": "D-14",
+      "group": "D",
+      "text": "the rolling pattern is particularly beneficial for weakly scattering samples for which detector-imposed intensity limits would otherwise make the experiment impossible.",
+      "location": "Sec. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 3a",
+        "paper: Sec. 3.2"
+      ],
+      "summary": "Follows from dose scaling; no weak scatterer or detector-limited case was measured."
+    },
+    {
+      "id": "D-15",
+      "group": "D",
+      "text": "The successful reconstruction of a full correlation function from acquisitions with varying delay times is additionally encouraging for future twin-bunch experiments",
+      "location": "Sec. 4",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Figs. 4d, 6g"
+      ],
+      "summary": "Assembly of g2 from separate delays is demonstrated."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "inserting a monochromator can reduce the SNR even if it increases the contrast of the correlation function.",
+      "location": "Sec. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Sec. 2.4, Eqs. 11, 21",
+        "C-001"
+      ],
+      "summary": "Shown for equal pair weighting only; no monochromatic or seeded data."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Such a source could provide an almost ideal platform for coherent scattering experiments in the future.",
+      "location": "Sec. 4",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-014"
+      ],
+      "summary": "A hedged outlook consistent with the narrow bandwidth reported for the cavity source."
+    }
+  ]
+}

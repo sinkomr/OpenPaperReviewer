@@ -1,0 +1,646 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The chip keeps the stray capacitance at 0.5 pF and lets us compare several matching circuits on the same microscope.",
+      "location": "Abstract; Sec. III, Fig. 2b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Off-sample fits give 515.6-530.5 fF on three chips; model-dependent and without uncertainty."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "A single equivalent-circuit model, with only two parameters that vary between chips, describes all circuits.",
+      "location": "Abstract; Sec. II, Figs 2b,c",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "Phase is reproduced; magnitude differs by about 0.3 dB rms overall and 0.7-0.8 dB rms near the resonances."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This stray resonance is therefore unrelated to our matching circuits, most likely related to stray coupling of the STM cables",
+      "location": "Sec. II, p. 2",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "The no-circuit reference trace that would show it is not displayed."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "We assume that the resistivity of the copper wire of the inductor lowers by a factor η = 5.5 under cryogenic conditions, similar to values found in Ref [29]",
+      "location": "Sec. II, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited work uses a factor 5 for copper at 4 K (on-chip metal)."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "two to twenty times smaller than the 1 to 10 pF usually quoted for microwave scanning probes",
+      "location": "Sec. III, p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-005"
+      ],
+      "summary": "Cited review and a recent RF-STM give about 1 pF or below, so the usual advantage is at most about twofold against them."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "this frequency shifts slightly, due variations in stray capacitance of ∼10s of aF upon reinserting the tip-chip",
+      "location": "Sec. IV, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs 2e, 3, 4b, 4f"
+      ],
+      "summary": "Quoted f0 values span 1 MHz, which would correspond to a few fF, and no remount data are shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The fits give the same tip capacitance versus height for two different matching circuits (red and blue).",
+      "location": "Sec. III, Fig. 2d",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "Extracted curves of the two chips agree to a few aF over a 61 aF range."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The model of Ref. [16], with Cstr = ε0 A/(L+d) and Cts = 2πε0 rtip ln (8rtip /d), reproduces this result for a tip with length L = 3.40 mm long and A = 201 mm2 with an effective radius rtip = 100 nm",
+      "location": "Sec. III, Fig. 2d; abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "A 100 nm radius follows from the chosen stray term; letting that term float gives about 160-190 nm, range about 100-350 nm."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the capacitance predominantly shows up in the phase",
+      "location": "Abstract; Secs III, IV",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs 2e, 3a"
+      ],
+      "summary": "Phase changes linearly with tip capacitance while the magnitude change on resonance is negligible."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The model predicts that the phase near the resonance frequency changes linearly with capacitance, with a slope of −5.80 × 10−5 rad/aF for the 220 nH circuit",
+      "location": "Sec. III, Fig. 2e",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The plotted model lines have the quoted slopes."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The measurements on the two circuits without CM agree with this prediction (Fig. 2e). Hence, the replaceable circuits set the sensitivity to the reactive channel in a controlled way.",
+      "location": "Sec. III, Fig. 2e",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2e"
+      ],
+      "summary": "The capacitance axis appears to come from the same fits, so this is a consistency check rather than an independent test."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "whereas the junction resistance changes its depth in the magnitude of the S parameters as predicted from the DC setpoint.",
+      "location": "Abstract; Sec. IV, Fig. 3a",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Trend and saturation are predicted; absolute values differ by 0.15-0.3 dB and the 180 nH span by about a quarter."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "that its microwave resistance equals the DC value RJ = VDC /Itun , which holds for the nearly ohmic Au(111) junction at the small biases used here",
+      "location": "Sec. IV, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. IV, Fig. 3b"
+      ],
+      "summary": "The RF swing at full power is far above the mV biases; the assumption rests on power independence, not on small bias."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Cts grows by only 3.6 aF between RJ = 100 MΩ and 0.1 MΩ, which moves the phase by at most 2.1 × 10−4 rad and the magnitude by at most 1.6 × 10−4 dB.",
+      "location": "Sec. IV, p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs 2d, 2e"
+      ],
+      "summary": "Consistent with the fitted slopes and with a logarithmic capacitance law."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Above a few MΩ the matching amplitude saturates, so the present circuits are most sensitive at low junction resistance.",
+      "location": "Sec. IV, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Both data sets and model flatten above a few MOhm."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "On Au(111), the trend does not depend on which DC bias and current give a particular RJ (tested between 0.5 and 3 mV)",
+      "location": "Sec. IV, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Points at different bias fall on one curve within about 0.1 dB."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "nor on the microwave input power Pin between -55 and 0 dBm (Fig. 3b)",
+      "location": "Sec. IV, Fig. 3b",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Below about -40 dBm the error bars are as large as the effect of RJ, so independence is tight only at higher power."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "for both circuits we can predict its sensitivity and interpret a change in S11 quantitatively as a change in tip–sample impedance, once the stray capacitance has been determined off sample.",
+      "location": "Sec. IV, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3a, Fig. 4f"
+      ],
+      "summary": "Small changes are predicted to about 10 % at the step; absolute values carry 0.15-0.3 dB offsets."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "With the DC bias line disconnected, the microwave response alone images the Au(111) herringbone reconstruction",
+      "location": "Abstract; Sec. V, Fig. 4a",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a, 4c"
+      ],
+      "summary": "Diagonal stripes with the orientation and spacing of the topography are visible in the microwave map."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "resolving height changes of about 20 pm",
+      "location": "Abstract; Secs V, VI",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a, 4b, 4d"
+      ],
+      "summary": "A corrugation of tens of pm is visible as a pattern; a 20 pm resolution is not shown by a noise or correlation analysis."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "matches the DC topography recorded beforehand on the same region (Fig. 4c, d).",
+      "location": "Sec. V, Figs 4c,d",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "Orientation and period match; the plotted line traces are uncorrelated point by point."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "showing atomic resolution",
+      "location": "Fig. 4a caption",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "No atomic lattice is visible and the 0.24 nm pixel is close to the 0.29 nm Au spacing."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Across a monatomic step, the contrast is more than three orders of magnitude larger than the capacitive channel can produce",
+      "location": "Abstract; Sec. V, Fig. 4f",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4f, Sec. V"
+      ],
+      "summary": "The constant-current null and the capacitance estimate exclude the capacitive channel; the stated factor is taken up in D-06."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "which moves the magnitude by at most 1.6 × 10−4 dB, more than three orders of magnitude less than observed",
+      "location": "Sec. V, p. 6; abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4f"
+      ],
+      "summary": "The ratio is about 1400 at 0.9 MOhm but about 410 at 3.1 MOhm."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "depends on the junction setpoint as the model predicts.",
+      "location": "Abstract; Sec. V",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4f"
+      ],
+      "summary": "Predicted 0.209 and 0.060 dB against measured 0.229 and 0.066 dB."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "In constant current, where the feedback holds RJ fixed and the tip follows the surface, the contrast disappears.",
+      "location": "Sec. V, Fig. 4f",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Constant-current traces step by 0.006 and 0.002 dB."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "single-electron tunneling is blocked and the junction turns from a resistance into a capacitance Cdyn = ℏ/(2RJ ∆)",
+      "location": "Sec. VI; Eq. A35",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. A4"
+      ],
+      "summary": "Independently recovered from the Kramers-Kronig response of an NIS junction."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "a kinetic inductance Lk set by the phase stiffness of the condensate. Notably, Lk depends on ξ rather than on the tip radius; for a bulk sample, Lk ≈ ℏ/(2π2 σD ∆ξ)",
+      "location": "Sec. VI; Eqs A34, A40",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. A40",
+        "C-008"
+      ],
+      "summary": "Matches the hemispherical spreading integral of the dirty-limit kinetic inductivity with an inner cutoff at xi."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "In series with the junction, the sample adds a resistance, because the injected quasiparticle current converts into supercurrent only within about a coherence length ξ of the tip",
+      "location": "Sec. VI; Eqs A27, A41, Table I",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs A27, A41, Table I"
+      ],
+      "summary": "The appendix gives inconsistent 3D prefactors and does not discuss subgap dissipation."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Both terms are most sensitive to the superfluid weight close to the tip.",
+      "location": "Sec. VI; Appendix A4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs A46-A52, Table II"
+      ],
+      "summary": "The qualitative statement holds for r much less than xi; the formulas are dimensionally incomplete."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "This is the same zero-bias, linear-response configuration as in Fig. 4a.",
+      "location": "Sec. VI, p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a caption, Sec. II, Fig. 2"
+      ],
+      "summary": "At the Fig. 4a power the tip RF swing is of order 0.1 V, far above any superconducting gap."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Read out through the tunnel junction, the superconducting response would thus be resolved on the scale of ξ, nanometers to tens of nanometers, rather than on the 100 nm scale of the capacitive channel.",
+      "location": "Sec. VI, p. 6",
+      "type": "significance",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d, Eq. A35"
+      ],
+      "summary": "The sample terms are many orders below detection, and the tip capacitance bypasses the junction over the 100 nm scale."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "we propose it as a route to measuring the local impedance of inhomogeneous conductors and superconductors.",
+      "location": "Abstract; Sec. VI",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I, Sec. VI"
+      ],
+      "summary": "The platform reads tip-sample impedance dominated by the junction; reaching superconducting sample impedance is not shown and estimated to be out of reach."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The in situ replaceable tip-chip thus enables flexible, impedance-matched microwave STM",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs 1-4"
+      ],
+      "summary": "Three circuits are demonstrated on one microscope with STM operation; matching is partial (overcoupled), as the paper says."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "However, the contributions to the tip–sample impedance have not been separated quantitatively in this regime.",
+      "location": "Sec. I, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-009"
+      ],
+      "summary": "Earlier work modelled parallel capacitive and tunnel impedances in the tunneling regime, and calibrated junction conductance against capacitance."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "atomic resolution is achieved when measuring in the tunneling regime [14].",
+      "location": "Sec. I, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited work shows atomic resolution on HOPG and Au(111)."
+    }
+  ]
+}

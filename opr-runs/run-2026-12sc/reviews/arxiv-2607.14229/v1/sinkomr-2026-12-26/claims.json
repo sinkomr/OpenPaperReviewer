@@ -1,0 +1,653 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Despite the many permutations of circuit geometry that have been explored [8–13], Josephson connectivities have so far been planar, making them effectively low-dimensional.",
+      "location": "Opening paragraph (abstract), p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2, refs [29,30]",
+        "C-001"
+      ],
+      "summary": "Holds only for circuit-QED qubit circuits; transport crossbar arrays of 9×9 and 18×18 wires, which the paper cites, were already non-planar."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Here we show that a non-planar qubit – a 3 × 3 crossbar Josephson array – gives rise to flux-tunable Z3 combinatorial gauge symmetry (CGS)",
+      "location": "Abstract; Circuit concept, p. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 1, Eq. S9",
+        "C-002"
+      ],
+      "summary": "For equal junctions and a matter-symmetric capacitance matrix, the symmetry at flux 1/3 follows; the review's own minimization finds six identical wells."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the star operator A = Z1 Z2 Z3 (Fig. 1c) satisfies A = e±i2π/3 in the six ground states. The effective low-energy Hamiltonian at Φ = Φ0 /3 can therefore be written as Hstar = J(A + A† )",
+      "location": "Circuit concept, Eq. 2, p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 2, Fig. 1c"
+      ],
+      "summary": "Recomputed: the A=1 states cost 3(√3−1)EJ more than the A≠1 states, which matches J=(√3−1)EJ."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "CGS is non-perturbative, meaning it is not broken by quantum fluctuations. This feature is ensured if the 6 × 6 capacitance matrix C is invariant under permutations of the matter wires [14, 15]",
+      "location": "Circuit concept, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-006"
+      ],
+      "summary": "Ref [15] states the non-perturbative exactness; with the junctions equal, as the paper assumes, a matter-permutation-invariant C preserves it."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "which we verify to within 6% using finite-element simulations",
+      "location": "Circuit concept, p. 3; Sec. SII",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. S2"
+      ],
+      "summary": "The largest departure in the simulated matrix from the symmetrized values is about 6%."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "potentially enabling spin-liquid behavior when networked into a lattice [14, 15]",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "As a hedged statement it matches ref [15], which obtains a Z3 quantum double once capacitances are also dimerized."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The observed features have a periodicity of ∆B ≈ 86 µT, close to the expected period of 80 µT for our loop area, which confirms that the response faithfully tracks the flux Φ threading the waffle.",
+      "location": "Results, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a, Fig. 2b"
+      ],
+      "summary": "Features are consistent with an 86 µT period and put flux 1/3 at 28.7 µT; the 7% offset from geometry is left unexplained."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "At zero magnetic flux the spectrum is featureless below 10 GHz, qualitatively reflecting the presence of a single, stiff minimum",
+      "location": "Results, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "Fig. 3a shows the lowest zero-field lines near 10.9 GHz, as theory predicts."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The neural-network-determined spectra reproduce all major features observed in the experiment, including the initial lowering of spectral features as B is increased from zero, subsequent splitting and non-monotonic field evolution, and flat spectral features",
+      "location": "Results, p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a,b"
+      ],
+      "summary": "The listed features appear in both panels, and an independent exact diagonalization by this review gives the same ones."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The observed excitation spectrum shows excellent agreement with predictions from a neural network trained to generate variational quantum states [16], demonstrating that we have predictive power over our high-dimensional quantum system.",
+      "location": "Abstract, p. 1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Sec. SIII E, Figs. 3, 4b"
+      ],
+      "summary": "Agreement is good in structure, but EJ is fitted to the data, no overlay or residuals are shown, and the lower branch differs by about 0.5 GHz near half flux."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Quantitative discrepancies between experiment and theory likely originate from differences between the experimental parameters, such as the Josephson and charging energies, and those assumed in theory.",
+      "location": "Results, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. SIII E"
+      ],
+      "summary": "A hedged and reasonable attribution; solver error, checked by this review, is mostly smaller than the discrepancies."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Neural networks are uniquely suited to this problem: their expressive variational Ansätze can capture the complexity of high-dimensional quantum states in ways that traditional methods cannot.",
+      "location": "Results, p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. SIII D, Eq. S48"
+      ],
+      "summary": "The five-dimensional periodic Hamiltonian is solved by ordinary sparse diagonalization on a four-core machine, as this review did."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "Statistical uncertainties in the single-state energies are on the order of 0.01 GHz, and are estimated using a block jackknife over the final Monte Carlo energy-matrix estimates.",
+      "location": "Sec. SIII D, p. S7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d"
+      ],
+      "summary": "Statistical errors may be that small, but points at the CGS flux lie up to about 0.2 GHz above the converged spectrum."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "NN-VMC is the more accurate numerical approach and shows better consistency with experiment, so 68 GHz is a faithful estimate of the experimental EJ .",
+      "location": "Sec. SIII E, p. S7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. SIII E"
+      ],
+      "summary": "68 GHz is an effective fit value with no independent measurement or uncertainty; the harmonic fit gives 63 GHz."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "a signature of the system’s evolution between one, four, six, and two degenerate minima (Fig. 3d)",
+      "location": "Results, p. 3–4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d, Fig. S2"
+      ],
+      "summary": "Recomputed minima of the potential give exactly this sequence."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "we infer that the two low-lying bands below the CGS flux (Φ/Φ0 < −1/3) arise from tunneling between the two degenerate minima (Fig. 3d)",
+      "location": "Results, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3d"
+      ],
+      "summary": "Exact diagonalization gives two lines split by about 0.7 GHz at flux −0.38, where each well alone has one mode."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "These two tunneling-split bands are also resolved in experiment, and are marked by blue dashed lines in Fig. 3c.",
+      "location": "Results, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c, Fig. 4b,c"
+      ],
+      "summary": "Lines near 4.83 and 5.56 GHz are visible, close to the computed pair."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Overall, the excellent qualitative agreement between the measured and calculated spectra provides strong evidence that the desired Josephson potential V (Eq. 1), along with a properly symmetrized capacitance, has been realized in our device.",
+      "location": "Results, p. 4–5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3, Eqs. S2, S3"
+      ],
+      "summary": "The spectra support a potential of the form of Eq. 1; they are not shown to distinguish exact symmetry from junction or capacitance asymmetry at about the percent level."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "At fluxes slightly above the CGS point (Fig. 4a), a quadruplet of features is observed",
+      "location": "Results, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Four lines above and two per band below the CGS flux are clearly visible."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The multiplicity of each two-tone band reflects the number of populated global minima.",
+      "location": "Sec. SIV D, p. S9; applied in Results, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. SIV E, Fig. S5"
+      ],
+      "summary": "The counting rule needs disorder-localized wells; in the ideal circuit tunneling and parity give other counts, and higher bands and CGS depart, as the paper says."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "The same fine-structure counts are also visible in the NN-VMC bands in Fig. 3d, although the magnitude of the splittings is comparable to our numerical accuracy.",
+      "location": "Results, p. 5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-07"
+      ],
+      "basis": [
+        "paper: Fig. 3d"
+      ],
+      "summary": "Splittings at the level of numerical accuracy cannot be counted, and the exact spectrum shows a different pattern."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Fine-structure splittings near the CGS point are compatible with weak tunneling or symmetry breaking due to experimental imperfections.",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "The sizes of the splittings, 30–110 MHz, fit a combination of tunneling and small asymmetry."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "the proximity of the four-fold and two-fold multiplets in the low-lying bands, which converge at the critical CGS point, confirms the existence of six minima at the CGS point.",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Fig. 4, Fig. S5b"
+      ],
+      "summary": "Six minima follow from the model that matches the data; line counting does not confirm them, since no count is possible at the CGS flux."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "The local minima that appear slightly away from the critical point are separated from the global minima by an energy larger than kB T , so they are effectively unoccupied in our experiments.",
+      "location": "Sec. SIV C, p. S8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S1"
+      ],
+      "summary": "Local minima are weakly populated, but Table S1 values do not all follow from the stated potential, and temperature is assumed."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "This allows the waffle phases to hop many times among the degenerate minima during the collection of each two-tone data point.",
+      "location": "Sec. SIV A, p. S8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. SIV A"
+      ],
+      "summary": "A bare tunnel rate does not give the hopping rate when wells are offset by more than the tunnel matrix element, which is likely with disorder."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "Above CGS, where four minima are populated, both the harmonic approximation and NN-VMC predict a fourfold splitting, but we resolve only three lines (Fig. S5c).",
+      "location": "Sec. SIV E, p. S9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S5"
+      ],
+      "summary": "The three-line panel is S5d, not S5c; the text has the two panel labels exchanged."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the doubling arises from differing resonator couplings among the waffle minima, specifically in the four-minima region.",
+      "location": "Results, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5, Fig. S6"
+      ],
+      "summary": "The harmonic calculation reproduces where the doublets appear and where a single line remains."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "We additionally use the superconducting cavity to externally induce symmetry breaking, observing a restoration of symmetry at the CGS point where ground states differ only by a Z3 phase.",
+      "location": "Abstract, p. 1",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "The resonator doublet visibly merges toward the computed CGS field, within the linewidth of the data."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Thus, the restoration of degeneracy at Φ = −Φ0 /3 is a key signature of the star Hamiltonian Eq. 2.",
+      "location": "Results, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 5, Eq. 2"
+      ],
+      "summary": "Merging is consistent with the symmetry of the potential; it does not measure the star energy J or the A-dependence of Eq. 2."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "These results demonstrate that the required Z3 CGS can be faithfully realized in a superconducting circuit, establishing the waffle as a building block for quantum spin liquids",
+      "location": "Introduction, p. 2; repeated in Discussion, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Eq. S2, Figs. 3–5",
+        "C-005"
+      ],
+      "summary": "An approximately symmetric circuit is shown; the paper bounds no residual asymmetry, and percent-level junction spread would split the six wells by gigahertz."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The observed flux-dependent eigenmode spectrum provides direct evidence for the predicted landscape of V .",
+      "location": "Discussion, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 3, Fig. 5"
+      ],
+      "summary": "Line positions, dome, crossing and resonator doublets follow the predicted landscape; the evidence is by comparison with a model."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "We have measured a second device, observed similar phenomena, and also measured Rabi oscillations (Fig. S7).",
+      "location": "Discussion, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S7"
+      ],
+      "summary": "Fig. S7 shows a faint dome and Rabi oscillations away from CGS; fine structure and resonator doublets are not shown for device two."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "The natural next step is to build devices deep in the quantum regime and tile many such waffles into a honeycomb lattice, where the interplay of inter-vertex couplings and charge fluctuations should give rise to the fully interacting Z3 quantum double",
+      "location": "Discussion, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Ref [15] shows the star term here is inverted and leaves a massive degeneracy unless capacitances are also dimerized, which the paper does not say."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "This work initiates a general program exploring lattice gauge theories [17–19] using the toolbox of circuit quantum electrodynamics.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "Superconducting circuits were already used experimentally to study lattice gauge invariance; the new element is the CGS crossbar route."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "Nonplanar qubit with tunable gauge symmetry",
+      "location": "Title, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S7b"
+      ],
+      "summary": "A nonplanar multi-mode circuit is shown; no qubit subspace or coherence is characterized at the symmetric point."
+    }
+  ]
+}

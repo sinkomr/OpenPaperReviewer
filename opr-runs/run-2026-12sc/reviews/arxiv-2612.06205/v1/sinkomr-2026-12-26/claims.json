@@ -1,0 +1,543 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Because the injected noise bandwidth is much larger than the linewidth of the oscillator, the system experiences an effectively Markovian thermal reservoir.",
+      "location": "Sec. II, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "broadband noise far wider than the linewidth justifies the Markovian bath"
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The agreement between these independent methods establishes a consistent calibration between the injected noise power and the equilibrium thermal occupation of the bosonic mode.",
+      "location": "Sec. II, p. 4; App. C",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7d, App. C p. 20"
+      ],
+      "summary": "the simulation-free check reads 25–40% lower than the calibration used at nth of 100–350"
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "We demonstrate the robustness of our protocol by tuning up to nth = 1400 ± 100, corresponding to a noise temperature exceeding 300 K at the resonance frequency of the cavity of approximately 6 GHz.",
+      "location": "Sec. I, p. 2; title; abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 7d, App. C"
+      ],
+      "summary": "1400 rests on one extrapolated calibration family and the quoted uncertainty omits method spread"
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "This enables the transmon to remain a coherent ancilla while interacting with a thermal bosonic mode for nth > 103 .",
+      "location": "Sec. II, p. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [],
+      "summary": "fringes are well above shot noise at the highest noise setting"
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Under ideal conditions of no decoherence during the sensing protocol, the measurement outcome retains sensitivity for arbitrarily large nth .",
+      "location": "Sec. I, p. 2; App. G1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "analytic result checked"
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "it can be shown that for this cat state sensing protocol using an ideal conditional displacement gate, the accrued phase during the protocol is entirely independent of the initial state of the cavity",
+      "location": "Sec. III, p. 4; App. G2a",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "algebra checked"
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "In contrast, the smallest cat state investigated retains significant sensitivity up to thermal occupations of nth ≈ 1400.",
+      "location": "Sec. III, p. 6",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [],
+      "summary": "resolved fringe and Fisher information above the homodyne line"
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Our experiment achieves a larger sensitivity than that achievable with an idealized homodyne detection protocol with access to 130× more sensing rounds at nth ≈ 300, and 10× more sensing rounds at nth ≈ 1000.",
+      "location": "Sec. I, p. 3; abstract; Sec. VI",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Figs. 2d, 7d, 11c, Eq. (D5)"
+      ],
+      "summary": "arithmetic holds but the factor depends on an unresolved 40% calibration offset"
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Equivalently, a single-mode squeezed state protocol would need to squeeze the initial state by more than 20 dB to achieve the same Fisher information",
+      "location": "Sec. III, p. 6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Figs. 2d, 7d, Eq. (D11)"
+      ],
+      "summary": "above 20 dB on the chosen calibration only"
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Our cat-qubit protocol is more efficient, obtaining a Fisher information which scales as F = 4β 2 = 16n (since n = (β/2)2 ).",
+      "location": "Sec. III, p. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "both expressions recomputed"
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "we show how Gaussian protocols that squeeze the initial state of the bosonic mode have a sensitivity that at best scales as 1/nth , independent of the measurement implemented.",
+      "location": "Sec. I, p. 3; App. E",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "limits and one closed form checked"
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Despite this, the interferometric structure of the protocol renders the dark-count probability robust to thermal noise up to nth ≈ 10, beyond which it increases more noticeably.",
+      "location": "Sec. IV, p. 8",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "the deepest circuits' dark count rises by about 40% before nth = 10"
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Over the full range of thermal occupations considered, the sensitivity reduces with nth , but still remains greater than 0",
+      "location": "Sec. IV, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "several depths remain positive beyond their error bars"
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "At nth ≈ 70, the PNR protocol requires a factor of 200 more samples to match the experiment’s sensitivity.",
+      "location": "Sec. IV, p. 8; abstract (as heterodyne); Sec. VI",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Figs. 3d, 7d, 13b, Eq. (D39)"
+      ],
+      "summary": "order-100 advantage holds; the value 200 depends on calibration and depth selection"
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The sample advantage tends to increase with ncutoff , exceeding 500 at ncutoff = 1.",
+      "location": "Sec. IV, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-02"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Figs. 7d, 13b"
+      ],
+      "summary": "holds on the chosen calibration only"
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "our variational protocol achieves a sensitivity which increases with N , converging to the theoretical upper bound of η = 2ncutoff + 1",
+      "location": "Sec. IV, p. 8",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3c, 12, App. G1"
+      ],
+      "summary": "convergence to the bound is not shown and does not apply to the large-nth line"
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "Thus, even for an ideal detector, thermal occupation both produces a background click probability and reduces the sensitivity to a weak displacement.",
+      "location": "App. D4, p. 25",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "standard results, recomputed"
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "As nth increases, however, deeper circuits become more sensitive to thermal fluctuations and consequently shallower circuits achieve the highest classification accuracy.",
+      "location": "Sec. V, p. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "visible in the data"
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "We train the protocol for circuit depths up to N = 5, beyond which no further improvement in experimental performance is observed.",
+      "location": "Sec. V, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "the data behind the statement are not shown"
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "For sufficiently large nth , the heterodyne performance rapidly degrades to random guessing",
+      "location": "Sec. V, p. 9; Fig. 4c",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (D6), Fig. 4c, Fig. 14a"
+      ],
+      "summary": "chance is reached only gradually; the plotted baseline lies well below what a threshold achieves"
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "our protocol provides an advantage of 20 percentage points for nth ≈ 10.",
+      "location": "Sec. V, p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-03"
+      ],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Eq. (D6), Fig. 4c"
+      ],
+      "summary": "margin is about 14 points with the recomputed baseline"
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "For nth up to 1000 a smaller improvement that is still statistically above random guessing is observed.",
+      "location": "Sec. V, p. 9",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "points at 1000 are consistent with 50% within their error bars"
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "At nth ≈ 70, our N = 3 protocol achieves the same classification accuracy as ideal heterodyne measurement would for s = 5; in other words, our protocol is able to classify a signal 5× weaker with the same accuracy.",
+      "location": "Sec. V, p. 9; abstract; Sec. VI",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-03",
+        "A-02"
+      ],
+      "depends_on": [
+        "D-03",
+        "A-02"
+      ],
+      "basis": [
+        "paper: Figs. 4c, 14a, Eq. (D6)"
+      ],
+      "summary": "advantage holds; the factor is about 4 for an area-uniform dataset"
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "At nth ≈ 300, our protocol achieves the same accuracy at a signal strength 8× weaker.",
+      "location": "Sec. V, p. 9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-03"
+      ],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Eq. (D6), Fig. 4c"
+      ],
+      "summary": "the factor is about 4.5 for the dataset as drawn, 5.5 at most"
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Our protocols are robust to the initial thermal state of the bosonic sensing mode and remained effective in experiment for nth up to approximately 1400",
+      "location": "abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Figs. 2d, 3, 4c, 13"
+      ],
+      "summary": "the top of the range applies to one of three protocols"
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "We demonstrated three distinct displacement-sensing tasks; for each, our protocol achieves a substantial advantage over a conventional baseline protocol.",
+      "location": "abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "advantages remain large after the corrections found"
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "For all the tasks considered, our protocol achieves a higher sensitivity than SU(1,1) interferometry at the same n.",
+      "location": "Sec. I, p. 3",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4c, 10, 12, App. F. Severity: the abstract and Sec. VI draw no SU(1,1) comparison, so the paper's conclusions stand"
+      ],
+      "summary": "not shown for classification, where the plotted SU(1,1) line is higher"
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Our work provides a path for quantum displacement sensing to be performed in settings where isolating the sensor from thermal baths is impractical or even infeasible.",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "demonstrated with an engineered bath and cold ancilla"
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Our protocols can enhance sensitivity at low frequencies, which would substantially increase the scan rate.",
+      "location": "Sec. VI, p. 10",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VI, App. A"
+      ],
+      "summary": "asserted without analysis"
+    }
+  ]
+}

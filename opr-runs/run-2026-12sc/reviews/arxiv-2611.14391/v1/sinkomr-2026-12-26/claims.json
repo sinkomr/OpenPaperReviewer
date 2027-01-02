@@ -1,0 +1,555 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Rapid and high-fidelity qubit reset is essential for quantum state initialization and quantum error correction.",
+      "location": "Abstract, sentence 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: introduction"
+      ],
+      "summary": "Standard background for error correction."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Conventional reset protocols for superconducting qubits often rely on dissipative elements connected to external circuitry, exposing qubits to thermal noise from higher-temperature environments.",
+      "location": "Abstract, sentence 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: introduction",
+        "C-006"
+      ],
+      "summary": "External-port designs exist; noise exposure is a general design concern."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "This architecture provides Purcell protection while isolating the qubits from warmer external circuitry.",
+      "location": "Abstract, sentence 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c, Fig. 2a, Fig. S8, p. 3",
+        "C-003"
+      ],
+      "summary": "Flat off-resonance T1, the model's Purcell limit and on-chip terminations support the claim; the coherence cost of the added structure is not measured."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The decay rate κr = Rs /L is therefore",
+      "location": "p. 2, Eq. (1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), SM I"
+      ],
+      "summary": "Derivation and 10.0 MHz design value recompute."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The lumped-element model is validated by finite-element electromagnetic simulation results as shown in Fig. 1(f)",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1f, Fig. S2",
+        "C-002"
+      ],
+      "summary": "Simulation and model agree at the design point; the Fig. S2 fit uses a slightly smaller M."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The lumped model predicts that κr /2π remains within 8.3–12.5 MHz for termination resistances within ±20% of the nominal 50 Ω value",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Fig. S1"
+      ],
+      "summary": "Recomputes, also for the finite 19 mm line."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The resistive terminations consist of a 45-nm-thick PdAu alloy film (the light part in Fig. 1(d)) with a Pd:Au mass ratio of 1 : 1",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1d",
+        "C-007",
+        "C-008"
+      ],
+      "summary": "Stated fabrication fact; PdAu resistors are established."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "without requiring additional reset-specific cryogenic ports or control requirements",
+      "location": "p. 5, conclusion",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1c, Fig. S6"
+      ],
+      "summary": "Reset uses the flux line and a self-terminated line."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We achieve a median reset time constant of approximately 48 ns for the |g⟩ − |e⟩ transition",
+      "location": "Abstract; conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S7 (+0 MHz), Fig. 2c, SM IV B, SM VI"
+      ],
+      "summary": "The fit median recomputes and the raw traces reach 1/e near 55 ns; the decay is not exponential, so 48 ns does not predict later residuals."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "exhibits strongly enhanced relaxation near the dissipator frequency ωr . In contrast, at large detunings (typically > 500 MHz in our experiment), the relaxation time becomes nearly frequency independent",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a, Fig. S8"
+      ],
+      "summary": "Seen for all 20 qubits, with extra defect-like features."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the extracted parameters satisfy |g| > κr /4, placing the system in the strong-coupling regime",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8, Fig. S7"
+      ],
+      "summary": "All 20 fitted pairs satisfy it, and many resonant traces show revival."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "have medians of g/2π = 5.5 MHz and κr /2π = 11.0 MHz",
+      "location": "p. 4; SM VI",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8, Fig. S9"
+      ],
+      "summary": "Medians recompute, but the fits fail at resonance and separate g from kappa_r weakly."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The measured median reset lifetime is 48.1 ns, compared with the model prediction of 28.9 ns",
+      "location": "SM VI, Fig. S9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S9, Eq. (S21)"
+      ],
+      "summary": "Numbers recompute but compare a fitted exponential time with an envelope time."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Such pulse distortions may also affect the short-time population dynamics and bias the fitted T1reset , potentially accounting for part of the discrepancy between measured and model-predicted reset times.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4, SM IV B",
+        "C-005"
+      ],
+      "summary": "A hedged possibility; neither distortion nor dephasing was measured."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "reducing g/2π from 8.5 to 2.5 MHz would reach critical damping, 4g = κr , the smallest coupling that retains the maximum resonant rate.",
+      "location": "p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (2)"
+      ],
+      "summary": "Follows from Eq. (2); the quoted detuning ranges recompute."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "A 400-ns reset pulse yields residual excited-state populations of 0.29% and 0.67% for qubits initialized in |g⟩ and |e⟩, respectively.",
+      "location": "Abstract; conclusion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b, p. 4"
+      ],
+      "summary": "Direct single-shot result; values are uncorrected median assignment fractions."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "with an effective bath temperature of 30 mK",
+      "location": "Abstract, sentence 5; p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "paper: Fig. 3b"
+      ],
+      "summary": "A nominal population-equivalent temperature from one uncorrected median; the |e>-prepared data give about 36 mK."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The median P (e|g) decreases from 0.70% (0.52–0.89%) without reset to 0.29% (0.17–0.46%) with reset, while the median P (e|e) decreases from 94.74% (92.88–95.57%) to 0.67% (0.47–1.75%).",
+      "location": "p. 4; Fig. 3b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Measured, with spread, and consistent with the caption."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The higher median and broader interquartile range following |e⟩ preparation could partly arise from excitation temporarily stored in spurious modes",
+      "location": "p. 4-5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a",
+        "C-004"
+      ],
+      "summary": "A hedged and plausible mechanism, untested."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Evaluating η for each qubit gives a median of 99.28%, confirming the effectiveness of our scheme",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "Consistent with the medians."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The lower inferred temperature could reflect reduced exposure to external noise, while its excess above the refrigerator base temperature (≈ 10 mK) may indicate imperfect thermalization or residual radiation.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "Hedged; compares different frequencies and bath channels."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We further demonstrate efficient leakage removal from the |f ⟩ state, reducing its residual population to 0.51%.",
+      "location": "Abstract, sentence 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4, p. 4"
+      ],
+      "summary": "Shown on one qubit, as the conclusion states; 0.51% is a classifier fraction."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "we experimentally demonstrate a scalable approach to qubit reset and leakage removal over multiple transmon qubits",
+      "location": "Abstract, sentence 3",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4, p. 4, conclusion"
+      ],
+      "summary": "Reset is shown on 20 qubits; leakage removal on one."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The dominant post-pulse assignment to |e⟩ is consistent with resonator-mediated |f ⟩ → |e⟩ population transfer.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "81% assigned to |e> after the pulse."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "may reflect additional relaxation during the pulse sequence. Possible contributions include residual Purcell-mediated |e⟩ → |g⟩ decay and other dissipative channels encountered during flux tuning",
+      "location": "p. 4-5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4, Fig. S7"
+      ],
+      "summary": "Extra relaxation is likely; the dissipator Purcell term alone is too small."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "we measure the relaxation dynamics of 20 operational qubits on a 72-qubit test processor, whose qubits, couplers, and resonators follow a design similar to that reported previously [28]",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8",
+        "C-003"
+      ],
+      "summary": "20 qubits are shown; the selection rule is not given."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "These results establish a simple, reproducible, and easy-to-integrate approach to dissipation engineering in superconducting quantum processors.",
+      "location": "Abstract, sentence 8",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2, Sec. V, Fig. S8"
+      ],
+      "summary": "One chip with 20 of 72 qubits, grouped operation, no coherence-cost, crosstalk or repeat-device data."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Yet, experimental demonstrations combining rapid reset with such an integration-friendly architecture remain limited.",
+      "location": "p. 1",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-009",
+        "C-010"
+      ],
+      "summary": "Fair and hedged; concurrent resistive-dissipator work exists."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "on-chip resistive loads provide a scalable resource for engineered dissipation [34], with potential applications in autonomous quantum error correction [35, 36] and dissipative preparation of quantum-correlated many-body states [37]",
+      "location": "p. 5",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: conclusion"
+      ],
+      "summary": "Stated as potential applications; cited reviews not opened."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Further improvements could be achieved through cryogenic characterization and optimization of the impedance-matched terminations, together with joint optimization of g and κr to balance reset speed and frequency selectivity.",
+      "location": "p. 5",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1, Eq. (2)"
+      ],
+      "summary": "Reasonable proposal supported by the model."
+    }
+  ]
+}

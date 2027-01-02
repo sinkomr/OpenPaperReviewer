@@ -1,0 +1,732 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Each rests on approximations; some force laws evade reconstruction altogether13,14, and the formulas disagree near contact and wherever the force changes abruptly8.",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Agrees with the cited literature and the paper's synthetic tests."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Its fixed point F* satisfies G(F*) = Δft whatever ℳ is; ℳ only sets the speed",
+      "location": "p. 2",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "paper: SI Note 4.2"
+      ],
+      "summary": "Holds under conditions the SI states and the main text leaves out."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "on noise-free data the loop needs four oscillator runs, whereas a Gauss-Newton fit that learns the response of Δf to every force value needs 133 runs before its first step",
+      "location": "p. 6; SI Note 7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Note 7"
+      ],
+      "summary": "The 133-run figure belongs to a baseline that ignores an analytic Jacobian."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "ℳ is discretized by product integration, without which SJ stalls",
+      "location": "p. 2; SI Note 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Note 6, Fig. 14"
+      ],
+      "summary": "The stall is shown only with mixing switched off."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Applied to d instead of d(z), the same correction stalls at 309 Hz.",
+      "location": "p. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown directly in Fig. 2b."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "After 15 iterations, the closure residual equals the noise (0.63 Hz for the noise level estimated from the data, σ = 0.60 Hz), and the force error has dropped from 161 to 0.39 pN r.m.s. (Fig. 2c).",
+      "location": "pp. 5-6",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown for synthetic data that obey the forward model."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "after iteration, all three techniques agree with the step to 7.9 pN r.m.s. outside ±20 pm of its edges",
+      "location": "p. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches SI Table 5."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "SJ errs by 149 pN r.m.s. with a 0.75 nN bump near a0 − 2A, where a0 is the contact distance, and the iteration recovers the force to 0.9 pN r.m.s. (Fig. 2e).",
+      "location": "pp. 6-7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches SI Table 5."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "In every test case, including a V-shaped kink, the iteration brings the three techniques to the same accuracy (Fig. 2f).",
+      "location": "p. 7",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Equal accuracy is shown, though not always an improvement for the matrix method."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Where the force changes abruptly, the approximations behind the formulas fail, so the iteration is a necessity rather than a refinement.",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-04"
+      ],
+      "basis": [
+        "paper: SI Table 5"
+      ],
+      "summary": "True for SJ and hybrid; the direct matrix force beats the loop on the step."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "In practice, ill-posedness therefore no longer limits the reconstruction of such forces.",
+      "location": "p. 7; SI Note 16",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Notes 5.6 and 16, Table 8",
+        "C-002"
+      ],
+      "summary": "Shown mainly on noise-free, model-matched data."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The iteration removes inversion and discretization errors and inconsistencies with the forward model; it cannot add information that the data do not contain.",
+      "location": "p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown by the truncated and coarse-grid cases."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "an amplitude error changes the force, yet the loop still reproduces the data and the three techniques still agree, so neither check can reveal it",
+      "location": "p. 7; SI Note 15",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Derived and tested on measured data."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "Close to the stability limit of constant-amplitude FM-AFM, kA = |Fmin|, where Fmin is the force minimum, the loop may not converge (at kA = 2|Fmin| for a soft cantilever).",
+      "location": "p. 7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Reported with the failing case."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We collected 131 curves from the published literature and added 14 raw curves recorded in our laboratory on Au(111)",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Curves and provenance are listed; the digitization itself cannot be checked here."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "when fed into the virtual FM-AFM, the direct forces miss the curves they were computed from by a median of 3.64, 3.64 and 1.15 times the noise level",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The SJ median is reproduced from the per-curve captions."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "After iteration, the three techniques agree to 0.38 pN and reproduce the data to within the noise (0.84, 0.84 and 0.77 times the noise level; Fig. 1a and Supplementary Fig. 8b,c), in every class of interaction",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: repository Figs. R5-R149 captions",
+        "paper: SI Table 3"
+      ],
+      "summary": "True of medians; 51 of 145 curves remain above the noise level."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This removes the formula dependence that impedes the repeatability and reproducibility of quantitative materials characterization by force measurements, so forces measured by different groups, with different sensors and amplitudes, can be compared within their calibration and tested against theory.",
+      "location": "p. 4",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: repository R3 captions",
+        "paper: SI Note 5.6"
+      ],
+      "summary": "Formula spread is reduced, not removed, and cross-group comparability is untested."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The correction is therefore systematic, not a fit to noise: it is 20.5 times larger than the remaining disagreement between the iterated techniques",
+      "location": "SI Note 5.2, p. S30",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: SI Notes 5.2, 5.5"
+      ],
+      "summary": "Technique agreement does not by itself exclude noise fitting."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "We show that the iterated force misses force values reported in the literature by up to 7% (repository document; Supplementary Note 5.7).",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Note 5.7",
+        "paper: repository document"
+      ],
+      "summary": "The cited places contain no such comparison."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "at the published sensor parameters, SJ would deepen the −363 pN chemisorption minimum of a CO tip over an Fe adatom by an estimated 21.8 pN at 50 pm",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: repository Figs. R225-R228"
+      ],
+      "summary": "Magnitude is emulated; sign is not shown and the matrix method already errs by under 1 pN."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the median SJ error of the emulated force minima falls from 13.0 to 0.025 pN",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Note 5.3"
+      ],
+      "summary": "Noise-free numbers quoted without saying so."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Where the true force is known, a correction of this size is a removed error. For 136 results from the published literature, emulated with an exact-orbit simulator",
+      "location": "p. 4; SI Note 5.3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Note 5.3, Figs. 9, 11"
+      ],
+      "summary": "Size agreement is not proof of error removal on real data."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "for magnetic exchange, the iteration changes the force minimum by only 0.27 pN, a twentieth of the 5.4 pN contrast between opposite spins on NiO(001)23, and the direct force already reproduces the data",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Numbers match the table and the source."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "In liquid, where hydration layers produce force oscillations of about 100 pN22",
+      "location": "p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the source."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "The frequency shifts were computed with an exact-orbit simulator of an ideal constant-amplitude FM-AFM loop that is independent of our software",
+      "location": "Methods, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 9"
+      ],
+      "summary": "The simulator is neither described in detail nor supplied."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the direct SJ and hybrid forces miss the measured Δf by up to 11σ, whereas the iterated forces of all three techniques, like the direct matrix force, reproduce it to the noise level.",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches SI Note 14.2, including that the direct matrix force already fits."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The bias is therefore systematic: repeating the measurement does not reveal it, yet the choice of formula changes the force by several times the measurement scatter",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "Ratios recomputed from the SI; applies to SJ and hybrid."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "On the approach the iterated forces reach the noise level (1.20σ → 0.97σ) with a 9 pN correction inside the 95% noise interval",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches SI Note 14.5."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "when the forward model of the loop is fed with the measured amplitude, which no inversion formula can use, the approach-retract difference halves, from 17 to 8 pN r.m.s. near the surface",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown for one ramp."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "the direct SJ and hybrid forces miss the measured frequency shift by 1.7-6.4 times the noise level and the direct matrix force by up to 2.8 times, whereas the iterated forces of all three techniques reproduce it to within the noise",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Closure values match Table 6; closure is not evidence that the force is right."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The SJ and hybrid correction is again systematic: at 568 pm, it grows from about 20 pN to about 100 pN as the tip approaches the molecules, up to twice the scatter between approaches",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the windowed values in the SI."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "At 341 pm, where the attraction reaches −5.48 to −5.95 nN, iteration deepens the SJ and hybrid force minimum by 143 pN (2.6%) in the approach of Fig. 1c, and the three techniques then agree to within 29 pN (0.5% of the force minimum) along every curve",
+      "location": "p. 5; Fig. 1c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Fig. 26b, pp. S61-S62",
+        "paper: Note 15",
+        "paper: Note 14.7"
+      ],
+      "summary": "The amplitude is held constant although it falls 9-14% at the quoted minimum and a third at the closest point."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Our open-source MATLAB implementation reports it together with the physical locations of the force, diagnostic warnings and noise intervals, and makes this check routine.",
+      "location": "p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 11"
+      ],
+      "summary": "Availability statements are unfilled placeholders."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "On request, it gives 95% intervals from noise replicas of the measurement",
+      "location": "p. 10",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: repository R2.6 and Fig. R4"
+      ],
+      "summary": "The paper's own test shows under-coverage for several quantities."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "whatever approximations a formula makes, the loop converges to a force that reproduces the measured frequency shift",
+      "location": "p. 7 (conclusion)",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: SI Note 5.4",
+        "paper: repository Figs. R130, R131"
+      ],
+      "summary": "The paper's own cases include loops that do not converge or close."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "in every test case of Fig. 2, it recovers the true force to within the noise and the data grid, even for the step, the V-shaped kink and the ill-posed regions.",
+      "location": "p. 7",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Holds for the listed synthetic cases."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Across emulated published work, experiments, and models, self-consistency improves by orders of magnitude",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: SI Notes 5.2, 5.3"
+      ],
+      "summary": "Orders of magnitude on synthetic tests; median factors of 1.5 to 22.5 on measured curves."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Used as correctors in an iteration closed by a virtual microscope, the Sader-Jarvis, hybrid, and matrix inversions converge to one force that reproduces the data to the noise level.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: repository R3",
+        "paper: SI Notes 5.4, 14.6"
+      ],
+      "summary": "Typical behaviour stated as universal."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "advancing quantitative force measurements from chemistry to condensed matter physics.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05",
+        "E-06"
+      ],
+      "basis": [
+        "paper: SI Notes 5.3, 14",
+        "paper: p. 7"
+      ],
+      "summary": "Formula-bias removal is shown with known-truth emulations; experimental accuracy is not independently checked."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "How large the resulting errors are in published measurements, and how they can be removed, has remained open8.",
+      "location": "p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-006",
+        "C-008"
+      ],
+      "summary": "Parts of both questions had earlier answers."
+    }
+  ]
+}

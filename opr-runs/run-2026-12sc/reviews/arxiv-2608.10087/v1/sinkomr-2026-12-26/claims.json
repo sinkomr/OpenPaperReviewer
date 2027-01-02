@@ -1,0 +1,540 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The qubit transition frequency is not affected significantly by the applied electric field since transmons are designed to be insensitive to offset charge [33].",
+      "location": "Fast defect environment mapping, p. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. Fast defect environment mapping"
+      ],
+      "summary": "Standard transmon charge insensitivity; other resonances coincide between sweep directions, so no global qubit shift is visible."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "This results in millisecond-scale time resolution, comparable with some of the fastest relaxation rate measurements [11], albeit with larger uncertainty.",
+      "location": "Fast defect environment mapping, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "C-009"
+      ],
+      "summary": "A 4.8 s sweep in 4096 bins gives 1.2 ms per point; the cited tracker reports estimates within a few milliseconds."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "we average over 64 repetitions, which yields sufficient single-shot statistics to resolve the changes in Pe produced by strongly coupled TLS defects.",
+      "location": "Fast defect environment mapping, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1b, 2f, 3"
+      ],
+      "summary": "The strong resonances are visible as continuous traces in the unaveraged maps."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "a change in the background Pe occurs near ∼ 38h ... it does not affect the sweep-direction comparison below.",
+      "location": "Individual TLS tracking, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1b, 2"
+      ],
+      "summary": "Up and down ramps alternate within each cycle, so a slow background change is common to both."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we observe significant differences between Pe,↑ and Pe,↓ (clearly visible for Vg ≲ 0V in Fig. 1 (c)), indicating memory effects in the defect environment [22].",
+      "location": "p. 2, Fig. 1c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1c, 2c-e"
+      ],
+      "summary": "Large direction-dependent shifts appear for two resonances while neighbouring resonances coincide, which excludes a global timing or voltage lag."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Strongly coupled TLS defects reproducibly exhibit history-dependent resonance voltages",
+      "location": "Introduction, p. 1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Shown for TLS-1 and TLS-2; other strong resonances in the same maps show no resolved shift and no count is given."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Our repeated mapping shows that this hysteresis persists over many hours and is therefore not a transient artefact.",
+      "location": "Conventional hysteresis, p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 2c"
+      ],
+      "summary": "Fig. 2c shows paired bands over both the 60 h and the 50 h records."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the same TLS crosses the qubit resonance twice in one sweep direction but only once in the opposite direction, producing three dips in Pe.",
+      "location": "Reappearance hysteresis, p. 2; Figs. 2e, 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 2e, 3"
+      ],
+      "summary": "Three dips are resolved, and the two traces in Fig. 3a above 35 h wander together, as one defect would."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "These events are absent from the faster-sweep data at Te < 60 h and appear in the slower-sweep data at Te > 80 h. This indicates sweep-rate-dependent switching",
+      "location": "Probabilistic hysteresis, p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 2f, 4b,d"
+      ],
+      "summary": "The two-epoch comparison is confounded with time and gives no counts, but the interleaved data of Fig. 4 establish the rate dependence."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "similar behaviour is seen for TLS-2 as well as other TLS.",
+      "location": "Phenomenological mechanism, p. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 2-4"
+      ],
+      "summary": "Conventional hysteresis is shown for TLS-2; reappearance and rate dependence are not shown for TLS-2 or any other defect."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "the simultaneous jumps of TLS-1 and TLS-2 in Fig. 2(a,b), while other defects remain unchanged, are consistent with coupling to a common electric environment.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a,b"
+      ],
+      "summary": "Jumps coincide near 24, 35, 41 and 118 h while narrow neighbouring lines continue; not every jump is shared."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The observations can be explained by TLS coupling to electric field-polarised charge fluctuators in the defect bath.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "B-04",
+        "C-03"
+      ],
+      "basis": [
+        "paper: pp. 3-4",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "A field-polarised bistable fluctuator accounts for all three hysteresis forms; the wording claims sufficiency, not proof."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "This model predicts a sharp onset or termination of the TLS induced dip in Pe when the CF switching threshold overlaps with the TLS resonance. Such a threshold is observed in Fig. 3(b) between 24 h and 31 h",
+      "location": "p. 4, Fig. 3b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The lower trace in Fig. 3b is flat and abruptly bounded, unlike the wandering upper trace; no line cut is shown."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Sweep-rate dependence is not observed in (a), but is visible in (b), where TLS-1 appears at the lower-voltage location with higher probability for lower sweep rates.",
+      "location": "Fig. 4 caption",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Interleaved rates show the up-sweep position unchanged and the down-sweep switching fraction rising as the ramp slows."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the probabilities of TLS-1 appearing in the left, right, or both locations are plotted.",
+      "location": "Fig. 4 caption, Fig. 4d",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4c,d"
+      ],
+      "summary": "The three plotted values sum to 1.16 at 0.5 V/s (and 1.10 at 0.67 V/s), so they are not the three exclusive outcomes the model describes, and no reading that treats left and right alike is consistent."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "We find Vsym ∼ −4.6 V",
+      "location": "p. 4, Eq. (1) and Fig. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Eq. (1), Fig. 4"
+      ],
+      "summary": "A symmetry point between the two branches and above them is inferred, but its value depends on unstated branch voltages and has no uncertainty."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "τeq = 5.4 ± 0.3 s, where the quoted uncertainty is the standard error obtained from the fit and does not account for model uncertainty.",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Eq. (1), Fig. 4",
+        "paper: p. 4"
+      ],
+      "summary": "A time of a few seconds is supported; 5.4 s scales with an unstated branch separation and is fitted to inconsistent probabilities."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "we observe several hysteretic effects in the TLS environment with memory timescales of the order of seconds",
+      "location": "Abstract; Discussion",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "With about 1 s between the two positions, a quarter to over half of sweeps switch at 0.5 V/s, which implies seconds-scale times under any reasonable reading."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The associated equilibration times are many orders of magnitude longer than the qubit lifetime and typical resonant TLS coherence times",
+      "location": "Discussion, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: pp. 1, 4"
+      ],
+      "summary": "A few seconds over 30 µs is about 100,000."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "far beyond the lifetimes of individual TLS defects.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "C-005",
+        "C-007"
+      ],
+      "summary": "Reported TLS lifetimes reach 5 ms with phononic engineering and more than 50 ms for one environment, still well below seconds."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Previously, such long timescales for charge relaxation have been only observed in other platforms such as single-electron transistors [25].",
+      "location": "p. 4",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "C-001",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Fluctuators switching over minutes to hours have been measured with superconducting qubits, including work the paper cites."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "coherence times are typically measured in microseconds, with only a few recent works demonstrating relaxation times in the 10-100 ms range [16, 26]",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "C-006",
+        "C-007"
+      ],
+      "summary": "Neither cited work, in the versions read, states a TLS relaxation time of 10-100 ms; the longest in [26] is about 5 ms."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "with the TLS-phonon relaxation rates typically seen in amorphous glasses in the kHz range [24].",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-008"
+      ],
+      "summary": "The cited paper estimates 100 to 1000 per second for 5-10 GHz defects."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Similar behaviour has previously been attributed to coupling between a TLS and a slow field-polarised charge fluctuator",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-003"
+      ],
+      "summary": "[30] states the electric-field mechanism; [22] shows the strain analogue."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the associated memory effects which can introduce temporally correlated noise.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4"
+      ],
+      "summary": "History-dependent defect positions under field changes imply correlated relaxation; noise at fixed bias was not measured."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Our method enables detailed mapping of the dynamics of the bath's coupled microscopic degrees of freedom and the associated memory effects",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Figs. 2-4"
+      ],
+      "summary": "Fast repeated field sweeps do resolve single-sweep switching of a strong defect and, through it, a coupled fluctuator."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "This information may be used to improve qubit-stabilisation and quantum error correction protocols.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Abstract, Discussion"
+      ],
+      "summary": "No protocol is proposed or tested; it is an outlook statement."
+    }
+  ]
+}

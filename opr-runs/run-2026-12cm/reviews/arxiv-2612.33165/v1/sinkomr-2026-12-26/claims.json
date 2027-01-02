@@ -1,0 +1,734 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The activation entropy ∆S decreases the height of the energy barrier ∆Φ and thus decreases the relaxation time τ",
+      "location": "§1, p. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Textbook transition-state relation for positive activation entropy."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "this approach cannot be used for isothermal tests although one often requires knowledge of the underlying activation parameters.",
+      "location": "§1, p. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §1, Eq. 1"
+      ],
+      "summary": "True for a single isothermal run, not for isothermal tests in general."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "the AES model does not give any way to determine f0* and usually this quantity is simply accepted to be of the order of the Debye frequency",
+      "location": "§1, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "f0* is an input of the isothermal AES expression."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "It has been reliably documented that in this case the shear viscosity η of as-cast MGs linearly increases with time",
+      "location": "§2, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with the paper's own creep data at long times."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the unrelaxed (high-frequency) shear modulus G of as-cast MGs at a constant temperature increases with time as … C ln(1 + t/θ)",
+      "location": "§2, p. 2, Eq. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown for long times in the one glass plotted."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "one can arrive at the activation enthalpy … ∆H = kB T ln[B f0 exp(∆S/kB) t / G0]",
+      "location": "§2, p. 2, Eqs. 9–10",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [],
+      "summary": "The algebra is correct given the Maxwell identification τ = η/G."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Eqs. (10) and (11) provide a new independent explicit estimate of the activation enthalpy ∆H and apparent attempt frequency f0app.",
+      "location": "§2, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Eqs. 10–15"
+      ],
+      "summary": "Neither ∆H nor ∆S is fixed by Eqs. 10–11 alone, and ∆H is later set equal to A T."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "∆H0 = A × T, where A ≈ 3.17 × 10−3 eV/K with a weak dependence on the heating rate and the choice of the attempt frequency.",
+      "location": "§2, p. 3, Eq. 13",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 13, Eq. 15",
+        "C-004"
+      ],
+      "summary": "Source not accessible; a small relative error in A shifts ∆S/kB by order one or more."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "At the very beginning of the measurement, the characteristic enthalpy given by Eq. (13) should coincide with the activation enthalpy (12) with t = t0",
+      "location": "§2, p. 3, Eq. 14",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06",
+        "A-08"
+      ],
+      "basis": [
+        "paper: Eqs. 3, 13, 14"
+      ],
+      "summary": "A linear-heating relation is equated to an isothermal state without justification."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "Provided that the true attempt frequency f0 and effective preannealing time t0 are known, this relationship can be used to calculate ∆S",
+      "location": "§2, p. 3, Eq. 15",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "A-09"
+      ],
+      "depends_on": [
+        "A-09"
+      ],
+      "basis": [
+        "paper: Eqs. 13–15, Table 1",
+        "C-001"
+      ],
+      "summary": "The zero of the extracted ∆S is set by assumed constants and an unjustified matching condition."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The amorphous nature of the glasses was verified by X-ray diffraction.",
+      "location": "§3, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Routine check reported."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The pattern for all MGs and all testing temperatures is essentially the same: η increases linearly with time",
+      "location": "§4, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1"
+      ],
+      "summary": "Approximately linear at long times, with visible late-time curvature."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Figure 1 shows the time dependence of the shear viscosity η at all testing temperatures for every glass.",
+      "location": "§4, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1, §3, Table 1"
+      ],
+      "summary": "One of the five glasses has no viscosity data shown."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "g(t) increases linearly with the logarithm of time at t > 900–1000 s, in line with this equation",
+      "location": "§4, p. 4, Fig. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible in the plotted data."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Similar results were obtained for other testing temperatures and MGs under investigation",
+      "location": "§4, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §4"
+      ],
+      "summary": "Data not shown; Eq. 15 does not use them."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "Due to the logarithmic dependence on G0, this change is unimportant and we take the room-temperature value of G0 for the entropy estimates.",
+      "location": "§4, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed: about 0.1 kB."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "B (GPa) ±0.1 GPa",
+      "location": "Table 1 column head, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 1d, Table 1"
+      ],
+      "summary": "One slope disagrees with its plotted fit, and ±0.1 GPa is not supported."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Combining these times, we accept the effective preannealing time t0 = 630 s.",
+      "location": "§5, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the stated procedure."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "activation entropies ∆S/kB calculated with Eq.(15) assuming the preannealing time t0 = 100 s and true attempt frequency f0 = 1 × 1012 Hz.",
+      "location": "Table 1 caption, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-10"
+      ],
+      "basis": [
+        "paper: Table 1, Eq. 15"
+      ],
+      "summary": "The caption value is wrong."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "f0* = 3 × 10^18 s−1",
+      "location": "Table 1, Pd entry, p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 2, 11, Table 1"
+      ],
+      "summary": "The value disagrees with the paper's own equations by about five orders of magnitude."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The authors studied the high-entropy equiatomic alloy CuNiFeCo and showed that introducing interstitial dumbbells into the crystal gives rise to a boson peak",
+      "location": "§5, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The source reports what it is cited for."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the true vibration frequency f0 = 1 × 1012 Hz seems to be a reasonable choice.",
+      "location": "§5, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: §5",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "Plausible as one choice, not established, and the result depends on it directly."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "the ∆S/kB values are quite significant, ranging from 2.1 to 5.1.",
+      "location": "§5, p. 5; §6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "A-10"
+      ],
+      "depends_on": [
+        "A-10",
+        "C-05",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eq. 15, Table 1"
+      ],
+      "summary": "Arithmetic reproduces, but the values are not established as activation entropies; even their sign depends on inputs."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "These values generally agree with the activation entropy of defect reorientation ∆Sr … in the range 4 ≤ ∆Sr/kB ≤ 15",
+      "location": "§5, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "C-001"
+      ],
+      "summary": "Most values fall outside the range they are said to agree with."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the entropy ∆Sd per defect for different MGs was found to be (18 − 32)kB",
+      "location": "§5, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The abstract of [36] gives 10–20 kB; its full text was not read."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "These ∆S/kB-values are generally consistent with the large values of the entropy per defect in MGs",
+      "location": "§6, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "C-08"
+      ],
+      "basis": [
+        "paper: §5, Table 1",
+        "C-002"
+      ],
+      "summary": "Different quantities with non-overlapping ranges, and no relation between them is given."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "a clear trend for increasing the activation entropy by about 39% − 74% with growing testing temperature from 0.80 Tg to 0.89 Tg for all MGs",
+      "location": "§5, p. 5; §6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "A-10"
+      ],
+      "depends_on": [
+        "A-10"
+      ],
+      "basis": [
+        "paper: Table 1, Eq. 15"
+      ],
+      "summary": "The monotonic trend in B is measured; the percentages and their reading as entropy depend on the model."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "This indicates a significantly enhanced role of structural disorder in the relaxation kinetics upon approaching the glass transition.",
+      "location": "§5, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-10"
+      ],
+      "depends_on": [
+        "C-10"
+      ],
+      "basis": [
+        "paper: §5"
+      ],
+      "summary": "Inferred from a model-dependent number alone."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "a decrease of t0 to 60 s instead of 630 s as accepted above, leads to a large increase of the activation entropy to the range 4.5 ≤ ∆S/kB ≤ 7.4.",
+      "location": "§5, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-10"
+      ],
+      "basis": [],
+      "summary": "Arithmetic reproduces."
+    },
+    {
+      "id": "C-13",
+      "group": "C",
+      "text": "the entropy effect is most significant at short times but decreases with ongoing structural relaxation.",
+      "location": "§5, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-12"
+      ],
+      "basis": [
+        "paper: §5, Eq. 15"
+      ],
+      "summary": "Sensitivity to an assumed parameter is read as physical evolution."
+    },
+    {
+      "id": "C-14",
+      "group": "C",
+      "text": "this behavior is hardly to detect by direct diffraction studies but, as we show here, it can be easily determined by entropy calculations.",
+      "location": "§5, p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [
+        "C-13"
+      ],
+      "depends_on": [
+        "C-13"
+      ],
+      "basis": [
+        "paper: §5"
+      ],
+      "summary": "Depends on the unestablished method."
+    },
+    {
+      "id": "C-15",
+      "group": "C",
+      "text": "To our knowledge, the above facts on the role of the activation entropy in MGs’ relaxation behavior are mentioned for the first time in the literature.",
+      "location": "§5, p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Priority claim not checkable here."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "one obtains the ratio τH/τS ranging from 8 to 164. For a preannealing time by ten times smaller, t0 = 60, this ratio becomes much bigger, 90 ≤ τH/τS ≤ 1630.",
+      "location": "§5, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06",
+        "C-12"
+      ],
+      "basis": [],
+      "summary": "Follows from the listed ∆S values."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the activation entropy significantly reduces the activation Gibbs free energy ∆Φ and decreases the relaxation time τ by one to two orders of magnitude",
+      "location": "§5, p. 5; abstract; §6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "C-06"
+      ],
+      "depends_on": [
+        "A-10",
+        "C-06"
+      ],
+      "basis": [
+        "paper: Eqs. 1, 13–15, Table 1"
+      ],
+      "summary": "The reduction is conditional on assumed constants and vanishes for other reasonable ones."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We propose a novel method for determining the relaxation time of MGs that accounts for the activation entropy ∆S based on isothermal shear viscosity and shear modulus data.",
+      "location": "§6, p. 6; abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "A-10"
+      ],
+      "depends_on": [
+        "A-10"
+      ],
+      "basis": [
+        "paper: Eqs. 8–15, §6"
+      ],
+      "summary": "No relaxation time is determined or validated."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Creep and shear modulus measurements conducted on five MGs across a range of temperatures enabled the estimation of the activation enthalpy ∆H and activation entropy ∆S.",
+      "location": "§6, p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-10"
+      ],
+      "basis": [
+        "paper: §4, Table 1"
+      ],
+      "summary": "No ∆H is reported and the modulus kinetics are unused."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Although the latter is typically neglected in the literature",
+      "location": "§6, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: §1"
+      ],
+      "summary": "Often absorbed into the prefactor, not simply neglected."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the activation entropy constitutes a major parameter governing the relaxation behavior and is essential for a rigorous analysis of the kinetics of relaxation phenomena in MGs.",
+      "location": "§6, p. 6; abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Table 1, Eq. 15"
+      ],
+      "summary": "The evidence does not show how large ∆S is."
+    }
+  ]
+}

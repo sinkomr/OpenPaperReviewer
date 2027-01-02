@@ -1,0 +1,930 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "In the focal plane, the projected gap h = ρ − σ, with ρ the in-plane centre-to-centre distance and σ the sphere diameter, obeys in Itô form",
+      "location": "Introduction, p. 1, Eq. (1)",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Eq. (3)",
+        "C-001"
+      ],
+      "summary": "The 2D radial reduction of α times the tensor divergence plus D⊥/ρ is correct for coplanar, force-free spheres."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The projected gap h = |rxy | − σ is formed after discarding the first 60 frames (≈ 100 ms), which removes the shutter and tracker transient.",
+      "location": "Results, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Results p. 2",
+        "paper: no transient shown"
+      ],
+      "summary": "No trace of a transient against time after release is shown, nor any test of the cut length."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The sampling interval is chosen as the shortest ∆t at which D∥ has reached its plateau at every temperature (Supplementary Fig. S1), following Magazzù et al. [11]. This rule selects ten frames, 16.7 ms.",
+      "location": "Results, p. 2; Fig. S1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S1",
+        "C-005"
+      ],
+      "summary": "Fig. S1 peaks near 8 ms and then falls by 5–15 %, so there is no flat plateau; [11] chose separate lags for diffusion and drift."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The drift is therefore evaluated at the same 16.7 ms interval, at which the short-time transient of the tracker has decayed.",
+      "location": "Results, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Results p. 2"
+      ],
+      "summary": "The drift never converged with lag, so decay of a transient seen in D∥ does not show the drift is free of it. The text states the non-convergence."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "their expectations are 2D∥ ∆t and 2D⊥ ∆t and are unbiased by localisation noise.",
+      "location": "Methods, p. 9",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods p. 9",
+        "C-010"
+      ],
+      "summary": "The squared displacement plus twice the lag-one product cancels white localisation noise; this is the established estimator."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the traps are switched off, and the subsequent trajectories are recorded without optical forces [10, 11].",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "C-006",
+        "C-005"
+      ],
+      "summary": "Ref. [10] kept all optical traps on during its measurements; only [11] uses blinking tweezers."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The single-sphere diffusivity inside the pair stays between 0.093 and 0.098 µm2 s−1 , whereas the Stokes–Einstein value for water rises from 0.126 to 0.361 µm2 s−1",
+      "location": "Abstract; Table 1, Fig. 4b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 4b"
+      ],
+      "summary": "The table gives these values and the Stokes–Einstein numbers recompute; the temperatures are bath set points and the quantity's definition is not given."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The ordering D⊥ > D∥ holds at every temperature, as lubrication requires [7, 8]",
+      "location": "Results, p. 2; Table 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "C-008"
+      ],
+      "summary": "Every row has D⊥ exceeding D∥ by many standard deviations, as expected for two-sphere hydrodynamics."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "D∥ (h) increases with the gap in the same way in all five baths.",
+      "location": "Results, p. 2; Fig. 4a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "All baths rise from about 300 nm to 1 µm, but below that the points scatter over 0.06–0.095 without a common trend."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The measured D∥ and D⊥ are about 45 % and 70 % of that value, the hydrodynamic hindrance of the pair at gaps of a few hundred nanometres",
+      "location": "Results, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "C-007"
+      ],
+      "summary": "The ratios recompute, but no unscaled two-sphere comparison shows that all of the reduction is pair hydrodynamics."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Retracking the 607 raw videos at 23 ◦ C gives (0.098 ± 0.002) µm2 s−1 for one sphere and D∥ = (0.082 ± 0.002) µm2 s−1 , within 0.01 µm2 s−1 of the values obtained from the laboratory file",
+      "location": "Results, p. 3; Table 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "Table 1 gives differences of 0.005 and 0.007 µm²/s between the two records."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The pair is what makes the diffusivity depend on position",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a",
+        "C-008"
+      ],
+      "summary": "D∥ roughly doubles from small to micrometre gaps, in the direction two-sphere hydrodynamics predicts."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "an isolated sphere shows the same deficit",
+      "location": "Abstract; Fig. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3",
+        "paper: Fig. 5a,b"
+      ],
+      "summary": "On the retracked images both axes are low for a lone sphere at 23 °C; the one value matching water (laboratory Dy, 0.242) is not reproduced on the images, which the paper states."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "not in the pair interaction.",
+      "location": "Abstract (second half); Results, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "A lone sphere already has a low diffusivity on the retracked images, so pair hydrodynamics is not needed to produce the deficit."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "so the missing diffusivity scale originates in the measurement",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Discussion, pp. 6-7",
+        "paper: Fig. 5",
+        "C-011"
+      ],
+      "summary": "An isolated sphere excludes the pair, not the sample or its surroundings: wall drag, viscosity and fluid temperature remain untested, as the Discussion partly concedes."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The diffusivity confirmed by the images is therefore the horizontal value, about 0.43 of the Stokes–Einstein number, and the pair diffusivities in Table 1 lie on that same scale.",
+      "location": "Results, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5b",
+        "paper: p. 3"
+      ],
+      "summary": "Two reductions agree on Dx, which is not an independent calibration; the image-based Dy gives 0.58."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Second, a single rescaling of the pixel size cannot remove it",
+      "location": "Results, p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "True for the laboratory pair of values, not for the retracked pair: one factor of 1.92 gives 0.213±0.023 and 0.265±0.019, both near 0.239."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "from the measured gap-dependent diffusivities D∥ (h) and D⊥ (h) we build a Fokker–Planck predictor of the future gap and score it on held-out releases.",
+      "location": "Abstract; Methods, p. 10",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 10",
+        "paper: S5",
+        "paper: Table S5"
+      ],
+      "summary": "The split is by release, the field is fitted on training releases only, and scores are on the rest."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "It recovers the 90 % width of the gap distribution up to 800 ms",
+      "location": "Abstract; Fig. 6a, Table S1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "E-07"
+      ],
+      "basis": [
+        "paper: Fig. 6a",
+        "paper: p. 4",
+        "paper: S6"
+      ],
+      "summary": "Shown at 12 °C only, with deviations from −9 % to +17 %, on laboratory centroids whose slow component failed to match the images at 23 °C."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "between 100 ms and 400 ms the model overestimates the measured width by about 8–13 %",
+      "location": "Results, p. 3-4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 4, data 686 nm, model 777 and 803 nm"
+      ],
+      "summary": "At 400 ms the α=1 model, used elsewhere for the widths, is high by 17 %; 13 % holds only for α=0."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Knowing α therefore does not improve the distributional forecast of a single trajectory.",
+      "location": "Results, p. 4; Tables S3, S4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table S3",
+        "paper: Table S4"
+      ],
+      "summary": "At 12 °C CRPS differs by at most 2 nm between conventions; the 23 °C hint is reported as unresolved."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "What the forecast requires is D(h): without the calibrated field, the width would be wrong by hundreds of nanometres at long horizons.",
+      "location": "Results, p. 4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "paper: p. 10 baseline definition"
+      ],
+      "summary": "No run without the calibrated field is shown; the only baseline already uses D∥(h0) and scores within 2 nm."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the width of the prediction is set by D∥ (h), which is common to the three values of α, and α only moves the mean.",
+      "location": "Results, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "paper: Fig. 6a caption"
+      ],
+      "summary": "α also changes the width, by 5 % at 800 ms, as the paper's own caption says."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "from 200 ms onwards α = 1 lowers the CRPS below the Brownian baseline, a skill of about 2 to 6 percentage points",
+      "location": "Results, p. 4; Table S4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Table S4"
+      ],
+      "summary": "Rounded table values give 2.4–4.9 %, within rounding of the quoted range; the text calls it an indication only."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "The test therefore has the correct sign, but a one-second video is too short to resolve it.",
+      "location": "Results, p. 5; Table S2; S3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table S2",
+        "paper: S3"
+      ],
+      "summary": "The log-likelihoods of the two conventions differ by less than their errors."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "The method is therefore unbiased in direction",
+      "location": "Supplementary S3, p. 13",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: S3"
+      ],
+      "summary": "One realisation per convention, no error on differences of 0.02–0.03, and no tracker noise: a sign check, not a bias test."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "The scaled hydrodynamic form and the network agree on the level of the two diffusivities inside the fitted window",
+      "location": "Supplementary S8, p. 16; Fig. S4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S4"
+      ],
+      "summary": "Inside 80–950 nm the curves differ by up to about a factor of two in D∥ (23 °C, 900 nm) and about 30 % in D⊥."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "cannot discriminate between α = 0, 1/2 and 1, because the α-dependent mean shift is an order of magnitude smaller than that width.",
+      "location": "Abstract; p. 4; Fig. 6b",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 6b",
+        "paper: Table S3"
+      ],
+      "summary": "The α=0 to 1 shift is 92 nm against a width near 1100 nm, and the mean 82±30 nm is within 2 standard errors of all three."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "At every temperature the ensemble mean moves by less than about 100 nm in 0.8 s, while the cloud spreads by about 1 µm.",
+      "location": "Results, p. 2; Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3, 40 °C panel"
+      ],
+      "summary": "At 40 °C the mean rises about 130 nm in 0.8 s."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The ensemble spurious drift is consistent with zero at both ends of the temperature range",
+      "location": "Abstract; Table 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2"
+      ],
+      "summary": "2±31 and −6±39 nm/s include zero within statistical errors; possible bias in the estimator is treated in E-05."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the regression for α never exceeds R2 = 0.22",
+      "location": "Abstract; Table 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2"
+      ],
+      "summary": "Table 2 lists R² from 0.00 to 0.22."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "Subtracting the measured geometric term D⊥ /ρ from the conditional radial velocity C(h) gives a model-free estimate of the spurious drift",
+      "location": "Results, p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 5",
+        "paper: Methods p. 8",
+        "C-012",
+        "C-011"
+      ],
+      "summary": "C − D⊥/ρ is the spurious drift only if forces, localisation-noise bias and selection are negligible; none is shown to be, and no salt is reported."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "At 12 ◦ C it is (41 ± 26) nm s−1 and the effective convention is α = 0.38 ± 0.14 with R2 = 0.12.",
+      "location": "Results, p. 5; Table 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-05"
+      ],
+      "basis": [
+        "paper: Table 2",
+        "paper: pp. 1, 5-7",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Error bars are statistical only and at face value exclude α=1; the paper states the systematic doubts and leaves α undetermined, so a caveat on the errors suffices."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "The two centroid definitions share the fast motion but not the sub-hertz baseline",
+      "location": "Results, p. 5; Methods p. 8; S6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Methods p. 8",
+        "paper: S6"
+      ],
+      "summary": "Agreement was shown only above a 41-frame (about 70 ms) moving average, not down to 1 Hz; the raw gaps are uncorrelated (−0.06), which is unexplained."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "so the drift, unlike D, depends on which centroid is used.",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-07"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: Fig. 5b"
+      ],
+      "summary": "True for the pair to about 10 %; not general, since the isolated-sphere Dy differs by 1.75 between records, as the paper itself reports."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "the latter is the estimator through which α has to be sought, and with five temperatures it remains undetermined.",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 2",
+        "paper: Discussion p. 7"
+      ],
+      "summary": "The centroid dependence, low R² and unquantified systematics leave α open."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "We also tested, rather than assumed, the planar description",
+      "location": "Discussion, p. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Discussion p. 6",
+        "paper: S5",
+        "paper: S7",
+        "paper: Fig. 3"
+      ],
+      "summary": "What was tested is whether the ring radius can serve as a height; that test cannot show the motion is planar, and many gaps are negative."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "so it does not qualify as an axial coordinate",
+      "location": "Discussion, p. 6-7; S7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. S2, S3"
+      ],
+      "summary": "The ring radius fails the lag test, has no calibration and depends on the neighbour's distance."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "That of the ring radius falls steadily, by a factor of about 18 over the same range",
+      "location": "Supplementary S7, p. 14; Fig. S2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S2"
+      ],
+      "summary": "From 3 to 200 ms the plotted ratio falls about elevenfold; 18 is the fall from 1.7 ms."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "the ring radius is smaller on the inner side by (46 ± 4) nm (0.9 pixels) for h < 100 nm",
+      "location": "Supplementary S7, p. 15; Fig. S3d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S3d"
+      ],
+      "summary": "Fig. S3d shows the value; the statistics come from three releases."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "We find that the width of the future-gap distribution belongs to the first category and α to the second.",
+      "location": "Introduction, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: Table S3"
+      ],
+      "summary": "The qualitative separation follows from diffusion dominating drift at short times and is seen in the held-out data; accuracy of the width is judged in D-02."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "We present a planar methods baseline and identify the measurements required to resolve α.",
+      "location": "Abstract; Discussion, pp. 6-7",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Discussion pp. 6-7"
+      ],
+      "summary": "The baseline and a list of measurements are given; wall distance, localisation noise and pixel calibration should be added to the list."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "a diffusivity that stays nearly flat between 2 ◦ C and 40 ◦ C is compatible with such a thermal leak.",
+      "location": "Discussion, p. 7",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: Discussion p. 7"
+      ],
+      "summary": "A fluid held near one temperature would give a flat D; the text offers it only as compatible."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "The resemblance is more than formal",
+      "location": "Discussion, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Discussion p. 6",
+        "C-001"
+      ],
+      "summary": "A path-integral representation does not make α analogous to least action in any testable way."
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "text": "This was demonstrated for a sphere diffusing in front of a wall by comparing the force obtained from the equilibrium distribution with the force obtained from the drift",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1",
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Both cited papers report that the two force methods agree for α=1."
+    },
+    {
+      "id": "G-06",
+      "group": "G",
+      "text": "The same value follows mathematically from the small-mass (Smoluchowski–Kramers) limit of the underlying inertial dynamics",
+      "location": "Introduction, p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1",
+        "C-004"
+      ],
+      "summary": "The cited work derives the anti-Itô value when the Einstein relation holds."
+    },
+    {
+      "id": "G-07",
+      "group": "G",
+      "text": "Changing the bath temperature should change D through the viscosity and, in principle, allow a noise-induced drift to be told apart from a force [12].",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "The only support is a 2016 conference abstract not available here; forces can also depend on temperature."
+    }
+  ]
+}

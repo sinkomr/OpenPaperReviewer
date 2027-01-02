@@ -1,0 +1,750 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "the oxide deposition technique affects the consumption of the crystalline Si cap: high-density plasma (HDP) deposition promotes more complete cap removal",
+      "location": "Abstract; p. 3; p. 10; Conclusions",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1",
+        "paper: p. 3, 5-6",
+        "C-001"
+      ],
+      "summary": "A1's cap was mostly consumed before deposition (p. 3), A2 and A3 (HDP) keep cap, and no controlled HDP against ALD comparison is shown."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "This limits the process control and results in a larger wafer-scale variation in oxide thickness for HDP compared with ALD",
+      "location": "p. 10, Fig. 5(a); Abstract",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Ellipsometry at 21 points shows about -0.5 to +0.7 nm for HDP and about 0.1 nm for ALD."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "In wafer A1, the Si cap was almost completely consumed before oxide deposition, resulting in a SiGe/SiO2 interface after the complete fabrication procedure.",
+      "location": "p. 3, Fig. 1b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "STEM/EDX of A1 shows no Si peak under the oxide."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Wafer A3 retains the thickest layer crystalline Si cap, while the cap is completely consumed in A1, resulting in a direct SiGe/oxide interface.",
+      "location": "p. 3; Fig. 1; Table 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [],
+      "summary": "The ordering is visible in EDX; the thicknesses are only upper bounds."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "EDX measurements confirmed that the ALD SiO2 and Al2 O3 samples retain a residual Si cap, similar to wafer A2 discussed in the previous section.",
+      "location": "p. 10; Table 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 10, 14"
+      ],
+      "summary": "The ALD STEM/EDX is in a supplement that was not available."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "The greater Si cap consumption observed for HDP may therefore be attributed to differences in plasma characteristics, such as ion energy and reactive oxygen species flux.",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "A-01"
+      ],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: p. 3",
+        "C-001"
+      ],
+      "summary": "No plasma property is measured, and the premise is not isolated from other process steps."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "This behavior is consistent with the formation of a conductive surface channel at the semiconductor/dielectric interface.",
+      "location": "p. 6, Fig. 2a",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 3e shows parallel conduction in A2 at higher gate voltage, and the behaviour matches published surface-tunnelling work."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "a thicker residual Si-rich cap region promotes earlier formation of the surface accumulation layer.",
+      "location": "p. 6; Abstract; Conclusions",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2a-b"
+      ],
+      "summary": "Onset falls from none (A1) to about 0.50 V (A2) to 0.21 V (A3), in the direction the band model gives."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the simulations reproduce the experimentally observed trend in the onset voltage",
+      "location": "p. 8; Conclusions",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: p. 6-8, Fig. 2b"
+      ],
+      "summary": "Band profiles show the ordering qualitatively; no simulated onset voltages or boundary conditions are given."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "This discrepancy may be explained by the progressive charging of interface trap states, which screens the gate field and limits further band bending",
+      "location": "p. 6; p. 10, Fig. 4d, 4f",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d, 4f",
+        "C-017"
+      ],
+      "summary": "Threshold drift shows charge accumulation in A1, but not whether it sits in traps or in a non-conducting surface layer."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "indicating no appreciable traces of a parallel conduction channel even at high gate voltages.",
+      "location": "p. 8, Fig. 3a-b; Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a-b"
+      ],
+      "summary": "QHE traces at about 0.65 V and 3 V are nearly equal up to 3 T, unlike A2."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "pronounced deviations in both ρxx and ρxy emerge relative to the reference trace, providing strong evidence of parallel conduction.",
+      "location": "p. 8, Fig. 3e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 3e shows a strongly reduced, curved Hall resistance."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "providing additional screening of the potential disorder in the buried QW and thereby improving its mobility.",
+      "location": "p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 8, Fig. 3c-d",
+        "C-013",
+        "C-014"
+      ],
+      "summary": "Fig. 3c-d show about 10% lower resistance at equal density after the collapse in one device; screening as the cause is plausible but not tested."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Despite the different Vsurf , the mobility curves nearly overlap over the entire density range investigated",
+      "location": "p. 6, Fig. 2c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Fig. 2c-d"
+      ],
+      "summary": "The thick-cap A3 data match capless A1 over their common range; A2 differs modestly near onset. One device each."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Although the presence of a residual crystalline Si cap (2-5 nm) has no measurable effect on the mobility or percolation density of the buried 2DEG at 1.5 K",
+      "location": "Abstract; Conclusions",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 2c-d",
+        "paper: Table 1",
+        "C-001"
+      ],
+      "summary": "The raw data support no clear effect in one device each; the plotted A3 percolation density differs only because of its fit window."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the similar percolation densities suggest that the three fabrication processes result in comparable interface defect densities.",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 2d",
+        "C-001"
+      ],
+      "summary": "The data show no difference among single devices; equality of interface defect densities is an indirect, hedged inference."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "the percolation density in these Si/SiGe heterostructures is primarily governed by remote Coulomb disorder arising from charged defects at the semiconductor/dielectric interface",
+      "location": "p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003",
+        "C-004"
+      ],
+      "summary": "The sources support the mechanism in general and in Si MOSFETs, not a measurement on these heterostructures."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The extracted values are comparable for all three wafers and fall within the device-to-device variation previously reported for this heterostructure.",
+      "location": "p. 6, Fig. 2d",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d",
+        "C-001"
+      ],
+      "summary": "As plotted A3 reads 0.80 against 0.64e11, but a common window removes the gap; the sentence needs the fit corrected, not the conclusion."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "A2 displays a pronounced shift of the depletion voltage following a gate excursion beyond Vsurf .",
+      "location": "p. 10, Fig. 4a-b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 4b shows a large shift and Fig. 4a almost none."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "a comparable shift is observed in a subsequent forward sweep even when the initial gate excursion is stopped just below Vsurf",
+      "location": "p. 10, Fig. 4c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Sweep III turns on about 0.3 V higher."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "the presence of a residual Si cap significantly affects the electrostatic stability of the device, introducing pronounced and abrupt gate voltage hysteresis that is much less pronounced in device A1.",
+      "location": "Conclusions; Abstract; Fig. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4d-e"
+      ],
+      "summary": "At equal gate excursion the ladder shift is far larger in A2 than in A1."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The removal of the Si cap may therefore improve device stability and reproducibility during large gate voltage excursions",
+      "location": "Conclusions",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 4d"
+      ],
+      "summary": "Stability is compared on one device pair; reproducibility is not tested."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The decoupling between nest and ∆Vthr is not in agreement with a one-dimensional electrostatic model",
+      "location": "p. 10, Fig. 4e",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A uniform charge sheet that shifts threshold by 0.3 V would also shift n(VG), which stays linear."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "all the HDP and ALD SiO2 devices exhibit very similar average mobility over the entire investigated density range",
+      "location": "p. 10, Fig. 5b-c",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Median curves and maxima coincide."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "In contrast, the Al2O3 devices show systematically lower mobility.",
+      "location": "p. 10, Fig. 5b-c; Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b-c"
+      ],
+      "summary": "Five Al2O3 devices all fall below every SiO2 device in maximum mobility."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We obtain αSiOx = −0.1, in agreement with previous results, 21 whereas the Al2 O3 devices exhibit a substantially larger exponent of αAlOx = 0.41.",
+      "location": "p. 12",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed from Fig. 5b within reading error; ref 21 preprint gives -0.12."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "suggesting that this scattering mechanism is enhanced in the Al2 O3 , devices but does not necessarily constitute the dominant scattering mechanism.",
+      "location": "p. 12",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [],
+      "summary": "Lower mobility with stronger density dependence is what added remote charge gives; the wording is cautious."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "consistent with the generally higher density of electrically active interface defects reported for Al2O3 /Si interfaces compared with high-quality Si/SiO2 interfaces.",
+      "location": "p. 10",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005",
+        "C-006",
+        "C-018"
+      ],
+      "summary": "Ref 9 does not compare the two interfaces and ref 35 could not be read."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Both the ALD-oxides devices exhibit a higher average percolation density than the HDP SiO2 devices, while the Al2 O3 devices also show the largest device-to-device spread.",
+      "location": "p. 12, Fig. 5d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Means read from Fig. 5d are 0.61, 0.70 and 0.73e11."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "At both 1.5 K and 300 mK, ALD Al2O3 exhibits lower carrier mobility and a stronger remote Coulomb scattering contribution than ALD SiO2.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 6 caption",
+        "paper: p. 12-13"
+      ],
+      "summary": "At 300 mK no ALD SiO2 device is shown; the comparison there is with one HDP SiO2 device."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The percolation density remains temperature independent for ALD SiO2",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6 caption, Fig. 6d",
+        "C-008"
+      ],
+      "summary": "Fig. 6d is the HDP SiO2 device A1; no temperature series for ALD SiO2 is shown."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "whereas it decreases markedly for ALD Al2O3, from a higher value at 1.5 K to one comparable to ALD SiO2 at 300 mK.",
+      "location": "Abstract; p. 13, Fig. 6e",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5d, 6d-e"
+      ],
+      "summary": "Shown for one Al2O3 device, the lowest-np end of its wafer, compared with an HDP and not an ALD SiO2 device."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "the difference between the two dielectrics in terms of percolation behavior is substantially reduced at the temperatures relevant for quantum device operation.",
+      "location": "Conclusions",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-03"
+      ],
+      "basis": [
+        "paper: Fig. 5d, 6d-e",
+        "paper: Conclusions"
+      ],
+      "summary": "One device of each dielectric cannot carry a statement about the dielectrics when 1.5 K spread on wafer C is larger than the change."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Both devices show an overall increase in mobility across the entire measured density range upon cooling from 1.5 K to 0.3 K.",
+      "location": "p. 12, Fig. 6a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "For A1 the two curves merge or cross near 6e11."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "the Al2 O3 device shows a substantially higher Dingle ratio (35.5) than the SiO2 device (17).",
+      "location": "p. 13, Fig. 6b-c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6b-c, Eq. 1, p. 13"
+      ],
+      "summary": "Al2O3 is higher, but the SiO2 Dingle points give tau_q = 2.14 ps and a ratio near 20, not 2.61 ps and 17."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "from which we extract an activation energy of 184 µeV for the Al2 O3 device.",
+      "location": "p. 13, Fig. 6e",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-03"
+      ],
+      "basis": [
+        "paper: Fig. 6e",
+        "C-009"
+      ],
+      "summary": "Five points and three parameters; a refit of digitised points gives about 150-280 ueV at 95%."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "This temperature dependence is consistent with a significant contribution from charged impurity scattering",
+      "location": "p. 12",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-05"
+      ],
+      "basis": [],
+      "summary": "Temperature-dependent screening is the standard reading and the wording is cautious."
+    },
+    {
+      "id": "F-09",
+      "group": "F",
+      "text": "The absence of any measurable temperature dependence in the SiO2 device could indicate that the population of thermally active shallow traps is largely absent, consistent with the typical lower defect density of SiO2 interfaces compared to ALD-grown Al2O3",
+      "location": "p. 13",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "F-02"
+      ],
+      "basis": [
+        "paper: Fig. 6d",
+        "C-007"
+      ],
+      "summary": "The inference is hedged, but ref 41 studies only Si/SiO2 and makes no comparison with Al2O3."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "it has been demonstrated that complete consumption of the Si cap during HDP SiO2 deposition can still yield devices with good and spatially uniform transport properties.",
+      "location": "Introduction",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The ref 21 preprint reports this."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "omitting the epitaxial Si cap and instead allowing a controlled Si-rich amorphous termination to oxidize, can still yield a sharp semiconductor–dielectric interface, with low disorder and good threshold-voltage stability.",
+      "location": "Introduction",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Ref 20 reports this."
+    }
+  ]
+}

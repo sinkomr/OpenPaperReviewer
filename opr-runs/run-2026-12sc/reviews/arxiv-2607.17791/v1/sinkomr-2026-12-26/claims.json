@@ -1,0 +1,544 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "By modifying the Rothwarf-Taylor equations, we establish a macroscopic quasiparticle heating (QPH) model that directly links the quality factor to the microwave readout power.",
+      "location": "Abstract; Eqs.3-8",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs.3-8",
+        "C-001"
+      ],
+      "summary": "The algebra checks: Eqs.5-8 follow from the stated assumptions, and Eq.7 equals Eq.73 of the cited 2020 work."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the normalised quasiparticle density u is uniquely determined as the physical (real, positive) root of the quartic",
+      "location": "Sec.2, p.4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "For u above uth the left side of (u^2-uth^2)((u+a)^2+4w^2)/u rises monotonically, so there is one root."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "At sufficiently high readout power power-induced quasiparticles dominate entirely: all curves collapse onto a universal scaling u ∝ γ 1/3",
+      "location": "Sec.2, pp.4-5; Fig.1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Eq.7 gives u^4 = gamma u for u much larger than a and uth."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "all curves collapse onto a universal scaling u ∝ γ 1/3 (equivalently Qi ∝ Pr^1/3)",
+      "location": "Sec.2, p.5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Eq.7, Fig.1b"
+      ],
+      "summary": "Qi/Qc falls as power rises: Qi scales as Pr to the power -1/3, not +1/3."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The crossover point from the thermal-dominated to the power-dominated regime shifts to higher readout power as bath temperature increases.",
+      "location": "Sec.2, p.5; Fig.1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Fig.1 shows the higher-uth curves leaving their plateaus at larger gamma."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "As the readout power increases, a distinctive oval‑shaped distortion appears.",
+      "location": "Sec.2, p.5; Fig.3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Re-solving Eq.8 gives loci taller than wide at high power."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "pair-breaking phonons are generated from the microwave readout signal with power Pr via quasiparticle-phonon elastic scattering [15]",
+      "location": "Sec.2, p.3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-005"
+      ],
+      "summary": "An elastic collision cannot emit a phonon; the cited literature describes inelastic scattering."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Fig.5 shows the fundamental resonance at 4.5363GHz, in close agreement with the design target",
+      "location": "Sec.3, p.6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "c/(2 L sqrt(6.3)) = 4.595 GHz, 1.3% above the measured 4.536 GHz."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "the resonance peak amplitude first increases with rising bath temperature, reaching a maximum in the range of 300-500mK, and then decreases at higher temperatures",
+      "location": "Sec.3, pp.6-8; Fig.6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig.6b shows Qr rising from 7520 to 8030 and falling to 7620; no repeats or uncertainties are given."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Fig.6(b) shows that the extracted quality factor initially rises at low temperatures, consistent with the saturation of two‑level system losses.",
+      "location": "Sec.3, p.8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "A rise of Q with temperature below about 0.3 K is the sign expected for two-level-system loss at 4.5 GHz."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "With further increase in Tb , the quality factor decreases, indicating that thermally excited non-equilibrium quasiparticle losses become increasingly dominant. This behaviour is in qualitative agreement with the Mattis–Bardeen theory",
+      "location": "Sec.3, p.8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig.6b, p.6 (Tc about 8 K)",
+        "C-001"
+      ],
+      "summary": "For Nb with Tc near 8 K, thermal quasiparticles at 0.5-0.7 K are many orders too few to lower Q as observed."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "In Fig.7(a), the resonance magnitude initially increases with increasing power, consistent with TLS saturation. As the power continues to rise, the magnitude decreases sharply",
+      "location": "Sec.3, p.8; Fig.7a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Figs.7a and 8b show the peak rising up to about -40 dBm and falling above -20 dBm."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "As the power continues to rise, the magnitude decreases sharply, indicating that quasiparticle heating losses become dominant.",
+      "location": "Sec.3, p.8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Sec.3, Figs.7-8"
+      ],
+      "summary": "A fall in peak height shows loss rising with power, not which mechanism causes it."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "These experimental observations are in good qualitative agreement with the theoretical predictions shown in Fig.2",
+      "location": "Sec.3, p.9",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig.7a, Eq.8"
+      ],
+      "summary": "Agreement holds for the single-peaked traces; the 0 and 3 dBm traces have two maxima, and Eq.8 allows only one for any parameters."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "In the low-power regime, the diameter of the resonance circle increases with increasing power, corresponding to an increase in the total quality factor as two-level system losses are gradually saturated",
+      "location": "Sec.3, p.9; Fig.8a",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Diameter and Q rise from -80 to -40 dBm, the usual two-level-system behaviour."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "As the power increases further, the circle diameter decreases and the trajectory progressively develops into an oval-shaped distortion.",
+      "location": "Sec.3, p.9; Fig.8a",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig.8a"
+      ],
+      "summary": "Height over width of the measured loci rises from about 1.03 at -40 dBm to 1.3-1.5 at -5 to 3 dBm."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The model provides a well fit to the observed oval-shaped resonance circle distortion across a wide range of operating conditions",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06",
+        "B-09"
+      ],
+      "basis": [
+        "paper: Figs.3, 7a, 8a, Eq.8, Table 1",
+        "paper: Sec.3, p.9"
+      ],
+      "summary": "Model and data both give oval loci, but no fit is shown, and the 0 dBm locus and line shapes lie outside what the model can produce."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The model successfully fits the extracted quality factors across different bath temperatures and readout powers",
+      "location": "Sec.4, p.10; Fig.8b",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig.8b, Table 1, Fig.7a, Eqs.7-8, p.5"
+      ],
+      "summary": "The fitted curves are model Qi/Qc, but the points are measured Qr/Qc, which falls faster with power than the model's Qr can for any parameters."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Above 500mK, TLS effects are fully saturated, yielding a clean measurement of the QPH-limited quality factor regime",
+      "location": "Sec.3, p.10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig.8b inset"
+      ],
+      "summary": "No low-power rise is resolved at 0.7-1.1 K, but at 0.5 K the points still rise from about 0.97 to 0.99."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This parameter represents the contribution of thermally excited quasiparticle loss mechanisms to the measured resonator response.",
+      "location": "Sec.3, p.10; Table 1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "B-04"
+      ],
+      "basis": [
+        "paper: Table 1, p.3 definition",
+        "C-001"
+      ],
+      "summary": "By the paper's own definition Qqp,th varies inversely with thermal density, which changes about seven million fold from 0.5 to 1.1 K; Table 1 changes 1.6 fold."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "Once QPH losses take over, all curves collapse onto a common decreasing trend with increasing readout power.",
+      "location": "Sec.3, p.9; Fig.8b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Above -10 dBm the points at all temperatures coincide; the name of the mechanism is judged under B-06."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "increasing the bath temperature helps saturate TLS losses, thereby raising the power level at which quasiparticle heating losses begin to dominate",
+      "location": "Sec.3, p.9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig.8b"
+      ],
+      "summary": "At every temperature the turnover lies between the same two power steps, -30 and -20 dBm."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The key outcome of our study is the identification and experimental confirmation of an oval-shaped distortion in the resonance circle within the Argand complex plane.",
+      "location": "Sec.4, p.10",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-09"
+      ],
+      "basis": [
+        "paper: Fig.8a",
+        "C-001"
+      ],
+      "summary": "The oval is observed here; distorted loci from dissipative nonlinearity, with measured NbN examples, already appear in the cited 2020 work."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Our experimental measurements, conducted on a fabricated Nb CPW resonator over a wide range of bath temperatures (20 mK to 1.1 K) and readout powers, corroborate the theoretical predictions.",
+      "location": "Sec.4, p.10",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs.6-8, Table 1"
+      ],
+      "summary": "The data show loss rising and loci turning oval as predicted qualitatively; model curves exist only for one Q value per trace at 0.5-1.1 K."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The well agreement between theory and experiment across a wide parameter space demonstrates the predictive power of our framework.",
+      "location": "Sec.4, p.11",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "C-02"
+      ],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Table 1, Sec.3"
+      ],
+      "summary": "All parameters are fitted to the data shown, one of them separately at each temperature; no prediction is tested."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Little seems to have been published on the resonance distortion in presence of dissipative nonlinearities",
+      "location": "Sec.1, p.2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The literature may be small, but the cited 2020 work treats dissipative distortion of resonance circles at length."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "confirming the QPH mechanism as the primary source of the dissipative non-linearity in the parameter space investigated",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01",
+        "C-02"
+      ],
+      "depends_on": [
+        "C-01",
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs.7a, 8, Sec.3"
+      ],
+      "summary": "The attribution rests on fits that do not hold (C-01, C-02); no control separates quasiparticle heating from other power-dependent losses."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "This distortion serves as a practical experimental signature for identifying the readout power regime in which QPH dominates the loss, under conditions where other nonlinear mechanisms are suﬀiciently weak.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06",
+        "B-09"
+      ],
+      "basis": [
+        "paper: Figs.3, 8a",
+        "C-001"
+      ],
+      "summary": "The oval signals loss that depends on dissipated power; it does not single out quasiparticle heating from other such losses."
+    }
+  ]
+}

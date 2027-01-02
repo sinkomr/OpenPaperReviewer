@@ -1,0 +1,654 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The simultaneous increase of both HVT and LVT can be attributed to the accumulation of negative charge in oxide traps due to electron trapping, which increases the flat-band voltage",
+      "location": "Sec. 2.1, p.6, Fig. 3a",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "Common upward VT shift is the ordinary signature of net negative charge."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Beyond the VT shifts, the curves reveal cycling-induced subthreshold swing (SS) degradation, consistent with increased electrically active trapping near the FeFET channel",
+      "location": "Sec. 2.1, p.6, Fig. 3b,c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b,c"
+      ],
+      "summary": "Later transfer curves are visibly shallower; no SS value is tabulated."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Conversely, MW closure without corresponding SS degradation suggests that recoverable charge trapping or incomplete polarization switching, rather than irreversible trap generation, dominates the observed behavior.",
+      "location": "Sec. 2.1, p.6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. S3"
+      ],
+      "summary": "SS is a qualitative hint; recoverability is never tested directly."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Each investigated measurement configuration was evaluated on at least three devices to verify reproducibility.",
+      "location": "Sec. 4.1, p.21",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.1"
+      ],
+      "summary": "No replicate traces, spread or endurance table is shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the LVT shifts upward with cycling, consistent with accumulated electron trapping, while the HVT shifts downward, consistent with positive charge trapping",
+      "location": "Sec. 2.2, p.7, Fig. 4a-c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "Fig. 4c shows both shifts clearly."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "At ~108 cycles, the threshold voltage measured following the program (PRG) routine exceeds that measured following the erase (ERS) routine which is opposite to the expected effect of ferroelectric polarization.",
+      "location": "Sec. 2.2, p.7-8, Fig. 4c",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "At 10^8 cycles the program-branch VT is above the erase-branch VT."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the shifts in Figure 4f,i are small because the bipolar readout begins with a pulse of opposite polarity to the cycling pulse, which promotes detrapping before the transfer characteristics are measured.",
+      "location": "Sec. 2.2, p.9, Fig. 4d-i",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4f,i,l,o"
+      ],
+      "summary": "Reversing the first read-pulse polarity brings the shifts back, which isolates the cause."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the SS of the curve used for LVT extraction increases from 160 to 220 mV/dec between 10 and 108 cycles, while that of the HVT curve increases from 140 to 235 mV/dec.",
+      "location": "Sec. 2.2, p.9, Fig. 4d,e",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4d,e"
+      ],
+      "summary": "Re-extraction from the plotted curves gives the same trend within about 20 %."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "the first measured VT remains affected by accumulated charge. By contrast, the second state is measured after an intervening opposite-polarity pulse and is therefore less affected by the trapped charge.",
+      "location": "Sec. 2.2, p.9, Fig. 4j-o",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 4l,o"
+      ],
+      "summary": "Fig. 4l and 4o show the shift in the first-read state only."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Unipolar readout exhibits rapid MW closure",
+      "location": "Sec. 2.2, p.9, Figs. 5a, S3a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a",
+        "paper: Fig. S3a"
+      ],
+      "summary": "Two BW-UR runs reach half the window by about 10^3 cycles."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "bipolar readout protocols that probe both low- and high-threshold-voltage states after each cycling interval can substantially inflate the apparent endurance when the parameters are not carefully optimized, yielding values exceeding 108 cycles.",
+      "location": "Abstract, p.1; Figs. 5, S3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5a",
+        "paper: Fig. S3a",
+        "C-001"
+      ],
+      "summary": "Bipolar read gives far longer endurance than unipolar read; that the longer value is inflated is inferred, not measured."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This disparity arises from unoptimized measurement conditions that do not allow trapped charge to fully relax between cycling pulses.",
+      "location": "Sec. 2.2, p.9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 6",
+        "paper: Fig. 8",
+        "C-001"
+      ],
+      "summary": "Plausible and supported by delay dependence and prior work; no detrapping time or switched charge is measured."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "While both approaches capture endurance under optimized parameters, unoptimized conditions introduce a dependence on the chosen readout scheme.",
+      "location": "Sec. 1, p.3-4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 5, S3, S4"
+      ],
+      "summary": "No figure shows unipolar and bipolar readout agreeing at any condition."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The residual charge screens the gate field, such that the subsequent pulses (red) induce only partial polarization reversal. The bipolar readout pulses, however, still fully switch it.",
+      "location": "Sec. 2.2, p.11, Fig. 6a",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 5a, 9a, S3a, 6c"
+      ],
+      "summary": "In several bipolar-read runs HVT falls steadily, which the schematic does not contain."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "this memory-window closure does not itself indicate irreversible structural degradation, rather, it reveals that the cycling pulses no longer fully switch the ferroelectric.",
+      "location": "Sec. 2.2, p.11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 5a-e",
+        "paper: Sec. S3"
+      ],
+      "summary": "Little SS change under unipolar read, but no recovery test and unequal cycle ranges."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "d,e) Corresponding ID-VGS transfer characteristics measured using unipolar readout, showing only minor changes in SS over the same cycling range.",
+      "location": "Fig. 5 caption, p.10",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a"
+      ],
+      "summary": "Unipolar data stop near 4x10^5 cycles; bipolar data run to 10^9."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "Under the investigated conditions, no significant difference was observed between the two sequences",
+      "location": "Sec. 2.2, p.12, Fig. S4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S4"
+      ],
+      "summary": "Endurance is similar, but the VT values differ by up to about 0.5 V."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Measurements performed under nonoptimized conditions similarly show prolonged apparent endurance for both PN and NP readout.",
+      "location": "Sec. S5, p.30",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. S5"
+      ],
+      "summary": "No data for this statement are shown."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "at VGS=0V the current state separation appears to vanish after approximately 102 cycles, whereas for VGS=1.25 V it persists up to approximately 104 cycles.",
+      "location": "Sec. 2.2, p.12, Fig. 7b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7b"
+      ],
+      "summary": "Fig. 7b shows the dependence, as expected from a drifting VT."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "VT-based MW evolution using the same bulk-device measurement shown in Figure 3.",
+      "location": "Fig. 7 caption, p.12",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3a, 7a, 10a"
+      ],
+      "summary": "The Fig. 7a points are the bulk data of Fig. 10, not those of Fig. 3."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "the extracted endurance depends strongly on the cycling conditions, readout scheme, and pulse parameters.",
+      "location": "Abstract, p.1",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 5, 8, 9"
+      ],
+      "summary": "Several figures show order-of-magnitude changes with readout, delay and amplitude."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "reducing the cycling inter-pulse delay by four orders of magnitude increases the apparent endurance by approximately four orders of magnitude",
+      "location": "Abstract, p.1; Fig. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: Fig. 8a"
+      ],
+      "summary": "One device cycled under three delays gives about 3.5 orders; run order and prior damage are not stated."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Further evidence of the artificially extended endurance is provided by the LVT evolution in Figure 8a.",
+      "location": "Sec. 2.3, p.13, Fig. 8a",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8a"
+      ],
+      "summary": "Readout number is proportional to log(cycles), so the trend is just the usual log-time drift."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "In our measurement, the apparent artificial improvement in endurance originates from accumulated trapped charge, which cannot fully detrap when tD is too short.",
+      "location": "Sec. 2.3, p.13",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 8",
+        "C-001"
+      ],
+      "summary": "A reasonable hypothesis with prior support, not tested on these devices."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "non-optimized conditions can either accelerate apparent memory-window closure or artificially extend the extracted endurance.",
+      "location": "Abstract, p.1",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Figs. 5, 8, 9, S3"
+      ],
+      "summary": "Conditions clearly shorten or lengthen endurance; which value is the artifact is not independently established."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "the cycling-pulse amplitude likewise exerts a strong influence.",
+      "location": "Abstract, p.1; Fig. 9",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9a"
+      ],
+      "summary": "A 0.5 V change in erase amplitude changes the half-window point about tenfold."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "insufficient cycling pulse amplitude similarly suppresses full polarization switching,[36] reducing per-cycle FeFET fatigue and artificially extending apparent endurance.",
+      "location": "Sec. 2.3, p.15, Fig. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9a"
+      ],
+      "summary": "In Fig. 9, cited for this, the lower amplitude gives about tenfold shorter endurance."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "For VN=-3.5 V, the MW closes within ~104 cycles via symmetric HVT and LVT convergence, accompanied by negligible SS degradation",
+      "location": "Sec. 2.3, p.15, Fig. 9a,d,e",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9a"
+      ],
+      "summary": "Half window is lost by 10^4, but full closure is near 10^6 and the convergence is not symmetric."
+    },
+    {
+      "id": "E-09",
+      "group": "E",
+      "text": "the 50 ns condition exhibits a substantially longer apparent endurance than the 500 ns condition.",
+      "location": "Sec. S6, p.31, Fig. S5a",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S5a"
+      ],
+      "summary": "Half window at about 2x10^8 against 2x10^6 cycles."
+    },
+    {
+      "id": "E-10",
+      "group": "E",
+      "text": "the longer 500 ns pulses provide a longer high-field interval, allowing more effective charge detrapping and polarization reversal during cycling, such that a larger fraction of the cycling pulses remains effective.",
+      "location": "Sec. S6, p.31",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-09"
+      ],
+      "basis": [
+        "paper: Figs. S3a, S5a"
+      ],
+      "summary": "The same 500 ns data appear in Fig. S3, where unipolar read at those conditions closes by about 10^3 cycles."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Although the TW device appears to exhibit higher endurance, this apparent improvement is probably attributed to its longer charge detrapping time compared with the bulk device.",
+      "location": "Sec. 2.4, p.17, Fig. 10",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 10",
+        "C-001"
+      ],
+      "summary": "No detrapping time, unipolar read or delay sweep compares the two structures."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "the BW-UR scheme serves as an effective diagnostic benchmark, where rapid MW closure driven by simultaneous LVT elevation and HVT reduction indicates measurement artifacts from incompatible cycling parameters rather than device degradation.",
+      "location": "Sec. 2.4, p.19",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-06"
+      ],
+      "basis": [
+        "paper: Figs. 4c, 5a, S3a"
+      ],
+      "summary": "It flags read-scheme sensitivity; the signature does not by itself identify an artifact."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "tracking the evolution of the full transfer characteristics, rather than relying on a single readout metric, enables a more reliable assessment of endurance by resolving both threshold-voltage shifts and subthreshold-swing degradation.",
+      "location": "Abstract, p.1",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 7"
+      ],
+      "summary": "Full curves show shifts, slope changes and clipping that a single metric hides."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "this work provides an experimental framework for separating measurement artifacts from endurance degradation and for establishing reliable benchmarks for HfOₓ-based FeFETs.",
+      "location": "Abstract, p.1",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Table 1",
+        "paper: Figs. 5, 8, 10"
+      ],
+      "summary": "Useful checks are offered; no validated optimized condition or replicate statistics support benchmarking."
+    }
+  ]
+}

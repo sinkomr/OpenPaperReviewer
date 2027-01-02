@@ -1,0 +1,729 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "we performed face-to-face indium soldering of copper-backed REBCO films onto the inner wall of a copper shell.",
+      "location": "p. 1; p. 2 (procedure)",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Procedure is described and produced the measured cavity."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the physical cavity was constructed with an inner diameter of 103 mm and a height of 220 mm (Veff ≈ 1.68 L).",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "Arithmetic is right; 1.68 L is the vacuum volume, labelled as effective, and C is not stated."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "were clad with substrate-stripped EuBCO tapes, ensuring that the electromagnetic field sees a continuous superconducting boundary.",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3, Eq. (2)"
+      ],
+      "summary": "The paper itself lists normal-metal seams, pin and oxidized patches."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "stripping lossy 50-µm-thick Hastelloy substrates while leaving the 2.5-µm EuBCO film supported by its 1.5-µm silver protection and 20-µm-thick copper stabilizer layers",
+      "location": "p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with the cited method paper."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "This symmetry breaking induces transverse electric-field components Eϕ across the longitudinal seams, transforming the below-cutoff gaps into unattenuated radiation channels that severely degrade the quality factor.",
+      "location": "p. 1; pp. 1–2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 1, Fig. 1",
+        "C-002"
+      ],
+      "summary": "For the stated mode and a uniform geometry E_phi vanishes identically; the simulation giving leakage is not specified."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Due to rod-induced field distortion, Qleak reaches its minimum of 5×105 near perpendicular alignment",
+      "location": "p. 2; Fig. 1b",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1"
+      ],
+      "summary": "Simulation setup is not given, and the drawn rod position lies outside the search band."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "collapsing the operational quality factor down to conventional copper-cavity levels.",
+      "location": "p. 2, after Eq. (1)",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-02"
+      ],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Eq. (1), Fig. 1b",
+        "C-001"
+      ],
+      "summary": "Shown only for a large rod offset outside the search band; scaling suggests much weaker leakage in band."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "assembly gaps of width w ≲ 20 µm act as parallel-plate waveguides operating in the transverse electric TE10 mode far below the cutoff frequency",
+      "location": "p. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard parallel-plate waveguide result, correctly applied."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "This continuous conductive backing short-circuits the transverse Eϕ fields, eliminating transverse electromagnetic (TEM) radiation leakage during off-axis tuning-rod rotation.",
+      "location": "p. 1 (also p. 2 \"We eliminate this TEM leakage channel by ULC engineering [20]\")",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-01"
+      ],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: pp. 1–3",
+        "C-001",
+        "C-003"
+      ],
+      "summary": "A closed shell removes radial escape by construction, but neither the leakage nor its removal is measured."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "despite these localized surface defects, the complete suppression of TEM leakage demonstrates the structural robustness of our seamless ULC architecture",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-05"
+      ],
+      "basis": [
+        "paper: Fig. 2, p. 3"
+      ],
+      "summary": "A Q dominated by surface damage cannot show that leakage is completely suppressed."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "By eliminating tuning-induced symmetry-breaking losses via the continuous conductive backing of substrate-stripped REBCO films, the cavity sustained an operational quality factor 3 to 4 times higher than that of copper",
+      "location": "p. 4, summary",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-01",
+        "B-05"
+      ],
+      "depends_on": [
+        "B-01",
+        "B-05",
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "C-001"
+      ],
+      "summary": "No measurement links the Q to removal of a symmetry-breaking loss."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "we achieved a quality factor 3–4 times higher than in copper cavities across its tuning band in an 8-T magnetic field.",
+      "location": "abstract; p. 1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 2b",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Factor is plausible in the search band, but no copper reference is given and Q covers 16% of the tuning range."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "enabling the cavity to reliably maintain Q0 ≈ 200, 000 across 3.7–4.0-GHz at 8 T [Fig. 2(b)].",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2b"
+      ],
+      "summary": "The cited figure stops at 3.833 GHz."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "using a broadly tunable high-temperature superconducting (HTS) haloscope",
+      "location": "abstract; title; p. 1 (\"continuously tunable across 3.21–4.05 GHz\"), p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a",
+        "C-008"
+      ],
+      "summary": "Measured tuning is about 3.68–3.90 GHz; 3.21–4.05 GHz is not shown."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "continuously tracking the TM010 mode [Fig. 2(a)]",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The mode map shows the tracked mode through the search band."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The discrete jumps in QL and β reflect deliberate adjustments of the antenna insertion depth via a linear piezo to maintain optimal coupling efficiency.",
+      "location": "Fig. 2 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with the plotted values."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "incomplete cleaning of soldering flux residues caused localized oxidation of the REBCO lattice, partially exposing underlying silver protection and copper stabilizer layers.",
+      "location": "p. 3",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3"
+      ],
+      "summary": "The inspection is reported but nothing from it is shown."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "Dielectric volume loss from the sapphire tuning axle (Qdielectric ∼ 109 ) is orders of magnitude smaller than Q0 and strictly negligible.",
+      "location": "p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 3"
+      ],
+      "summary": "The estimate and axle geometry are not given."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "This architecture has yielded fixed-frequency quality factors up to Q0 ∼ 1.3 × 107 at 8 T [19]",
+      "location": "p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 1–2",
+        "C-001"
+      ],
+      "summary": "The source and page 1 say 1.4e7, not 1.3e7."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "normal-metal cavity dissipation, limiting cryogenic copper resonators near Q ≲ 105 [13].",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with copper values in the cavity sources read."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Tsys reaches a minimum of 280 mK (∼ 1.5 quanta) at 3.88 GHz",
+      "location": "p. 3; Fig. 3b",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the plot and the quanta conversion; the point lies outside the search band."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "and remains well below 400 mK (≲ 2.1 quanta) across most of the search band.",
+      "location": "p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "In-band values sit at about 0.39 K, around rather than well below 400 mK."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Localized Tsys spikes observed around 3.77 and 3.94 GHz stem from mode hybridization between the primary JPA resonance and stray parasitic modes localized on the JPA's internal superconducting island",
+      "location": "pp. 3–4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Gain dips are shown; the location and nature of the parasitic mode are not."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The baseline added noise of the downstream cryogenic receiver line (Trx ≈ 2.5–3.0 K) was calibrated via the standard Y -factor method with the JPA deactivated",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard calibration, described briefly."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "transiently ramping the field down to 7.7 T (or 7.4 T) accelerates flux creep via the induced d|Bext |/dt, rapidly decaying M and relieving the torque.",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "No data on the mechanism are shown."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Pump power is subsequently adjusted to lock the gain at 15–18 dB",
+      "location": "p. 4 (also p. 3 \"GJPA ≈ 15–18 dB\")",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "Plotted gain extends well below and above the stated window."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "integrating power spectra for 780 s per step and achieving a scan rate of 1.28 MHz/day.",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Recomputed from the stated dates and band."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "yielding a Monte Carlo validated signal efficiency with a band average of ⟨η⟩ = 76.04%.",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4"
+      ],
+      "summary": "Neither the validation nor the filter window is shown."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "19 distinct spurious frequency regions were masked using a ±10-kHz exclusion window.",
+      "location": "p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Masking is stated and visible; its criterion is not given."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the final grand spectrum SNRgrand,j [Fig. 4(a)], which precisely follows a standard normal distribution N (0, 1) in the absence of an axion signal [Fig. 4(b)].",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Histogram and Gaussian agree by eye; no fit parameters."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "all were resolved as statistical fluctuations, leaving no persistent axion signature.",
+      "location": "p. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4, Fig. 4a"
+      ],
+      "summary": "No rescan data or criterion are shown."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Combining these independent sources yields a conservative total systematic uncertainty of 3.1% on gaγγ.",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4",
+        "C-004"
+      ],
+      "summary": "Arithmetic reproduces; \"conservative\" is not shown."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "We set robust Frequentist 90% confidence-level exclusion limits on the axion–photon coupling down to 1.3 times the KSVZ coupling",
+      "location": "abstract; Fig. 4c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "E-02",
+        "E-05"
+      ],
+      "basis": [],
+      "summary": "Figure agrees and a radiometer estimate reproduces the level; conditional on the assumed local density."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "sets a median exclusion limit of 1.7 times the KSVZ coupling",
+      "location": "p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches the figure."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "while a complementary Bayesian analysis achieves KSVZ-level sensitivity.",
+      "location": "abstract; p. 4; Fig. 4 caption",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c",
+        "C-005"
+      ],
+      "summary": "The gray curve does not reach 1; median is about 1.55 and the best bins about 1.06."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "we significantly accelerated the search rate, surpassing previous direct search limits in this mass range by a factor of 60 [23].",
+      "location": "p. 1",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with the inset; a coupling ratio, read from a log plot."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "The localized sensitivity degradation around 15.63 µeV (3.77 GHz) directly reflects the Tsys spike driven by the JPA mode hybridization",
+      "location": "p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Size and place agree with the noise spike; the quoted mass and frequency differ slightly."
+    },
+    {
+      "id": "F-06",
+      "group": "F",
+      "text": "We report an axion dark matter search in the mass range of 15.30–15.85 µeV",
+      "location": "abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Conversion and figures agree."
+    },
+    {
+      "id": "F-07",
+      "group": "F",
+      "text": "These results demonstrate that high-quality-factor HTS technology effectively compensates for modest magnet volumes (B 2 V )",
+      "location": "p. 4",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-01"
+      ],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, 4"
+      ],
+      "summary": "Gain is a factor of a few; \"compensates\" is not quantified."
+    },
+    {
+      "id": "F-08",
+      "group": "F",
+      "text": "a statistically rigorous approach previously demonstrated to efficiently extract limits in the presence of haloscope noise fluctuations [26].",
+      "location": "p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The source describes the method as cited."
+    }
+  ]
+}

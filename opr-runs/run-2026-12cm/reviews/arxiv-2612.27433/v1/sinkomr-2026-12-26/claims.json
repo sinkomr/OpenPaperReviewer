@@ -1,0 +1,573 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "This configuration limited the stochastic timing jitter between the FEL pump pulse and the electron probe to below 10 fs [21].",
+      "location": "Methodology, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Materials and methods, Temporal Resolution, p. 13"
+      ],
+      "summary": "The paper's Methods give larger FEL-electron jitter and drift than the 10 fs stated here."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Longitudinal compression by a radiofrequency cavity reduced the bunch duration at the sample to 500 ± 200 fs (FWHM)",
+      "location": "Experimental setup, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 13"
+      ],
+      "summary": "A simulated estimate, disclosed as such, not a measurement."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "At an electron energy of 100 keV, the inelastic mean free path in gold is approximately 17 nm [20]",
+      "location": "Methodology, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "paper: p. 3"
+      ],
+      "summary": "The source compiles data only to 10 keV; 17 nm is an extrapolation of it."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "homogeneous excitation across the full sample thickness is ensured by ballistic electrons.",
+      "location": "Methodology, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The paper's two-temperature calculations support near-uniform heating of a 15-20 nm film."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Previous UED experiments on single-crystalline gold have revealed the coexistence of liquid and solid phases after laser excitation up to an energy density regime of 0.18 MJ/kg [11].",
+      "location": "FEL-driven structural dynamics, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited source reports coexistence at 0.18 MJ/kg lasting nanoseconds."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "we estimate that 45±10% of the electron probe interacts with the fully melted region, 10±5% with the solid-liquid coexistence region, and 45±10% with the fully solid fraction.",
+      "location": "p. 5; Fig. 1c; SI 1.3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Tables 1, 4, 5",
+        "paper: p. 5"
+      ],
+      "summary": "Measured Bragg losses of 19-41 % are smaller than the 45 % fully melted fraction would require."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "an energy density of about 0.18 MJ/kg is reached in the outer regions of the FEL pump spot",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Some part of the pumped spot must receive about 0.18 MJ/kg."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The intensity of the peak decreases with a time constant τi = 2.0 ± 0.2 ps",
+      "location": "p. 5, Fig. 2c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The fit follows the data shown."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "as a result of the rapid average temperature increase of the sample (Debye-Waller effect [9, 36])",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "paper: SI Table 5"
+      ],
+      "summary": "The data do not separate Debye-Waller loss from the melting the paper itself says is present."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "a distinct oscillating behavior emerges across this exponential trend, which is apparently absent in the p-Au sample.",
+      "location": "p. 5, Fig. 2f",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2f",
+        "paper: SI Tables 1-2"
+      ],
+      "summary": "A free refit of the plotted points also strongly prefers an oscillation near 7-8 ps."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "both intensity and width change with the same period, exhibiting opposite phases.",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 15, Eqs. 2c-2d, Fig. 2f"
+      ],
+      "summary": "Common period and opposite phase are built into the fit; width alone does not fix the period."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The sinusoidal fit of the data in Fig. 2f provides a period T = 7.6 ± 0.1 ps.",
+      "location": "p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Table 1"
+      ],
+      "summary": "The period is about 7.2-7.8 ps; ±0.1 ps understates the spread."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This value is consistent with the expected FEL-induced breathing mode of a single crystal of gold with an average thickness of approximately 13 nm.",
+      "location": "p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "paper: SI Tables 6-7"
+      ],
+      "summary": "Matches a cold 13 nm film, not the paper's coexistence-regime estimate for a 15 nm foil."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "in both p-Au and c-Au the relative variation of the scattering angle remains below 0.5%",
+      "location": "p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The plotted angle changes stay below 0.5 %."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "the integrated intensity of this liquid-phase S(q) peak oscillates at the same frequency as that of the (3̄11̄) Bragg peak (T ≃ 7.6 ps), but in anti-phase.",
+      "location": "p. 6, Fig. 3i",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3i",
+        "paper: p. 16"
+      ],
+      "summary": "Antiphase is visible and a free fit agrees roughly; frequency was fixed in the paper's fit and noise is large."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we present the first real-time observation of the picosecond-scale arrangement of gold atoms into a face-centered cubic crystalline structure, initiated from the liquid phase.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "C-08",
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 5, Fig. 2f, Fig. 4c, SI Table 5",
+        "C-002"
+      ],
+      "summary": "The oscillation is far larger than the melting region can produce, and a non-melting explanation is untested."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The rise in the electron diffraction peak between the 10 and 14 ps delays, concomitant with the attenuation of the liquid S(q) peak as shown in Fig. 3, represents the experimental evidence for picosecond crystallization in gold.",
+      "location": "Conclusions, p. 11",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "C-08",
+        "B-01"
+      ],
+      "basis": [
+        "paper: Figs. 2f, 3i, 4c",
+        "paper: p. 5",
+        "C-002"
+      ],
+      "summary": "The rise needs nearly the whole 10 % coexistence region to reorder, far more than the paper's simulation gives."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "We have demonstrated through an unprecedented experimental approach, corroborated by large-scale simulations, that liquid nuclei embedded in a nanometric slab of c-Au can organize themselves to form an fcc crystalline structure on a picosecond time scale.",
+      "location": "Conclusions, p. 10",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Figs. 2f, 4, 7"
+      ],
+      "summary": "Holds for the simulation only; the experiment does not demonstrate it."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The breathing period in the c-Au sample is measured as 7.6 ps, indicating that first order phase transitions in the c-Au sample could occur in just 3.8 ps.",
+      "location": "Conclusions, p. 10",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02",
+        "C-05"
+      ],
+      "basis": [
+        "paper: p. 10, p. 15"
+      ],
+      "summary": "It assumes the unestablished recrystallization and is half of a fit period."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "we have observed that periodic ultrafast crystallization does not occur in polycrystalline gold.",
+      "location": "Conclusions, p. 11",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI Tables 3-4"
+      ],
+      "summary": "Non-detection within noise, not proof of absence."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "employing monocrystalline gold samples, which sustain coherent acoustic modes throughout the probed volume, is an essential prerequisite for achieving the picosecond recrystallization described in this study.",
+      "location": "Conclusions, p. 11",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-05"
+      ],
+      "basis": [
+        "paper: p. 2, p. 9, Fig. 5b, p. 11"
+      ],
+      "summary": "Simulations support a contrast for one grain structure; they and one foil of each kind do not show single crystals are required."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the average size of the solid nanometric grains of p-Au gradually decreases, leading to the broadening of the Bragg peaks (Fig. 2c) as predicted by the Scherrer equation [38].",
+      "location": "p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 9"
+      ],
+      "summary": "Plausible mechanism; no computed or measured width or grain-size comparison."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Our large-scale molecular dynamics simulations reveal that the picosecond recovery of crystalline order occurs in the presence of an acoustic sub-THz mode",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4, 5",
+        "paper: SI Fig. 9"
+      ],
+      "summary": "The simulations do show this; it is a statement about the model."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "These simulations not only reproduce the experimental results but also offer a comprehensive interpretation of the observed phenomena.",
+      "location": "Introduction, p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 8, Fig. 2f, Fig. 4c, p. 19"
+      ],
+      "summary": "Agreement is qualitative; the period and the size of the oscillation are not reproduced."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The calculated period of the oscillations is longer than in the experimental case because the simulated c-Au slab was thicker than the c-Au sample foil used in UED experiments.",
+      "location": "p. 8",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-02"
+      ],
+      "basis": [
+        "paper: p. 8",
+        "paper: SI Table 7"
+      ],
+      "summary": "Thickness explains part of the period difference only."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "suppressing the acoustic mode eliminates the modulation of the solid fraction, sample thickness and temperature.",
+      "location": "p. 8",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown for a simulated <111> slab."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the maximum variation of these quantities exceeds 2 GPa for pressure and 100 K for temperature.",
+      "location": "p. 7",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Read from the simulated trajectories."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "However, the reverse process –the picosecond crystallization of a molten metal– has neither been observed nor reported so far.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001",
+        "paper: SI p. 15, p. 6"
+      ],
+      "summary": "An earlier study, cited in the paper's SI, reports picosecond recrystallization of gold."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The adopted methodology represents a significant advancement in time-resolved studies of atomic long-range order restoration.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "The instrument is shown to work; its use to see order restoration is not yet established."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "This approach leverages the unprecedented combination of a free-electron laser (FEL) extreme ultraviolet (EUV) pulse with an ultrashort bunch of nonrelativistic electrons in a pump-probe fashion",
+      "location": "Introduction, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2"
+      ],
+      "summary": "Priority cannot be judged from the material available."
+    }
+  ]
+}

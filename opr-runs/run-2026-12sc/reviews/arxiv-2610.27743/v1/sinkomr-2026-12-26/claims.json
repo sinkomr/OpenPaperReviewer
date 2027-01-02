@@ -1,0 +1,436 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "superconducting qubits above 20 GHz have recently been operated above 200 mK",
+      "location": "p. 1, introduction",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited work reports operation up to about 250 mK."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "A readout mode placed far above the qubit frequency can also suppress drive-induced unwanted state transitions that limit quantum-nondemolition fidelity",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Supported by the Kurilovich preprint; the Nesterov citation is only related."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Recent experiments have demonstrated resonator-based superconducting parametric amplification in the K band",
+      "location": "p. 1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The four sources report what the introduction says."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The resonator supports multiple internal modes that provide the signal and idler modes required for nondegenerate operation.",
+      "location": "p. 1–2, Fig. 1",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Modes 6–8 are measured; lower modes are model values."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "A simultaneous fit to the resonance frequencies extracted from the mode-6, mode-7, and mode-8 spectroscopy data yields Lgeo = 28.9 pH, LJ0 = 23.5 pH, and the SNAIL junction-asymmetry parameter α = 0.091.",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: p. 2, Fig. 1(c,d)"
+      ],
+      "summary": "Values fit the modes but carry no uncertainties or uniqueness test."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "enables 20 dB of gain continuously from 19.6 to 25.6 GHz",
+      "location": "abstract; p. 2; Fig. 2",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Sampled settings span the range; filling between them is inferred from continuous tuning."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "with pump frequencies below 32.2 GHz",
+      "location": "abstract; p. 1",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: abstract, Fig. 1(d)",
+        "paper: no pump data"
+      ],
+      "summary": "No pump frequency is reported; a model estimate gives about 32.5 GHz at one end."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "At 20 dB gain, the 3-dB bandwidth ranges from 2.6 to 11.7 MHz",
+      "location": "abstract; Fig. 2(c)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The range matches Fig. 2(c)."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "A two-mode nondegenerate parametric amplification model describes the measured gain response",
+      "location": "abstract; Fig. 2 insets",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The shown traces are well fitted by the textbook model."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "A two-mode nondegenerate parametric amplification model describes the measured … gain–bandwidth behavior",
+      "location": "abstract; Eq. (2); Fig. 2(c)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: p. 2, supplement I.B, Fig. 2(c)"
+      ],
+      "summary": "The prediction uses κ_i fitted from the same traces, so it is not an independent test."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "For our K-band device, internal loss constitutes a non-negligible fraction of the total signal-mode linewidth.",
+      "location": "p. 2–3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2–3",
+        "paper: supplement I, III.B"
+      ],
+      "summary": "Asserted without any loss or coupling value."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "the input-referred 1-dB compression power reaches −100.9 dBm",
+      "location": "abstract; p. 3; Fig. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Matches Fig. 3; absolute scale rests on the stated calibration."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "P1dB = −100.91 ± 0.26 dBm at the SPA input plane, where the quoted uncertainty includes the propagated calibration terms and finite-power-step contribution.",
+      "location": "p. 3",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: supplement II"
+      ],
+      "summary": "Excludes systematic terms, as the supplement says."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "a multimode Kerr model captures the overall compression scale",
+      "location": "abstract; p. 4; Fig. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "Level agrees to about 2 dB (median); no point-by-point correlation."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "In the 20–22 GHz band, the average added noise is 0.73 quanta.",
+      "location": "abstract; p. 4; Fig. 4(c)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-03"
+      ],
+      "depends_on": [
+        "E-03",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 4(c), p. 4–5, supplement III"
+      ],
+      "summary": "The average reproduces from the figure; its absolute accuracy is not established."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "for signal mode 8 the corresponding average over 22–25 GHz is 1.83 ± 0.91 quanta",
+      "location": "p. 1, 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "E-03"
+      ],
+      "depends_on": [
+        "E-03",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Fig. 4(c)"
+      ],
+      "summary": "Reproduces from the figure; absolute scale unestablished."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "The calibration of Nrest is obtained from temperature-dependent Johnson–Nyquist noise measurements of a 50 Ω source and referred to the SPA plane using the frequency-dependent insertion loss between the SPA and the 4-K HEMT.",
+      "location": "p. 5; supplement III.A",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4–5",
+        "paper: supplement III.A"
+      ],
+      "summary": "Line loss partly measured, partly modelled; reference planes unclear; no values or uncertainty figure."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The inverse SNR improvement is fitted to 1/R = a/G + b, as shown in Fig. 4(a). The added noise is obtained from the coefficient b as Nadd = bNoff/Hoff − Nsig.",
+      "location": "p. 4; Fig. 4(a)",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4, Fig. 4(a)"
+      ],
+      "summary": "The intercept method holds; the plotted slope does not match the stated model."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "near-quantum-limited added noise at selected operating points",
+      "location": "conclusion, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03",
+        "E-04"
+      ],
+      "basis": [],
+      "summary": "Holds at the better 7–3 points under plausible calibration error."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Among recently reported resonator-based K-band parametric amplifiers, our device provides the broadest continuous frequency range at approximately 20 dB gain",
+      "location": "conclusion, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "6 GHz exceeds each cited amplifier's range."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "At the same time, it maintains a balanced combination of bandwidth, power handling, and added-noise performance.",
+      "location": "conclusion, p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03",
+        "D-01",
+        "E-01"
+      ],
+      "basis": [
+        "paper: p. 5",
+        "C-002"
+      ],
+      "summary": "Too vague to test; no comparison is made."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "Our amplifier provides a practical solution for implementing a state-of-the-art readout of superconducting qubits in the K-band.",
+      "location": "abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-03",
+        "D-01",
+        "E-01"
+      ],
+      "basis": [
+        "paper: abstract",
+        "paper: no readout data in pp. 1–9"
+      ],
+      "summary": "No readout is shown; the data support candidacy only."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "nondegenerate mixing of widely separated signal and idler modes as an effective strategy for extending resonant three-wave-mixing amplification into the K band",
+      "location": "conclusion, p. 5",
+      "type": "significance",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "The demonstration itself shows the strategy works."
+    }
+  ]
+}

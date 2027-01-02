@@ -1,0 +1,694 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The instrument integrates scanning tunneling microscopy and spectroscopy, capacitance-based non-contact positioning, and radio-frequency noise measurement.",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Each of the four functions is shown with data."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "In the implemented configuration, a bandwidth of about 20 kHz was achieved at a gain of about 0.1 V/nA",
+      "location": "Sec. II; Fig. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The step response in Fig. 4(b) gives about 19 kHz and the gain about 0.09 V/nA."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The finite rise and fall times reflect the bandwidth limitation (about 20 kHz) of the first stage.",
+      "location": "Caption of Fig. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 4(a,b)"
+      ],
+      "summary": "The drawn 1 MOhm and 18 pF give 8.8 kHz, not 20 kHz."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Its resonance frequency is 9.88 MHz, and the equivalent load resistance excluding the tunnel resistance is about 33 kΩ.",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Three 100 kOhm resistors give 33 kOhm; spectra peak at 9.87-9.88 MHz."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "This approach moves the most sensitive amplification stage into the cryogenic region and thereby reduces the contribution of noise from the subsequent stages.",
+      "location": "Sec. II",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A cryogenic impedance-transforming stage gives large power gain even at unit voltage gain."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "a temperature of 4.2 K has been achieved at both the sample and the cryogenic gain stage",
+      "location": "Sec. II",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, Fig. 1(a)"
+      ],
+      "summary": "No thermometer reading is reported."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "the cryostat maintains its operating regime for up to 26 h using 1 liter of liquid 4 He",
+      "location": "Sec. II",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II"
+      ],
+      "summary": "A hold time is stated with no temperature log."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "We developed protocols for capacitive search of a structure on a partially insulating substrate with micrometer-scale spatial resolution",
+      "location": "Sec. VIII",
+      "type": "method",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Fig. 2 maps follow the electrode geometry, with fingers a few um apart visible."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "features about 2 µm wide could be reliably distinguished with the tip positioned about 1 µm above the sample",
+      "location": "Sec. III; Fig. 2(b.4)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [],
+      "summary": "Finger-scale stripes of about that width are visible in Fig. 2(b.4)."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The capacitive scanning area using this technique can reach 20 mm2 with a typical scanning time of 2 to 30 min",
+      "location": "Sec. III",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "The maps shown cover about 0.03 mm2 at most."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Implementation on a fast input/output board [NI PCIe 5321, see Fig. 1(a)] reduced the feedback response time to below 20 µs",
+      "location": "Sec. III",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. III, Fig. 4(b)"
+      ],
+      "summary": "No loop timing is shown; the converter step alone takes about 18 us."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "it does not require fine tuning to the specifics of the surface to obtain a high-quality scan and substantially reduces the risk of damaging the tip",
+      "location": "Sec. III",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III"
+      ],
+      "summary": "No comparison of tip damage or tuning effort is reported."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "The data of Figs. 3(a) and 3(b) demonstrate the possibility of topographical measurement of a test Au structure with artificial surface roughness exceeding 10 nm.",
+      "location": "Sec. III",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Steps of about 20 nm are resolved at 300 K and 77 K."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The lateral resolution of the instrument is at the nanometer scale, which is more than enough to resolve the typical grain size of various thermally evaporated metal films",
+      "location": "Sec. III; Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b,c)"
+      ],
+      "summary": "Grains of about 30 nm and step edges near 10 nm are resolved, reading Fig. 3(c) axes as nm."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "(c) grains of Au thin film on a glass substrate measured at 4.2 K.",
+      "location": "Caption of Fig. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "Panel axes read micrometres (140 um field) where nanometres must be meant."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The integer number of samples per sweep period allows complete periods to be identified within each subseries without sample-rounding phase error",
+      "location": "Sec. V",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "L = 6000/m is an integer for m = 1 to 6."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "This acquisition regime makes it possible to record up to about 10 3 individual noise I–V traces per second and obtain high-quality shot-noise signals on a time scale of ∼ 10 3 s.",
+      "location": "Sec. IV",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Up to 1333 half-cycles per second; Figs. 6 and 7 use about 1000 s."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "This removes sweeps affected by transient mechanical disturbances, short changes of the tip-sample distance, electrical interference, or tunneling instabilities",
+      "location": "Sec. V",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. V"
+      ],
+      "summary": "Thresholds, rejected fraction and a before/after comparison are not reported."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "calibration algorithm for the noise chain based on a calibration transistor, which makes it possible to account for the dependence of the noise gain on the equivalent load resistance, the intrinsic current noise of the cryogenic amplifier, and the background contribution",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(d), Eqs. (7)-(9)",
+        "C-006"
+      ],
+      "summary": "Fig. 5(d) follows the model from below 100 Ohm to 33 kOhm, fixing the three terms."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "We developed protocols for capacitive search of a structure ... tip landing, capacitive and touch scanning, and full calibration of the noise chain.",
+      "location": "Sec. VIII",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 6(c), Sec. VI",
+        "C-003",
+        "C-006"
+      ],
+      "summary": "The Johnson-noise calibration at one assumed temperature has no independent check or uncertainty; Au gives F = 0.61."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The background P bg is determined from the linear extrapolation of P diode (R ∥ ) toward R ∥ = 0, which works well for R ∥ < 200 Ω",
+      "location": "Sec. VI",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "For R below 200 Ohm the tank is broader than the filter, so P is linear in R."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "allows one to extract the shot noise of the tunnel current even in a nonlinear transport regime using Eq. (9)",
+      "location": "Sec. VI",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 7(b), Sec. VI",
+        "C-003"
+      ],
+      "summary": "The one nonlinear demonstration changes the total load by about 0.2 %, so the load correction is barely exercised."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "The frequency-dependent noise spectral density measured with the spectrum analyzer is shown in Fig. 5(c) by symbols together with the theoretical fits",
+      "location": "Sec. VI",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5(c,d)"
+      ],
+      "summary": "The line shapes are shown, but the printed units disagree with the 1 uW total power by about four orders of magnitude."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The linear dependence S I (V ) clearly demonstrates the shot-noise behavior",
+      "location": "Sec. VII; Fig. 6(c)",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6(b,c)"
+      ],
+      "summary": "Detector signal and calibrated noise grow linearly with |V| on both polarities."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the obtained Fano factor F = 0.61 is considerably sub-Poissonian",
+      "location": "Sec. VII",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 6(a,c)",
+        "C-003"
+      ],
+      "summary": "0.61 is what the processed data give; that the junction is sub-Poissonian is not established without a validated gain."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The calibrated noise is fitted with an effective Fano factor F = 0.78, again somewhat below the Poissonian value (F = 1).",
+      "location": "Sec. VII; Fig. 7(c)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Fig. 7(c)",
+        "C-003"
+      ],
+      "summary": "The fit is reproducible from the figure, but its absolute value rests on the same untested calibration."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Figure 7(a) shows highquality I–V curves obtained over a single ∼ 1.5 h-long run. The complete dataset was divided into six consecutive traces",
+      "location": "Sec. VII; Fig. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Six traces and their derivatives overlap closely."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "in spite of the strongly nonlinear I–V shape, which comes from the gap in the density of states, the shot noise dependence is still linear, without any indication of gap-related features",
+      "location": "Sec. VII",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "S_I against I is a straight V while I-V is strongly nonlinear."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "This is not surprising for the d-wave symmetry of the order parameter in Bi 2 Sr 2 CaCu 2 O 8+δ , which results in a dominant contribution of single-particle tunneling over Andreev reflection at sub-gap energies.",
+      "location": "Sec. VII",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [],
+      "summary": "In a weak tunnel junction with nodal quasiparticle states, single-particle tunneling is expected to dominate."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "We attribute this reduction to the effect of contamination at the tip apex, which results in a double-tunnel-junction (DTJ) behavior.",
+      "location": "Sec. VII",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Sec. VII, Figs. 6(a), 7(c)",
+        "C-001"
+      ],
+      "summary": "No measurement tests the double junction against a calibration error or another conduction path."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "For such a DTJ one may expect 0.5 < F < 1, depending on the transparency ratio [2].",
+      "location": "Sec. VII",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The review cited gives F between 1/2 and 1 for a double barrier."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "the exact value of the Fano factor is not important for local noise spectroscopy as long as the tunnel transport remains elastic [14]",
+      "location": "Sec. VII",
+      "type": "citation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VII, Fig. 7",
+        "C-002"
+      ],
+      "summary": "F need not be 1, but it must be measured in situ and stable, as the cited method requires."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "The fact that the shot noise dependence remains linear up to voltages on the order of 100 mV in Fig. 7(b) clearly shows that inelastic processes are absent.",
+      "location": "Sec. VII",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 7(c)",
+        "C-001"
+      ],
+      "summary": "Linear noise is expected for a tunnel or double junction with or without inelastic processes."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "an instrument that combines the capabilities of scanning tunneling microscopy, tunneling spectroscopy, and capacitive positioning, and is therefore suitable for local shot-noise measurements in the spirit of the Gramespacher and Büttiker proposal",
+      "location": "Sec. I",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1(a), 5(a)",
+        "C-007"
+      ],
+      "summary": "Only two-terminal noise is shown, and no second bias lead for a device is drawn or described."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "The developed instrument paves the way for local noise spectroscopy of mesoscopic devices on partially insulating substrates at liquid 4 He temperatures.",
+      "location": "Abstract; Sec. VIII",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-05"
+      ],
+      "basis": [
+        "paper: Figs. 2, 6, 7"
+      ],
+      "summary": "Ingredients are shown separately; noise is measured on bulk samples only, never on a located, biased device."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "the data of Figs. 6 and 7 demonstrate the capabilities of the instrument in local transport and noise spectroscopy at the nanometer scale",
+      "location": "Sec. VII",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 6, 7"
+      ],
+      "summary": "Noise is shown at one point per sample, with no spatial variation or co-located image."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "recent progress in STM-based noise measurements still focuses on two-terminal shot noise of normal-superconductor tunnel junctions [20, 21]",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Both cited works are two-terminal STM noise studies involving superconductors."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "for a fixed bandwidth ∆f the signal-to-noise ratio can no longer be improved simply by increasing the averaging time",
+      "location": "Sec. I",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5 caption",
+        "paper: Sec. IV",
+        "paper: Figs. 6, 7"
+      ],
+      "summary": "The paper itself recovers the noise signal by long averaging at fixed bandwidth."
+    }
+  ]
+}

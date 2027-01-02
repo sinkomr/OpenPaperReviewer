@@ -1,0 +1,427 @@
+# Claims registry
+
+## Group A: Samples, data and reconstruction
+
+### A-01
+- **Text (verbatim):** "SEM of polished DyInO3 polycrystals reveals the corresponding surface domain structure, with the red arrows in Figure 1c,d marking the meeting points"
+- **Location:** Sec. 2, p.3; Fig. 1c,d
+- **Type:** observation
+- **Tier:** 1, ordinary imaging
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 1c,d
+- **Supplementary material:** not needed
+- **Checklist items:** P-2
+
+### A-02
+- **Text (verbatim):** "we have successfully reconstructed the morphologies of four crystals labelled from A to D"
+- **Location:** Sec. 2, p.5; Fig. 2
+- **Type:** observation
+- **Tier:** 1, standard method or value
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 2, S.13
+- **Supplementary material:** partly needed
+- **Checklist items:** P-4
+
+### A-03
+- **Text (verbatim):** "The determined spatial resolutions are 30.8 nm, 16.9 nm, 26.1 nm, and 22.7 nm for Crystals A through D, respectively."
+- **Location:** Methods, p.17; Fig. S.12
+- **Type:** quantity
+- **Tier:** 1, standard method or value
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. S.12
+- **Supplementary material:** fully needed; available
+- **Checklist items:** P-2
+
+### A-04
+- **Text (verbatim):** "the fidelity of the results was verified by visual comparisons of the Fourier transforms of the final reconstructions against the initial experimental diffraction data, confirming that the key structural features and speckle patterns were accurately recovered"
+- **Location:** Methods, p.17; Fig. S.13
+- **Type:** method
+- **Tier:** 1, standard method or value
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. S.13
+- **Supplementary material:** fully needed; available
+- **Checklist items:** P-4
+
+### A-05
+- **Text (verbatim):** "These low residuals provide a rigorous confirmation that the three-dimensional displacement fields and the associated topological string networks described in the main text are grounded in a precise fit"
+- **Location:** Supp. S6, p.17; Table S.1
+- **Type:** method
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Table S.1; Eq. 1
+- **Depends on:** A-04
+- **Supplementary material:** fully needed; available
+- **Checklist items:** P-3, P-10
+
+### A-06
+- **Text (verbatim):** "these data resolve the c-axis displacement of the Dy ions – which, as the heaviest species, dominate the X-ray scattering and undergo significant trimerisation-induced longitudinal shifts"
+- **Location:** Sec. 2, p.5
+- **Type:** model
+- **Tier:** 1, standard method or value
+- **Headline:** no
+- **Evidence offered in the paper:** Asserted; reflection (112)
+- **References cited for it:** [41]
+- **Supplementary material:** not needed
+- **Checklist items:** P-8
+
+### A-07
+- **Text (verbatim):** "no sample was heated above the ferroelectric transition temperature"
+- **Location:** Methods, p.16
+- **Type:** method
+- **Tier:** 1, standard method or value
+- **Headline:** no
+- **Evidence offered in the paper:** Methods
+- **References cited for it:** [53], [15]
+- **Supplementary material:** not needed
+- **Checklist items:** P-6
+
+## Group B: Identification of vortices and strings
+
+### B-01
+- **Text (verbatim):** "we demonstrate the utility of Bragg Coherent Diffractive Imaging (BCDI) to reconstruct the three-dimensional internal phase distribution of DyInO3 microparticles"
+- **Location:** Abstract
+- **Type:** method
+- **Tier:** 2, new result within an established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** Figs. 2, 3; S.2–S.4, S.12, S.13
+- **Depends on:** A-02
+- **Supplementary material:** partly needed; available
+- **Checklist items:** P-5
+
+### B-02
+- **Text (verbatim):** "providing a direct volumetric visualisation of one-dimensional topologically protected strings"
+- **Location:** Abstract; title
+- **Type:** observation
+- **Tier:** 3, new observation or mechanism that needs strong evidence
+- **Headline:** yes
+- **Evidence offered in the paper:** Figs. 3, 4
+- **References cited for it:** [41]
+- **Depends on:** B-01, B-03
+- **Supplementary material:** partly needed; available
+- **Checklist items:** P-8, P-9, P-10
+
+### B-03
+- **Text (verbatim):** "The 2π winding of the reconstructed phase represents the system cycling through the six degenerate structural trimerisation states, identifying the singular space where these domains meet as topological strings."
+- **Location:** Sec. 2, p.5
+- **Type:** interpretation
+- **Tier:** 3, new observation or mechanism that needs strong evidence
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 1b; asserted
+- **References cited for it:** [10], [27]
+- **Supplementary material:** not needed
+- **Checklist items:** P-8
+
+### B-04
+- **Text (verbatim):** "All the observed phase windings in each slicing plane, including the ones from the other crystals, are generated by the topological strings."
+- **Location:** Sec. 2, p.7
+- **Type:** interpretation
+- **Tier:** 3, new observation or mechanism that needs strong evidence
+- **Headline:** no
+- **Evidence offered in the paper:** Figs. 3, S.2–S.9
+- **Depends on:** B-03
+- **Supplementary material:** partly needed; available
+- **Checklist items:** P-9, P-10
+
+### B-05
+- **Text (verbatim):** "The two vortices’ cores are separated by approximately 130 nm in the cross-section plane and their windings are opposite to one another."
+- **Location:** Sec. 2, p.7; Fig. 3s,v
+- **Type:** observation
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 3
+- **Depends on:** B-01
+- **Supplementary material:** not needed
+- **Checklist items:** P-4, P-10
+
+### B-06
+- **Text (verbatim):** "The vortices’ cores’ locations are determined with a precision of up to 1.47±0.60 nm."
+- **Location:** Sec. 2, p.7; Methods, p.18
+- **Type:** quantity
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Asserted
+- **References cited for it:** [41]
+- **Supplementary material:** not needed
+- **Checklist items:** P-2, P-4
+
+### B-07
+- **Text (verbatim):** "this manual tracing procedure has identified at least 387, 113, 76, and 276 vortex cores for Crystals A, B, C, and D, respectively"
+- **Location:** Methods, p.18
+- **Type:** quantity
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Asserted
+- **Supplementary material:** not needed
+- **Checklist items:** P-1
+
+### B-08
+- **Text (verbatim):** "Our results reveal the winding direction of isolated and looped strings that reconnect within the volumes of four crystals."
+- **Location:** Abstract
+- **Type:** observation
+- **Tier:** 3, new observation or mechanism that needs strong evidence
+- **Headline:** yes
+- **Evidence offered in the paper:** Figs. 3, S.2–S.4
+- **Depends on:** B-02
+- **Supplementary material:** partly needed; available
+- **Checklist items:** P-6
+
+### B-09
+- **Text (verbatim):** "Specifically, the segment of the string that returns through the slabs corresponds to the vortices that necessarily wind in the opposite direction to the initial core."
+- **Location:** Discussion, p.14; Fig. 3y
+- **Type:** interpretation
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 3y
+- **Depends on:** B-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-4
+
+## Group C: String statistics and densities
+
+### C-01
+- **Text (verbatim):** "Quantitative analysis using path distribution functions and alignity metrics reveals an intricate distribution of networks of topological strings"
+- **Location:** Abstract
+- **Type:** interpretation
+- **Tier:** 2, new result within an established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 5
+- **References cited for it:** [41]
+- **Depends on:** B-02, C-03
+- **Supplementary material:** not needed
+- **Checklist items:** P-2, P-12
+
+### C-02
+- **Text (verbatim):** "The observed volumetric string densities can vary between the reconstructed crystals even by an order of magnitude (between 22.6 and 305.8 strings/µm3)."
+- **Location:** Abstract; Results p.8
+- **Type:** quantity
+- **Tier:** 2, new result within an established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 5 counts; volumes p.5
+- **Depends on:** B-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-7, P-11
+
+### C-03
+- **Text (verbatim):** "All identified strings possess an alignity value below 0.05 ... these values suggest all strings are largely closed-loop or highly coiled configurations."
+- **Location:** Results p.8; Fig. 5
+- **Type:** interpretation
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 5
+- **References cited for it:** [41]
+- **Supplementary material:** not needed
+- **Checklist items:** P-6, P-12
+
+### C-04
+- **Text (verbatim):** "While Crystal A shows a tight clustering of strings with extremely low alignity (≈0.01), Crystal D exhibits a broader distribution extending toward 0.05. This quantifies the visual evidence of parallel propagation in Crystal D"
+- **Location:** Results, p.8
+- **Type:** comparison
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 5
+- **Depends on:** C-03
+- **Supplementary material:** not needed
+- **Checklist items:** P-6
+
+### C-05
+- **Text (verbatim):** "This quantitative shift confirms that the topological strings in the previously studied DyMnO3 crystals exhibit higher directional stability and less frequent looping than the high-density networks identified in the current study."
+- **Location:** Supp. S7, p.17–18; main text p.8
+- **Type:** comparison
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. S.14; Fig. 5
+- **References cited for it:** [41]
+- **Depends on:** C-03
+- **Supplementary material:** fully needed; available
+- **Checklist items:** P-6
+
+### C-06
+- **Text (verbatim):** "we consider the vortex densities reported for bulk RMnO3 ceramics [43]. While surface-sensitive probes typically report a two-dimensional density (n= 10−3 to 101 µm−2"
+- **Location:** Discussion, p.14
+- **Type:** citation
+- **Tier:** 1, standard method or value
+- **Headline:** no
+- **Evidence offered in the paper:** Citation
+- **References cited for it:** [43], [44], [45]
+- **Supplementary material:** not needed
+- **Checklist items:** P-11
+
+### C-07
+- **Text (verbatim):** "our BCDI approach provides a direct measure of the 3D string density."
+- **Location:** Discussion, p.14
+- **Type:** method
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 5 counts
+- **Depends on:** C-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-11
+
+### C-08
+- **Text (verbatim):** "The peaks indicate characteristic spatial correlations (mean separations) within the string networks."
+- **Location:** Fig. 5 caption
+- **Type:** method
+- **Tier:** 1, standard method or value
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 5
+- **References cited for it:** [41]
+- **Supplementary material:** not needed
+- **Checklist items:** P-2
+
+## Group D: Depth distribution
+
+### D-01
+- **Text (verbatim):** "an intricate distribution of networks of topological strings, primarily found in the shells of each of the crystals"
+- **Location:** Abstract; Conclusion
+- **Type:** observation
+- **Tier:** 2, new result within an established framework
+- **Headline:** yes
+- **Evidence offered in the paper:** Fig. 4; Fig. S.15; Fig. S.16
+- **Depends on:** B-02
+- **Supplementary material:** partly needed; available
+- **Checklist items:** P-3, P-5
+
+### D-02
+- **Text (verbatim):** "The resulting persistence curves, shown in Figures 6e–h, demonstrate a remarkably consistent decay profile across all four specimens."
+- **Location:** Results, p.9; Fig. 6
+- **Type:** comparison
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 6e–h
+- **Supplementary material:** not needed
+- **Checklist items:** P-7
+
+### D-03
+- **Text (verbatim):** "This shared behaviour indicates that the strings are robust volumetric features that navigate a substantial portion of the crystal bulk."
+- **Location:** Results, p.9
+- **Type:** interpretation
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 6
+- **Depends on:** D-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-3, P-9
+
+### D-04
+- **Text (verbatim):** "The disappearance of all identified strings at boundary depths between 0.6 and 0.8 indicates a string-free region near the geometric centre of the reconstructed microparticles."
+- **Location:** Discussion, p.14
+- **Type:** interpretation
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 6e–h
+- **Depends on:** D-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-6, P-7
+
+### D-05
+- **Text (verbatim):** "Sensitivity analysis performed by varying the string-identification threshold by ±4% yielded identical results across all depth increments."
+- **Location:** Fig. 6 caption
+- **Type:** method
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Asserted
+- **Supplementary material:** not needed
+- **Checklist items:** P-2, P-4
+
+### D-06
+- **Text (verbatim):** "Heat-treated Crystal A shows a wide volumetric distribution, while unheated crystals show occupancy primarily in the lower-density outer shells."
+- **Location:** Supp. Fig. S.16 caption
+- **Type:** comparison
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. S.16
+- **Supplementary material:** fully needed; available
+- **Checklist items:** P-6, P-7
+
+## Group E: Interpretation and significance
+
+### E-01
+- **Text (verbatim):** "These high-density clusters are particularly evident in the saddle-point regions of Crystal B and the central bulk of Crystal A."
+- **Location:** Discussion, p.14
+- **Type:** observation
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. 4
+- **Depends on:** D-01
+- **Supplementary material:** not needed
+- **Checklist items:** P-6
+
+### E-02
+- **Text (verbatim):** "The vortices appear with a preferential winding direction when unconnected through a topological string."
+- **Location:** Conclusion, p.15; Discussion p.14
+- **Type:** interpretation
+- **Tier:** 3, new observation or mechanism that needs strong evidence
+- **Headline:** no
+- **Evidence offered in the paper:** Fig. S.5 (no winding marked)
+- **References cited for it:** [41]
+- **Depends on:** B-02
+- **Supplementary material:** partly needed; available
+- **Checklist items:** P-7, P-9
+
+### E-03
+- **Text (verbatim):** "suggesting that the topological strings’ networks co-determine the structural stability and fragmentation of larger crystals during the grinding process."
+- **Location:** Conclusion, p.15
+- **Type:** interpretation
+- **Tier:** 3, new observation or mechanism that needs strong evidence
+- **Headline:** no
+- **Evidence offered in the paper:** None; cites wall compliance [50–52]
+- **References cited for it:** [50], [51], [52]
+- **Depends on:** D-01
+- **Supplementary material:** not needed
+- **Checklist items:** P-3, P-5
+
+### E-04
+- **Text (verbatim):** "the advanced imaging capabilities demonstrated here establish BCDI as a powerful approach for resolving the three-dimensional morphology and spatially varying structural response of individual DyInO3 crystals"
+- **Location:** Conclusion, p.15
+- **Type:** significance
+- **Tier:** 2, new result within an established framework
+- **Headline:** no
+- **Evidence offered in the paper:** Figs. 2, 3
+- **Depends on:** B-01
+- **Supplementary material:** not needed
+- **Checklist items:** P-3
+
+### E-05
+- **Text (verbatim):** "These findings offer new insights into the feasibility of imaging DyInO3 microparticles and the stabilisation and control of topological states within."
+- **Location:** Abstract
+- **Type:** significance
+- **Tier:** 3, new observation or mechanism that needs strong evidence
+- **Headline:** no
+- **Evidence offered in the paper:** None
+- **Depends on:** B-02
+- **Supplementary material:** not needed
+- **Checklist items:** P-5
+
+### E-06
+- **Text (verbatim):** "the three-dimensional spatial trajectory and internal connectivity of these defects remain experimentally elusive"
+- **Location:** Abstract
+- **Type:** significance
+- **Tier:** 1, standard method or value
+- **Headline:** no
+- **Evidence offered in the paper:** Introduction
+- **References cited for it:** [40], [41]
+- **Supplementary material:** not needed
+- **Checklist items:** P-5
+
+## Coverage
+
+| Sentence: where it is, and its first words | Claim ids |
+|---|---|
+| Abstract 1: "Topological defects, such as vortices…" (background) | E-06 |
+| Abstract 2: "However, the three-dimensional…" | E-06 |
+| Abstract 3: "In this work we demonstrate…" | B-01, B-02 |
+| Abstract 4: "By analysing serial cross-sections…" | B-02, B-05, B-07 |
+| Abstract 5: "Our results reveal the winding direction…" | B-08 |
+| Abstract 6: "Quantitative analysis using path distribution…" | C-01, D-01 |
+| Abstract 7: "The observed volumetric string densities…" | C-02 |
+| Abstract 8: "These findings offer new insights…" | E-05 |
+| Conclusion 1: "In summary, we have successfully imaged…" | B-02 |
+| Conclusion 2: "The phase map information reveals…" | B-03, B-04 |
+| Conclusion 3: "The vortices appear with a preferential…" | E-02 |
+| Conclusion 4: "Any strings that turn or loop back…" | B-09 |
+| Conclusion 5: "Quantitative analysis using path distribution…" | C-01, D-01, E-03 |
+| Conclusion 6: "More broadly, the advanced imaging…" | E-04 |
+
+## Reading list for Phase 4
+
+[8], [39], [41], [43], [15].

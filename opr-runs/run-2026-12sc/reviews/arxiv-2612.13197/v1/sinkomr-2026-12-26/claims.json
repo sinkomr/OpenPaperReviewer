@@ -1,0 +1,593 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Laboratory measurements of the receiver noise temperature (Trx ) in the double-sideband (DSB) mode indicate that the fractional bandwidth, where the noise level is less than five times the quantum limit (hν/k) is only approximately 10% around 230 GHz.",
+      "location": "Sec. 1, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The PCTJ average in Fig. 7 is below 5hν/k from about 223 to 253 GHz, about 13 %."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "In addition, the number of series-connected SIS junctions (N ) in the PCTJ structure is only two.",
+      "location": "Sec. 1, p. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 1",
+        "C-002",
+        "C-001"
+      ],
+      "summary": "No topology is given, and the cited earlier work calls this mixer a parallel-connected twin junction."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "According to previous theoretical studies, the saturation power level of an SIS mixer is proportional to the square of the number of junctions, N (Tucker & Feldman 1985).",
+      "location": "Sec. 2.3, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard result, restated with its formula in the earlier 100 GHz paper; the 1985 original was not opened."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The calculated return loss from the input waveguide to the feed point exceeds 25 dB across the 170–270 GHz frequency range.",
+      "location": "Sec. 2.1, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The Smith-chart locus stays very close to the centre, as a return loss above 25 dB requires."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "To account for this, the physical lengths of the TR1 and TR3 CPW lines were reduced by approximately 4–5 µm at each end.",
+      "location": "Sec. 2.2, p. 3; Sec. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table 1"
+      ],
+      "summary": "Table 1 gives 4.4 µm per end for TR1 but 5.9 µm per end for TR3."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Based on equivalent circuit calculations, we determined that the frequency shift caused by the interconnecting lines could be corrected by subtracting the total length of the three TR0 lines (7.5 × 3 = 22.5 µm) from the length of TR1 in this circuit.",
+      "location": "Sec. 2.3, p. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 2.3"
+      ],
+      "summary": "The calculation is not shown; only the arithmetic 24.98 − 22.5 = 2.48 µm can be checked."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "Using quantum mixer theory calculations with the SIS Mixer Analyzer (SISMA; W. Shan & S. C. Shi, 2007, private communication), the size of the single junction, target Rn , and Cj were calculated to be 1.6 µm, 20.73 Ω, and 0.132 pF, respectively",
+      "location": "Sec. 2.3, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Values are mutually plausible for Nb junctions at 3.9 kA/cm² if 1.6 µm is a diameter."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "As a result, the new 4-junction multi-stage circuit matches a wider frequency range than the existing PCTJ circuit.",
+      "location": "Sec. 2.3, p. 3; Fig. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(c)",
+        "paper: Fig. 7"
+      ],
+      "summary": "Simulated coupling is much broader, and measured noise agrees with that ordering."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The measured receiver noise temperature in the double-sideband mode, with an intermediate frequency range of 4–12 GHz, was below ∼50 K for the target local oscillator (LO) frequency range of 192—238 GHz",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Holds for the better mixers only; one plotted mixer is 55–72 K over most of the band."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "and below ∼100 K for the standard WR-4 waveguide range of 170–260 GHz.",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "All plotted 4J points from 170 to 260 GHz are below about 92 K."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The minimum noise temperature was approximately 25 K at around 225 GHz",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "The best device reads 22–26 K between 219 and 228 GHz."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "These values were within 3–5 times the quantum noise limit in the target frequency range of 192–238 GHz.",
+      "location": "Sec. 6, p. 8; also Sec. 4.1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Values range from about 2 to about 8 times hν/k across devices."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The noise temperature remained below 50 K in the 200–239 GHz range",
+      "location": "Sec. 6, p. 8; Sec. 4.1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "#02 is above 50 K at most of its points in this range."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "and below 75 K in the 165–250 GHz range.",
+      "location": "Sec. 6, p. 8; Sec. 4.1",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "Mixer #05 reads about 85 K at 180 GHz."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "comparable to the performance of the existing PCTJ device.",
+      "location": "Sec. 4.1, p. 6",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The best 4J value is at or below the PCTJ average and band near 225 GHz."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "A wideband and wide dynamic range heterodyne mixer receiver operating in the 200 GHz band was developed using a series-connected array of superconductor-insulator-superconductor (SIS) junctions",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "paper: Fig. 9"
+      ],
+      "summary": "Band is clearly wider than the PCTJ's, and compression is lower than the PCTJ's in the same set-up."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "However, the measured Trx values were higher than those predicted by simulation, particularly in the higher LO frequency range.",
+      "location": "Sec. 4.1, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Visible directly in Fig. 7."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "A possible explanation for this discrepancy is a frequency shift toward lower frequencies relative to the circuit design, likely caused by an inaccurate estimation of the effective length extension and/or the interconnecting line effect",
+      "location": "Sec. 4.1, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "The simulated curve is flat up to 270 GHz, so a modest downward shift would not raise the high-frequency noise."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "the plots indicate the measurements of six individual mixers using the newly developed array junction devices (N = 4).",
+      "location": "Fig. 7 caption",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7"
+      ],
+      "summary": "The legend, the plot and the alt text show five."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "it enables straightforward and direct measurement of gain compression corresponding to the broadband noise signal input at arbitrary temperatures between the two load temperatures.",
+      "location": "Sec. 3.1, p. 4; Sec. 6",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Fig. 8",
+        "paper: Sec. 4.2"
+      ],
+      "summary": "The grid gives a smooth load sweep, but the only raw data show no curvature in it; the compression comes from a separate 298 K point."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Based on measurements of insertion loss and coupling efficiency of the wire grid, the actual temperature range was estimated to be 91.1 K to 283.3 K.",
+      "location": "Sec. 3.2, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.2"
+      ],
+      "summary": "The insertion-loss and coupling measurements are not given, nor an uncertainty."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "reflections from the liquid nitrogen surface do not affect the input signal level (e.g., Kerr 2003).",
+      "location": "Sec. 3.3, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 3.3",
+        "C-007"
+      ],
+      "summary": "The cited memo could not be opened."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "In this example, the gain compression was calculated to be 1.8%.",
+      "location": "Fig. 8 caption; Sec. 4.2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8",
+        "paper: Sec. 4.2"
+      ],
+      "summary": "About 1.8 % follows from a fit over nearly all grid points, not from the text's example of below 150 K, which gives about 0.5 %."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The gain compression for 298 K blackbody radiation at an LO frequency of 225 GHz was estimated to be 1.0±0.5%",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 8",
+        "paper: Fig. 9"
+      ],
+      "summary": "A deviation of order 1 % is plausible, but ±0.5 % is repeat scatter only and excludes fit-window and path systematics."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "which agrees with theoretical predictions.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. 4.2",
+        "paper: Fig. 9"
+      ],
+      "summary": "Points were moved along the gain axis to fit the curves; only the gain dependence, not the predicted level, is tested."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "it was confirmed that the gain compression of the new mixer was approximately 2.5 times lower than that of the existing mixer for the same conversion gain, consistent with calculations.",
+      "location": "Sec. 4.2, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "Lower compression is seen; the factor is loosely fixed and depends on the unstated gain offsets."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the gain compressions at 298 K of the new and existing mixers are 1.0±0.5% and 2.5 ±0.5%, respectively, at a maximum conversion gain of −5 dB.",
+      "location": "Sec. 6, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Sec. 4.2",
+        "paper: Fig. 9"
+      ],
+      "summary": "The values are read at nearly the same adjusted position, but −5 dB is a coordinate after fitting, not a measured gain."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "At the same conversion gain, the gain compression is expected to be reduced to approximately one-quarter of that in the existing PCTJ device (N = 2).",
+      "location": "Sec. 6, p. 8; Sec. 2.3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 9"
+      ],
+      "summary": "Follows for N = 2 against 4 with ideal bandwidth; the paper's own non-ideal curves give about one-third."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "The solid and dashed lines represent the RF bandwidth of 0.4×fLO , estimated from the coupling efficiency (see Figure 3(c)).",
+      "location": "Fig. 9 caption; Sec. 4.2",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 9",
+        "paper: Fig. 3(c)"
+      ],
+      "summary": "How 62 % and 81 % come from Fig. 3(c) is not said, and the curves do not scale in proportion to them."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "It is important to note that the relative values of all measurements for both mixers remain accurate.",
+      "location": "Sec. 4.2, p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. 4.2"
+      ],
+      "summary": "True within a mixer for one common shift; between mixers it needs equal offsets, which are not shown."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The newly developed SIS mixer was installed on a millimeter-wave atmospheric radiometer at Syowa Station, Antarctica, where it successfully detected multiple molecular emission lines in the 200 GHz band simultaneously.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 11"
+      ],
+      "summary": "Ozone, NO and CO features are visible in one spectrum."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "With these advancements, monitoring observations of multiple atmospheric molecular lines in the 200 GHz band began in July 2022.",
+      "location": "Sec. 5, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A spectrum dated two months after the stated start is shown."
+    }
+  ]
+}

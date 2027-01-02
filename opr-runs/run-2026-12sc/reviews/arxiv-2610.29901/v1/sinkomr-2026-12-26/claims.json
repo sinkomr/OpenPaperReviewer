@@ -1,0 +1,590 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We develop an analytical theory describing these systems, predicting a quasi-non-periodic amplifier frequency and gain modulation with applied flux",
+      "location": "Abstract; Sec. II A, Fig. 2",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II A, Fig. 2",
+        "paper: App. B"
+      ],
+      "summary": "Incommensurate flux areas give a non-Φ0-periodic potential."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "and the broadening of gain bandwidths.",
+      "location": "Abstract; Sec. II B, Fig. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II B, Fig. 3",
+        "C-001"
+      ],
+      "summary": "Broadening follows from an assumed auxiliary LC mode, not from the array model."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "where αp,eff is the effective intracavity pump amplitude that takes into account the inhomogeneous rf pumping across the array",
+      "location": "Sec. II B, Eq. 8",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 8, p. 5"
+      ],
+      "summary": "The factor Larray/LJ is stated without derivation and also changes identical arrays."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The self-energies Σs,i have the following explicit frequency dependencies [36]",
+      "location": "Sec. II B, Eqs. 9a–9c",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. 9c and Fig. 3a",
+        "C-001"
+      ],
+      "summary": "Eq. 9c carries an extra factor 4 relative to Ref. [36] and to the plotted curves."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "a flat-top gain profile (orange curve in Fig. 3(a)) having a bandwidth between 145 and 160 MHz, i.e., about 5 times larger at 17 dB gain than that of a JPA with no LC resonator",
+      "location": "Sec. II B, p. 6",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "The flat-top curve reads about 140 MHz at 17 dB, below the quoted range, about 4 times the no-LC width."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "the JJE’s screening (or hysteresis) parameter βS = 2πLS αIc /Φ0 ≪ 1",
+      "location": "Sec. II, p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, p. 6"
+      ],
+      "summary": "L and Ic are not reported, so βS cannot be computed."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "For the two examples implemented experimentally in the main text, R = (1, 1.32, 1.40) and R = (1, 1.43, 1.60) the periodicity (assuming these values to be exact) is 25 Φ0 and 100 Φ0 respectively.",
+      "location": "App. B",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. B"
+      ],
+      "summary": "1.32 = 33/25, 1.40 = 7/5, 1.43 = 143/100, 1.60 = 8/5."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "The resonant frequency, ωa (Φext ), shows no periodicity with Φext over the measured range",
+      "location": "Sec. III A, Fig. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 4a,b"
+      ],
+      "summary": "Successive lobes differ in height and width in both maps."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The values of α, β and R were determined by fitting the measured resonant frequency versus flux curve ωa (Φext ).",
+      "location": "Sec. III, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "The fitted curves follow both measured maps; uncertainties are not given."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "There is good qualitative agreement between measurements and calculations despite these calculations being performed using circuit parameters extracted from the frequency modulation of the JPA (Fig. 4) with no additional fit parameters.",
+      "location": "Sec. III B, Fig. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 5b,d"
+      ],
+      "summary": "Gain regions agree; the outer doublets of device (3,1,1) do not, and the vertical scale is arbitrary."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Our analytical model captures flux dependence",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4, 5"
+      ],
+      "summary": "Resonance versus flux is fitted well and gain windows appear where predicted."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We find instantaneous bandwidths of 200 MHz with >17 dB of gain",
+      "location": "Abstract; Sec. I; Fig. 6c",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6c, Fig. 4"
+      ],
+      "summary": "About 190 MHz, dipping to about 16.5 dB, and only against an unshown pump-off reference."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "centred at ∼5.4 GHz",
+      "location": "Abstract; Sec. I; Fig. 6c",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 6c"
+      ],
+      "summary": "The 200 MHz curve is centred near 5.04 GHz; the 5.4 GHz curve is 180 MHz."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "This broadening of amplifier bandwidth is stable with >100 MHz bandwidth at 17 dB gain across >1.2 GHz tunable bandwidth.",
+      "location": "Abstract; Sec. III B, Fig. 6c",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6c"
+      ],
+      "summary": "Shown at five separated bias points, with an unverified gain reference."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "we could flux-tune an instantaneous bandwidth greater than 100 MHz at 17 dB gain across a broad frequency range of 1.5 GHz, (4.9-6.4) GHz",
+      "location": "Sec. III B, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6c"
+      ],
+      "summary": "Span is 1.27 GHz between centres and about 1.42 GHz edge to edge."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "For JPAs based on single (M = 1) SNAILs we measured a G(ω) that has a Lorentzian shaped profile, characterized by an instantaneous bandwidth of below 33 MHz at 17 dB gain",
+      "location": "Sec. III B, p. 8",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III B (no figure or table)"
+      ],
+      "summary": "The baseline for the 3–6× improvement is not shown."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "consistent with previously published reports by other groups on JPAs based on a single SNAIL [30]",
+      "location": "Sec. III B, p. 8",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Ref. [30]'s quoted 30–40 MHz band is for multi-SNAIL devices."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "This is an increase by a factor between 3-6, up to 200 MHz at 17 dB gain which is also reflected in the G-NVR measurements.",
+      "location": "Sec. III B, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "C-04"
+      ],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 6a,c"
+      ],
+      "summary": "Arithmetic holds against the unshown baseline; NVR is shown for the 180 MHz point only."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "We find the NVR in Fig. 6(a) is similar in magnitude to that of devices shown in the appendix of Ref. [4] and has bandwidth aligned to the measurement of gain",
+      "location": "Sec. III B, p. 7–8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 6a",
+        "C-003"
+      ],
+      "summary": "About 10–11 dB here against about 8 dB at 20 dB gain in Ref. [4]."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "NVR measurements have been performed for all gain curves presented for this device in Fig. 6(c) to ensure that these are also not collected from over-driven JPAs.",
+      "location": "Sec. III B, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III B"
+      ],
+      "summary": "The NVR curves for Fig. 6c are not shown."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "The largest fractional bandwidth (bandwidth relative to operating frequency) measured in these devices is 4%, less than the ∼10% representative state-of-the-art bandwidths demonstrated in purpose-built impedance matchers [16, 28, 36]",
+      "location": "Sec. III B, p. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 6c",
+        "C-001",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "200/5040 = 4.0%; cited devices reach about 10%."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "Calculations of internal energy scales indicate -88 dBm pump power at the device plane.",
+      "location": "Sec. III B, p. 8",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III B"
+      ],
+      "summary": "The calculation behind −88 dBm is not given."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The elements act either as small-footprint flux-tunable inductors forming an impedance-matching circuit, or ‘active’ amplifier elements which result in amplifier gain.",
+      "location": "Abstract; Sec. II B; Sec. IV",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 1c, Fig. 3 inset, Fig. 4, Sec. III",
+        "C-002"
+      ],
+      "summary": "No measurement isolates an auxiliary matching mode from simpler causes of broad, structured gain."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "We demonstrate this concept experimentally, operating amplifiers in the three-wave mixing regime.",
+      "location": "Sec. IV",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. IV, Fig. 6"
+      ],
+      "summary": "Operation and broad gain are shown; self-matching as their cause is not."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "qualitatively reproduces gain-bandwidths giving confidence in our understanding of these systems",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 3, Fig. 6a"
+      ],
+      "summary": "A comparable width is obtained with unexplained element values, so it does not test the understanding."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "The roll off in gain matches between experimental and analytical results although details of the gain profile are not recreated.",
+      "location": "Sec. III B, p. 8",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 6a"
+      ],
+      "summary": "Flanks agree to a few dB; the limitation on detail is stated."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "This is further evidence that this effect is relatively robust to the details of implementation",
+      "location": "Sec. III B, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-01"
+      ],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 6c"
+      ],
+      "summary": "One flat ~100 MHz curve without a control does not show the effect in the second device."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Our devices show significant improvements in the instantaneous bandwidth relative to JPAs based on series arrays of nominally identical JJEs, such as rf/dc SQUIDs or SNAILs.",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. III, IV",
+        "C-002",
+        "C-004"
+      ],
+      "summary": "True against some published arrays; no like-for-like identical-array control."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "This bandwidth exceeds that measured in JPAs lacking an impedance matcher by us and other groups.",
+      "location": "Sec. III B, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-004"
+      ],
+      "summary": "No counterexample found, but the authors' own comparison data are not given."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Here we introduce a new approach to impedance matching which uses arrays of unequal Josephson elements, the same circuit element that introduces non-linearity to the amplifiers.",
+      "location": "Sec. I",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I"
+      ],
+      "summary": "No earlier use of unequal array elements for matching was found in a limited search."
+    }
+  ]
+}

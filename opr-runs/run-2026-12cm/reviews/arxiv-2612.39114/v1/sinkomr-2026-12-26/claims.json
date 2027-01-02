@@ -1,0 +1,765 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "we construct a Fabry-Pérot cavity with an optical quality factor of 15,000, enabled by the naturally polished and parallel surfaces of the sample",
+      "location": "Introduction, p.2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "The OD-FMR line gives Q about 15,000; the transmission line in the same panel about 13,000."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "the FSR can be calculated as c/2(nYIG tYIG + nGGG tGGG) = 150.8 GHz, or a wavelength period of ∆λ ≈ FSR × λ2 /c = 1.21 nm around 1550 nm",
+      "location": "Results, p.3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.3"
+      ],
+      "summary": "The arithmetic reproduces (150.9 GHz, 1.21 nm)."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Experimentally we found ∆λ = 1.13 nm for all the three samples, which is in reasonable agreement with the calculation.",
+      "location": "Results, pp.3-4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "Fig. 5b gives 1.125 nm; 7% below the estimate."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Both groups have the same FSR of ∆λ = 1.21 nm, with a relative offset close to ∆λ/2.",
+      "location": "Results, p.4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: p.4 (1.13 nm for all three samples)",
+        "paper: Fig. 2a"
+      ],
+      "summary": "The same page gives 1.13 nm, and Fig. 2a peaks are not spaced 1.21 nm."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "These two sets of peaks arise from optical reflections at the YIG/GGG and YIG/air interfaces.",
+      "location": "Results, p.4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: p.4",
+        "paper: Fig. 2a",
+        "C-001"
+      ],
+      "summary": "The YIG/GGG interface reflects only 0.4%, and no model shows two comparable ladders."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "For tAu = 0, 10 nm, and 25 nm, the measured linewidths are 0.33 nm, 0.25 nm and 0.10 nm, corresponding to a finesse of 3.7, 4.8 and 12.1, respectively.",
+      "location": "Results, p.4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: pp.3-4",
+        "paper: Fig. 3c",
+        "C-001"
+      ],
+      "summary": "Finesse uses the calculated 1.21 nm, not the measured 1.13 nm; the values are about 7% high."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "After depositing Au mirrors on both sides, the Au/YIG/GGG/Au cavity peaks become sharper because the Au mirror has better reflection",
+      "location": "Results, p.4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "Peaks visibly narrow and the second ladder fades from panel a to c."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "The corresponding OR spectra are shown in the lower panel.",
+      "location": "Results, p.3; Fig. 2 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a annotation and axes"
+      ],
+      "summary": "The panel is annotated as magneto-optical signal, so what it plots is unclear."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "We note that the OR signal is insensitive to the biasing magnetic field and microwave drive, because the dynamically induced Faraday modulation is several orders of magnitude weaker than the transmitted optical intensity.",
+      "location": "Results, p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "Dynamic signal is about 14 µV against 29 mV."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "By tuning the optical wavelength to the cavity resonances, we observe cavity-enhanced dynamical modulation of the light polarization induced by microwave-driven magnon excitations in YIG",
+      "location": "Abstract; Conclusion",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. 2a-c colour scales and lower panels"
+      ],
+      "summary": "Signal peaks on resonance, but falls about 13-fold with the 25 nm mirrors; net enhancement is not shown."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The first feature is that, by sweeping the laser wavelength, periodic resonant enhancement of the OD-FMR signal is observed.",
+      "location": "Results, p.3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "Bright columns at the optical resonances in all three maps."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "the dynamic component of magnetization along the light propagation direction (normal to the film plane) induces an oscillating Faraday rotation of the optical polarization",
+      "location": "Results, p.3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2-4"
+      ],
+      "summary": "Geometry allows it and the signal follows the magnetic resonance field."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "the combination of multi-pass interaction and polarization-intensity conversion leads to an enhancement of the MO effect. ... The enhancement is proportional to the total number of light reflection.",
+      "location": "Results, p.4",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: p.4",
+        "paper: Fig. 2 colour scales"
+      ],
+      "summary": "No data or quantitative derivation show proportionality, and absolute signal falls as finesse rises."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "during laser reflection, both the light wavevector and the chirality will be reversed, leading to the same Faraday rotation direction by the dynamic magnetization component rather than canceling out",
+      "location": "Results, p.4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.4"
+      ],
+      "summary": "Standard non-reciprocity; the cavity lifetime is far shorter than the microwave period."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "the total number of reflection is related to the finesse of the OR instead of the quality factor",
+      "location": "Results, pp.4-5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "Finesse measures the effective number of round trips."
+    },
+    {
+      "id": "B-07",
+      "group": "B",
+      "text": "The strongest peak occurs around H = 750 Oe, corresponding to the Kittel mode of the YIG film at 4 GHz.",
+      "location": "Results, p.4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "paper: p.5"
+      ],
+      "summary": "Assignment is reasonable; the field is about 50 Oe below the paper's own Kittel formula."
+    },
+    {
+      "id": "B-08",
+      "group": "B",
+      "text": "multiple resonance modes are observed at different magnetic fields. These modes are attributed to higher-order spin-wave modes, which are primarily excited by the spatially nonuniform microwave magnetic field",
+      "location": "Results, p.4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2-4"
+      ],
+      "summary": "Extra field resonances are consistent with magnetostatic modes set by the drive line."
+    },
+    {
+      "id": "B-09",
+      "group": "B",
+      "text": "a FWHM linewidth of 0.1 nm is achieved, corresponding to a quality factor of around 15,000",
+      "location": "Results, p.4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "The OD-FMR fit curve is 0.104 nm wide."
+    },
+    {
+      "id": "B-10",
+      "group": "B",
+      "text": "The linewidth matches with the OR signal measured from the same device and laser location",
+      "location": "Results, p.4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-09"
+      ],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "The widths are similar (about 0.11-0.13 and 0.10-0.12 nm), not shown to be equal."
+    },
+    {
+      "id": "B-11",
+      "group": "B",
+      "text": "For the Kittel mode as marked by the orange line, the full-width-half-maximum (FWHM) field linewidth is ∆H = 5 Oe",
+      "location": "Results, p.4; Fig. 3b",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b, 3c"
+      ],
+      "summary": "About 5 Oe only at half of squared amplitude; half of plotted amplitude spans about 13 Oe."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "whose resonance frequency is tunable by an external magnetic field",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Six frequencies show the resonance field moving monotonically."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the Kittel mode shifts by 27 Oe as the microwave frequency increases from 3.4 to 3.5 GHz, corresponding to a tuning rate of approximately 3.7 MHz/Oe",
+      "location": "Results, p.5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "Reproduces as 100 MHz / 27 Oe."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "At H ∼ 600 Oe, one obtains ∂f /∂H = 3.5 MHz/Oe, in reasonable agreement with the experimental value.",
+      "location": "Results, p.5",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: p.5"
+      ],
+      "summary": "Recomputed 3.50 MHz/Oe, within the reading uncertainty of 3.7."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "This behavior is consistent with previously reported measurements of magneto-optical signals in a YIG-flake-based Fabry–Pérot optical cavity [31].",
+      "location": "Results, p.5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The cited preprint shows cavity-detected magnon modes against field and frequency."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we demonstrate an alternating frequency splitting between the cavity resonances of two orthogonal optical polarizations, with a maximum splitting of approximately 5 GHz",
+      "location": "Abstract; Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5b, 5c"
+      ],
+      "summary": "Nine peak pairs alternate in sign up to about 5 GHz, reproduced from Fig. 5b."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the wavelength difference between the two polarization-dependent resonance peaks, ∆λ, follows a sinusoidal dependence on wavelength between +0.04 and -0.04 nm, with a wavelength period of approximately 12 nm",
+      "location": "Results, p.5; Fig. 5c",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5c"
+      ],
+      "summary": "Data span 9 nm, under one fitted period, with no fit parameters or uncertainty."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "∆fOR can be tuned from approximately +5 to -5 GHz over a wavelength range of only 5 nm, corresponding to a tuning rate of approximately 2 GHz/nm.",
+      "location": "Results, p.5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5c"
+      ],
+      "summary": "Values exist only at modes 1.13 nm apart, so tuning is stepwise, not continuous."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "we observe that the OD-FMR peak is shifted towards a lower wavelength relative to the OR peak, with a wavelength difference of 0.017 nm",
+      "location": "Results, p.5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "Fit maxima differ by about 0.017 nm."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The results indicate that the OR and OD-FMR measurements probe different optical polarization components, which experience different resonance wavelengths because of birefringence in the YIG film.",
+      "location": "Results, p.5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "D-07"
+      ],
+      "basis": [
+        "paper: p.6 (YIG birefringence negligible)",
+        "paper: Fig. 3c",
+        "C-004"
+      ],
+      "summary": "Page 6 states YIG birefringence is MHz-scale, far below the 2 GHz offset."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "the optical cavity shows polarization-dependent birefringence, which is responsible for the frequency drift between optical resonance and optical-driven ferromagnetic resonance signals",
+      "location": "Conclusion, p.6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-04"
+      ],
+      "basis": [
+        "paper: p.5",
+        "paper: Fig. 5c"
+      ],
+      "summary": "Plausible and of the right size at one resonance, but not tested against polarization or wavelength."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the YIG film accounts for only approximately 2% of the total effective optical cavity thickness. Consequently, the resulting FSR difference associated with the YIG birefringence is expected to be in the order of megahertz and is therefore negligible",
+      "location": "Results, p.6",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p.6",
+        "C-004"
+      ],
+      "summary": "Negligible against GHz holds; the relevant mode splitting is about 0.1 GHz, the FSR difference far below 1 MHz."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Other mechanisms, such as strain-induced birefringence or wavelength-dependent material dispersion, also do not readily explain the large observed tuning rate.",
+      "location": "Results, p.6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 5c"
+      ],
+      "summary": "A uniform, weakly dispersive birefringence cannot change sign within 6 nm."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "Possible explanations include etalon effects due to multiple reflections at the YIG/GGG interface, or optical Vernier pattern due to small birefringence these two effects may also contribute to the relatively low finesse",
+      "location": "Results, p.6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: p.6"
+      ],
+      "summary": "No model; a YIG-layer etalon would have a period near 50 nm, not 12 nm."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "Recent works by Haigh, et al. [31, 32] demonstrated planar Fabry-Pérot microcavities based on smart-cut prepared YIG/GGG films sandwiched between two DBR mirrors",
+      "location": "Introduction, p.1",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004",
+        "C-006"
+      ],
+      "summary": "The cited cavity is an open microcavity with a curved microlens mirror, not a planar one."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "In YIG spheres[10], the TE and TM modes have FSRs of ∼ 1 nm and a difference of 0.03 nm primarily arising from the resonator geometry.",
+      "location": "Results, p.5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "Preprint gives 1.0765 and 1.1068 nm."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "In YIG optical waveguides[28], the geometry-induced FSR difference is even smaller, resulting in a relatively weak tuning rate of 0.15 GHz/nm.",
+      "location": "Results, p.5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The preprint's data give about 0.23 GHz/nm; still far below 2 GHz/nm."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "a previously reported free-space Fabry–Pérot cavity approach [30], in which ∆fOR is directly determined by the FSR of the long optical cavity. Although this approach offers mechanical tunability of ∆fOR , the long cavity length results in a relatively small overlap",
+      "location": "Results, p.5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-005"
+      ],
+      "summary": "The cited preprint uses an adjustable FSR and states a small overlap."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "potentially enabling frequency matching to the magnon resonance",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-03"
+      ],
+      "basis": [
+        "paper: Figs. 3c, 5b, 5c",
+        "C-004"
+      ],
+      "summary": "The splitting reaches magnon frequencies, but is under half the optical linewidth (13 GHz or more)."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "These results establish a thin-film-based platform for exploring cavity optomagnonics and bring new opportunities toward tunable microwave-to-optical transduction.",
+      "location": "Abstract; Conclusion",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "B-01",
+        "E-05"
+      ],
+      "depends_on": [
+        "B-01",
+        "E-05"
+      ],
+      "basis": [
+        "paper: p.2",
+        "paper: Figs. 2-5"
+      ],
+      "summary": "A planar cavity with detectable magnon modulation is shown; cavity enhancement and useful triple resonance are not."
+    }
+  ]
+}

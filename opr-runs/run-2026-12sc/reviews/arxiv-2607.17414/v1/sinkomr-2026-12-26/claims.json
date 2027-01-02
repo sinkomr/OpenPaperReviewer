@@ -1,0 +1,785 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Simulations of the coupling factor can be efficiently performed using the Amperian-loop model, which was first described in [37, 38] and later confirmed in [39].",
+      "location": "§II B, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Method is standard and [39] uses it."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Results obtained from 3D-MLSI simulations closely match those obtained from Ginzburg-Landau calculations, while reducing simulation time significantly [39].",
+      "location": "§II B, p. 3",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The agreement is in [39]; the time saving was not found in its preprint."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "To model this film, we use 11 equidistant parallel sheets, which are enough to suppress any spurious results depending on the number of 2D sheets used.",
+      "location": "§II B, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Convergence in sheet number is asserted, not shown."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Data is normalized to the maximum magnetic flux of 17.4 nΦ0",
+      "location": "Fig. 2 caption, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2 caption, Figs. 3, 4"
+      ],
+      "summary": "Reproduced by the review's annulus and London calculations when the film occupies h to h + t."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "The PSF is therefore a property of the probe and is, for non-invasive probes, independent of its distance to the sample or other external factors.",
+      "location": "§II C, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from linearity and reciprocity."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "Integrating over its area results in the effective area Aeff of the SQUID [45].",
+      "location": "§II C, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Correct by construction."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "The iteration is performed over the index j ∈ N using the update rule: F[PSF]j+1 = F[PSF]j − ω F[Φ]∗ F[PSF]j · F [Φ] − F[Bz ]",
+      "location": "§II C, Eq. 4, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eqs. 3 and 4"
+      ],
+      "summary": "Eq. 4 as printed converges to the inverse of the PSF."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "this work provides a mathematical description of the SOL PSF, which contains a full description of the probe’s magnetic sensitivity and spatial resolution.",
+      "location": "abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 6, 7(j), p. 8",
+        "C-004",
+        "C-005"
+      ],
+      "summary": "Peak and widths agree with an independent estimate; the extracted map fails the paper's convolution test and no noise is modelled."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "PSF calculated by iterative Landweber deconvolution from data depicted in (b) and (c) and normalized to its maximum value of 0.59.",
+      "location": "Fig. 2 caption, p. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: Fig. 2 caption, Fig. 6 left inset",
+        "C-004"
+      ],
+      "summary": "An independent thickness-averaged London kernel also peaks at 0.59."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "in the near field, where the distance between the probe and the source is comparable to the size of the PSF … such measures begin to fail.",
+      "location": "§III, p. 4",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 3, 4"
+      ],
+      "summary": "Height and direction dependence is shown; failure is not."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The spatial resolution is seen to improve with reduced probe-sample distance, only saturating at a limit set by the characteristic size of the SOL, dSQ .",
+      "location": "§III, p. 4; Appendix A",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8"
+      ],
+      "summary": "For small holes the limit is not set by d_SQ."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "decreasing the SQUID hole diameter reduces the width at which the signal saturates, therefore improving spatial resolution.",
+      "location": "§III, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown in Fig. 8, with diminishing returns below 50 nm."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The line scans show the signals from the individual dipoles (solid lines) and their sum (dashed line). The standard deviation σ = 43 nm is acquired by fitting a Gaussian to the individual dipole signal.",
+      "location": "Fig. 3 and caption, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Values agree with the curves."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "The magnetic flux line scans (middle row) illustrate the distance dependence of the flux profile amplitude and FWHM.",
+      "location": "§III, p. 4-5; Fig. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Trend and size are reproduced."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the FWHM of the extracted PSF remains invariant at ≈ 107 nm over the investigated height range from h ∈ (5 nm; 100 nm)",
+      "location": "§III, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05"
+      ],
+      "basis": [],
+      "summary": "The x width of the deconvolved map stays within 104-110 nm."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "confirming that it constitutes an intrinsic, geometry-limited resolution metric.",
+      "location": "§III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "An intrinsic, geometry-set width exists; reconstructing it needs a near source."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the PSFs remain identical for all three orientations of the dipole, which demonstrates the independence of the PSF from applied magnetic fields",
+      "location": "§III, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Expected from linearity and seen in Fig. 5."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "(d)-(f) z-component of the magnetic dipole field at h = 50 nm.",
+      "location": "Fig. 5 caption and colour bar \"B (fT)\", p. 7",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2 caption, Fig. 5"
+      ],
+      "summary": "The colour bar is wrong by orders of magnitude."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The saturation of the FWHM of the PSF for h ≲ 80 nm also indicates that the signals from a single magnetic dipole have enough frequency information to fully describe the width of the PSF.",
+      "location": "§III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 6",
+        "C-004"
+      ],
+      "summary": "The width is plausible; the plateau alone does not show it is complete."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "moderately tilting the cantilever has little to no effect on the width of the PSF.",
+      "location": "§III, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown in Fig. 6."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "we observe an almost constant deff ≈ 120 nm over a wide range of h down to 10 nm.",
+      "location": "§III, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Internally consistent; it does not validate the PSF shape."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "varying λL on the order of several tens of nanometers produces no measurable change in the FWHM of the sensor’s signal response.",
+      "location": "§III, p. 5; Appendix B",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Shown in Fig. 9."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Because the SQUID lacks rotational symmetry due to the presence of the Josephson junctions, the PSF, and hence its FWHM, is anisotropic.",
+      "location": "§III, p. 4",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from geometry and is seen."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "The SOL is at h = 30 nm with α = 10°, corresponding to the tip of the cantilever hovering 5 nm above the sample.",
+      "location": "Fig. 2 caption, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(b), Fig. 2 caption"
+      ],
+      "summary": "Consistent if h is measured to the film's lower face, which the paper's flux values indicate; the text could say so."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "The junction width is w = 50 nm and the shortest distance between the SQUID hole and the cantilever edge is m = 100 nm.",
+      "location": "Fig. 2 caption, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a) and caption"
+      ],
+      "summary": "The drawn junctions are about 39 nm wide, not 50 nm."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we map the flux contrast ∆Φ(x, y) produced by an isolated magnetic skyrmion at the surface of a bulk Cu2 OSeO3 crystal, as also reported by Weber et al. [30].",
+      "location": "§IV, p. 6; Fig. 7(i)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A feature of the expected kind is measured."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "As simulation parameters, we use a saturation magnetization of 103 kA/m, an exchange stiffness of 0.42 pJ/m, a bulk Dzyaloshinskii-Moriya constant of 0.89 µJ/m2",
+      "location": "§IV, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 7",
+        "C-003"
+      ],
+      "summary": "As printed, D is about 100 times too small."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "we simulate an effective diameter of deff,sim = 64 nm similar to the measured effective diameter deff,meas ≈ 62 nm [30].",
+      "location": "§IV, p. 7",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with [30]."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the FWHM of the PSF along the x-direction is 63 nm and along the y-direction 58 nm, thereby verifying previous claims about the spatial resolution of our probes [30].",
+      "location": "§IV, p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-09"
+      ],
+      "basis": [
+        "paper: Fig. 7(f), (g)",
+        "C-002"
+      ],
+      "summary": "Computed widths are reproduced approximately by an independent calculation and are consistent with the earlier sub-100 nm claim."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "the anisotropy in the PSF hints towards better spatial resolution along the y-direction due to the implementation of a third junction by adding a cut from the tip of the cantilever.",
+      "location": "§IV, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 7(g)"
+      ],
+      "summary": "The anisotropy is seen; its attribution to the third cut is not isolated."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Nevertheless, the PSF calculated from the single-dipole field is validated by convoluting it with the skyrmion field in Fig. 7(c)",
+      "location": "§IV, p. 7",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-09"
+      ],
+      "basis": [
+        "paper: Fig. 7(e), (h), (j)",
+        "paper: Eq. 2"
+      ],
+      "summary": "The test recovers the forward simulation only to 22 % in peak and 15 % in width."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "We attribute this decrease in signal strength to a lack of low-frequency components in the PSF … The extraction of spatial resolution from the PSF is only slightly affected by this effect",
+      "location": "§IV, p. 8",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-06"
+      ],
+      "basis": [
+        "paper: Fig. 7(g), (h), (j)"
+      ],
+      "summary": "The cause is not tested in the paper; the widths appear sound on the review's own estimate."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "We see that the SQUID signal simulated by the coupling factors matches the measured data of the skyrmion.",
+      "location": "§IV, p. 8",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7(e), (i), (j), p. 9"
+      ],
+      "summary": "Peak and width agree to about 10 % on one cut, within the stated height uncertainty."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "The measured FWHM of the skyrmion signal is slightly larger than simulated, probably as a result of the lack of an absolute reference in the measured data.",
+      "location": "§IV, p. 8-9",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A plausible cause, not tested."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "Nevertheless, the FWHM of the PSF can still be verified to be far below 70 nm",
+      "location": "§IV, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04",
+        "D-08"
+      ],
+      "basis": [
+        "paper: Fig. 7(g), (j)"
+      ],
+      "summary": "'Below 70 nm' holds for the model; 'far below' and verification by the data are overstated."
+    },
+    {
+      "id": "D-11",
+      "group": "D",
+      "text": "We do not directly extract the PSF from the simulated magnetic field of the skyrmion (Fig. 7(c)) and the simulated or measured flux response of the SQUID, because the skyrmion field does not contain high enough spatial frequencies",
+      "location": "§IV, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Correct reasoning."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "We demonstrate excellent agreement with flux responses that are obtained from simulations",
+      "location": "abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-08"
+      ],
+      "basis": [
+        "paper: Fig. 7(j), p. 9"
+      ],
+      "summary": "Holds for the coupling-factor simulation, to about 10 % on one cut; not for the PSF-convolved curve."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "thereby confirming the calculated PSF and spatial resolution.",
+      "location": "abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [
+        "D-06"
+      ],
+      "depends_on": [
+        "E-01",
+        "D-06"
+      ],
+      "basis": [
+        "paper: Fig. 7(h)-(j)",
+        "C-002"
+      ],
+      "summary": "The data support the forward model; they do not directly test the extracted PSF or its widths."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "we introduce the width of the PSF as an appropriate intrinsic measure of spatial resolution in SSM.",
+      "location": "conclusion, p. 9",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Using it here is sound; introducing it is not new."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Ultimately, we verify that our SOL probes achieve spatial resolutions well below 100 nm",
+      "location": "conclusion, p. 9",
+      "type": "quantity",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Supported with [30] and the model."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "exhibiting a full width at half maximum of the PSF below 70 nm in the x- and below 60 nm in the y directions.",
+      "location": "conclusion, p. 9",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 7(g), p. 9"
+      ],
+      "summary": "Holds as a computed property of one device; an independent estimate is close."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "Currently, spatial resolution is primarily limited by flux focusing effects, that cause a broadening of the shape of the PSF.",
+      "location": "conclusion, p. 9",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the geometry."
+    },
+    {
+      "id": "E-07",
+      "group": "E",
+      "text": "We expect the most significant improvement by removing superconducting material, to further narrow down the width of the SQUID loop geometry.",
+      "location": "conclusion, p. 9",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "An untested, clearly labelled expectation."
+    },
+    {
+      "id": "E-08",
+      "group": "E",
+      "text": "we simulate coupling factors to model the PSF of SOL probes with the highest spatial resolution to date [30].",
+      "location": "§I, p. 2",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "No comparison is offered."
+    }
+  ]
+}

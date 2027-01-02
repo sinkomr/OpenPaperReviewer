@@ -1,0 +1,15 @@
+from modes import quantities
+for d in [0,2,4,6,8,10,12,14,16]:
+    f,G,C,s,V = quantities(d*1e-3)
+    print(f"d={d:2d} mm f={f/1e9:.4f} GHz G={G:.0f} ohm C={C:.3f} V={V*1e3:.3f} L resid={s:.1e}")
+
+# Output, re-run in Phase 7 (python3 -I, with calc_modes.txt saved as modes.py)
+# d(mm)  f(GHz)   G(ohm)  C       (V = 1.678 L)
+#  0     4.0344   258     0.798
+#  4     3.8511   276     0.578
+#  4.3   3.8324   277     0.570
+#  6     3.7269   282     0.538
+#  6.5   3.6964   283     0.532
+#  8     3.6073   287     0.521
+# 12     3.3897   294     0.516
+# 16     3.2008   301     0.526

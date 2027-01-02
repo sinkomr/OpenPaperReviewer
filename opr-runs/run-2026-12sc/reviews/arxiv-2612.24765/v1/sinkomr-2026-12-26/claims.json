@@ -1,0 +1,545 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The BULLKID prototype detector consists of 60 silicon cubic absorbers, each with a mass of 0.34 g, diced in a single 5 mm-thick silicon wafer.",
+      "location": "The detector section, p. 3; Fig. 1",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Description agrees with Fig. 1 and the source paper."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The data were acquired for 290 live hours with the simultaneous operation of a cluster of 15 dice. Among these, two dice were used for the energy spectrum estimation, resulting in a total mass of 0.68 g",
+      "location": "Measurement section, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [],
+      "summary": "Matches the source paper and the arithmetic."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "A mild shielding configuration made of lead, both inside and outside the cryostat, allowed to reach a background level of (6.8 ± 0.4 ± 0.1) × 104 counts/keV kg days (DRU) from ∼ 600 eV up to 2 keV [21].",
+      "location": "Measurement section, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited source states this value."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "The energy of the events is given by the amplitude of vfilt in the time domain, after a calibration procedure based on X and γ-rays peaks induced by the internal lead shield [21].",
+      "location": "Measurement section, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Measurement section, p. 4",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "The scale is LED-based, checked by lead lines at 10 keV and above; its roughly 10% uncertainty is not stated or propagated."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "In order to increase the sensitivity to light DM, a new analysis technique to lower the energy threshold based on a multi-dimensional channel filtering is implemented.",
+      "location": "Introduction, p. 2; Measurement section, p. 4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Measurement section, p. 4",
+        "C-001",
+        "C-004"
+      ],
+      "summary": "The filter improves resolution; part of the drop from 225 to 155 eV (most of it, on the paper's 9%) is a different threshold criterion."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "In particular, the resolution is (31.25 ± 0.05) eV and (30.95 ± 0.05) eV on the two main dice respectively",
+      "location": "Measurement section, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: Measurement section, p. 4",
+        "C-001"
+      ],
+      "summary": "The ±0.05 eV is a fit error; the eV scale itself is known to about 10%."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "with an improvement of ∼ 9% with respect to the previous analysis [21]",
+      "location": "Measurement section, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-06"
+      ],
+      "basis": [
+        "paper: Measurement section, p. 4",
+        "C-001"
+      ],
+      "summary": "The cited paper does not give the two earlier per-die resolutions."
+    },
+    {
+      "id": "A-08",
+      "group": "A",
+      "text": "The detector combines a highly segmented monolithic silicon target with phonon-mediated kinetic inductance detectors, reaching an energy threshold of 155 eV.",
+      "location": "Abstract; Measurement section, p. 4; Fig. 2",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-05",
+        "A-06"
+      ],
+      "basis": [
+        "paper: Measurement section, p. 4",
+        "paper: Fig. 2",
+        "C-001",
+        "C-005"
+      ],
+      "summary": "The 155 eV cut is applied, but efficiency there is not shown and the first bin is noise-affected, with the two dice disagreeing."
+    },
+    {
+      "id": "A-09",
+      "group": "A",
+      "text": "After quality cuts and correcting for cut and trigger efficiency, the final exposure is (3.79 ± 0.04) g·days",
+      "location": "Abstract; Measurement section, p. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [],
+      "summary": "Arithmetic and the Fig. 2 normalisation agree with the value."
+    },
+    {
+      "id": "A-10",
+      "group": "A",
+      "text": "The contribution of noise over-fluctuations on the event rate, which can be estimated by triggering on under-fluctuations [34], has been statistically subtracted from the energy spectrum.",
+      "location": "Measurement section, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Measurement and limit sections, pp. 4-5",
+        "C-005"
+      ],
+      "summary": "The method is established, but how a binned subtraction enters an unbinned limit is not stated."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "A flat background of (6.8 ± 0.4 ± 0.1) × 104 DRU is measured above 600 eV",
+      "location": "Fig. 2 caption, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001"
+      ],
+      "summary": "The plotted points average 6.1 x 10^4 DRU; 6.8 is the earlier analysis of the same run."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The simulated background is dominated by environmental γ radiation and 210 Pb contamination in the inner lead shield, with neutrons and cosmogenic muons providing subdominant contributions.",
+      "location": "Measurement section, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited simulation shows these proportions."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The data show a clear rise below ∼ 600 eV whose origin is not established. It is not reproduced by the background simulation",
+      "location": "Measurement section, p. 5; Fig. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Plainly visible in Fig. 2."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "although it does not share some of the key traits of that excess [21]",
+      "location": "Measurement section, p. 5",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [],
+      "summary": "The source reports the absence of a time decay."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Only O1 , O4 , O5 , O6 , O8 , O9 and O11 contribute, built from the momentum transfer ⃗q, the transverse relative velocity ⃗v ⊥ , and the spin operators",
+      "location": "Theory section, p. 2; Eq. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Consistent with the literature and with an independent recalculation."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "including 29 Si (4.7%, J = 1/2) and 30 Si (3.1%, J = 0) at natural abundance changes the limits by less than 1%",
+      "location": "Theory section, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "Kinematic part confirmed by recalculation."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Independent cross-checks performed with the dmdd package [24] show consistent results for all operators relevant to photon-mediated interactions.",
+      "location": "Theory section, p. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Theory section, p. 3"
+      ],
+      "summary": "No comparison is shown."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "Upper limits on the photon-mediated couplings are set with the optimum interval method [42,43], which does not require a background model.",
+      "location": "Limit section, p. 5",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Standard method, correctly described."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "At mχ = 1 GeV/c2 the 90% confidence level upper limits are CAχ < 4.5 GeV−2 , µχ < 2.3 × 10−5 µB , dχ < 1.2 × 10−5 GeV−1 , εχ < 1.2 × 10−7 and bχ < 4.0 × 10−3 GeV−2 .",
+      "location": "Results, p. 5; Fig. 3",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-09",
+        "A-04",
+        "C-01",
+        "C-04"
+      ],
+      "basis": [],
+      "summary": "Reproduced independently to within about 13%."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Exclusion curves are shown down to mχ = 0.55 GeV/c2 , where the maximum recoil energy equals the analysis threshold.",
+      "location": "Abstract; Results, p. 5; Fig. 3",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-08",
+        "C-04"
+      ],
+      "basis": [],
+      "summary": "Kinematics check out; endpoint values are sensitive but not optimistic."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "PICO-60, DEAP-3600 and PandaX-4T lose sensitivity below ∼ 3 − 5 GeV/c2 because of their heavier targets and higher thresholds",
+      "location": "Results, p. 5; Fig. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3"
+      ],
+      "summary": "In Fig. 3 the DEAP-3600 curve ends near 14 GeV/c2, not 3-5."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Below ∼ 0.6 − 0.7 GeV/c2 , the BULLKID limits on the magnetic dipole, electric dipole, millicharge and chargeradius interactions are the only nuclear-recoil constraints shown.",
+      "location": "Results, p. 5; Fig. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "Agrees with Fig. 3."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "At higher masses they are weaker than the recast limits by two to three orders of magnitude",
+      "location": "Results, p. 5; Fig. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "Approximately right for masses of 1 GeV/c2 and above."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "at mχ = 1 GeV/c2 the maximum recoil energy is about 40% higher than in argon. With the same 155 eV threshold, elastic recoils in argon would only be accessible above 0.65 GeV/c2 , compared with 0.55 GeV/c2 in silicon.",
+      "location": "Results, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Arithmetic confirmed."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "natural silicon is 95% spin-zero, so the BULLKID limits constrain only the charge-coupled coefficients",
+      "location": "Results, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [],
+      "summary": "Follows from the isotope composition."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "To our knowledge, these are the first constraints on photon-mediated dark matter–nucleus interactions from a silicon target",
+      "location": "Abstract; Fig. 3 caption",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "C-002",
+        "paper: Abstract",
+        "paper: Fig. 3 caption"
+      ],
+      "summary": "Reference [14] of the paper already shows CDMS-II-Si 90% CL bounds for anapole and magnetic-dipole dark matter."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "To our knowledge, these are the first constraints on photon-mediated dark matter–nucleus interactions from a silicon target, from a detector operated above ground",
+      "location": "Abstract; Results, p. 5",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [],
+      "summary": "No counterexample found in a limited search."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "and directly derived from acquired experimental data down to 0.55 GeV/c2 masses.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [],
+      "summary": "No counterexample found in a limited search."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "The measurement demonstrates the potential of KIDbased silicon detectors for low-threshold nuclear-recoil searches of light dark matter.",
+      "location": "Conclusions, p. 6",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01",
+        "D-02"
+      ],
+      "basis": [],
+      "summary": "A modest claim that the results bear out."
+    }
+  ]
+}

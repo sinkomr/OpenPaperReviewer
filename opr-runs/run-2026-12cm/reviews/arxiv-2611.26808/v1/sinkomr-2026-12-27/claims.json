@@ -1,0 +1,384 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "This effect is evident in the monotonic decrease in sample magnetization with increasing Ta thickness.",
+      "location": "Sec. II, p. 2, Fig. 1(d)",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(c), 1(d)"
+      ],
+      "summary": "Magnetization falls overall, but 0.1 and 0.2 nm are not resolved and the listed value rises between them."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Assuming a constant intrinsic saturation magnetization (Ms ), the effective magnetic thickness of the CoFeB layer (see Fig. S2) is estimated as teff = (Mmeasured /Mref ) × t.",
+      "location": "Sec. II, p. 2; SI Sec. 2",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, Figs. 1(d), S2",
+        "C-004"
+      ],
+      "summary": "The estimate rests on an untested choice between a dead layer and a diluted Ms, and absolute DMI values depend on it."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Simultaneously, the perpendicular magnetic anisotropy is minimized, which substantially reshapes the magnetic domain configurations.",
+      "location": "Sec. V, p. 6",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1(a), 1(c), 1(d)"
+      ],
+      "summary": "Keff has a minimum at 0.3 nm within 0.1–0.4 nm; the 0.4 nm value sits uneasily with its own loops and no reference value is given."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "This observation confirms that the asymmetric nucleation is an intrinsic physical phenomenon rather than an artifact of structural edge defects or magnetic-field tilt.",
+      "location": "Sec. III A, p. 3, Fig. 2(a)–(d)",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)–(d)",
+        "C-001"
+      ],
+      "summary": "Which edge nucleates reverses with both field signs, which tilt or a fixed defect cannot produce; tilt in the field values is treated under B-03."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Based on these observations and the sign convention adopted from Ref. [4], the DMI is negative and the domains exhibit left-handed chirality.",
+      "location": "Sec. III A, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "Edge selection matches the published left-handed Pt/ferromagnet case."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "Using these parameters, we obtain a DMI magnitude of 1.86 ± 0.22 mJ/m2 .",
+      "location": "Sec. III A, p. 4, Eq. (1), Fig. 2(g)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Eq. (1), Fig. 2(g), SI Sec. 4",
+        "C-001"
+      ],
+      "summary": "Eq. (1) with the stated parameters does not follow the measured field dependence; 1.86 rests on an extrapolated intercept and the assumed A and Keff."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "A notable observation is the nearly constant periodicity of the domains over the range of +Hc to −Hc while the respective widths of the majority and minority domains vary.",
+      "location": "Sec. III B, p. 4, Fig. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4(a)"
+      ],
+      "summary": "Constant near zero field only; one region jumps to 13 µm before saturation."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "…the measured zero-field periodicity of 5.6 ± 0.2 µm yields a DMI magnitude of 0.95 ± 0.16 mJ/m2 .",
+      "location": "Sec. III B, p. 4",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. III B, Figs. 1(c), 1(d), S2"
+      ],
+      "summary": "The arithmetic reproduces, but Keff appears to be per nominal volume and the other inputs per live volume; consistent inputs give about 1.5 to 1.7."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Under these assumptions and using the bulk exchange stiffness of Aex = 27.5 pJ/m [35], we obtain a DMI magnitude of 1.60 ± 0.22 mJ/m2 .",
+      "location": "Sec. III B, p. 5, Eq. (2), Figs. S7",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. III B, Eqs. S5, S8–S10, Fig. 6(b)"
+      ],
+      "summary": "Reproduces only for the chosen A and a Keff that seems referred to the nominal volume."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "From the measured Stokes and anti-Stokes frequency shifts, we extract DMI magnitudes of 1.50 ± 0.10 mJ/m2 and 1.49 ± 0.10 mJ/m2 , respectively.",
+      "location": "Sec. III C, p. 5, Fig. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. III C, Figs. 1(d), 5",
+        "C-003"
+      ],
+      "summary": "The value holds only for an assumed Ms of 1650 kA/m; the uncertainty omits that assumption."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Notably, in this dispersion relation, the extracted DMI values depend only on the saturation magnetization of the film, which is independently measured for our samples.",
+      "location": "Sec. III C, p. 5",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Sec. II (Mref), Fig. 1(d), Fig. 6(a), Fig. S8"
+      ],
+      "summary": "The published D values use the control-film value 1650 kA/m for every sample, not the measured magnetizations."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The DMI increases monotonically with Ta thickness, from 0.27 mJ/m2 at tTa = 0 nm to a maximum of approximately 1.50 mJ/m2 at tTa = 0.3 nm.",
+      "location": "Sec. IV, p. 5, Fig. 6(a)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Figs. 1(d), 6(a), S8"
+      ],
+      "summary": "The monotonic trend and the sixfold factor hold only for a fixed Ms; measured Ms gives a peak at 0.2 nm."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Further increasing the Ta thickness is unlikely to enhance the DMI, as the trend approaches saturation above 0.3 nm…",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Fig. 6(a)"
+      ],
+      "summary": "A single point beyond 0.3 nm cannot establish saturation."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The small net DMI observed in this reference sample, despite its nominally symmetric Pt interfaces, likely arises from differences in growth morphology and interfacial mixing [28].",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S8",
+        "C-002"
+      ],
+      "summary": "Plausible and precedented, but the cause is not tested and the 0 nm spectra need checking."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The three independent approaches reveal excellent agreement within the experimental error.",
+      "location": "Abstract",
+      "type": "comparison",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03",
+        "C-03",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 6, Sec. V, Eq. (1)"
+      ],
+      "summary": "Agreement depends on assumed A, Ms and volume convention, and one of the three values is unsupported."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Because this approximation neglects the energy contributions of the wall's internal structure, it substantially underestimates the DMI relative to BLS.",
+      "location": "Sec. IV, p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Sec. III B, Fig. 6(b)"
+      ],
+      "summary": "Finite width raises D, but which variant matches BLS depends on an inconsistent Keff."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "…BLS offers the most direct determination of the DMI magnitude because it requires only the saturation magnetization and does not explicitly depend on the exchange stiffness.",
+      "location": "Sec. IV, p. 6",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-003"
+      ],
+      "summary": "Standard property of the BLS non-reciprocity."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Here, systematic tuning of the DMI in ultra-thin magnetic heterostructures of Pt/CoFeB/Ta/Pt is achieved by varying the thickness of a tantalum sub-monolayer…",
+      "location": "Abstract; Sec. V",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-03"
+      ],
+      "basis": [
+        "paper: Figs. 5, 6(a), S8"
+      ],
+      "summary": "The raw frequency shifts change several-fold with Ta thickness."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "This ability to controllably tune and reliably quantify DMI provides a viable route toward engineering chiral magnetic textures, including domain walls and skyrmions, for next-generation spintronic devices.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-04"
+      ],
+      "basis": [
+        "paper: Abstract",
+        "paper: Figs. 2(g), 6"
+      ],
+      "summary": "Tuning stands; reliable quantification is not yet shown."
+    }
+  ]
+}

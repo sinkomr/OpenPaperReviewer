@@ -1,0 +1,445 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "The resulting residual interaction rate in the chip was (5.3±0.5)×10−3 events/s, one order of magnitude smaller compared to standard facilities.",
+      "location": "Sec. II, p.3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p.3",
+        "C-001"
+      ],
+      "summary": "A rate with an uncertainty is given without saying how it was obtained."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "This complementary measurement provides an absolute determination of the particle interaction rate in the chip",
+      "location": "Abstract; Sec. V; Supp. B",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supp. B, Figs. S1, S2"
+      ],
+      "summary": "The high-energy rate is measured and the simulated spectrum integrates to the quoted total; the low-energy part relies on Geant4."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "it provides a calibrated measurement over the full keV–MeV energy range",
+      "location": "Sec. II, p.2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Supp. A, p.10"
+      ],
+      "summary": "In this setup the NTD is usable above about 100 keV, not over the full keV range."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "To implement this protocol simultaneously on four qubits, we modified the QICK firmware",
+      "location": "Sec. III",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Described and illustrated; reset details are deferred to an unpublished reference."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The first experimental study operating a qubit as a particle detector reported a detection efficiency below 10% for γ-rays depositing on average approximately 100 keV in the chip",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "The earlier work reports 8% for Th γ rays (19% for background at faster sampling); the 100 keV average was not found stated."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "this selection technique was tested on data published in Refs. [13], yielding an efficiency improvement larger than 40% compared to that work.",
+      "location": "Sec. IV",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S6",
+        "C-001"
+      ],
+      "summary": "The event yield rises by over 40%, but the extra events are not shown to be radiation."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "These missing events are unlikely to be lost because of random noise fluctuations, since the selected event population is efficiently separated from the background",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S5, Fig. 3, Sec. II"
+      ],
+      "summary": "The separation shown applies only to triggered events; losses at the trigger are not addressed, and a large constant background survives selection."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "We measure individual qubit detection efficiencies of about 30-40%",
+      "location": "Abstract; Sec. V",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 3, Sec. V"
+      ],
+      "summary": "The decaying rate component is 30–40% of the NTD-derived source rate for both qubits."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The reference fit reported in Fig. 3 showed that the model provides a good description of the data",
+      "location": "Sec. V",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3 legend"
+      ],
+      "summary": "Reduced chi-square values of 3.1 and 2.6 do not indicate a good description of the single-qubit data."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "increasing to approximately 50% when combining the response of two qubits",
+      "location": "Abstract; Sec. V; Supp. G",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. V, Supp. F–G, Fig. 3, Fig. S8"
+      ],
+      "summary": "A coincidence-required sample is a subset of Q2 triggers, so 51% conflicts with 34–39% and 92% selection survival unless something is unstated."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "enabling the first direct measurement of the detection efficiency of superconducting qubits exposed to environmental radiation",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02"
+      ],
+      "basis": [
+        "C-002",
+        "paper: abstract, Sec. V"
+      ],
+      "summary": "A cited earlier work already measured qubit response efficiency against independent detectors for cosmic rays; the present data are source-driven."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "we derive an upper limit on the effective energy threshold of the detector of 70±20 (stat)±30 (syst) keV",
+      "location": "Abstract; Sec. V; Fig. 4",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Contradicted",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4, Fig. S2, Sec. V (α fraction, efficiencies)"
+      ],
+      "summary": "The plotted spectrum puts 91% of hits above 70 keV while only 51% are detected; MeV alphas alone outnumber the detections."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "the same procedure to Q2 alone gives … 320 ± 20 (stat)",
+      "location": "Sec. V",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 4, Fig. S2, Sec. V"
+      ],
+      "summary": "About 73% of source hits exceed 320 keV, roughly twice the Q2 efficiency it is derived from."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "Measurements with radioactive sources producing different deposited-energy spectra further show that the detection efficiency decreases for lower-energy interactions.",
+      "location": "Abstract; Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. V, p.5–6"
+      ],
+      "summary": "A single Th-run value with no uncertainty is lower, but the difference and its cause are not established."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Despite the different sources and detection efficiencies, the inferred thresholds are consistent within uncertainties.",
+      "location": "Sec. V",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [
+        "D-02"
+      ],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4, Fig. S2"
+      ],
+      "summary": "The printed values overlap but a common threshold cannot give both measured efficiencies from the plotted spectra."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "Recent work has shown that these effects are closely interconnected and cannot be easily disentangled on an event-by-event basis",
+      "location": "Sec. V",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003"
+      ],
+      "summary": "The cited work demonstrates joint event-by-event reconstruction, with stated degeneracies, rather than showing it is not feasible."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Phenomenological studies of qubit sensitivity [39] suggest an energy threshold on the order of hundreds of eV for present-day transmons, and as low as 0.1 eV",
+      "location": "Sec. I",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-004"
+      ],
+      "summary": "The sub-eV figure in the source is an in-qubit energy threshold, not a chip deposit threshold."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "a particle event generally results in a stream of 15–20 zeros, which does not show a clear correlation with the deposited energy.",
+      "location": "Sec. VI",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VI"
+      ],
+      "summary": "A statement about correlation with energy is made without per-event energies or any plot."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "no statistically significant variation was observed over the entire explored energy range.",
+      "location": "Sec. V",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. V, Supp. D"
+      ],
+      "summary": "The null is asserted without data, sensitivity or statement of whether state-population cuts were applied."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "no statistically significant excess of events was observed in coincidence with the heater pulses",
+      "location": "Sec. V; Fig. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5"
+      ],
+      "summary": "Measured rates during heating stay near the source expectation, far below a 10 Hz heater response."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "demonstrating that the qubit response to radiation cannot be explained by a transient increase in substrate temperature alone.",
+      "location": "Abstract; Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Sec. V, Fig. 5"
+      ],
+      "summary": "The heater pulses differ greatly in time structure and reached temperature is unmeasured, so a temperature-driven response is not excluded in general."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "the measurements were consistent with the interpretation that the signals reported in this work originated from the non-equilibrium phonon population generated by particle interactions",
+      "location": "Sec. V",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 3",
+        "C-002"
+      ],
+      "summary": "The cautious statement agrees with the data and the established mechanism."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Our results establish an experimental framework for quantitatively connecting particle energy deposition to radiation-induced responses in superconducting quantum circuits.",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "D-01"
+      ],
+      "basis": [
+        "paper: Sec. V, Fig. 4"
+      ],
+      "summary": "The setup links rates, not energies; the quantitative energy connection is not yet demonstrated."
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "enables measurement of frequency- and time-resolved relaxations with sub-second temporal resolution in flux-tunable superconducting qubits",
+      "location": "Abstract",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a), p. 3"
+      ],
+      "summary": "The Device A Q1 map has 500 frequencies per 0.78 s sweep."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "Here we use the protocol of Ref. [27] to estimate Γ1 more than 100× faster than conventional decay measurements",
+      "location": "Sec. II, p. 2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p. 2",
+        "C-005"
+      ],
+      "summary": "No precision or head-to-head comparison is given for the c = 0.1 used here."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Each Γ1 estimate requires only about 1.5 ms of laboratory time.",
+      "location": "Sec. III.A, p. 3",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "0.78 s divided by 500 frequencies gives 1.56 ms."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Their anticorrelation suggests that a single resonant TLS switches between two discrete transition frequencies through interactions with another TLS",
+      "location": "Sec. III.A, pp. 3–4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)"
+      ],
+      "summary": "The two bands of the raw map are strongly complementary."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Our sub-second adaptive spectroscopy reveals telegraphic switching of TLSs with a characteristic timescale of a few seconds",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2(a), Figs. S6, S7"
+      ],
+      "summary": "Every analysis gives a switching time of order one to a few seconds."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "we obtain the characteristic switching correlation time τsw = 2.20",
+      "location": "Sec. III.A, p. 4; Eq. (S.14)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Eqs. (S.2)–(S.14), Figs. S3, S4(b)"
+      ],
+      "summary": "The interval omits the spread between methods; the few-second conclusion stands."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "Counting transitions directly on this decoded trajectory gives 106 switches, state populations (0.52, 0.48)",
+      "location": "SM Sec. II.A",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2(a)",
+        "paper: Eq. (S.2)",
+        "paper: Figs. S3, S4"
+      ],
+      "summary": "Fig. 2(a) shows the upper state far more occupied; no main-text conclusion uses these populations."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "indicating a single few-second timescale rather than a distribution of rates or a 1/f background",
+      "location": "SM Sec. II.C",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: Fig. S7"
+      ],
+      "summary": "A humped Allan deviation does not exclude several timescales."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "confirming the hidden-Markov estimate τsw = 2.20 s",
+      "location": "SM Sec. II.C",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-03"
+      ],
+      "basis": [
+        "paper: SM Sec. II.C, Fig. S7"
+      ],
+      "summary": "The empirical curve comes from the hysteresis trajectory, whose own count gave 3.59 s."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "the highlighted TLS feature undergoes a diffusive process",
+      "location": "Sec. III.A, p. 4; Abstract (\"spectral diffusion\")",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Fig. 2(b), Fig. S8, Eq. (S.22)"
+      ],
+      "summary": "The mean-squared displacement cannot tell diffusion from jumps between levels, and jumps are visible."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "spectral diffusion with diffusivity D ≈ 0.9 MHz2 s−1",
+      "location": "Abstract; p. 4; Eq. (S.23)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eqs. (S.19)–(S.24), Fig. S8"
+      ],
+      "summary": "D is the slope of one tracker output for one feature; its dependence on the tracker is only partly tested."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "the conclusion that this feature is a rapidly diffusing TLS is insensitive to reasonable analysis choices",
+      "location": "SM Sec. III",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: Eq. (S.24)"
+      ],
+      "summary": "The grid varies the penalty only over a factor of four and omits the window position and tracker type."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "These timescales are about 3 × 102 times faster than what is observed in conventional nonadaptive spectroscopy",
+      "location": "Abstract; pp. 4, 5",
+      "type": "comparison",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-02"
+      ],
+      "basis": [
+        "paper: p. 4",
+        "C-001",
+        "C-002"
+      ],
+      "summary": "The ratio compares a short-lag slope of one feature with hour-scale ensemble spreads."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "previous transmon TLS and coherence-tracking experiments [9, 28, 30] typically used sampling intervals of tens of minutes, approximately two orders of magnitude longer than ours",
+      "location": "Sec. III.A, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "paper: p. 4"
+      ],
+      "summary": "Ref. [9] sampled every 10 s, not every tens of minutes; the sentence needs correcting."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "conventional nonadaptive spectroscopy, which typically requires hours of measurement time",
+      "location": "Abstract",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-001"
+      ],
+      "summary": "A single earlier 400 MHz spectrum took about 15 minutes; hours is the length of a data set."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "We observe similar defect dynamics across multiple qubits in independently fabricated devices measured in different laboratories.",
+      "location": "Abstract",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3(a), S10"
+      ],
+      "summary": "Seconds-scale jumps are visible on three qubits of Device A and one of Device B."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "Panel (c) illustrates a mixed regime, where slow, approximately diffusive drift is superimposed on fast telegraphic switching.",
+      "location": "Sec. III.A, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The narrow line near 4.90 GHz steps between nearby values while drifting down."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "a telegraphic TLS with (three) stable frequency configurations superimposed on a slow diffusion",
+      "location": "Sec. III.A, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Two strong and one sparse intermediate frequency are visible."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The RB infidelity follows the relaxation-limited estimate at the level of slow temporal trends",
+      "location": "Sec. III.B, p. 5",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3(b)",
+        "C-006"
+      ],
+      "summary": "The smoothed traces share their slow excursions, at different absolute scales."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the on-TLS dataset has a zero-lag correlation of ρ0 = 0.618 with p = 5.0 × 10−4",
+      "location": "SM Sec. IV; p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01"
+      ],
+      "basis": [
+        "paper: SM Sec. IV, Fig. S9"
+      ],
+      "summary": "Stated for 5 s moving averages with a circular-shift test."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "We correlate TLS-induced fluctuations with gate-level errors using randomized benchmarking.",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "E-01",
+        "E-02"
+      ],
+      "basis": [
+        "paper: Fig. 3(b), Fig. S9"
+      ],
+      "summary": "A significant on-resonance correlation is absent in the off-resonance run."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Comparison of randomized-benchmarking infidelity on and off the TLS feature",
+      "location": "SM Fig. S9 (panel label ρ0 = 0.118)",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. S9"
+      ],
+      "summary": "Panel labels give 0.118 and −0.002; text and Fig. 3 give 0.618 and −0.0507."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "Our results reveal a previously inaccessible regime of frequency-resolved TLS dynamics and redefine the timescales relevant to TLS-aware characterization and calibration",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "C-04"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3",
+        "paper: Sec. I",
+        "C-003",
+        "C-005"
+      ],
+      "summary": "The novelty is limited to frequency-resolved mapping, as the claim says; no broad prior-work search was made."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "our protocol could be integrated into adaptive control loops with low-latency for error mitigation",
+      "location": "Sec. IV, p. 5",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [],
+      "summary": "A conditional outlook consistent with the 1.5 ms estimate time."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "As the size of quantum processing units (QPUs) increases, the probability that at least one qubit is limited by a TLS grows exponentially.",
+      "location": "Sec. I, p. 1",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. I, p. 1 (arithmetic)"
+      ],
+      "summary": "For independent qubits the probability saturates toward one; it does not grow exponentially."
+    }
+  ]
+}

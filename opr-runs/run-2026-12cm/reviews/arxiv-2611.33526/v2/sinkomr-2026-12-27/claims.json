@@ -1,0 +1,518 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "This device departs from conventional stress-, strain-, or volume-controlled rheometers by directly imposing the osmotic pressure Π",
+      "location": "p. 2, main text",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The described device imposes particle pressure; the method paper's abstract agrees."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The droplet “elastic” modulus, defined from the Laplace pressure, is E = 2γ/d ≈ 1.8 kPa",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "2γ/d with the stated values gives 1.8 kPa."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "droplets with mean diameter d = 15 µm and SD σd = 9 µm, corresponding to a polydispersity ϵ = σd /d = 0.73",
+      "location": "p. 2",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 2",
+        "C-001"
+      ],
+      "summary": "The stated mean and SD give 0.60, not 0.73."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "This result is further corroborated by the excellent agreement with the theoretical prediction of ϕJ = 0.634 + 0.0278 ϵ + 0.196 ϵ2 = 0.730 based on the measured droplet polydispersity",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: pp. 2, 4, 7",
+        "C-001"
+      ],
+      "summary": "The quoted formula does not give 0.730, is extrapolated, and also calibrates ϕ."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "the µ(J) curves are mostly unaffected by Π, indicating that the macroscopic friction coefficient can be considered pressure-insensitive",
+      "location": "p. 3, Fig. 1C",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The three curves nearly coincide; the small intercept differences are shown."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "Both the reduced friction ∆µ = µ − µc and the distance to jamming ∆ϕ = ϕ′J − ϕ follow a simple power law of J with nearly identical exponents",
+      "location": "p. 3, SI.1",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The fits describe the three ramps; prefactors are consistent with the table."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The exponent value β = 2.3 lies in between the exponents known for frictionless (β = 2.8) and frictional (β = 2) hard-sphere",
+      "location": "p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [],
+      "summary": "2.3 does lie between the two reference exponents."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "µc approaches ∼ 0.1 as Π → 0, which is the expected value for the geometric friction measured in frictionless hard spheres",
+      "location": "p. 3, Fig. 2A",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The trend is consistent with about 0.1; the limit itself is an extrapolation."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "since this variation is small compared to the strong J-dependence of µ, we neglect it and use a constant value µc ≈ 0.06",
+      "location": "p. 3, Eq. 3",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "A stated approximation whose size is shown in Fig. 2A."
+    },
+    {
+      "id": "B-06",
+      "group": "B",
+      "text": "µc = τ /Π ≈ 0.06 implies that the pressure in this regime exceeds shear stress by more than an order of magnitude",
+      "location": "p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the measured friction coefficient."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "droplet deformability shifts the jamming transition, and the data collapse onto a simple compressibility law",
+      "location": "p. 3, Eq. 4, Fig. 2B",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-02",
+        "B-05"
+      ],
+      "basis": [
+        "paper: pp. 2-4, Figs. 2B, 4A, S3C"
+      ],
+      "summary": "The power-law shift holds; the plotted Π/E values do not follow from the stated E and µc."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "The quantitative agreement on the compressibility law across these three independent protocols demonstrates the robustness of Eq. 4",
+      "location": "p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: Fig. 2B"
+      ],
+      "summary": "Same trend; the triangles sit about 13% above the drawn line."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "These parameters are tightly constrained because the intercept at zero pressure ϕJ = 0.73 ± 0.005 is independently fixed by the volume fraction at which a yield stress first appears",
+      "location": "pp. 3-4",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-04"
+      ],
+      "basis": [
+        "paper: pp. 3-4, 7, parameter table p. 17"
+      ],
+      "summary": "The intercept is not shown to be independent of the ϕ calibration, and ±0.005 is not derived."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "our data reproduce the empirical osmotic relation Π/E ≃ K(ϕ − ϕJ )2 /(1 − ϕ)1/2 with K ≃ 3.2 previously reported for statically compressed emulsions and foams",
+      "location": "p. 4, Fig. S2",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [
+        "paper: p. 4, Eq. S1, Figs. 2B, S2"
+      ],
+      "summary": "The paper's own points and drawn curve give K near 0.4, not 3.2."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "The slightly stiffer response at higher polydispersity is consistent with increased coordination in disordered packings",
+      "location": "p. 4, SI.2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 4, SI.3"
+      ],
+      "summary": "Two dissimilar samples cannot establish a polydispersity effect."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "Once this shift is accounted for by plotting Π/ηf γ̇ versus ∆ϕ, all data collapse onto a single master curve",
+      "location": "p. 5, Fig. 3A",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "The three ramps fall on one power law once ϕ'J is taken per pressure."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The resulting constitutive relations provide a predictive, parameter-free description of emulsion rheology across Newtonian, yielding, and shear-thinning regimes.",
+      "location": "Abstract; p. 5; Conclusion",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "C-01"
+      ],
+      "basis": [
+        "paper: pp. 5, 17, Fig. 4A, parameter table"
+      ],
+      "summary": "Parameters were adjusted within uncertainties; dilute median stresses are 63-83% of predicted."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "although these flow rules are established in the dense regime ϕ > ϕJ , they accurately reproduce the rheology down to ϕ = 0.40, deep in the dilute Newtonian regime",
+      "location": "p. 5, Fig. 4A",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-02"
+      ],
+      "basis": [
+        "paper: Fig. 4A"
+      ],
+      "summary": "Dilute data lie systematically below the predicted lines."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "When expressed in terms of the distance to this jamming point, all rheological data – spanning both Π- and ϕ-imposed measurements – collapse onto a single power-law divergence, akin to granular suspensions.",
+      "location": "Abstract; p. 5, Fig. 4B",
+      "type": "observation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-02"
+      ],
+      "basis": [
+        "paper: SI.5B, Fig. 4B"
+      ],
+      "summary": "For ϕ-imposed data the collapse variables are computed from the model being tested."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "summing the yield and shear-thinning asymptotic contributions shows that the osmotic pressure Π obeys the Herschel–Bulkley (HB) law",
+      "location": "p. 5, Eq. 7; Abstract (\"rationalizes Herschel–Bulkley rheology\")",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Eqs. 2, 4, 7, SI.5C"
+      ],
+      "summary": "HB form is an interpolation of model limits, not an exact or directly measured law."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "Interestingly, the HB exponent directly follows from Eqs. 2 and 4, which in the shear-thinning limit ϕ → ϕJ , yield Π/E ∼ J 1/αβ",
+      "location": "p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02",
+        "C-01"
+      ],
+      "basis": [],
+      "summary": "The algebra gives the stated exponent."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "has been reported in numerical simulations 29 and pressureimposed experiments on soft elastic spheres 30 , but with different values nΠ exp ≈ 0.3 − 0.39",
+      "location": "pp. 5-6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "The cited works give exponents in or near the quoted range."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "Our framework and experimental data also show that the shear stress τ = µ(∆ϕ) Π cannot strictly be written in a simple scaling form.",
+      "location": "p. 6",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [],
+      "summary": "Follows from the form of µ."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "The proximity of these exponents, despite the distinct physical regimes they correspond to, may explain why a single effective exponent – as in Eq. 1 – provides an adequate description of µ(J)",
+      "location": "p. 6",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 6, SI.7"
+      ],
+      "summary": "Numerical closeness alone does not explain the exponent in Eq. 1."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "A lower-polydispersity soybean-oil emulsion (SI Appendix, section SI.3) exhibits a markedly lower jamming fraction (ϕJ = 0.66) but similar pressure-imposed constitutive exponents.",
+      "location": "Conclusion, p. 7",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: SI.3, SI.6 (pp. 14, 17)"
+      ],
+      "summary": "Similar exponents come from a ϕ-imposed fit; no pressure-imposed data exist."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "the collapse of the data (Fig. S3.D,E) yields β ≃ 2.4, with fitted parameters close to those obtained for the silicone-oil emulsion",
+      "location": "SI.3, p. 14",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: parameter table p. 17, Fig. S3C,D"
+      ],
+      "summary": "Two of the main coefficients differ by factors of 2 to 4."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "our findings point to a unifying paradigm: Soft amorphous materials – from soft spheres to emulsions and likely foams – obey the same hard rules as granular suspensions",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "D-04"
+      ],
+      "basis": [],
+      "summary": "A hedged statement consistent with this emulsion and prior soft-particle work."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "Data have been deposited in Zenodo (DOI: 10.5281/zenodo.19250640)",
+      "location": "p. 8, Data, Materials, and Software Availability",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: p. 8",
+        "C-002"
+      ],
+      "summary": "The deposit contains only the Figure 1 PDF, not data."
+    }
+  ]
+}

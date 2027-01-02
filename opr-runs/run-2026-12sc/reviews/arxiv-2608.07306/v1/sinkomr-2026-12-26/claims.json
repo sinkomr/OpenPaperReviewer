@@ -1,0 +1,775 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "We develop a three-dimensional transmon architecture using electroplated indium in which the qubit electric field is shared nearly equally between two bump-bonded substrates",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 1,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8(d), Table II"
+      ],
+      "summary": "Mirror-symmetric design and simulation give equal energy in the two substrates."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "while maintaining low participation at the indium-bump interface",
+      "location": "Abstract",
+      "type": "model",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 8(e)",
+        "paper: Fig. 1(a)"
+      ],
+      "summary": "Electrostatics and the simulated field show the buried bump surface sees very little field, though no number is tabulated."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "The resulting geometry is well suited for future hybrid qubits, enabling the integration of distinct material platforms while minimizing sensitivity to bump-interface loss",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-02"
+      ],
+      "basis": [
+        "paper: Table II",
+        "paper: Sec. II ('we will in this work focus on silicon substrates only')"
+      ],
+      "summary": "The geometry keeps fields off the bump, but puts about half the field energy in the second substrate and no second material was tested."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "we found a higher yield of the indium process with square bumps as compared to circular bumps",
+      "location": "Sec. II, p. 2",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. II, p. 2"
+      ],
+      "summary": "A yield comparison is asserted with no counts."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "the ground, which has a SiOx hardstop to ensure 10 µm interchip distance",
+      "location": "Fig. 1 caption",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1 caption",
+        "paper: App. A"
+      ],
+      "summary": "The chip separation is a design value with no measurement after bonding."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "Flip-chip transmons incorporating electroplated indium bumps exhibit qubit quality factors around 10^6",
+      "location": "Abstract",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table I, Fig. 2"
+      ],
+      "summary": "Table I gives Q of 0.56 to 1.40 million for four qubits, and the arithmetic checks."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "The measured qubit quality factors are distributed mostly between Qi = 0.5 × 106 and Qi = 1.5 × 106 , with variations both between qubits and over time.",
+      "location": "Sec. III, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2"
+      ],
+      "summary": "Fig. 2 shows most values between 0.5 and 1.5 million, with differences between qubits and spread within each."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "These fluctuations are consistent with the temporal variations commonly observed in superconducting qubits",
+      "location": "Sec. III, p. 3",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-02"
+      ],
+      "basis": [
+        "paper: Fig. 2",
+        "C-009"
+      ],
+      "summary": "Large T1 fluctuations from two-level defects are established."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The Purcell limits for all qubits are above 10 ms",
+      "location": "Sec. III, p. 3",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, p. 3"
+      ],
+      "summary": "No couplings, linewidths or readout frequencies are given to check the 10 ms figure."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "all four qubits show quality factors of the same order of magnitude, despite being fabricated on two different chips, indicating that the process is reproducible across the two chips",
+      "location": "Sec. III, p. 3",
+      "type": "interpretation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 3",
+        "paper: Table I"
+      ],
+      "summary": "One qubit from the first chip and three from the second, from one run, show similar order of magnitude."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "The Step 1 resonators show quality factors in the range expected for patterned NbTiN resonators on silicon",
+      "location": "Sec. III, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3f",
+        "C-007"
+      ],
+      "summary": "A median of 5e5 is within reported NbTiN values, although the spread is very wide."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "the addition of the thin Au film in Step 2 leads to a clear reduction of Qi",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3f"
+      ],
+      "summary": "The median falls by about 2.7, but the Step 2 interquartile range lies almost wholly within that of Step 1."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "Recent works have demonstrated that Au-encapsulated superconducting resonators may improve the quality factors when deposition in-situ with the base layer",
+      "location": "Sec. III, p. 4",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-004"
+      ],
+      "summary": "The only cited paper found no improvement from in-situ Au; the gain a neighbouring reference reports for qubits used ex-situ Au."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "The resonators fabricated through Step 3, including the conventional resonators ... and resonators shorted to ground with an indium bump ... show quality factors comparable to the Au-coated Step 2 resonators.",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3f"
+      ],
+      "summary": "Medians of Steps 2, 3 lower and 3 upper are 2.0, 1.7 and 1.85 times 1e5 with overlapping boxes."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "the electroplating process does not cause additional resistive losses at this level, in contrast to prior work on evaporated indium bumps",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-04"
+      ],
+      "basis": [
+        "paper: Fig. 3f",
+        "C-001"
+      ],
+      "summary": "Bump-shorted resonators match Step 2, which bounds added series resistance to roughly 0.1 milliohm at this floor."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "The resonators on the flip-transmon devices, as discussed above, also exhibit quality factors comparable to those of the Step 2 and Step 3 resonators",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3f"
+      ],
+      "summary": "Median 1.75e5 lies with Steps 2 and 3."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "After removing the Au film using a selective Au etch from a Step 2 chip, the resonator quality factors increase substantially, reaching values above 106",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3f"
+      ],
+      "summary": "The median rises about 14-fold, from 2.0e5 to 2.8e6."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "This improvement indicates that the Au-covered metal-air interface is the dominant limiting interface in the Step 2 devices.",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 3f",
+        "paper: App. A",
+        "C-003"
+      ],
+      "summary": "Removing Au removes the surface, the metal film and the buried NbTiN/Au interface together."
+    },
+    {
+      "id": "C-09",
+      "group": "C",
+      "text": "Au deposition introduces losses at or near the exposed metal surface",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 3f",
+        "paper: App. A"
+      ],
+      "summary": "The data locate the loss in the Au stack, not at its exposed surface."
+    },
+    {
+      "id": "C-10",
+      "group": "C",
+      "text": "most likely through impurities in the metal",
+      "location": "Sec. III, p. 4",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-09"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 4"
+      ],
+      "summary": "No measurement of impurities is reported."
+    },
+    {
+      "id": "C-11",
+      "group": "C",
+      "text": "the Au film effectively protects the NbTiN surface since the resonators after Au removal exhibits higher quality factors than the bare NbTiN resonators",
+      "location": "Sec. III, p. 4-5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-07"
+      ],
+      "basis": [
+        "paper: Fig. 3f"
+      ],
+      "summary": "Au-removed resonators do exceed bare ones, but the two sets differ in process history and Step 1 is very scattered."
+    },
+    {
+      "id": "C-12",
+      "group": "C",
+      "text": "We characterize the internal quality factor Qi of all resonators in the low photon regime (between 10 and 100 photons), such that the measurement is sensitive to the loss mechanisms relevant for superconducting qubits",
+      "location": "Sec. III, p. 4",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. III, p. 4",
+        "C-005"
+      ],
+      "summary": "10 to 100 photons is above the single-photon level at which qubits operate, and no power sweep is shown."
+    },
+    {
+      "id": "C-13",
+      "group": "C",
+      "text": "we find that the resonator quality factors are systematically lower than the qubit quality factors",
+      "location": "Sec. III, p. 3",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2, 3f, Table I"
+      ],
+      "summary": "Resonator median near 2e5 against qubit values of 0.56 to 1.40 million."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "The transmons have the smallest simulated MA participation, PAu,MA ∼ 10−6 , as expected since they have the largest gap, and show quality factors on the order of 106",
+      "location": "Sec. III, p. 5",
+      "type": "model",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Table II, Fig. 4"
+      ],
+      "summary": "Transmons have the lowest participation, about 1e-6 to within a factor of two, and the highest Q."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "The Step 2 resonators have a larger participation, PAu,MA ∼ 10−5 , agreeing with the lower quality factors, mostly in the range Qi ∼ 3 × 105 .",
+      "location": "Sec. III, p. 5",
+      "type": "quantity",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4, Fig. 3f, Table II"
+      ],
+      "summary": "The plotted values are mostly 1 to 2 times 1e5, not about 3 times 1e5."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "The flip-resonators have comparable or slightly larger MA participation than the resonators, but their quality factors extend to somewhat higher values",
+      "location": "Sec. III, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 3f",
+        "paper: Table II"
+      ],
+      "summary": "Fig. 4 flip-resonator values reach 4.5e5, above the 3.2e5 maximum of the same devices in Fig. 3f."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "the three device classes show the expected inverse correlation between Qi and PAu,MA",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "The trend is carried by transmons against resonators; the two resonator types do not follow it."
+    },
+    {
+      "id": "D-05",
+      "group": "D",
+      "text": "The measured data for all three device types are broadly consistent with an effective Au MA loss tangent between tan δMA ∼ 5 × 10−2 and 10−1 .",
+      "location": "Sec. III, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-04"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Table II",
+        "paper: Eq. D1"
+      ],
+      "summary": "Q and P from the paper give tan delta of about 0.15 to 2.8, roughly ten times the quoted range; the plotted lines are off by about 15."
+    },
+    {
+      "id": "D-06",
+      "group": "D",
+      "text": "a transmon gap footprint of around 5 µm results in surface participation comparable to that of the two resonator designs",
+      "location": "Sec. III, p. 5",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4"
+      ],
+      "summary": "The upper axis of Fig. 4 is consistent with a gap of about 5 to 6 um."
+    },
+    {
+      "id": "D-07",
+      "group": "D",
+      "text": "the data are consistent with the resonator process study ... indicating that the exposed Au surface limits the measured coherence rather than other interfaces such as the bump bonds",
+      "location": "Sec. III, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-05",
+        "C-08"
+      ],
+      "basis": [
+        "paper: Fig. 4",
+        "paper: Fig. 3f"
+      ],
+      "summary": "The data implicate the Au stack, not specifically its exposed surface, and the quantitative agreement cited does not hold."
+    },
+    {
+      "id": "D-08",
+      "group": "D",
+      "text": "we measured quarter-wavelength coplanar-waveguide resonators that have an indium bump located at the current node, providing a short to the ground plane",
+      "location": "App. C, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. C, p. 7",
+        "paper: App. D, p. 8"
+      ],
+      "summary": "A short to ground is a current antinode, not a node."
+    },
+    {
+      "id": "D-09",
+      "group": "D",
+      "text": "The drop in quality factor can be readily understood from the closing of the superconducting gap in the indium bump before the bumps transition to a normal metal.",
+      "location": "App. C, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 7",
+        "C-002"
+      ],
+      "summary": "The floor above 30 mT fits indium going normal, but no bump-free resonator was swept and Q already falls at 2.5 mT."
+    },
+    {
+      "id": "D-10",
+      "group": "D",
+      "text": "the bump is located at the voltage antinode, where its effect on the electric field distribution is negligible",
+      "location": "App. D, p. 8",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Cosmetic",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: App. D, p. 8",
+        "paper: App. C, p. 7"
+      ],
+      "summary": "The bump shorts the line, so it sits at a voltage node; omitting it is justified for that reason instead."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The resulting electric-field participation ratio is approximately 49% in each substrate and nearly zero at the indium bump surface",
+      "location": "Sec. IV, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01",
+        "A-02"
+      ],
+      "basis": [
+        "paper: Fig. 8(d)",
+        "paper: Table II",
+        "paper: Fig. 1(a)",
+        "paper: Fig. 4"
+      ],
+      "summary": "Symmetry and screening support the split and the small bump participation, although Table II comes from a 42 um gap model and gives no bump value."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "surface losses associated with the gold-layer, used to enable good electric contact with the indium, is likely the primary contributor to the qubit decay rate",
+      "location": "Abstract",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "C-08",
+        "D-05"
+      ],
+      "basis": [
+        "paper: Fig. 3f",
+        "paper: Fig. 4",
+        "paper: App. A"
+      ],
+      "summary": "The Au stack is shown to limit resonators; its surface, and its dominance in the qubits, are inferred only."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "These results demonstrate the compatibility of electroplated indium technology with high-coherence superconducting circuits",
+      "location": "Abstract",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01",
+        "C-05"
+      ],
+      "basis": [
+        "paper: Table I",
+        "paper: no T2 anywhere"
+      ],
+      "summary": "Energy relaxation of 30 to 75 us is shown, but no dephasing time is reported."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "electroplated indium bumps can provide superconducting galvanic interconnects compatible with superconducting qubits",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "B-01"
+      ],
+      "basis": [
+        "paper: Table I",
+        "paper: Fig. 3f",
+        "paper: Fig. 7"
+      ],
+      "summary": "Qubit Q of a million with the current passing through bumps bounds their resistance to a few milliohm, and Fig. 7 shows a step near indium's critical field."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the measured coherence is not limited primarily by the indium bump itself, but rather by dielectric losses at the interfaces",
+      "location": "Sec. IV, p. 5",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-13",
+        "D-07"
+      ],
+      "basis": [
+        "paper: Sec. III, p. 3",
+        "paper: Fig. 8(e)",
+        "paper: Fig. 3f"
+      ],
+      "summary": "The bump is unlikely to limit the qubits, but the resonator comparison does not show it and does not show the loss is dielectric."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "All experimental data are available through [40] and the code used for data processing is available through [41].",
+      "location": "Data availability",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: refs [40], [41]"
+      ],
+      "summary": "Links are given but neither could be opened in this run."
+    }
+  ]
+}

@@ -1,0 +1,854 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "A-01",
+      "group": "A",
+      "text": "Here, we implement a non-linear quantum interferometer that uses a microwave cavity and a magnetic field resilient anharmonic superconducting quantum circuit made of granular aluminum.",
+      "location": "Abstract, p. 1",
+      "type": "method",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 1, 2, 5",
+        "C-002"
+      ],
+      "summary": "A cavity plus grAl circuit reads out the phase-dependent interference of two tones."
+    },
+    {
+      "id": "A-02",
+      "group": "A",
+      "text": "The frequency has the standard linear dependence for small na as expected from the dispersive coupling of the cavity and the circuit [24].",
+      "location": "Sec. II A, p. 3; Fig. 1b",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b"
+      ],
+      "summary": "A smooth downward shift follows the expected dispersive form."
+    },
+    {
+      "id": "A-03",
+      "group": "A",
+      "text": "Kaq being the cross-Kerr parameter stemming from the self-Kerr Kq of our circuit, estimated to 200±50 kHz from measurement of the Rabi oscillations[24].",
+      "location": "Sec. III, p. 4, after Eq. (1)",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 1b",
+        "C-002"
+      ],
+      "summary": "200 kHz holds as the self-Kerr, not as the cross-Kerr per cavity photon, which is about 1 kHz and is not stated."
+    },
+    {
+      "id": "A-04",
+      "group": "A",
+      "text": "Using a = 5 nm, we estimate K0 ≈ 250 kHz, which is in good agreement with previous analyses of granular aluminum resonators",
+      "location": "Sec. III, p. 4",
+      "type": "comparison",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002"
+      ],
+      "summary": "The estimate matches the value measured on this kind of circuit in Ref. [24]."
+    },
+    {
+      "id": "A-05",
+      "group": "A",
+      "text": "Both timing and amplitude parameters were optimized for this measurement, and the circuit photon number, nq remains fixed at nq = 3 × 104 photon.",
+      "location": "App. C, p. 11; App. C (G), p. 16",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-03"
+      ],
+      "basis": [
+        "paper: p. 4 (self-Kerr 200 kHz), p. 11",
+        "C-002"
+      ],
+      "summary": "3e4 quanta at 200 kHz each would shift the circuit by about its own frequency."
+    },
+    {
+      "id": "A-06",
+      "group": "A",
+      "text": "tπ/2 and tramsey were optimized to 25 ns and 150 ns to optimise the signal to noise ratio.",
+      "location": "Fig. 1 caption, p. 2",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 2, 11, 16"
+      ],
+      "summary": "Appendix C gives 250 ns and 30 ns for some measurements, without saying which data use which."
+    },
+    {
+      "id": "A-07",
+      "group": "A",
+      "text": "the photon number is estimated using the previously established formula : (W ) n0i = 8πPin κp ωRF κ2a",
+      "location": "App. A (D), p. 14, Eq. (14); ħ omitted by text extraction",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 9, 10, 12-14, 19",
+        "C-011"
+      ],
+      "summary": "The formula has an unexplained 2π and no in-situ check of photon number is shown."
+    },
+    {
+      "id": "B-01",
+      "group": "B",
+      "text": "there is also an interference term modulating as φw . This effect is directly observed in figure 2a",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2a,b, Fig. 3a"
+      ],
+      "summary": "The Ramsey phase oscillates sinusoidally with the weak-tone phase."
+    },
+    {
+      "id": "B-02",
+      "group": "B",
+      "text": "We observe well-defined spots that revolve as φw spans 2π.",
+      "location": "Sec. III, p. 4; Fig. 2d",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d"
+      ],
+      "summary": "Four separated spots lie on a circle."
+    },
+    {
+      "id": "B-03",
+      "group": "B",
+      "text": "The radius of the circle described is directly proportional to √nw .",
+      "location": "Sec. III, p. 4",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 2d, 3c, 12b"
+      ],
+      "summary": "The fitted large-signal branch follows √n_w, but the absolute radii across figures disagree."
+    },
+    {
+      "id": "B-04",
+      "group": "B",
+      "text": "The size of these spots is consistent with the noise temperature of our High-Electron-Mobility-Transistor (HEMT) amplifier noise which corresponds to an addition of about 10 photons in each measurement",
+      "location": "Sec. III, p. 4",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Cannot Evaluate",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 2d, Fig. 11"
+      ],
+      "summary": "No noise temperature, bandwidth or spot width is given from which to check it."
+    },
+    {
+      "id": "B-05",
+      "group": "B",
+      "text": "Following protocol B, the amplitude of the oscillations decreases accordingly, but we clearly see oscillations down to nw = 10−1 .",
+      "location": "Sec. IV, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3a"
+      ],
+      "summary": "The n_w = 0.1 trace is a clear sinusoid."
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "text": "Our non-linear quantum interferometer enables the detection of weak signals populating the cavity mode with a photon number as small as 10−2 in 400 µs and 10−5 in 400 ms.",
+      "location": "Introduction, p. 2; repeated p. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 3c, 11, 12a"
+      ],
+      "summary": "At 400 ms the data leave the noise floor near 1e-4 photon, about ten times the quoted value."
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "text": "Our measurements show in particular that we can detect below nw = 1 already for a measurement time of 200µs. This is one of the main results of our work.",
+      "location": "Sec. IV, p. 5",
+      "type": "quantity",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 3b, 12c, 13a"
+      ],
+      "summary": "Sub-photon detection at 200 µs is marginal; the data clearly follow the fit only near one photon and above."
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "text": "The detecting threshold is defined as the value of nw when dIQ exceeds by 5% the variance baseline.",
+      "location": "Sec. IV, p. 5; App. C (I), p. 19",
+      "type": "method",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c, Fig. 11"
+      ],
+      "summary": "The drawn thresholds sit about 1 % above the fitted floor, not 5 %."
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "text": "with A ∼ 2 × 10−3 , δnw ∼ 10−1 . We can detect a signal as low as nw ≈ 10−5 .",
+      "location": "Sec. IV, p. 6; App. C (I), p. 19",
+      "type": "model",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3c"
+      ],
+      "summary": "The quoted parameters give a floor about five times that plotted."
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "text": "As expected for independent measurements, the variance, represented in figure 3b, scales like 1/t where t is the measurement time corresponding to the pulse sequences.",
+      "location": "Sec. IV, p. 5",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 3b"
+      ],
+      "summary": "The plotted threshold photon number falls as 1/t over about 3.5 decades."
+    },
+    {
+      "id": "C-06",
+      "group": "C",
+      "text": "One observes that both protocols agree quantitatively as far as the variance is concerned.",
+      "location": "Sec. IV, p. 5",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 12d, 13f"
+      ],
+      "summary": "The fitted prefactors differ by a factor of 1.7 and the two use different criteria."
+    },
+    {
+      "id": "C-07",
+      "group": "C",
+      "text": "this method is independent of measurement time since it relies solely on evaluating two phase values, and not every one of them.",
+      "location": "App. C (J), p. 20",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 13"
+      ],
+      "summary": "Fig. 13 shows the protocol B floor and threshold falling with averaging time."
+    },
+    {
+      "id": "C-08",
+      "group": "C",
+      "text": "enables a large dynamic range of more than 30 dB as one can read-off from figure 3c and 4a.",
+      "location": "Sec. IV, p. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "F-01"
+      ],
+      "basis": [
+        "paper: Figs. 3a, 3c, 4a"
+      ],
+      "summary": "Read from the resolved data, Fig. 3c spans about 30 dB and Fig. 4a about 14-17 dB."
+    },
+    {
+      "id": "D-01",
+      "group": "D",
+      "text": "From the intercept of the square root scaling in figure 3b, we can determine that this corresponds to a figure of merit of 1.2 × 10−22 W/ Hz.",
+      "location": "Sec. IV, p. 6",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "C-01",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Figs. 3b, 13f",
+        "paper: Eq. (12)"
+      ],
+      "summary": "No formula or uncertainty is given, and the threshold behind it is about ten times optimistic."
+    },
+    {
+      "id": "D-02",
+      "group": "D",
+      "text": "This is similar to what has been recently found for single photon detectors [32]",
+      "location": "Sec. IV, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "C-003",
+        "paper: Fig. 3b"
+      ],
+      "summary": "Ref. [32] counts incoherent photons of unknown phase; this measures a phase-locked tone."
+    },
+    {
+      "id": "D-03",
+      "group": "D",
+      "text": "about two orders of magnitude better than single photon detection schemes used recently in dark matter quantum sensing setups[33].",
+      "location": "Sec. IV, p. 6",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "D-01"
+      ],
+      "basis": [
+        "C-004",
+        "C-003"
+      ],
+      "summary": "Ref. [33]'s measured background implies a power sensitivity near 1e-23 W/√Hz, better than claimed here."
+    },
+    {
+      "id": "D-04",
+      "group": "D",
+      "text": "Interestingly, both Single Microwave Photon Detector (SMPD) setups were equipped with traveling wave parametric amplifiers (TWPAs)",
+      "location": "Sec. IV, p. 6",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-003",
+        "C-004"
+      ],
+      "summary": "Ref. [33] used a HEMT with its Josephson amplifier switched off."
+    },
+    {
+      "id": "E-01",
+      "group": "E",
+      "text": "The circuit enables interferometry beyond the shot noise limit.",
+      "location": "Abstract, p. 1",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "C-01"
+      ],
+      "basis": [
+        "paper: Sec. V, Figs. 4, 11",
+        "C-010",
+        "C-009"
+      ],
+      "summary": "No shot-noise limit is computed or measured for comparison, and no quantum resource is shown."
+    },
+    {
+      "id": "E-02",
+      "group": "E",
+      "text": "Therefore, our non-linear setup evades the shot noise limit in several ways.",
+      "location": "Sec. V, p. 7",
+      "type": "interpretation",
+      "tier": 3,
+      "headline": true,
+      "verdict": "Unsupported",
+      "severity": "Critical",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "E-03"
+      ],
+      "basis": [
+        "paper: Sec. V, Fig. 4c",
+        "C-010"
+      ],
+      "summary": "A non-monotonic contrast and a fixed readout power do not show noise below a quantum limit."
+    },
+    {
+      "id": "E-03",
+      "group": "E",
+      "text": "Such a measurement contrasts with the expected √nm scaling one should have for a conventional linear interferometer subject to the shot noise of the reference beam",
+      "location": "Sec. V, p. 7",
+      "type": "comparison",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "F-03"
+      ],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "Contrast saturating or falling with pump power concerns signal, not noise."
+    },
+    {
+      "id": "E-04",
+      "group": "E",
+      "text": "There is a preamplification of the signal before the HEMT thanks to the Ramsey fringes of about 10% which reaches an optimum",
+      "location": "Sec. IV, p. 6; Fig. 10",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 10a"
+      ],
+      "summary": "d_IQ varies by about 12 % with pump power; gain relative to no circuit is not measured."
+    },
+    {
+      "id": "E-05",
+      "group": "E",
+      "text": "the dispersive detection enables to detect microwave signals of very different frequencies, thus enabling potentially very wide band scanning range (larger than 10GHz) [31].",
+      "location": "Sec. IV, p. 6",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4",
+        "C-008"
+      ],
+      "summary": "One second mode 1.1 GHz away is shown; the source for 10 GHz is unpublished."
+    },
+    {
+      "id": "E-06",
+      "group": "E",
+      "text": "one detects an amplitude and not a power which allows to gain ”a square power” for sensing of a weak signal.",
+      "location": "Introduction, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Eq. (1), Fig. 3c"
+      ],
+      "summary": "The amplitude signal needs a phase reference locked to the signal and applies to linear receivers too."
+    },
+    {
+      "id": "F-01",
+      "group": "F",
+      "text": "In this case, the sensitivity appears to be more around nw ≲ 10−2 .",
+      "location": "Sec. V, p. 7; Fig. 4a",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07",
+        "C-03"
+      ],
+      "basis": [
+        "paper: Fig. 4a"
+      ],
+      "summary": "Data below about 0.5 photon are indistinguishable from the floor."
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "text": "The resulting trajectory in the I-Q plane, shown in inset of figure 4a, is consistent with the cartoon of figure 1c.",
+      "location": "Sec. V, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4a inset"
+      ],
+      "summary": "The points move along a short arc-like segment."
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "text": "It is interesting to note that the maximum coincides with the maximum of contrast of the Ramsey fringes.",
+      "location": "Sec. V, p. 7; Fig. 4c",
+      "type": "observation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "Interferometer contrast peaks near n_m = 4e4, Ramsey amplitude near 2.5e4."
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "text": "There is an optimum for nm (around nm0 ≈ 2.5 × 104 ) for the detector contrast.",
+      "location": "Sec. V, p. 7",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Contradicted",
+      "severity": "Minor",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 4c"
+      ],
+      "summary": "2.5e4 is the Ramsey-amplitude peak, not the detector-contrast peak."
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "text": "Such an optimum in the power of the interferometer is a phenomenon alike measurement induced dephasing predicted for anharmonic oscillators [31, 35].",
+      "location": "Sec. V, p. 7",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Low",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Figs. 4b, 10",
+        "C-012"
+      ],
+      "summary": "No T2 or linewidth against pump power is measured; other causes are not excluded."
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "text": "We show in figure 5 that we can implement the protocol B under a magnetic field as high as 100mT .",
+      "location": "Sec. VI, p. 7",
+      "type": "observation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Fig. 5a",
+        "C-002"
+      ],
+      "summary": "Fig. 5 shows a phase oscillation and its scaling at the stated field."
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "text": "As granular aluminum quantum circuit are magnetic field resilient [24] and can now be operated up to more than 1T [28] or used for magnetic field resilient parametric amplification[29]",
+      "location": "Sec. VI, p. 7",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-002",
+        "C-005",
+        "C-006"
+      ],
+      "summary": "The three sources report what is cited, for in-plane fields."
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "text": "A sensitivity limit of 5 × 10−4 photon is reached in a time of acquisition of 400ms.",
+      "location": "Fig. 5 caption, p. 8",
+      "type": "quantity",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "A-07"
+      ],
+      "basis": [
+        "paper: Fig. 5b"
+      ],
+      "summary": "Signals of 5e-4 photon are resolved in Fig. 5b; the line drawn there near 3e-5 is not supported by the data."
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "text": "our use of granular aluminum which have been shown to be strongly magnetic field resilient lift the constraint of some setups using superconducting quantum bits [33].",
+      "location": "Sec. VII, p. 7",
+      "type": "significance",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "G-01"
+      ],
+      "basis": [
+        "paper: Fig. 5",
+        "C-002",
+        "C-004"
+      ],
+      "summary": "This setup is shown at 100 mT only; tesla-class operation rests on other devices and orientations."
+    },
+    {
+      "id": "H-01",
+      "group": "H",
+      "text": "A direct application of our findings is the detection of dark matter (axions or dark photons), high-frequency gravitational waves or astronomical masers.",
+      "location": "Abstract, p. 1",
+      "type": "significance",
+      "tier": 2,
+      "headline": true,
+      "verdict": "Partially Supported",
+      "severity": "Major",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [
+        "C-01",
+        "E-01"
+      ],
+      "basis": [
+        "paper: pp. 2, 6-8",
+        "C-009"
+      ],
+      "summary": "A possible future use, not a direct one: coherence time, tunability and field are unaddressed."
+    },
+    {
+      "id": "H-02",
+      "group": "H",
+      "text": "the randomness of the initial phase being a simple offset which can be evaluated by repeating the sensing protocol only a few times.",
+      "location": "Introduction, p. 2",
+      "type": "interpretation",
+      "tier": 2,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Major",
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: pp. 2, 4",
+        "C-009"
+      ],
+      "summary": "No measurement with random phase is shown, and threshold signals are invisible in a few repetitions."
+    },
+    {
+      "id": "H-03",
+      "group": "H",
+      "text": "Another aspect well established of potential axion signals is their phase coherence time, in the 100µs − ms range",
+      "location": "Introduction, p. 2",
+      "type": "citation",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "C-009"
+      ],
+      "summary": "Consistent with a quality factor near 1e6 at microwave frequencies."
+    },
+    {
+      "id": "H-04",
+      "group": "H",
+      "text": "In conclusion, we have demonstrated a protocol for measuring weak microwave signals using a non-linear quantum interferometer.",
+      "location": "Sec. VII, p. 7",
+      "type": "method",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Supported",
+      "severity": null,
+      "confidence": "High",
+      "blocked_by": [],
+      "depends_on": [
+        "A-01"
+      ],
+      "basis": [
+        "paper: Figs. 2, 3"
+      ],
+      "summary": "Weak coherent tones are measured with the described protocols."
+    },
+    {
+      "id": "H-05",
+      "group": "H",
+      "text": "may be transposed to interacting fermions, for example in Majorana[39] or Fractional Quantum Hall interferometers[40], with applications to anyon detection and braiding",
+      "location": "Sec. VII, p. 7",
+      "type": "significance",
+      "tier": 1,
+      "headline": false,
+      "verdict": "Unsupported",
+      "severity": "Minor",
+      "confidence": "Medium",
+      "blocked_by": [],
+      "depends_on": [],
+      "basis": [
+        "paper: Sec. VII"
+      ],
+      "summary": "No argument or calculation links the microwave protocol to anyon interferometry."
+    }
+  ]
+}
