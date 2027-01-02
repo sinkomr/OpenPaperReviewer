@@ -70,6 +70,8 @@ All 41 claim texts were matched by `build_claims.py`: 38 exact; B-02 and B-07 ma
 
 The refined-mesh calculation was added in this phase and has not had an independent check of its own.
 
+After this phase, the main reviewer (not a fresh context) ran `check.py` as saved in `rebuild_model.txt` on a finer mesh (half-width 0.016, step 0.00016, 30 coarse points; WSe2 on the AB bilayer, D = 0.5 V/nm, v_F = 1.0e6 m/s). |C| of the first valence pair was 2, 0, 0 at λI = 2.0, 1.41, 0 meV, as before; the smallest gap to the second pair at λI = 2.0 was 0.0012 meV. The largest plaquette phase at λI = 2.0 was 2.6 rad (pair) and 2.7 rad (second band), not far below π, so the integer at 0° rests on a barely resolved crossing. This repeats the same code and is not an independent implementation. The other cases were not rerun. No verdict changed.
+
 Final sweep: no source is marked as an error.
 
 ## 7. Outcome
